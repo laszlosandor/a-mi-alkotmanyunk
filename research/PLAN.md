@@ -1,227 +1,358 @@
 # Research Plan: Új Magyar Alkotmány
 
-*Last updated: 2026-04-14 (weighting scheme revised)*
+*Last updated: 2026-04-15 — religious distance added, old-vs-new guidance clarified, adaptation and translation sections introduced.*
 
 ---
 
-## 1. Data Access
+## Table of contents
+
+1. [Data access](#1-data-access)
+2. [Weighting scheme](#2-weighting-scheme)
+3. [Modern vs. older sources: which signal is which](#3-modern-vs-older-sources-which-signal-is-which)
+4. [Adapting peer constitutions to the Hungarian context](#4-adapting-peer-constitutions-to-the-hungarian-context)
+5. [Empirical claims and the Credibility Revolution](#5-empirical-claims-and-the-credibility-revolution)
+6. [Hungarian translation: sources and conventions](#6-hungarian-translation-sources-and-conventions)
+7. [Abuse-resistance watchlist](#7-abuse-resistance-watchlist)
+8. [Topic-by-topic research schedule](#8-topic-by-topic-research-schedule)
+9. [GitHub Pages landing site](#9-github-pages-landing-site)
+10. [Suggested API script](#10-suggested-api-script)
+11. [Data hygiene before making the repo public](#11-data-hygiene-before-making-the-repo-public)
+
+---
+
+## 1. Data access
 
 ### Constitute Project API
 
-Base URL: `https://www.constituteproject.org/service/`  
-No authentication required. All responses are JSON.
-
-Key endpoints for this project:
+Base URL: `https://www.constituteproject.org/service/`
+No authentication required. All responses are JSON. Licence: CC BY-NC 3.0.
 
 | Endpoint | Use |
 |---|---|
 | `constitutions?lang=en` | List all constitutions with metadata (year, word count, in-force status) |
-| `topics?lang=en` | Full topic taxonomy (use once to orient research) |
+| `topics?lang=en` | Full topic taxonomy (orient once before drafting) |
 | `constopicsearch?key=KEY` | Which constitutions cover a given topic |
-| `sectionstopicsearch?key=KEY&cons_id=ID` | Extract the exact text of a topic from a specific constitution |
+| `sectionstopicsearch?key=KEY&cons_id=ID` | Exact text of a topic inside a specific constitution |
 | `textsearch?q=TERM&cons_id=ID` | Free-text search within a constitution |
 | `html?cons_id=ID` | Full text of a constitution in HTML |
 
 **Typical workflow for one article:**
-```
-1. GET /constopicsearch?key=TOPIC_KEY  →  list of constitutions covering the topic
-2. Filter to Tier 1–2 countries (see §3)
-3. GET /sectionstopicsearch?key=TOPIC_KEY&cons_id=ID  →  extract the relevant text
-4. Compare, distil best-practice language, note in inspired_by block
-```
+1. `GET /constopicsearch?key=TOPIC_KEY` → list of constitutions covering the topic
+2. Rank that list by the composite score in §2 (EU primary, non-EU selective)
+3. `GET /sectionstopicsearch?key=TOPIC_KEY&cons_id=ID` → extract the relevant text
+4. Compare, distil, adapt (see §4), record attribution in the `inspired_by` block
 
-Constitution IDs follow the pattern `Germany_1949`, `Ireland_1937`, `Finland_1999`, etc.
+Constitution IDs follow the pattern `Germany_1949`, `Ireland_1937`, `Finland_1999`, etc. They point to the currently in-force document on Constitute; amendment history is encoded inside the document.
 
 ### Comparative Constitutions Project (CCP)
 
 Download from [comparativeconstitutionsproject.org/download-data](https://comparativeconstitutionsproject.org/download-data/):
 
-- **Constitutional Characteristics v5.0** — coded variables for 200+ constitutions (rights, institutions, amendment rules). Use for systematic comparison across topics.
-- **Constitutional Chronology v6.0** — timeline of changes since 1789. Use to verify provision longevity: a provision that survived multiple revisions scores higher than one recently added.
+- **Constitutional Characteristics v5.0** — coded variables for 200+ constitutions (rights, institutions, amendment rules). Use for systematic prevalence counts.
+- **Constitutional Chronology v6.0** — timeline of changes since 1789. Use to distinguish a provision that is durable from one that is merely old.
 
 Both are ZIP archives. No API; download once and query locally.
 
+### V-Dem & Polity5 (supplementary)
+
+For robustness checks on regime quality when the EIU Democracy Index is contested for a specific country. V-Dem's Liberal Democracy index and Polity5 scores are freely downloadable.
+
 ---
 
-## 2. Weighting Scheme
+## 2. Weighting scheme
 
-All 193 in-force constitutions on the Constitute Project are scored. No constitution is excluded — lower-scoring ones receive less weight, not zero weight.
+All 193 in-force constitutions on the Constitute Project enter the pool. None is excluded — lower-scoring ones simply carry less weight.
 
 ### 2a. Country-level composite score
 
-| Factor | Weight | Direction | Source | Notes |
-|---|---|---|---|---|
-| Democracy Index 2024 | 30% | Higher = better | EIU | Main quality gate |
-| Document recency | 8% | **Newer = slightly better** | Constitute API `year_enacted` | Weak signal only; see §2b |
-| Social Connectedness Index with Hungary | 22% | Higher = better (log-scaled) | Facebook SCI, country-pair | |
-| Cultural distance from Hungary | 22% | **Lower std = better** (closer = higher weight) | PSW 2024 cultural distance, std. score | |
-| GDP per capita PPP 2026 | 18% | Higher = better (log-scaled) | IMF 2026 | Proxy for prosperity |
+Six factors, each normalised across the scored sample, then combined:
 
-Missing SCI or cultural distance values are imputed with the global median for those variables.
+| Factor | Weight | Direction | Source |
+|---|---|---|---|
+| Democracy Index 2024 | 28% | Higher = better | EIU |
+| Document recency (`year_enacted`) | 7% | Newer = slightly better (see §3) | Constitute API |
+| Social Connectedness Index with Hungary | 20% | Higher = better (log-scaled) | Facebook SCI, country-pair |
+| Cultural distance from Hungary | 18% | **Lower = better** | PSW 2024 `cultdist_std` |
+| Religious distance from Hungary | 12% | **Lower = better** | PSW 2024 `reldist_weighted`, 2020, standardised |
+| GDP per capita PPP 2026 | 15% | Higher = better (log-scaled) | IMF 2026 |
 
-**EU membership multiplier** (applied after computing the raw composite):
+Missing distance values use the sample median. The score is a weighted sum on the [0, 1] scale.
+
+**EU membership multiplier** applied after summation:
 
 | Status | Multiplier | Rationale |
 |---|---|---|
-| EU member | × 1.00 | Alignment required on rights charter, EU law supremacy, etc. |
-| Non-EU democratic | × 0.65 | Valid models where EU law is silent |
-| EU accession candidate | × 0.55 | Useful for post-communist comparisons; constitutions in flux |
+| EU member | × 1.00 | Full weight; EU law supremacy, Charter alignment, free-movement compatibility are hard constraints |
+| Non-EU democratic | × 0.65 | Valid models where EU law is silent (direct democracy, ombudsman, pacifism, post-authoritarian rights) |
+| EU accession candidate | × 0.55 | Useful for post-communist transition comparisons; texts often still in flux |
 
-### 2b. Document recency vs. provision longevity
+The multiplier is intentional: on any topic where EU membership dictates the frame (fundamental rights, state aid, judicial cooperation), EU member texts should anchor the draft. On topics where EU law is silent or thin (direct democracy, public media, ombudsman design), a high-quality non-EU source can still carry the day — the multiplier reduces but does not silence it.
 
-These are two distinct signals that must not be conflated:
+### 2b. Why religious distance matters separately from cultural distance
 
-**Document recency** (in the composite score, 8% weight, newer = slightly better): A constitution drafted recently, by a stable democracy, is more likely to reflect contemporary values and address modern governance challenges. Switzerland's 1999 Federal Constitution is not worse than Germany's 1949 Grundgesetz for being younger — it was a deliberate, systematic rewrite. The recency factor is kept at low weight (8%) because:
-- Old documents (Netherlands 1814, Belgium 1831, Luxembourg 1868) have been continuously amended and their actual content is modern, even though the date is old. Do not discount these on longevity grounds.
-- Young documents in unstable states are already filtered by the Democracy Index.
-
-**Provision longevity** (applied during article drafting, not in the country score): The key question at the article level is not "how old is this constitution?" but "how many democracies have kept this specific provision, and for how long?" Provisions that spread widely and are never repealed are strong bets. Provisions that appear and disappear are warning signs.
-
-*Operational note:* When drafting each article, use the CCP Constitutional Chronology v6 to check whether a provision type has been gaining or losing ground over time. A separation-of-powers clause present in nearly every democracy since 1945 is a different kind of evidence from a directive principle adopted by ten countries in the 1990s and quietly dropped by most. Elective monarchy is another example: still present in some constitutions, but the trend is clearly away from it.
+Cultural distance (PSW 2024) is built from World Values Survey questions and captures generalised value differences. Religious distance measures the composition of religious adherents — which matters independently for constitutional drafting because church–state clauses, oath formulas, holiday regimes, chaplaincy, religious education, and freedom-of-conscience provisions all hinge on the concrete religious landscape. A culturally similar but religiously distant country (e.g. a Nordic Lutheran state) will have different church–state architecture from a culturally similar and religiously close country (Catholic Poland, Malta). Both matter; weighting them separately prevents one from swamping the other.
 
 ### 2c. Full ranking (top 50 of 174 scored)
 
-All 26 EU member states score above 0.67 and occupy the top 24 positions, as intended. The × 0.65 non-EU multiplier brings even strong non-EU democracies (Norway 9.81 democracy score) below the EU cluster.
+All 26 EU member states occupy the top 26 positions, as intended by the EU multiplier. Scores below are after the multiplier.
 
-*Cult. dist. = PSW 2024 standardised score, more negative = closer. `*` = imputed with median.*
+*Cul. and Rel. are standardised distances from Hungary; more negative = closer.*
 
-| Rank | Country | Score | Dem. | Year | SCI w/HU | Cult.dist. | GDP PPP | Status |
-|---|---|---|---|---|---|---|---|---|
-| 1 | Malta | 0.815 | 7.93 | 1964 | 46,519 | −0.92 | 82,421 | EU |
-| 2 | Austria | 0.815 | 8.28 | 1920 | 209,675 | −0.47 | 78,334 | EU |
-| 3 | Germany | 0.812 | 8.73 | 1949 | 40,910 | −0.67 | 76,747 | EU |
-| 4 | Slovakia | 0.805 | 7.21 | 1992 | 105,823 | −0.92 | 49,466 | EU |
-| 5 | Ireland | 0.801 | 9.19 | 1937 | 24,854 | −0.20 | 159,129 | EU |
-| 6 | Slovenia | 0.800 | 7.82 | 1991 | 17,198 | −1.12 | 60,664 | EU |
-| 7 | Estonia | 0.798 | 8.13 | 1992 | 7,046 | −1.34 | 51,653 | EU |
-| 8 | Finland | 0.796 | 9.30 | 1999 | 9,603 | −0.52 | 68,861 | EU |
-| 9 | Greece | 0.790 | 8.07 | 1975 | 5,751 | −1.45 | 47,175 | EU |
-| 10 | Sweden | 0.777 | 9.39 | 1974 | 12,497 | −0.20 | 77,094 | EU |
-| 11 | Poland | 0.769 | 7.40 | 1997 | 4,384 | −1.33 | 59,792 | EU |
-| 12 | Luxembourg | 0.767 | 8.88 | 1868 | 34,219 | −0.09 | 156,719 | EU |
-| 13 | Lithuania | 0.765 | 7.59 | 1992 | 3,660 | −1.27 | 61,052 | EU |
-| 14 | Portugal | 0.760 | 8.08 | 1976 | 3,915 | −1.11 | 52,841 | EU |
-| 15 | Spain | 0.760 | 8.13 | 1978 | 6,645 | −0.84 | 59,187 | EU |
-| 16 | Cyprus | 0.755 | 7.38 | 1960 | 16,569 | −0.81 | 67,796 | EU |
-| 17 | Denmark | 0.752 | 9.28 | 1953 | 15,346 | +0.15 | 89,667 | EU |
-| 18 | Romania | 0.751 | 5.99 | 1991 | 85,021 | −0.77 | 50,783 | EU |
-| 19 | Latvia | 0.745 | 7.66 | 1922 | 4,805 | −1.34 | 45,840 | EU |
-| 20 | Bulgaria | 0.743 | 6.34 | 1991 | 5,862 | −1.49 | 45,642 | EU |
-| 21 | Croatia | 0.735 | 6.50 | 1991 | 14,934 | −0.90 | 54,359 | EU |
-| 22 | France | 0.707 | 7.99 | 1958 | 3,525 | −0.42 | 68,567 | EU |
-| 23 | Italy | 0.697 | 7.58 | 1947 | 5,728 | −0.35 | 65,761 | EU |
-| 24 | Belgium | 0.675 | 7.64 | 1831 | 10,087 | −0.30 | 78,334 | EU |
-| 25 | Netherlands | 0.670 | 9.00 | 1814 | 22,960 | −0.15 | 87,773 | EU |
-| 26 | Czech Rep. | 0.668 | 8.08 | 1993 | 15,128 | −0.86 | 63,550 | EU |
-| 27 | Switzerland | 0.543 | 9.03 | 1999 | 66,514 | −0.29 | 105,680 | non-EU |
-| 28 | Iceland | 0.527 | 9.45 | 1944 | 24,976 | −0.50 | 82,730 | non-EU |
-| 29 | Norway | 0.494 | 9.81 | 1814 | 10,289 | −0.41 | 115,548 | non-EU |
-| 30 | Japan | 0.475 | 8.10 | 1946 | 1,846 | −1.04 | 59,207 | non-EU |
-| 31 | South Korea | 0.474 | 8.09 | 1948 | 2,132 | −0.90 | 68,624 | non-EU |
-| 32 | Australia | 0.450 | 8.89 | 1901 | 3,555 | −0.05 | 74,755 | non-EU |
-| 33 | Canada | 0.446 | 8.84 | 1867 | 4,417 | −0.10 | 70,006 | non-EU |
-| 34 | New Zealand | 0.443 | 9.61 | 1852 | 3,478 | +0.06 | 58,308 | non-EU |
-| 35 | Israel | 0.436 | 7.52 | 1958 | 6,583 | +0.04 | 59,095 | non-EU |
-| 36 | Mauritius | 0.426 | 8.14 | 1968 | 1,851 | −0.28* | 25,000 | non-EU |
-| 37 | Serbia | 0.410 | 6.57 | 2006 | 64,986 | −0.64 | 34,863 | cand. |
-| 38 | Uruguay | 0.412 | 8.17 | 1966 | 745 | −0.22 | 30,000 | non-EU |
-| 39 | Costa Rica | 0.412 | 8.07 | 1949 | 955 | −0.28* | 28,000 | non-EU |
-| 40 | Chile | 0.411 | 8.13 | 1980 | 609 | −0.22 | 30,000 | non-EU |
-| 41 | UK | 0.408 | 8.28 | 1689 | 17,964 | −0.28 | 67,585 | non-EU |
-| 42 | Ukraine | 0.382 | 5.69 | 1996 | 28,857 | −0.87 | 22,443 | cand. |
-| 43 | Montenegro | 0.382 | 6.04 | 2007 | 11,726 | −0.73 | 36,333 | cand. |
-| 44 | USA | 0.380 | 7.85 | 1789 | 1,898 | +0.35 | 94,430 | non-EU |
-| 45 | Argentina | 0.398 | 7.82 | 1853 | 614 | −0.77 | 25,000 | non-EU |
-| 46 | South Africa | 0.370 | 7.14 | 1996 | 785 | −0.28* | 18,000 | non-EU |
-| 47 | N. Macedonia | 0.382 | 5.97 | 1991 | 7,909 | −0.62 | 31,746 | cand. |
-| 48 | Taiwan | 0.367 | 8.92 | 1947 | 785 | −0.28* | 55,000 | non-EU |
-| 49 | India | 0.293 | 7.18 | 1949 | 785 | −0.28* | 10,000 | non-EU |
-| 50 | Brazil | 0.283 | 6.86 | 1988 | 785 | −0.28* | 20,000 | non-EU |
+| Rank | Country | Score | Dem. | Year | SCI w/HU | Cul. | Rel. | GDP PPP | Status |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 1 | Ireland | 0.751 | 9.19 | 1937 | 24,854 | −0.20 | −1.02 | 159,129 | EU |
+| 2 | Malta | 0.726 | 7.93 | 1964 | 46,519 | −0.92 | −1.21 | 82,421 | EU |
+| 3 | Austria | 0.721 | 8.28 | 1920 | 209,675 | −0.47 | −0.34 | 78,334 | EU |
+| 4 | Germany | 0.711 | 8.73 | 1949 | 40,910 | −0.67 | −0.11 | 76,747 | EU |
+| 5 | Luxembourg | 0.701 | 8.88 | 1868 | 34,219 | −0.09 | −0.59 | 156,719 | EU |
+| 6 | Finland | 0.697 | 9.30 | 1999 | 9,603 | −0.52 | −0.23 | 68,861 | EU |
+| 7 | Slovenia | 0.678 | 7.82 | 1991 | 17,198 | −1.12 | −0.81 | 60,664 | EU |
+| 8 | Slovakia | 0.671 | 7.21 | 1992 | 105,823 | −0.92 | −0.81 | 49,466 | EU |
+| 9 | Sweden | 0.668 | 9.39 | 1974 | 12,497 | −0.20 | +0.26 | 77,094 | EU |
+| 10 | Denmark | 0.661 | 9.28 | 1953 | 15,346 | +0.15 | −0.36 | 89,667 | EU |
+| 11 | Greece | 0.651 | 8.07 | 1975 | 5,751 | −1.45 | −0.28 | 47,175 | EU |
+| 12 | Spain | 0.643 | 8.13 | 1978 | 6,645 | −0.84 | −0.95 | 59,187 | EU |
+| 13 | Portugal | 0.642 | 8.08 | 1976 | 3,915 | −1.11 | −1.07 | 52,841 | EU |
+| 14 | Poland | 0.635 | 7.40 | 1997 | 4,384 | −1.33 | −1.23 | 59,792 | EU |
+| 15 | Netherlands | 0.629 | 9.00 | 1814 | 22,960 | −0.15 | +0.28 | 87,773 | EU |
+| 16 | Lithuania | 0.627 | 7.59 | 1992 | 3,660 | −1.27 | −0.93 | 61,052 | EU |
+| 17 | Estonia | 0.618 | 8.13 | 1992 | 7,046 | −1.34 | +1.03 | 51,653 | EU |
+| 18 | Czech Rep. | 0.616 | 8.08 | 1993 | 15,128 | −0.86 | +0.88 | 63,550 | EU |
+| 19 | Latvia | 0.597 | 7.66 | 1922 | 4,805 | −1.34 | −0.36 | 45,840 | EU |
+| 20 | Cyprus | 0.591 | 7.38 | 1960 | 16,569 | −0.81 | +0.04 | 67,796 | EU |
+| 21 | Croatia | 0.569 | 6.50 | 1991 | 14,934 | −0.90 | −1.14 | 54,359 | EU |
+| 22 | Romania | 0.559 | 5.99 | 1991 | 85,021 | −0.77 | −0.54 | 50,783 | EU |
+| 23 | France | 0.555 | 7.99 | 1958 | 3,525 | −0.42 | −0.24 | 68,567 | EU |
+| 24 | Italy | 0.547 | 7.58 | 1947 | 5,728 | −0.35 | −0.65 | 65,761 | EU |
+| 25 | Bulgaria | 0.537 | 6.34 | 1991 | 5,862 | −1.49 | −0.20 | 45,642 | EU |
+| 26 | Belgium | 0.536 | 7.64 | 1831 | 10,087 | −0.30 | −0.22 | 78,334 | EU |
+| 27 | Switzerland | 0.490 | 9.03 | 1999 | 66,514 | −0.29 | −0.43 | 105,680 | non-EU |
+| 28 | Iceland | 0.486 | 9.45 | 1944 | 24,976 | −0.50 | −0.64 | 82,730 | non-EU |
+| 29 | Norway | 0.468 | 9.81 | 1814 | 10,289 | −0.41 | −0.50 | 115,548 | non-EU |
+| 30 | New Zealand | 0.369 | 9.61 | 1852 | 3,478 | +0.06 | +0.49 | 58,308 | non-EU |
+| 31 | Canada | 0.366 | 8.84 | 1867 | 4,417 | −0.10 | +0.07 | 70,006 | non-EU |
+| 32 | Australia | 0.363 | 8.89 | 1901 | 3,555 | −0.05 | +0.29 | 74,755 | non-EU |
+| 33 | UK | 0.357 | 8.28 | 1689 | 17,964 | −0.28 | +0.05 | 67,585 | non-EU |
+| 34 | South Korea | 0.344 | 8.09 | 1948 | 2,132 | −0.90 | +1.43 | 68,624 | non-EU |
+| 35 | Costa Rica | 0.330 | 8.07 | 1949 | 955 | −0.57 | −1.12 | 28,000 | non-EU |
+| 36 | Taiwan | 0.324 | 8.92 | 1947 | 785 | −0.77 | +2.33 | 55,000 | non-EU |
+| 37 | Japan | 0.322 | 8.10 | 1946 | 1,846 | −1.04 | +2.41 | 59,207 | non-EU |
+| 38 | Serbia | 0.305 | 6.57 | 2006 | 64,986 | −0.64 | −0.33 | 34,863 | cand. |
+| 39 | Chile | 0.302 | 8.13 | 1980 | 609 | −0.22 | −0.77 | 30,000 | non-EU |
+| 40 | Mauritius | 0.300 | 8.14 | 1968 | 1,851 | −0.57 | +1.05 | 25,000 | non-EU |
+| 41 | Israel | 0.300 | 7.52 | 1958 | 6,583 | +0.04 | +0.84 | 59,095 | non-EU |
+| 42 | Argentina | 0.299 | 7.82 | 1853 | 614 | −0.77 | −0.97 | 25,000 | non-EU |
+| 43 | Uruguay | 0.291 | 8.17 | 1966 | 745 | −0.22 | −0.07 | 30,000 | non-EU |
+| 44 | USA | 0.282 | 7.85 | 1789 | 1,898 | +0.34 | −0.11 | 94,430 | non-EU |
+| 45 | Montenegro | 0.255 | 6.04 | 2007 | 11,726 | −0.73 | −0.16 | 36,333 | cand. |
+| 46 | Ukraine | 0.251 | 5.69 | 1996 | 28,857 | −0.87 | −0.21 | 22,443 | cand. |
+| 47 | Brazil | 0.235 | 6.86 | 1988 | 785 | −0.10 | −0.90 | 20,000 | non-EU |
+| 48 | N. Macedonia | 0.229 | 5.97 | 1991 | 7,909 | −0.62 | +0.10 | 31,746 | cand. |
+| 49 | South Africa | 0.189 | 7.14 | 1996 | 785 | +0.59 | −0.12 | 18,000 | non-EU |
+| 50 | India | 0.139 | 7.18 | 1949 | 785 | +0.14 | +2.18 | 10,000 | non-EU |
 
-**Notable observations:**
-- Netherlands (0.670) and Czech Republic (0.668) moved out of the top 5 because the old document dates (1814, 1993) are mildly penalised by the recency factor. Their provisions should still be consulted as Tier 1–2 quality; the score reflects the document date, not the content.
-- Switzerland (0.543) is the highest-scoring non-EU country despite the × 0.65 multiplier, because its 1999 constitution is recent, its Democracy Index is high (9.03), and its SCI with Hungary is strong (66,514).
-- South Africa (1996) scores modestly but warrants selective consultation on rights catalogue design — it is widely regarded as a benchmark for post-authoritarian rights drafting.
+**Notable movements after adding religious distance:**
+- **Poland** (14), **Portugal** (13), **Spain** (12) rise because Catholic heritage is close to Hungary's.
+- **Japan** drops from ~30 to 37 — culturally close on some WVS dimensions but religiously very distant.
+- **Ireland** takes first place: near-top democracy, very high GDP, Catholic heritage, moderate cultural distance.
+- **Estonia** and **Czech Republic** are held back by religious distance (highly secular / non-Christian majority).
 
 **Practical guidance for drafting:**
-- **Ranks 1–26 (all EU)**: Always consult. These are the primary pool. Weight their provisions in proportion to their score.
-- **Ranks 27–44 (non-EU democracies)**: Consult where EU sources offer no clear model, or where the topic is a known strength of that country (Switzerland on direct democracy, Norway on ombudsman, Japan on pacifism clause, South Africa on rights).
-- **Below rank 44**: Background only. Use the API to check if a specific provision appears in a lower-ranked constitution that also appears in high-ranked ones — convergence across diverse systems is the signal.
+- **Ranks 1–26 (all EU)**: Always consult. Weight provisions roughly in proportion to score.
+- **Ranks 27–44 (strong non-EU democracies)**: Consult when an EU source is absent, weak, or when the topic is a known strength of that country (Switzerland on direct democracy, Norway on ombudsman, Japan on civilian control of the military, South Africa on rights catalogue structure, Taiwan on digital-age rights).
+- **Below rank 44**: Background only. Useful chiefly for convergence checks — a clause that appears in *both* top-ranked and very low-ranked constitutions is a strong cross-cultural signal.
 
 ---
 
-## 3. Constitution Prioritisation: What to Watch For
+## 3. Modern vs. older sources: which signal is which
 
-Certain topics are not neutral for Hungary given its constitutional history since 2010. These deserve extra scrutiny and abuse-resistance testing.
+The plan previously sent mixed messages on whether newer or older is better. The resolution is that two *different* signals have been conflated. Keep them apart:
+
+**(a) Document recency (country-level, weak signal, +7% in the composite).**
+Recent constitutions address contemporary concerns with contemporary vocabulary: data protection, digital rights, environmental sustainability, judicial independence safeguards against populism, media pluralism. A 1999 Swiss Constitution is written *for* our century; an 1814 Norwegian Constitution is not. This is why the recency term is positive. But it is a *weak* signal:
+- Old documents (Netherlands 1814, Belgium 1831, Luxembourg 1868, Norway 1814) have been continuously amended. Their *content* is modern even when the `year_enacted` is old. Do not mistake the date on the cover for the text inside.
+- Very new documents in fragile democracies are already penalised by the Democracy Index and by the provision-level check below.
+
+**(b) Provision durability (article-level, strong signal, used during drafting).**
+At the article level, the question is not "how old is the constitution?" but "how has this *specific provision type* fared across revisions?" Use CCP Chronology v6 to classify each provision you consider into four buckets:
+
+| Category | Interpretation | Drafting weight |
+|---|---|---|
+| **Durable under revision** — clause preserved across multiple amendments or constitutional rewrites in multiple democracies | Strong positive: it solved a real problem and nobody wanted to undo it | Prefer |
+| **Widely spreading, recent** — added in multiple recent constitutions, not yet tested by time | Valuable for contemporary concerns but risk-adjusted; verify workability in comparative commentary | Use with explicit reasoning |
+| **Adopted and repealed** — introduced in several constitutions, later dropped | Red flag; investigate why before borrowing | Avoid unless the repeal was for idiosyncratic reasons |
+| **Inherited without amendment in frozen texts** — unchanged in a constitution that is hard to amend overall | Ambiguous — may mean "stood the test of time" or "was locked in by amendment rigidity" | Corroborate with occurrence in easy-to-amend constitutions |
+
+The frozen-text category matters: the US Bill of Rights is not stronger evidence than the post-1945 Nordic rights catalogues just because it is older — the US constitution is nearly impossible to amend, so its provisions have not been *stress-tested* by revision, only by interpretation. Conversely, Germany's Basic Law has been amended more than sixty times since 1949, and the *Ewigkeitsklausel* in art. 79.3 has held firm throughout. That is strong evidence.
+
+**Operational rule:** When a Phase 1–7 article draws on a provision, the `inspired_by` block should record not only the source constitution but also one sentence on which of the four buckets above the provision falls into.
+
+---
+
+## 4. Adapting peer constitutions to the Hungarian context
+
+**No provision is ever copied verbatim.** Every borrowing must be localised in three dimensions: language (Hungarian legal register), legal environment (compatibility with existing ordinary law and EU law), and substance (factual accuracy for the Hungarian case).
+
+### 4a. The preamble: origin, identity, belonging
+
+Most constitutions in the top-26 pool say something in their preamble about who "the people" are. A carbon copy would be catastrophic here. Hungary carries two layers of risk that other drafters do not face:
+
+1. **Ethnic / genealogical claims.** Popular narratives about Hungarian origin (Hunnic, Scythian, Sumerian, Turanic) are contradicted by the archaeological record, by historical linguistics, and most sharply by recent archaeogenetic work on the Conquest-era population. A preamble that makes such claims would be vulnerable to empirical rebuttal and, more importantly, would exclude a significant share of current residents whose ancestors arrived later or have different origins. Do not echo preambles (e.g. some post-2010 drafts) that reach for primordialist framings.
+2. **The population that actually lives in Hungary today.** The honest referent of "the Hungarian people" is the community of people currently residing in Hungary — citizens, residents, those who have made their lives here — plus, in a separate and narrower clause, the Hungarian diaspora where relevant. Frame belonging by *civic* and *linguistic-cultural* participation in the present community, not by bloodline.
+
+**Drafting rule for the preamble:** Any factual claim about the nation must be verifiable in at least one of (a) mainstream peer-reviewed historiography, (b) contemporary demographic data from KSH or Eurostat, (c) peer-reviewed archaeogenetic literature. Contested or folkloric claims belong in ordinary speech, not in a constitution. See also §5 on empirical claims generally.
+
+### 4b. Other topics where Hungarian adaptation is non-trivial
+
+| Topic | Why carbon copy fails | Adaptation direction |
+|---|---|---|
+| Church–state relations | Hungary's 2011 church law created tiered recognition; any reform must respect existing religious communities while ensuring non-discrimination | Look at Austrian, Portuguese, Irish models; recent ECtHR jurisprudence on Hungary's own law |
+| Citizenship & diaspora | Hungary extended citizenship to ethnic Hungarians abroad in 2010; any redraft must account for this without enshrining an ethnic criterion | Study Irish "people of Ireland" framing (art. 2), Italian model for extra-territorial citizens |
+| Territorial administration | Hungary has counties (`megye`) and the capital — a very specific structure | Germany/Austria federalism is unusable; look at Poland (województwo), Italy (regioni) for unitary-but-decentralised models |
+| Language | Hungarian is a non-Indo-European isolate in the EU; minority-language provisions must work for very small communities | Estonia, Finland, Slovenia on minority languages |
+| Cardinal/organic laws | Hungarian constitutional practice has abused cardinal-law entrenchment | Germany's *einfaches Gesetz* / *Verfassungsgesetz* distinction; explicit list of what may and may not be cardinal |
+
+### 4c. Drafting workflow for each article
+
+1. Pull comparative text from the top-ranked sources (§2, §10).
+2. Identify the *mechanism* each source uses — not just the wording.
+3. Rewrite in English in plain modern constitutional prose, adjusting the mechanism for Hungarian legal, demographic, and cultural facts.
+4. Record in the `inspired_by` block: (i) source, (ii) what was borrowed, (iii) what was adapted and why, (iv) provision-durability bucket from §3b.
+5. Translate to Hungarian per §6.
+
+---
+
+## 5. Empirical claims and the Credibility Revolution
+
+Constitutional preambles and directive-principle clauses are tempting places to assert big truths about society, the economy, the family, or human nature. Before committing such a claim to a constitutional text, verify that it is both *falsifiable* and *supported by credible modern empirics*.
+
+### 5a. Quality hierarchy for empirical claims
+
+Weight sources by methodological credibility, with a strong preference for post-Credibility-Revolution work (roughly post-1995, accelerating after ~2005 in macro):
+
+1. **Top-5 economics journals** — American Economic Review, Quarterly Journal of Economics, Econometrica, Journal of Political Economy, Review of Economic Studies. Peer-reviewed, high scrutiny.
+2. **NBER and CEPR working papers**, especially those presented at the NBER Summer Institute (Development of the American Economy / DAE, Economics of Gender and Race, Public Economics, etc.). These often have accompanying online appendices and replication data — check them.
+3. **Top field journals** with strong credibility-revolution culture: *AEJ: Applied*, *Review of Economics and Statistics*, *Journal of Human Resources*, *Journal of Labor Economics*, *Journal of Development Economics*, *Journal of Public Economics*, etc.
+4. **Major cross-country datasets backed by peer-reviewed methodology**: V-Dem, Polity5, World Values Survey, Eurostat, KSH, IMF WEO.
+5. **Peer-reviewed work in adjacent disciplines** (sociology, political science, demography) — still usable, applied with the same scepticism about identification.
+
+**Discount heavily:**
+- Single observational studies without plausible identification
+- Work published only in advocacy reports or think-tank pamphlets
+- Findings that have failed replication in large-scale exercises (Many Labs, Open Science Collaboration)
+- Anything that depends on statistical results with obvious p-hacking warning signs (tiny samples, many subgroups tested, no pre-registration)
+
+### 5b. Balance with public legibility
+
+A constitution is not an economics seminar. The rule is: *don't make empirical claims you cannot defend, but don't force fragile empirics into the text where a neutral, principle-based formulation will do*. Where a modern empirical finding is relevant to an article, record it in the `inspired_by` block as justification. The constitutional text itself should remain accessible and uncontested.
+
+**Explicitly:** Do not use the constitution to push any ideological position — on either side — dressed up as social science. "Woke" reformulations and reactionary counter-reformulations are equally unsuitable. The test is whether the claim could appear, uncontroversially, in a methodologically rigorous cross-country dataset's codebook.
+
+### 5c. Hungary-specific empirical layer
+
+Many Top-5 / NBER papers have Hungary-level observations in supplementary data (especially labour, demography, education, health, intergenerational mobility, regional development). Extract those where relevant:
+
+- The Hungarian Central Statistical Office (KSH) microdata and published aggregates.
+- The Hungarian Labour Force Survey extracts used in several QJE/JPE papers.
+- World Bank / Eurostat Hungary series.
+- The Hungarian tax panel data used in several NBER papers on taxation and informality.
+
+Cite Hungary-level evidence in the research notes for any article whose drafting depends on empirical premises about Hungarian society.
+
+---
+
+## 6. Hungarian translation: sources and conventions
+
+The final deliverable includes a Hungarian translation mirroring the English articles in the `translation/` directory. To keep the translation legally fluent and terminologically stable, the translator must use the Hungarian-language originals of earlier Hungarian constitutions as the *primary* source of legal vocabulary — *not* machine translation from English.
+
+### 6a. Primary reference texts
+
+| Document | Use | URL |
+|---|---|---|
+| **Magyarország Alaptörvénye (2011)** — currently in force; the text this project replaces | Main terminological reference; most legal terms the average Hungarian reader expects come from here | [net.jogtar.hu/jogszabaly?docid=a1100425.atv](https://net.jogtar.hu/jogszabaly?docid=a1100425.atv) |
+| **A Magyar Köztársaság Alkotmánya (1949/XX, rewritten 1989)** — the previous, pre-2011 constitution | Secondary reference; preferred where the 2011 text introduced novel framings that will *not* survive in this draft | [alkotmanybirosag.hu/alkotmany-1989](https://alkotmanybirosag.hu/alkotmany-1989/) |
+
+### 6b. Translation rules
+
+1. **For clauses that survive (in substance) from prior Hungarian constitutions, use the existing Hungarian wording** as the base and adapt only where the English draft differs. Example: the capital is `Budapest`, not a back-translation of "Budapest"; the national anthem is `Himnusz`; the official language is `magyar nyelv`. These formulations exist already and work; do not reinvent them.
+
+2. **For clauses imported from other constitutions, first look for an established Hungarian legal equivalent.** The 1989 and 2011 Hungarian texts both borrowed from German, Austrian, and French constitutional traditions, so a Hungarian rendering of *"constructive vote of no confidence"*, *"proportionality"*, *"human dignity"* etc. already exists in Hungarian legal vocabulary. Use it.
+
+3. **Where the 1989 and 2011 wording diverge**, prefer:
+   - The **1989 version** for clauses that the 2011 redraft politicised, narrowed, or loaded with ethno-religious framing (preamble themes, family definitions, heritage clauses).
+   - The **2011 version** for clauses that are technically updated and uncontroversial (EU accession mechanics, modern rights vocabulary, data protection).
+
+4. **Tone:** solemn but modern Hungarian. Avoid both (a) the archaic ceremonial register of the Horthy-era texts and (b) the bureaucratic, abbreviation-heavy register of recent ordinary-law statutes. The model is the cleaner passages of the 1989 text and modern Hungarian-language scholarly constitutional writing.
+
+5. **New vocabulary** (for genuinely novel concepts — e.g. digital-age rights, environmental stewardship formulations borrowed from the Swiss or Portuguese constitutions) should be coined with an explanatory footnote in the commentary (not in the constitutional text itself), cross-referenced to the English source.
+
+### 6c. Translation workflow
+
+1. Draft article in English (Phase 1–7 in §8).
+2. For each clause, identify whether it corresponds to an existing Hungarian-language constitutional formulation in the two reference texts; paste that as the starting point.
+3. Adapt wording to match the English draft's intent, retaining legal-register Hungarian.
+4. Record in `translation/XX-topic.md` a comment block listing which clauses carry over from which prior Hungarian text.
+
+---
+
+## 7. Abuse-resistance watchlist
+
+Certain topics are not neutral for Hungary given constitutional history since 2010. Each requires explicit abuse-resistance testing: could a simple parliamentary majority weaponise this clause?
 
 | Topic | Risk in Hungarian context | What to borrow |
 |---|---|---|
-| Constitutional court | Jurisdiction stripped; packed with loyalists | Germany: broad jurisdiction, staggered terms, qualified majority for appointment |
-| Amendment procedure | 2/3 supermajority alone is insufficient | Ireland: mandatory referendum for certain changes; unamendable core (German *Ewigkeitsklausel*) |
-| Electoral system | Gerrymandering; media capture | Independent delimitation commission (Ireland, Netherlands) |
-| Executive power | PM dominance; cardinal laws used to entrench policy | Finland: shared presidential/PM model; limits on cardinal/organic laws |
+| Constitutional Court | Jurisdiction stripped; packed with loyalists | Germany: broad jurisdiction, staggered terms, qualified majority for appointment |
+| Amendment procedure | 2/3 supermajority alone is insufficient when one party holds it | Ireland: mandatory referendum for certain changes; German *Ewigkeitsklausel* (art. 79.3) |
+| Electoral system | Gerrymandering; media capture; franchise manipulation | Independent delimitation commission (Ireland, Netherlands); constitutional floor on electoral law cycles |
+| Executive power | PM dominance; cardinal laws used to entrench ordinary policy | Germany: constructive vote of no confidence; explicit narrow list of matters that may be cardinal |
 | Judicial independence | Appointment politicised; mandatory retirement age weaponised | Denmark/Netherlands: judicial appointments via independent council |
-| Checks on public media | State capture of public broadcaster | Finland, Germany: independent oversight boards for public media |
-| EU law supremacy | Sovereignty-based challenges to EU law | Germany art. 23; Estonia art. 1: explicit EU integration clauses |
-| Human dignity | Used selectively | Germany art. 1: inviolable, unamendable, foundational to all other rights |
+| Public media | State capture of public broadcaster | Finland, Germany: independent oversight boards, funding insulated from annual budget politics |
+| EU law supremacy | Sovereignty-based challenges | Germany art. 23; Estonia art. 1: explicit EU integration clauses |
+| Human dignity | Used selectively and rhetorically | Germany art. 1: inviolable, unamendable, foundational to all other rights |
+| Asylum and migration | Politicised at constitutional level after 2015 | Stay at the level of international-law compliance; avoid constitutionalising current political positions |
+| Family definition | Loaded into the 2011 text in ways the ECJ and ECtHR have challenged | Stay neutral; leave definitional details to ordinary law, constitutionalise non-discrimination |
+| Church recognition | 2011 tiered recognition was found non-compliant by ECtHR | Austria, Portugal: neutral recognition regime, no tiering |
 
 ---
 
-## 4. Topic-by-Topic Research Schedule
+## 8. Topic-by-topic research schedule
 
-Articles are grouped into phases. Complete one phase before moving to the next, as later articles build on earlier ones.
+Articles are grouped into phases. Complete one phase before starting the next — later articles build on earlier ones.
 
 ### Phase 1 — Foundations (Articles 1–3)
 
-These set the frame for everything else. Do not draft later articles until Phase 1 is settled.
+Do not draft later articles until Phase 1 is settled.
 
 | Article | Constitute topic keys | Priority sources |
 |---|---|---|
-| **Art. 1 — State definition and basic principles** | `preamble`, `Basic_Principles`, `State_Definition_and_Symbols` | Germany (art. 20), Ireland (art. 5–6), Finland (§ 1–2) |
-| **Art. 2 — Human dignity and the rights framework** | `rights_and_duties` (parent), `Physical_Integrity_Rights` | Germany (art. 1), Netherlands (art. 10), Ireland (art. 40) |
-| **Art. 3 — EU membership and international law** | `Explicit_References_to_Int_Law`, `Treaties` | Germany (art. 23), Estonia (art. 1), Austria (§ 9) |
+| **Art. 1 — State definition, basic principles, preamble** | `preamble`, `Basic_Principles`, `State_Definition_and_Symbols` | Germany art. 20, Ireland arts. 5–6, Finland §§ 1–2; apply §4a adaptation rules |
+| **Art. 2 — Human dignity and rights framework** | `rights_and_duties`, `Physical_Integrity_Rights` | Germany art. 1, Netherlands art. 10, Ireland art. 40 |
+| **Art. 3 — EU membership and international law** | `Explicit_References_to_Int_Law`, `Treaties` | Germany art. 23, Estonia art. 1, Austria § 9 |
 
-**API calls for Phase 1:**
-```
-GET /sectionstopicsearch?key=preamble&cons_id=Germany_1949
-GET /sectionstopicsearch?key=Basic_Principles&cons_id=Ireland_1937
-GET /sectionstopicsearch?key=Explicit_References_to_Int_Law&cons_id=Germany_1949
-```
-
----
-
-### Phase 2 — Rights Catalogue (Articles 4–7)
+### Phase 2 — Rights catalogue (Articles 4–7)
 
 | Article | Constitute topic keys | Priority sources |
 |---|---|---|
 | **Art. 4 — Civil and political rights** | `Civil_and_Political_Rights` | Netherlands, Ireland, Germany |
 | **Art. 5 — Legal procedural rights** | `Legal_Procedural_Rights` | Germany, Austria, Denmark |
-| **Art. 6 — Social and economic rights** | `Social_Rights`, `Economic_Rights` | Finland (§ 15–20), Portugal (consult despite Tier 4: strong social rights tradition) |
-| **Art. 7 — Equality and minority rights** | `Minority_Rights` | Netherlands (art. 1), Germany (art. 3), Slovenia (arts. 64–65 on minorities — Tier 4 exception) |
-
----
+| **Art. 6 — Social and economic rights** | `Social_Rights`, `Economic_Rights` | Finland §§ 15–20, Portugal (selective), Spain |
+| **Art. 7 — Equality and minority rights** | `Minority_Rights` | Netherlands art. 1, Germany art. 3, Slovenia arts. 64–65 |
 
 ### Phase 3 — Legislature (Articles 8–9)
 
 | Article | Constitute topic keys | Priority sources |
 |---|---|---|
 | **Art. 8 — Parliament: structure and powers** | `Structure_of_the_Legislature`, `First_Chamber`, `Legislative_Independence_and_Power` | Sweden (unicameral), Denmark, Finland |
-| **Art. 9 — Legislation and cardinal laws** | `Legislation`, `Special_Legislation`, `Legislative_Rules_and_Restrictions` | Germany (organic law limits), Ireland, Netherlands |
+| **Art. 9 — Legislation and cardinal laws** | `Legislation`, `Special_Legislation`, `Legislative_Rules_and_Restrictions` | Germany (organic-law limits), Ireland, Netherlands |
 
-**Key question for Art. 9:** Hungary has used cardinal (super-majority) laws to entrench ordinary policy. Research how Germany's *einfaches Gesetz* / *Verfassungsgesetz* distinction prevents this, and how Ireland limits the scope of constitutional amendments by referendum.
-
----
+**Key question for Art. 9:** Hungary has used cardinal (super-majority) laws to entrench ordinary policy, putting it beyond democratic contestation. Research Germany's *einfaches Gesetz* / *Verfassungsgesetz* distinction and how Ireland limits the scope of what can be constitutionalised.
 
 ### Phase 4 — Executive (Articles 10–11)
 
 | Article | Constitute topic keys | Priority sources |
 |---|---|---|
-| **Art. 10 — Head of state** | `Head_of_State`, `Executive_Independence_and_Power` | Germany (ceremonial president), Ireland (semi-ceremonial), Finland (shared) |
+| **Art. 10 — Head of state** | `Head_of_State`, `Executive_Independence_and_Power` | Germany (ceremonial), Ireland (semi-ceremonial), Finland (shared) |
 | **Art. 11 — Government and Prime Minister** | `Head_of_Government`, `Cabinet`, `Structure_of_the_Executive` | Germany (constructive vote of no confidence), Sweden, Denmark |
-
-**Key question for Art. 11:** The constructive vote of no confidence (Germany, Spain) prevents destabilising governments without a ready alternative. Strongly consider.
-
----
 
 ### Phase 5 — Judiciary (Articles 12–13)
 
@@ -230,88 +361,156 @@ GET /sectionstopicsearch?key=Explicit_References_to_Int_Law&cons_id=Germany_1949
 | **Art. 12 — Constitutional Court** | `Constitutional_Court`, `Judicial_Review` | Germany, Austria, Spain |
 | **Art. 13 — Ordinary courts and judicial independence** | `Judicial_Autonomy_and_Power`, `Ordinary_Courts`, `Supreme_Court`, `Administrative_Courts` | Netherlands, Denmark, Ireland |
 
-**Key question for Art. 12:** Appointment process is critical. Research: staggered terms, qualified majority requirements, age limits set in constitution (not statute), and scope of jurisdiction — specifically whether it can review constitutional amendments themselves (Germany: yes, via *Ewigkeitsklausel*).
+**Key question for Art. 12:** Appointment process, staggered terms, qualified majority, age limit set in constitution (not statute), and scope of jurisdiction — specifically whether the Court may review constitutional amendments themselves (Germany: yes, via *Ewigkeitsklausel*).
 
----
-
-### Phase 6 — Elections and Democratic Oversight (Articles 14–15)
+### Phase 6 — Elections and democratic oversight (Articles 14–15)
 
 | Article | Constitute topic keys | Priority sources |
 |---|---|---|
 | **Art. 14 — Elections and suffrage** | `Electoral_Rules_and_Regulations`, `Suffrage_and_Turnout`, `Electoral_Oversight` | Ireland (STV, independent commission), Netherlands, Denmark |
 | **Art. 15 — Independent institutions** | `Independent_Agencies_and_Commissions`, `Media_and_Communications` | Sweden (ombudsman origin), Germany (media oversight), Finland |
 
----
-
-### Phase 7 — Amendment and Entrenchment (Article 16)
+### Phase 7 — Amendment and entrenchment (Article 16)
 
 | Article | Constitute topic keys | Priority sources |
 |---|---|---|
-| **Art. 16 — Amendment procedure and unamendable core** | `amend`, `unamend` | Ireland (mandatory referendum), Germany (*Ewigkeitsklausel*, art. 79.3), Denmark (double-election + referendum) |
+| **Art. 16 — Amendment procedure and unamendable core** | `amend`, `unamend` | Ireland (mandatory referendum), Germany (*Ewigkeitsklausel*), Denmark (double-election + referendum) |
 
 **Key question:** What belongs in the unamendable core? At minimum: human dignity (Art. 2), EU membership (Art. 3), the democratic republic, the separation of powers, and the rights enforcement mechanism.
 
 ---
 
-## 5. Suggested API Script
+## 9. GitHub Pages landing site
 
-For each article, the following pattern produces the comparative text needed:
+The repository needs a public-facing landing site at `laszlosandor.github.io/uj-magyar-alkotmany` (or a custom domain later). Purpose: make the project legible to non-technical Hungarians who will never read the GitHub UI.
 
-```python
-import requests, json
+### 9a. Scope
 
-BASE = "https://www.constituteproject.org/service"
-# Top-ranked EU constitutions (ranks 1–26), ordered by composite score
-EU_PRIMARY = [
-    "Malta_1964", "Austria_1945", "Germany_1949", "Slovakia_1992",
-    "Ireland_1937", "Slovenia_1991", "Estonia_1992", "Finland_1999",
-    "Greece_1975", "Sweden_1974", "Poland_1997", "Luxembourg_1868",
-    "Lithuania_1992", "Portugal_1976", "Spain_1978", "Cyprus_1960",
-    "Denmark_1953", "Romania_1991", "Latvia_1922", "Bulgaria_1991",
-    "Croatia_1991", "France_1958", "Italy_1947", "Belgium_2014",
-    "Netherlands_2008", "Czech_Republic_1993",
-]
-# High-scoring non-EU democracies (consult where EU sources are silent)
-NON_EU_SELECT = [
-    "Switzerland_1999", "Iceland_1944", "Norway_1814",
-    "Japan_1946", "South_Korea_1987", "Australia_1901",
-    "Canada_1982", "New_Zealand_1986",
-]
+**Minimum viable site (v1):**
+- Hero section with the project's mission statement in Hungarian (one paragraph adapted from `README.md`)
+- Call to action: "Járulj hozzá" → links to `CONTRIBUTING.md` and the issues page
+- Articles index: rendered `constitution.md` with anchors per article, bilingual toggle
+- Methodology page: plain-Hungarian summary of §2 weighting and §3 old-vs-new reasoning
+- Sources & attribution page: rendering of `SOURCES.md`
 
-def get_topic_sections(topic_key, cons_ids):
-    params = {"key": topic_key}
-    for cid in cons_ids:
-        params.setdefault("cons_id", []).append(cid)
-    r = requests.get(f"{BASE}/sectionstopicsearch", params=params)
-    return r.json()
+**v2 additions:**
+- Live pull-request tracker (GitHub API): recent proposed changes, open discussions
+- Per-article sidebar showing `inspired_by` blocks
+- Search across articles
 
-# Example: get 'amend' sections from all Tier 1 constitutions
-results = get_topic_sections("amend", TIER1 + TIER2)
+### 9b. Technology choices
+
+Prefer a modern static-site generator with good Hungarian typography, fast TTFB, and minimal JS:
+
+| Option | Verdict |
+|---|---|
+| **Astro** (recommended) | Static by default, islands architecture for interactive bits, excellent Markdown pipeline, MDX support, first-class Tailwind integration, deploys to GitHub Pages via Actions. Best overall fit. |
+| Next.js (App Router, static export) | Overkill for this; ships more JS than needed |
+| Eleventy (11ty) | Lighter than Astro but less ergonomic for Markdown+components |
+| Hugo | Very fast builds, but content-typed data models are clunky for our YAML-in-Markdown structure |
+| Jekyll | GitHub Pages default but dated; skip |
+
+**Styling:** Tailwind CSS v4 with the new Oxide engine; design tokens for colour (cool, sober palette — deep green and stone grey, not red-white-green), serif for body (a Hungarian-diacritic-safe serif such as **Source Serif 4** or **Literata**), geometric sans for headings (**Inter** or **Geist**). Large type, generous leading, no emoji, no stock photography.
+
+**Deployment:** GitHub Actions workflow builds on push to `main`, publishes to the `gh-pages` branch. `CNAME` file if a custom domain is later added.
+
+### 9c. Repo layout for the site
+
+```
+site/                       — new directory, self-contained Astro project
+  astro.config.mjs
+  package.json
+  src/
+    pages/
+      index.astro           — hero + CTA
+      alkotmany.astro       — renders constitution.md
+      modszertan.astro      — methodology summary
+      forrasok.astro        — sources list
+    layouts/
+      Base.astro
+    content/
+      articles/             — symlinks or build-time copies of /articles/
+  public/
+    favicon.svg
+.github/workflows/
+  pages.yml                 — build + deploy
 ```
 
-Save outputs to `research/raw/TOPIC_KEY.json` before processing.
+The site reads from the existing `articles/`, `translation/`, `constitution.md`, `SOURCES.md` at build time — no duplication of content.
+
+### 9d. Out of scope (for now)
+
+- Comment system (GitHub issues already serve this role)
+- Full-text search (v2)
+- Translation beyond the existing Hungarian/English pair
+- Analytics (privacy-first; add later if and only if the community wants it)
 
 ---
 
-## 6. Files to Remove from Git Before Making Repo Public
+## 10. Suggested API script
 
-The following data files are already in `.gitignore` and untracked:
+For each article, the following pattern produces the comparative text needed.
+
+```python
+import requests
+
+BASE = "https://www.constituteproject.org/service"
+
+# Ranked EU primary pool (ranks 1–26 from §2c), score-ordered
+EU_PRIMARY = [
+    "Ireland_1937", "Malta_1964", "Austria_1945", "Germany_1949",
+    "Luxembourg_1868", "Finland_1999", "Slovenia_1991", "Slovakia_1992",
+    "Sweden_1974", "Denmark_1953", "Greece_1975", "Spain_1978",
+    "Portugal_1976", "Poland_1997", "Netherlands_2008", "Lithuania_1992",
+    "Estonia_1992", "Czech_Republic_1993", "Latvia_1922", "Cyprus_1960",
+    "Croatia_1991", "Romania_1991", "France_1958", "Italy_1947",
+    "Bulgaria_1991", "Belgium_2014",
+]
+
+# High-scoring non-EU democracies (ranks 27–37), consult where EU sources are silent
+NON_EU_SELECT = [
+    "Switzerland_1999", "Iceland_1944", "Norway_1814",
+    "New_Zealand_1986", "Canada_1982", "Australia_1901",
+    "South_Korea_1987", "Taiwan_1947", "Japan_1946",
+]
+
+def get_topic_sections(topic_key, cons_ids):
+    params = [("key", topic_key)] + [("cons_id", cid) for cid in cons_ids]
+    r = requests.get(f"{BASE}/sectionstopicsearch", params=params)
+    r.raise_for_status()
+    return r.json()
+
+# Example: get 'amend' sections from all EU primary constitutions
+results = get_topic_sections("amend", EU_PRIMARY)
+```
+
+Save outputs to `research/raw/TOPIC_KEY.json` before processing. `research/raw/` is gitignored.
+
+---
+
+## 11. Data hygiene before making the repo public
+
+The following data files are under `research/weighing/` and are licensed for research use but **not for redistribution**:
 
 ```
-research/weighing/country_SCI.csv          (Facebook SCI — not for redistribution)
-research/weighing/cultural_distance_PSW2024.csv  (PSW 2024 — not for redistribution)
+research/weighing/country_SCI.csv                  (Facebook SCI)
+research/weighing/cultural_distance_PSW2024.csv    (PSW 2024)
+research/weighing/religious_distance_PSW2024.csv   (PSW 2024)
 ```
 
-They are already committed in early history. Before going public, rewrite history to remove them:
+These are already in `.gitignore` and untracked. If any of them were committed in early history, rewrite history before going public:
 
 ```bash
 git filter-repo --path research/weighing/country_SCI.csv --invert-paths
 git filter-repo --path research/weighing/cultural_distance_PSW2024.csv --invert-paths
+git filter-repo --path research/weighing/religious_distance_PSW2024.csv --invert-paths
 git push --force-with-lease
 ```
 
 Requires `git filter-repo` (`brew install git-filter-repo`). Do this before any collaborators fork the repo.
 
+The *derived* scores, rankings, and tables in this PLAN.md are fine to publish — they do not reconstruct the underlying proprietary datasets.
+
 ---
 
-*Sources: Constitute Project (CC BY-NC 3.0); EIU Democracy Index 2024; Facebook Social Connectedness Index; PSW Cultural Distance Dataset 2024; IMF World Economic Outlook 2026.*
+*Sources: Constitute Project (CC BY-NC 3.0); EIU Democracy Index 2024; Facebook Social Connectedness Index; PSW Cultural Distance Dataset 2024; PSW Religious Distance Dataset 2024 (2020 wave); IMF World Economic Outlook 2026; Comparative Constitutions Project v5/v6; V-Dem; Polity5.*
