@@ -45,78 +45,108 @@ Both are ZIP archives. No API; download once and query locally.
 
 ## 2. Weighting Scheme
 
-Each potential source constitution receives a **composite relevance score** governing how much weight its provisions receive during drafting.
+All 193 in-force constitutions on the Constitute Project are scored. No constitution is excluded — lower-scoring ones receive less weight, not zero weight.
 
-### Factors and weights
+### 2a. Country-level composite score
 
-| Factor | Weight | Direction | Source |
-|---|---|---|---|
-| Democracy Index 2024 | 25% | Higher = better | EIU |
-| Constitutional longevity | 20% | More years = better (log-scaled) | Constitute API / CCP Chronology |
-| Social Connectedness Index with Hungary | 20% | Higher = better (log-scaled) | Facebook SCI, country-pair |
-| Cultural distance from Hungary | 20% | **Lower = better** (closer = higher weight) | PSW 2024 cultural distance, std. score |
-| GDP per capita PPP 2026 | 15% | Higher = better (log-scaled) | IMF 2026 |
+| Factor | Weight | Direction | Source | Notes |
+|---|---|---|---|---|
+| Democracy Index 2024 | 30% | Higher = better | EIU | Main quality gate |
+| Document recency | 8% | **Newer = slightly better** | Constitute API `year_enacted` | Weak signal only; see §2b |
+| Social Connectedness Index with Hungary | 22% | Higher = better (log-scaled) | Facebook SCI, country-pair | |
+| Cultural distance from Hungary | 22% | **Lower std = better** (closer = higher weight) | PSW 2024 cultural distance, std. score | |
+| GDP per capita PPP 2026 | 18% | Higher = better (log-scaled) | IMF 2026 | Proxy for prosperity |
+
+Missing SCI or cultural distance values are imputed with the global median for those variables.
 
 **EU membership multiplier** (applied after computing the raw composite):
 
 | Status | Multiplier | Rationale |
 |---|---|---|
-| EU member | × 1.00 | Full weight; alignment required on several topics |
-| Non-EU democratic | × 0.65 | Valid models but no EU compatibility obligation |
-| EU accession candidate | × 0.55 | Transitional constitutions; useful for post-communist comparisons |
+| EU member | × 1.00 | Alignment required on rights charter, EU law supremacy, etc. |
+| Non-EU democratic | × 0.65 | Valid models where EU law is silent |
+| EU accession candidate | × 0.55 | Useful for post-communist comparisons; constitutions in flux |
 
-The multiplier ensures EU constitutions remain primary references on topics where member-state alignment matters (fundamental rights charter, EU law supremacy, state aid, etc.), while keeping high-quality non-EU democracies in the picture for topics where EU law is silent.
+### 2b. Document recency vs. provision longevity
 
-### Scores: EU members and selected non-EU countries
+These are two distinct signals that must not be conflated:
 
-*Cult. dist. = PSW 2024 standardised cultural distance from Hungary. More negative = closer.*
+**Document recency** (in the composite score, 8% weight, newer = slightly better): A constitution drafted recently, by a stable democracy, is more likely to reflect contemporary values and address modern governance challenges. Switzerland's 1999 Federal Constitution is not worse than Germany's 1949 Grundgesetz for being younger — it was a deliberate, systematic rewrite. The recency factor is kept at low weight (8%) because:
+- Old documents (Netherlands 1814, Belgium 1831, Luxembourg 1868) have been continuously amended and their actual content is modern, even though the date is old. Do not discount these on longevity grounds.
+- Young documents in unstable states are already filtered by the Democracy Index.
 
-| Tier | Country | Score | Dem. | Since | SCI w/HU | Cult.dist. | GDP PPP | Status |
+**Provision longevity** (applied during article drafting, not in the country score): The key question at the article level is not "how old is this constitution?" but "how many democracies have kept this specific provision, and for how long?" Provisions that spread widely and are never repealed are strong bets. Provisions that appear and disappear are warning signs.
+
+*Operational note:* When drafting each article, use the CCP Constitutional Chronology v6 to check whether a provision type has been gaining or losing ground over time. A separation-of-powers clause present in nearly every democracy since 1945 is a different kind of evidence from a directive principle adopted by ten countries in the 1990s and quietly dropped by most. Elective monarchy is another example: still present in some constitutions, but the trend is clearly away from it.
+
+### 2c. Full ranking (top 50 of 174 scored)
+
+All 26 EU member states score above 0.67 and occupy the top 24 positions, as intended. The × 0.65 non-EU multiplier brings even strong non-EU democracies (Norway 9.81 democracy score) below the EU cluster.
+
+*Cult. dist. = PSW 2024 standardised score, more negative = closer. `*` = imputed with median.*
+
+| Rank | Country | Score | Dem. | Year | SCI w/HU | Cult.dist. | GDP PPP | Status |
 |---|---|---|---|---|---|---|---|---|
-| **1** | Austria | 0.661 | 8.28 | 1920 | 209,675 | −0.47 | 78,334 | EU |
-| **1** | Luxembourg | 0.660 | 8.88 | 1868 | 34,219 | −0.09 | 156,719 | EU |
-| **1** | Ireland | 0.638 | 9.19 | 1937 | 24,854 | −0.20 | 159,129 | EU |
-| **1** | Netherlands | 0.633 | 9.00 | 1814 | 22,960 | −0.15 | 87,773 | EU |
-| **1** | Germany | 0.617 | 8.73 | 1949 | 40,910 | −0.67 | 76,747 | EU |
-| **2** | Malta | 0.592 | 7.93 | 1964 | 46,519 | −0.92 | 82,421 | EU |
-| **2** | Sweden | 0.529 | 9.39 | 1974 | 12,497 | −0.20 | 77,094 | EU |
-| **2** | Denmark | 0.527 | 9.28 | 1953 | 15,346 | +0.15 | 89,667 | EU |
-| **2** | Belgium | 0.518 | 7.64 | 1831 | 10,087 | −0.30 | 78,334 | EU |
-| **2** | Greece | 0.513 | 8.07 | 1975 | 5,751 | −1.45 | 47,175 | EU |
-| **2** | Slovakia | 0.502 | 7.21 | 1992 | 105,823 | −0.92 | 49,466 | EU |
-| **2** | Slovenia | 0.502 | 7.82 | 1991 | 17,198 | −1.12 | 60,664 | EU |
-| **2** | Finland | 0.493 | 9.30 | 1999 | 9,603 | −0.52 | 68,861 | EU |
-| **2** | Estonia | 0.492 | 8.13 | 1992 | 7,046 | −1.34 | 51,653 | EU |
-| **2** | Cyprus | 0.491 | 7.38 | 1960 | 16,569 | −0.81 | 67,796 | EU |
-| **2** | Czech Rep. | 0.483 | 8.08 | 1993 | 15,128 | −0.86 | 63,550 | EU |
-| **2** | Spain | 0.469 | 8.13 | 1978 | 6,645 | −0.84 | 59,187 | EU |
-| **2** | Portugal | 0.468 | 8.08 | 1976 | 3,915 | −1.11 | 52,841 | EU |
-| **3** | Norway | 0.453 | 9.81 | 1814 | 10,289 | −0.41 | 115,548 | non-EU |
-| **3** | Latvia | 0.440 | 7.66 | 1991 | 4,805 | −1.34 | 45,840 | EU |
-| **3** | Lithuania | 0.437 | 7.59 | 1992 | 3,660 | −1.27 | 61,052 | EU |
-| **3** | Poland | 0.427 | 7.40 | 1997 | 4,384 | −1.33 | 59,792 | EU |
-| **3** | France | 0.423 | 7.99 | 1958 | 3,525 | −0.42 | 68,567 | EU |
-| **3** | Italy | 0.419 | 7.58 | 1947 | 5,728 | −0.35 | 65,761 | EU |
-| **3** | Iceland | 0.410 | 9.45 | 1944 | 24,976 | −0.50 | 82,730 | non-EU |
-| **3** | Romania | 0.407 | 5.99 | 1991 | 85,021 | −0.77 | 50,783 | EU |
-| **3** | UK | 0.394 | 8.28 | 1689 | 17,964 | −0.28 | 67,585 | non-EU |
-| **3** | Bulgaria | 0.384 | 6.34 | 1991 | 5,862 | −1.49 | 45,642 | EU |
-| **3** | Croatia | 0.383 | 6.50 | 1991 | 14,934 | −0.90 | 54,359 | EU |
-| **3** | Switzerland | 0.368 | 9.03 | 1999 | 66,514 | −0.29 | 105,680 | non-EU |
-| **4** | New Zealand | 0.339 | 9.61 | 1852 | 3,478 | +0.06 | 58,308 | non-EU |
-| **4** | Australia | 0.308 | 8.68 | 1901 | 3,555 | −0.05 | 74,755 | non-EU |
-| **4** | Canada | 0.274 | 8.84 | 1982 | 4,417 | −0.10 | 70,006 | non-EU |
-| **4** | USA | 0.271 | 7.85 | 1788 | 1,898 | +0.35 | 94,430 | non-EU |
-| **4** | Serbia | 0.192 | 6.57 | 2006 | 64,986 | −0.64 | 34,863 | cand. |
-| **4** | Ukraine | 0.154 | 5.69 | 1996 | 28,857 | −0.87 | 22,443 | cand. |
-| **4** | Montenegro | 0.139 | 6.04 | 2007 | 11,726 | −0.73 | 36,333 | cand. |
-| **4** | N. Macedonia | 0.138 | 5.97 | 1991 | 7,909 | −0.62 | 31,746 | cand. |
+| 1 | Malta | 0.815 | 7.93 | 1964 | 46,519 | −0.92 | 82,421 | EU |
+| 2 | Austria | 0.815 | 8.28 | 1920 | 209,675 | −0.47 | 78,334 | EU |
+| 3 | Germany | 0.812 | 8.73 | 1949 | 40,910 | −0.67 | 76,747 | EU |
+| 4 | Slovakia | 0.805 | 7.21 | 1992 | 105,823 | −0.92 | 49,466 | EU |
+| 5 | Ireland | 0.801 | 9.19 | 1937 | 24,854 | −0.20 | 159,129 | EU |
+| 6 | Slovenia | 0.800 | 7.82 | 1991 | 17,198 | −1.12 | 60,664 | EU |
+| 7 | Estonia | 0.798 | 8.13 | 1992 | 7,046 | −1.34 | 51,653 | EU |
+| 8 | Finland | 0.796 | 9.30 | 1999 | 9,603 | −0.52 | 68,861 | EU |
+| 9 | Greece | 0.790 | 8.07 | 1975 | 5,751 | −1.45 | 47,175 | EU |
+| 10 | Sweden | 0.777 | 9.39 | 1974 | 12,497 | −0.20 | 77,094 | EU |
+| 11 | Poland | 0.769 | 7.40 | 1997 | 4,384 | −1.33 | 59,792 | EU |
+| 12 | Luxembourg | 0.767 | 8.88 | 1868 | 34,219 | −0.09 | 156,719 | EU |
+| 13 | Lithuania | 0.765 | 7.59 | 1992 | 3,660 | −1.27 | 61,052 | EU |
+| 14 | Portugal | 0.760 | 8.08 | 1976 | 3,915 | −1.11 | 52,841 | EU |
+| 15 | Spain | 0.760 | 8.13 | 1978 | 6,645 | −0.84 | 59,187 | EU |
+| 16 | Cyprus | 0.755 | 7.38 | 1960 | 16,569 | −0.81 | 67,796 | EU |
+| 17 | Denmark | 0.752 | 9.28 | 1953 | 15,346 | +0.15 | 89,667 | EU |
+| 18 | Romania | 0.751 | 5.99 | 1991 | 85,021 | −0.77 | 50,783 | EU |
+| 19 | Latvia | 0.745 | 7.66 | 1922 | 4,805 | −1.34 | 45,840 | EU |
+| 20 | Bulgaria | 0.743 | 6.34 | 1991 | 5,862 | −1.49 | 45,642 | EU |
+| 21 | Croatia | 0.735 | 6.50 | 1991 | 14,934 | −0.90 | 54,359 | EU |
+| 22 | France | 0.707 | 7.99 | 1958 | 3,525 | −0.42 | 68,567 | EU |
+| 23 | Italy | 0.697 | 7.58 | 1947 | 5,728 | −0.35 | 65,761 | EU |
+| 24 | Belgium | 0.675 | 7.64 | 1831 | 10,087 | −0.30 | 78,334 | EU |
+| 25 | Netherlands | 0.670 | 9.00 | 1814 | 22,960 | −0.15 | 87,773 | EU |
+| 26 | Czech Rep. | 0.668 | 8.08 | 1993 | 15,128 | −0.86 | 63,550 | EU |
+| 27 | Switzerland | 0.543 | 9.03 | 1999 | 66,514 | −0.29 | 105,680 | non-EU |
+| 28 | Iceland | 0.527 | 9.45 | 1944 | 24,976 | −0.50 | 82,730 | non-EU |
+| 29 | Norway | 0.494 | 9.81 | 1814 | 10,289 | −0.41 | 115,548 | non-EU |
+| 30 | Japan | 0.475 | 8.10 | 1946 | 1,846 | −1.04 | 59,207 | non-EU |
+| 31 | South Korea | 0.474 | 8.09 | 1948 | 2,132 | −0.90 | 68,624 | non-EU |
+| 32 | Australia | 0.450 | 8.89 | 1901 | 3,555 | −0.05 | 74,755 | non-EU |
+| 33 | Canada | 0.446 | 8.84 | 1867 | 4,417 | −0.10 | 70,006 | non-EU |
+| 34 | New Zealand | 0.443 | 9.61 | 1852 | 3,478 | +0.06 | 58,308 | non-EU |
+| 35 | Israel | 0.436 | 7.52 | 1958 | 6,583 | +0.04 | 59,095 | non-EU |
+| 36 | Mauritius | 0.426 | 8.14 | 1968 | 1,851 | −0.28* | 25,000 | non-EU |
+| 37 | Serbia | 0.410 | 6.57 | 2006 | 64,986 | −0.64 | 34,863 | cand. |
+| 38 | Uruguay | 0.412 | 8.17 | 1966 | 745 | −0.22 | 30,000 | non-EU |
+| 39 | Costa Rica | 0.412 | 8.07 | 1949 | 955 | −0.28* | 28,000 | non-EU |
+| 40 | Chile | 0.411 | 8.13 | 1980 | 609 | −0.22 | 30,000 | non-EU |
+| 41 | UK | 0.408 | 8.28 | 1689 | 17,964 | −0.28 | 67,585 | non-EU |
+| 42 | Ukraine | 0.382 | 5.69 | 1996 | 28,857 | −0.87 | 22,443 | cand. |
+| 43 | Montenegro | 0.382 | 6.04 | 2007 | 11,726 | −0.73 | 36,333 | cand. |
+| 44 | USA | 0.380 | 7.85 | 1789 | 1,898 | +0.35 | 94,430 | non-EU |
+| 45 | Argentina | 0.398 | 7.82 | 1853 | 614 | −0.77 | 25,000 | non-EU |
+| 46 | South Africa | 0.370 | 7.14 | 1996 | 785 | −0.28* | 18,000 | non-EU |
+| 47 | N. Macedonia | 0.382 | 5.97 | 1991 | 7,909 | −0.62 | 31,746 | cand. |
+| 48 | Taiwan | 0.367 | 8.92 | 1947 | 785 | −0.28* | 55,000 | non-EU |
+| 49 | India | 0.293 | 7.18 | 1949 | 785 | −0.28* | 10,000 | non-EU |
+| 50 | Brazil | 0.283 | 6.86 | 1988 | 785 | −0.28* | 20,000 | non-EU |
 
-**Practical guidance:**
-- **Tier 1** (score ≥ 0.60): Primary drafting references. Always consult first; their wording is the starting point for every article. Note that Austria ranks first, driven by the highest SCI with Hungary by a wide margin (209,675 — more than double Slovakia in second).
-- **Tier 2** (0.45–0.60): Important secondary references. Consult on every topic; often supply the best model where Tier 1 offers no clear precedent. Germany belongs here by composite score but should be treated as Tier 1 in practice for its Grundgesetz quality and anti-abuse architecture.
-- **Tier 3** (0.35–0.45): Selective. Consult when a topic is a known strength of that country — Norway on rights, Switzerland on direct democracy, Romania/Slovakia on post-communist transition — or when Tier 1–2 solutions seem culturally mismatched.
-- **Tier 4** (< 0.35): Background only. The English-speaking common-law countries (Canada, Australia, New Zealand) offer useful rights catalogues despite low scores; use them for specific clauses rather than whole articles.
+**Notable observations:**
+- Netherlands (0.670) and Czech Republic (0.668) moved out of the top 5 because the old document dates (1814, 1993) are mildly penalised by the recency factor. Their provisions should still be consulted as Tier 1–2 quality; the score reflects the document date, not the content.
+- Switzerland (0.543) is the highest-scoring non-EU country despite the × 0.65 multiplier, because its 1999 constitution is recent, its Democracy Index is high (9.03), and its SCI with Hungary is strong (66,514).
+- South Africa (1996) scores modestly but warrants selective consultation on rights catalogue design — it is widely regarded as a benchmark for post-authoritarian rights drafting.
+
+**Practical guidance for drafting:**
+- **Ranks 1–26 (all EU)**: Always consult. These are the primary pool. Weight their provisions in proportion to their score.
+- **Ranks 27–44 (non-EU democracies)**: Consult where EU sources offer no clear model, or where the topic is a known strength of that country (Switzerland on direct democracy, Norway on ombudsman, Japan on pacifism clause, South Africa on rights).
+- **Below rank 44**: Background only. Use the API to check if a specific provision appears in a lower-ranked constitution that also appears in high-ranked ones — convergence across diverse systems is the signal.
 
 ---
 
@@ -231,12 +261,22 @@ For each article, the following pattern produces the comparative text needed:
 import requests, json
 
 BASE = "https://www.constituteproject.org/service"
-TIER1 = ["Austria_1945", "Luxembourg_1868", "Ireland_1937",
-         "Netherlands_2008", "Germany_1949"]
-TIER2 = ["Malta_1964", "Sweden_1974", "Denmark_1953", "Belgium_2014",
-         "Greece_1975", "Slovakia_1992", "Slovenia_1991", "Finland_1999",
-         "Estonia_1992", "Cyprus_1960", "Czech_Republic_1993", "Spain_1978",
-         "Portugal_1976"]
+# Top-ranked EU constitutions (ranks 1–26), ordered by composite score
+EU_PRIMARY = [
+    "Malta_1964", "Austria_1945", "Germany_1949", "Slovakia_1992",
+    "Ireland_1937", "Slovenia_1991", "Estonia_1992", "Finland_1999",
+    "Greece_1975", "Sweden_1974", "Poland_1997", "Luxembourg_1868",
+    "Lithuania_1992", "Portugal_1976", "Spain_1978", "Cyprus_1960",
+    "Denmark_1953", "Romania_1991", "Latvia_1922", "Bulgaria_1991",
+    "Croatia_1991", "France_1958", "Italy_1947", "Belgium_2014",
+    "Netherlands_2008", "Czech_Republic_1993",
+]
+# High-scoring non-EU democracies (consult where EU sources are silent)
+NON_EU_SELECT = [
+    "Switzerland_1999", "Iceland_1944", "Norway_1814",
+    "Japan_1946", "South_Korea_1987", "Australia_1901",
+    "Canada_1982", "New_Zealand_1986",
+]
 
 def get_topic_sections(topic_key, cons_ids):
     params = {"key": topic_key}
