@@ -202,6 +202,13 @@ Most constitutions in the top-26 pool say something in their preamble about who 
 
 **Drafting rule for the preamble:** Any factual claim about the nation must be verifiable in at least one of (a) mainstream peer-reviewed historiography, (b) contemporary demographic data from KSH or Eurostat, (c) peer-reviewed archaeogenetic literature. Contested or folkloric claims belong in ordinary speech, not in a constitution. See also §5 on empirical claims generally.
 
+**Leading archaeogenetic authors to track.** The Conquest-era and broader Carpathian-Basin paleogenomics literature is small and highly interconnected. For synthesis work, the most productive entry points are:
+
+- **Hungary:** Anna Szécsényi-Nagy (Research Centre for the Humanities, Institute of Archaeogenomics, Budapest) and Attila Türk (Pázmány Péter Catholic University; Institute of Archaeology, HUN-REN RCH). Both anchor multiple teams working on Conquest-era, Avar-era, and Bronze Age samples from the Carpathian Basin.
+- **International:** David Reich (Harvard Medical School) and Johannes Krause (Max Planck Institute for Evolutionary Anthropology, Leipzig / Jena). Their labs have produced most of the high-coverage ancient DNA datasets that Hungarian samples have been folded into.
+
+Relevant work is published by multiple teams in their orbit — co-author lists vary, and the named principals are not always on every paper. When synthesising findings, follow the citation graph outward from these four names rather than relying on any single paper; look for convergence across independent labs before treating a claim as settled.
+
 ### 4b. Other topics where Hungarian adaptation is non-trivial
 
 | Topic | Why carbon copy fails | Adaptation direction |
@@ -230,9 +237,9 @@ Constitutional preambles and directive-principle clauses are tempting places to 
 
 Weight sources by methodological credibility, with a strong preference for post-Credibility-Revolution work (roughly post-1995, accelerating after ~2005 in macro):
 
-1. **Top-5 economics journals** — American Economic Review, Quarterly Journal of Economics, Econometrica, Journal of Political Economy, Review of Economic Studies. Peer-reviewed, high scrutiny.
-2. **NBER and CEPR working papers**, especially those presented at the NBER Summer Institute (Development of the American Economy / DAE, Economics of Gender and Race, Public Economics, etc.). These often have accompanying online appendices and replication data — check them.
-3. **Top field journals** with strong credibility-revolution culture: *AEJ: Applied*, *Review of Economics and Statistics*, *Journal of Human Resources*, *Journal of Labor Economics*, *Journal of Development Economics*, *Journal of Public Economics*, etc.
+1. **Top-5 economics journals** — American Economic Review, Quarterly Journal of Economics, Econometrica, Journal of Political Economy, Review of Economic Studies. Peer-reviewed, high scrutiny. The primary source.
+2. **NBER and CEPR working papers.** Many of the Top-5 papers first circulate here; earlier versions can carry supplementary material that the journal version sheds. Drafting this plan assumes broad sub-field coverage, not just economic history.
+3. **Top field journals** with strong credibility-revolution culture: *AEJ: Applied*, *AEJ: Economic Policy*, *AEJ: Macro*, *Review of Economics and Statistics*, *Journal of Human Resources*, *Journal of Labor Economics*, *Journal of Development Economics*, *Journal of Public Economics*, *Journal of Law, Economics & Organization*, *American Journal of Political Science*.
 4. **Major cross-country datasets backed by peer-reviewed methodology**: V-Dem, Polity5, World Values Survey, Eurostat, KSH, IMF WEO.
 5. **Peer-reviewed work in adjacent disciplines** (sociology, political science, demography) — still usable, applied with the same scepticism about identification.
 
@@ -240,24 +247,57 @@ Weight sources by methodological credibility, with a strong preference for post-
 - Single observational studies without plausible identification
 - Work published only in advocacy reports or think-tank pamphlets
 - Findings that have failed replication in large-scale exercises (Many Labs, Open Science Collaboration)
-- Anything that depends on statistical results with obvious p-hacking warning signs (tiny samples, many subgroups tested, no pre-registration)
+- Anything with obvious p-hacking warning signs (tiny samples, many subgroups tested, no pre-registration, forking paths)
+- Studies whose external validity to twenty-first-century Hungary is a stretch — a clean RCT in rural Kenya or a natural experiment in 19th-century Prussia can be methodologically impeccable but still say little about constitutional design in a modern upper-middle-income EU member state
 
-### 5b. Balance with public legibility
+### 5b. Relevant NBER programs, working groups, and Summer Institute sessions
 
-A constitution is not an economics seminar. The rule is: *don't make empirical claims you cannot defend, but don't force fragile empirics into the text where a neutral, principle-based formulation will do*. Where a modern empirical finding is relevant to an article, record it in the `inspired_by` block as justification. The constitutional text itself should remain accessible and uncontested.
+A constitution is a general-purpose document; many sub-fields are relevant beyond the economic history you might first think of. The NBER's own taxonomy is a helpful scaffold. **Note on acronyms**: DAE = *Development of the American Economy*, the economic history program; this is often the session named when people casually say "DAE at the NBER Summer Institute." But DAE is *not* the only relevant stream here, and several other NBER programs and working groups carry more weight for most constitutional articles.
+
+| NBER stream | Type | Constitutional articles it speaks to |
+|---|---|---|
+| **Law and Economics** | Program | Judicial independence, property rights, contract enforcement, constitutional-court design, rule-of-law mechanisms |
+| **Political Economy** | Program | Electoral systems, legislative design, separation of powers, accountability, media and political capture, voting rights |
+| **Public Economics** | Program | Fiscal rules, budget institutions, taxation clauses, social rights, intergovernmental finance |
+| **Development of the American Economy (DAE)** | Program | Economic history — the long-run evidence on which institutional designs have predicted growth, stability, or dysfunction |
+| **Labor Studies** | Program | Workplace rights, collective bargaining, non-discrimination, minimum standards |
+| **Economics of Education** | Program | Right to education, public vs. private schooling, academic freedom |
+| **Children and Families** | Program | Family-policy clauses, parental rights, child welfare provisions |
+| **Health Economics** | Program | Right to health, health-system structure clauses |
+| **Gender in the Economy** | Working group | Equality clauses, family law, labour-market non-discrimination |
+| **Race and Stratification in the Economy** | Working group | Minority rights, anti-discrimination, equality of opportunity |
+| **Environment and Energy Economics** | Program | Environmental stewardship clauses, intergenerational obligations |
+
+Most genuinely relevant papers circulate through **more than one** of these streams — an Acemoglu–Robinson paper on constitutional rules might appear in Political Economy, Development, *and* DAE; an Autor paper on labour-market shocks and political polarisation might appear in Labor Studies and Political Economy. Do not fixate on a single program label.
+
+### 5c. How to judge whether a paper should inform a constitutional clause
+
+Even a Top-5 publication can be unfit for this purpose. Before citing a finding in an `inspired_by` block or a `research/` note, confirm:
+
+1. **Falsifiable claim.** The paper states what would prove it wrong. Framework papers and pure theory do not qualify for empirical support of a constitutional clause.
+2. **Credible research design.** RCT, natural experiment, regression discontinuity, difference-in-differences with clean parallel trends, instrumental variables with a defensible exclusion restriction. "Controls for X, Y, Z" in a pure cross-section is not enough.
+3. **Low visible risk of p-hacking or publication bias.** Pre-registration, adequate sample size, one or two key specifications (not fifty), robustness checks that actually stress the identification. Multiple-hypothesis corrections where appropriate.
+4. **External validity to twenty-first-century Hungary.** An EU member state, post-transition, upper-middle-income, Central European, rule-of-law member of NATO. Evidence from very different settings can still be informative, but the burden of justification rises.
+5. **Authorial and institutional track record.** Well-cited authors at strong departments, ideally with replicated prior work and a history of openly sharing code and data. Promising younger authors count — this is not a credentialism filter, only a prior.
+
+These criteria compound. A paper passing all five is strong evidence; a paper passing four is usable with caveats; a paper passing fewer is background reading, not constitutional support.
+
+### 5d. Finding Hungary-specific supplementary data
+
+When a relevant paper exists, Hungary-level data bundled with it is **more often found on the authors' personal or project websites than on public statistical portals**. The publication pipeline for top empirical work typically produces:
+
+- A paper PDF on the author's website, NBER, and the journal
+- A replication package with the cleaned microdata the authors used, often including Hungary rows if it is a cross-country study
+- Online appendices with country-by-country breakdowns
+- Sometimes a dedicated project site with interactive tables or downloadable extracts
+
+KSH and Eurostat remain the canonical sources for official Hungarian statistics, but they typically host *aggregate* series, not the paper-specific cleaned extracts that let you replicate or build on a published finding. When a paper's methodology matters for an `inspired_by` claim, look at the authors' websites *first*.
+
+### 5e. Balance with public legibility
+
+A constitution is not an economics seminar. The rule is: *don't make empirical claims you cannot defend, but don't force fragile empirics into the text where a neutral, principle-based formulation will do*. Where a modern empirical finding is relevant to an article, record it in the `inspired_by` block as justification; the constitutional text itself should remain accessible and uncontested.
 
 **Explicitly:** Do not use the constitution to push any ideological position — on either side — dressed up as social science. "Woke" reformulations and reactionary counter-reformulations are equally unsuitable. The test is whether the claim could appear, uncontroversially, in a methodologically rigorous cross-country dataset's codebook.
-
-### 5c. Hungary-specific empirical layer
-
-Many Top-5 / NBER papers have Hungary-level observations in supplementary data (especially labour, demography, education, health, intergenerational mobility, regional development). Extract those where relevant:
-
-- The Hungarian Central Statistical Office (KSH) microdata and published aggregates.
-- The Hungarian Labour Force Survey extracts used in several QJE/JPE papers.
-- World Bank / Eurostat Hungary series.
-- The Hungarian tax panel data used in several NBER papers on taxation and informality.
-
-Cite Hungary-level evidence in the research notes for any article whose drafting depends on empirical premises about Hungarian society.
 
 ---
 
