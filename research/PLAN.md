@@ -260,15 +260,13 @@ A constitution is a general-purpose document; many sub-fields are relevant beyon
 | **Political Economy** | Program | Electoral systems, legislative design, separation of powers, accountability, media and political capture, voting rights |
 | **Public Economics** | Program | Fiscal rules, budget institutions, taxation clauses, social rights, intergovernmental finance |
 | **Development of the American Economy (DAE)** | Program | Economic history — the long-run evidence on which institutional designs have predicted growth, stability, or dysfunction |
-| **Labor Studies** | Program | Workplace rights, collective bargaining, non-discrimination, minimum standards |
-| **Economics of Education** | Program | Right to education, public vs. private schooling, academic freedom |
-| **Children and Families** | Program | Family-policy clauses, parental rights, child welfare provisions |
-| **Health Economics** | Program | Right to health, health-system structure clauses |
 | **Gender in the Economy** | Working group | Equality clauses, family law, labour-market non-discrimination |
 | **Race and Stratification in the Economy** | Working group | Minority rights, anti-discrimination, equality of opportunity |
-| **Environment and Energy Economics** | Program | Environmental stewardship clauses, intergenerational obligations |
+| **Economics of Crime** | Working group | Procedural rights, policing, due process, sentencing constraints, deterrence evidence for criminal-law clauses |
 
-Most genuinely relevant papers circulate through **more than one** of these streams — an Acemoglu–Robinson paper on constitutional rules might appear in Political Economy, Development, *and* DAE; an Autor paper on labour-market shocks and political polarisation might appear in Labor Studies and Political Economy. Do not fixate on a single program label.
+These are the focus streams for high-level constitutional setup. Other NBER programs (Labor Studies, Economics of Education, Children and Families, Health Economics, Environment and Energy Economics) are highly relevant for *policy* implementation under the constitution, but are lower priority for drafting the high-level text — defer until a later session if they become load-bearing for a specific article.
+
+Most genuinely relevant papers circulate through **more than one** of the focus streams — an Acemoglu–Robinson paper on constitutional rules might appear in Political Economy, Development, *and* DAE. Do not fixate on a single program label. When skimming abstracts more broadly (and across journals beyond the Top-5), extend the reach to the Economics of Crime working group in particular — policing, due process, and sentencing evidence maps directly onto several rights-catalogue clauses.
 
 ### 5c. How to judge whether a paper should inform a constitutional clause
 
