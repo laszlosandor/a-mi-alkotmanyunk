@@ -266,7 +266,7 @@ A constitution is a general-purpose document; many sub-fields are relevant beyon
 
 These are the focus streams for high-level constitutional setup. Other NBER programs (Labor Studies, Economics of Education, Children and Families, Health Economics, Environment and Energy Economics) are highly relevant for *policy* implementation under the constitution, but are lower priority for drafting the high-level text — defer until a later session if they become load-bearing for a specific article.
 
-Most genuinely relevant papers circulate through **more than one** of the focus streams — an Acemoglu–Robinson paper on constitutional rules might appear in Political Economy, Development, *and* DAE. Do not fixate on a single program label. When skimming abstracts more broadly (and across journals beyond the Top-5), extend the reach to the Economics of Crime working group in particular — policing, due process, and sentencing evidence maps directly onto several rights-catalogue clauses.
+Most genuinely relevant papers circulate through **more than one** of the focus streams — an Acemoglu–Robinson paper on constitutional rules might appear in Political Economy, Development, *and* DAE. Do not fixate on a single program label.
 
 ### 5c. How to judge whether a paper should inform a constitutional clause
 
@@ -291,11 +291,76 @@ When a relevant paper exists, Hungary-level data bundled with it is **more often
 
 KSH and Eurostat remain the canonical sources for official Hungarian statistics, but they typically host *aggregate* series, not the paper-specific cleaned extracts that let you replicate or build on a published finding. When a paper's methodology matters for an `inspired_by` claim, look at the authors' websites *first*.
 
-### 5e. Balance with public legibility
+### 5e. Meta-science calibration: what April 2026 Nature tells us to discount
+
+The Nature "Reliable research in the social and behavioural sciences" collection (issue of 1 April 2026) reports four large-scale meta-science projects that should directly shape how much we trust any single finding we cite. Their headline numbers are the calibration layer this plan needs — even a Top-5 publication is not automatically fit for constitutional support. Preprints of all four are kept locally in `research/nature/` (gitignored; not for public hosting). Links to the project repositories appear at the end of this subsection.
+
+**1. Brodeur et al. — Reproducibility and robustness of economics and political science.** The Institute for Replication re-ran and re-specified 110 articles (79 economics, 31 political science) from 12 leading journals, 2022–2023, all of which operate mandatory data/code sharing and mostly have dedicated data editors.
+- **Computational reproducibility: ~85%** — when given the original data and code, independent researchers can reproduce the published results 85% of the time. The remaining 15% fail on path issues, partial data, or inconsistent output.
+- **Robustness: ~72%** — of statistically significant estimates, 72% remain significant and in the same direction under reasonable alternative specifications. The other 28% flip or lose significance.
+- Median reproduced effect size ≈ **99% of the original** — so among the surviving 72%, magnitudes are stable.
+- **More experienced re-analysis teams found lower robustness** — a warning that a fresh look by a skilled sceptic often reveals weaknesses the original authors did not see.
+- **Author characteristics did not predict robustness** — so the §5c criterion 5 ("authorial and institutional track record") is a useful prior but must not dominate: well-known authors publish non-robust findings at roughly the same rate.
+
+**2. Miske et al. — Reproducibility across 62 social/behavioural journals, 2009–2018.** A stratified random sample of 600 papers.
+- **Only 24% of papers made their data available** to assess reproducibility. This is the first filter: most of the literature cannot even be checked.
+- Of papers that could be assessed: **53.6% precisely reproducible, 73.5% approximately reproducible** (within 15% of original effects or 0.05 of p-values).
+- **Economics and political science were the most reproducible fields** in the sample — which corroborates §5a's choice to anchor on Top-5 econ/polisci rather than psychology, sociology, or business journals.
+- **More recent papers are more reproducible** than older ones, and papers from journals that require data sharing are more reproducible than those from journals that do not. This means we should weight post-~2015 Top-5 and field-journal publications higher.
+
+**3. Aczel, Szászi et al. — Analytical robustness (Multi100 project).** Hundreds of independent analysts re-analysed the same studies with their own justifiable statistical choices.
+- **Only ~34% of studies were robust** in the strict sense that *every* re-analyst reached the same conclusion as the original.
+- **74% of individual re-analyses converged with the original conclusion**, but the variation across analysts was substantial enough that many specific studies would flip depending on who was running the code.
+- **Analyst experience and field expertise had little effect** — the variance is driven by the choices, not the choosers. Different but equally defensible data-processing, model-specification, and inference decisions lead to different answers on the same data.
+- Implication for us: when a constitutional clause would rest on a single paper's point estimate, it is almost certainly resting on one justifiable analytic path among many. Prefer findings that have been tested by multi-analyst projects, multiverse analyses, or specification curves.
+
+**4. Tyner et al. — Replicability of 274 claims from 164 papers.** High-powered replications (median power 99.6%) of claims drawn from 54 journals.
+- **~49% of papers replicated** (statistical significance with the same pattern, weighted by paper). Across 13 different metrics, success rates ranged from 28.6% to 74.8%, with a median of 49.3%.
+- **Replication effect sizes were about 40% of the originals** (median Pearson's r: 0.25 → 0.10; a ~82% reduction in shared variance).
+- Replication rates across disciplines were modest: 42.5%–63.1% for fields with at least 20 replications.
+- Implication: when citing a published effect size, **assume the true magnitude is roughly half** of what the paper reports. Where the exact magnitude matters for a constitutional argument, this margin of safety should be built in.
+
+#### Compound rules derived from these findings
+
+When a single paper is load-bearing for a constitutional clause, assume that each of the following independent events must hold, roughly:
+
+1. The paper is computationally reproducible (~85% prior in top venues, much lower outside)
+2. Its main result survives reasonable re-specification (~72%)
+3. Its conclusion survives independent re-analysis with alternative justifiable choices (~34% strictly, ~74% on average)
+4. The finding replicates in new data (~49%), with effect size ~40–50% of the original
+
+Cross-multiplying even the optimistic numbers, **the probability that a single top-journal empirical finding would survive all four tests is well under 20%**. This is the compounding case against leaning on any single paper.
+
+#### Operational consequences for this project
+
+1. **Prefer convergent evidence.** A clause supported by three independent papers, each passing some of the four tests, is stronger than a clause supported by one strong paper. During drafting, do not cite a single paper for a constitutional premise without checking whether convergent findings exist.
+
+2. **Prefer literatures that have been meta-analysed or replicated.** If the I4R, SCORE, Multi100, or similar projects have touched the sub-literature we care about, use their assessments as the first pass. The Brodeur/I4R corpus is explicitly economics and political science — exactly the fields we rely on most.
+
+3. **Cut reported effect sizes in half as a default.** When an `inspired_by` note cites a specific magnitude, it should use the replication-adjusted estimate (or a range from point estimate to half of it), not the original headline number. If the adjusted number still supports the clause, the clause is safe; if it stops supporting the clause, rewrite the clause.
+
+4. **Add a "robustness status" field to each empirical citation.** Every `inspired_by` or `research/` note that cites a specific paper should record:
+   - Has it been computationally reproduced? (I4R, journal data editor, independent verification, or "not checked")
+   - Has it been independently re-analysed with alternative specifications?
+   - Is there a published replication or meta-analysis?
+   - Journal's data-sharing regime at time of publication (mandatory + data editor / mandatory / voluntary / none)
+
+5. **Favour journals with mandatory data sharing and data editors** — the Brodeur and Miske results both show that such journals produce more reproducible work. Econometrica, QJE, AER, JPE, REStud, AEJs, APSR, and AJPS all qualify; many field journals do not yet. When choosing between equally relevant findings, break the tie in favour of the stricter-data-policy venue.
+
+6. **Take the "skilled sceptic" result seriously.** Brodeur's finding that *more experienced re-analysts found lower robustness* implies that our own re-reading of a paper will tend to find more problems than the authors acknowledged. Budget for this: when a paper's central claim seems to line up *too* neatly with the clause we want to write, that is a signal to slow down, not speed up.
+
+#### Project repositories (for follow-up in research sessions)
+
+- Multi100: <https://github.com/marton-balazs-kovacs/multi100>
+- OSF project pages: <https://osf.io/dtzx4/overview>, <https://osf.io/bzfgy/overview>, <https://osf.io/g5sny/overview>, <https://osf.io/8wsqx/overview>
+
+The preprints themselves live at `research/nature/{brodeur,miske,szászi,tyner}.pdf` and are gitignored.
+
+### 5f. Balance with public legibility
 
 A constitution is not an economics seminar. The rule is: *don't make empirical claims you cannot defend, but don't force fragile empirics into the text where a neutral, principle-based formulation will do*. Where a modern empirical finding is relevant to an article, record it in the `inspired_by` block as justification; the constitutional text itself should remain accessible and uncontested.
 
-**Explicitly:** Do not use the constitution to push any ideological position — on either side — dressed up as social science. "Woke" reformulations and reactionary counter-reformulations are equally unsuitable. The test is whether the claim could appear, uncontroversially, in a methodologically rigorous cross-country dataset's codebook.
+**Explicitly:** Do not use the constitution to push any ideological position — on either side — dressed up as social science. "Woke" reformulations and reactionary counter-reformulations are equally unsuitable. The test is whether the claim could appear, uncontroversially, in a methodologically rigorous cross-country dataset's codebook — *and* survive the four meta-science tests in §5e.
 
 ---
 
@@ -528,20 +593,25 @@ Save outputs to `research/raw/TOPIC_KEY.json` before processing. `research/raw/`
 
 ## 11. Data hygiene before making the repo public
 
-The following data files are under `research/weighing/` and are licensed for research use but **not for redistribution**:
+The following files are under `research/` and are licensed or embargoed such that they must **not be redistributed** or hosted publicly:
 
 ```
 research/weighing/country_SCI.csv                  (Facebook SCI)
 research/weighing/cultural_distance_PSW2024.csv    (PSW 2024)
 research/weighing/religious_distance_PSW2024.csv   (PSW 2024)
+research/nature/brodeur.pdf                        (preprint)
+research/nature/miske.pdf                          (preprint)
+research/nature/szászi.pdf                         (preprint)
+research/nature/tyner.pdf                          (preprint)
 ```
 
-These are already in `.gitignore` and untracked. If any of them were committed in early history, rewrite history before going public:
+All are already in `.gitignore` and untracked. If any of them were committed in early history, rewrite history before going public:
 
 ```bash
 git filter-repo --path research/weighing/country_SCI.csv --invert-paths
 git filter-repo --path research/weighing/cultural_distance_PSW2024.csv --invert-paths
 git filter-repo --path research/weighing/religious_distance_PSW2024.csv --invert-paths
+git filter-repo --path-glob 'research/nature/*.pdf' --invert-paths
 git push --force-with-lease
 ```
 

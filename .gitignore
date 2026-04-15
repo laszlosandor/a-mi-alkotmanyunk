@@ -1,3 +1,11 @@
 # Third-party data files — do not redistribute
 research/weighing/country_SCI.csv
 research/weighing/cultural_distance_PSW2024.csv
+research/weighing/religious_distance_PSW2024.csv
+
+# Preprints — not for public hosting
+research/nature/*.pdf
+research/raw/
+
+# OS cruft
+.DS_Store
