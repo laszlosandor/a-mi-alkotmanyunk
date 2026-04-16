@@ -1,0 +1,48 @@
+# Claude Code Session: Topic 16 — Miscellaneous provisions
+
+## Session Name
+constitution-research-16-misc-provisions
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-research-16-misc-provisions
+
+---
+
+## Task
+
+Research how peer constitutions handle the topic of **Miscellaneous provisions**, i.e. provisions *not* covered by the following: (1) Preamble and state identity, (2) Fundamental rights and freedoms, (3) Social and economic rights, (4) Structure of government / separation of powers, (5) The legislature, (6) The executive, (7) The judiciary and constitutional court, (8) Local government, (9) Elections and referenda, (10) Emergency powers, (11) Amendment procedures, (12) EU integration and international law, (13) Public finances and fiscal rules, (14) Ombudsman and oversight bodies, (15) Transitional provisions.
+
+### Steps
+
+1. **Consult PLAN.md** in the project root to understand the overall research plan, the set of peer constitutions being compared, and the expected output format before doing anything else.
+
+2. **Extract and compare provisions**: For each peer constitution, identify the relevant clauses, their structure, and any notable language or mechanisms.
+
+4. **Summarize the patterns** as specified in PLAN.md. Your summary should cover:
+   - Common patterns and formulations shared across peer constitutions
+   - Notable divergences or unique approaches
+   - Any gaps (peer constitutions that are silent on this topic)
+   - Implications or observations relevant to the drafting project
+
+5. **Write your findings** to:
+   `research/topics/misc-provisions.md`
+
+---
+
+## Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks, for example:
+- One subagent per peer constitution to fetch and extract relevant provisions simultaneously
+- A synthesis subagent to draft the comparative summary once extraction is complete
+- A review subagent to check the output against PLAN.md requirements
+
+Use your judgment about which parts of the workflow benefit most from parallel execution.
+
+---
+
+## Output
+
+- Primary output file: `research/topics/misc-provisions.md`
+- Do not modify any other research files unless PLAN.md explicitly instructs you to update a shared index or overview file.
+- Confirm completion by printing: "Session 16 complete: Miscellaneous provisions"
