@@ -1,0 +1,50 @@
+# Claude Code Session: Topic 07 — The judiciary and constitutional court
+
+## Session Name
+constitution-research-07-the-judiciary-and-constitutional-court
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-research-07-the-judiciary-and-constitutional-court
+
+---
+
+## Task
+
+Research how peer constitutions handle the topic of **The judiciary and constitutional court**.
+
+### Steps
+
+1. **Consult PLAN.md** in the project root to understand the overall research plan, the set of peer constitutions being compared, and the expected output format before doing anything else.
+
+2. **Use the Constitute Project's topic search** (https://www.constituteproject.org/) to find relevant constitutional provisions for "The judiciary and constitutional court" across the peer constitutions identified in PLAN.md. Browse and fetch multiple result pages as needed — do not stop after the first page of results.
+
+3. **Extract and compare provisions**: For each peer constitution, identify the relevant clauses, their structure, and any notable language or mechanisms.
+
+4. **Summarize the patterns** as specified in PLAN.md. Your summary should cover:
+   - Common patterns and formulations shared across peer constitutions
+   - Notable divergences or unique approaches
+   - Any gaps (peer constitutions that are silent on this topic)
+   - Implications or observations relevant to the drafting project
+
+5. **Write your findings** to:
+   `research/topics/the-judiciary-and-constitutional-court.md`
+
+---
+
+## Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks, for example:
+- One subagent per peer constitution to fetch and extract relevant provisions simultaneously
+- A synthesis subagent to draft the comparative summary once extraction is complete
+- A review subagent to check the output against PLAN.md requirements
+
+Use your judgment about which parts of the workflow benefit most from parallel execution.
+
+---
+
+## Output
+
+- Primary output file: `research/topics/the-judiciary-and-constitutional-court.md`
+- Do not modify any other research files unless PLAN.md explicitly instructs you to update a shared index or overview file.
+- Confirm completion by printing: "Session 07 complete: The judiciary and constitutional court"

@@ -9,3 +9,6 @@ research/raw/
 
 # OS cruft
 .DS_Store
+
+# Claude internal stuff
+.claude

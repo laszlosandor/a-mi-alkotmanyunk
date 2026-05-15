@@ -1,0 +1,51 @@
+# Claude Code Session: Topic 01 — Preamble and state identity
+
+## Session Name
+constitution-research-01-preamble-and-state-identity
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-research-01-preamble-and-state-identity
+
+---
+
+## Task
+
+Research how peer constitutions handle the topic of **Preamble and state identity**.
+
+### Steps
+
+1. **Consult PLAN.md** in the project root to understand the overall research plan, the set of peer constitutions being compared, and the expected output format before doing anything else.
+
+2. **Use the Constitute Project's topic search** (https://www.constituteproject.org/) to find relevant constitutional provisions for "Preamble and state identity" across the peer constitutions identified in PLAN.md. Browse and fetch multiple result pages as needed — do not stop after the first page of results.
+
+3. **Extract and compare provisions**: For each peer constitution, identify the relevant clauses, their structure, and any notable language or mechanisms.
+
+4. **Summarize the patterns** as specified in PLAN.md. Your summary should cover:
+   - Common patterns and formulations shared across peer constitutions
+   - Notable divergences or unique approaches
+   - Any gaps (peer constitutions that are silent on this topic)
+   - Implications or observations relevant to the drafting project
+
+5. **Write your findings** to:
+   `research/topics/preamble-and-state-identity.md`
+   Follow the section structure and formatting conventions described in PLAN.md.
+
+---
+
+## Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks, for example:
+- One subagent per peer constitution to fetch and extract relevant provisions simultaneously
+- A synthesis subagent to draft the comparative summary once extraction is complete
+- A review subagent to check the output against PLAN.md  requirements
+
+Use your judgment about which parts of the workflow benefit most from parallel execution.
+
+---
+
+## Output
+
+- Primary output file: `research/topics/preamble-and-state-identity.md`
+- Do not modify any other research files unless PLAN.md explicitly instructs you to update a shared index or overview file.
+- Confirm completion by printing: "Session 01 complete: Preamble and state identity"
