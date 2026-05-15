@@ -1,0 +1,39 @@
+# Claude Code Session: Topic 02 — Fundamental rights and freedoms
+
+## Session Name
+constitution-drafting-02-fundamental-rights-and-freedoms
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-drafting-02-fundamental-rights-and-freedoms
+
+---
+
+## Task
+
+Draft an article of the new constitution for Hungary on the topic of **Fundamental rights and freedoms**.
+
+### Steps
+
+1. **Consult PLAN.md** in /research to understand the research plan completed before this stage and the set of peer constitutions being compared, and the resulting output you can expect, before anything else.
+
+2. ** Study the relevant subset of research findings** in:
+   `research/topics/fundamental-rights-and-freedoms.md`
+
+3. **Draft the corresponding article** in English, guided by the plan and the research. For more writing-specific guidance, follow what peer constitutions have done, corresponding to the weighing scheme. Apart from best practices, be guided by a humanist ethos, with a belief in individual agency and personal growth, at the same time, stay realistic and evidence-based about human frailties (like cognitive biases). Strive to foster healthy communities that help us all overcome our limitations, thrive, flourish, and live our best lives among and with each other. As much as it is relevant, promote good epistemic practices. Avoid moral panic but admit a role of virtues in a good life.
+
+---
+
+## Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks.
+
+Use your judgment about which parts of the workflow benefit most from parallel execution.
+
+---
+
+## Output
+
+- Primary output file: `articles/fundamental-rights-and-freedoms.md`
+- Do not modify any other files unless PLAN.md explicitly instructs you to update a shared index or overview file.
+- Confirm completion by printing: "Session 02 complete: Fundamental rights and freedoms"
