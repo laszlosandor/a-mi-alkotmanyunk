@@ -344,7 +344,7 @@ Closing: "May God protect our people. Nkosi Sikelel' iAfrika. Morena boloka setj
 | **Minimal preamble** (invocation or brief formula only) | Greece (Trinity only), France (reference to 1789 DDHC) |
 | **No preamble** | Austria, Malta, Finland, Luxembourg, Sweden, Denmark, Netherlands, Belgium, Italy, Norway, Iceland, Romania |
 
-Of the top 10 ranked constitutions, five have substantive preambles (Ireland, Germany, Slovenia, Slovakia) and five have none (Malta, Austria, Luxembourg, Finland, Sweden). **There is no consensus that a preamble is necessary.**
+Of the top 10 ranked constitutions, four have substantive preambles (Ireland, Germany, Slovenia, Slovakia) and six have none (Malta, Austria, Luxembourg, Finland, Sweden, Denmark). **There is no consensus that a preamble is necessary.**
 
 ### 3b. How "the people" are defined
 
