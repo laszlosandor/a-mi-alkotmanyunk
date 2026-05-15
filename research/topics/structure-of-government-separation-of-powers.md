@@ -327,7 +327,7 @@ Cross-referencing this note with `PLAN.md §7`:
 
 | Risk vector | Mechanism to import | Source |
 |---|---|---|
-| Constitutional court packed by simple majority | Mandatory qualified majority + split-source nomination + staggered terms | Germany (2/3 both chambers), Italy (three sources), Spain (2/5 congress, 2/5 senate, government, CGPJ) |
+| Constitutional court packed by simple majority | Mandatory qualified majority + split-source nomination + staggered terms | Germany (2/3 both chambers), Italy (three sources), Spain (3/5 in Congress and Senate, plus appointments by Government and CGPJ) |
 | Judicial independence eroded by retirement-age statute | Retirement age in constitution | Denmark Art. 64 (65 years) |
 | Parliament dissolved for electoral advantage | Conditional dissolution only | Germany Art. 68, Spain Art. 115 ("not within one year") |
 | Ministers avoid accountability | Countersignature + cabinet collective responsibility + interpellation rights in constitution | Netherlands Art. 42, Italy Art. 95, Slovenia Art. 118 |
