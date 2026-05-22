@@ -1,0 +1,128 @@
+# Claude Code Session: Article 61 — Status of judges
+
+## Session Name
+constitution-draft-61-status-of-judges
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-draft-61-status-of-judges
+
+---
+
+## Task
+
+Draft **Article 61: Status of judges** of the proposed Hungarian constitution.
+
+This article belongs to Part VIII — The Judiciary.
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/hungarian-baseline.md` — Hungarian constitutional history
+10. The following topic research files:
+    - `research/topics/the-judiciary-and-constitutional-court.md`
+11. Previously drafted articles in `articles/` that this article references:
+    - `articles/62-*.md` (Article 62)
+
+### Primary source constitutions (per SKELETON.md)
+
+- DE, Article 97-98: classic guarantees of tenure and immovability
+- IT, Article 105-107: detailed protections by self-governing body
+
+### Hungarian baseline use
+
+Hungarian constitutional tradition has a workable provision
+on this topic. Adapt and modernize rather than starting from
+scratch. The baseline file documents what to keep and what
+to discard.
+
+### Skeleton summary for this article
+
+> Judges are appointed for life, until the retirement age set by law. Judges may not be removed, transferred, suspended, or otherwise sanctioned except under the conditions and procedures set out in law. Judges may not hold political office or engage in political activity.
+
+### Drafting instructions
+
+Draft the article in `articles/61-status-of-judges.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 61
+title: Status of judges
+part: VIII — The Judiciary
+primary_sources:
+  - country: DE
+    article: 97-98
+    why: classic guarantees of tenure and immovability
+  - country: IT
+    article: 105-107
+    why: detailed protections by self-governing body
+hungarian_baseline_used: True
+references_articles: [62]
+referenced_by_articles: [59]
+status: draft-v1
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+### Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks,
+for example:
+- A subagent to fetch the exact text of the primary source articles from the
+  Constitute Project and produce a brief comparison
+- A subagent to verify the draft does not contradict any existing article in
+  `articles/`
+- A subagent to check compatibility with current Hungarian ordinary law
+  (election code, criminal code, civil code, administrative procedure code,
+  cardinal Acts) and flag any provision that would invalidate existing law
+  that should reasonably survive
+
+Use your judgment about which parts benefit from parallel execution.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
+   plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+
+Commit with message: `feat(article-61): draft Status of judges`
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/61-status-of-judges.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 61 complete: Status of judges"

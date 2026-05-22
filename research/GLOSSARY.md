@@ -1,0 +1,60 @@
+# GLOSSARY
+
+Every defined term used in the constitution. Drafting sessions consult this
+file before introducing a term and update it when introducing a new one.
+
+The Hungarian column will be populated during the translation phase.
+
+| Term | English definition | Hungarian (TBD) | Appears in |
+|------|-------------------|-----------------|------------|
+| Hungary | The sovereign State whose constitution is set out in this document. | Magyarország | passim |
+| the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az Állam | passim |
+| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a Nép | 2, 47, 76 |
+| this Constitution | The present document, in force from the date of its entry into force. | ez az Alkotmány | passim |
+| the Republic | Hungary as a parliamentary republic; equivalent to "Hungary" but emphasizing its form. | a Köztársaság | 1, 47 |
+| the Government | The cabinet of ministers led by the Prime Minister; the executive branch in its collective capacity. | a Kormány | passim |
+| the National Assembly | The unicameral parliament of Hungary. | az Országgyűlés | passim |
+| the President of the Republic | The head of state of Hungary. | a Köztársasági Elnök | passim |
+| the Prime Minister | The head of the Government. | a Miniszterelnök | passim |
+| Minister | A member of the Government heading a ministry. | miniszter | 52, 54, 55 |
+| the Constitutional Court | The supreme body of constitutional interpretation. | az Alkotmánybíróság | passim |
+| the Curia | The supreme judicial body of the ordinary court system. | a Kúria | 60 |
+| the Public Prosecution Service | The body exercising state prosecution authority. | az Ügyészség | 63 |
+| the Prosecutor General | The head of the Public Prosecution Service. | a Legfőbb Ügyész | 63 |
+| the National Bank of Hungary | The central bank of the State. | a Magyar Nemzeti Bank | 81 |
+| the State Audit Office | The supreme financial and audit body. | az Állami Számvevőszék | 82 |
+| the Commissioner for Fundamental Rights | The constitutional ombudsman. | az Alapvető Jogok Biztosa | 83 |
+| the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 62 |
+| the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 75 |
+| Hungarian citizen | A natural person holding Hungarian citizenship. | magyar állampolgár | passim |
+| person | A natural person, including citizens, foreigners, and stateless persons present in Hungary, except where context restricts the term. | személy | passim |
+| fundamental right | A right set out in Part II of this Constitution. | alapvető jog | passim |
+| cardinal Act | A law adopted by a two-thirds majority of all members of the National Assembly, governing matters reserved by this Constitution. | sarkalatos törvény | passim |
+| ordinary law | A law adopted by simple majority. | törvény | passim |
+| state of exception | A state of war, state of emergency, or state of natural disaster declared under Article 87. | különleges jogrend | 87, 88, 89, 90 |
+| referendum | A direct vote of the People on a question of public importance, conducted under Article 76. | népszavazás | 76 |
+| legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 42, 77 |
+| local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 70, 71, 72, 73 |
+
+## Notes on terminology
+
+- Where this Constitution uses "person," it includes natural persons of any
+  nationality and, where context permits, legal persons. Where a right is
+  reserved to citizens, the text uses "Hungarian citizen" or "citizen."
+- "The State" is preferred to "the country" or "the Republic" when referring
+  to the bearer of sovereign authority. "Hungary" is preferred when referring
+  to the geographic and political community.
+- "Law" without qualification means a statute adopted by the National Assembly,
+  whether ordinary or cardinal. Where the distinction matters, the text
+  specifies.
+- "Cardinal Act" replaces the looser "cardinal law" of prior usage to make
+  the term unambiguous in translation.
+
+## Pending decisions
+
+- Translation of "the People" as "a Nép" vs "a nemzet" — to be decided in the
+  translation phase. "A Nép" is preferred because "a nemzet" carries
+  ethno-cultural rather than civic connotations.
+- Whether "judge" and "justice" should be distinguished in Hungarian. In
+  English, "justice" is reserved for Constitutional Court members; in
+  Hungarian, "alkotmánybíró" is the established term.

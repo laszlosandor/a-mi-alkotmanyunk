@@ -1,0 +1,105 @@
+# Claude Code Session: Adversarial Review
+
+Run when the English draft is in a state you're broadly happy with. Spawn
+multiple parallel sessions, one per persona, and merge findings.
+
+---
+
+## Session Name
+constitution-adversarial-review-{PERSONA-LETTER}-{DATE}
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-adversarial-review-{PERSONA-LETTER}-{DATE}
+
+---
+
+## Task
+
+Review the constitutional draft from a specific adversarial perspective.
+Your job is to find weaknesses, not to be charitable.
+
+### Choose ONE persona per session (replace {PERSONA} below)
+
+- **A — Hungarian constitutional lawyer.** Hostile to vague language and to
+  any ambiguity that gives the Constitutional Court excessive interpretive
+  latitude. Mission: find every place where a provision could be read in
+  multiple ways.
+
+- **B — Authoritarian-minded politician** who just won a 51% majority and
+  wants to consolidate power. Mission: identify every loophole, ambiguity,
+  or omission you could exploit to entrench yourself or weaken oversight.
+
+- **C — Opposition leader** after a hostile takeover by persona B's faction.
+  Mission: find provisions that fail to protect minority parties, civil
+  society, free press, and judicial independence in practice.
+
+- **D — Average Hungarian citizen** with no legal training. Mission:
+  identify passages that are incomprehensible, intimidating, or whose
+  practical implications for daily life are unclear.
+
+- **E — Venice Commission rapporteur.** Mission: identify any provision that
+  falls short of European democratic standards or that would attract
+  criticism from EU institutions.
+
+- **F — Economist** concerned with fiscal sustainability and economic
+  freedom. Mission: identify constitutional commitments that create unfunded
+  mandates, fiscal procyclicality, or excessive constraints on economic
+  policy.
+
+- **G — Hungarian historian.** Mission: identify passages that are
+  tone-deaf to Hungarian historical experience or that lazily borrow from
+  foreign constitutions in ways that won't resonate.
+
+### Required reading
+
+1. `CLAUDE.md` and all scaffolding files
+2. The full `articles/` directory
+3. `constitution.md` (master document, if it exists)
+
+### Procedure
+
+In Plan Mode, outline how you will systematically work through the draft as
+{PERSONA}. Wait for approval.
+
+Then produce `research/reviews/adversarial-{PERSONA-LETTER}-{DATE}.md` with
+this structure:
+
+```
+# Adversarial Review — Persona {PERSONA-LETTER}
+
+## Top 5 most serious findings
+(For each: article number, the issue, why it matters from this persona's
+perspective, suggested fix.)
+
+## Additional findings
+(Same format, lower severity.)
+
+## What the draft does well, from this perspective
+(Brief — 3-5 items. Identifies strengths we should not lose during revision.)
+
+## Open questions for human decision
+```
+
+Be uncharitable. Assume the worst-case interpretation of each provision.
+Look for what the draft does NOT say as much as what it does say.
+
+### Subagent Instructions
+
+Useful subagents:
+- One per Part of the constitution to read in parallel
+- A "loophole hunter" that specifically looks for unprovided cases
+- A "redundancy and contradiction" agent that compares against other articles
+
+### End-of-session
+
+Append your top 5 findings to `research/HANDOFF.md` so the next session sees
+them immediately. Commit with `review(adversarial-{PERSONA-LETTER}): short summary`.
+
+---
+
+## Output
+
+- Primary output file: `research/reviews/adversarial-{PERSONA-LETTER}-{DATE}.md`
+- Updates to `research/HANDOFF.md`
+- Confirm completion by printing: "Adversarial review {PERSONA-LETTER} complete: N findings"

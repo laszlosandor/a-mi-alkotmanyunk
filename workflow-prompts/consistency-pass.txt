@@ -1,0 +1,106 @@
+# Claude Code Session: Consistency Pass
+
+## Session Name
+constitution-consistency-pass-{DATE}
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-consistency-pass-{DATE}
+
+---
+
+## Task
+
+Run a consistency pass across the constitutional draft.
+
+Run this prompt after every batch of 3–5 newly drafted articles, and always
+before merging into the main branch. Do NOT run multiple consistency passes
+in parallel — they need to see each other's work.
+
+### Required reading (in order)
+
+1. `CLAUDE.md`
+2. `research/PLAN.md`
+3. `research/STYLE.md`
+4. `research/SKELETON.md`
+5. `research/GLOSSARY.md`
+6. `research/DECISIONS.md`
+7. `research/CROSS-REFS.md`
+8. `research/HANDOFF.md`
+9. Every file in `articles/`
+
+### Checks to perform
+
+Produce findings in `research/reviews/consistency-{DATE}.md`.
+
+**Terminological consistency**
+- Is every defined term used consistently across articles? Flag any use of a
+  synonym or undefined variant of a glossary term.
+- Are there terms used in multiple articles that are not yet in
+  `GLOSSARY.md` and should be?
+
+**Stylistic consistency**
+- Does every article match the register, sentence structure, and modal-verb
+  rules in `STYLE.md`?
+- Identify articles that drifted toward legalese, archaism, or excessive
+  abstraction.
+
+**Structural consistency**
+- Numbering, paragraph formatting, item enumeration consistent across articles?
+- YAML frontmatter complete and well-formed in every article file?
+
+**Substantive consistency**
+- Do any two articles contradict each other?
+- Do cross-references resolve correctly? ("as provided in Article 14" — is it
+  actually in Article 14?)
+- Is the balance of power across branches internally coherent? No provision
+  that quietly undermines another?
+
+**Source diversity**
+- Are influences coming from a sufficiently wide set of countries, or has the
+  draft drifted toward one or two source constitutions?
+- Are weight categories from `research/country-weights.md` being respected?
+
+**Hungarian-baseline thread**
+- Is the Hungarian constitutional tradition still visibly present, or has the
+  draft become a generic European pastiche?
+
+### Subagent Instructions
+
+You are encouraged to spawn subagents for:
+- One subagent per check above, running in parallel
+- A synthesis subagent to consolidate findings into the review file
+- A targeted fixer subagent for mechanical fixes (typos, term substitutions)
+
+### Output format
+
+Each finding in `research/reviews/consistency-{DATE}.md` should follow:
+
+```
+- [severity: high|medium|low] [article: NN] description
+  Suggested fix: ...
+  Status: open | fixed-in-this-session | needs-human-decision
+```
+
+Fix anything in "low" and clearly mechanical "medium" categories yourself,
+and commit with `fix(consistency): short description`.
+
+For "high" severity and substantive issues, leave them open and surface them
+prominently at the top of the review file.
+
+End by updating `research/HANDOFF.md` with the consistency status and what
+needs human attention.
+
+### Plan Mode
+
+Begin in Plan Mode. Outline what you'll check and in what order. Wait for
+approval before running the full pass.
+
+---
+
+## Output
+
+- Primary output file: `research/reviews/consistency-{DATE}.md`
+- Updates to articles: where mechanical fixes were applied
+- Updates to `research/HANDOFF.md`
+- Confirm completion by printing: "Consistency pass complete: N findings (H high, M medium, L low)"

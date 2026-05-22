@@ -1,0 +1,100 @@
+# Claude Code Session: Cross-Reference and Coherence Audit
+
+## Session Name
+constitution-cross-ref-audit-{DATE}
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-cross-ref-audit-{DATE}
+
+---
+
+## Task
+
+Audit cross-references and structural coherence across the full draft.
+
+Run this once the full set of articles exists in first-draft form, and again
+before adversarial review.
+
+### Required reading (in order)
+
+1. `CLAUDE.md`
+2. `research/PLAN.md`
+3. `research/STYLE.md`
+4. `research/SKELETON.md`
+5. `research/GLOSSARY.md`
+6. `research/DECISIONS.md`
+7. `research/CROSS-REFS.md`
+8. `research/HANDOFF.md`
+9. Every file in `articles/`
+10. `constitution.md` (the master document, if it exists)
+
+### Audit checks
+
+Produce `research/reviews/cross-refs-{DATE}.md`.
+
+**Reference resolution**
+For every "as provided in Article X," "subject to Article Y," "in accordance
+with this Constitution," etc.: verify the referenced provision exists and
+actually says what the referring article assumes.
+
+**Reciprocal references**
+If Article A grants a power and Article B is supposed to limit it: check
+both directions. If Article A establishes an institution and Article B
+regulates it: confirm alignment.
+
+**Implicit dependencies**
+- Article on emergency powers depends on rights articles, parliamentary
+  oversight, and judicial review. Are all linkages explicit?
+- Constitutional Court appointment depends on President, National Assembly,
+  and qualification requirements. Same check.
+- Verify the high-coupling articles listed in `CROSS-REFS.md` are consistent
+  with all their dependents.
+
+**Unintended gaps**
+- Is any institution mentioned but never properly established?
+- Is any right declared but never given an enforcement path?
+- Are amendment procedures complete (initiation, deliberation, ratification,
+  promulgation, entry into force)?
+
+**Lower-law compatibility**
+For each article, identify Hungarian ordinary laws it would interact with
+(election code, criminal code, civil code, administrative procedure code,
+cardinal Acts). Flag any article that, as drafted, would invalidate an
+existing law that should reasonably survive. Suggest a less-invasive
+rewording.
+
+**Master document**
+Does `constitution.md` (or whatever pulls articles together) match the
+current contents of `articles/`?
+
+### Output format
+
+Same finding format as the consistency pass. Fix mechanical issues. Surface
+substantive issues for human review.
+
+Update `research/CROSS-REFS.md` to reflect the current state of the draft.
+
+Update `research/HANDOFF.md`.
+
+### Subagent Instructions
+
+Spawn subagents for:
+- One per article batch to check internal references in that batch
+- A topology subagent to build a graph of the actual reference structure and
+  compare it against `CROSS-REFS.md`
+- A lower-law-compatibility subagent that consults current Hungarian
+  legislation
+
+### Plan Mode
+
+Begin in Plan Mode. Outline what you'll check and how. Wait for approval.
+
+---
+
+## Output
+
+- Primary output file: `research/reviews/cross-refs-{DATE}.md`
+- Updates to `research/CROSS-REFS.md` and `research/HANDOFF.md`
+- Mechanical fixes to articles where applicable
+- Confirm completion by printing: "Cross-reference audit complete: N findings"

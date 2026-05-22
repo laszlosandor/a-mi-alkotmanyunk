@@ -1,0 +1,55 @@
+# Claude Code Session: Resume After Interruption
+
+Use this prompt whenever you need to pick up after a previous session ended
+(token limit, manual stop, Mac restart, network outage). Works for any
+session type.
+
+---
+
+## Task
+
+You are resuming work on the constitutional drafting project. The previous
+session ended without finishing.
+
+### Orientation (do this before any work)
+
+1. Read `CLAUDE.md`
+2. Read `research/HANDOFF.md` — the authoritative record of where work left off
+3. Read the most recent files in `research/reviews/` if any
+4. Check `git log --oneline -20` for recent commits
+5. Check `git status` for uncommitted work; if there is uncommitted work,
+   read it carefully to understand what was in progress
+6. Read the scaffolding files relevant to the current task (`STYLE.md`,
+   `GLOSSARY.md`, `DECISIONS.md`, `CROSS-REFS.md`, `SKELETON.md`)
+
+### Status summary
+
+Before doing any new work, write a short status summary back to the user:
+
+- What was the previous session doing?
+- What is the next concrete task per `HANDOFF.md`?
+- What was left uncommitted, if anything?
+- Are there any inconsistencies between `HANDOFF.md` and the actual state of
+  the repo? If so, list them.
+
+Then wait for confirmation before proceeding.
+
+### Once confirmed
+
+Use the appropriate per-article prompt (in `articles-prompts/`) or workflow
+prompt (in `workflow-prompts/`) for the work that needs doing. Apply Plan
+Mode. End the session by updating `HANDOFF.md` so the next resume is just
+as smooth.
+
+### Discipline reminder
+
+The repo IS the state. Everything important must be written to a file and
+committed. Chat context is volatile; files survive.
+
+---
+
+## Output
+
+- Updates to whichever file the resumed task targets
+- Updated `research/HANDOFF.md` at end of session
+- Commit with appropriate prefix (feat:, fix:, review:, docs:)
