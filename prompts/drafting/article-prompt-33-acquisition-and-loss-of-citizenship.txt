@@ -1,0 +1,123 @@
+# Claude Code Session: Article 33 — Acquisition and loss of citizenship
+
+## Session Name
+constitution-draft-33-acquisition-and-loss-of-citizenship
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-draft-33-acquisition-and-loss-of-citizenship
+
+---
+
+## Task
+
+Draft **Article 33: Acquisition and loss of citizenship** of the proposed Hungarian constitution.
+
+This article belongs to Part IV — Duties and Citizenship.
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/hungarian-baseline.md` — Hungarian constitutional history
+10. The following topic research files:
+    - `research/topics/misc-provisions.md`
+    - `research/topics/fundamental-rights-and-freedoms.md`
+11. Previously drafted articles in `articles/` that this article references:
+    - `articles/06-*.md` (Article 6)
+
+### Primary source constitutions (per SKELETON.md)
+
+(none specified)
+
+### Hungarian baseline use
+
+Hungarian constitutional tradition has a workable provision
+on this topic. Adapt and modernize rather than starting from
+scratch. The baseline file documents what to keep and what
+to discard.
+
+### Skeleton summary for this article
+
+> Hungarian citizenship is acquired primarily by descent. Naturalization is available under conditions set by law. No Hungarian citizen may be deprived of citizenship arbitrarily, nor may a citizen by birth be deprived of citizenship without consent.
+
+### Drafting instructions
+
+Draft the article in `articles/33-acquisition-and-loss-of-citizenship.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 33
+title: Acquisition and loss of citizenship
+part: IV — Duties and Citizenship
+primary_sources:
+  []
+hungarian_baseline_used: True
+references_articles: [6]
+referenced_by_articles: [6]
+status: draft-v1
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+### Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks,
+for example:
+- A subagent to fetch the exact text of the primary source articles from the
+  Constitute Project and produce a brief comparison
+- A subagent to verify the draft does not contradict any existing article in
+  `articles/`
+- A subagent to check compatibility with current Hungarian ordinary law
+  (election code, criminal code, civil code, administrative procedure code,
+  cardinal Acts) and flag any provision that would invalidate existing law
+  that should reasonably survive
+
+Use your judgment about which parts benefit from parallel execution.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
+   plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+
+Commit with message: `feat(article-33): draft Acquisition and loss of citizenship`
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/33-acquisition-and-loss-of-citizenship.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 33 complete: Acquisition and loss of citizenship"

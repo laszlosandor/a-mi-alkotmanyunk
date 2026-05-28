@@ -1,0 +1,121 @@
+# Claude Code Session: Article 97 — Entry into force and repeal of the Fundamental Law of 2011
+
+## Session Name
+constitution-draft-97-entry-into-force-and-repeal
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-draft-97-entry-into-force-and-repeal
+
+---
+
+## Task
+
+Draft **Article 97: Entry into force and repeal of the Fundamental Law of 2011** of the proposed Hungarian constitution.
+
+This article belongs to Part XVII — Final and Transitional Provisions.
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/hungarian-baseline.md` — Hungarian constitutional history
+10. The following topic research files:
+    - `research/topics/transitional-provisions.md`
+11. Previously drafted articles in `articles/` that this article references:
+    (none — this article references no others)
+
+### Primary source constitutions (per SKELETON.md)
+
+(none specified)
+
+### Hungarian baseline use
+
+Hungarian tradition partially informs this article. Take
+what is workable from the baseline; supplement with the
+primary source constitutions listed above.
+
+### Skeleton summary for this article
+
+> This Constitution enters into force on a date set out in its proclamation. On that date the Fundamental Law of Hungary of 2011 and its amendments cease to have effect.
+
+### Drafting instructions
+
+Draft the article in `articles/97-entry-into-force-and-repeal.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 97
+title: Entry into force and repeal of the Fundamental Law of 2011
+part: XVII — Final and Transitional Provisions
+primary_sources:
+  []
+hungarian_baseline_used: partial
+references_articles: []
+referenced_by_articles: []
+status: draft-v1
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+### Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks,
+for example:
+- A subagent to fetch the exact text of the primary source articles from the
+  Constitute Project and produce a brief comparison
+- A subagent to verify the draft does not contradict any existing article in
+  `articles/`
+- A subagent to check compatibility with current Hungarian ordinary law
+  (election code, criminal code, civil code, administrative procedure code,
+  cardinal Acts) and flag any provision that would invalidate existing law
+  that should reasonably survive
+
+Use your judgment about which parts benefit from parallel execution.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
+   plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+
+Commit with message: `feat(article-97): draft Entry into force and repeal of the Fundamental Law of 2011`
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/97-entry-into-force-and-repeal.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 97 complete: Entry into force and repeal of the Fundamental Law of 2011"

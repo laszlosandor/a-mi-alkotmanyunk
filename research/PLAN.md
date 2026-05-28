@@ -1,12 +1,12 @@
 # Research Plan: Új Magyar Alkotmány
 
-*Last updated: 2026-04-15 — religious distance added, old-vs-new guidance clarified, adaptation and translation sections introduced.*
+*Last updated: 2026-05-28 — local CCP data made primary; second-pass research methodology added; landing-site target updated to Cloudflare Pages.*
 
 ---
 
 ## Table of contents
 
-1. [Data access](#1-data-access)
+1. [Data access — local first, API only for exact text](#1-data-access)
 2. [Weighting scheme](#2-weighting-scheme)
 3. [Modern vs. older sources: which signal is which](#3-modern-vs-older-sources-which-signal-is-which)
 4. [Adapting peer constitutions to the Hungarian context](#4-adapting-peer-constitutions-to-the-hungarian-context)
@@ -14,48 +14,75 @@
 6. [Hungarian translation: sources and conventions](#6-hungarian-translation-sources-and-conventions)
 7. [Abuse-resistance watchlist](#7-abuse-resistance-watchlist)
 8. [Topic-by-topic research schedule](#8-topic-by-topic-research-schedule)
-9. [GitHub Pages landing site](#9-github-pages-landing-site)
-10. [Suggested API script](#10-suggested-api-script)
+9. [Landing site (Cloudflare Pages)](#9-landing-site-cloudflare-pages)
+10. [Local-data query patterns](#10-local-data-query-patterns)
 11. [Data hygiene before making the repo public](#11-data-hygiene-before-making-the-repo-public)
+12. [Second-pass research methodology](#12-second-pass-research-methodology)
 
 ---
 
 ## 1. Data access
 
-### Constitute Project API
+**The CCP datasets are now on disk.** Local-first is the default; the
+Constitute Project API is used only for exact-text retrieval when the
+verbatim wording of a specific clause is needed and is not already in a
+first-pass topic file.
 
-Base URL: `https://www.constituteproject.org/service/`
-No authentication required. All responses are JSON. Licence: CC BY-NC 3.0.
+### 1a. Local CCP data (primary)
+
+| File | Rows | Use |
+|---|---:|---|
+| `data/characteristics/ccpcnc_v5.csv` | 21,736 | Country-year × hundreds of variables. Every coded constitutional topic has `var`, `var_article` (which article), `var_comments`. Use for prevalence counts across all 193 in-force constitutions, not just the top-50. |
+| `data/characteristics/codebook_v5.pdf` | 158 pp | Variable definitions, organised into Basic Principles, Judiciary, Rights, Federalism, Elections, Special Issue Domains, etc. Use the codebook TOC to find the variables for a given topic. |
+| `data/chronology/ccpcce_v6.csv` | 20,639 | Constitutional events since 1789 (new, amendment, suspension, interim, reinstatement). Cols: `cowcode, country, year, systid, evntid, evnttype`. Use for provision durability (PLAN §3b) — how often a clause type has been added, amended, or dropped. |
+| `data/chronology/codebook_v6.pdf` | 9 pp | Chronology variable definitions and version history. |
+
+**Typical local workflow for one topic** (replaces the old API workflow):
+
+1. Open the codebook TOC; locate the variables that cover the topic.
+2. With pandas/duckdb, filter `ccpcnc_v5.csv` to the latest in-force row
+   per country (`c_inforce == 1`, latest `year` per `cowcode`), and
+   compute prevalence and value distributions for those variables.
+3. Cross-tabulate against the country-weights composite score from §2 —
+   weighted prevalence is more informative than raw prevalence.
+4. With `ccpcce_v6.csv`, identify constitutional systems where the
+   relevant clause type was *changed* (use `var_article` from
+   characteristics to localise; use chronology events to time them) —
+   find the contentious flip-flops.
+5. *Only now* hit the Constitute API for the verbatim text of provisions
+   that survive the screen and merit verbatim quotation in `inspired_by`.
+
+Example calls live in §10. The local data takes ~5 seconds to
+filter and pivot; the API takes ~50 seconds per call and is rate-limited.
+
+### 1b. Constitute Project API (secondary, exact-text only)
+
+Base URL: `https://www.constituteproject.org/service/` — no auth, JSON,
+CC BY-NC 3.0.
 
 | Endpoint | Use |
 |---|---|
-| `constitutions?lang=en` | List all constitutions with metadata (year, word count, in-force status) |
-| `topics?lang=en` | Full topic taxonomy (orient once before drafting) |
-| `constopicsearch?key=KEY` | Which constitutions cover a given topic |
-| `sectionstopicsearch?key=KEY&cons_id=ID` | Exact text of a topic inside a specific constitution |
-| `textsearch?q=TERM&cons_id=ID` | Free-text search within a constitution |
-| `html?cons_id=ID` | Full text of a constitution in HTML |
+| `html?cons_id=ID` | Full text of a specific constitution (when you need to read several adjacent articles) |
+| `sectionstopicsearch?key=KEY&cons_id=ID` | Verbatim text of a single tagged section. *Use this for exact quotation in `inspired_by` blocks.* |
+| `textsearch?q=TERM&cons_id=ID` | Free-text search inside one constitution (when the topic taxonomy doesn't tag what you want) |
+| `topics?lang=en`, `constopicsearch?key=KEY` | Largely superseded by the local CCP characteristics CSV — use the local file for the same question and avoid the API call. |
 
-**Typical workflow for one article:**
-1. `GET /constopicsearch?key=TOPIC_KEY` → list of constitutions covering the topic
-2. Rank that list by the composite score in §2 (EU primary, non-EU selective)
-3. `GET /sectionstopicsearch?key=TOPIC_KEY&cons_id=ID` → extract the relevant text
-4. Compare, distil, adapt (see §4), record attribution in the `inspired_by` block
+Constitution IDs follow the pattern `Germany_1949`, `Ireland_1937`,
+`Finland_1999`. Note from the first-pass research (§1 of
+`research/topics/preamble-and-state-identity.md`): the API uses
+*version-stamped* IDs that may differ from the index entry (e.g.
+`Slovakia_2017` for topic queries even though the index returns
+`Slovakia_2002`).
 
-Constitution IDs follow the pattern `Germany_1949`, `Ireland_1937`, `Finland_1999`, etc. They point to the currently in-force document on Constitute; amendment history is encoded inside the document.
+### 1c. Supplementary remote sources
 
-### Comparative Constitutions Project (CCP)
-
-Download from [comparativeconstitutionsproject.org/download-data](https://comparativeconstitutionsproject.org/download-data/):
-
-- **Constitutional Characteristics v5.0** — coded variables for 200+ constitutions (rights, institutions, amendment rules). Use for systematic prevalence counts.
-- **Constitutional Chronology v6.0** — timeline of changes since 1789. Use to distinguish a provision that is durable from one that is merely old.
-
-Both are ZIP archives. No API; download once and query locally.
-
-### V-Dem & Polity5 (supplementary)
-
-For robustness checks on regime quality when the EIU Democracy Index is contested for a specific country. V-Dem's Liberal Democracy index and Polity5 scores are freely downloadable.
+- **V-Dem** and **Polity5** — robustness checks on regime quality.
+- **Constitute Project topics taxonomy** — the codebook variables in
+  ccpcnc_v5 are a superset of the API's `topics?lang=en` keys, but the
+  taxonomies do not align 1:1. When a topic file references a Constitute
+  API key (e.g. `preamble`, `auth`, `motive`) keep that key for
+  reproducibility; when computing prevalence afresh, use the codebook.
+- **Hungarian translation references** — see §6.
 
 ---
 
@@ -497,83 +524,164 @@ Do not draft later articles until Phase 1 is settled.
 
 ---
 
-## 9. GitHub Pages landing site
+## 9. Landing site (Cloudflare Pages)
 
-The repository needs a public-facing landing site at `laszlosandor.github.io/uj-magyar-alkotmany` (or a custom domain later). Purpose: make the project legible to non-technical Hungarians who will never read the GitHub UI.
+Public-facing site presenting the current draft, inviting contributions,
+and explaining the methodology. Hosted on Cloudflare Pages, served from a
+custom Cloudflare-registered domain (TBD; see `site/ARCHITECTURE.md` for
+the open hosting parameters).
 
 ### 9a. Scope
 
-**Minimum viable site (v1):**
-- Hero section with the project's mission statement in Hungarian (one paragraph adapted from `README.md`)
-- Call to action: "Járulj hozzá" → links to `CONTRIBUTING.md` and the issues page
-- Articles index: rendered `constitution.md` with anchors per article, bilingual toggle
-- Methodology page: plain-Hungarian summary of §2 weighting and §3 old-vs-new reasoning
-- Sources & attribution page: rendering of `SOURCES.md`
+**v1 — at launch:**
+- Hero with mission statement (Hungarian primary, English secondary).
+- Bilingual constitution view: every article rendered with a HU/EN
+  toggle, anchor links per article, defined-term tooltips from GLOSSARY.
+- Per-article sidebar: `inspired_by` block, links to source constitutions
+  on Constitute Project, link to GitHub source.
+- Contribution CTA: "Javaslat" → GitHub web-UI edit URL for the article's
+  Hungarian translation file; "Fork és PR" → repo fork URL.
+- Methodology section: condensed Hungarian summary of PLAN §2 weighting,
+  §3 old-vs-new logic, §5 meta-science calibration.
+- Sources & attribution: rendering of `SOURCES.md` plus the licence text.
+- Acknowledgements: contributors (auto-generated from git log).
+- Cloudflare Web Analytics (cookieless; no consent banner needed).
 
-**v2 additions:**
-- Live pull-request tracker (GitHub API): recent proposed changes, open discussions
-- Per-article sidebar showing `inspired_by` blocks
-- Search across articles
+**v2 — after the draft stabilises:**
+- Live PR tracker via GitHub API (recent proposed changes, open
+  discussions per article).
+- Pagefind-based on-device full-text search across articles in both
+  languages.
+- Constitution-to-Constitute deep linking (click any `inspired_by` source
+  to jump to the corresponding clause on constituteproject.org).
 
 ### 9b. Technology choices
 
-Prefer a modern static-site generator with good Hungarian typography, fast TTFB, and minimal JS:
-
-| Option | Verdict |
-|---|---|
-| **Astro** (recommended) | Static by default, islands architecture for interactive bits, excellent Markdown pipeline, MDX support, first-class Tailwind integration, deploys to GitHub Pages via Actions. Best overall fit. |
-| Next.js (App Router, static export) | Overkill for this; ships more JS than needed |
-| Eleventy (11ty) | Lighter than Astro but less ergonomic for Markdown+components |
-| Hugo | Very fast builds, but content-typed data models are clunky for our YAML-in-Markdown structure |
-| Jekyll | GitHub Pages default but dated; skip |
-
-**Styling:** Tailwind CSS v4 with the new Oxide engine; design tokens for colour (cool, sober palette — deep green and stone grey, not red-white-green), serif for body (a Hungarian-diacritic-safe serif such as **Source Serif 4** or **Literata**), geometric sans for headings (**Inter** or **Geist**). Large type, generous leading, no emoji, no stock photography.
-
-**Deployment:** GitHub Actions workflow builds on push to `main`, publishes to the `gh-pages` branch. `CNAME` file if a custom domain is later added.
+- **Static-site generator: Astro 5** — static by default, islands
+  architecture for the few interactive bits (language toggle,
+  per-article sidebar), first-class Markdown/MDX, builds to plain HTML
+  for Cloudflare Pages.
+- **Styling: Tailwind CSS v4 (Oxide)** — design tokens for colour (sober
+  palette: deep green + stone grey, *not* red-white-green nationalism),
+  Hungarian-diacritic-safe serif body (Source Serif 4 or Literata),
+  geometric sans headings (Geist or Inter).
+- **Typography rules:** large type, generous leading, no emoji, no stock
+  photography, no decorative dividers. The dignity is in the restraint.
+- **Bilingual rendering:** Astro content collections per language;
+  toggle via View Transitions API for instant client-side switching.
+- **Search (v2):** Pagefind — on-device WASM full-text index, ~100 KB,
+  zero server.
+- **Analytics:** Cloudflare Web Analytics — cookieless, GDPR-compliant
+  by default, zero JS overhead when hosted on Cloudflare Pages.
+- **Deployment:** Cloudflare Pages, auto-build from `main` push,
+  preview URLs per PR. Domain attached via Cloudflare DNS.
 
 ### 9c. Repo layout for the site
 
 ```
-site/                       — new directory, self-contained Astro project
+site/                                Self-contained Astro project
+  ARCHITECTURE.md                   This subsection in long form + open hosting questions
   astro.config.mjs
   package.json
   src/
     pages/
-      index.astro           — hero + CTA
-      alkotmany.astro       — renders constitution.md
-      modszertan.astro      — methodology summary
-      forrasok.astro        — sources list
+      index.astro                   Hero + CTA + status snapshot
+      alkotmany/[slug].astro        One article page per article, HU/EN side
+      modszertan.astro              Methodology in Hungarian
+      forrasok.astro                Sources + acknowledgements
+      en/                           English mirror tree
     layouts/
       Base.astro
+      ArticlePage.astro
     content/
-      articles/             — symlinks or build-time copies of /articles/
+      articles-hu.config.ts         Pulls /translation/*.md at build time
+      articles-en.config.ts         Pulls /articles/*.md at build time
+    components/
+      LangToggle.astro
+      InspiredBySidebar.astro
   public/
     favicon.svg
+    og-card.png
 .github/workflows/
-  pages.yml                 — build + deploy
+  site-preview.yml                  Build PR previews (uploaded to CF Pages preview)
 ```
 
-The site reads from the existing `articles/`, `translation/`, `constitution.md`, `SOURCES.md` at build time — no duplication of content.
+`site/` reads directly from `articles/`, `translation/`, `constitution.md`,
+`SOURCES.md`, and `research/GLOSSARY.md` at build time — no content
+duplication.
 
 ### 9d. Out of scope (for now)
 
-- Comment system (GitHub issues already serve this role)
-- Full-text search (v2)
-- Translation beyond the existing Hungarian/English pair
-- Analytics (privacy-first; add later if and only if the community wants it)
+- Comment system on the site itself (GitHub issues fill this role).
+- Account / login flows.
+- Server-side rendering or any dynamic backend.
+- Non-EN / non-HU languages.
 
 ---
 
-## 10. Suggested API script
+## 10. Local-data query patterns
 
-For each article, the following pattern produces the comparative text needed.
+These are the canonical patterns for working with the local CCP files.
+Save outputs to `research/raw/` (gitignored) before further processing.
+
+### 10a. Latest in-force snapshot per country
+
+```python
+import pandas as pd
+
+df = pd.read_csv("data/characteristics/ccpcnc_v5.csv", low_memory=False)
+# Keep only currently-in-force constitutions, latest year per country.
+latest = (df[df["c_inforce"] == 1]
+            .sort_values("year")
+            .drop_duplicates("cowcode", keep="last"))
+print(latest.shape, latest["country"].nunique())
+```
+
+### 10b. Topic prevalence across all 193 in-force constitutions
+
+For any variable from the codebook (e.g. the constructive-no-confidence
+variable, the eternity-clause variable):
+
+```python
+# Example: "preamble" prevalence
+preamble_rate = (latest["preamble"]
+                   .value_counts(normalize=True)
+                   .sort_index())
+
+# Cross-tab with country score
+weights = pd.read_csv("research/country-weights-extract.csv")  # name → score
+m = latest.merge(weights, left_on="country", right_on="name", how="left")
+weighted = (m.groupby("preamble")["score"].mean(),
+            m.groupby("preamble").size())
+```
+
+### 10c. Provision durability across constitutional events
+
+```python
+chr_df = pd.read_csv("data/chronology/ccpcce_v6.csv")
+# All amendment events per country
+amends = chr_df[chr_df["evnttype"].str.lower() == "amendment"]
+# Within a constitutional system, the survival of a given clause
+# requires joining chronology with the characteristics rows for the
+# years bracketing each event and checking whether the variable
+# value flipped. Treat any flip as a "potentially contentious" signal
+# and inspect the original article text on Constitute.
+```
+
+The first-pass topic files in `research/topics/` already contain
+verbatim quotations from priority constitutions. *Before* hitting the
+Constitute API for new verbatim text, re-read the relevant topic file —
+the quote you need is likely already there.
+
+### 10d. The fallback Constitute API workflow
+
+For verbatim text *not* already in a topic file:
 
 ```python
 import requests
-
 BASE = "https://www.constituteproject.org/service"
 
-# Ranked EU primary pool (ranks 1–26 from §2c), score-ordered
+# Top 26 EU constitutions (score-ordered from research/country-weights.md)
 EU_PRIMARY = [
     "Ireland_1937", "Malta_1964", "Austria_1945", "Germany_1949",
     "Luxembourg_1868", "Finland_1999", "Slovenia_1991", "Slovakia_1992",
@@ -584,7 +692,6 @@ EU_PRIMARY = [
     "Bulgaria_1991", "Belgium_2014",
 ]
 
-# High-scoring non-EU democracies (ranks 27–37), consult where EU sources are silent
 NON_EU_SELECT = [
     "Switzerland_1999", "Iceland_1944", "Norway_1814",
     "New_Zealand_1986", "Canada_1982", "Australia_1901",
@@ -593,15 +700,15 @@ NON_EU_SELECT = [
 
 def get_topic_sections(topic_key, cons_ids):
     params = [("key", topic_key)] + [("cons_id", cid) for cid in cons_ids]
-    r = requests.get(f"{BASE}/sectionstopicsearch", params=params)
+    r = requests.get(f"{BASE}/sectionstopicsearch", params=params, timeout=60)
     r.raise_for_status()
     return r.json()
-
-# Example: get 'amend' sections from all EU primary constitutions
-results = get_topic_sections("amend", EU_PRIMARY)
 ```
 
-Save outputs to `research/raw/TOPIC_KEY.json` before processing. `research/raw/` is gitignored.
+Note: API IDs can lag behind the chronology (see the preamble topic
+file §1) — Slovakia and Slovenia in particular use version-stamped IDs
+(`Slovakia_2017`, `Slovenia_2016`) for topic queries. When `EU_PRIMARY`
+above fails, try the latest version from the `constitutions` index.
 
 ---
 
@@ -635,4 +742,108 @@ The *derived* scores, rankings, and tables in this PLAN.md are fine to publish �
 
 ---
 
-*Sources: Constitute Project (CC BY-NC 3.0); EIU Democracy Index 2024; Facebook Social Connectedness Index; PSW Cultural Distance Dataset 2024; PSW Religious Distance Dataset 2024 (2020 wave); IMF World Economic Outlook 2026; Comparative Constitutions Project v5/v6; V-Dem; Polity5.*
+## 12. Second-pass research methodology
+
+The first-pass topic files in `research/topics/` were built from priority
+constitutions (top-26 EU + select non-EU) using direct text extraction
+from the Constitute Project. The second pass extends that coverage to
+**all 193 in-force constitutions** using the local CCP datasets, with
+three goals:
+
+1. **Test SKELETON design choices against the universe.** For each
+   provision currently in `research/SKELETON.md`, compute its prevalence
+   across all in-force constitutions (raw and weighted by composite
+   score). Flag any choice that is present in fewer than 20% of the pool
+   without a strong durability or peer-quality argument.
+2. **Detect contentious flip-flops.** Use `ccpcce_v6.csv` to identify
+   constitutional systems where the relevant clause type has been added
+   *and later removed*, or added in some constitutions and rejected in
+   later replacements. STYLE.md forbids such provisions; if the SKELETON
+   contains one, surface it.
+3. **Surface omissions.** Identify provisions that appear in a large
+   majority of high-ranked EU constitutions but are absent from SKELETON
+   — candidates to add (subject to abuse-resistance scrutiny per §7).
+
+### 12a. Workflow per topic
+
+Each second-pass session reads the corresponding first-pass topic file
+and produces a `research/topics/{topic}-pass2.md` that **appends to**,
+rather than replaces, the first-pass file. The pass-2 file is a
+quantitative complement to the pass-1 qualitative analysis.
+
+Pass-2 structure (mirrors the first-pass topic files' header conventions):
+
+```
+# Topic NN — <name> (pass 2)
+
+*Quantitative complement to research/topics/<topic>.md.*
+*Source: data/characteristics/ccpcnc_v5.csv (CCP v5, Nov 2025) and
+data/chronology/ccpcce_v6.csv (CCP v6, Apr 2026). Both CC BY-NC 3.0.*
+
+## 1. Variables covered by this topic
+| CCP variable | Codebook section | Range / values |
+| ... |
+
+## 2. Prevalence in the in-force pool
+- Raw count of constitutions adopting each design pattern.
+- Weighted prevalence using research/country-weights.md.
+- Cross-tab by EU vs non-EU vs candidate.
+
+## 3. Provision durability (chronology evidence)
+- For each pattern in §2: counted additions, amendments, removals over
+  all constitutional events 1789–2025.
+- Specific systems where the pattern was adopted-then-repealed.
+
+## 4. SKELETON design check
+- For each article in SKELETON tagged with this topic:
+  - Stated design → prevalence cell in §2 → durability cell in §3 → verdict.
+- Flag any choice in <20% of weighted pool without strong justification.
+- Flag any contentious-flip-flop.
+
+## 5. Candidate additions
+- Provisions in ≥66% of weighted EU pool that are absent from SKELETON.
+- For each: abuse-resistance assessment (PLAN §7), proposed treatment.
+
+## 6. Updates needed
+- DECISIONS.md entries to add.
+- SKELETON.md edits to propose (do not apply; flag for human review).
+```
+
+### 12b. Inputs available to second-pass sessions
+
+Each second-pass session has access to:
+
+- The full local data: `data/characteristics/ccpcnc_v5.csv`,
+  `data/chronology/ccpcce_v6.csv`, plus the codebook PDFs.
+- The corresponding first-pass topic file under `research/topics/`.
+- `research/SKELETON.md`, `research/DECISIONS.md`,
+  `research/country-weights.md`.
+- The hungarian-baseline topic file.
+- Standard Python: pandas, duckdb-via-pandas, pypdf. No internet
+  required for the prevalence/durability layer.
+
+### 12c. Outputs and discipline
+
+- Primary output: `research/topics/{topic}-pass2.md`.
+- Updates to `research/HANDOFF.md` recording what flipped, what was
+  flagged, what needs a human decision.
+- *No* edits to SKELETON, STYLE, DECISIONS, or any article file
+  directly. Pass-2 surfaces; humans decide.
+- Commit with `research: pass-2 quantitative complement for <topic>`.
+
+### 12d. Sequencing
+
+All 16 topic pass-2 sessions are independent and may run in parallel.
+The batch runner (see `prompts/research/pass-2/README.md`) is designed
+for that. Expected duration per session with Opus 4.7 at max thinking
+effort: ~10–25 minutes wall-clock (each session reads ~50–200 MB of
+local CSV, runs a few dozen pandas pivots, and writes one Markdown
+file).
+
+After all 16 are complete, a final reconciliation pass — analogous to
+the 2026-05-28 scaffolding reconciliation — consolidates the flagged
+items into a single batch of decisions for human approval.
+
+---
+
+*Sources: Constitute Project (CC BY-NC 3.0); EIU Democracy Index 2024; Facebook Social Connectedness Index; PSW Cultural Distance Dataset 2024; PSW Religious Distance Dataset 2024 (2020 wave); IMF World Economic Outlook 2026; Comparative Constitutions Project Characteristics v5 (Nov 2025); Comparative Constitutions Project Chronology v6 (Apr 2026); V-Dem; Polity5.*

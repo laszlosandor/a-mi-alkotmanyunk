@@ -1,0 +1,127 @@
+# Claude Code Session: Article 49 — Powers and duties of the President
+
+## Session Name
+constitution-draft-49-president-powers
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-draft-49-president-powers
+
+---
+
+## Task
+
+Draft **Article 49: Powers and duties of the President** of the proposed Hungarian constitution.
+
+This article belongs to Part VI — The President of the Republic.
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/hungarian-baseline.md` — Hungarian constitutional history
+10. The following topic research files:
+    - `research/topics/the-executive.md`
+    - `research/topics/structure-of-government-separation-of-powers.md`
+11. Previously drafted articles in `articles/` that this article references:
+    - `articles/42-*.md` (Article 42)
+    - `articles/44-*.md` (Article 44)
+    - `articles/46-*.md` (Article 46)
+    - `articles/50-*.md` (Article 50)
+    - `articles/87-*.md` (Article 87)
+
+### Primary source constitutions (per SKELETON.md)
+
+(none specified)
+
+### Hungarian baseline use
+
+Hungarian constitutional tradition has a workable provision
+on this topic. Adapt and modernize rather than starting from
+scratch. The baseline file documents what to keep and what
+to discard.
+
+### Skeleton summary for this article
+
+> The President promulgates laws; concludes treaties (subject to Article 44); accredits and receives diplomatic representatives; awards state honours; exercises the power of pardon under conditions set by law; convenes the National Assembly in extraordinary session; and exercises further powers set out in this Constitution.
+
+### Drafting instructions
+
+Draft the article in `articles/49-president-powers.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 49
+title: Powers and duties of the President
+part: VI — The President of the Republic
+primary_sources:
+  []
+hungarian_baseline_used: True
+references_articles: [42, 44, 46, 50, 87]
+referenced_by_articles: [42, 46, 47]
+status: draft-v1
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+### Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks,
+for example:
+- A subagent to fetch the exact text of the primary source articles from the
+  Constitute Project and produce a brief comparison
+- A subagent to verify the draft does not contradict any existing article in
+  `articles/`
+- A subagent to check compatibility with current Hungarian ordinary law
+  (election code, criminal code, civil code, administrative procedure code,
+  cardinal Acts) and flag any provision that would invalidate existing law
+  that should reasonably survive
+
+Use your judgment about which parts benefit from parallel execution.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
+   plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+
+Commit with message: `feat(article-49): draft Powers and duties of the President`
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/49-president-powers.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 49 complete: Powers and duties of the President"
