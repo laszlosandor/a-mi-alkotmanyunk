@@ -420,6 +420,20 @@ Certain topics are not neutral for Hungary given constitutional history since 20
 
 ## 8. Topic-by-topic research schedule
 
+**Article numbering note.** This section uses the original 16-article phase outline used during the research phase. The full draft skeleton (`research/SKELETON.md`) refines this into 100 articles across 17 parts. The mapping is:
+
+| Phase | Phase article(s) | SKELETON article(s) |
+|---|---|---|
+| 1 | Arts 1–3 | Preamble + Arts 1–6 |
+| 2 | Arts 4–7 | Arts 7–36 |
+| 3 | Arts 8–9 | Arts 37–46 (plus Art 42a — Cardinal Acts) |
+| 4 | Arts 10–11 | Arts 47–58 |
+| 5 | Arts 12–13 | Arts 59–69 |
+| 6 | Arts 14–15 | Arts 70–85 |
+| 7 | Art 16 | Arts 95–96 |
+
+The phase labels in the schedule below refer to the original 16-article scheme.
+
 Articles are grouped into phases. Complete one phase before starting the next — later articles build on earlier ones.
 
 ### Phase 1 — Foundations (Articles 1–3)

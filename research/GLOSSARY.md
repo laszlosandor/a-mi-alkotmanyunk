@@ -9,7 +9,7 @@ The Hungarian column will be populated during the translation phase.
 |------|-------------------|-----------------|------------|
 | Hungary | The sovereign State whose constitution is set out in this document. | Magyarország | passim |
 | the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az Állam | passim |
-| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a Nép | 2, 47, 76 |
+| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a Nép | 2, 37, 76 |
 | this Constitution | The present document, in force from the date of its entry into force. | ez az Alkotmány | passim |
 | the Republic | Hungary as a parliamentary republic; equivalent to "Hungary" but emphasizing its form. | a Köztársaság | 1, 47 |
 | the Government | The cabinet of ministers led by the Prime Minister; the executive branch in its collective capacity. | a Kormány | passim |
@@ -35,6 +35,11 @@ The Hungarian column will be populated during the translation phase.
 | referendum | A direct vote of the People on a question of public importance, conducted under Article 76. | népszavazás | 76 |
 | legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 42, 77 |
 | local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 70, 71, 72, 73 |
+| Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés Elnöke | 42, 48 |
+| nationalities living in Hungary | Communities of Hungarian citizens identifying with a non-Hungarian national or ethnic community recognised under this Constitution and the law. | a Magyarországon élő nemzetiségek | 5, 84 |
+| municipality | The basic unit of local self-government in Hungary. | település | 71 |
+| county | The intermediate tier of local self-government in Hungary, between the municipality and the State. | megye | 71 |
+| Boundary Commission | The independent body responsible for the drawing of constituency boundaries. | Választókerületi Bizottság | 75 |
 
 ## Notes on terminology
 

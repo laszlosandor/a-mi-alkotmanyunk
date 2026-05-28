@@ -64,6 +64,9 @@ primary_sources:
   - country: EE
     article: 1
     why: "short and clear: independent and sovereign democratic republic"
+  - country: SK
+    article: 1
+    why: explicit ideological and religious neutrality clause (PLAN §7 watchlist)
 hungarian_baseline: yes
 length: short
 cross_refs_out: [2, 3]
@@ -72,7 +75,8 @@ cross_refs_in: []
 
 Establishes Hungary as an independent, democratic, parliamentary republic
 founded on the rule of law and on the inviolable dignity of the human person.
-Affirms the indivisibility of the State.
+The State is not bound to any ideology or to any religion. Affirms the
+indivisibility of the State.
 
 ```yaml
 id: 2
@@ -90,7 +94,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [76]
-cross_refs_in: []
+cross_refs_in: [1]
 ```
 
 Sovereignty belongs to the People, who exercise it directly through
@@ -125,8 +129,11 @@ id: 4
 slug: national-symbols-and-capital
 title: National symbols, capital, and official holidays
 part: I — Foundational Provisions
-topics: [preamble-and-state-identity]
+topics: [preamble-and-state-identity, misc-provisions]
 primary_sources:
+  - country: FR
+    article: 2
+    why: consolidated single-article model for symbols, capital, and motto
   - country: DE
     article: 22
     why: short, factual treatment of capital and flag
@@ -140,8 +147,8 @@ cross_refs_in: []
 ```
 
 Names the flag, coat of arms, and national anthem. Designates Budapest as the
-capital. Mentions the official currency only by reference to ordinary law.
-Lists the principal national holidays.
+capital. Lists the principal national holidays. Heraldic and technical detail
+is set out in a cardinal Act.
 
 ```yaml
 id: 5
@@ -183,7 +190,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [33]
-cross_refs_in: []
+cross_refs_in: [33]
 ```
 
 Establishes the principle of Hungarian citizenship, protection against
@@ -210,7 +217,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [24]
-cross_refs_in: []
+cross_refs_in: [24]
 ```
 
 Human dignity is inviolable. The State shall respect and protect it. All
@@ -256,7 +263,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [24]
-cross_refs_in: []
+cross_refs_in: [24]
 ```
 
 Every person has the right to life and to the integrity of person and mind.
@@ -350,7 +357,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [24]
-cross_refs_in: []
+cross_refs_in: [24]
 ```
 
 Every person has the right to freedom of thought, conscience, religion, and
@@ -541,7 +548,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [24]
-cross_refs_in: []
+cross_refs_in: [24]
 ```
 
 No person may be punished except on the basis of a law in force at the time
@@ -611,16 +618,23 @@ primary_sources:
   - country: EU CFR
     article: 52
     why: necessity and proportionality test in modern form
+  - country: ECHR
+    article: 15(2)
+    why: non-derogable rights floor
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [87, 88]
-cross_refs_in: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+cross_refs_out: [7, 9, 13, 21, 87, 88]
+cross_refs_in: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88]
 ```
 
 Fundamental rights may be limited only by law, in pursuit of a legitimate aim
 recognized by this Constitution, where the limitation is necessary and
 proportionate. The essential content of a fundamental right may not be
-restricted. Rights addressed to citizens are addressed to nationals of other
+restricted. Notwithstanding any state of exception declared under Article 87,
+the rights set out in Article 7 (human dignity), Article 9 (life and integrity,
+including the prohibition of torture), Article 13 (freedom of conscience and
+religion), and Article 21 (legality in criminal matters) may not be suspended
+or limited. Rights addressed to citizens are addressed to nationals of other
 member states of the European Union and to other foreigners only as expressly
 provided by this Constitution or by treaties binding on Hungary.
 
@@ -690,7 +704,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [19]
-cross_refs_in: []
+cross_refs_in: [19]
 ```
 
 Every person has the right to work, to freely chosen occupation, and to fair
@@ -955,7 +969,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [74]
-cross_refs_in: [37]
+cross_refs_in: [37, "42a", 74, 75, 95, 100]
 ```
 
 Members of the National Assembly are elected for a term of four years by
@@ -1027,7 +1041,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: []
+cross_refs_in: ["42a"]
 ```
 
 The National Assembly may establish standing and ad hoc committees. It may
@@ -1049,7 +1063,7 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline: yes
 length: long
-cross_refs_out: [43, 44, 49, 65]
+cross_refs_out: [43, 44, 49, 65, "42a"]
 cross_refs_in: []
 ```
 
@@ -1058,6 +1072,39 @@ by citizens under the conditions set out in Article 77. Laws are adopted by
 the National Assembly. The President of the Republic promulgates the law
 within fifteen days, or returns it to the National Assembly with reasoned
 objections.
+
+```yaml
+id: 42a
+slug: cardinal-acts
+title: Cardinal Acts
+part: V — The National Assembly
+topics: [the-legislature, structure-of-government-separation-of-powers]
+primary_sources:
+  - country: ES
+    article: 81
+    why: organic-law concept with a closed catalogue reserved by the Constitution itself
+  - country: DE
+    article: 79
+    why: distinction between ordinary and constitutional legislation; bounded supermajority entrenchment
+  - country: HU
+    article: "T (2011 Fundamental Law)"
+    why: cardinal-Act concept retained per hungarian-baseline §6e, but narrowed to a closed list
+hungarian_baseline: partial
+length: medium
+cross_refs_out: [38, 41, 68, 75, 87, 88, 89, 90, 93]
+cross_refs_in: [42]
+```
+
+A cardinal Act is a law adopted by a two-thirds majority of all members of
+the National Assembly. Cardinal Acts shall govern only the matters expressly
+reserved to them by this Constitution. The matters so reserved are: the
+electoral system (Article 38); the rules of the National Assembly's
+committees of inquiry (Article 41); the procedure of the Constitutional Court
+(Article 68); the rules of the National Election Commission (Article 75); the
+framework of states of exception (Articles 87 to 90); the rules of European
+Union participation (Article 93); and such other matters as this Constitution
+expressly designates. No subject may be made the object of a cardinal Act by
+ordinary law.
 
 ```yaml
 id: 43
@@ -1099,7 +1146,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [91, 92]
-cross_refs_in: [42]
+cross_refs_in: [42, 49]
 ```
 
 The President of the Republic represents Hungary in international relations
@@ -1146,7 +1193,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: [49, 56]
-cross_refs_in: []
+cross_refs_in: [49, 56]
 ```
 
 The term of the National Assembly ends with the convening of the new
@@ -1170,15 +1217,23 @@ primary_sources:
   - country: IT
     article: 83-85
     why: indirect election; representation function
+  - country: IE
+    article: 12
+    why: ceremonial presidency with codified reserve powers (top-ranked peer)
+  - country: FI
+    article: 54
+    why: oath of office before parliament; status formulation
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [48, 49]
-cross_refs_in: []
+cross_refs_in: [100]
 ```
 
 The President of the Republic is the head of state, represents the unity of
 the nation, and stands guardian for this Constitution. The President is
-elected by the National Assembly for a term of five years.
+elected by the National Assembly for a term of five years. Before assuming
+office the President takes the oath of office before the National Assembly;
+the text of the oath is set out in a cardinal Act.
 
 ```yaml
 id: 48
@@ -1212,14 +1267,14 @@ topics: [the-executive, structure-of-government-separation-of-powers]
 primary_sources:
   - country: DE
     article: 58-60
-    why: enumerated but limited powers; counter-signature
+    why: enumerated but limited powers; countersignature
   - country: IT
     article: 87
     why: representative function plus specific powers
 hungarian_baseline: yes
 length: long
 cross_refs_out: [42, 44, 46, 50, 87]
-cross_refs_in: [47]
+cross_refs_in: [42, 46, 47]
 ```
 
 The President promulgates laws; concludes treaties (subject to Article 44);
@@ -1231,26 +1286,26 @@ out in this Constitution.
 ```yaml
 id: 50
 slug: countersignature-and-accountability
-title: Counter-signature and accountability
+title: Countersignature and accountability
 part: VI — The President of the Republic
 topics: [the-executive, structure-of-government-separation-of-powers]
 primary_sources:
   - country: DE
     article: 58
-    why: counter-signature rule with enumerated exceptions
+    why: countersignature rule with enumerated exceptions
   - country: IT
     article: 89
-    why: counter-signature requirement with named exceptions
+    why: countersignature requirement with named exceptions
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
 cross_refs_in: [49]
 ```
 
-Acts of the President require the counter-signature of the Prime Minister or
+Acts of the President require the countersignature of the Prime Minister or
 the responsible Minister, except for acts expressly enumerated in this
-Constitution. Counter-signed acts engage the responsibility of the
-counter-signing member of the Government.
+Constitution. Countersigned acts engage the responsibility of the
+countersigning member of the Government.
 
 ```yaml
 id: 51
@@ -1310,10 +1365,13 @@ topics: [the-executive]
 primary_sources:
   - country: DE
     article: 63
-    why: Chancellor proposed by President and elected by Bundestag
+    why: Chancellor proposed by President and elected by Bundestag (three-stage procedure)
   - country: ES
     article: 99
-    why: investiture procedure with confidence vote
+    why: investiture procedure with confidence vote (two-month outer window)
+  - country: GR
+    article: 37
+    why: three-attempts-then-dissolution timing close to the synthesised 60-day window
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [54, 56]
@@ -1323,7 +1381,9 @@ cross_refs_in: []
 After parliamentary elections, the President proposes a candidate for Prime
 Minister to the National Assembly. The candidate is elected on the absolute
 majority of members. Failing election on three attempts within sixty days, the
-National Assembly is dissolved.
+National Assembly is dissolved. The sixty-day duration synthesises the German
+14-day stages and the Spanish two-month outer envelope, and may be refined in
+a cardinal Act.
 
 ```yaml
 id: 54
@@ -1384,10 +1444,13 @@ primary_sources:
   - country: ES
     article: 113
     why: also constructive, with detailed procedure
+  - country: PL
+    article: 158
+    why: widely-spreading-and-durable adoption of the constructive mechanism
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [46]
-cross_refs_in: [45]
+cross_refs_in: [45, 53]
 ```
 
 The National Assembly may express no confidence in the Prime Minister only
@@ -1595,16 +1658,19 @@ title: Status and composition of the Constitutional Court
 part: IX — The Constitutional Court
 topics: [the-judiciary-and-constitutional-court]
 primary_sources:
+  - country: HU
+    article: "24 (2011 Fundamental Law)"
+    why: 15-justice composition retained as the "kept" shell per hungarian-baseline §6e
   - country: DE
     article: 93-94
-    why: gold standard for constitutional adjudication
+    why: twelve-year non-renewable term; two-thirds election majority
   - country: ES
     article: 159
-    why: clear composition, qualifications, and term
+    why: staggered renewal by thirds every three years
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [66, 67]
-cross_refs_in: [3, 51]
+cross_refs_in: [3, 42, 51, 100]
 ```
 
 The Constitutional Court is the body that interprets and protects this
@@ -1649,7 +1715,7 @@ primary_sources:
 hungarian_baseline: yes
 length: long
 cross_refs_out: [68, 69]
-cross_refs_in: [3, 51]
+cross_refs_in: [3, 51, 65]
 ```
 
 The Constitutional Court rules on the conformity of laws and other legal
@@ -1674,7 +1740,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [67]
+cross_refs_in: [67, "42a"]
 ```
 
 Detailed rules of procedure are set out in a cardinal Act. Every person whose
@@ -1830,7 +1896,7 @@ right to vote and to stand for election is set out in Article 22 and in law.
 ```yaml
 id: 75
 slug: electoral-administration
-title: Electoral administration
+title: Electoral administration and constituency delimitation
 part: XI — Elections and Direct Democracy
 topics: [elections-and-referenda, ombudsman-and-oversight-bodies]
 primary_sources:
@@ -1840,15 +1906,27 @@ primary_sources:
   - country: PL
     article: "100, 101"
     why: independent administration plus electoral disputes
+  - country: IE
+    article: "Constituency Commission Act (statutory floor, constitutionalised)"
+    why: independent boundary commission (PLAN §7 watchlist)
+  - country: NL
+    article: 53
+    why: independent constituency design within parliamentary control
 hungarian_baseline: partial
-length: short
-cross_refs_out: []
-cross_refs_in: [74]
+length: medium
+cross_refs_out: [38]
+cross_refs_in: [74, "42a"]
 ```
 
 Elections and referenda are administered by an independent National Election
 Commission. The Commission's composition guarantees its independence from
-political authorities, as set out in a cardinal Act.
+political authorities, as set out in a cardinal Act. The drawing of
+constituency boundaries is conducted by an independent Boundary Commission
+established under the same Act, on the basis of population and
+territorial-coherence criteria fixed by this Constitution. Any cardinal Act
+regulating the electoral system, including constituency boundaries, takes
+effect no earlier than one year after its promulgation; it may not be amended
+within twelve months before a general election.
 
 ```yaml
 id: 76
@@ -1857,9 +1935,15 @@ title: Referendum
 part: XI — Elections and Direct Democracy
 topics: [elections-and-referenda]
 primary_sources:
+  - country: HU
+    article: "8 (2011 Fundamental Law)"
+    why: existing Hungarian quorum and exclusions retained (hungarian-baseline §6e)
   - country: IT
     article: 75
     why: abrogative referendum with quorum
+  - country: IE
+    article: 47
+    why: cleanest referendum model in the peer pool
   - country: CH
     article: "various"
     why: mature direct democracy as inspiration, scaled down
@@ -2002,6 +2086,9 @@ title: The State Audit Office
 part: XII — Public Finances
 topics: [public-finances-and-fiscal-rules, ombudsman-and-oversight-bodies]
 primary_sources:
+  - country: AT
+    article: 122
+    why: Rechnungshof — 12-year non-renewable presidential term, parliamentary election
   - country: DE
     article: 114
     why: independent audit of federal finances
@@ -2129,16 +2216,16 @@ title: Declaration of states of exception
 part: XIV — National Defence and Emergency Powers
 topics: [emergency-powers]
 primary_sources:
-  - country: DE
-    article: "80a, 115a"
-    why: graduated states of exception with parliamentary control
   - country: ES
     article: 116
-    why: three states with different majorities and durations
+    why: three-tier model (alarm / exception / siege) — directly adopted
+  - country: DE
+    article: "80a, 115a, 115c-115k"
+    why: graduated parliamentary controls; Joint Committee design as fall-back; non-derogable rights floor
 hungarian_baseline: partial
 length: long
 cross_refs_out: [88, 89, 90]
-cross_refs_in: [24, 49, 86]
+cross_refs_in: [24, 49, 86, 95]
 ```
 
 The National Assembly may declare a state of war, a state of emergency, or
@@ -2163,7 +2250,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [24, 89]
-cross_refs_in: [87]
+cross_refs_in: [87, "42a"]
 ```
 
 During a state of exception, the Government may take measures necessary to
@@ -2174,8 +2261,8 @@ of exception.
 
 ```yaml
 id: 89
-slug: limitations-and-oversight-during-emergency
-title: Limitations and oversight during emergency
+slug: limitations-and-oversight-during-state-of-exception
+title: Limitations and oversight during a state of exception
 part: XIV — National Defence and Emergency Powers
 topics: [emergency-powers, the-judiciary-and-constitutional-court, ombudsman-and-oversight-bodies]
 primary_sources:
@@ -2184,11 +2271,11 @@ primary_sources:
     why: Constitutional Court continues to function
   - country: PT
     article: 19
-    why: limits on duration and content of emergency
+    why: limits on duration and content of a state of exception
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [87, 88]
+cross_refs_in: [87, 88, "42a"]
 ```
 
 The Constitutional Court continues to exercise its full jurisdiction during
@@ -2211,7 +2298,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [87]
+cross_refs_in: [87, "42a"]
 ```
 
 A state of exception terminates upon expiry of its term, upon decision of
@@ -2284,7 +2371,7 @@ primary_sources:
 hungarian_baseline: yes
 length: long
 cross_refs_out: []
-cross_refs_in: []
+cross_refs_in: ["42a"]
 ```
 
 Hungary participates in the European Union for the purpose of the common
@@ -2330,21 +2417,29 @@ topics: [amendment-procedures]
 primary_sources:
   - country: DE
     article: 79(1)-(2)
-    why: clear procedure with super-majority
+    why: clear procedure with super-majority; coupling to eternity clause
   - country: ES
     article: 167-168
-    why: tiered procedures depending on content
+    why: tiered procedures (selective referendum for core or total revision)
+  - country: IE
+    article: 46-47
+    why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [96]
+cross_refs_out: [38, 87, 96]
 cross_refs_in: []
 ```
 
 This Constitution may be amended on the initiative of the President, the
 Government, or one-fifth of the members of the National Assembly. An
-amendment requires the adoption by a two-thirds majority of all members of
-the National Assembly in two successive readings separated by at least sixty
-days.
+amendment requires adoption by a two-thirds majority of all members of the
+National Assembly in two successive readings separated by at least sixty
+days. Where an amendment affects the provisions enumerated in Article 96
+(other than to extend their protection), or alters this Article 95, or alters
+Article 38 (electoral system), it shall in addition be submitted to a
+national referendum and is adopted only if approved by a majority of valid
+votes representing at least one-third of the electorate. No amendment may be
+initiated or adopted during a state of exception.
 
 ```yaml
 id: 96
@@ -2454,14 +2549,21 @@ primary_sources:
     article: "Articles 292-299"
     why: detailed transitional regime
   - country: ES
-    article: "Transitional Provisions"
-    why: enumerated specific transitional rules
+    article: "Transitional Provision 9"
+    why: staggered first appointments to the Constitutional Court
+  - country: PL
+    article: "236-243"
+    why: institutional bridging plus deadlines
 hungarian_baseline: partial
 length: medium
-cross_refs_out: []
+cross_refs_out: [38, 47, 65]
 cross_refs_in: []
 ```
 
-Specific transitional measures necessary for the orderly application of this
-Constitution are set out in a cardinal Act adopted with the same majority
-as required for the adoption of this Constitution.
+Detailed transitional measures bridging the institutions, offices, and laws
+existing on the day this Constitution enters into force are set out in a
+cardinal Act adopted with the same majority required for the adoption of
+this Constitution. The cardinal Act shall provide for the staggered first
+appointments to the Constitutional Court (Article 65), the first election of
+the President under this Constitution (Article 47), and the first general
+election of the National Assembly (Article 38).

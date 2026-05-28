@@ -7,6 +7,11 @@ This file exists to catch broken references (Article A says "as provided in
 Article B" but Article B no longer covers that) and to guide consistency
 between coupled articles.
 
+**Authority rule.** `cross_refs_out` in `SKELETON.md` is the authoritative
+direction (the drafter writing an article makes an active claim about which
+other articles it references). `cross_refs_in` and the tables below are
+mechanically derived from those `cross_refs_out` values.
+
 ## Outbound references (article references → which articles)
 
 Format: `Source Article → Target Article(s) : nature of reference`
@@ -35,7 +40,7 @@ Format: `Source Article → Target Article(s) : nature of reference`
 | 21 | 24 | legality subject to general limitations |
 | 22 | 74, 76 | political rights detailed in elections and referendum |
 | 23 | 83 | good administration linked to Commissioner |
-| 24 | 87, 88 | limitations referenced by emergency framework |
+| 24 | 7, 9, 13, 21, 87, 88 | non-derogable rights enumeration; emergency framework limits |
 | 29 | 30 | family linked to child rights |
 | 30 | 29 | child rights linked to family |
 | 31 | 8 | special protection within equality framework |
@@ -43,7 +48,8 @@ Format: `Source Article → Target Article(s) : nature of reference`
 | 35 | 34 | asylum linked to foreigners |
 | 37 | 38, 39 | composition detailed in election and member status |
 | 38 | 74 | election under electoral principles |
-| 42 | 43, 44, 49, 65 | legislative process linked to budget, treaties, presidential review, constitutional review |
+| 42 | 43, 44, 49, 65, 42a | legislative process linked to budget, treaties, presidential review, constitutional review, cardinal-Act regime |
+| 42a | 38, 41, 68, 75, 87, 88, 89, 90, 93 | closed list of cardinal-Act subjects |
 | 43 | 79 | budget procedure detailed in finance article |
 | 44 | 91, 92 | treaty ratification linked to international law articles |
 | 45 | 56, 57 | oversight linked to no-confidence and government powers |
@@ -62,52 +68,84 @@ Format: `Source Article → Target Article(s) : nature of reference`
 | 70 | 71, 72 | local government structure |
 | 72 | 73 | competences linked to finance |
 | 74 | 38, 75 | electoral principles linked to assembly election and administration |
+| 75 | 38 | electoral-system cycle floor coupling |
 | 78 | 79, 80, 81, 82 | finance principles to specific institutions |
 | 87 | 88, 89, 90 | emergency declaration to powers, oversight, termination |
 | 91 | 92 | international law in general linked to treaties |
 | 93 | (none — self-contained) | EU clause |
-| 95 | 96 | amendment procedure linked to material limits |
+| 95 | 38, 87, 96 | amendment procedure: referendum-trigger references to electoral system; bar on amendment during emergency; coupling to material limits |
+| 100 | 38, 47, 65 | transitional measures bridge first elections of NA, President, and Constitutional Court |
 
 ## Inbound references (who references which article)
 
 | Article | Referenced by |
 |---------|---------------|
-| 2 | 76 |
+| 2 | 1, 76 |
+| 3 | 1 |
 | 6 | 33 |
+| 7 | 24 |
 | 8 | 5, 31 |
-| 12 | 84 |
+| 9 | 24 |
+| 12 | 11 |
+| 13 | 24 |
+| 21 | 24 |
 | 22 | 74, 76 |
 | 23 | 83 |
-| 24 | 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 87, 88 |
+| 24 | 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88 |
 | 27 | 19 |
 | 29 | 30 |
 | 30 | 29 |
+| 33 | 6 |
 | 34 | 35 |
-| 38 | 37, 74 |
+| 35 | 34 |
+| 38 | 37, 42a, 74, 75, 95, 100 |
 | 39 | 37 |
-| 42 | 49, 77 |
-| 43 | 79 |
-| 44 | 92 |
-| 46 | 56 |
-| 47 | 65 (impeachment) |
-| 49 | 45 |
+| 41 | 42a |
+| 42 | 49 |
+| 42a | 42 |
+| 43 | 42, 79 |
+| 44 | 42, 49, 92 |
+| 46 | 49, 56 |
+| 47 | 100 |
+| 48 | 47 |
+| 49 | 42, 46, 47 |
+| 50 | 49 |
 | 52 | 53, 54, 55 |
 | 53 | 56 |
-| 55 | 52 |
-| 56 | 45 |
+| 54 | 52, 53 |
+| 55 | 52, 54 |
+| 56 | 45, 53 |
 | 59 | 20 |
-| 60 | 20 |
-| 65 | 3, 51 |
-| 67 | 3, 51 |
-| 70 | 71, 72, 73 |
-| 76 | 2 |
-| 78 | 79, 80, 81, 82 |
+| 60 | 20, 59 |
+| 61 | 59 |
+| 62 | 59, 61 |
+| 65 | 3, 42, 51, 100 |
+| 66 | 65 |
+| 67 | 3, 51, 65 |
+| 68 | 42a, 67 |
+| 69 | 67 |
+| 71 | 70 |
+| 72 | 70 |
+| 73 | 72 |
+| 74 | 22 |
+| 75 | 42a, 74 |
+| 76 | 2, 22 |
+| 77 | 42 |
+| 78 | — |
+| 79 | 43, 78 |
+| 80 | 78 |
+| 81 | 78 |
+| 82 | 78 |
 | 83 | 23 |
 | 84 | 12 |
-| 86 | 87 |
-| 87 | 24, 49, 88, 89, 90 |
-| 92 | 44 |
-| 95 | (none — self-contained) |
+| 86 | — |
+| 87 | 24, 42a, 49, 86, 95 |
+| 88 | 24, 42a, 87 |
+| 89 | 42a, 87, 88 |
+| 90 | 42a, 87 |
+| 92 | 44, 91 |
+| 93 | 42a |
+| 95 | — |
 | 96 | 95 |
 
 ## High-coupling articles
@@ -115,15 +153,27 @@ Format: `Source Article → Target Article(s) : nature of reference`
 Articles below have many references in and out. Drafting changes to these
 should trigger an immediate cross-reference audit.
 
-- **Article 24** (general limitations): referenced by all rights articles
-- **Article 65, 67** (Constitutional Court): referenced by rule-of-law,
-  presidential removal, individual complaint
-- **Article 87, 88** (emergency): coupled with limitation framework
-- **Article 76** (referendum): coupled with sovereignty and political rights
+- **Article 24** (general limitations and non-derogable floor): referenced
+  by all rights articles 7–21 and by Art 88 (emergency); refers back to
+  Arts 7, 9, 13, 21 (non-derogable enumeration) and to Arts 87–88.
+- **Article 42a** (cardinal-Act scope): references every article whose
+  subject matter is reserved to cardinal Act (38, 41, 68, 75, 87–90, 93).
+- **Article 65, 67** (Constitutional Court): referenced by rule-of-law (3),
+  presidential removal (51), individual complaint (68), transitional
+  measures (100).
+- **Article 87, 88** (emergency): coupled with limitation framework (24),
+  presidential powers (49), armed forces (86), amendment bar (95).
+- **Article 76** (referendum): coupled with sovereignty (2) and political
+  rights (22).
+- **Article 95** (amendment): now references 38 (electoral system),
+  87 (no amendment during emergency), and 96 (material limits).
 
 ## Articles that intentionally have no cross-references
 
 - Article 4 (national symbols) — self-contained
-- Article 93 (EU clause) — deliberately not coupled with general international-law
-  clause because the EU relationship is sui generis
-- Article 95 (amendment procedure) — self-contained other than reference to 96
+- Article 93 (EU clause) outbound — deliberately not coupled with the
+  general international-law clause because the EU relationship is sui
+  generis. Inbound reference from Art 42a is mechanical (cardinal-Act
+  reservation).
+- Article 78 outbound — public-finance principles; the specific
+  institutions reference 78 inbound, not vice versa.

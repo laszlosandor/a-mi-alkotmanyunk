@@ -380,6 +380,8 @@ The new draft's Art. 16 should combine at least two of these: an explicit unamen
 
 ## 9. Drafting implications
 
+**Article numbering note.** The drafting implications below are stated in the original 16-article phase outline used during research. The full draft skeleton (`research/SKELETON.md`) refines this into 100 articles across 17 parts. The mapping is: Phase 1 Arts 1–3 → SKELETON Preamble + Arts 1–6; Phase 2 Arts 4–7 → SKELETON Arts 7–36; Phase 3 Arts 8–9 → SKELETON Arts 37–46 (plus Art 42a — Cardinal Acts); Phase 4 Arts 10–11 → SKELETON Arts 47–58; Phase 5 Arts 12–13 → SKELETON Arts 59–69; Phase 6 Arts 14–15 → SKELETON Arts 70–85; Phase 7 Art 16 → SKELETON Arts 95–96.
+
 1. **Art. 1 preamble**: civic framing per PLAN §4a; the only usable Hungarian founding reference is 1848. 1989 is usable as continuity. 1222, 1514, 1867, 1920, 1949, and 2011 are not.
 2. **Art. 2 (human dignity)**: anchor on the 1989 text and the Sólyom Court's "invisible constitution" line, Germany Art. 1 as comparative anchor.
 3. **Art. 3 (EU and international law)**: 2011 Art. E is a usable starting point.
