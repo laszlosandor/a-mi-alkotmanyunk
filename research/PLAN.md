@@ -835,7 +835,7 @@ Each second-pass session has access to:
 
 All 16 topic pass-2 sessions are independent and may run in parallel.
 The batch runner (see `prompts/research/pass-2/README.md`) is designed
-for that. Expected duration per session with Opus 4.7 at max thinking
+for that. Expected duration per session with Opus 4.8 at max thinking
 effort: ~10–25 minutes wall-clock (each session reads ~50–200 MB of
 local CSV, runs a few dozen pandas pivots, and writes one Markdown
 file).

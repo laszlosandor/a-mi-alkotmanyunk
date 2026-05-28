@@ -1,12 +1,12 @@
 # Batch runner for pass-2 research
 
 The 16 second-pass research prompts in this folder are independent and
-can run in parallel. The user has stipulated **Claude Opus 4.7 at the
+can run in parallel. The user has stipulated **Claude Opus 4.8 at the
 "max" thinking-effort tier**.
 
 ## Estimated cost / time
 
-Per session (Opus 4.7, max effort, conservative estimate):
+Per session (Opus 4.8, max effort, conservative estimate):
 - Reads ~50–200 MB of local CSV (filtered, never loaded whole).
 - ~20–50 K input tokens (codebook excerpts, first-pass file, SKELETON).
 - ~15–40 K output tokens (the pass-2 file ranges 5–15 K words plus
@@ -24,8 +24,10 @@ Pick one. They are listed in order of operational simplicity.
 ### Option 1 — Headless `claude` CLI in a parallel shell loop (recommended)
 
 The same `claude` CLI you use interactively has a non-interactive mode
-(`claude -p` for "prompt" / "print"). Combined with `xargs -P 16` this
-is the simplest possible batch runner.
+(`claude -p` / `--print`). To dispatch all 16 in parallel without
+tripping the macOS `xargs: command line cannot be assembled, too long`
+error, keep the per-prompt logic in a tiny wrapper script and have
+xargs invoke that with just the filename:
 
 ```bash
 cd /Users/laszlosandor/Documents/GitHub/hungarian-constitution
@@ -35,34 +37,56 @@ ls prompts/research/pass-2/session-pass2-*.txt
 
 # Run all 16 in parallel.
 ls prompts/research/pass-2/session-pass2-*.txt | \
-  xargs -I{} -P 16 -n 1 bash -c '
-    name=$(basename "{}" .txt)
-    log="logs/pass2-${name}.log"
-    mkdir -p logs
-    echo "[$(date -Iseconds)] starting $name"
-    claude \
-        --model claude-opus-4-7-20260415 \
-        --max-thinking-tokens 32000 \
-        --print \
-        --output-format json \
-        < "{}" \
-        > "$log" 2>&1
-    echo "[$(date -Iseconds)] finished $name (exit $?)"
-  '
+  xargs -P 16 -n 1 scripts/run-pass2-one.sh
 ```
 
-Adjust the model identifier to match the Opus 4.7 alias your install
-exposes (`claude model list` to check). The exact `--max-thinking-tokens`
-budget for the "max" effort tier should match the published headline
-number for Opus 4.7 (currently 32 K or 64 K — confirm in `claude config
-show`).
+The wrapper (`scripts/run-pass2-one.sh`) is short and editable. It
+calls `claude --model claude-opus-4-8 --effort max --print
+--output-format json --dangerously-skip-permissions` against the prompt
+file passed as `$1` and tees stdout/stderr into `logs/pass2/`. Inspect
+the script to confirm the flags match your install — adjust the model
+alias (`claude model list` to check what's exposed locally) or remove
+`--dangerously-skip-permissions` if you prefer to confirm tool use
+interactively. `--effort` picks the thinking-effort tier; no explicit
+token budget is needed.
 
-Each session writes its output (the pass-2 file + HANDOFF append +
-commit) inside the same repo working tree. Because the sessions touch
-*different* output files (`research/topics/<topic>-pass2.md`), the only
-shared file they all write to is `research/HANDOFF.md`. Run them with
-`--allow-tools "Bash(git*)"` or queue the HANDOFF appends serially via
-a post-batch consolidator (see Step 3 below).
+**Why a separate script.** macOS `xargs` has a tight cap on the argv
+space when `-I{}` substitutes a multi-line `bash -c` payload. The
+previous version of this runner inlined the per-prompt logic and hit
+that cap. Extracting it to a script keeps xargs's substitution down to
+a single filename, which always fits.
+
+**Equivalent plain `for` loop** if you don't want xargs at all:
+
+```bash
+mkdir -p logs/pass2
+for prompt in prompts/research/pass-2/session-pass2-*.txt; do
+  scripts/run-pass2-one.sh "$prompt" &
+done
+wait
+echo "all 16 finished"
+```
+
+This forks 16 background `claude` processes in one go and waits for
+them. Same effect as `xargs -P 16`, with no xargs.
+
+**HANDOFF race condition.** Each session writes a different
+`research/topics/<topic>-pass2.md`, so those files do not collide. The
+only shared write target is `research/HANDOFF.md`, which Step 8 of
+`_TEMPLATE.md` instructs every session to append to. With 16 parallel
+appenders, interleaved writes are likely. Two clean responses:
+
+- *Recommended for first batch:* run sessions serially (`xargs -P 4` or
+  even `-P 1`) so HANDOFF appends are ordered. ~25 min serial → ~100 min
+  at `-P 4`, but no merge work afterwards.
+- *Fastest:* run `-P 16`, then `git diff research/HANDOFF.md` after the
+  batch and resolve any duplicate / interleaved entries manually. Each
+  session's append is 5–10 lines under a dated heading, so resolution
+  is quick.
+
+A future iteration of the pass-2 template could write per-session
+deltas to `research/handoff-pending/<topic>.md` and consolidate
+post-batch — see "Post-batch consolidation" below.
 
 ### Option 2 — GitHub Actions matrix
 
@@ -134,7 +158,7 @@ This is the option chosen if you want to inspect each session's output
 as it lands without setting up a CI pipeline.
 
 ```
-/batch model=opus-4.7 effort=max parallel=16 prompts=prompts/research/pass-2/session-pass2-*.txt
+/batch model=opus-4.8 effort=max parallel=16 prompts=prompts/research/pass-2/session-pass2-*.txt
 ```
 
 (Exact `/batch` flags depend on the runtime version. Check `/batch
@@ -157,42 +181,48 @@ Whichever runner is used, the post-batch step is the same:
 
 ## A minimal `run-pass2-session.py` for Option 2
 
+The pass-2 sessions need **read and write access to the repo** (read
+CCP CSVs, write `research/topics/<topic>-pass2.md`, append to HANDOFF,
+git-commit). The plain `anthropic` SDK does not expose
+Read/Write/Bash tools; the **Claude Agent SDK** does. Use the latter:
+
 ```python
 #!/usr/bin/env python3
-"""Run one pass-2 research session via the Anthropic SDK."""
-import sys, os, json
+"""Run one pass-2 research session via the Claude Agent SDK."""
+import sys, json
 from pathlib import Path
-from anthropic import Anthropic
+from claude_agent_sdk import Agent
 
 PROMPT_PATH = Path(sys.argv[1])
 prompt = PROMPT_PATH.read_text()
 
-client = Anthropic()  # ANTHROPIC_API_KEY from env
-
-# Opus 4.7 with max-effort thinking budget.
-resp = client.messages.create(
-    model="claude-opus-4-7-20260415",
-    max_tokens=64000,
-    thinking={"type": "enabled", "budget_tokens": 32000},
-    messages=[{"role": "user", "content": prompt}],
+# Opus 4.8 at max thinking effort. The Agent SDK accepts the same
+# --effort levels exposed by the CLI, so no explicit token budget is
+# needed — the SDK picks the current ceiling for the chosen model.
+agent = Agent(
+    model="claude-opus-4-8",
+    effort="max",
+    tools=["Read", "Write", "Edit", "Bash"],
+    permission_mode="acceptAll",     # unattended; review the diff afterwards
 )
+result = agent.run(prompt)
 
 # Persist transcript for audit
 out_dir = Path("logs/pass2")
 out_dir.mkdir(parents=True, exist_ok=True)
 out_dir.joinpath(PROMPT_PATH.stem + ".json").write_text(
-    json.dumps(resp.model_dump(), indent=2)
+    json.dumps(result.to_dict(), indent=2)
 )
 ```
 
-This version assumes the prompt is self-contained (which the pass-2
-prompts are — they reference local files by path, which the SDK
-session can read with its built-in file-read tool when enabled).
-For true read/write access (which the sessions need, since they write
-the output file and commit), use the **Claude Agent SDK** (`from
-claude_agent_sdk import …`) instead of the plain `anthropic` SDK; the
-Agent SDK exposes the same Read/Write/Bash tools the interactive CLI
-has.
+(Adjust `permission_mode` to `"prompt"` if you want interactive
+confirmation per tool call — incompatible with unattended GitHub
+Actions runs, but useful for the first session as a sanity check.)
+
+If you have no need to inspect transcripts and just want the side
+effects (the files on disk and the commits), the wrapper script
+`scripts/run-pass2-one.sh` is simpler — it shells out to the `claude`
+CLI and lets the CLI handle tools natively.
 
 ## What to do if a session fails
 
@@ -201,10 +231,8 @@ to HANDOFF. To re-run a failed session:
 
 ```bash
 # Re-run session 07 only
-claude --model claude-opus-4-7-20260415 \
-       --max-thinking-tokens 32000 \
-       --print \
-    < prompts/research/pass-2/session-pass2-07-the-judiciary-and-constitutional-court.txt
+scripts/run-pass2-one.sh \
+    prompts/research/pass-2/session-pass2-07-the-judiciary-and-constitutional-court.txt
 ```
 
 The pass-2 prompts are idempotent at the file level — re-running
