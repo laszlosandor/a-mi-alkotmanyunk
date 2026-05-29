@@ -107,6 +107,39 @@ Decisions made during the 2026-05-28 reconciliation pass — no longer open:
 
 Add or revise these before the relevant batch is drafted.
 
+## 2026-05-29 — Pass-2 quantitative findings for preamble-and-state-identity
+
+Output: `research/topics/preamble-and-state-identity-pass2.md` (CCP v5 + v6,
+N = 200 in-force constitutions). Scope: Preamble, Articles 1, 2, 4, 5.
+
+- **Outliers flagged: none.** Every testable in-scope design choice is
+  Mainstream or Defensible-minority in the weighted-EU pool and durable. The
+  flip-flop-prone provisions (`GOD`, `SOCIALSM`, `MARKET`, `PREVCOND`,
+  `FIGURES`) are the very ones SKELETON/DECISIONS already exclude — pass-2
+  corroborates the exclusions.
+- **Strongest positives:** religious neutrality (`OFFREL`=3/`SEPREL`=1) is 53%
+  weighted-EU with **zero** reversals in the in-force pool; minority-language
+  protection (`LANGPROT`) is the fastest-spreading provision (+40 since 1990);
+  rule of law (58% EUw, +53) and human dignity (72% EUw, +41) both mainstream
+  and rising.
+- **Candidate additions: none.** Every ≥66%-EU provision is already placed.
+- **Hostile-witness flags:** (1) any *historical-conditions narrative* in the
+  Preamble is a 12%-EUw, high-churn choice (`PREVCOND` is the most-shed
+  preamble element) — keep the history clause minimal; (2) `GOD` is the
+  most-removed identity provision (Netherlands 2002, Luxembourg 1983, France
+  1884 within still-in-force texts) — omission is trend-aligned, but 7 EU
+  states still mention God; (3) the 2011 Avowal's named figures sit at 0% EU
+  prevalence.
+- **Coding gaps (untestable here):** popular sovereignty / source of authority
+  (Article 2 core), coat of arms and national holidays (Article 4), "indivisibility"
+  of the state (Article 1), Hungarian Sign Language (Article 5). CCP v5 does not
+  code these; surfaced, not resolved.
+- **Open questions for human decision:** (1) render Article 1 "indivisible" as
+  the codeable "unitary" (37% EUw) or keep "indivisible"? (2) constitutionalise
+  national holidays (Article 4) despite no comparative coding? (3) retain the
+  "ideology" limb of the Article 1 neutrality clause (near-unique to Slovakia)
+  or rely on religious neutrality alone (Mainstream)?
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
