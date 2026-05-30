@@ -140,6 +140,59 @@ N = 200 in-force constitutions). Scope: Preamble, Articles 1, 2, 4, 5.
   "ideology" limb of the Article 1 neutrality clause (near-unique to Slovakia)
   or rely on religious neutrality alone (Mainstream)?
 
+## 2026-05-30 — Pass-2 quantitative findings for social-and-economic-rights
+
+Output: `research/topics/social-and-economic-rights-pass2.md` (CCP v5 + v6,
+N = 200 in-force constitutions). Scope: Articles 18, 19, 25, 26, 27, 28, 29, 30,
+31, 32.
+
+- **Outliers flagged: none.** Every *testable* in-scope design choice is
+  Mainstream or Defensible-minority in the weighted-EU pool and durable. No
+  contentious flip-flop in the decision-relevant sense (the large all-time repeal
+  counts are 19th-century and post-communist regime replacement / socialist-wording
+  shedding, not peer within-system repeals).
+- **Strongest positive:** the environment clause (Art 32) is the single
+  fastest-spreading provision in the topic — `ENV` 88% EUw and **+63 countries
+  since 1990**. Trade-union freedom (`JOINTRDE` 77% EUw) and education (`EDUCATE`
+  96% EUw) are anchor-grade and near-immovable. Expropriation (`EXPROP`) and the
+  forced-labour prohibition (`SLAVE`) have ~0 post-1990 repeals.
+- **Candidate additions: none clear the ≥66%-EU bar.** Every ≥66%-EU provision is
+  already placed (property, expropriation, education, environment, trade unions).
+  Housing (`SHELTER` 19% EUw) and consumer protection (`CONRIGHT` 19% EUw) remain
+  **below the bar** — the existing open questions stand; pass-2 adds only that
+  neither is a prevalence-driven "must-add" (both are trajectory-and-first-pass
+  calls). Hungary already codes a housing state-aim (`96`).
+- **Dominant coding caveat:** CCP codes in the *subjective-right* register;
+  content framed as a *state duty/objective* (the Nordic/German register, and much
+  of Hungary's own text) is coded `96`, so rates systematically understate
+  prevalence for health, social security, family, child protection, housing, and
+  natural resources.
+- **Hostile-witness flags:** (1) **Art 29** — the marriage/family **definition**
+  choice (protect without defining; forms to ordinary law) is the abuse-resistance
+  core (PLAN §7, first-pass §4e) but is **not measurable** in CCP: gendered
+  definitions incl. Hungary's own are coded `96`, and only 2 EU states code a
+  "man-and-woman" *right*. (2) **Art 27** — Hungary's 2011 text **dropped** the
+  explicit just-remuneration right the 1949 text had; and the strongest welfare
+  states (Finland's 1999 Constitution — the first-pass #1 model) code health,
+  remuneration, and compulsory education as **state duties, not subjective
+  rights**, in mild tension with the 2026-05-18 "individual rights + obligations"
+  decision. (3) **Art 28** — `FINSUP_4` (parenthood support) is the churniest
+  welfare clause (22 post-1990 repeals + 53 additions); argues for principle-level
+  contingency list with details in ordinary law. (4) **Art 18** — "adequate"
+  compensation is the least-used coded standard (8% EUw); EU mode is "fair/just"
+  then "full".
+- **Coding gaps (untestable here):** social-function-of-property qualifier
+  (Art 18); right-to-work / full-employment duty (Art 27); solidarity & personal
+  contribution (Art 28); marriage/family definition (Art 29); best-interests
+  standard (Art 30); autonomy/inclusion framing for disability & elderly (Art 31);
+  cultural heritage & future-generations (Art 32). All governed by the first-pass
+  qualitative file.
+- **Open questions for human decision:** (1) housing — add a state-objective
+  clause (ES Art 47 / PT Art 65) or keep out? (2) consumer protection — add a short
+  state objective (ES Art 51 / PT Art 60) or rely on EU law? (3) Art 27 register —
+  subjective-right pitch vs a duty-pitched limb for full employment / fair pay,
+  given the highest-quality welfare comparators use the duty register.
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
