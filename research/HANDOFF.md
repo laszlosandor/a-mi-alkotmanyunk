@@ -241,6 +241,66 @@ Output: `research/topics/structure-of-government-separation-of-powers-pass2.md`
   election? (2) Art 42a — comparative case supports the cardinal-Act *category*;
   the *closed list* rests purely on the Hungarian abuse record, not on prevalence.
 
+## 2026-05-31 — Pass-2 quantitative findings for the-legislature
+
+Output: `research/topics/the-legislature-pass2.md` (CCP v5 + v6, N = 200 in-force
+constitutions). Scope: Articles 37, 38, 39, 40, 41, 42, 42a, 43, 44, 45, 46.
+Articles 37, 42a, 45 carry their canonical structural treatment in topic 04; this
+file is the legislature-internal layer (immunity, term, electoral-system
+specification, sessions/quorum/committees, initiative, promulgation/override,
+budget and treaty special processes, dissolution).
+
+- **Outliers flagged: none.** No in-scope SKELETON choice is <20% EUw or a ≥3-peer
+  flip-flop. Nine of eleven articles' testable choices are Mainstream + durable;
+  two are Defensible-minority (Art 42 citizen-initiative limb 34% EUw; Art 42a
+  organic law 29% EUw per topic 04).
+- **Strongest finding is POSITIVE and points at the existing text, not the
+  SKELETON — Art 39 immunity.** All 26 EU members code `IMMUNITY`=2 (**Limited**,
+  100% EUw); absolute immunity is 0% EUw and 1% of 200. **Hungary alone codes
+  Absolute (`1`) — a broadening its own 2011 Fundamental Law introduced over the
+  Limited 1949/1989 position** (CCP HU trajectory: 1949 limited → 2011 absolute).
+  SKELETON Art 39's waivable/consent model rejoins the EU-universal Limited
+  category, reverses the 2011 broadening, and runs with the only modern reform
+  direction (Ukraine 1996 absolute→limited). *Caveat:* the **waiver threshold**
+  (the real abuse lever, SE/FI 5/6) is **uncoded** — set it explicitly.
+- **Other anchor-grade positives:** four-year term 69% EUw **and** the post-1990
+  peer convergence point (EE, LV, LT, TW all reset to 4 — Art 38); special budget
+  process 92% EUw (Art 43); promulgation `LEGAPP` 76% EUw and rock-stable (1 change
+  ever, 0 modern — Art 42); member initiative 100% EUw (Art 42); legislature
+  approves treaties 70% EUw (Art 44); committees 84% EUw, public sessions 84% EUw
+  (Art 40/41); HoS dissolves 85% EUw (Art 46). **Zero modern within-system peer
+  removals on every adopt/deny legislature variable** (§3b) — the whole Part V
+  toolkit is durable where adopted.
+- **Art 42 override mechanics support the no-absolute-veto design:** among EU
+  states specifying an override threshold, simple/absolute majority dominates and a
+  **supermajority override is essentially unique to Poland (3/5), 4% EUw** — no
+  peer locks ordinary law behind a supermajority override.
+- **Moves toward the EU norm that pass-2 corroborates:** adding committees of
+  inquiry (Art 41 — `INVEXE` 62% EUw, `HU=98` lacks it); constitutionalising the
+  electoral system (Art 38 — 63% EUw specify it, `HU LHELSYS=90` does not).
+- **Candidate addition (one, marginal):** public/open sessions (`PUBMEET` 84% EUw)
+  — SKELETON Art 40 does not explicitly state sittings are public; pro-accountability,
+  no downside; **defer to human** (may be left to rules of procedure or covered
+  elsewhere). No other ≥66%-EU legislature provision is missing.
+- **Hostile-witness flags:** (1) **Art 38 PR floor** is the 63%-EUw majority
+  static position but runs with the *Western* current, not the post-communist one
+  — Bulgaria, Lithuania, Romania all moved their electoral systems *out* of the
+  constitution into ordinary law (§3c); and `LHELSYS` does not code PR vs
+  majoritarian. (2) **Art 42 citizen initiative** is a 34%-EUw minority (durable,
+  +20 post-1990 — rising, not a flip-flop). (3) **Art 42a** breadth still uncoded
+  (topic 04).
+- **Coding gaps (untestable here):** free mandate (37); immunity **waiver
+  threshold** (39 — the genuine abuse lever); self-adopted rules + "majority of
+  votes cast" default (40); closed-list breadth of cardinal Acts (42a); budget
+  rollover (43); conditional/cooling-off dissolution limits (46); constructive
+  no-confidence (45→56). All governed by the first-pass file.
+- **Open questions for human decision:** (1) Art 39 — set the immunity **waiver
+  threshold** (uncoded; first-pass recommends SE/FI 5/6 against politicised
+  prosecution). (2) Art 42 — keep the citizen-initiative limb (34% EUw, rising)?
+  (3) Art 38 — keep constitutionalising "proportional or mixed" despite the split
+  post-communist trend? (4) Art 40 — add an explicit public-sessions clause
+  (`PUBMEET` 84% EUw) or confirm it is covered elsewhere?
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
