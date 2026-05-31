@@ -193,6 +193,54 @@ N = 200 in-force constitutions). Scope: Articles 18, 19, 25, 26, 27, 28, 29, 30,
   subjective-right pitch vs a duty-pitched limb for full employment / fair pay,
   given the highest-quality welfare comparators use the duty register.
 
+## 2026-05-30 — Pass-2 quantitative findings for structure-of-government-separation-of-powers
+
+Output: `research/topics/structure-of-government-separation-of-powers-pass2.md`
+(CCP v5 + v6, N = 200 in-force constitutions). Scope: Articles 1, 2, 3, 37, 42a,
+45, 47, 49, 50, 52, 59.
+
+- **Outliers flagged: none.** No in-scope choice is <20% EUw or a ≥3-peer
+  flip-flop. Nine of eleven articles' testable choices are Mainstream + durable;
+  two are Defensible-minority (Art 42a, Art 47).
+- **Strongest positives:** the **constitutional court** (`JUDCRTS_2`/`INTERP_2`
+  76% EUw) has **zero peer within-system removals ever** and is the
+  fastest-spreading institution in the topic (+46 / +45 since 1990) — anchor-grade
+  for Arts 3, 59. Parliamentary accountability is EU-concentrated and durable:
+  government-dismissability 88% EUw, no-confidence 80% EUw, collective
+  responsibility 89% EUw, interpellation 80% EUw (Art 45). Dual-executive
+  parliamentary structure 92% EUw (Arts 1, 52); judicial independence 80% EUw,
+  no peer removal (Art 59); 5-yr presidential term ~75% of EU presidencies and
+  oath 93% EUw (Art 47).
+- **Candidate additions: none.** Every ≥66%-EU structural provision is already
+  placed. The one ≥50% omission — presidential **decree** power (`HOSDEC` 56% EUw)
+  — is omitted **on purpose**; decree power is the most-stripped HoS power in the
+  modern peer set (Latvia, Poland, Montenegro, Ukraine within-system; net-negative
+  post-1990), so SKELETON Art 49's omission is a positive, evidence-backed restraint
+  (Hungary's current text codes `HOSDEC=1`).
+- **Hostile-witness flags:** (1) **Art 47** — indirect presidential election is a
+  **35%-EUw minority** among the 20 EU republics (direct election is 65%) **and**
+  runs against the post-1990 current: 27 constitutions switched to **direct**
+  election vs 8 to indirect, with peers Bulgaria, Romania, Lithuania, Poland,
+  Finland, Czechia, Slovakia all moving to direct; only Estonia went indirect. The
+  CCP figure padding the "indirect" count (Czech Republic) is **stale** — Czechia
+  switched to direct in 2013. Still Defensible (every ceremonial-president
+  republic — DE, IT, GR, EE, LV, MT — keeps indirect, none reversed; DECISIONS
+  rival-mandate rationale), but it is the deliberate counter-current choice. (2)
+  **Art 42a** — `SPECLEG_1` (organic law, 29% EUw, durable) validates the cardinal-Act
+  *category* but is **blind to breadth**; the closed-list abuse-resistance discipline
+  is uncodeable and rests on first-pass §9c/§10c, hungarian-baseline §6f, PLAN §7.
+- **Coding gaps (untestable here):** separation-of-powers clause (Arts 1, 3),
+  popular sovereignty / source of authority (Art 2), constitutional-supremacy
+  clause (Art 3), **countersignature** (Art 50 — zero codebook hits, entirely
+  untestable), free legislative mandate (Art 37), the **constructive** variant of
+  no-confidence (Art 45), dissolution free-vs-conditional limits (Art 49/46). CCP
+  codes mechanics, not these principles; all governed by the first-pass file.
+- **Open questions for human decision:** (1) Art 47 — retain indirect presidential
+  election (minority + trend-bucking, but principled and durable in the
+  ceremonial-president cluster) or reconsider given the strong peer move to direct
+  election? (2) Art 42a — comparative case supports the cardinal-Act *category*;
+  the *closed list* rests purely on the Hungarian abuse record, not on prevalence.
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
