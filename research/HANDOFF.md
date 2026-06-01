@@ -301,6 +301,72 @@ budget and treaty special processes, dissolution).
   post-communist trend? (4) Art 40 — add an explicit public-sessions clause
   (`PUBMEET` 84% EUw) or confirm it is covered elsewhere?
 
+## 2026-05-31 — Pass-2 quantitative findings for the-executive
+
+Output: `research/topics/the-executive-pass2.md` (CCP v5 + v6, N = 200 in-force
+constitutions). Scope: the 15 articles tagged `the-executive` — Articles 45, 46,
+47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 86. (The session's "Article 11" is
+the legacy Phase-4 "Government & PM" label; SKELETON id 11 is a privacy article and
+is **not** in scope.) Articles 45, 47, 49, 50, 52 carry their canonical structural
+treatment in topic 04; this file adds the executive-internal layer (HoS
+term-limit/succession/removal, government formation, PM/ministers, no-confidence
+machinery, government regulation, civil service, armed forces).
+
+- **Outliers flagged: none.** No in-scope SKELETON choice is <20% EUw or a ≥3-peer
+  flip-flop. Eleven of fifteen articles' testable choices are Mainstream + durable;
+  four are Defensible-minority (Art 47, Art 51 court-trier, Art 57 coded
+  regulation, Art 58 merit limb).
+- **Strongest *new* finding is POSITIVE — Article 51 removal architecture.** Removal
+  of the President **by the Constitutional Court** on a **2/3 parliamentary
+  initiative** for **constitutional violation / serious offence** matches the durable
+  EU-republic impeachment model cell-for-cell: removal provisions exist in **100% of
+  EU republics** (`HOSDISS`), first-chamber initiative 60% EUw (EU-rep)
+  (`HOSPDISS_2`), **Const.-Court-as-trier 34% EUw (EU-rep)** (`HOSADISS_8`) with
+  **zero peer removals and +10 net post-1990**. Hungary already codes every limb;
+  the court-tried adopters (BG, HR, CZ, DE, IT, SK, SI) are Art 51's DE Art 61 / IT
+  Art 90 source family.
+- **Article 48 two-term cap is doubly safe:** 81% of EU republics cap the presidency
+  at two terms (`HOSTERML`∈2,4) and **no peer weakened a term limit post-1990** (the
+  modern moves ran *toward* limits — Serbia, Lithuania, South Africa 5→capped);
+  explicit no-limit is 0% of EU republics. (HU codes `=2` two-total; DE source codes
+  `=4` two-successive — a drafting nuance inside the consensus.)
+- **Other anchor-grade positives (zero modern within-system peer removals on every
+  one):** promulgation `LEGAPP` 76% EUw (0 changes ever) and overridable veto
+  `OVERRIDE` 56% EUw (Art 49); pardon `HOSPARD` 96% EUw (Art 49); government
+  dismissable `HOGDISS` 88% EUw + no-confidence ground 80% EUw + first-chamber
+  proposer 77% EUw (Arts 45/56); multi-body HoG investiture `HOGELECT`=4 88% EUw,
+  with BG & RO having **moved into** it post-1990 (Art 53); cabinet 100% EUw + any
+  collective-responsibility 89% EUw (Arts 52/55); armed forces 100% EUw (Art 86);
+  lawful-administration `ILLADMIN` 56% EUw, +23 post-1990 (Art 58).
+- **Decree restraint corroborated (cross-ref topic 04):** `HOSDEC` (Art 49) is the
+  only **net-negative** executive power (−2 post-1990; peer-stripped Ukraine
+  within-system, Latvia/Poland/Montenegro/Serbia by omission). SKELETON's omission
+  is trend-aligned and drops a power Hungary's text carries (`HU HOSDEC=1`).
+- **Candidate additions: none clear the ≥66%-EU bar** — every ≥66%-EU executive
+  provision is already placed. Two *uncoded*, first-pass-recommended items surfaced
+  for the human: an explicit **caretaker-government continuity clause** (Art 53) and
+  a **numeric cabinet cap** (Ireland 7–15, Art 55).
+- **Hostile-witness flags:** (1) **Art 47** indirect presidential election — 35% EUw
+  among EU republics **and** trend-bucking (9 peer moves to direct vs 2 to indirect
+  post-1990; Czech "indirect" code is stale), shared with topic 04 §6b. (2) **Art 51
+  / Art 57 / Art 58** are Defensible minorities (court-trier 34% EUw; coded
+  regulation 38% EUw; merit civil service 19% EUw) — each durable, each already
+  Hungary's coding, none a flip-flop. (3) **Art 86** — `COMCHIEF` codes the *office*
+  (HoS 76% EUw vs civilian-minister 16% EUw, the DE/DK/NL/SE cluster), not the
+  "civilian command" *principle*; if the German Art 65a civilian-defence-minister
+  model is intended specifically, it is the 16%-EUw `COMCHIEF`=96 path and should be
+  stated in terms.
+- **Coding gaps (untestable here):** countersignature (Art 50 — zero codebook hits);
+  the **constructive** qualifier on no-confidence (Art 56); PM *Richtlinienkompetenz*
+  (Art 54); numeric cabinet cap (Art 55); formation timing + caretaker rule (Art 53);
+  conditional dissolution limits (Art 46); civil-service political neutrality (Art
+  58). All governed by the first-pass file.
+- **Open questions for human decision:** (1) Art 47 — retain indirect election
+  (minority + trend-bucking but principled/durable) or reconsider? (2) Art 53 — add
+  an explicit caretaker-government clause (uncoded; first-pass §15.2)? (3) Art 55 —
+  adopt the Irish 7–15 cabinet cap (uncoded import)? (4) Art 48 — make the
+  successive-vs-total two-term rule explicit (DE `=4` vs HU `=2`)?
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
