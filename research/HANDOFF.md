@@ -367,6 +367,66 @@ machinery, government regulation, civil service, armed forces).
   adopt the Irish 7–15 cabinet cap (uncoded import)? (4) Art 48 — make the
   successive-vs-total two-term rule explicit (DE `=4` vs HU `=2`)?
 
+## 2026-06-01 — Pass-2 quantitative findings for the-judiciary-and-constitutional-court
+
+Output: `research/topics/the-judiciary-and-constitutional-court-pass2.md` (CCP v5 + v6,
+N = 197 in-force constitutions; 18 defunct historical states dropped — 3 fewer than
+prior sessions' 200, the GDR/Czechoslovakia/Yemen-PR, immaterial to rates). Scope:
+Articles 3, 20, 51, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 89.
+
+- **Outliers flagged: none.** No in-scope choice is <20 % EUw *and* the durability
+  axis is clean across the whole topic. Most testable choices are Mainstream; four are
+  Defensible-minority (Art 51 court-trier 41 % EUw; Art 66 term/election; Art 67
+  party-constitutionality 34 % EUw; Art 68 individual complaint).
+- **Durability is the strongest single result and it is entirely POSITIVE.** Across
+  **every** in-scope variable, the count of **within-system amendment removals among
+  the 26 EU peers is ZERO**. The only all-time amendment removals are authoritarian
+  episodes (South Korea 1962/72, Belarus 1996, Ukraine 1994, Iran 1989, Bangladesh
+  2014) — all non-EU. The constitutional court (`JUDCRTS_2`/`INTERP_2` 75.7 % EUw,
+  +81 additions) and judicial independence (`JUDIND` 80.0 % EUw, +85, **no amendment
+  removal ever**) are anchor-grade for Arts 59/65/67.
+- **A positive that points at the existing text — Art 62.** `JC` (judicial council)
+  is the topic's fastest riser (+91). **Hungary's own panel shows `JC` 1 → 2 at 2011**
+  — the 2011 Fundamental Law abolished the constitutional judicial-council provision
+  (the OBH single-president model). SKELETON Art 62 **reverses this** and rejoins the
+  63.3 % EUw norm (council in ordinary-judge selection 52.6 % EUw). HU still codes `JC`=2.
+- **Hostile-witness flags (all prevalence-, not durability-driven):**
+  (1) **Art 66 — 12-year CC term is near-unique.** Among 20 EU CC-states only Slovakia
+  codes 12 (`CONTERM`=12, 5.4 % EUw); the EU norm is **9 years** (9 states, 43.3 % EUw).
+  The 12-year term is a **2011 HU innovation** (`CONTERM` 0→12 at 2011) kept as the
+  shell. Defensible (German 12-yr lives in the BVerfGG so DE codes `CONTERM`=0;
+  non-renewable + staggered) but counter-norm. (2) **Art 66 — pure NA-2/3 election:**
+  legislature-in-CC-selection is the EU majority (56.3 % EUw) so mainstream by
+  prevalence, but judiciary/council involvement is only 18.5 % EUw and first-pass §3c
+  warns pure single-chamber 2/3 is the 2010–14 failure mode. **The 2/3 threshold and
+  the staggering are both UNCODED** — CCP cannot verify the load-bearing safeguards.
+  (3) **Art 63 — NA-elected Prosecutor General** is an 11.3 % EUw minority and runs
+  *against hungarian-baseline §5b* (which says relocate the office); the 9-yr
+  non-renewable term (7.2 % EUw-coded) is the insulation. (4) **Art 61 — retirement
+  age "set by law"** is the EU plurality (58.2 % EUw) but is *looser* than Hungary's own
+  `JUDRETIR`=3 coding and re-opens the 2012 (C-286/12) vector; constitutionalising the
+  age is 37.8 % EUw and first-pass-preferred (§3i).
+- **Candidate additions: none clear the ≥66 %-EU bar** — every ≥66 % EUw judiciary
+  provision is already placed. Abuse-resistance items surfaced as *defer to human*:
+  closed CC-removal-grounds list (`CONREM`=1, 27.6 % EUw, SI/HR/SK/LT/BG; lift from the
+  Art 68 cardinal Act into Art 65/66?); constitutional retirement-age floor (Art 61);
+  judicial salary protection (`JUDSAL` 11.4 % EUw — recommend *not* adding on prevalence).
+- **Coding caveats (untestable here):** `AMPARO` codes only the Latin-American writ
+  (1/26 EU), **not** the Verfassungsbeschwerde — Art 68 individual complaint is a coding
+  gap (best proxy `CHALLEG_8` 26.8 % EUw); CCP codes the *decision* threshold
+  (`UNCONPER`), never the **appointment** supermajority (Art 66); no variable for
+  constitutional supremacy (Art 3), the legal profession (Art 64), term staggering
+  (Art 66), the case-allocation/jurisdiction-floor anti-stripping clauses (first-pass
+  §3g/§5b), or the "CC continues during emergency" principle (Art 89 — `CONPOW_5` 7.4 %
+  EUw codes only an enumerated power, a measurement artefact not an outlier).
+- **Open questions for human decision:** (1) Art 66 — 12-yr vs the 9-yr EU norm + 1/3
+  rotation? (2) Art 66 — is pure NA-2/3 election enough, or add a judicial nomination
+  gate (tri-thirds, 18.5 % EUw but first-pass-preferred)? (3) Art 63 — retain
+  NA-2/3-elected prosecutor (against baseline §5b) or relocate? (4) Art 61 —
+  constitutionalise the retirement age? (5) Arts 65/66/68 — lift a closed CC-removal
+  list into the Constitution? (6) Art 67 — add ex-ante treaty review (`CONPOW_6` 30.4 %
+  EUw, rising, zero removals) and/or dissent-opinion publication?
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
