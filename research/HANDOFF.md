@@ -544,6 +544,61 @@ commission), and `REFEREN`/`INITIAT` split the referendum question — the popul
   open? (3) Art 77 — record the Ukraine-2004 removal in the durability note? (4) optional
   campaign-finance principle clause?
 
+## 2026-06-02 — Pass-2 quantitative findings for emergency-powers
+
+Source `research/topics/emergency-powers-pass2.md`. Universe N=200 in-force
+(identical to topics 01/03/04/05/06/08/09). Scope: Articles **87, 88, 89, 90**.
+CCP's **Executive → Emergency** module (codebook pp. 49–52) + **War and Foreign
+Policy** (pp. 114–115) + **Military** (pp. 152–153) cover the emergency *frame*
+well, but the abuse-resistance *machinery* of Arts 89–90 (judicial review during
+emergency, maximum duration, renewal caps, the supermajority and 15-day
+confirmation thresholds, the non-derogable floor) is **uncoded** — first-pass file
+governs there. Four coding caveats drive every reading: (1) `EMDECL` codes a
+**single primary declarer**, flattening multi-tier systems — ES/GR/PT/PL/SI pair an
+executive declarer with First-Chamber approval, so "legislature declares" is 7% EUw
+but "legislature declares OR approves" is **60% EUw / 76% of regimes**; (2) Arts
+89–90 safeguards are uncoded (EM-module v185/v188 absent in v5); (3) `EMOTHER_2`
+(amendment-freeze) is an emergency-module checkbox that misses freezes placed in the
+amendment article (so 15% EUw is a floor); (4) `EMCOND_*` counts trigger conditions,
+not tiers — the 6→3 tier consolidation is not testable.
+
+- **Outliers flagged: none.** No in-scope choice is an Outlier on the evidence; no
+  ≥3-system within-system flip-flop anywhere on the coded surface.
+- **Mainstream.** A coded emergency regime (`EM` 81% EUw — only IE/AT/SE/IT/BE lack
+  one), rights-limitation (`EMRIGHTS` 69% EUw), the war trigger (`EMCOND_1` 57%),
+  armed forces named (`MILITARY` 100%), and — **once the single-declarer flattening
+  is corrected** — the National-Assembly-declares choice (legislative involvement
+  **60% EUw / 76% of EU regimes**). All durable with **zero genuine within-system
+  peer repeals** (`EM`, `EMRIGHTS`); Hungary already codes `HU`=1 on each.
+- **Defensible minority bordering Mainstream: Article 88's no-dissolution rule**
+  (`EMOTHER_1` 42% EUw / 52% among the 21 EU regimes; 11 adopters incl. DE/ES/PT/PL;
+  net +15; `HU`=1). **Hostile-witness correction:** the raw counter flagged 5 modern
+  peer removals, but **three reverted** (FR, MK, SI code 1 again today) → **one
+  genuine peer repeal (Lithuania)**, well below the flip-flop bar.
+- **SKELETON improves on the Hungarian baseline (Article 88).** Hungary still codes
+  the open-ended `EMOTHER_3` ("all necessary measures", **0% EU**, 2 genuine peer
+  repeals) and `EMOTHER_4` (HoS emergency decrees, **4% EU, net −2 contracting**, 2
+  genuine peer repeals — the 2020 *veszélyhelyzet* decree power). Article 88's
+  "necessary … as permitted by Article 24" formulation **removes both**; the EU pool
+  has shed exactly these two powers. The baseline, not SKELETON, is the outlier here.
+- **CCP-invisible but high-value (Articles 89, 90).** Constitutional Court review of
+  emergency measures (Art 89) and duration/renewal/termination (Art 90) have **no
+  CCP variable**; first-pass §1c/§1f governs (judicial review is *rare* in peer texts
+  — a Hungarian draft writing it in is slightly ahead of the pool, per DECISIONS
+  2026-05-18). Amendment-freeze (`EMOTHER_2`, Art 95) is 15% EUw but durable/spreading
+  (net +15, one genuine peer repeal France); SKELETON already adds it, moving HU 0→1.
+- **Candidate additions: none clear the ≥66%-EUw coded bar that SKELETON omits.** One
+  marginal item: explicit **commander-in-chief designation** (`COMCHIEF` 76% EUw,
+  `HU`=1) — Art 86 says "civilian command" but does not name the C-in-C. *Defer to
+  human.*
+- **Open questions for human decision:** (1) Article 87's **flat two-thirds
+  declaration threshold** is *stricter* than any coded peer bar (Greece/Slovakia
+  three-fifths, Spain absolute majority) and is uncoded — log the deliberate upward
+  departure? (2) Name the **commander-in-chief** in Art 86/President-powers (76% EUw)
+  or leave "civilian command" to the executive articles? (3) Record that the entire
+  Article 89–90 abuse-resistance layer rests on the first-pass file, not prevalence,
+  since CCP cannot see it?
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
