@@ -493,6 +493,57 @@ the governing evidence for Articles 71–73.
   record)? (3) Add subsidiarity (Art 70/72) and a Budapest special-status clause to
   Part X?
 
+## 2026-06-01 — Pass-2 quantitative findings for elections-and-referenda
+
+Source `research/topics/elections-and-referenda-pass2.md`. Universe N=200 in-force
+(identical to topics 01/03/04/05/06/08). Scope: Articles **22, 38, 74, 75, 76, 77**.
+CCP's **Elections** module (codebook pp. 99–110) + **First Chamber** electoral
+variables (pp. 54–57) cover the *principles* well, but the abuse-resistance machinery
+of Arts 75–77 (boundary-commission independence, electoral-law cycle lock, referendum
+exclusions, turnout quorum, signature thresholds) is **uncoded** — first-pass file
+governs there. Two coding nuances: `OVERSGHT` counts only a *dedicated* body (so PT
+codes "Neither", GR codes "other"; only ES of the first-pass trio registers a
+commission), and `REFEREN`/`INITIAT` split the referendum question — the popular
+(voter-triggered) referendum is coded under `INITIAT`, not `REFEREN`.
+
+- **Outliers flagged: none.** No in-scope choice is <20% EUw; no ≥3-system
+  within-system flip-flop anywhere on the coded surface.
+- **Mainstream (4 articles).** Universal suffrage (`VOTEUN` 76% EUw), secret ballot
+  (`FREEELEC` 87%), direct election (`LHSELECT_3` 100%), four-year term (`LHTERM`=4
+  69%), and the referendum mechanism (`REFEREN` 85%) are all ≥50% EUw, durable with
+  **zero modern within-system peer removals**, and already Hungary's coding (`HU`=1 on
+  each principle). Covers Arts 22, 38 (term/principles), 74, 76 (mechanism).
+- **Article 75's constitutional electoral commission is the topic's closest-to-Outlier
+  choice — a Defensible minority, flagged for the human reader.** `OVERSGHT`=1 is only
+  **20% EUw** (AT, LT, MT, ES, SE); a **72%-EUw majority codes "Neither"**, and
+  **Hungary itself codes `OVERSGHT`=4**, so Art 75 moves HU 4→1. It clears the
+  Outlier bar only because it is **durable where adopted (zero within-system repeals
+  ever, net +29 post-1990)** and is the explicit PLAN §7 / DECISIONS 2026-05-28 /
+  first-pass §5a abuse-resistance fix. The EU precedent is thinner than the first-pass
+  file implies (only Spain of PT/GR/ES registers).
+- **Two further Defensible minorities.** (i) Art 38's electoral-formula delegation
+  (`LHELSYS`=90, Hungary's code, the German "leave it to the cardinal Act" model; 63%
+  EUw name a formula in the text, but **"mixed" in the text = 0% EUw**, so authorising
+  mixed only in the cardinal Act is the right altitude). (ii) Art 77's citizens'
+  initiative (`INITIAT` 46% EUw, spreading +21, agenda-setting AT/FI model) — **one
+  modern within-system peer removal to note: Ukraine 1996→2004** (below the flip-flop
+  threshold).
+- **Correct omission confirmed by a live data signal:** compulsory voting (`COMPVOTE`
+  15% EUw and **net −3 post-1990**, with a Chile 1980→2009 within-system repeal) is the
+  only contracting provision in the topic; SKELETON does not adopt it (`HU`=2).
+- **Candidate additions: one clears the ≥66%-EUw bar.** **Constitutional voting age of
+  eighteen** (`VOTEMIN`=1, 73% EUw): Art 22 leaves age to "voting age … set by law" and
+  Hungary's baseline codes `VOTEMIN`=4 (adult/majority). Pinning 18 passes the
+  abuse-resistance test (removes franchise-age from simple-majority reach; first-pass
+  §2b / Denmark Art 29(2)). *Defer to human.* Campaign-finance (`CAMPPUBF` 8%,
+  `ELECTFIN` 12% EUw) stays below the bar — a principle clause is optional, not
+  prevalence-driven.
+- **Open questions for human decision:** (1) Art 75 — log the deliberate departure from
+  the 72%-EUw "leave it to organic law" majority for the constitutional electoral
+  commission? (2) Art 22 — constitutionalise "eighteen" (73% EUw) or keep "voting age"
+  open? (3) Art 77 — record the Ukraine-2004 removal in the durability note? (4) optional
+  campaign-finance principle clause?
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
