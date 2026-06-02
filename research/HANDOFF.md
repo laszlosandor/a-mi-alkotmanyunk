@@ -427,6 +427,72 @@ Articles 3, 20, 51, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 89.
   list into the Constitution? (6) Art 67 — add ex-ante treaty review (`CONPOW_6` 30.4 %
   EUw, rising, zero removals) and/or dissent-opinion publication?
 
+## 2026-06-01 — Pass-2 quantitative findings for local-government
+
+Output: `research/topics/local-government-pass2.md` (CCP v5 + v6, N = 200 in-force
+constitutions; same denominator as topics 01/03/04/05/06). Scope: Articles 70, 71,
+72, 73 (Part X). **Dominant caveat: CCP v5 has no local-government module.** The whole
+topic lives in one short *Federalism → General Structure* block (codebook pp. 97–98)
+built to describe federal architecture, so only **two** decision-relevant facts are
+coded — whether the constitution recognises a **local/municipal** tier (`federal_1`)
+and an **intermediate/regional** tier (`federal_2`). Everything that makes Part X
+load-bearing (elected councils, local competences, local taxes, own revenues, the
+funded-mandate/connectivity rule, legality-only supervision, court protection,
+ordinance power, boundary-change consent) is **uncoded**; the first-pass file remains
+the governing evidence for Articles 71–73.
+
+- **Outliers flagged: none.** No in-scope choice is <20 % EUw, and there is no
+  contentious flip-flop (nothing adopted-then-repealed in ≥3 peer systems) anywhere on
+  the topic's coded surface.
+- **Article 70 (local self-government) is the most strongly supported provision in the
+  topic — Mainstream.** Local-tier recognition (`federal_1`=1) is **100 % EUw** (all 26
+  EU members; the 41 raw non-recognising systems are all outside the peer pool), net
+  **+25** post-1990, with **zero peer within-system removals ever** (the sole
+  within-current-system 1→0 is non-peer Rwanda@2005). Hungary already codes `1` (since
+  1949).
+- **Article 71's two-tier naming is a Defensible majority that *strengthens* the
+  baseline.** True two-tier (`federal_1` & `federal_2`) is **53 % EUw** (14/26: AT, BE,
+  BG, CZ, FI, FR, DE, GR, IT, NL, PT, SK, SI, ES), durable where adopted — zero peer
+  within-system removals; the 3 all-time within-current-system 1→0 are non-peer
+  Armenia@2005, Rwanda@2005, North Korea@1998. **Hungary codes `federal_2`=0**
+  (unbroken since 1949; the county tier has never been a constitutionally-named unit),
+  so Art 71 ("divided into municipalities and counties") moves HU 0→1, joining the
+  majority. Preferred comparators Slovakia (Arts 64–65) and Slovenia code it explicitly.
+- **The one genuine design question for the human reader (Art 71):** name the counties
+  (Slovak model, `federal_2`=1, Art 71 as written) **vs.** constitutionalise only the
+  municipality and leave the upper tier to a cardinal Act (Polish/Irish model,
+  `federal_2`=0 — the "Belgian flexibility" of first-pass §6b). CCP's `federal_2`
+  *undercounts* two-tier practice — de-facto two-tier Ireland (rank 1), Poland (14),
+  Romania, Croatia all code 0 — which cuts in Art 71's favour, but the Polish path
+  stays well-precedented.
+- **Articles 72 and 73 are almost entirely uncoded.** The right to set local taxes, the
+  open-competence clause, the **financial connectivity rule** (funded mandates;
+  first-pass's *highest-yield* clause — FR 72-2, PL 167(4), EE 154(2)), and
+  **legality-only supervision** (Greece Art 102) sit outside CCP's lens. The closest
+  proxy — central review of subnational legislation (`fedrev`=1, 38 % EUw, HU=1) — does
+  **not** capture the load-bearing legality-only limit. Both clauses remain
+  first-pass-governed and are the topic's top abuse-resistance items.
+- **Negative check confirms a correct silence.** Autonomous-indigenous-groups
+  recognition (`federal_3`=1) is a 15 % EUw minority (BE, FI-Sámi, PT, SI); SKELETON has
+  none and HU codes 0. An accession-of-territory clause (`access`=1) is a 6 % EUw rarity
+  *contracting* among peers (France dropped its clause, within-system 1958→2000);
+  SKELETON correctly contains none — a quiet positive given the irredentism flag in
+  `hungarian-baseline.md` §1/§4.
+- **Candidate additions: none clear the ≥66 %-EU coded bar** — the only ≥66 % EUw
+  pattern is local-tier recognition (100 %), already in Art 70. Surfaced as
+  *defer-to-human* (all CCP-invisible; several counter named post-2010 abuse patterns
+  per first-pass §6d): (1) **boundary-change consent / local referendum** (EE 158,
+  BG 136(3)), absent from Arts 70–73; (2) **anti-targeting** — single-municipality laws
+  require local consent (Japan Art 95); (3) **subsidiarity** as the competence-assignment
+  principle (Italy Art 118); (4) **Budapest special-status** clause (Budapest is named
+  only in Art 6 symbols, with no Part X substance); (5) court protection + legal
+  personality, local-ordinance power, and an explicit EU-citizen local franchise.
+- **Open questions for human decision:** (1) Art 71 — name the county tier (Slovak) or
+  leave it to a cardinal Act (Polish)? (2) Add the boundary-consent and Japan-Art-95
+  anti-targeting clauses (no prevalence cell — the call rests on the qualitative
+  record)? (3) Add subsidiarity (Art 70/72) and a Budapest special-status clause to
+  Part X?
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
