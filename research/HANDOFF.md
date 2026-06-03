@@ -664,6 +664,73 @@ excludes circumstantial/procedural entrenchment (hence 37% EUw vs the first-pass
   self-entrenchment, and eternity-core content are uncoded and rest on the first-pass
   file, not prevalence?
 
+## 2026-06-03 — Pass-2 quantitative findings for eu-integration-and-international-law
+
+Scope: Articles **44** (treaty ratification, Part V) and **91, 92, 93, 94** (Part XV).
+Coded module: the CCP **International** block (codebook pp. 113–116) — `INTLAW`,
+`CUSTLAW`, `CUSTLAW2`, `INTORGS`, `HEADFORN`, `TREAT`, `TREATINI_*`, `TREATAP_*`,
+`TREATRVW`, `TREATST`. Same N = 200 in-force denominator as topics 01, 03–11.
+
+- **Headline caveat: CCP v5 has NO EU variable and no transfer-of-powers-threshold
+  variable.** The whole supranational question is coded by one generic binary
+  `INTORGS` ("provisions concerning international organizations", 96% EUw). **Article
+  93 — the only `length: long` article in scope and the substantive heart of the
+  topic — is therefore CCP-invisible beyond "a supranational clause exists":** the
+  two-thirds transfer, EU-law primacy/direct-effect, the cardinal-Act participation,
+  and the (deliberately omitted) identity reservation all have no variable and rest on
+  the first-pass file + DECISIONS 2026-05-18.
+
+- **Outliers flagged: none.** No in-scope choice is <20% EUw in substance or a
+  ≥3-system flip-flop. Durability is unusually clean: **zero EU within-system genuine
+  repeals on every relied-upon variable except one** (see Netherlands below).
+
+- **Mainstream (coded surface).** Art 44's three limbs: President *represents*
+  (`HEADFORN`=1 **83% EUw**), President *concludes* (`TREATINI_1` **64% EUw**),
+  Assembly *ratifies* (`TREATAP_4` **70% EUw**, any-legislative **88% EUw**) — Hungary
+  already codes all three. Art 92 treaties *part of legal order* (`TREAT` **100%
+  EUw**). Art 93/94 supranational clause (`INTORGS` **96% EUw**, sole EU non-adopter
+  **Malta** — exactly first-pass §5's flag; the topic's most durable/fastest-spreading
+  cell, net +22 post-1990, zero peer repeals).
+
+- **Defensible minorities, durable + undercounted.** (1) Art 92 treaty *primacy over
+  statute* (`TREATST`=1 **37% EUw literal**) — but **44% EUw code 98 (Not Specified)**
+  incl. the strongest monist systems (NL Art 94, DE), so treaty-over-statute precedence
+  is the modal *specified* rank and functionally far commoner than 37%; durable (net
+  +2, zero EU repeals); HU already codes it. (2) Art 91 customary law *part of legal
+  order* — existence `CUSTLAW`=1 **58% EUw** (Mainstream), but the directly-binding
+  *rank* (`CUSTLAW2`∈{1,2}) is **31% EUw** and the "superior to statute" variant
+  (=2) only **16% EUw** (DE, GR, SK, SI).
+
+- **Hostile-witness items surfaced.** (a) The **only genuine EU within-system repeal
+  in the topic**: the **Netherlands** moved treaty *initiation* off the head of state
+  in 2002 (`TREATINI_1`, net −2 post-1990) — one system, « the 3-system bar, against
+  Art 44's "President concludes". (b) **Hungary's 2011 text *downgraded* customary-law
+  rank `CUSTLAW2` 2 → 1** (1989 had "superior to statute"; first-pass §4.4 calls the
+  1989 wording "preferable"); SKELETON Art 91's "form part of the legal order" follows
+  the milder 2011 line, **not** the first-pass §4.3.E recommendation to restore primacy.
+  (c) `TREATAP_4` net −4 post-1990 is **bicameral checkbox recoding** (all 9 peers
+  retain any-legislative approval), not abandonment — same artefact as topic 11's
+  `AMNDAPCT`.
+
+- **Candidate additions: none clear the ≥66%-EUw bar that SKELETON omits.** Two
+  below-bar items for the human: (1) **pre-ratification treaty constitutionality
+  review** (`TREATRVW`=1 **49% EUw**, near-even split; HU codes 98 on the treaty
+  article though its CC holds the power under FL 24(2)(f); first-pass §4.3.F
+  recommended the France-54/Spain-95/Romania-11(3) model) — *defer to human*, keep
+  **prior** review distinct from the **posterior** identity review DECISIONS
+  2026-05-18 rejected; (2) **restore customary-law primacy** in Art 91 (`CUSTLAW2`=2,
+  16% EUw, first-pass §4.3.E recommended, HU's own 1989 rank) — *defer to human*.
+
+- **Open questions for human decision:** (1) Add pre-ratification treaty review to
+  Art 44/92, or record it as falling under the Constitutional Court's Art 68
+  jurisdiction? (2) Should Art 91 restore the 1989 "superior to statute" rank for
+  customary law (`CUSTLAW2`=2), or keep the milder 2011-style "part of the legal
+  order" (`CUSTLAW2`=1)? (3) Log that Article 93's entire substance is CCP-invisible
+  (no EU variable, no transfer threshold) so a future reader does not read CCP silence
+  as weak support? (4) Record that treaty primacy (`TREATST`=1, 37% EUw) is
+  undercounted — 44% EUw code 98 incl. NL/DE monist-by-other-route — so it is not read
+  as a rare provision?
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
