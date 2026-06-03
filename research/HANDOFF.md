@@ -599,6 +599,71 @@ not tiers — the 6→3 tier consolidation is not testable.
   Article 89–90 abuse-resistance layer rests on the first-pass file, not prevalence,
   since CCP cannot see it?
 
+## 2026-06-03 — Pass-2 quantitative findings for amendment-procedures
+
+Source `research/topics/amendment-procedures-pass2.md`. Universe N=200 in-force
+(identical to topics 01/03/04/05/06/08/09/10). Scope: Articles **95, 96** (Part
+XVI). CCP's **Amending** module (codebook pp. 21–23) is short — six base variables
+(`AMEND`, `UNAMEND`, `AMNDPROP_*`, `AMNDAPPR_*`, `AMNDAMAJ`, `AMNDAPCT`) — but the
+coded surface covers the *frame* well and the durability axis is unusually clean.
+Four coding caveats drive the reading: (1) `AMNDAPCT` is **double-gated**, so
+Germany and Austria (both 2/3) code `=99` NA — the 2/3 rule is 50% EUw literal,
+**~58% adjusted**; (2) `AMNDAPPR_8` (referendum) **undercounts conditional
+referenda** — Spain codes 0 despite its Art 168 mandatory core-revision referendum,
+so 51% EUw is a floor (≥55% with Spain); (3) the **temporal buffer (two
+readings/60 days), turnout floor (1/3 electorate), and self-entrenchment are
+uncoded**; (4) `UNAMEND` codes eternity-clause **existence only, not content**, and
+excludes circumstantial/procedural entrenchment (hence 37% EUw vs the first-pass
+"18/26 entrench something").
+
+- **Outliers flagged: none.** No in-scope choice is <20% EUw or a ≥3-system
+  flip-flop. Durability is the headline and it is **entirely positive: zero EU
+  within-system repeals on every relied-upon variable.**
+- **Mainstream (Article 95 spine).** A procedure (`AMEND` 100% EUw); the
+  **two-thirds threshold** (`AMNDAPCT`=3 50% literal / ~58% adjusted — modal, stable
+  where kept); member/First-Chamber **initiative** (`AMNDPROP_4` 70% EUw, +President
+  28% / Government 26%); and a **referendum route** (`AMNDAPPR_8` 51%/≥55% EUw).
+  Hungary already codes the 2/3 (stable since 1949) and the institutional initiative
+  (`HU`=1); SKELETON keeps both.
+- **The referendum is the fastest-spreading provision in the topic (`AMNDAPPR_8`
+  net +33 post-1990, zero EU repeals) and Hungary is the outlier for lacking it
+  entirely (`HU`=0).** SKELETON Art 95's *selective* referendum (mandatory only for
+  Art 96 / Art 95 / Art 38 changes) is the Austria/Poland/Spain-Art-168 conditional
+  model and moves HU `0 → 1`.
+- **Article 96 eternity clause is a Defensible minority that is strongly durable.**
+  `UNAMEND`=1 is **37% EUw** (10 EU: DE, LU, GR, PT, CZ, CY, RO, FR, IT, BE) but the
+  **single most-added entrenchment device** (net +18 post-1990, **zero EU
+  within-system repeals**; the one genuine peer repeal anywhere is non-EU South
+  Korea). HU has **never** had one (`UNAMEND`=2 in both 1949 and 2011); Art 96 takes
+  HU `2 → 1`. *Hostile-witness:* it IS a minority — 16/26 EU (incl. top-ranked IE,
+  FI, SE, DK, NL, ES, PL) rely on procedural entrenchment alone — so the warrant is
+  durability + abuse-resistance, not majority prevalence.
+- **The load-bearing Article 95 layers are CCP-invisible.** The **temporal buffer**,
+  the **one-third turnout floor**, and **self-entrenchment** have no CCP variable;
+  the **content** of Art 96's core (dignity, rule of law, democratic/parliamentary
+  character, CC jurisdiction) is uncoded (`UNAMEND` is existence-only). All rest on
+  the first-pass file and PLAN §7 — exactly the "single most important fix" of
+  hungarian-baseline §7.
+- **Hostile-witness on the threshold:** `AMNDAPCT`=3 is the **only net-contracting
+  cell** (−8 post-1990) — but **zero within-system peer repeals**; the decline is
+  across-system threshold recoding (mirrors topic 10's `WAR_4` net −10), not any
+  peer amending out of a 2/3 rule. No flip-flop.
+- **Candidate additions: none clear the ≥66%-EUw coded bar that SKELETON omits.**
+  Two below-bar items surfaced for the human: (1) **popular initiative**
+  (`AMNDPROP_8` 18% EUw, spreading +18, `HU`=0) — first-pass Layer 6 recommended a
+  Romanian/Swiss geographically-distributed route, abuse-resistance ambivalent;
+  *defer to human*; (2) **EU-membership entrenchment** in Art 96 (0 peers; first-pass
+  §5g recommended; "untested" bucket) — SKELETON omits it, matching the comparative
+  default; *defer to human*.
+- **Open questions for human decision:** (1) Art 95 — add a high-threshold
+  popular-initiative limb (18% EUw, rising, first-pass-recommended) or keep
+  institutional-only (82%-EUw majority + HU baseline)? (2) Art 96 — add EU membership
+  to the eternity core (0 peers, untested, but the central rule-of-law anchor)?
+  (3) Log that the 2/3 threshold's coded net −8 is recoding, not repeal, so it is not
+  read as a declining provision? (4) Record that the temporal buffer, turnout floor,
+  self-entrenchment, and eternity-core content are uncoded and rest on the first-pass
+  file, not prevalence?
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
