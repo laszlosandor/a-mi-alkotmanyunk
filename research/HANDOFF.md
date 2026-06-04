@@ -788,6 +788,71 @@ Snapshot N=200 (same denominator as topics 01, 03–12 pass-2). Output:
   (6) Log that Art 80's entire substance, Art 82's design, and Art 78's principles are
   CCP-invisible so a future reader does not read CCP silence as weak support.
 
+## 2026-06-04 — Pass-2 quantitative findings for ombudsman-and-oversight-bodies
+
+Scope: Articles **12** (Part II), **23** (Part II), **41** (Part V), **75** (Part XI),
+**81, 82** (Part XII), **83, 84, 85** (Part XIII), **89** (Part XIV). Snapshot N=200 (same
+denominator as topics 01, 03–13 pass-2). Output:
+`research/topics/ombudsman-and-oversight-bodies-pass2.md`. Numbers reproduced by re-running
+`logs/pass2_14_prevalence.py` and `logs/pass2_14_durability.py`.
+
+- **Well coded on existence, structurally blind on design.** CCP v5 has a dedicated
+  Regulatory & Oversight Bodies module, so "is this body in the text?" is answerable; but it
+  codes **no** appointment majority, term length, non-renewability, or removal rule. So the
+  **12-year/two-thirds audit presidency (Art 82)**, the **six-year/two-thirds ombudsman
+  (Art 83)**, and the **specialised-commissioner / media-authority composition (Arts 84–85)**
+  are testable only at "a body of this kind exists." First-pass + DECISIONS govern those.
+
+- **Outliers flagged: Article 85 (media-body limb) only.** `MEDCOM`=1 is **16% EUw** (GR, MT,
+  PL, PT) — below the 20% bar — but durable where adopted (net +25, zero peer repeals).
+  *Hostile-witness:* Hungary's `MEDCOM`=1 is the captured 2010 Media Council, and CCP cannot
+  tell a captured body from a pluralism-protecting one. Flagged for human review, **not**
+  recommended for removal. **No contentious flip-flop anywhere** in scope: the only genuine
+  current peer repeal is one Netherlands `INVEXE` checkbox recoding (Art 41), below the ≥3 bar.
+
+- **Mainstream + durable (coded backbones).** **Ombudsman** (Art 83) `OMBUDS`=1 **55% EUw**
+  (a floor — FR/EE/DK run functional ombudsmen coded 2), net **+38** post-1990, **zero genuine
+  peer repeals**, on the post-authoritarian-renewal adoption pattern Hungary's draft invokes.
+  **Right of petition** (Art 23) `PETITION`=1 **79% EUw** (only FI/IE/MT/SE omit). **Central
+  bank** (Art 81) `BANK`=1 **50% EUw**, durable (shared with topic 13). **Parliamentary
+  investigation** (Art 41) `INVEXE`=1 **62% EUw**.
+
+- **Two SKELETON omissions positively vindicated.** `HR`=1 (separate human-rights commission)
+  at **0% EUw** — every EU peer folds the HR function into the ombudsman, so SKELETON's unified
+  Commissioner (Art 83) + specialised commissioners (Art 84) is the EU-correct architecture; a
+  free-standing HR commission would be the outlier. `CC`=1 (counter-corruption commission) at
+  **0% EUw** — confirms omitting one and supports discarding the Sovereignty Protection Office
+  (hungarian-baseline §6f).
+
+- **Correction to topic 13 (public-finances pass-2 caveat 3).** That file reported an audit
+  body in **0 of 26 EU** `EXINST1` texts. A broader read finds an audit/control body named in
+  **8 of 26 EU** (Cyprus, Czech Republic, Estonia, Ireland, Latvia, Lithuania, Poland,
+  Slovakia) — topic 13's regex matched only *audit/accounts/comptroller/…* and missed the
+  "chamber of control / state controller / control office" phrasings. Existence is in fact
+  universal (first-pass §3.5); the 12-year/two-thirds design stays uncoded. Greece is the
+  **one** EU system whose `EXINST1` names a **data-protection authority**.
+
+- **Candidate additions: none clear the ≥66%-EUw bar that SKELETON omits.** The only in-scope
+  pattern above the bar is the right of petition (79% EUw), already in Art 23. No
+  prevalence-driven must-add.
+
+- **Open questions for human decision (all from §5/§6, none prevalence-driven):** (1) **Art 85
+  media authority** — keep the thin enabling clause, or write an explicit anti-capture design
+  (Portugal Art 39 co-option + South Africa §192 substantive pluralism mandate + staggered
+  terms + supermajority)? The single highest-stakes design gap in the topic; CCP codes only
+  existence and cannot adjudicate. (2) **Arts 12/84 data-protection authority** — name the
+  DPA's independence explicitly (Greece model, hardening against a repeat of **C-288/12**) or
+  leave it to Art 84's cardinal-Act commissioners? (3) **Art 82 audit term** — 12 years
+  (Austria 122, current draft) vs 9 years + judicial-independence analogue (Romania / Germany
+  114)? — the same open question topic 13 §5 flagged. (4) Add a **shared independence clause**
+  (South Africa §181 style) governing Arts 82–85 at once? (5) **Drafting reconciliation:**
+  Articles **84 and 85** both provide bodies "established by **cardinal Act**," but the
+  DECISIONS 2026-05-28 **Art 42a closed list** does **not** include specialised commissioners
+  or independent regulatory authorities — reconcile whether "cardinal Act" here means a true
+  two-thirds cardinal Act (needs an Art 42a entry) or an ordinary detailed Act. Same tension
+  topic 13 flagged for Arts 79–80. (6) Record the design / data-protection / emergency-oversight
+  (Art 89) CCP blind spots so a future reader does not read CCP silence as weak support.
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
