@@ -853,6 +853,69 @@ denominator as topics 01, 03–13 pass-2). Output:
   topic 13 flagged for Arts 79–80. (6) Record the design / data-protection / emergency-oversight
   (Art 89) CCP blind spots so a future reader does not read CCP silence as weak support.
 
+## 2026-06-04 — Pass-2 quantitative findings for transitional-provisions
+
+Scope: Articles **97, 98, 99, 100** (Part XVII — Final and Transitional Provisions). Snapshot
+N=200 (same denominator as topics 01, 03–14 pass-2). Output:
+`research/topics/transitional-provisions-pass2.md`. Numbers reproduced by re-running
+`logs/pass2_15_prevalence.py` and `logs/pass2_15_durability.py`.
+
+- **The most design-blind topic in the set.** CCP v5 codes transitional provisions with
+  **exactly one** binary variable, `v17 [TRANPROV]` ("contains transitional provisions?"
+  1/2). There is **no** variable for entry-into-force mechanism, repeal of the predecessor,
+  continuity of laws (Art 98), continuity of institutions (Art 99), staggered first
+  appointments, an implementing deadline, a cardinal-law conformity review, or a sunset clause.
+  **Every operative choice in Articles 97–100 is CCP-invisible;** first-pass §2/§5 governs all of
+  it. *Caveat:* `TRANPROV` keys on a *dedicated bridging section*, not a bare entry+repeal core
+  — Finland (§§130–131, entry into force + repeal only) codes `TRANPROV`=2, so the existence
+  support attaches to SKELETON's whole Part XVII, secured by Arts 99–100.
+
+- **Mainstream + function never abolished (the testable backbone).** `TRANPROV`=1 at **73% EUw**
+  (19/26); Hungary's full post-1989 Central European peer group (Poland, Czech, Slovakia,
+  Slovenia, Lithuania) all code 1 with an in-text chapter (Poland Arts 236–243, Art 100's
+  primary source). The 7 EU `TRANPROV`=2 systems (Croatia, Estonia, Finland, France, Latvia,
+  Malta, Netherlands) are the first-pass file's Type-D (separate implementation act) / Type-E
+  (pruned) / Type-F (minimal) systems — they relocated or minimised the function, did not abolish
+  it. Net **+11** post-1990; **no peer has ever dropped from "has a transitional regime" to
+  "needs and has none."** Chronology base rate: the *situation* Arts 97–99 manage — replacing a
+  predecessor — is near-universal (**24/26 EU**, 180/200 systems have a "New" event; 157 such
+  events since 1990).
+
+- **Outliers flagged: the `TRANPROV` flip-flop trigger (Art 100 / topic), resolved by
+  interpretation.** `TRANPROV` is adopted-then-repealed in **4 EU living systems** (Netherlands,
+  France, Croatia, Estonia) — which mechanically crosses STYLE.md's ≥3-system contentious-
+  flip-flop bar (the `_TEMPLATE.md` §5 Outlier limb). **But every one is a pruning or a migration
+  to a separate implementation act — the designed end-of-life of a transitional chapter, not a
+  repudiation — and the migration target is exactly SKELETON Article 100's own separate-cardinal-
+  Act vehicle.** So the trigger is partial precedent *for* the design, not against it. Surfaced
+  per hostile-witness rule; **not** a recommendation to remove. No other in-scope Outlier.
+
+- **Accretion quantified (supports a sunset clause).** Austria — the first-pass file's named
+  cautionary tale — is empirically the most-amended EU constitution (**58 amendment events** on
+  the current text; Germany 41, Sweden 38, Belgium 36), exactly where transitional chapters
+  bloat. This is the affirmative empirical case for first-pass §5 roster item 9.
+
+- **Candidate additions: none clear the ≥66%-EUw bar (the only coded pattern, `TRANPROV` 73%, is
+  already covered by Part XVII).** No prevalence-driven must-add. Two **uncoded, first-pass-driven**
+  adds surfaced: (a) a **cardinal-law conformity review** (first-pass §5.4 — the peer-set gap; the
+  highest-value abuse-resistance add, no peer has Hungary's cardinal-law problem) and (b) a
+  **sunset / anti-accretion review clause** (first-pass §5.9 — the one candidate with quantitative
+  backing, Austria's 58 amendments).
+
+- **Open questions for human decision (none prevalence-driven):** (1) **Flip-flop interpretation
+  (Art 100)** — accept that the 4 EU `TRANPROV` repeals are designed obsolescence / migration to
+  the separate-statute vehicle SKELETON itself uses, not a disqualifying flip-flop? (2) Add a
+  **cardinal-law conformity-review** principle to the text, or leave it inside Art 100's cardinal
+  Act? (3) Add a **sunset/anti-accretion clause** (Austria-58 evidence)? (4) **Judicial-retirement
+  phase-in** (Greece Art 111; C-286/12) — add to Part VIII or the transitional chapter, or omit?
+  (5) **Drafting reconciliation:** Article 100's "cardinal Act adopted with the **same majority
+  required for the adoption of this Constitution**" is the **Art 95 amendment majority**, *not* the
+  ordinary two-thirds **Art 42a** cardinal Act, and transitional measures are **not on Art 42a's
+  closed list** — reconcile the terminology (sui generis constitution-level enactment vs Art 42a
+  cardinal Act). **Same "cardinal Act" naming tension topics 13 (Arts 79–80) and 14 (Arts 84–85)
+  flagged.** (6) Record that CCP silence on Arts 97–100 is the absence of a *variable*, not weak
+  support — the first-pass §2 building blocks are near-universal.
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
