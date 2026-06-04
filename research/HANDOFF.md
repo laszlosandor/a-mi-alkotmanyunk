@@ -731,6 +731,63 @@ Coded module: the CCP **International** block (codebook pp. 113–116) — `INTL
   undercounted — 44% EUw code 98 incl. NL/DE monist-by-other-route — so it is not read
   as a rare provision?
 
+## 2026-06-03 — Pass-2 quantitative findings for public-finances-and-fiscal-rules
+
+Scope: Articles **43** (Part V), **73** (Part X), **78, 79, 80, 81, 82** (Part XII).
+Snapshot N=200 (same denominator as topics 01, 03–12 pass-2). Output:
+`research/topics/public-finances-and-fiscal-rules-pass2.md`.
+
+- **This is the most CCP-blind topic of the sixteen.** CCP v5 codes **no fiscal rule of
+  any kind** — full-text search for *balanced budget / debt brake / debt ceiling / deficit
+  / borrowing / fiscal rule* returns **zero** hits. There is also **no supreme-audit-office
+  variable** and **no fiscal-council variable**. The codebook's "Debt" section (`DEBTORS`,
+  v536) is a debtors'-prison rights provision, not fiscal — the "Criminal Procedures → Debt"
+  entry-point hint is a red herring. So **Article 80 (Public debt) in full, the design of
+  Article 82 (audit office), and the legality/sustainability principles of Article 78 are
+  untestable on prevalence**; first-pass §3.3/§3.5 and DECISIONS govern.
+
+- **Outliers flagged: none.** No in-scope coded choice is <20% EUw in substance or a
+  ≥3-system flip-flop. The only genuine current peer repeals in the topic are two
+  single-system Netherlands checkbox recodings (`SPECLEG_3` tax-bill process, `INVEXE`),
+  neither touching a fiscal SKELETON choice.
+
+- **Mainstream (coded).** Special **budget process** `SPECLEG_2`=1 **92% EUw** (any-fiscal
+  **97% EUw**; only HR, IE diverge) — the topic's strongest result, backbone of Art 43/79,
+  HU=1. **Central-bank clause** `BANK`=1 **50% EUw** (13/26) and the topic's **most durable
+  provision** (net +52 post-1990, **zero peer removals ever**), HU=1, backed by DE 88.
+  Parliamentary oversight/reporting `INTEXEC` **80% EUw** (Art 81/82 reporting limbs).
+
+- **Defensible minorities, durable.** Organic-law/cardinal-Act device `SPECLEG_1`=1 **29%
+  EUw** (Art 79/80 "cardinal Act" referrals), HU=1, net +26 zero removals. Ability-to-pay
+  tax principle proxied by `TAXES`=1 **25% EUw** but **understated** — the variable codes
+  only the *duty* form, not Art 78's legality/ability principle; **HU's `TAXES`=96 *is* the
+  ability-to-pay framing, not an absence.**
+
+- **SKELETON omission positively vindicated (hostile-witness, confirmatory).** `ECONPLAN`
+  (national economic plans) is the **only net-negative cell** (−8 post-1990) — a fading
+  planned-economy relic (only GR, PT, ES, 12% EUw). SKELETON has **no economic-plan clause**
+  and HU=2; the data agrees with the omission. The **2011 Budget-Council binding veto**
+  (first-pass §5 EU-wide outlier) is also **dropped** from SKELETON — sound, though CCP is
+  blind to fiscal councils so it cannot corroborate.
+
+- **Candidate additions: none clear the ≥66%-EUw bar that SKELETON omits.** No
+  prevalence-driven must-add.
+
+- **Open questions for human decision (none prevalence-driven; all from §5):** (1) Add a
+  **funding-identification rule** (Italy 81 "any law with new expenditure shall identify its
+  cover", first-pass §7(G)) to Art 78/79? — uncoded, low-risk, first-pass-endorsed. (2)
+  Art 81 **explicit price-stability mandate** (CZ/PL, 8% EUw, first-pass §7(D)) vs the modal
+  **mandate-in-law** (HU `BANKGOAL`=90; even DE codes 98)? (3) Art 82 **State Audit Office
+  term: 12 years** (Austria Art 122, current draft) vs **9 years + judicial-independence
+  analogue** (Romania 140 / Germany 114, first-pass §7(E) calls 12 "disproportionate")? (4)
+  Add a short **advisory** fiscal-council clause (first-pass §7(C), explicitly not the
+  rejected veto), or leave it to the Art 80 cardinal Act? (5) **Drafting reconciliation:**
+  Articles 79–80 refer detail to "a cardinal Act", but the DECISIONS 2026-05-28 Art 42a
+  **closed list of cardinal Acts does not include public finance** — reconcile whether this
+  means a true two-thirds cardinal Act (needs an Art 42a entry) or an ordinary detailed Act.
+  (6) Log that Art 80's entire substance, Art 82's design, and Art 78's principles are
+  CCP-invisible so a future reader does not read CCP silence as weak support.
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
