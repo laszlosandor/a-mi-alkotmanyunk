@@ -916,6 +916,74 @@ N=200 (same denominator as topics 01, 03–14 pass-2). Output:
   flagged.** (6) Record that CCP silence on Arts 97–100 is the absence of a *variable*, not weak
   support — the first-pass §2 building blocks are near-universal.
 
+## 2026-06-05 — Pass-2 quantitative findings for fundamental-rights-and-freedoms
+
+Output: `research/topics/fundamental-rights-and-freedoms-pass2.md` (CCP v5 + v6,
+N = 200 in-force constitutions). Scope: Articles **5, 6, 7, 8, 9, 10, 11, 12, 13,
+14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 30, 31, 33, 34, 35, 84** (Part II).
+Articles 18/19/30/31 defer to `social-and-economic-rights-pass2.md`, 22 to
+`elections-and-referenda-pass2.md`, 84 to `ombudsman-and-oversight-bodies-pass2.md`.
+(Session was interrupted several times by session limits; the output file landed in
+commit `de9b9e2` but this HANDOFF entry and the per-topic commit were the unfinished
+Steps 8–9, completed now. Raw rates and all Hungary codes re-verified against the CSV.)
+
+- **The single most important finding is negative and structural.** CCP v5 codes
+  **no variable** for the chapter's most load-bearing choices: **human dignity**
+  (Art 7, the anchor), the **proportionality + essential-content limitation clause**
+  (Art 24, first-pass's "single most durable rights-protection mechanism in the
+  corpus"), **data protection** (Art 12), **journalistic-source protection and
+  public-broadcasting independence** (Art 14), and **good administration** (Art 23).
+  Their verdicts rest entirely on the first-pass qualitative record — which for
+  dignity and proportionality is maximally strong, but is *not* a number.
+- **Outliers flagged (prevalence only, all deliberate): three.** Art 8 grounds
+  **sexual orientation (`EQUALGR_7` 8% EUw; only PT, SE)** and **age (`EQUALGR_8`
+  8% EUw)** are <20%-EUw outliers, and **gender identity is not a CCP category at
+  all**; Art 14's **"pluralism"/media-pluralism (`MEDMARK_3` 0% EUw)** wording is
+  ahead of the coded field. Each is a first-pass-justified forward-signalling /
+  abuse-resistance choice, not an error. **No in-scope choice is a durability
+  outlier.**
+- **Strongest positives.** The civil/political/religious/criminal-procedure rights
+  are the **most within-system-durable provisions in the whole project**: across
+  ~45 variables the within-current-system flip count is ~0 and **zero** EU
+  within-system repeals were detected (§3a). Equality (`EQUAL` 100% EUw) is the most
+  universal provision in the topic; habeas (`HABCORP` 92%), religion/assembly
+  (`FREEREL`/`ASSEM` 92%), expression/association (`EXPRESS`/`ASSOC` 88%), privacy
+  (`PRIVACY` 84%) are anchor-grade. **Death-penalty abolition (70% EUw vs 25% nEU),
+  asylum (53% vs 20%), and the no-extradition-of-nationals limit (`EXCRIM` 61% vs
+  20%) are distinctively EU.** `INFOACC` (access to government information) is the
+  fastest-spreading provision in the topic (**+63 since 1990**).
+- **Improves on Hungary's own 2011 baseline on four points.** HU codes `CAPPUN=96`
+  (no clean death-penalty bar), `CENSOR=3` (no censorship prohibition), `WOLAW=2`
+  (no nulla poena), `MIRANDA=2` (no right to silence); SKELETON Arts 9, 14, 20, 21
+  supply all four at the EU-modal value. (All four HU codes re-verified.)
+- **Candidate additions: none.** Every provision clearing the ≥66%-EUw bar is
+  already placed in Part II. Two below-bar register notes: (a) **conscientious
+  objection** (`NOMIL` 43% EUw, HU=1) is not named in Art 13's text; (b) **access
+  to government information** (`INFOACC` 41% EUw, fastest-spreading) is implied by
+  Arts 23+14 but never stated as a stand-alone right.
+- **Hostile-witness flip-flop trigger:** `NATCIT` (naturalization, Arts 6/33) is the
+  one in-scope variable mechanically crossing the ≥3-peer-system bar — but all three
+  cases (**Netherlands 2002, Luxembourg 2008, Malta 2000**, within-system) are
+  *reclassifications of how naturalization is referenced*, not removals of the route.
+  Precedent about drafting register, not substance. Surfaced, not a recommendation.
+- **Art 13 neutrality is a plurality, not a majority:** secular/no-establishment
+  (`OFFREL`=3) 32% EUw and explicit separation (`SEPREL`) only 37% EUw; 5 EU states
+  still code an official or specially-treated religion. Abuse-resistant and HU
+  already codes secular, but not a supermajority EU position.
+- **Coding gaps (untestable in CCP v5):** human dignity (7), proportionality +
+  essential-content (24), data protection (12), source-protection &
+  public-broadcasting independence (14), good administration (23), gender identity
+  (8), sign-language recognition (5). First-pass file governs all of these.
+- **Open questions for human decision:** (1) **Art 8 grounds** — keep sexual
+  orientation and gender identity *explicit* despite 8%-EUw / uncoded prevalence, or
+  move gender identity to a residual "other status"? (values + drafting call, not a
+  prevalence one). (2) **Art 13** — name conscientious objection in the text
+  (`NOMIL` 43% EUw, HU=1) or leave it to the limitation/cardinal-law layer? (3)
+  **Art 14/23** — make access to government information an explicit stand-alone right
+  (`INFOACC`, fastest-spreading) rather than an implication of petition + media? (4)
+  **Arts 6/33** — record that the `NATCIT` flip-trigger is a reclassification and
+  does not bear on the substantive choice.
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
