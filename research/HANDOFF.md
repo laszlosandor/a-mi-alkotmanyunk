@@ -984,6 +984,73 @@ Steps 8–9, completed now. Raw rates and all Hungary codes re-verified against 
   **Arts 6/33** — record that the `NATCIT` flip-trigger is a reclassification and
   does not bear on the substantive choice.
 
+## 2026-06-05 — Pass-2 quantitative findings for misc-provisions
+
+*Full analysis: `research/topics/misc-provisions-pass2.md`. N = 200 in-force
+snapshot; EUw = score-weighted EU-26 rate. Scope: the 10 SKELETON articles tagged
+`misc-provisions` — 4, 6, 33, 34, 35, 36, 58, 64, 85, 86. Note: the first-pass file's
+language / church–state / property / environment / parties / oaths clusters are
+SKELETON-tagged to **other** topics (01, 02, 03) and are not re-checked here.*
+
+- **The residual topic, with the most uneven CCP coverage in the set.** The 10
+  articles draw on five different codebook modules (State Symbols p.20, Citizenship
+  p.127, Military p.152, Media-regulator p.111, Duties p.118). Four articles are
+  well-coded, three thinly (with *narrow* variables that under-measure them), one
+  (legal profession, Art 64) **not coded at all**.
+- **Eight of ten articles Mainstream or durable Defensible-minority, and Hungary
+  already codes the protective value on every well-covered one.** Mainstream: flag
+  (`FLAG` 69% EUw), capital (`CAPITAL` 57%), asylum (`ASYLUM` 53%), defence duty
+  (`MILSERV` 69%), armed forces (`MILITARY` 100%), civilian command (`COMCHIEF`=1
+  76%). Defensible-minority/durable: anthem (`ANTHEM` 41%), citizenship
+  irrevocability (`CITREV_4` 22%), non-expulsion (`CITDEP`=2 23%), tax duty (`TAXES`
+  25%). **State symbols are the most within-system-durable pattern in the topic —
+  never repealed within a living system (§3a).**
+- **Two articles flagged for human eyes (prevalence misleads):** (1) **Art 58 civil
+  service** reads as a 19%-EUw "Outlier" *only* because the coded variable `CIVIL`
+  captures the narrow merit-recruitment limb; the equal-access principle behind the
+  article lives in the equality module, adopters are heavyweight (DE/ES/PT/SI/IT),
+  and the trend is rising (+15 post-1990) — treated as Defensible-minority with the
+  sub-20% surfaced. (2) **Art 85 independent regulators** — a constitutional **media
+  regulator** is 16% EUw *and* is exactly Hungary's PLAN §7 capture vector (HU codes
+  `MEDCOM`=1, the Media Council/NMHH, Art IX.3). SKELETON keeps the category but
+  reframes it as permissive + independence-guaranteed. The decisive axis is
+  abuse-resistance, not prevalence. **Escalated, not decided.**
+- **Hostile-witness flip-flop trigger:** `NATCIT` (naturalization, Art 33) is the one
+  in-scope variable crossing the ≥3-system bar — Netherlands (1814→2002), Luxembourg
+  (1868→2008), Malta (1964→2000) — but all three are constitution→statute migrations
+  matching SKELETON Art 33's own statute-reservation. Surfaced as interpretation, not
+  a disqualifier. (Same trigger the topic-02 pass-2 noted.)
+- **Two residues Hungary carries and SKELETON changes — both vindicated by the data:**
+  `MEDCOM`=1 (media regulator, 16% EUw; reframed by Art 85) and **`BUILDSOC`=1**
+  (build-society duty, Art O/XII.1 — a 7%-EUw post-socialist residue Hungary added in
+  2011, which **SKELETON Art 36 correctly drops**). Convergence checks confirm two
+  more correct omissions: right to bear arms (`ARMS` 0% EUw) and census (`CENSUS` 24%,
+  statute-appropriate).
+- **Candidate additions: no prevalence-driven must-add** (every ≥66%-EUw pattern —
+  `MILITARY`, `COMCHIEF`, `FLAG`, `MILSERV` — is already covered). One small, safe
+  affirmative gap: the **non-expulsion-of-citizens / right-of-return** limb
+  (`CITDEP`=2, 23% EUw) that Hungary's current Art XIV.1 already states but SKELETON
+  Art 33's summary omits — propose adding. One placement question: **conscientious
+  objection** (`NOMIL` 43% EUw, HU=1, rising) — make explicit, likely in Part II
+  rights rather than Art 86.
+- **Coding gaps (untestable in CCP v5):** legal profession (Art 64 — *no variable at
+  all*), foreigners' general rights (Art 34), loyalty/fidelity duty (Art 36), coat of
+  arms and national holidays (Art 4), and the competition / e-comms / financial-
+  supervision regulators (Art 85). First-pass file governs all of these.
+- **Outliers flagged:** Art 85 (media-regulator limb, 16% EUw + abuse vector — for
+  human review); Art 58 (19% EUw on the narrow variable — reclassified Defensible-
+  minority). **No durability outlier.**
+- **Drafting-reconciliation flag (same as topics 13/14/15):** Art 4 ("heraldic detail
+  → cardinal Act") and Art 85 ("regulators by cardinal Act") invoke the cardinal-Act
+  vehicle, but neither *state symbols* nor *independent regulators* is on Art 42a's
+  closed list — reconcile via the consistency-pass / cross-reference-audit workflow.
+- **Open questions for human decision:** (1) **Art 85** — should a media regulator be
+  in the constitution at all given 16% EUw + the NMHH capture history, or only the
+  generic independence guarantee? (2) **Art 33** — add the non-expulsion + right-of-
+  return limb Hungary already codes (`CITDEP`=2)? (3) **Art 86/Part II** — name
+  conscientious objection (`NOMIL` 43% EUw, HU=1), and where? (4) **Art 58** — record
+  that the `CIVIL` 19%-EUw reading under-measures the equal-access principle.
+
 ## Next concrete action
 
 If proceeding with drafting: launch the Batch 1 anchor articles as parallel
