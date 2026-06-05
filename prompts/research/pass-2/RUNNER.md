@@ -36,7 +36,7 @@ cd /Users/laszlosandor/Documents/GitHub/hungarian-constitution
 ls prompts/research/pass-2/session-pass2-*.txt
 
 # Run all 16 in parallel.
-ls prompts/research/pass-2/session-pass2-02*.txt | \
+ls prompts/research/pass-2/session-pass2-16*.txt | \
   xargs -P 1 -n 1 scripts/run-pass2-one.sh
 ```
 
