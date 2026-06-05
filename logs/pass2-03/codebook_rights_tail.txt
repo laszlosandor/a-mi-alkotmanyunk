@@ -1,0 +1,1263 @@
+
+===== PDF PAGE INDEX 126 =====
+126 
+ 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v534. [COUNS] – Does the constitution provide the right to counsel if one is indicted or 
+arrested?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the constitution  specifies a distinction between indictment or 
+arrest, please make a note in the comments section.  If the constitution 
+refers to a right to defense, please answer "Yes". 
+ 
+v535. [COUNSCOS] – If counsel is provided, is it provided at the state's expense?  (Asked 
+only if COUNS is answered 1) 
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+99. Not Applicable 
+Instructions: Please answer "No" if the constitution explicitly denies the subject of 
+the question and "Not specified" if the subject of the question is not 
+mentioned in the constitution. 
+ 
+Debt 
+v536. [DEBTORS] – Does the constitution forbid the detention of debtors?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the constitution has a general prohibition regarding detention of 
+debtors but with some exceptions (such as fraud, criminal law), answer 
+"Yes" and make a note in the comment section. 
+ 
+v537. [BANKRUPT] – Does the constitution mention bankruptcy law?   
+1. Yes    
+
+===== PDF PAGE INDEX 127 =====
+127 
+ 
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+Rights 
+Citizenship  
+v538. [NAT] – Does the constitution refer to nationals, subjects, or citizens?   
+1. Nationals    
+2. Citizens 
+3. Subjects 
+4. Both Citizens and Nationals 
+5. None of the above 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Nationals are distinguished from citizens, because nationals 
+generally have the right of abode and may not have the right to 
+participate in political life.  For the purposes of the survey, the 
+constitution must explicitly use the term "Nationals" or "Nationality" 
+instead of citizens to answer "Nationals" or "Both" to this question. 
+ 
+v543. [NATCIT] – Does the constitution provide for naturalized citizens or naturalization?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the reference is only a general reference to acquisition of 
+citizenship, use the answer choice "Other."  "provides for" includes 
+any mention, including leaving the regulation to the legislative branch. 
+ 
+v546. Under what conditions can citizenship be revoked?   
+1. Upon acquisition of citizenship in another country – [CITREV_1]    
+2. Upon conviction of a crime – [CITREV_2] 
+3. Upon entering the employment or commission of another government – 
+[CITREV_3] 
+4. Citizenship is expressly guaranteed and irrevocable – [CITREV_4] 
+
+===== PDF PAGE INDEX 128 =====
+128 
+ 
+90. left explicitly to non-constitutional law – [CITREV_90] 
+96. other, please specify in the comments section – [CITREV_96] 
+97. Unable to Determine – [CITREV_97] 
+98. Not Specified – [CITREV_98] 
+ 
+v547. [CITREN] – Do citizens have the right to renounce their citizenship?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+Instructions: Please answer "No" if the constitution explicitly denies the subject of 
+the question and "Not specified" if the subject of the question is not 
+mentioned in the constitution. 
+ 
+v548. [CITDEP] – Does the constitution grant the government the right to deport citizens 
+or residents?   
+1. Yes    
+2. No, explicitly denied 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+Instructions: Please answer "No" if the constitution explicitly denies the subject of 
+the question and "Not specified" if the subject of the question is not 
+mentioned in the constitution. 
+ 
+v549. [RESENEX] – Does the constitution restrict entry or exit of the states borders?   
+1. Yes, entry    
+2. Yes, exit 
+3. Both 
+4. Neither 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+
+===== PDF PAGE INDEX 129 =====
+129 
+ 
+Rule of Law Principles  
+v551. [RULELAW] – Does the constitution contain a general statement regarding rule of 
+law, legality, or Rechtsstaat (the German equivalent)?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Rule of Law, Legality, or reichstadt needs to be specifically metioned, 
+not simply implied   Please make a note in the comments section if the 
+constitution mentions "socialist legality" or some such variant of the 
+rule of law. 
+ 
+v552. [EQUAL] – Does the constitution refer to equality before the law, the equal rights of 
+men, or non-discrimination?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v553. Which of the following groups does the constitution protect from 
+discrimination/provide for equality for (check all that apply)?   
+1. Gender – [EQUALGR_1]    
+2. Nationality – [EQUALGR_2] 
+3. Country of Origin – [EQUALGR_3] 
+4. Race – [EQUALGR_4] 
+5. Language – [EQUALGR_5] 
+6. Religion – [EQUALGR_6] 
+7. Sexual Orientation – [EQUALGR_7] 
+8. Age – [EQUALGR_8] 
+9. Mentally or Physically Disabled – [EQUALGR_9] 
+10. Color – [EQUALGR_10] 
+11. Creed/Beliefs – [EQUALGR_11] 
+12. Social Status – [EQUALGR_12] 
+13. Financial/Property Ownership – [EQUALGR_13] 
+14. Tribe/Clan – [EQUALGR_14] 
+15. Political Party – [EQUALGR_15] 
+16. Parentage – [EQUALGR_16] 
+
+===== PDF PAGE INDEX 130 =====
+130 
+ 
+90. left explicitly to non-constitutional law – [EQUALGR_90] 
+96. other, please specify in the comments section – [EQUALGR_96] 
+97. Unable to Determine – [EQUALGR_97] 
+98. Not Specified – [EQUALGR_98] 
+Instructions: If none of these groups are mentioned, please select not specified. 
+ 
+v556. Does the constitution specifically restrict the rights of any of the following groups?   
+1. Property Owners – [RIGHTRES_1]    
+2. Racial/Ethnic/Religious/Linguistic/National Minorities – [RIGHTRES_2] 
+3. Women – [RIGHTRES_3] 
+4. Non-Property Owners – [RIGHTRES_4] 
+5. Peasants – [RIGHTRES_5] 
+6. Immigrants – [RIGHTRES_6] 
+7. Elderly Individuals – [RIGHTRES_7] 
+8. Disabled Persons – [RIGHTRES_8] 
+90. left explicitly to non-constitutional law – [RIGHTRES_90] 
+96. other, please specify in the comments section – [RIGHTRES_96] 
+97. Unable to Determine – [RIGHTRES_97] 
+98. Not Specified – [RIGHTRES_98] 
+ 
+v558. [BINDING] – Are rights provisions binding on private parties as well as the state?   
+1. Yes    
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+Instructions: This must be explicitly stated, not just implied. 
+ 
+Information  
+v559. [INFOACC] – Does the constitution provide for an individual right to view 
+government files or documents under at least some conditions?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Right to information should be coded as "Yes." 
+ 
+
+===== PDF PAGE INDEX 131 =====
+131 
+ 
+v560. [INFOACCW] – To which kinds of documents does the constitution direct that 
+individuals should have access?  (Asked only if INFOACC is answered 1) 
+1. documents about oneself or family    
+2. general public information 
+3. both 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+99. Not Applicable 
+ 
+v561. [LIBEL] – Does the constitution provide for the right of protection of one's 
+reputation from libelous actions?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+Religion  
+v562. [OFFREL] – Does the constitution contain provisions concerning a national or official 
+religion or a national or official church?   
+1. Yes, national religion specified    
+2. Certain Religion(s) enjoys special treatment 
+3. National religion specifically forbidden 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+Instructions: If the constitution provides that the state will have a secular nature, 
+or requires the separation of church and state, code as "National 
+Religion is Specifically Forbidden." 
+ 
+v563. [OFFRELW] – What religion does the constitution name as national or official or 
+grant special treatment to?  (Asked only if OFFREL is answered 1, or if  OFFREL is 
+answered 2) 
+1. Islam    
+2. Catholic 
+
+===== PDF PAGE INDEX 132 =====
+132 
+ 
+3. Protestant 
+4. Orthodox 
+5. Buddhism 
+6. Hindu 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+99. Not Applicable 
+Instructions: Protestant includes: Evangelical Lutheran, Lutheran, Methodist, etc.. 
+Please note the specific religion or sect in the comments including 
+denomination if mentioned.  If there are multiple religions granted 
+national, official, or special treatment, please code the first one 
+mentioned and put all others in the comments. 
+ 
+v564. [FREEREL] – Does the constitution provide for freedom of religion?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If only certain religions are granted freedom, code as other. 
+ 
+v565. What is the status of religious law?   
+1. default law if no other law applies – [RELLAW_1]    
+2. a source of law – [RELLAW_2] 
+3. basis, main, major, or supreme source of law – [RELLAW_3] 
+90. left explicitly to non-constitutional law – [RELLAW_90] 
+96. other, please specify in the comments section – [RELLAW_96] 
+97. Unable to Determine – [RELLAW_97] 
+98. Not Specified – [RELLAW_98] 
+Instructions: If the Koran, for example, is referred to as the actual constitution, 
+religious law should be coded as the source of law. Mention of 
+religious courts should be coded as "a source of law" with a comment. 
+ 
+v566. [RELLAWV] – Is law contrary to religion void (repugnancy clause)?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+
+===== PDF PAGE INDEX 133 =====
+133 
+ 
+97. Unable to Determine 
+ 
+v567. [SEPREL] – Does the constitution contain an explicit decree of separation of church 
+and state?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Reference to a secular state is sufficient to answer yes.  If the only 
+reference is to separation of church and education, code as other. 
+ 
+v568. [RELTAX] – Are religious organizations granted tax free status?   
+1. Yes    
+2. No, specifically denied such status 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+ 
+Economic Rights  
+v569. [EXPROP] – Can the government expropriate private property under at least some 
+conditions?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+Instructions: Please answer "No" if the constitution explicitly denies the subject of 
+the question and "Not specified" if the subject of the question is not 
+mentioned in the constitution. 
+ 
+v570. [EXPRCOMP] – What is the specified level of compensation for expropriation of 
+private property?  (Asked only if EXPROP is answered 1) 
+1. fair/just    
+2. full 
+3. appropriate 
+4. adequate 
+90. left explicitly to non-constitutional law 
+
+===== PDF PAGE INDEX 134 =====
+134 
+ 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+99. Not Applicable 
+Instructions: If the constitution refers to actual value, market value, or the current 
+price, code as full compensation.  If the constitution refers to 
+"reasonable" compensation, code as appropriate.  Comment on any 
+terms other than those listed in the answer choices. 
+ 
+v571. Under what conditions or for what purposes can the state expropriate private 
+property?  (Asked only if EXPROP is answered 1) 
+1. Infrastructure, public works – [EXPCOND_1]    
+2. Redistribution to other citizens – [EXPCOND_2] 
+3. National Defense – [EXPCOND_3] 
+4. Land, natural resource preservation – [EXPCOND_4] 
+5. Exploitation of natural resources – [EXPCOND_5] 
+6. Land Reform – [EXPCOND_6] 
+7. General Public Purpose – [EXPCOND_7] 
+90. left explicitly to non-constitutional law – [EXPCOND_90] 
+96. other, please specify in the comments section – [EXPCOND_96] 
+97. Unable to Determine – [EXPCOND_97] 
+98. Not Specified – [EXPCOND_98] 
+Instructions: General public purpose includes such formulations as: public utility 
+,interest, or necessity; state-approved usefulness; state or social 
+needs; social interest, purpose, or benefit; common good or interest; 
+and interest of all.  Please code "interest of defense" as "National 
+defense." 
+ 
+v572. What limits/conditions are placed on the ability of the government to expropriate 
+private property?  (Asked only if EXPROP is answered 1) 
+1. certain types of property (e.g. immovable property) – [EXPLIM_1]    
+2. payment must be made within specified time limits – [EXPLIM_2] 
+3. allowed without compensation in times of war/emergency/urgent public need – 
+[EXPLIM_3] 
+4. only allowed through legal process or court decision – [EXPLIM_4] 
+90. left explicitly to non-constitutional law – [EXPLIM_90] 
+96. other, please specify in the comments section – [EXPLIM_96] 
+
+===== PDF PAGE INDEX 135 =====
+135 
+ 
+97. Unable to Determine – [EXPLIM_97] 
+98. Not Specified – [EXPLIM_98] 
+Instructions: Please code "Other" and make comment if, for example, 
+expropriation can be made only with the owner's consent or if the 
+owner can appeal the expropriation decision.  The answer choice "Only 
+allowed through legal process or court decision" includes instances in 
+which expropriation can be made only in accordance with the law, 
+requires a court order/judicial decree or if the public purpose must be 
+legally approved. 
+ 
+v573. [SOCECON] – Does the constitution use the words (socio-) economic rights or 
+similar?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v574. [REMUNER] – Does the constitution provide the right to just remuneration, fair or 
+equal payment for work?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v575. [JOINTRDE] – Does the constitution provide for the right to form or to join trade 
+unions?   
+1. Yes    
+2. No 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: This must be explicitly stated in the constitution, not simply implied 
+by the freedom of association.  Occupational associations, professional 
+associations, social organizations of workers are equivalent to trade 
+unions. 
+ 
+
+===== PDF PAGE INDEX 136 =====
+136 
+ 
+v576. [STRIKE] – Does the constitution provide for a right to strike?   
+1. Yes    
+2. Yes, but with limitations 
+3. No 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If you answer "Yes, but with limitations", please put a comment on to 
+note the limitations. 
+ 
+v577. [LEISURE] – Does the constitution provide for a right of rest and leisure?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Provisions indicating that state shall direct its policy at ensuring 
+condition for rest or shall enact laws regulating working hours and 
+holidays should be coded as "Other, please specify in the comments 
+section" with a comment. Right to vacations, weekly holidays, and 
+leaves with pay should be coded as "Yes". 
+ 
+v578. [STANDLIV] – Does the constitution provide for a right to an adequate or 
+reasonable standard of living?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Synonyms might include "adequate well-being," "suitable existence," 
+or "life worthy of a human being". If the only mention is to a 
+duty/goal/objective of the state to raise the standard of living, please 
+code  other" with a comment.  A minimum wage provision should be 
+coded as "Other".  If the right is granted only to certain subgroup (i.e. 
+workers, teachers), please code "Other with a comment." 
+ 
+v579. [TRANSFER] – Does the constitution mention the right to transfer property freely?   
+1. Yes    
+2. No 
+
+===== PDF PAGE INDEX 137 =====
+137 
+ 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v580. [TESTATE] – Does the constitution provide for a right of testate, or the right to 
+transfer property freely after death?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Testate or testacy refers to the right to give property.  It is NOT the 
+right to inherit, which is the right to receive property and asked about 
+below. 
+ 
+v581. [INHERIT] – Does the constitution provide for inheritance rights?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Inheritance refers to the right to receive property. 
+ 
+v582. Does the constitution mention any of the following intellectual property rights?   
+1. Patents – [INTPROP_1]    
+2. Copyrights – [INTPROP_2] 
+3. Trademark – [INTPROP_3] 
+4. general reference to intellectual property – [INTPROP_4] 
+90. left explicitly to non-constitutional law – [INTPROP_90] 
+96. other, please specify in the comments section – [INTPROP_96] 
+97. Unable to Determine – [INTPROP_97] 
+98. Not Specified – [INTPROP_98] 
+Instructions: copyright protects intellectual or artistic creations; patent protects 
+inventions. 
+ 
+v583. [BUSINES] – Does the constitution provide a right to conduct/establish a business?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+
+===== PDF PAGE INDEX 138 =====
+138 
+ 
+ 
+v584. [CONRIGHT] – Does the constitution mention consumer rights or consumer 
+protection?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v585. [SOCSEC] – Does the constitution refer to the social security of the society or 
+nation?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Here, social security/well-being if referring to the general security of 
+the society, not a pension scheme as in the United States. 
+ 
+v586. Does the constitution provide for either general or financial support by the 
+government for any of the following groups?   
+1. Elderly – [FINSUP_1]    
+2. Unemployed – [FINSUP_2] 
+3. Disabled – [FINSUP_3] 
+4. Children, orphans – [FINSUP_4] 
+90. left explicitly to non-constitutional law – [FINSUP_90] 
+96. other, please specify in the comments section – [FINSUP_96] 
+97. Unable to Determine – [FINSUP_97] 
+98. Not Specified – [FINSUP_98] 
+ 
+v587. [PROPRGHT] – Does the constitution provide for a right to own property?   
+1. Yes    
+2. No 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+
+===== PDF PAGE INDEX 139 =====
+139 
+ 
+v588. [FREECOMP] – Does the constitution provide the right to a free and/or competitive 
+market?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Please make a note in the comments section if there are 
+qualifications on the marketplace. 
+ 
+v589. [SCIFREE] – Does the constitution provide for a right to enjoy the benefits of 
+scientific progress?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: The benefits from scientific process must be explicitly stated, not just 
+implied 
+ 
+v590. [OCCUPATE] – Does the constitution provide for the right to choose ones 
+occupation?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v591. [SAFEWORK] – Does the constitution mention the right to safe/healthy working 
+conditions?   
+1. Yes    
+2. No 
+3. State duty to provide safe working conditions 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: "State duty to provide safe working conditions" should only be 
+selected if the constitution explicitly states there is such a duty and 
+safe working conditions is not a right of the citizens.  If both a duty and 
+right are specified, please answer "Yes" with a comment. 
+
+===== PDF PAGE INDEX 140 =====
+140 
+ 
+ 
+v592. [CHILDWRK] – Does the constitution place limits on child employment?   
+1. Yes    
+2. No 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Protections against exploitation or protections for "minor workers" 
+are coded "Yes." 
+ 
+v593. [SHELTER] – Does the constitution provide for the right to shelter or housing?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If no right to housing is mentioned but the text does place some 
+obligation or duty on the state with regard to housing please code 
+"Other with comment." 
+ 
+Social and Family  
+v594. [MARRIAGE] – Does the constitution provide for the right to marry?   
+1. Yes, general provision    
+2. Yes, marriage allowed between a man and woman 
+3. No 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the constitution provides for a state duty to protect marriage, 
+answer "Other." Any other mentions of marriage that do not seem to 
+imply a right should be coded as "No" but mention the provision in 
+comments. 
+ 
+v595. [SAMESEXM] – Does the constitution provide the right for same sex marriages?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+
+===== PDF PAGE INDEX 141 =====
+141 
+ 
+ 
+v596. [FNDFAM] – Does the constitution provide the right to found a family?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If there are any specific rights mentioned in this regard (i.e. abortion, 
+contraception, number of children, etc.), please make a note in the 
+comments section. If the constitution provides only for a state duty to 
+protect the family, answer "Other." If the constitution only has other 
+mentions of the family that do not imply a right (such as "the family of 
+the basis of the society"), answer "No" but mention the relevant 
+provision in comments. 
+ 
+v598. [MATEQUAL] – Does the constitution provide for matrimonial equality?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Matrimonial equality is NOT gender equality. Please, answer "Other, 
+please specify in the comments section" with a comment gender 
+equality is mentioned. 
+ 
+v599. [CHILDPRO] – Does the constitution guarantee the rights of children?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Provide any details given about these rights in the comments section.  
+If the constitution says children are protected by State, please answer 
+"Other, please specify in the comments section" with a comment.  
+Answer "Yes" with a comment if the constitution refers to equal rights 
+of children born in or out of wedlock. 
+ 
+v600. [CIVMAR] – Is there a constitutional provision for civil marriage?   
+1. Yes    
+2. No 
+
+===== PDF PAGE INDEX 142 =====
+142 
+ 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: By civil marriage we mean the administrative procedure conducted 
+by state organs. If constitution refers only to de facto union or 
+common-law marriage, please answer "Other, please specify in the 
+comments section" with a comment. If a constitution mentions both 
+civil and de-facto/common law marriage, check "Yes" with a comment. 
+ 
+v601. [SELFDET] – Does the constitution provide for a people's right of self-
+determination?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: This question is referring to a group right to self determination, or 
+the right of groups to choose their own form and structure without 
+outside intervention.  Provisions recognizing the right of peoples in 
+other countries or providing some measure of autonomy for domestic 
+groups in socio-cultural affairs should be coded other.  Statements of a 
+national right to self-determination, most commonly expressed in 
+preambles, should be coded "Other". 
+ 
+v602. [HEALTHR] – Does the constitution mention the right to health care?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v603. [HEALTHF] – Does the constitution specify that healthcare should be provided by 
+government free of charge?  (Asked only if HEALTHR is answered 1) 
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+99. Not Applicable 
+ 
+
+===== PDF PAGE INDEX 143 =====
+143 
+ 
+Civil and Political  
+v604. [LIFE] – Does the constitution provide for a right to life?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v605. [SLAVE] – Does the constitution prohibit slavery, servitude, or forced labor?   
+1. Universally Prohibited    
+2. Prohibited Except in the Case of War 
+3. Prohibited with Other Exception(s) Noted 
+4. Explicitly Allowed 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+Instructions: If slavery is generally prohibited but exceptions are made for 
+compulsory labor resulting from an order of a court, cases provided by 
+law, or for exceptional purposes, please code "prohibited, with other 
+exception(s) noted".  If labor performed as a member of a "disciplined 
+force" (an expression for military and police forces in some 
+constitutions) is the sole exception, please code "universally 
+prohibited" but include a comment.  Provisions excluding states of 
+emergency or martial law, natural disasters, epidemics, or other 
+calamities from a general prohibition should be coded under the war 
+exception. 
+ 
+v606. [TORTURE] – Does the constitution prohibit torture?   
+1. Universally Prohibited    
+2. Prohibited Except in the Case of War 
+3. Prohibited for the Purpose of Extracting Confessions 
+4. Explicitly Allowed 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+ 
+
+===== PDF PAGE INDEX 144 =====
+144 
+ 
+v607. [CRUELTY] – Does the constitution prohibit  cruel, inhuman, or degrading 
+treatment?   
+1. Universally Prohibited    
+2. Prohibited Except in the Case of War 
+3. Explicitly Allowed 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+ 
+v608. [PRIVACY] – Does the constitution provide for a right of privacy?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the constitution provides for privacy in a particular domain such as 
+privacy of domicile/home/dwelling, correspondence, communications. 
+etc., code "Yes" and make a comment.  If the constitution states that 
+the "domicile is inviolable", or provides for the "secrecy of 
+correspondence", "inviolability of mail", or the "right of defense 
+against illegal infringement into personal or family life", code "Yes" 
+and make comment.  If the "state shall endeavor to protect telephonic, 
+postal communications of all persons from unlawful interception", 
+code "Other" with a comment. 
+ 
+v609. [FREEMOVE] – Does the constitution provide for freedom of movement?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the freedom can be restricted for reasons of public order, defense, 
+health, etc., please code "Yes" and provide details in comments.  If the 
+constitution provides for freedom to choose their residence, please 
+code "Other" and make a comment.  If the constitution provides for 
+"freedom of travel" please code "Yes" (and code "Yes" in 549 too).  If 
+the constitution provides for the "right to leave the country" please 
+code "Yes" and comment. 
+
+===== PDF PAGE INDEX 145 =====
+145 
+ 
+ 
+v610. [OPINION] – Does the constitution provide for freedom of opinion, thought, and/or 
+conscience?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: This is distinct from freedom of religion.  If the right is provided but 
+can be restricted for reasons of defense, public safety, public order, 
+public morality, public health, religion, etc., please code "Yes" and note 
+the restrictions in comments.  We are specifically looking for the 
+freedom of thought/opinion/conscience and not for the freedom to 
+express ones opinions, thoughts, etc.  If freedom of conscience is 
+explicitly conjoined with freedom of religion, please code "Yes" and 
+make comment. 
+ 
+v611. [EXPRESS] – Does the constitution provide for freedom of expression or speech?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Freedom of the press is not sufficient to code yes.  Freedom of 
+speech and/or expression must be explicitly mentioned.  If the right is 
+to be provided by law, please code "Yes" and make comment in that 
+respect. 
+ 
+v612. [PETITION] – Does the constitution provide for a right of petition?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: By right to petition, we mean the right to submit individual or group 
+level grievances to government.  Complaints to state organs regarding 
+the transgression of the law by state officials should be coded "Yes". 
+ 
+v614. [CENSOR] – Does the constitution prohibit censorship?   
+1. Yes    
+
+===== PDF PAGE INDEX 146 =====
+146 
+ 
+2. Censorship allowed in exceptional cases (i.e. war, state of emergency, or in the 
+interest of public safety, etc) 
+3. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Prohibition of censorship must be explicitly stated, not just implied.  
+If answering "Censorship allowed in exceptional cases" please note 
+the conditions in comments. 
+ 
+v615. [PRESS] – Does the constitution provide for freedom of the press?   
+1. Yes    
+2. No 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Freedom to communicate ideas and information without interference 
+(whether to the public generally or to any person or class of persons) 
+should be coded as "Other" with comments. 
+ 
+v616. Does the constitution refer to any of the following international treaties or 
+instruments?   
+1. UN Universal Declaration of Human Rights (1948) – [INTRGHT_1]    
+2. 1789 French Declaration of Rights – [INTRGHT_2] 
+3. Article 45, UN Charter (1945) – [INTRGHT_3] 
+4. European Convention for the Protection of Human Rights and Fundamental 
+Freedoms (1950) – [INTRGHT_4] 
+5. International Covenant on Civil and Political Rights (1966) – [INTRGHT_5] 
+6. International Covenant on Economic and Social Rights (1966) – [INTRGHT_6] 
+7. American Convention on Human Rights (1969) – [INTRGHT_7] 
+8. Helsinki Accords (1966) – [INTRGHT_8] 
+9. African Charter on Human People's Rights (1981) – [INTRGHT_9] 
+96. other, please specify in the comments section – [INTRGHT_96] 
+97. Unable to Determine – [INTRGHT_97] 
+98. Not Specified – [INTRGHT_98] 
+ 
+v618. [ASSEM] – Does the constitution provide for freedom of assembly?   
+1. Yes    
+
+===== PDF PAGE INDEX 147 =====
+147 
+ 
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Code "Yes" and include a comment if the right is to be provided for 
+or regulated by the law; if the right is subject to some exceptional 
+restrictions, such as reasons of public order; or if the right is generally 
+restricted to peaceful or unarmed assembly. 
+ 
+v619. [ASSOC] – Does the constitution provide for freedom of association?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the constitution provides for freedom to form organizations (but 
+not of political nature), code "Yes" with comment.  If the freedom to 
+form associations can be restricted for the purpose of defense, public 
+order, etc., please code "Yes" with comment.  If the freedom of 
+association will be provided by law, please code "Yes" with comment. 
+ 
+v620. [INALRGHT] – Does the constitution stipulate that certain rights are inalienable or 
+inviolable?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If some rights are singled out for this status, please note them.  If the 
+text specifies that certain/all rights are inalienable except in cases 
+specified by law, please make a note in comments. 
+ 
+v621. [DEVLPERS] – Does the constitution provide for an individual's right to self 
+determination or the right to free development of personality?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the only mention is that development of personality is a goal of 
+education, or a general reference such as that the state will create or 
+
+===== PDF PAGE INDEX 148 =====
+148 
+ 
+guarantee conditions for free development of personality, please code 
+"Other".  If the constitution provides for the collective right to self-
+determination or for the right to develop own culture, please code 
+"No". 
+ 
+v622. [NOMIL] – Is there a right to exemption from military service for conscientous 
+objectors to war or other groups?   
+1. Yes    
+2. No 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Please provide any conditions for exemption in the comments 
+section.  If the constitution mentions conscientious objection in the 
+context of alternative service,  please code "Yes" and make a 
+comment.   For example, Botswana's 1997 Constitution states that 
+forced labor arising from conscientious objections military service is 
+allowed.  This implies individuals do have the ability to conscientiously 
+object to military service, so you should answer "Yes" with a comment. 
+ 
+v623. [ASYLUM] – Does the constitution contain provisions for the protection of stateless 
+individuals, refugees from other states, or the right to asylum?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the text prohibits the extradition of political refugees, please code 
+"Yes" and make comment. 
+ 
+v624. [ARMS] – Does the constitution provide for the right to bear arms?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If the parliament or another body will regulate the possession and 
+use of arms, please code "No" and comment.  If the possession of 
+arms requires "permission from competent authorities," please code 
+
+===== PDF PAGE INDEX 149 =====
+149 
+ 
+"Other, please specify in the comments section" and put a comment.  
+If the text provides for the "right to protect one's family" or the 
+obligation for defense for every "man capable of bearing arms," 
+please code "No". 
+ 
+Special Issue Domains 
+Environment  
+v626. [ENV] – Does the constitution refer to protection or preservation of the 
+environment?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v627. How does the constitution refer to the environment?  (Asked only if ENV is 
+answered 1) 
+1. Duty of the State to Protect – [ENVREF_1]    
+2. Duty of the People to Protect – [ENVREF_2] 
+3. Right of the People to Enjoy – [ENVREF_3] 
+4. General Reference – [ENVREF_4] 
+90. left explicitly to non-constitutional law – [ENVREF_90] 
+96. other, please specify in the comments section – [ENVREF_96] 
+97. Unable to Determine – [ENVREF_97] 
+98. Not Specified – [ENVREF_98] 
+ 
+v628. Which specific parts of the environment does the constitution refer?  (Asked only if 
+ENV is answered 1) 
+1. explicit reference to natural resources – [ENVPART_1]    
+2. nature – [ENVPART_2] 
+3. air – [ENVPART_3] 
+4. mountains – [ENVPART_4] 
+5. forests – [ENVPART_5] 
+6. waters – [ENVPART_6] 
+7. soil – [ENVPART_7] 
+8. fauna – [ENVPART_8] 
+
+===== PDF PAGE INDEX 150 =====
+150 
+ 
+9. flora – [ENVPART_9] 
+10. land – [ENVPART_10] 
+11. biodiversity or ecosystem – [ENVPART_11] 
+12. minerals or mines – [ENVPART_12] 
+13. energy resources – [ENVPART_13] 
+90. left explicitly to non-constitutional law – [ENVPART_90] 
+96. other, please specify in the comments section – [ENVPART_96] 
+97. Unable to Determine – [ENVPART_97] 
+98. Not Specified – [ENVPART_98] 
+Instructions: A general reference to the environment or natural environment 
+should be coded "Not Specified" if there is no other reference to the 
+environment in the text.  References to coasts, seashores or the 
+continental shelf should be coded "Waters" with a comment.  
+References to hunting, fishing or fisheries as "Fauna" with a comment.  
+Comment on all qualifiers such as sub-soil, undeveloped land, type of 
+energy resource mentioned, etc. 
+ 
+v629. [RESRCE] – Does the constitution refer to ownership or possession of natural 
+resources (such as minerals, oil, etc.)?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v630. Which specific natural resources does the constitution refer to?  (Asked only if 
+RESRCE is answered 1) 
+1. energy resources – [RESRCES_1]    
+2. mineral resources – [RESRCES_2] 
+3. farmland – [RESRCES_3] 
+4. waterways – [RESRCES_4] 
+5. forests – [RESRCES_5] 
+6. fauna – [RESRCES_6] 
+7. flora – [RESRCES_7] 
+8. air/airways – [RESRCES_8] 
+9. general reference to natural resources – [RESRCES_9] 
+10. undeveloped land – [RESRCES_10] 
+90. left explicitly to non-constitutional law – [RESRCES_90] 
+
+===== PDF PAGE INDEX 151 =====
+151 
+ 
+96. other, please specify in the comments section – [RESRCES_96] 
+97. Unable to Determine – [RESRCES_97] 
+98. Not Specified – [RESRCES_98] 
+ 
+Arts and Sciences  
+v631. [ARTISTS] – Does the constitution refer to artists or the arts?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v632. How does the constitution refer to artists?  (Asked only if ARTISTS is answered 1) 
+1. rights of artists – [ARTSPEC_1]    
+2. work of artists – [ARTSPEC_2] 
+3. state duty to promote art – [ARTSPEC_3] 
+90. left explicitly to non-constitutional law – [ARTSPEC_90] 
+96. other, please specify in the comments section – [ARTSPEC_96] 
+97. Unable to Determine – [ARTSPEC_97] 
+98. Not Specified – [ARTSPEC_98] 
+ 
+v633. [SCIENCE] – Does the constitution refer to science or the sciences?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+Media and Communications  
+v634. [TELECOM] – Is there a mention of telecommunications?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v635. [RADIO] – Does the constitution refer to radio?   
+1. Yes    
+2. No 
+
+===== PDF PAGE INDEX 152 =====
+152 
+ 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v636. [TV] – Does the constitution refer to television?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v637. [GOVMED] – How does the constitution address the state operation of print or 
+electronic media?   
+1. State must operate all media outlets    
+2. State can operate media outlets 
+3. State cannot operate media outlets 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+ 
+v638. Does the constitution mention any of the following general principles about the 
+operation of the media market?   
+1. no monopoly or oligopoly – [MEDMARK_1]    
+2. competitive – [MEDMARK_2] 
+3. pluralism – [MEDMARK_3] 
+4. balanced – [MEDMARK_4] 
+5. fair – [MEDMARK_5] 
+6. only monopoly – [MEDMARK_6] 
+7. oligopoly – [MEDMARK_7] 
+90. left explicitly to non-constitutional law – [MEDMARK_90] 
+96. other, please specify in the comments section – [MEDMARK_96] 
+97. Unable to Determine – [MEDMARK_97] 
+98. Not Specified – [MEDMARK_98] 
+ 
+Military  
+v639. [MILITARY] – Is the military or armed forces mentioned in the constitution?   
+1. Yes    
+2. No 
+
+===== PDF PAGE INDEX 153 =====
+153 
+ 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If there are any details given about the military (i.e. its permanency, 
+functions, structure, etc.) that are not covered in the questions to 
+follow, please make a note in the comments section. 
+ 
+v640. [COMCHIEF] – Who is the commander in chief of the armed forces?  (Asked only if 
+MILITARY is answered 1) 
+1. Head of State (use this choice for single executive systems)    
+2. Head of Government 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+99. Not Applicable 
+ 
+v646. [TERROR] – Is there special mention of terrorism and public security provisions 
+regarding terrorism?  (Asked only if MILITARY is answered 1) 
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+99. Not Applicable 
+ 
+Economic Legislation  
+v647. [ECONPLAN] – Does the constitution mention the adoption of national economic 
+plans?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+Race, Ethnicity, and Language  
+v652. [ETHINCL] – Does the constitution contain provisions concerning national 
+integration of ethnic communities?   
+1. Yes    
+2. No 
+
+===== PDF PAGE INDEX 154 =====
+154 
+ 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v654. [OPGROUP] – Does the constitution provide for positive obligations to transfer 
+wealth to, or provide opportunity for, particular groups?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v655. [LANG] – Does the constitution specify either an official or national language?   
+1. Official only    
+2. National only 
+3. Both 
+4. No official or national language, but language specified for government 
+business 
+5. No languages mentioned 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: If certain state bodies such as courts, parliaments, or schools conduct 
+business in a specific language or if laws are printed/published in a 
+specific language, please code "No official or national language, but 
+language specified for government business" and comment the 
+specified language. 
+ 
+v656. [LANGOFFW] – What languages does the constitution list as official?  (Asked only if 
+LANG is answered 1, or if LANG is answered 3) 
+1. [open-ended response]    
+99. Not Applicable 
+Instructions: Please use the text of the constitution when classifying mentioned 
+languages as either official or national.  If languages are mentioned 
+but not classified as official or national, the default option is official. 
+ 
+v657. [LANGNATW] – What languages does the constitution list as national?  (Asked only 
+if LANG is answered 2, or if LANG is answered 3) 
+1. [open-ended response]    
+
+===== PDF PAGE INDEX 155 =====
+155 
+ 
+99. Not Applicable 
+Instructions: Please use the text of the constitution when classifying mentioned 
+languages as either official or national.  If languages are mentioned 
+but not classified as official or national, the default option is official. 
+ 
+v658. [LANGPROT] – Does the constitution refer to the protection of different languages?   
+1. Yes    
+2. No 
+3. Constitution explicitly requires neutrality towards languages 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+Education  
+v659. [EDUCATE] – Does the constitution contain provisions concerning education?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v660. [EDCOMP] – Does the constitution stipulate that education be compulsory until at 
+least some level?  (Asked only if EDUCATE is answered 1) 
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+99. Not Applicable 
+ 
+v661. [EDCOMPL] – To what level (or year of age) does the constitution make education 
+compulsory?  (Asked only if EDCOMP is answered 1) 
+1. basic/elementary/primary    
+2. secondary/intermediate 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+99. Not Applicable 
+ 
+
+===== PDF PAGE INDEX 156 =====
+156 
+ 
+v662. [EDFREE] – Does the constitution stipulate that education be free, at least up to 
+some level?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: A statement of public education is not enough to answer "Yes" but 
+should be answered "Other."  In order to answer "Yes", there must be 
+some reference to education at no cost (e.g. "free public education"). 
+ 
+v663. [EDFREEL] – To what level (or year of age) does the constitution stipulate that 
+education should be free?  (Asked only if EDFREE is answered 1) 
+1. basic/elementary/primary    
+2. secondary/intermediate 
+3. all levels 
+90. left explicitly to non-constitutional law 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+98. Not Specified 
+99. Not Applicable 
+ 
+v664. [ACFREE] – Does the constitution guarantee academic freedom?   
+1. Yes    
+2. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+ 
+v665. [ACHIGHED] – Does the constitution guarantee equal access to higher education?   
+1. Yes    
+2. Yes, but qualified 
+3. No 
+96. other, please specify in the comments section 
+97. Unable to Determine 
+Instructions: Yes, but qualified means that access to higher education is limited by 
+either ability or on a competitive basis.  If you choose this answer, 
+please make a note of the limits in the comments section. 
+ 
+
+===== PDF PAGE INDEX 157 =====
+157 
+ 
+ 

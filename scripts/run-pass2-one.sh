@@ -29,7 +29,7 @@ echo "[$(date -Iseconds)] starting $name" | tee -a "$log"
 # HANDOFF, commit). Review the diff after the batch completes.
 claude \
     --model claude-opus-4-8 \
-    --effort max \
+    --effort extra \
     --print \
     --output-format json \
     --dangerously-skip-permissions \
