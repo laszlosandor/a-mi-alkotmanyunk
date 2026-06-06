@@ -29,7 +29,7 @@ open.
 
 ### SKELETON articles tagged with this topic (scope of §4 design check)
 
-Articles **11, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 86** — from `research/SKELETON.md`.
+Articles **45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 86** — from `research/SKELETON.md`.
 
 Open `research/SKELETON.md` and locate every one of these articles.
 For each: extract the YAML metadata block (`primary_sources`,

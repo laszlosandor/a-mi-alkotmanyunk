@@ -28,7 +28,7 @@ TOPICS = [
      "Legislature → Form and Structure; Legislature → Powers; Oversight Powers; Legislation; Special Legislation; Rules and Restrictions"),
     (6, "the-executive",
      ["the-executive.md", "art11-government-pm.md", "government-pm-t2.md"],
-     "11, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 86",
+     "45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 86",
      "Executive → Head of State; Executive → Head of Government; Executive → Cabinet; Executive → Structure; Special Issue Domains → Military"),
     (7, "the-judiciary-and-constitutional-court",
      ["the-judiciary-and-constitutional-court.md"],
