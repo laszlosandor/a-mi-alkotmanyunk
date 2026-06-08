@@ -148,7 +148,7 @@ cross_refs_in: []
 
 Names the flag, coat of arms, and national anthem. Designates Budapest as the
 capital. Lists the principal national holidays. Heraldic and technical detail
-is set out in a cardinal Act.
+is set out in law.
 
 ```yaml
 id: 5
@@ -364,7 +364,8 @@ Every person has the right to freedom of thought, conscience, religion, and
 belief, including the right to change conviction and to manifest it in worship,
 teaching, practice, and observance. The State is neutral in matters of
 religion and belief and does not establish any of them. Religious communities
-operate freely under law.
+operate freely under law. The right of conscientious objection is recognized
+under conditions set by law.
 
 ```yaml
 id: 14
@@ -389,7 +390,9 @@ Every person has the right to freely express opinions in speech, writing,
 image, or any other form. The freedom and pluralism of the press are
 guaranteed. There shall be no prior censorship. The protection of journalistic
 sources is guaranteed by law. Public broadcasting shall serve the public
-interest and operate independently of political control.
+interest and operate independently of political control. Every person has the
+right of access to data of public interest held by public authorities,
+subject to limits set by law.
 
 ```yaml
 id: 15
@@ -576,10 +579,10 @@ cross_refs_in: []
 ```
 
 Every Hungarian citizen of voting age has the right to vote and to stand for
-election under the conditions set by law. Every Hungarian citizen has equal
-access to public office on the basis of qualification. Citizens have the
-right to participate in public affairs directly or through freely chosen
-representatives.
+election under the conditions set by law. The voting age is not higher than
+eighteen years. Every Hungarian citizen has equal access to public office on
+the basis of qualification. Citizens have the right to participate in public
+affairs directly or through freely chosen representatives.
 
 ```yaml
 id: 23
@@ -854,7 +857,8 @@ cross_refs_in: [6]
 Hungarian citizenship is acquired primarily by descent. Naturalization is
 available under conditions set by law. No Hungarian citizen may be deprived
 of citizenship arbitrarily, nor may a citizen by birth be deprived of
-citizenship without consent.
+citizenship without consent. No Hungarian citizen may be expelled from the
+territory of Hungary.
 
 ```yaml
 id: 34
@@ -998,7 +1002,9 @@ cross_refs_in: [37]
 Members enjoy immunity from legal proceedings for opinions expressed and
 votes cast in the exercise of their mandate. Criminal proceedings against a
 member require the consent of the National Assembly, except in cases of
-flagrant offence.
+flagrant offence. The National Assembly may lift a member's immunity only by
+a majority of five-sixths of those voting, so that a bare majority cannot
+expose an opponent to prosecution.
 
 ```yaml
 id: 40
@@ -1091,20 +1097,22 @@ primary_sources:
     why: cardinal-Act concept retained per hungarian-baseline §6e, but narrowed to a closed list
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [38, 41, 68, 75, 87, 88, 89, 90, 93]
+cross_refs_out: [38, 41, 68, 75, 80, 84, 85, 87, 88, 89, 90, 93]
 cross_refs_in: [42]
 ```
 
 A cardinal Act is a law adopted by a two-thirds majority of all members of
-the National Assembly. Cardinal Acts shall govern only the matters expressly
-reserved to them by this Constitution. The matters so reserved are: the
-electoral system (Article 38); the rules of the National Assembly's
-committees of inquiry (Article 41); the procedure of the Constitutional Court
-(Article 68); the rules of the National Election Commission (Article 75); the
-framework of states of exception (Articles 87 to 90); the rules of European
-Union participation (Article 93); and such other matters as this Constitution
-expressly designates. No subject may be made the object of a cardinal Act by
-ordinary law.
+the National Assembly. Cardinal Acts govern only the matters this Constitution
+reserves to them. Those matters are, exhaustively: the electoral system
+(Article 38); the rules of the National Assembly's committees of inquiry
+(Article 41); the procedure of the Constitutional Court (Article 68); the
+rules of the National Election Commission (Article 75); the public-debt
+exceptions for extraordinary circumstances (Article 80); the establishment of
+specialized commissioners (Article 84); the establishment of independent
+regulatory authorities (Article 85); the framework of states of exception
+(Articles 87 to 90); and the rules of European Union participation
+(Article 93). No other matter may be governed by a cardinal Act. No matter
+reserved to a cardinal Act may be regulated by ordinary law.
 
 ```yaml
 id: 43
@@ -1233,7 +1241,7 @@ The President of the Republic is the head of state, represents the unity of
 the nation, and stands guardian for this Constitution. The President is
 elected by the National Assembly for a term of five years. Before assuming
 office the President takes the oath of office before the National Assembly;
-the text of the oath is set out in a cardinal Act.
+the text of the oath is set out in law.
 
 ```yaml
 id: 48
@@ -1382,8 +1390,8 @@ After parliamentary elections, the President proposes a candidate for Prime
 Minister to the National Assembly. The candidate is elected on the absolute
 majority of members. Failing election on three attempts within sixty days, the
 National Assembly is dissolved. The sixty-day duration synthesises the German
-14-day stages and the Spanish two-month outer envelope, and may be refined in
-a cardinal Act.
+14-day stages and the Spanish two-month outer envelope, and may be refined by
+law.
 
 ```yaml
 id: 54
@@ -1593,7 +1601,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [61]
+cross_refs_in: [61, 63]
 ```
 
 The administration of the judiciary is conducted by a National Council of
@@ -1616,14 +1624,15 @@ primary_sources:
     why: detailed autonomous prosecution
 hungarian_baseline: partial
 length: medium
-cross_refs_out: []
+cross_refs_out: [62]
 cross_refs_in: []
 ```
 
 The Public Prosecution Service exercises the State's authority to prosecute
 criminal offences and to represent the public interest in proceedings set
-out by law. The Prosecutor General is elected by the National Assembly by a
-two-thirds majority for a non-renewable term of nine years.
+out by law. The Prosecutor General is appointed for a non-renewable term of
+nine years on the nomination of the National Council of the Judiciary,
+subject to confirmation by the National Assembly.
 
 ```yaml
 id: 64
@@ -1663,7 +1672,7 @@ primary_sources:
     why: 15-justice composition retained as the "kept" shell per hungarian-baseline §6e
   - country: DE
     article: 93-94
-    why: twelve-year non-renewable term; two-thirds election majority
+    why: two-thirds election majority; non-renewable single term
   - country: ES
     article: 159
     why: staggered renewal by thirds every three years
@@ -1695,9 +1704,10 @@ cross_refs_out: []
 cross_refs_in: [65]
 ```
 
-Justices are elected by the National Assembly by a two-thirds majority for
-a non-renewable term of twelve years, staggered so that a portion of the
-court is renewed every four years. Justices must be jurists of high standing.
+Justices are elected by the National Assembly by a two-thirds majority, from
+candidates put forward through a judicial or expert nomination process, for a
+non-renewable term of nine years. One-third of the Court is renewed every
+three years. Justices must be jurists of high standing.
 
 ```yaml
 id: 67
@@ -1796,7 +1806,9 @@ cross_refs_in: []
 ```
 
 Local communities have the right of self-government. They administer their
-affairs through elected councils within the framework of law.
+affairs through elected councils within the framework of law. Public
+responsibilities are exercised, so far as practicable, by the level of
+government closest to the citizen at which they can be discharged effectively.
 
 ```yaml
 id: 71
@@ -1842,7 +1854,10 @@ cross_refs_in: [70]
 
 Local governments manage local public affairs within their territory,
 including local services, planning, local taxes within the limits of law,
-and other matters conferred on them by law.
+and other matters conferred on them by law. The boundaries of a local
+community may not be altered without consulting the community concerned. A
+law directed at a single named local community has no effect without that
+community's consent.
 
 ```yaml
 id: 73
@@ -2007,7 +2022,8 @@ cross_refs_in: []
 
 Public revenues and expenditures rest on principles of legality, equity,
 transparency, and sustainability. The principles of taxation are set by law,
-under which every person contributes according to ability.
+under which every person contributes according to ability. A law that creates
+or increases a public expenditure shall identify the resources to meet it.
 
 ```yaml
 id: 79
@@ -2030,7 +2046,7 @@ cross_refs_in: [43, 78]
 
 The Government prepares the draft state budget and the final accounts.
 Their adoption by the National Assembly follows the procedure set out in
-Article 43. Detailed rules are set out in a cardinal Act.
+Article 43. Detailed rules are set out in law.
 
 ```yaml
 id: 80
@@ -2048,7 +2064,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [78]
+cross_refs_in: [78, "42a"]
 ```
 
 Public debt shall be maintained at a level consistent with sustainability
@@ -2150,7 +2166,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [12]
+cross_refs_in: [12, "42a"]
 ```
 
 Specialized commissioners may be established by cardinal Act to protect
@@ -2174,7 +2190,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: []
+cross_refs_in: ["42a"]
 ```
 
 Independent regulatory authorities may be established by cardinal Act for
@@ -2562,8 +2578,11 @@ cross_refs_in: []
 
 Detailed transitional measures bridging the institutions, offices, and laws
 existing on the day this Constitution enters into force are set out in a
-cardinal Act adopted with the same majority required for the adoption of
-this Constitution. The cardinal Act shall provide for the staggered first
-appointments to the Constitutional Court (Article 65), the first election of
-the President under this Constitution (Article 47), and the first general
-election of the National Assembly (Article 38).
+transitional constitutional Act adopted with the same majority required for
+the adoption of this Constitution. The transitional constitutional Act shall
+provide for the staggered first appointments to the Constitutional Court
+(Article 65), the first election of the President under this Constitution
+(Article 47), and the first general election of the National Assembly
+(Article 38). It shall also provide for the review, for conformity with this
+Constitution, of the cardinal Acts in force on that day; any such Act not
+confirmed within the period it fixes ceases to have effect.

@@ -37,7 +37,8 @@ This article belongs to Part VIII — The Judiciary.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 92, 97: judicial power vested in courts; judicial independence
+- IT, Article 101-104: judges subject only to the law; autonomous order
 
 ### Hungarian baseline use
 
@@ -61,7 +62,12 @@ article: 59
 title: Judicial power and independence
 part: VIII — The Judiciary
 primary_sources:
-  []
+  - country: DE
+    article: 92, 97
+    why: judicial power vested in courts; judicial independence
+  - country: IT
+    article: 101-104
+    why: judges subject only to the law; autonomous order
 hungarian_baseline_used: True
 references_articles: [60, 61, 62]
 referenced_by_articles: [20]

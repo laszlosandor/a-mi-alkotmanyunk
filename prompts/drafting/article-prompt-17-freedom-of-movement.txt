@@ -34,7 +34,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 11: movement, residence, and entry/exit
+- PL, Article 52: freedom of movement plus right to leave and return
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 17
 title: Freedom of movement and residence
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 11
+    why: movement, residence, and entry/exit
+  - country: PL
+    article: 52
+    why: freedom of movement plus right to leave and return
 hungarian_baseline_used: True
 references_articles: [24]
 referenced_by_articles: []

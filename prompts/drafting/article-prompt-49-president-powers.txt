@@ -39,7 +39,8 @@ This article belongs to Part VI — The President of the Republic.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 58-60: enumerated but limited powers; countersignature
+- IT, Article 87: representative function plus specific powers
 
 ### Hungarian baseline use
 
@@ -63,7 +64,12 @@ article: 49
 title: Powers and duties of the President
 part: VI — The President of the Republic
 primary_sources:
-  []
+  - country: DE
+    article: 58-60
+    why: enumerated but limited powers; countersignature
+  - country: IT
+    article: 87
+    why: representative function plus specific powers
 hungarian_baseline_used: True
 references_articles: [42, 44, 46, 50, 87]
 referenced_by_articles: [42, 46, 47]

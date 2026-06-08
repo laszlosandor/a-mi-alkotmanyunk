@@ -36,7 +36,8 @@ This article belongs to Part XIV — National Defence and Emergency Powers.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 87a, 65a: armed forces under civilian control
+- PT, Article 273-276: clear principles for national defence
 
 ### Hungarian baseline use
 
@@ -60,7 +61,12 @@ article: 86
 title: The armed forces and national defence
 part: XIV — National Defence and Emergency Powers
 primary_sources:
-  []
+  - country: DE
+    article: 87a, 65a
+    why: armed forces under civilian control
+  - country: PT
+    article: 273-276
+    why: clear principles for national defence
 hungarian_baseline_used: True
 references_articles: [87, 88]
 referenced_by_articles: []

@@ -36,7 +36,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 12: freedom of occupation; prohibition of forced labour
+- IT, Article 41: free economic initiative subject to social purpose
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 19
 title: Freedom of occupation and enterprise
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 12
+    why: freedom of occupation; prohibition of forced labour
+  - country: IT
+    article: 41
+    why: free economic initiative subject to social purpose
 hungarian_baseline_used: partial
 references_articles: [24, 27]
 referenced_by_articles: []

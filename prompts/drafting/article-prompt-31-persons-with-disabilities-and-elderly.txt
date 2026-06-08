@@ -35,7 +35,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- PT, Article 71-72: integrated treatment of vulnerable groups
+- ES, Article 49-50: state action duty plus dignity guarantee
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 31
 title: Rights of persons with disabilities and the elderly
 part: III — Social, Economic, and Cultural Rights
 primary_sources:
-  []
+  - country: PT
+    article: 71-72
+    why: integrated treatment of vulnerable groups
+  - country: ES
+    article: 49-50
+    why: state action duty plus dignity guarantee
 hungarian_baseline_used: True
 references_articles: [8]
 referenced_by_articles: []

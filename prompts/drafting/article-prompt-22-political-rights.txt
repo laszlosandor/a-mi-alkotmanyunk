@@ -36,7 +36,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 33, 38: equal access to public office; universal suffrage
+- PT, Article 48-50: comprehensive treatment of political participation
 
 ### Hungarian baseline use
 
@@ -47,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Every Hungarian citizen of voting age has the right to vote and to stand for election under the conditions set by law. Every Hungarian citizen has equal access to public office on the basis of qualification. Citizens have the right to participate in public affairs directly or through freely chosen representatives.
+> Every Hungarian citizen of voting age has the right to vote and to stand for election under the conditions set by law. The voting age is not higher than eighteen years. Every Hungarian citizen has equal access to public office on the basis of qualification. Citizens have the right to participate in public affairs directly or through freely chosen representatives.
 
 ### Drafting instructions
 
@@ -60,7 +61,12 @@ article: 22
 title: Political rights of citizens
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 33, 38
+    why: equal access to public office; universal suffrage
+  - country: PT
+    article: 48-50
+    why: comprehensive treatment of political participation
 hungarian_baseline_used: True
 references_articles: [74, 76]
 referenced_by_articles: []

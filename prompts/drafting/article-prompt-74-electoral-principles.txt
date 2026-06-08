@@ -35,7 +35,8 @@ This article belongs to Part XI — Elections and Direct Democracy.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 38: universal, direct, free, equal, secret
+- PL, Article 96, 97: parallel treatment of universality and secrecy
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 74
 title: Electoral principles
 part: XI — Elections and Direct Democracy
 primary_sources:
-  []
+  - country: DE
+    article: 38
+    why: universal, direct, free, equal, secret
+  - country: PL
+    article: 96, 97
+    why: parallel treatment of universality and secrecy
 hungarian_baseline_used: True
 references_articles: [38, 75]
 referenced_by_articles: [2, 22]

@@ -34,7 +34,8 @@ This article belongs to Part XVI — Amendment of the Constitution.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 79(3): eternity clause protecting human dignity, federalism, democracy
+- IT, Article 139: minimal eternity clause (republican form)
 
 ### Hungarian baseline use
 
@@ -56,7 +57,12 @@ article: 96
 title: Material limits on amendment
 part: XVI — Amendment of the Constitution
 primary_sources:
-  []
+  - country: DE
+    article: 79(3)
+    why: eternity clause protecting human dignity, federalism, democracy
+  - country: IT
+    article: 139
+    why: minimal eternity clause (republican form)
 hungarian_baseline_used: False
 references_articles: []
 referenced_by_articles: [95]

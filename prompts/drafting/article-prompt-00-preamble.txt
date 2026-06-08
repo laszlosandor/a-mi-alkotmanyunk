@@ -34,7 +34,9 @@ This article belongs to Part Preamble.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article Preamble: dignified civic register; brief; non-essentialist
+- PL, Article Preamble: balances national history with civic universalism
+- EE, Article Preamble: short, lyrical, oriented to future generations
 
 ### Hungarian baseline use
 
@@ -57,7 +59,15 @@ article: Preamble
 title: Preamble
 part: Preamble
 primary_sources:
-  []
+  - country: DE
+    article: Preamble
+    why: dignified civic register; brief; non-essentialist
+  - country: PL
+    article: Preamble
+    why: balances national history with civic universalism
+  - country: EE
+    article: Preamble
+    why: short, lyrical, oriented to future generations
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: []

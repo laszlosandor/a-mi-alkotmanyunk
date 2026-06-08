@@ -37,7 +37,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 76-82: structured process with executive and legislative initiative
+- ES, Article 87-91: clear initiative, procedure, and promulgation
 
 ### Hungarian baseline use
 
@@ -61,7 +62,12 @@ article: 42
 title: Legislative process
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 76-82
+    why: structured process with executive and legislative initiative
+  - country: ES
+    article: 87-91
+    why: clear initiative, procedure, and promulgation
 hungarian_baseline_used: True
 references_articles: [43, 44, 49, 65, '42a']
 referenced_by_articles: []

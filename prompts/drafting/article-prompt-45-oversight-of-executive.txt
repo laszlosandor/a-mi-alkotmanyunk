@@ -37,7 +37,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 43, 67, 68: questioning, no-confidence, confidence vote
+- ES, Article 108-114: well-organized accountability mechanisms
 
 ### Hungarian baseline use
 
@@ -60,7 +61,12 @@ article: 45
 title: Oversight and accountability of the executive
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 43, 67, 68
+    why: questioning, no-confidence, confidence vote
+  - country: ES
+    article: 108-114
+    why: well-organized accountability mechanisms
 hungarian_baseline_used: partial
 references_articles: [56, 57]
 referenced_by_articles: []

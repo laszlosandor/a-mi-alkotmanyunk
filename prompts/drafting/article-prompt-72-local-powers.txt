@@ -34,7 +34,8 @@ This article belongs to Part X — Local Self-Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 28(2): open competence within law plus enumerated tasks
+- PT, Article 235-243: comprehensive local competences
 
 ### Hungarian baseline use
 
@@ -45,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Local governments manage local public affairs within their territory, including local services, planning, local taxes within the limits of law, and other matters conferred on them by law.
+> Local governments manage local public affairs within their territory, including local services, planning, local taxes within the limits of law, and other matters conferred on them by law. The boundaries of a local community may not be altered without consulting the community concerned. A law directed at a single named local community has no effect without that community's consent.
 
 ### Drafting instructions
 
@@ -58,7 +59,12 @@ article: 72
 title: Powers and competences of local government
 part: X — Local Self-Government
 primary_sources:
-  []
+  - country: DE
+    article: 28(2)
+    why: open competence within law plus enumerated tasks
+  - country: PT
+    article: 235-243
+    why: comprehensive local competences
 hungarian_baseline_used: True
 references_articles: [73]
 referenced_by_articles: [70]

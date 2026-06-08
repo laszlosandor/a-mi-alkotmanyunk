@@ -35,7 +35,8 @@ This article belongs to Part XIII — Independent Oversight Bodies.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- ES, Article 103, 149: independent authorities under law
+- IT, Article various, as developed in practice: jurisprudential basis for independent agencies
 
 ### Hungarian baseline use
 
@@ -58,10 +59,15 @@ article: 85
 title: Independent regulatory authorities
 part: XIII — Independent Oversight Bodies
 primary_sources:
-  []
+  - country: ES
+    article: 103, 149
+    why: independent authorities under law
+  - country: IT
+    article: various, as developed in practice
+    why: jurisprudential basis for independent agencies
 hungarian_baseline_used: partial
 references_articles: []
-referenced_by_articles: []
+referenced_by_articles: ['42a']
 status: draft-v1
 ---
 ```

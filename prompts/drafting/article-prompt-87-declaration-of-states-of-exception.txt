@@ -36,7 +36,8 @@ This article belongs to Part XIV — National Defence and Emergency Powers.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- ES, Article 116: three-tier model (alarm / exception / siege) — directly adopted
+- DE, Article 80a, 115a, 115c-115k: graduated parliamentary controls; Joint Committee design as fall-back; non-derogable rights floor
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 87
 title: Declaration of states of exception
 part: XIV — National Defence and Emergency Powers
 primary_sources:
-  []
+  - country: ES
+    article: 116
+    why: three-tier model (alarm / exception / siege) — directly adopted
+  - country: DE
+    article: 80a, 115a, 115c-115k
+    why: graduated parliamentary controls; Joint Committee design as fall-back; non-derogable rights floor
 hungarian_baseline_used: partial
 references_articles: [88, 89, 90]
 referenced_by_articles: [24, 49, 86, 95]

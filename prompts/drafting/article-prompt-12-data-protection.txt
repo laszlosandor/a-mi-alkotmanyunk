@@ -35,7 +35,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- PT, Article 35: pioneering, detailed informational self-determination
+- ES, Article 18(4): explicit protection in the constitutional text
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 12
 title: Protection of personal data
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: PT
+    article: 35
+    why: pioneering, detailed informational self-determination
+  - country: ES
+    article: 18(4)
+    why: explicit protection in the constitutional text
 hungarian_baseline_used: True
 references_articles: [84]
 referenced_by_articles: [11]

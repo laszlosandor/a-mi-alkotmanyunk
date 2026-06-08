@@ -36,7 +36,8 @@ This article belongs to Part VI — The President of the Republic.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 61: high threshold for impeachment via Constitutional Court
+- IT, Article 90: criminal liability only for treason or against the Constitution
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 51
 title: Removal and incapacity of the President
 part: VI — The President of the Republic
 primary_sources:
-  []
+  - country: DE
+    article: 61
+    why: high threshold for impeachment via Constitutional Court
+  - country: IT
+    article: 90
+    why: criminal liability only for treason or against the Constitution
 hungarian_baseline_used: partial
 references_articles: [65, 67]
 referenced_by_articles: []

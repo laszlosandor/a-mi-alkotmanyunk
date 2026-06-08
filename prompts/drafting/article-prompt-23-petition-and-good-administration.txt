@@ -35,7 +35,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 17: classic right of petition
+- EU CFR, Article 41: modern right to good administration
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 23
 title: Right of petition and right to good administration
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 17
+    why: classic right of petition
+  - country: EU CFR
+    article: 41
+    why: modern right to good administration
 hungarian_baseline_used: partial
 references_articles: [83]
 referenced_by_articles: []

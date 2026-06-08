@@ -34,7 +34,8 @@ This article belongs to Part XV — International Relations and EU Membership.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 25: generally recognized rules of international law as part of domestic law
+- IT, Article 10: conformity with generally recognized rules
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 91
 title: International law in the domestic legal order
 part: XV — International Relations and EU Membership
 primary_sources:
-  []
+  - country: DE
+    article: 25
+    why: generally recognized rules of international law as part of domestic law
+  - country: IT
+    article: 10
+    why: conformity with generally recognized rules
 hungarian_baseline_used: True
 references_articles: [92]
 referenced_by_articles: []

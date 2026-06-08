@@ -35,7 +35,8 @@ This article belongs to Part IX — The Constitutional Court.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 93: comprehensive enumerated jurisdiction
+- ES, Article 161-162: clear list of competences and standing
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 67
 title: Jurisdiction of the Constitutional Court
 part: IX — The Constitutional Court
 primary_sources:
-  []
+  - country: DE
+    article: 93
+    why: comprehensive enumerated jurisdiction
+  - country: ES
+    article: 161-162
+    why: clear list of competences and standing
 hungarian_baseline_used: True
 references_articles: [68, 69]
 referenced_by_articles: [3, 51, 65]

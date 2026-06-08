@@ -34,7 +34,8 @@ This article belongs to Part XV — International Relations and EU Membership.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 23: structured EU clause with parliamentary participation
+- PL, Article 90: transfer of competences procedure
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 93
 title: Membership of the European Union
 part: XV — International Relations and EU Membership
 primary_sources:
-  []
+  - country: DE
+    article: 23
+    why: structured EU clause with parliamentary participation
+  - country: PL
+    article: 90
+    why: transfer of competences procedure
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: ['42a']

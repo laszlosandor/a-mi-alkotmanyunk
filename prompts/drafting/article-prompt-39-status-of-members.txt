@@ -34,7 +34,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 46-48: classic treatment of immunity and prohibition of impedance
+- IT, Article 67-69: free mandate plus immunity plus remuneration
 
 ### Hungarian baseline use
 
@@ -45,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Members enjoy immunity from legal proceedings for opinions expressed and votes cast in the exercise of their mandate. Criminal proceedings against a member require the consent of the National Assembly, except in cases of flagrant offence.
+> Members enjoy immunity from legal proceedings for opinions expressed and votes cast in the exercise of their mandate. Criminal proceedings against a member require the consent of the National Assembly, except in cases of flagrant offence. The National Assembly may lift a member's immunity only by a majority of five-sixths of those voting, so that a bare majority cannot expose an opponent to prosecution.
 
 ### Drafting instructions
 
@@ -58,7 +59,12 @@ article: 39
 title: Status of members of the National Assembly
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 46-48
+    why: classic treatment of immunity and prohibition of impedance
+  - country: IT
+    article: 67-69
+    why: free mandate plus immunity plus remuneration
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [37]

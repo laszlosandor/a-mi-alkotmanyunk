@@ -29,8 +29,9 @@ The Hungarian column will be populated during the translation phase.
 | Hungarian citizen | A natural person holding Hungarian citizenship. | magyar állampolgár | passim |
 | person | A natural person, including citizens, foreigners, and stateless persons present in Hungary, except where context restricts the term. | személy | passim |
 | fundamental right | A right set out in Part II of this Constitution. | alapvető jog | passim |
-| cardinal Act | A law adopted by a two-thirds majority of all members of the National Assembly, governing matters reserved by this Constitution. | sarkalatos törvény | passim |
+| cardinal Act | A law adopted by a two-thirds majority of all members of the National Assembly, governing only the matters exhaustively listed in Article 42a. | sarkalatos törvény | passim |
 | ordinary law | A law adopted by simple majority. | törvény | passim |
+| transitional constitutional Act | The implementing Act under Article 100, adopted with the majority required to adopt this Constitution (not the ordinary two-thirds cardinal-Act majority); it bridges institutions, offices, and laws and reviews the cardinal Acts in force for conformity. | átmeneti alkotmányerejű törvény | 100 |
 | state of exception | A state of war, state of emergency, or state of natural disaster declared under Article 87. | különleges jogrend | 87, 88, 89, 90 |
 | referendum | A direct vote of the People on a question of public importance, conducted under Article 76. | népszavazás | 76 |
 | legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 42, 77 |

@@ -34,7 +34,8 @@ This article belongs to Part XV — International Relations and EU Membership.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 24: transfer of sovereign powers to international institutions
+- PT, Article 7: open framing of international cooperation
 
 ### Hungarian baseline use
 
@@ -57,7 +58,12 @@ article: 94
 title: International cooperation
 part: XV — International Relations and EU Membership
 primary_sources:
-  []
+  - country: DE
+    article: 24
+    why: transfer of sovereign powers to international institutions
+  - country: PT
+    article: 7
+    why: open framing of international cooperation
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: []

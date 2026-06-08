@@ -34,7 +34,8 @@ This article belongs to Part XVII — Final and Transitional Provisions.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- ES, Article Transitional Provision 1: preservation of laws not contrary to new constitution
+- PT, Article Article 290: continuity subject to constitutional conformity
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 98
 title: Continuity of legislation
 part: XVII — Final and Transitional Provisions
 primary_sources:
-  []
+  - country: ES
+    article: Transitional Provision 1
+    why: preservation of laws not contrary to new constitution
+  - country: PT
+    article: Article 290
+    why: continuity subject to constitutional conformity
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []

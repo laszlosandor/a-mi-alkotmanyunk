@@ -35,7 +35,8 @@ This article belongs to Part VI — The President of the Republic.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 58: countersignature rule with enumerated exceptions
+- IT, Article 89: countersignature requirement with named exceptions
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 50
 title: Countersignature and accountability
 part: VI — The President of the Republic
 primary_sources:
-  []
+  - country: DE
+    article: 58
+    why: countersignature rule with enumerated exceptions
+  - country: IT
+    article: 89
+    why: countersignature requirement with named exceptions
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [49]

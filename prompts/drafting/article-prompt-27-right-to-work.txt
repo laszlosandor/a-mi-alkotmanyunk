@@ -34,7 +34,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- IT, Article 4, 35-40: comprehensive treatment with social-republican framing
+- ES, Article 35: right to work plus dignity and remuneration
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 27
 title: Right to work and fair working conditions
 part: III — Social, Economic, and Cultural Rights
 primary_sources:
-  []
+  - country: IT
+    article: 4, 35-40
+    why: comprehensive treatment with social-republican framing
+  - country: ES
+    article: 35
+    why: right to work plus dignity and remuneration
 hungarian_baseline_used: True
 references_articles: [19]
 referenced_by_articles: [19]

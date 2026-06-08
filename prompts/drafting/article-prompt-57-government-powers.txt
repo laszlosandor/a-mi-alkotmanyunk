@@ -34,7 +34,8 @@ This article belongs to Part VII — The Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 80: regulatory authority delegated by law
+- ES, Article 97: direction of domestic and foreign policy and administration
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 57
 title: Powers and duties of the Government
 part: VII — The Government
 primary_sources:
-  []
+  - country: DE
+    article: 80
+    why: regulatory authority delegated by law
+  - country: ES
+    article: 97
+    why: direction of domestic and foreign policy and administration
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []

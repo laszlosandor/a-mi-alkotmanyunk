@@ -35,7 +35,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 2(2), 104: deprivation only on legal basis and with judicial control
+- FI, Article 7: clear procedural protections
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 10
 title: Personal liberty and security
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 2(2), 104
+    why: deprivation only on legal basis and with judicial control
+  - country: FI
+    article: 7
+    why: clear procedural protections
 hungarian_baseline_used: True
 references_articles: [20, 24]
 referenced_by_articles: []

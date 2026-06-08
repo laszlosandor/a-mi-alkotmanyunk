@@ -35,7 +35,9 @@ This article belongs to Part VII — The Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 67: gold standard for stable governance
+- ES, Article 113: also constructive, with detailed procedure
+- PL, Article 158: widely-spreading-and-durable adoption of the constructive mechanism
 
 ### Hungarian baseline use
 
@@ -59,7 +61,15 @@ article: 56
 title: Constructive vote of no confidence
 part: VII — The Government
 primary_sources:
-  []
+  - country: DE
+    article: 67
+    why: gold standard for stable governance
+  - country: ES
+    article: 113
+    why: also constructive, with detailed procedure
+  - country: PL
+    article: 158
+    why: widely-spreading-and-durable adoption of the constructive mechanism
 hungarian_baseline_used: True
 references_articles: [46]
 referenced_by_articles: [45, 53]

@@ -34,7 +34,8 @@ This article belongs to Part IX — The Constitutional Court.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 94(2): binding effect on all authorities
+- ES, Article 164: clear distinction between general and inter partes effect
 
 ### Hungarian baseline use
 
@@ -57,7 +58,12 @@ article: 69
 title: Effects of decisions of the Constitutional Court
 part: IX — The Constitutional Court
 primary_sources:
-  []
+  - country: DE
+    article: 94(2)
+    why: binding effect on all authorities
+  - country: ES
+    article: 164
+    why: clear distinction between general and inter partes effect
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: [67]

@@ -34,7 +34,8 @@ This article belongs to Part XI — Elections and Direct Democracy.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- AT, Article 41(2): Volksbegehren as agenda-setting mechanism
+- ES, Article 87(3): legislative initiative by citizens with limits
 
 ### Hungarian baseline use
 
@@ -57,7 +58,12 @@ article: 77
 title: Citizens' initiative
 part: XI — Elections and Direct Democracy
 primary_sources:
-  []
+  - country: AT
+    article: 41(2)
+    why: Volksbegehren as agenda-setting mechanism
+  - country: ES
+    article: 87(3)
+    why: legislative initiative by citizens with limits
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: [42]

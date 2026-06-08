@@ -34,7 +34,8 @@ This article belongs to Part XII — Public Finances.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 110, 114: detailed but flexible budget framework
+- PL, Article 219-225: clear annual budget cycle
 
 ### Hungarian baseline use
 
@@ -45,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The Government prepares the draft state budget and the final accounts. Their adoption by the National Assembly follows the procedure set out in Article 43. Detailed rules are set out in a cardinal Act.
+> The Government prepares the draft state budget and the final accounts. Their adoption by the National Assembly follows the procedure set out in Article 43. Detailed rules are set out in law.
 
 ### Drafting instructions
 
@@ -58,7 +59,12 @@ article: 79
 title: The state budget
 part: XII — Public Finances
 primary_sources:
-  []
+  - country: DE
+    article: 110, 114
+    why: detailed but flexible budget framework
+  - country: PL
+    article: 219-225
+    why: clear annual budget cycle
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [43, 78]

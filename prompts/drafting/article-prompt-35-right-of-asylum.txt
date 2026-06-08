@@ -35,7 +35,8 @@ This article belongs to Part IV — Duties and Citizenship.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 16a: limited but explicit right
+- IT, Article 10: asylum tied to lack of freedoms in country of origin
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 35
 title: Right of asylum
 part: IV — Duties and Citizenship
 primary_sources:
-  []
+  - country: DE
+    article: 16a
+    why: limited but explicit right
+  - country: IT
+    article: 10
+    why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline_used: partial
 references_articles: [34]
 referenced_by_articles: []

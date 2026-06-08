@@ -34,7 +34,8 @@ This article belongs to Part VIII — The Judiciary.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 97-98: classic guarantees of tenure and immovability
+- IT, Article 105-107: detailed protections by self-governing body
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 61
 title: Status of judges
 part: VIII — The Judiciary
 primary_sources:
-  []
+  - country: DE
+    article: 97-98
+    why: classic guarantees of tenure and immovability
+  - country: IT
+    article: 105-107
+    why: detailed protections by self-governing body
 hungarian_baseline_used: True
 references_articles: [62]
 referenced_by_articles: [59]

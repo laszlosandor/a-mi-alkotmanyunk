@@ -35,7 +35,9 @@ This article belongs to Part I — Foundational Provisions.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- FR, Article 2: consolidated single-article model for symbols, capital, and motto
+- DE, Article 22: short, factual treatment of capital and flag
+- PL, Article 28-29: emblem, colours, anthem, capital in parallel articles
 
 ### Hungarian baseline use
 
@@ -46,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Names the flag, coat of arms, and national anthem. Designates Budapest as the capital. Lists the principal national holidays. Heraldic and technical detail is set out in a cardinal Act.
+> Names the flag, coat of arms, and national anthem. Designates Budapest as the capital. Lists the principal national holidays. Heraldic and technical detail is set out in law.
 
 ### Drafting instructions
 
@@ -59,7 +61,15 @@ article: 4
 title: National symbols, capital, and official holidays
 part: I — Foundational Provisions
 primary_sources:
-  []
+  - country: FR
+    article: 2
+    why: consolidated single-article model for symbols, capital, and motto
+  - country: DE
+    article: 22
+    why: short, factual treatment of capital and flag
+  - country: PL
+    article: 28-29
+    why: emblem, colours, anthem, capital in parallel articles
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []

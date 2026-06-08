@@ -34,7 +34,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 7: parental rights, school system, religious instruction
+- PT, Article 73-77: comprehensive but not prescriptive
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 25
 title: Right to education
 part: III — Social, Economic, and Cultural Rights
 primary_sources:
-  []
+  - country: DE
+    article: 7
+    why: parental rights, school system, religious instruction
+  - country: PT
+    article: 73-77
+    why: comprehensive but not prescriptive
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []

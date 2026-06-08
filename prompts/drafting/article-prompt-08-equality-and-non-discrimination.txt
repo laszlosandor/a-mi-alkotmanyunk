@@ -34,7 +34,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 3: equality before the law plus enumerated grounds
+- FI, Article 6: broad equality plus express prohibition on grounds including age
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 8
 title: Equality before the law and non-discrimination
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 3
+    why: equality before the law plus enumerated grounds
+  - country: FI
+    article: 6
+    why: broad equality plus express prohibition on grounds including age
 hungarian_baseline_used: True
 references_articles: [24]
 referenced_by_articles: [5]

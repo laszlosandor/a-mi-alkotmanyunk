@@ -37,7 +37,8 @@ This article belongs to Part XII — Public Finances.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 109: principles of budgetary autonomy plus stability obligations
+- PT, Article 105-107: principles of taxation and budget
 
 ### Hungarian baseline use
 
@@ -48,7 +49,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Public revenues and expenditures rest on principles of legality, equity, transparency, and sustainability. The principles of taxation are set by law, under which every person contributes according to ability.
+> Public revenues and expenditures rest on principles of legality, equity, transparency, and sustainability. The principles of taxation are set by law, under which every person contributes according to ability. A law that creates or increases a public expenditure shall identify the resources to meet it.
 
 ### Drafting instructions
 
@@ -61,7 +62,12 @@ article: 78
 title: Principles of public finance
 part: XII — Public Finances
 primary_sources:
-  []
+  - country: DE
+    article: 109
+    why: principles of budgetary autonomy plus stability obligations
+  - country: PT
+    article: 105-107
+    why: principles of taxation and budget
 hungarian_baseline_used: True
 references_articles: [79, 80, 81, 82]
 referenced_by_articles: []

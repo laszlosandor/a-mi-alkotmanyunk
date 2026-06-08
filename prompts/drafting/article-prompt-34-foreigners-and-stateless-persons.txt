@@ -35,7 +35,8 @@ This article belongs to Part IV — Duties and Citizenship.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 16a: clear rules on residence and protection
+- ES, Article 13: foreigners enjoy public freedoms under treaty and law
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 34
 title: Foreigners and stateless persons
 part: IV — Duties and Citizenship
 primary_sources:
-  []
+  - country: DE
+    article: 16a
+    why: clear rules on residence and protection
+  - country: ES
+    article: 13
+    why: foreigners enjoy public freedoms under treaty and law
 hungarian_baseline_used: partial
 references_articles: [35]
 referenced_by_articles: []

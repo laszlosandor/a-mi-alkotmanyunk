@@ -34,7 +34,10 @@ This article belongs to Part XI — Elections and Direct Democracy.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- HU, Article 8 (2011 Fundamental Law): existing Hungarian quorum and exclusions retained (hungarian-baseline §6e)
+- IT, Article 75: abrogative referendum with quorum
+- IE, Article 47: cleanest referendum model in the peer pool
+- CH, Article various: mature direct democracy as inspiration, scaled down
 
 ### Hungarian baseline use
 
@@ -58,7 +61,18 @@ article: 76
 title: Referendum
 part: XI — Elections and Direct Democracy
 primary_sources:
-  []
+  - country: HU
+    article: 8 (2011 Fundamental Law)
+    why: existing Hungarian quorum and exclusions retained (hungarian-baseline §6e)
+  - country: IT
+    article: 75
+    why: abrogative referendum with quorum
+  - country: IE
+    article: 47
+    why: cleanest referendum model in the peer pool
+  - country: CH
+    article: various
+    why: mature direct democracy as inspiration, scaled down
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [2, 22]

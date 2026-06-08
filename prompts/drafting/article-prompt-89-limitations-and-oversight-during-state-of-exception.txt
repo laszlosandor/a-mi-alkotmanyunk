@@ -36,7 +36,8 @@ This article belongs to Part XIV — National Defence and Emergency Powers.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 115g: Constitutional Court continues to function
+- PT, Article 19: limits on duration and content of a state of exception
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 89
 title: Limitations and oversight during a state of exception
 part: XIV — National Defence and Emergency Powers
 primary_sources:
-  []
+  - country: DE
+    article: 115g
+    why: Constitutional Court continues to function
+  - country: PT
+    article: 19
+    why: limits on duration and content of a state of exception
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: [87, 88, '42a']

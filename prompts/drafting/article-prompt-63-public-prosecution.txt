@@ -30,11 +30,12 @@ This article belongs to Part VIII — The Judiciary.
 10. The following topic research files:
     - `research/topics/the-judiciary-and-constitutional-court.md`
 11. Previously drafted articles in `articles/` that this article references:
-    (none — this article references no others)
+    - `articles/62-*.md` (Article 62)
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- IT, Article 107(4): prosecutor independence within autonomous order
+- PT, Article 219-220: detailed autonomous prosecution
 
 ### Hungarian baseline use
 
@@ -44,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The Public Prosecution Service exercises the State's authority to prosecute criminal offences and to represent the public interest in proceedings set out by law. The Prosecutor General is elected by the National Assembly by a two-thirds majority for a non-renewable term of nine years.
+> The Public Prosecution Service exercises the State's authority to prosecute criminal offences and to represent the public interest in proceedings set out by law. The Prosecutor General is appointed for a non-renewable term of nine years on the nomination of the National Council of the Judiciary, subject to confirmation by the National Assembly.
 
 ### Drafting instructions
 
@@ -57,9 +58,14 @@ article: 63
 title: The Public Prosecution Service
 part: VIII — The Judiciary
 primary_sources:
-  []
+  - country: IT
+    article: 107(4)
+    why: prosecutor independence within autonomous order
+  - country: PT
+    article: 219-220
+    why: detailed autonomous prosecution
 hungarian_baseline_used: partial
-references_articles: []
+references_articles: [62]
 referenced_by_articles: []
 status: draft-v1
 ---

@@ -35,7 +35,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 38, 39: universal suffrage; fixed term
+- ES, Article 68: detailed electoral framework reserved to ordinary law
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 38
 title: Election and term of the National Assembly
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 38, 39
+    why: universal suffrage; fixed term
+  - country: ES
+    article: 68
+    why: detailed electoral framework reserved to ordinary law
 hungarian_baseline_used: True
 references_articles: [74]
 referenced_by_articles: [37, '42a', 74, 75, 95, 100]

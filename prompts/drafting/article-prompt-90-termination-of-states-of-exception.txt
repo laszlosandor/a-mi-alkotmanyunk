@@ -34,7 +34,8 @@ This article belongs to Part XIV — National Defence and Emergency Powers.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- ES, Article 116(2)-(4): clear durations with renewal procedures
+- PT, Article 19(5): maximum duration and renewal limits
 
 ### Hungarian baseline use
 
@@ -57,7 +58,12 @@ article: 90
 title: Termination of states of exception
 part: XIV — National Defence and Emergency Powers
 primary_sources:
-  []
+  - country: ES
+    article: 116(2)-(4)
+    why: clear durations with renewal procedures
+  - country: PT
+    article: 19(5)
+    why: maximum duration and renewal limits
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: [87, '42a']

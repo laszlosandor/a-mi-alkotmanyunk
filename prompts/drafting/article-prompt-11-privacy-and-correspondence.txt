@@ -35,7 +35,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 10, 13: secrecy of correspondence; inviolability of the home
+- FI, Article 10: integrated treatment of privacy, communications, and the home
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 11
 title: Privacy of person, home, and correspondence
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 10, 13
+    why: secrecy of correspondence; inviolability of the home
+  - country: FI
+    article: 10
+    why: integrated treatment of privacy, communications, and the home
 hungarian_baseline_used: True
 references_articles: [12, 24]
 referenced_by_articles: []

@@ -35,7 +35,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 110-115: comprehensive but disciplined budget framework
+- PL, Article 219-225: clear procedure plus deadlines
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 43
 title: Adoption of the state budget
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 110-115
+    why: comprehensive but disciplined budget framework
+  - country: PL
+    article: 219-225
+    why: clear procedure plus deadlines
 hungarian_baseline_used: True
 references_articles: [79]
 referenced_by_articles: [42]

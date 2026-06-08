@@ -35,7 +35,9 @@ This article belongs to Part VII — The Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 63: Chancellor proposed by President and elected by Bundestag (three-stage procedure)
+- ES, Article 99: investiture procedure with confidence vote (two-month outer window)
+- GR, Article 37: three-attempts-then-dissolution timing close to the synthesised 60-day window
 
 ### Hungarian baseline use
 
@@ -46,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> After parliamentary elections, the President proposes a candidate for Prime Minister to the National Assembly. The candidate is elected on the absolute majority of members. Failing election on three attempts within sixty days, the National Assembly is dissolved. The sixty-day duration synthesises the German 14-day stages and the Spanish two-month outer envelope, and may be refined in a cardinal Act.
+> After parliamentary elections, the President proposes a candidate for Prime Minister to the National Assembly. The candidate is elected on the absolute majority of members. Failing election on three attempts within sixty days, the National Assembly is dissolved. The sixty-day duration synthesises the German 14-day stages and the Spanish two-month outer envelope, and may be refined by law.
 
 ### Drafting instructions
 
@@ -59,7 +61,15 @@ article: 53
 title: Formation of the Government
 part: VII — The Government
 primary_sources:
-  []
+  - country: DE
+    article: 63
+    why: Chancellor proposed by President and elected by Bundestag (three-stage procedure)
+  - country: ES
+    article: 99
+    why: investiture procedure with confidence vote (two-month outer window)
+  - country: GR
+    article: 37
+    why: three-attempts-then-dissolution timing close to the synthesised 60-day window
 hungarian_baseline_used: True
 references_articles: [54, 56]
 referenced_by_articles: []

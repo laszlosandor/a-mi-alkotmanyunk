@@ -36,7 +36,9 @@ This article belongs to Part XVI — Amendment of the Constitution.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 79(1)-(2): clear procedure with super-majority; coupling to eternity clause
+- ES, Article 167-168: tiered procedures (selective referendum for core or total revision)
+- IE, Article 46-47: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 
 ### Hungarian baseline use
 
@@ -59,7 +61,15 @@ article: 95
 title: Initiative and procedure for amendment
 part: XVI — Amendment of the Constitution
 primary_sources:
-  []
+  - country: DE
+    article: 79(1)-(2)
+    why: clear procedure with super-majority; coupling to eternity clause
+  - country: ES
+    article: 167-168
+    why: tiered procedures (selective referendum for core or total revision)
+  - country: IE
+    article: 46-47
+    why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 hungarian_baseline_used: partial
 references_articles: [38, 87, 96]
 referenced_by_articles: []

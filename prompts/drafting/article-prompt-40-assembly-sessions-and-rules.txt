@@ -34,7 +34,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 39, 40: short, functional treatment
+- PL, Article 109-112: parallel articles on quorum, presiding, rules of procedure
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 40
 title: Sessions, quorum, and rules of procedure
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 39, 40
+    why: short, functional treatment
+  - country: PL
+    article: 109-112
+    why: parallel articles on quorum, presiding, rules of procedure
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []

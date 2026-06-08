@@ -36,7 +36,8 @@ This article belongs to Part I — Foundational Provisions.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 20(3): legislature bound by constitutional order; executive and judiciary by law and justice
+- PL, Article 8: the Constitution is the supreme law of the Republic
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 3
 title: Rule of law and constitutional supremacy
 part: I — Foundational Provisions
 primary_sources:
-  []
+  - country: DE
+    article: 20(3)
+    why: legislature bound by constitutional order; executive and judiciary by law and justice
+  - country: PL
+    article: 8
+    why: the Constitution is the supreme law of the Republic
 hungarian_baseline_used: partial
 references_articles: [65, 67]
 referenced_by_articles: [1]

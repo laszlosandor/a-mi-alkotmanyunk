@@ -34,7 +34,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- IT, Article 32: health as fundamental right plus public service guarantee
+- PT, Article 64: detailed but flexible system organization
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 26
 title: Right to health protection
 part: III — Social, Economic, and Cultural Rights
 primary_sources:
-  []
+  - country: IT
+    article: 32
+    why: health as fundamental right plus public service guarantee
+  - country: PT
+    article: 64
+    why: detailed but flexible system organization
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []

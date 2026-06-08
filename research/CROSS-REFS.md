@@ -12,6 +12,12 @@ direction (the drafter writing an article makes an active claim about which
 other articles it references). `cross_refs_in` and the tables below are
 mechanically derived from those `cross_refs_out` values.
 
+> **Pending audit (2026-06-08).** The round-2 reconciliation changed
+> `cross_refs_out` for Article 42a (added 80, 84, 85) and Article 63 (added 62).
+> The outbound table below reflects these. The **inbound table has not yet been
+> fully regenerated** — run `prompts/workflow/cross-reference-audit.txt` to
+> reconcile it before drafting (HANDOFF / Reconciliation2 H4).
+
 ## Outbound references (article references → which articles)
 
 Format: `Source Article → Target Article(s) : nature of reference`
@@ -49,7 +55,7 @@ Format: `Source Article → Target Article(s) : nature of reference`
 | 37 | 38, 39 | composition detailed in election and member status |
 | 38 | 74 | election under electoral principles |
 | 42 | 43, 44, 49, 65, 42a | legislative process linked to budget, treaties, presidential review, constitutional review, cardinal-Act regime |
-| 42a | 38, 41, 68, 75, 87, 88, 89, 90, 93 | closed list of cardinal-Act subjects |
+| 42a | 38, 41, 68, 75, 80, 84, 85, 87, 88, 89, 90, 93 | closed (exhaustive) list of cardinal-Act subjects |
 | 43 | 79 | budget procedure detailed in finance article |
 | 44 | 91, 92 | treaty ratification linked to international law articles |
 | 45 | 56, 57 | oversight linked to no-confidence and government powers |
@@ -63,6 +69,7 @@ Format: `Source Article → Target Article(s) : nature of reference`
 | 56 | 46 | no-confidence linked to dissolution |
 | 59 | 60, 61, 62 | judiciary structure |
 | 61 | 62 | judge status linked to administration |
+| 63 | 62 | Prosecutor General nominated by the National Council of the Judiciary |
 | 65 | 66, 67 | Constitutional Court status |
 | 67 | 68, 69 | jurisdiction linked to procedure and effects |
 | 70 | 71, 72 | local government structure |

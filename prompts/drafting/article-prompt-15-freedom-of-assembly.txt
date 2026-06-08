@@ -34,7 +34,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 8: assembly without prior notice in private; notification regime for public
+- FI, Article 13: combined treatment with freedom of association
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 15
 title: Freedom of assembly
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 8
+    why: assembly without prior notice in private; notification regime for public
+  - country: FI
+    article: 13
+    why: combined treatment with freedom of association
 hungarian_baseline_used: True
 references_articles: [24]
 referenced_by_articles: []

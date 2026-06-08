@@ -35,7 +35,8 @@ This article belongs to Part XII — Public Finances.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 88: central bank with statutory mandate
+- ES, Article 149(1)(11): independence within EU framework
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 81
 title: The National Bank of Hungary
 part: XII — Public Finances
 primary_sources:
-  []
+  - country: DE
+    article: 88
+    why: central bank with statutory mandate
+  - country: ES
+    article: 149(1)(11)
+    why: independence within EU framework
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [78]

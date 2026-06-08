@@ -34,7 +34,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 20(1): principle of the social state without enumerated benefits
+- PT, Article 63: structured but adaptable system
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 28
 title: Right to social security
 part: III — Social, Economic, and Cultural Rights
 primary_sources:
-  []
+  - country: DE
+    article: 20(1)
+    why: principle of the social state without enumerated benefits
+  - country: PT
+    article: 63
+    why: structured but adaptable system
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []

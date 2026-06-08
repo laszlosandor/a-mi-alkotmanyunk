@@ -35,7 +35,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 44-45a: explicit inquiry committees with judicial-like powers
+- IT, Article 82: inquiry committees mirror parliamentary composition
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 41
 title: Committees and powers of inquiry
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 44-45a
+    why: explicit inquiry committees with judicial-like powers
+  - country: IT
+    article: 82
+    why: inquiry committees mirror parliamentary composition
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: ['42a']

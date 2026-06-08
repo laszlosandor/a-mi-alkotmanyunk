@@ -35,7 +35,8 @@ This article belongs to Part I — Foundational Provisions.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- FI, Article 17: official languages plus protection of minority languages
+- ES, Article 3: official language plus recognition of regional languages
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 5
 title: Official and recognized languages
 part: I — Foundational Provisions
 primary_sources:
-  []
+  - country: FI
+    article: 17
+    why: official languages plus protection of minority languages
+  - country: ES
+    article: 3
+    why: official language plus recognition of regional languages
 hungarian_baseline_used: True
 references_articles: [8]
 referenced_by_articles: []

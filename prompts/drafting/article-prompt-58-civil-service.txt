@@ -35,7 +35,8 @@ This article belongs to Part VII — The Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 33(2)-(5): merit principle and professional civil service
+- PT, Article 269: impartiality and rule of law in administration
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 58
 title: Civil service and public administration
 part: VII — The Government
 primary_sources:
-  []
+  - country: DE
+    article: 33(2)-(5)
+    why: merit principle and professional civil service
+  - country: PT
+    article: 269
+    why: impartiality and rule of law in administration
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: []

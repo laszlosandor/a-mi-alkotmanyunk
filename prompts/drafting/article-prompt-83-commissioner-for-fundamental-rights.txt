@@ -34,7 +34,8 @@ This article belongs to Part XIII — Independent Oversight Bodies.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- PL, Article 208-212: comprehensive ombudsman with broad mandate
+- PT, Article 23: ombudsman as guarantor of fundamental rights
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 83
 title: The Commissioner for Fundamental Rights
 part: XIII — Independent Oversight Bodies
 primary_sources:
-  []
+  - country: PL
+    article: 208-212
+    why: comprehensive ombudsman with broad mandate
+  - country: PT
+    article: 23
+    why: ombudsman as guarantor of fundamental rights
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [23]

@@ -35,6 +35,9 @@ This article belongs to Part V — The National Assembly.
     - `articles/41-*.md` (Article 41)
     - `articles/68-*.md` (Article 68)
     - `articles/75-*.md` (Article 75)
+    - `articles/80-*.md` (Article 80)
+    - `articles/84-*.md` (Article 84)
+    - `articles/85-*.md` (Article 85)
     - `articles/87-*.md` (Article 87)
     - `articles/88-*.md` (Article 88)
     - `articles/89-*.md` (Article 89)
@@ -43,7 +46,9 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- ES, Article 81: organic-law concept with a closed catalogue reserved by the Constitution itself
+- DE, Article 79: distinction between ordinary and constitutional legislation; bounded supermajority entrenchment
+- HU, Article T (2011 Fundamental Law): cardinal-Act concept retained per hungarian-baseline §6e, but narrowed to a closed list
 
 ### Hungarian baseline use
 
@@ -53,7 +58,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> A cardinal Act is a law adopted by a two-thirds majority of all members of the National Assembly. Cardinal Acts shall govern only the matters expressly reserved to them by this Constitution. The matters so reserved are: the electoral system (Article 38); the rules of the National Assembly's committees of inquiry (Article 41); the procedure of the Constitutional Court (Article 68); the rules of the National Election Commission (Article 75); the framework of states of exception (Articles 87 to 90); the rules of European Union participation (Article 93); and such other matters as this Constitution expressly designates. No subject may be made the object of a cardinal Act by ordinary law.
+> A cardinal Act is a law adopted by a two-thirds majority of all members of the National Assembly. Cardinal Acts govern only the matters this Constitution reserves to them. Those matters are, exhaustively: the electoral system (Article 38); the rules of the National Assembly's committees of inquiry (Article 41); the procedure of the Constitutional Court (Article 68); the rules of the National Election Commission (Article 75); the public-debt exceptions for extraordinary circumstances (Article 80); the establishment of specialized commissioners (Article 84); the establishment of independent regulatory authorities (Article 85); the framework of states of exception (Articles 87 to 90); and the rules of European Union participation (Article 93). No other matter may be governed by a cardinal Act. No matter reserved to a cardinal Act may be regulated by ordinary law.
 
 ### Drafting instructions
 
@@ -66,9 +71,17 @@ article: 42a
 title: Cardinal Acts
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: ES
+    article: 81
+    why: organic-law concept with a closed catalogue reserved by the Constitution itself
+  - country: DE
+    article: 79
+    why: distinction between ordinary and constitutional legislation; bounded supermajority entrenchment
+  - country: HU
+    article: T (2011 Fundamental Law)
+    why: cardinal-Act concept retained per hungarian-baseline §6e, but narrowed to a closed list
 hungarian_baseline_used: partial
-references_articles: [38, 41, 68, 75, 87, 88, 89, 90, 93]
+references_articles: [38, 41, 68, 75, 80, 84, 85, 87, 88, 89, 90, 93]
 referenced_by_articles: [42]
 status: draft-v1
 ---

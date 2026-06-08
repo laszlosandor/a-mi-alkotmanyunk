@@ -35,7 +35,8 @@ This article belongs to Part I — Foundational Provisions.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 20(2): all state authority emanates from the people
+- PL, Article 4: supreme power vested in the Nation; exercised directly or through representatives
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 2
 title: Sovereignty and source of authority
 part: I — Foundational Provisions
 primary_sources:
-  []
+  - country: DE
+    article: 20(2)
+    why: all state authority emanates from the people
+  - country: PL
+    article: 4
+    why: supreme power vested in the Nation; exercised directly or through representatives
 hungarian_baseline_used: True
 references_articles: [76]
 referenced_by_articles: [1]

@@ -34,7 +34,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 4: classic formulation; separation of religion from coercion
+- NL, Article 6: parallel treatment of religious and non-religious convictions
 
 ### Hungarian baseline use
 
@@ -44,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Every person has the right to freedom of thought, conscience, religion, and belief, including the right to change conviction and to manifest it in worship, teaching, practice, and observance. The State is neutral in matters of religion and belief and does not establish any of them. Religious communities operate freely under law.
+> Every person has the right to freedom of thought, conscience, religion, and belief, including the right to change conviction and to manifest it in worship, teaching, practice, and observance. The State is neutral in matters of religion and belief and does not establish any of them. Religious communities operate freely under law. The right of conscientious objection is recognized under conditions set by law.
 
 ### Drafting instructions
 
@@ -57,7 +58,12 @@ article: 13
 title: Freedom of conscience, religion, and belief
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 4
+    why: classic formulation; separation of religion from coercion
+  - country: NL
+    article: 6
+    why: parallel treatment of religious and non-religious convictions
 hungarian_baseline_used: partial
 references_articles: [24]
 referenced_by_articles: [24]

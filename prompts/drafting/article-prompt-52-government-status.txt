@@ -36,7 +36,8 @@ This article belongs to Part VII — The Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 62, 65: clear distinction between Chancellor and Ministers
+- ES, Article 97-98: government as executive of policy and administration
 
 ### Hungarian baseline use
 
@@ -60,7 +61,12 @@ article: 52
 title: Status and composition of the Government
 part: VII — The Government
 primary_sources:
-  []
+  - country: DE
+    article: 62, 65
+    why: clear distinction between Chancellor and Ministers
+  - country: ES
+    article: 97-98
+    why: government as executive of policy and administration
 hungarian_baseline_used: True
 references_articles: [54, 55]
 referenced_by_articles: []

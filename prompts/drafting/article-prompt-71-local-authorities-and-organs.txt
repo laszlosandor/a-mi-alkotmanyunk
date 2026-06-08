@@ -34,7 +34,8 @@ This article belongs to Part X — Local Self-Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- PL, Article 164-165: tiered local government with elected councils
+- PT, Article 235-243: detailed but flexible local structure
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 71
 title: Local authorities and their organs
 part: X — Local Self-Government
 primary_sources:
-  []
+  - country: PL
+    article: 164-165
+    why: tiered local government with elected councils
+  - country: PT
+    article: 235-243
+    why: detailed but flexible local structure
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [70]

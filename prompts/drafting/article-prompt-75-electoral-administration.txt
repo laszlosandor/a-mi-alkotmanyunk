@@ -35,7 +35,10 @@ This article belongs to Part XI — Elections and Direct Democracy.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- PT, Article 113: independent electoral commission
+- PL, Article 100, 101: independent administration plus electoral disputes
+- IE, Article Constituency Commission Act (statutory floor, constitutionalised): independent boundary commission (PLAN §7 watchlist)
+- NL, Article 53: independent constituency design within parliamentary control
 
 ### Hungarian baseline use
 
@@ -58,7 +61,18 @@ article: 75
 title: Electoral administration and constituency delimitation
 part: XI — Elections and Direct Democracy
 primary_sources:
-  []
+  - country: PT
+    article: 113
+    why: independent electoral commission
+  - country: PL
+    article: 100, 101
+    why: independent administration plus electoral disputes
+  - country: IE
+    article: Constituency Commission Act (statutory floor, constitutionalised)
+    why: independent boundary commission (PLAN §7 watchlist)
+  - country: NL
+    article: 53
+    why: independent constituency design within parliamentary control
 hungarian_baseline_used: partial
 references_articles: [38]
 referenced_by_articles: [74, '42a']

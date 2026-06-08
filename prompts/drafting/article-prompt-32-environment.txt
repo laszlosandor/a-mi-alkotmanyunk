@@ -34,7 +34,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 20a: state objective formulation; future generations
+- FR, Article Charter for the Environment: integrated rights-and-duties framing
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 32
 title: Environmental protection and sustainability
 part: III — Social, Economic, and Cultural Rights
 primary_sources:
-  []
+  - country: DE
+    article: 20a
+    why: state objective formulation; future generations
+  - country: FR
+    article: Charter for the Environment
+    why: integrated rights-and-duties framing
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []

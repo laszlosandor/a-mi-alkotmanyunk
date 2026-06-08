@@ -34,7 +34,8 @@ This article belongs to Part XVII — Final and Transitional Provisions.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- ES, Article Transitional Provisions: orderly transition of incumbents
+- PT, Article Articles 295-296: phased renewal of officeholders
 
 ### Hungarian baseline use
 
@@ -57,7 +58,12 @@ article: 99
 title: Continuity of institutions and officeholders
 part: XVII — Final and Transitional Provisions
 primary_sources:
-  []
+  - country: ES
+    article: Transitional Provisions
+    why: orderly transition of incumbents
+  - country: PT
+    article: Articles 295-296
+    why: phased renewal of officeholders
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: []

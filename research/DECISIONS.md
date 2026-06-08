@@ -71,9 +71,12 @@ ordinary remedies (Article 68).
 or legislative capture of judicial appointments.
 
 **Two-thirds qualified majorities for key offices.** Constitutional Court
-justices, Prosecutor General, President of the State Audit Office, and
-Commissioner for Fundamental Rights all require two-thirds of all members,
-forcing cross-party consensus. Non-renewable terms reinforce independence.
+justices, the President of the State Audit Office, and the Commissioner for
+Fundamental Rights all require two-thirds of all members, forcing cross-party
+consensus. Non-renewable terms reinforce independence. (The Prosecutor General
+was removed from this list on 2026-06-08; appointment now runs through the
+National Council of the Judiciary with parliamentary confirmation — see the
+2026-06-08 reconciliation entry below.)
 
 ---
 
@@ -206,16 +209,155 @@ cardinal Act. Aligns with the AT/DE/IT/PL/CZ cluster per
 
 ---
 
+## 2026-06-08 — Round-2 reconciliation (pass-2 quantitative research)
+
+Decisions taken after `research/reviews/scaffolding-reconciliation2.md` tested
+every SKELETON choice against all ~200 in-force constitutions in CCP v5/v6. The
+SKELETON passed the universe-wide test (zero durability outliers); these entries
+resolve the one structural contradiction it surfaced and record the deliberate
+minority choices so future sessions do not re-litigate them.
+
+**Cardinal-Act list is now truly closed (Article 42a).** The catch-all "and such
+other matters as this Constitution expressly designates" is removed; Article 42a
+now lists the cardinal-Act matters exhaustively. Four articles that had silently
+designated their own subjects as cardinal are **downgraded to ordinary law** —
+heraldic detail (Art 4), the presidential oath text (Art 47), the
+government-formation window (Art 53), and budget mechanics (Art 79). Three are
+**added to the closed list** because they genuinely warrant a two-thirds lock —
+the public-debt brake (Art 80), specialized commissioners (Art 84), and
+independent regulatory authorities (Art 85). Rationale: the closed list is the
+project's answer to the 2010–2024 abuse of entrenching ordinary policy behind a
+supermajority (hungarian-baseline §6f, PLAN §7); an open-ended catch-all defeated
+it. (Reconciliation2 A1, Option a.)
+
+**Prosecutor General — relocated to judicial-council nomination (Article 63).**
+The 2/3 National-Assembly election is replaced: the Prosecutor General is
+nominated by the National Council of the Judiciary and confirmed by the National
+Assembly, for a non-renewable nine-year term. This implements hungarian-baseline
+§5b ("move to a European norm … rather than a fourth branch susceptible to 2/3
+capture"); pass-2 confirmed legislature-elected prosecutors are an 11% EU-weighted
+minority. Supersedes the 2026-05-18 "two-thirds for key offices" placement of this
+office. (Reconciliation2 B1, Option ii.)
+
+**Customary international law — milder 2011-style rank kept (Article 91).** Art 91
+renders customary law as forming "part of the legal order" (`CUSTLAW2`=1), not the
+1989 "superior to statute" rank (`CUSTLAW2`=2) that first-pass §4.3.E preferred.
+This is a deliberate choice for the milder, more EU-typical formulation over the
+first-pass recommendation; recorded so the divergence is not read as an oversight.
+(Reconciliation2 B2.)
+
+**Social rights — duty-register latitude (Part III).** For specific social rights
+— health, fair remuneration, compulsory education — the drafter may pitch a
+*state-duty* limb rather than a purely subjective right where the Finnish/German
+model is stronger, without reopening the 2026-05-18 "individual rights +
+obligations" decision. Flag for Art 27 drafting: Hungary's 2011 text dropped the
+explicit just-remuneration right the 1949 text carried; restore it for explicit
+attention. (Reconciliation2 B3.)
+
+**Constitutional Court term — nine years with thirds rotation and a nomination
+gate (Articles 65–66).** The 12-year term (a 2011 innovation, near-unique at 5%
+EUw) is replaced with the 9-year EU norm; one-third of the Court renews every
+three years (15 justices → 5 every 3 years). Justices are elected by a 2/3
+National-Assembly majority **from candidates put forward through a judicial or
+expert nomination process** — first-pass §3c's guard against the bare
+single-chamber 2/3 election that was the 2010–14 capture failure mode. (Non-
+renewability and staggering remain.) (Reconciliation2 B4 (i)+(ii), E2.)
+
+**Parliamentary immunity — five-sixths waiver threshold (Article 39).** SKELETON
+already moves Hungary from absolute immunity (HU-unique; all 26 EU code limited)
+to a waivable model. The waiver threshold is set at five-sixths of those voting
+(Sweden/Finland model), so a bare majority cannot strip an opponent's immunity to
+expose them to prosecution. (Reconciliation2 E1.)
+
+**Voting age — eighteen as a floor (Article 22).** The voting age is
+constitutionalized as "not higher than eighteen years" (`VOTEMIN`=1 is 73% EUw —
+the only candidate addition clearing the ≥66%-EUw bar in the entire pass-2
+corpus). Phrased as a floor rather than a fixed age to preserve room for a future
+16-year European-Parliament franchise. Resolves the standing voting-age open
+question. (Reconciliation2 D1.)
+
+**Non-expulsion of citizens (Article 33).** Added: "No Hungarian citizen may be
+expelled from the territory of Hungary" (`CITDEP`=2; Hungary's current Art XIV.1
+already states it; SKELETON had omitted it). The right of *return* remains in Art
+17 (freedom of movement); the non-expulsion limb is the complementary protection.
+(Reconciliation2 D2.)
+
+**Six substantive additions adopted from the pass-2 surfacing (Reconciliation2
+D3):**
+- Funding-identification rule (Art 78): a law creating or increasing expenditure
+  must identify the resources to meet it (Italy Art 81).
+- Cardinal-law conformity review (Art 100): existing cardinal Acts are reviewed
+  for conformity with the new Constitution and lapse if not confirmed — the
+  highest-value abuse-resistance add, since no peer has Hungary's cardinal-law
+  problem (first-pass §5.4).
+- Boundary-change consent + anti-targeting (Art 72): a local community's
+  boundaries may not be altered without consulting it, and a law aimed at a
+  single named community needs its consent (Japan Art 95; first-pass §6d).
+- Subsidiarity (Art 70): responsibilities are exercised by the level of
+  government closest to the citizen at which they can be discharged effectively
+  (Italy Art 118).
+- Access to data of public interest (Art 14): an explicit right of access to
+  information held by public authorities (`INFOACC`, fastest-spreading provision
+  in its topic; placed with expression per the Hungarian 1989 Art 61 tradition).
+- Conscientious objection (Art 13): recognized under conditions set by law
+  (`NOMIL` 43% EUw, HU=1, rising).
+
+**Transitional instrument renamed (Article 100).** The Art 100 implementing act —
+adopted with the constitution-level adoption majority, not the ordinary two-thirds
+cardinal-Act majority — is now called a **transitional constitutional Act** and
+defined separately in the GLOSSARY, to end the "cardinal Act" ambiguity.
+(Reconciliation2 F2.)
+
+**Deliberate minority / trend-bucking choices — logged, not changed:**
+- *Indirect presidential election (Art 47):* a 35%-EUw minority among EU republics
+  and against the post-1990 current toward direct election, but every
+  ceremonial-president EU republic (DE, IT, GR, EE, LV, MT) keeps indirect election
+  and none reversed; the rival-democratic-mandate concern (2026-05-18) governs.
+  The CCP datum padding the "indirect" count (Czech Republic) is stale — Czechia
+  went direct in 2013. Deliberate, not an oversight. (Reconciliation2 C1.)
+- *Constitutional electoral/boundary commission (Art 75):* a 20%-EUw minority
+  against a 72%-EUw "leave it to organic law" majority, chosen for the Hungarian
+  gerrymandering/capture record (PLAN §7), not prevalence. (Reconciliation2 C3.)
+- *Two-thirds emergency-declaration threshold (Art 87):* intentionally stricter
+  than any coded peer (Greece/Slovakia three-fifths; Spain absolute majority), as
+  an anti-abuse choice; the threshold is uncoded and rests on the first-pass file.
+  (Reconciliation2 C4.)
+- *Eternity clause (Art 96):* a 37%-EUw minority (10 EU states); 16/26 EU members
+  rely on procedural entrenchment alone. Warrant is durability + abuse-resistance,
+  not majority prevalence — it is the single most-added entrenchment device since
+  1990 (net +18, zero EU within-system repeals). (Reconciliation2 C5; extends the
+  2026-05-18 narrow-eternity-clause entry.)
+
+**Omissions vindicated by pass-2 — deliberate, evidence-backed, do not re-add:**
+presidential decree power (`HOSDEC`, the most-stripped HoS power, net-negative
+post-1990); national economic plans (`ECONPLAN`, only net-negative fiscal cell,
+12% EUw); the 2011 build-society duty (`BUILDSOC` 7% EUw); right to bear arms
+(`ARMS` 0% EUw); a counter-corruption commission (`CC` 0% EUw) and the Sovereignty
+Protection Office; a separate human-rights commission (`HR` 0% EUw — every EU peer
+folds it into the ombudsman); compulsory voting (net −3 post-1990); and an
+accession-of-territory clause (`access` 6% EUw, contracting — note the irredentism
+flag in baseline §1/§4). (Reconciliation2 C6.)
+
+---
+
 ## Reserved for later sessions
 
-Decisions on specific contentious questions to be settled during drafting:
+Decisions on specific contentious questions to be settled during drafting. The
+four below were the standing open questions; pass-2 now informs each (see the
+2026-06-08 entry and HANDOFF):
 
-- Voting age (default 18; whether to permit 16 for European Parliament etc.)
-- Whether to constitutionalize the language of "social market economy"
-- Whether to retain or omit a reference to historical Christian heritage
-  (current draft: omit; treat in Preamble only, abstractly)
-- Concrete numeric debt rule (current draft: defer to cardinal Act per Art. 80)
-- Whether to include a right to housing (currently omitted from the draft;
-  the comparative pool is split — named right in ~7 EU peers, omitted in 19,
-  state-aim in 2; if added, the Portuguese Art 65 state-objective register
-  is the cleanest formulation)
+- **Voting age — RESOLVED** (2026-06-08): eighteen as a floor, Art 22.
+- **"Social market economy" language** — still open; no strong pass-2 signal.
+- **Historical Christian heritage** — omission corroborated by pass-2 (`GOD` is
+  the most-removed identity provision; the 2011 Avowal's named figures sit at 0%
+  EU prevalence). Current draft: omit; if mentioned at all, Preamble only,
+  abstractly.
+- **Concrete numeric debt rule** — defer the number to the Art 80 cardinal Act
+  (now properly on the Art 42a closed list); CCP is fiscally blind, so the number
+  is a policy choice, not a prevalence one.
+- **Right to housing** — below the prevalence bar (`SHELTER` 19% EUw); Hungary
+  already codes a housing state-aim. Current draft: omit; if added, the Portuguese
+  Art 65 / Spanish Art 47 state-objective register is the cleanest formulation.
+
+Further candidate additions surfaced by pass-2 but not adopted are tracked in
+`research/candidate-additions.md` for per-article resolution during drafting.

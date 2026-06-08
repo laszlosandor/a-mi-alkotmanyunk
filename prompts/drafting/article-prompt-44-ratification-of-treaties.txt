@@ -36,7 +36,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 59: explicit roles for executive negotiation and legislative consent
+- ES, Article 93-96: treaty hierarchy and procedure clearly set out
 
 ### Hungarian baseline use
 
@@ -60,7 +61,12 @@ article: 44
 title: Ratification of international treaties
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 59
+    why: explicit roles for executive negotiation and legislative consent
+  - country: ES
+    article: 93-96
+    why: treaty hierarchy and procedure clearly set out
 hungarian_baseline_used: True
 references_articles: [91, 92]
 referenced_by_articles: [42, 49]

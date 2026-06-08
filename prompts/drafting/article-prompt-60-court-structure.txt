@@ -34,7 +34,8 @@ This article belongs to Part VIII — The Judiciary.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 95-96: structured court hierarchy with named highest courts
+- ES, Article 117, 123: organization plus highest tribunal
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 60
 title: Courts and structure of the judiciary
 part: VIII — The Judiciary
 primary_sources:
-  []
+  - country: DE
+    article: 95-96
+    why: structured court hierarchy with named highest courts
+  - country: ES
+    article: 117, 123
+    why: organization plus highest tribunal
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [59]

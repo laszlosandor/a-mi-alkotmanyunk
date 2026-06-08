@@ -34,7 +34,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 6: marriage, family, parenthood under special protection
+- PL, Article 18: protection of family without exclusive definition
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 29
 title: Protection of marriage, family, and parenthood
 part: III — Social, Economic, and Cultural Rights
 primary_sources:
-  []
+  - country: DE
+    article: 6
+    why: marriage, family, parenthood under special protection
+  - country: PL
+    article: 18
+    why: protection of family without exclusive definition
 hungarian_baseline_used: True
 references_articles: [30]
 referenced_by_articles: []

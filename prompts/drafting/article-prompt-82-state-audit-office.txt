@@ -35,7 +35,9 @@ This article belongs to Part XII — Public Finances.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- AT, Article 122: Rechnungshof — 12-year non-renewable presidential term, parliamentary election
+- DE, Article 114: independent audit of federal finances
+- PL, Article 202-207: Supreme Audit Office with clear mandate
 
 ### Hungarian baseline use
 
@@ -59,7 +61,15 @@ article: 82
 title: The State Audit Office
 part: XII — Public Finances
 primary_sources:
-  []
+  - country: AT
+    article: 122
+    why: Rechnungshof — 12-year non-renewable presidential term, parliamentary election
+  - country: DE
+    article: 114
+    why: independent audit of federal finances
+  - country: PL
+    article: 202-207
+    why: Supreme Audit Office with clear mandate
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [78]

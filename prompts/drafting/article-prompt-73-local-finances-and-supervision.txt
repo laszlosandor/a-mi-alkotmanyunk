@@ -35,7 +35,8 @@ This article belongs to Part X — Local Self-Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- PL, Article 167-168: adequate revenues and equalization
+- PT, Article 238-242: local resources plus state supervision limited to legality
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 73
 title: Local finances and supervision
 part: X — Local Self-Government
 primary_sources:
-  []
+  - country: PL
+    article: 167-168
+    why: adequate revenues and equalization
+  - country: PT
+    article: 238-242
+    why: local resources plus state supervision limited to legality
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: [72]

@@ -35,7 +35,8 @@ This article belongs to Part XIII — Independent Oversight Bodies.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- PL, Article Commissioner for Children's Rights (Art. 72): independent body with focused mandate
+- EU GDPR, Article 51 et seq.: structural independence for data protection
 
 ### Hungarian baseline use
 
@@ -58,10 +59,15 @@ article: 84
 title: Specialized commissioners
 part: XIII — Independent Oversight Bodies
 primary_sources:
-  []
+  - country: PL
+    article: Commissioner for Children's Rights (Art. 72)
+    why: independent body with focused mandate
+  - country: EU GDPR
+    article: 51 et seq.
+    why: structural independence for data protection
 hungarian_baseline_used: partial
 references_articles: []
-referenced_by_articles: [12]
+referenced_by_articles: [12, '42a']
 status: draft-v1
 ---
 ```

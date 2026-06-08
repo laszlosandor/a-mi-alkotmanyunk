@@ -35,7 +35,8 @@ This article belongs to Part VIII — The Judiciary.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 12 (in conjunction with case law): independent profession constitutionally protected
+- PT, Article 208: lawyers as independent collaborators with the administration of justice
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 64
 title: The legal profession
 part: VIII — The Judiciary
 primary_sources:
-  []
+  - country: DE
+    article: 12 (in conjunction with case law)
+    why: independent profession constitutionally protected
+  - country: PT
+    article: 208
+    why: lawyers as independent collaborators with the administration of justice
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: []

@@ -35,7 +35,8 @@ This article belongs to Part X — Local Self-Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 28(2): municipal self-government as constitutional guarantee
+- ES, Article 137, 140: territorial self-government plus autonomy
 
 ### Hungarian baseline use
 
@@ -46,7 +47,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Local communities have the right of self-government. They administer their affairs through elected councils within the framework of law.
+> Local communities have the right of self-government. They administer their affairs through elected councils within the framework of law. Public responsibilities are exercised, so far as practicable, by the level of government closest to the citizen at which they can be discharged effectively.
 
 ### Drafting instructions
 
@@ -59,7 +60,12 @@ article: 70
 title: Principle of local self-government
 part: X — Local Self-Government
 primary_sources:
-  []
+  - country: DE
+    article: 28(2)
+    why: municipal self-government as constitutional guarantee
+  - country: ES
+    article: 137, 140
+    why: territorial self-government plus autonomy
 hungarian_baseline_used: True
 references_articles: [71, 72]
 referenced_by_articles: []

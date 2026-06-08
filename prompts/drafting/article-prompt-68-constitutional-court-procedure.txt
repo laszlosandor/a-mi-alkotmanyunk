@@ -34,7 +34,8 @@ This article belongs to Part IX — The Constitutional Court.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 93, 94: individual complaint as central feature
+- ES, Article 162-163: standing rules and referral by ordinary judges
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 68
 title: Procedure and access to the Constitutional Court
 part: IX — The Constitutional Court
 primary_sources:
-  []
+  - country: DE
+    article: 93, 94
+    why: individual complaint as central feature
+  - country: ES
+    article: 162-163
+    why: standing rules and referral by ordinary judges
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [67, '42a']

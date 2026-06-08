@@ -36,7 +36,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 68: dissolution only on failed confidence vote
+- ES, Article 115: dissolution power balanced with cooling-off
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 46
 title: Dissolution and end of term
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 68
+    why: dissolution only on failed confidence vote
+  - country: ES
+    article: 115
+    why: dissolution power balanced with cooling-off
 hungarian_baseline_used: partial
 references_articles: [49, 56]
 referenced_by_articles: [49, 56]

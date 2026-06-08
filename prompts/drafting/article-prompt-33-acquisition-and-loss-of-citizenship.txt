@@ -35,7 +35,8 @@ This article belongs to Part IV — Duties and Citizenship.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 116: combination of descent and other grounds
+- PL, Article 34: balanced treatment of descent and naturalization
 
 ### Hungarian baseline use
 
@@ -46,7 +47,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Hungarian citizenship is acquired primarily by descent. Naturalization is available under conditions set by law. No Hungarian citizen may be deprived of citizenship arbitrarily, nor may a citizen by birth be deprived of citizenship without consent.
+> Hungarian citizenship is acquired primarily by descent. Naturalization is available under conditions set by law. No Hungarian citizen may be deprived of citizenship arbitrarily, nor may a citizen by birth be deprived of citizenship without consent. No Hungarian citizen may be expelled from the territory of Hungary.
 
 ### Drafting instructions
 
@@ -59,7 +60,12 @@ article: 33
 title: Acquisition and loss of citizenship
 part: IV — Duties and Citizenship
 primary_sources:
-  []
+  - country: DE
+    article: 116
+    why: combination of descent and other grounds
+  - country: PL
+    article: 34
+    why: balanced treatment of descent and naturalization
 hungarian_baseline_used: True
 references_articles: [6]
 referenced_by_articles: [6]

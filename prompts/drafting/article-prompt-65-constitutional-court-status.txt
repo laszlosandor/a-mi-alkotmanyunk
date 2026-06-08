@@ -35,7 +35,9 @@ This article belongs to Part IX — The Constitutional Court.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- HU, Article 24 (2011 Fundamental Law): 15-justice composition retained as the "kept" shell per hungarian-baseline §6e
+- DE, Article 93-94: two-thirds election majority; non-renewable single term
+- ES, Article 159: staggered renewal by thirds every three years
 
 ### Hungarian baseline use
 
@@ -59,7 +61,15 @@ article: 65
 title: Status and composition of the Constitutional Court
 part: IX — The Constitutional Court
 primary_sources:
-  []
+  - country: HU
+    article: 24 (2011 Fundamental Law)
+    why: 15-justice composition retained as the "kept" shell per hungarian-baseline §6e
+  - country: DE
+    article: 93-94
+    why: two-thirds election majority; non-renewable single term
+  - country: ES
+    article: 159
+    why: staggered renewal by thirds every three years
 hungarian_baseline_used: True
 references_articles: [66, 67]
 referenced_by_articles: [3, 42, 51, 100]

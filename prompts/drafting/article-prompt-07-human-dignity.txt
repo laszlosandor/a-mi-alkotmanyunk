@@ -34,7 +34,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 1: foundational, inviolable, binds all state authority
+- FI, Article 1(2): incorporates dignity into the foundational article
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 7
 title: Human dignity
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 1
+    why: foundational, inviolable, binds all state authority
+  - country: FI
+    article: 1(2)
+    why: incorporates dignity into the foundational article
 hungarian_baseline_used: True
 references_articles: [24]
 referenced_by_articles: [24]

@@ -35,7 +35,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- FI, Article 6(3): child treated as an individual with own rights
+- PT, Article 69: detailed protection including against exploitation
 
 ### Hungarian baseline use
 
@@ -59,7 +60,12 @@ article: 30
 title: Rights of the child
 part: III — Social, Economic, and Cultural Rights
 primary_sources:
-  []
+  - country: FI
+    article: 6(3)
+    why: child treated as an individual with own rights
+  - country: PT
+    article: 69
+    why: detailed protection including against exploitation
 hungarian_baseline_used: True
 references_articles: [29]
 referenced_by_articles: []

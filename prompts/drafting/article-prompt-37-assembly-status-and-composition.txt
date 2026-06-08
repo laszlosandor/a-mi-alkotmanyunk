@@ -36,7 +36,8 @@ This article belongs to Part V — The National Assembly.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 38-39: clear treatment of representation and free mandate
+- PL, Article 95-96: combined institutional and compositional treatment
 
 ### Hungarian baseline use
 
@@ -60,7 +61,12 @@ article: 37
 title: Status and composition of the National Assembly
 part: V — The National Assembly
 primary_sources:
-  []
+  - country: DE
+    article: 38-39
+    why: clear treatment of representation and free mandate
+  - country: PL
+    article: 95-96
+    why: combined institutional and compositional treatment
 hungarian_baseline_used: True
 references_articles: [38, 39]
 referenced_by_articles: []

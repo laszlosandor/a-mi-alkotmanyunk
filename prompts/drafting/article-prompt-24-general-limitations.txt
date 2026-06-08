@@ -39,7 +39,9 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 19: limitation only by general law, never touching the essential content
+- EU CFR, Article 52: necessity and proportionality test in modern form
+- ECHR, Article 15(2): non-derogable rights floor
 
 ### Hungarian baseline use
 
@@ -62,7 +64,15 @@ article: 24
 title: General provisions on rights and their limitation
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 19
+    why: limitation only by general law, never touching the essential content
+  - country: EU CFR
+    article: 52
+    why: necessity and proportionality test in modern form
+  - country: ECHR
+    article: 15(2)
+    why: non-derogable rights floor
 hungarian_baseline_used: partial
 references_articles: [7, 9, 13, 21, 87, 88]
 referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88]

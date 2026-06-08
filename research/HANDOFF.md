@@ -84,15 +84,21 @@ Run before any other articles:
 
 ## Open questions for human decision
 
-These need a decision before drafting the relevant article:
+The four standing questions below were **resolved in the 2026-06-08 round-2
+reconciliation** (see `DECISIONS.md` 2026-06-08 and
+`research/reviews/scaffolding-reconciliation2.md`):
 
-- **Voting age:** default 18 throughout, or split for European elections?
-- **Christian heritage:** referenced (and how) only in the Preamble, or also
-  in Article 1?
-- **Numeric debt rule:** specify in Article 80 (e.g., 60% of GDP per Maastricht)
-  or defer entirely to cardinal Act?
-- **Right to housing:** currently omitted (see `DECISIONS.md`). Decide
-  whether to add a state-objective clause (Portuguese model) or keep it out.
+- **Voting age:** RESOLVED — eighteen as a floor ("not higher than eighteen"),
+  Article 22 (`VOTEMIN`=1, 73% EUw).
+- **Christian heritage:** RESOLVED — omit (corroborated: `GOD` is the
+  most-removed identity provision; the 2011 Avowal's named figures sit at 0% EU
+  prevalence). If mentioned at all, Preamble only, abstractly.
+- **Numeric debt rule:** RESOLVED — defer the number to the Article 80 cardinal
+  Act (now on the Article 42a closed list); CCP is fiscally blind, so the number
+  is a policy choice, not a prevalence one.
+- **Right to housing:** RESOLVED — omit (`SHELTER` 19% EUw, below the bar;
+  Hungary already codes a housing state-aim). If added later, the Portuguese
+  Art 65 / Spanish Art 47 state-objective register.
 
 Decisions made during the 2026-05-28 reconciliation pass — no longer open:
 
@@ -105,7 +111,19 @@ Decisions made during the 2026-05-28 reconciliation pass — no longer open:
   conscience and religion, criminal-law legality).
 - Article 1 neutrality clause: adopted.
 
-Add or revise these before the relevant batch is drafted.
+Round-2 (2026-06-08) decisions are recorded in `DECISIONS.md`. Candidate
+additions surfaced by pass-2 but not adopted are tracked in
+`research/candidate-additions.md` for per-article resolution during drafting.
+
+**Drafting-time safeguards that no prevalence check can validate** (write with
+care; flag for adversarial review — Reconciliation2 §E):
+
+- **Articles 89–90 + Article 24 non-derogable floor.** Judicial review during a
+  state of exception, duration/renewal caps, the 15-day confirmation, and the
+  non-derogable-rights list are CCP-invisible. Draft carefully; adversarial read.
+- **Article 39 immunity waiver threshold** — five-sixths of those voting.
+- **Articles 65–66 Constitutional Court election** — the 2/3 vote, the thirds
+  staggering, and the judicial/expert nomination gate must all be written in.
 
 ## 2026-05-29 — Pass-2 quantitative findings for preamble-and-state-identity
 
@@ -1053,9 +1071,18 @@ SKELETON-tagged to **other** topics (01, 02, 03) and are not re-checked here.*
 
 ## Next concrete action
 
-If proceeding with drafting: launch the Batch 1 anchor articles as parallel
-Claude Code sessions using the generated prompts in `articles-prompts/`.
+Round-2 reconciliation (2026-06-08) has been applied to SKELETON, DECISIONS,
+GLOSSARY, and CROSS-REFS, and the drafting prompts in `prompts/drafting/` have
+been regenerated from the revised SKELETON.
 
-If revising the structure first: edit `research/SKELETON.md` and then
-re-run `python scripts/generate-article-prompts.py` to regenerate the
-per-article prompts.
+Before drafting begins:
+1. Run the cross-reference audit (`prompts/workflow/cross-reference-audit.txt`)
+   to fully regenerate `cross_refs_in` against the edited `cross_refs_out`
+   (Article 42a gained 80/84/85; Article 63 gained 62).
+2. Then launch Batch 1 anchors per `prompts/drafting/RUNNER.md` (serial,
+   in-tree): Article 24, the Constitutional Court family (65–69), and the
+   foundations (1–3).
+
+If revising the structure further: edit `research/SKELETON.md`, then re-run
+`python scripts/generate-article-prompts.py` to regenerate the per-article
+prompts.

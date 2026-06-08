@@ -34,7 +34,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 5: speech, press, broadcasting, art and scholarship in one article
+- SE, Article Freedom of Press Act / Fundamental Law on Freedom of Expression: gold standard for media pluralism and protection of sources
 
 ### Hungarian baseline use
 
@@ -44,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Every person has the right to freely express opinions in speech, writing, image, or any other form. The freedom and pluralism of the press are guaranteed. There shall be no prior censorship. The protection of journalistic sources is guaranteed by law. Public broadcasting shall serve the public interest and operate independently of political control.
+> Every person has the right to freely express opinions in speech, writing, image, or any other form. The freedom and pluralism of the press are guaranteed. There shall be no prior censorship. The protection of journalistic sources is guaranteed by law. Public broadcasting shall serve the public interest and operate independently of political control. Every person has the right of access to data of public interest held by public authorities, subject to limits set by law.
 
 ### Drafting instructions
 
@@ -57,7 +58,12 @@ article: 14
 title: Freedom of expression and freedom of the media
 part: II — Fundamental Rights and Freedoms
 primary_sources:
-  []
+  - country: DE
+    article: 5
+    why: speech, press, broadcasting, art and scholarship in one article
+  - country: SE
+    article: Freedom of Press Act / Fundamental Law on Freedom of Expression
+    why: gold standard for media pluralism and protection of sources
 hungarian_baseline_used: partial
 references_articles: [24]
 referenced_by_articles: []

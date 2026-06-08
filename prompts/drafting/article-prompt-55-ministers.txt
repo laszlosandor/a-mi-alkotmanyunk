@@ -34,7 +34,8 @@ This article belongs to Part VII — The Government.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 65, 65a: minister responsibility within department; collective coordination
+- NL, Article 44: ministries established by Royal Decree
 
 ### Hungarian baseline use
 
@@ -58,7 +59,12 @@ article: 55
 title: Ministers and ministries
 part: VII — The Government
 primary_sources:
-  []
+  - country: DE
+    article: 65, 65a
+    why: minister responsibility within department; collective coordination
+  - country: NL
+    article: 44
+    why: ministries established by Royal Decree
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [52, 54]

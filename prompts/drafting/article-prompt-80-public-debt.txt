@@ -34,7 +34,8 @@ This article belongs to Part XII — Public Finances.
 
 ### Primary source constitutions (per SKELETON.md)
 
-(none specified)
+- DE, Article 115: structural-deficit rule with countercyclical exceptions
+- AT, Article fiscal pact compatibility: EU-compatible fiscal discipline
 
 ### Hungarian baseline use
 
@@ -57,10 +58,15 @@ article: 80
 title: Public debt
 part: XII — Public Finances
 primary_sources:
-  []
+  - country: DE
+    article: 115
+    why: structural-deficit rule with countercyclical exceptions
+  - country: AT
+    article: fiscal pact compatibility
+    why: EU-compatible fiscal discipline
 hungarian_baseline_used: partial
 references_articles: []
-referenced_by_articles: [78]
+referenced_by_articles: [78, '42a']
 status: draft-v1
 ---
 ```
