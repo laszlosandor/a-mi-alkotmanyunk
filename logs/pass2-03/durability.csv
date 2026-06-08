@@ -1,0 +1,36 @@
+var,inforce_adopters,changed_in_cur_sys,repeal_countries_alltime,repeal_post90,added_post90,modern_within_current_removals
+proprght,158,3,26,4,26,Fiji 2013
+inherit,55,1,25,13,18,Cambodia 1993; Armenia 2005(W); Montenegro 2007; Libya 2011; Nepal 2015
+exprop,166,2,3,0,2,
+jointrde,141,6,33,11,38,Mongolia 1992; Kazakhstan 1995; Indonesia 2000; Pakistan 2002; Libya 2011; Jamaica 2011(W)
+strike,90,2,19,3,39,Iraq 2005
+remuner,86,2,33,15,39,Equatorial Guinea 1991; Mongolia 1992; Vietnam 1992; Moldova 1994; Finland 1999; Pakistan 2002; Myanmar 2008; Hungary 2011; Armenia 2015(W)
+occupate,104,5,33,11,35,Georgia 1995; Myanmar 2008; Bolivia 2009; Norway 2014(W)
+busines,72,3,31,4,35,Yemen Arab Republic 1991
+freecomp,40,1,19,8,24,Kazakhstan 1995
+safework,76,1,27,10,34,Colombia 1991; Peru 1993; Rwanda 2003; Afghanistan 2004; Central African Republic 2023
+leisure,72,0,19,12,22,Benin 1990; Vietnam 1992; Cambodia 1993; Georgia 1995; Myanmar 2008
+standliv,41,0,21,13,20,Equatorial Guinea 1991; Vietnam 1992; Peru 1993; Georgia 1995; Azerbaijan 1995; Democratic Republic of the Congo 2005; Algeria 2020
+socsec,91,4,37,19,39,Equatorial Guinea 1991; Cape Verde 1992(W); Panama 1993(W); France 2000; Myanmar 2008; Algeria 2020
+finsup_1,114,2,29,14,38,Equatorial Guinea 1991; Romania 1991; Cambodia 1993; Georgia 1995; Pakistan 2002; Madagascar 2010
+finsup_2,66,3,30,10,26,Paraguay 1992; Kazakhstan 1995; Romania 2003(W)
+finsup_3,124,2,26,11,43,Equatorial Guinea 1991; Spain 1992
+finsup_4,109,5,46,22,53,Yemen Arab Republic 1991; Equatorial Guinea 1991; Russia 1993; Georgia 1995; Azerbaijan 1995; Kazakhstan 1995; Ukraine 1996; Nigeria 1999; Senegal 2001; Pakistan 2002; Trinidad and Tobago 2006(W)
+healthr,95,1,18,11,38,Equatorial Guinea 1991; Ghana 1992; Finland 1999; Laos 2003(W)
+marriage,36,0,4,1,21,Sudan 2019
+fndfam,60,0,20,14,36,Russia 1993; Kazakhstan 1995; North Korea 1998; Senegal 2001; Myanmar 2008; Sudan 2019
+matequal,64,1,15,8,25,Russia 1993; Kazakhstan 1995; Myanmar 2008; Chad 2023
+childpro,89,3,13,7,45,Czech Republic 2002(W)
+childwrk,73,2,19,3,44,Moldova 1994; Nigeria 1999
+env,149,8,22,9,63,Zambia 1991; Pakistan 2002; Barbados 2005(W)
+envref_1,128,4,13,9,29,Vietnam 1992; Azerbaijan 1995; Afghanistan 2004; Nepal 2015
+envref_3,72,8,11,9,34,Peru 1993; Kazakhstan 1995; Nicaragua 1995(W); Czech Republic 2002(W); Armenia 2015(W); Sudan 2019
+resrce,119,2,37,16,23,Benin 1990; Georgia 1995; France 1995(W); Nigeria 1999; Netherlands 2002(W); Libya 2011
+educate,173,2,28,8,20,Zambia 1991; Czech Republic 2002(W)
+edcomp,117,6,19,8,31,Ethiopia 1994; Finland 1999; Pakistan 2002; Libya 2011
+edfree,122,3,32,14,35,Yemen Arab Republic 1991; Pakistan 2002; Czech Republic 2002(W); Libya 2011; Congo 2015
+acfree,81,4,35,12,35,Gabon 1991; Georgia 1995; Kazakhstan 1995; Bolivia 2009; Madagascar 2010; Guinea 2020
+achighed,55,4,23,13,32,Panama 1994(W); Cape Verde 1995(W); Czech Republic 2002(W); Congo 2015
+shelter,57,2,10,8,29,Vietnam 1992; Thailand 2017
+conright,49,3,8,5,34,Kazakhstan 1995; Democratic Republic of the Congo 2005; Sudan 2019
+slave,127,2,1,0,2,

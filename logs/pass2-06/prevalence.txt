@@ -1,0 +1,88 @@
+N=200  EU=26  nEU=20  cand=4  other=150
+EU republics n = 20 ['Austria', 'Bulgaria', 'Croatia', 'Cyprus', 'Czech Republic', 'Estonia', 'Finland', 'France', 'Germany', 'Greece', 'Ireland', 'Italy', 'Latvia', 'Lithuania', 'Malta', 'Poland', 'Portugal', 'Romania', 'Slovak Republic', 'Slovenia']
+EU monarchies  = ['Belgium', 'Denmark', 'Luxembourg', 'Netherlands', 'Spain', 'Sweden']
+
+### ART47 — HoS selection / term / limits (EU-republic denominator)
+HoS indirect (elected by elite/legislature) HOSELECT=3         raw 26 EUrep 35 EUwrep 35 nEU 30 cand  0 | HU=3.0
+HoS direct (elected by citizens) HOSELECT=2                    raw 48 EUrep 65 EUwrep 65 nEU 40 cand100 | HU=3.0
+HoS hereditary HOSELECT=1 (EU-26)                              raw 14 EU 23 EUw 23 nEU 25 cand  0 | HU=3.0
+  indirect EU-rep members: ['Czech Republic', 'Estonia', 'Germany', 'Greece', 'Italy', 'Latvia', 'Malta']
+  HoS term distribution among EU republics:
+hosterm
+4                                             [Latvia]
+5    [Poland, Lithuania, Romania, Malta, Portugal, ...
+6                                   [Austria, Finland]
+7                                     [Ireland, Italy]
+Name: country, dtype: object
+HoS term = 5 yrs HOSTERM=5                                     raw  0 EUrep  0 EUwrep  0 nEU  0 cand  0 | HU=5
+
+### ART48 — term limits, succession, deputy
+  HOSTERML distribution among EU republics (1=one,2=two total,3=no-succ,4=two-succ,5=none):
+hosterml
+2.0     [Poland, Romania, Croatia, Bulgaria, Ireland, ...
+4.0     [Latvia, Lithuania, Portugal, Czech Republic, ...
+90.0                                             [France]
+98.0                               [Malta, Cyprus, Italy]
+Name: country, dtype: object
+HoS limited to one or two terms HOSTERML in{1,2,4}             raw 50 EUrep 80 EUwrep 81 nEU 40 cand100 | HU=2.0
+HoS re-eligible once: two total(2) OR two successive(4)        raw 44 EUrep 80 EUwrep 81 nEU 25 cand100 | HU=2.0
+  HOSSUCC distribution EU republics (1=normal reselect,2=leg appoints,4=line):
+hossucc
+1.0     [Latvia, Poland, Lithuania, Romania, Malta, Cr...
+4.0                         [Portugal, Bulgaria, Germany]
+96.0                                    [Slovak Republic]
+Name: country, dtype: object
+Deputy executive specified DEPEXEC=1 (EU-26)                   raw 60 EU 58 EUw 59 nEU 60 cand 75 | HU=1.0
+
+### ART49 — HoS powers (cross-ref topic04; +foreign/treaty)
+HoS promulgates/may reject law LEGAPP=1 (topic04/05)           raw 83 EU 96 EUw 96 nEU 70 cand 75 | HU=1.0
+HoS pardon HOSPARD=1                                           raw 83 EU 96 EUw 96 nEU 70 cand 75 | HU=1.0
+HoS decree power HOSDEC=1                                      raw 52 EU 58 EUw 56 nEU 60 cand  0 | HU=1.0
+HoS represents state in foreign affairs HEADFORN=1             raw 66 EU 85 EUw 83 nEU 65 cand100 | HU=1.0
+  HEADFORN distribution EU-26: {1.0: ['Latvia', 'Poland', 'Lithuania', 'Luxembourg', 'Romania', 'Portugal', 'Croatia', 'Cyprus', 'Czech Republic', 'Denmark', 'Austria', 'Belgium', 'Bulgaria', 'Spain', 'Italy', 'Slovenia', 'Slovak Republic', 'Estonia', 'Finland', 'France', 'Germany', 'Greece'], 3.0: ['Ireland', 'Sweden'], 98.0: ['Netherlands', 'Malta']}
+
+### ART51 — HoS removal / immunity
+Provisions to dismiss HoS HOSDISS=1                            raw 74 EU 85 EUw 85 nEU 65 cand100 | HU=1.0
+ └ ground: violations of constitution HOSDCOND_4=1             raw 33 EU 31 EUw 30 nEU 35 cand 75 | HU=1.0
+ └ ground: crimes/conduct HOSDCOND_2=1                         raw 44 EU 38 EUw 40 nEU 45 cand 25 | HU=1.0
+ └ ground: treason HOSDCOND_3=1                                raw 26 EU 27 EUw 25 nEU 10 cand  0 | HU=0.0
+ └ ground: general dissatisfaction HOSDCOND_1=1                raw 14 EU  8 EUw  8 nEU 10 cand  0 | HU=0.0
+ └ approved by Constitutional Court HOSADISS_8=1               raw 12 EU 27 EUw 26 nEU  0 cand 50 | HU=1.0
+  HOSIMM distribution EU-26 (1=absolute,2=limited,3=denied): {1.0: ['Lithuania', 'Luxembourg', 'Denmark', 'Belgium', 'Bulgaria', 'Spain', 'Sweden'], 2.0: ['Latvia', 'Romania', 'Portugal', 'Croatia', 'Cyprus', 'Czech Republic', 'Austria', 'Ireland', 'Italy', 'Slovak Republic', 'Estonia', 'Finland', 'France', 'Germany', 'Greece'], 98.0: ['Poland', 'Netherlands', 'Malta', 'Slovenia']}
+HoS immunity any (HOSIMM in{1,2})                              raw 58 EU 85 EUw 84 nEU 55 cand 75 | HU=3.0
+HoS absolute immunity HOSIMM=1                                 raw 18 EU 27 EUw 26 nEU 10 cand 25 | HU=3.0
+
+### ART52/54/55 — government, PM, cabinet (cross-ref topic04 for EXECNUM/CABCOLL)
+Cabinet/ministers mentioned CABINET=1                          raw 92 EU100 EUw100 nEU 90 cand100 | HU=1.0
+HoG appointed multi-body incl legislature HOGELECT=4           raw 58 EU 88 EUw 88 nEU 30 cand100 | HU=4.0
+Cabinet appointed by HoG CABAPPT_2=1                           raw 46 EU 69 EUw 69 nEU 30 cand100 | HU=1.0
+Cabinet appointed by HoS CABAPPT_1=1                           raw 43 EU 31 EUw 30 nEU 50 cand  0 | HU=0.0
+Cabinet dismissed by HoG CABDISS_2=1                           raw 19 EU 27 EUw 29 nEU 10 cand 50 | HU=0.0
+Cabinet dismissed by first chamber CABDISS_3=1                 raw 50 EU 73 EUw 73 nEU 35 cand100 | HU=1.0
+  CABCOLL distribution EU-26 (1=indiv,2=coll,3=either,4=coll-except-HoG): {2.0: ['Bulgaria', 'Ireland'], 3.0: ['Latvia', 'Poland', 'Lithuania', 'Luxembourg', 'Romania', 'Malta', 'Portugal', 'Croatia', 'Czech Republic', 'Denmark', 'Austria', 'Belgium', 'Spain', 'Italy', 'Slovenia', 'Slovak Republic', 'Estonia', 'Finland', 'Sweden', 'Germany', 'Greece'], 98.0: ['Netherlands', 'Cyprus', 'France']}
+Cabinet collectively responsible (any) CABCOLL in{2,3,4}       raw 66 EU 88 EUw 89 nEU 55 cand 75 | HU=3.0
+  HOGLEGR EU-26 (1=must be legislator,2=cannot,3=may/may not): {1.0: ['Lithuania', 'Malta', 'Ireland'], 2.0: ['Belgium', 'Slovak Republic', 'France', 'Sweden'], 3.0: ['Romania', 'Denmark', 'Austria', 'Bulgaria', 'Italy', 'Greece'], 96.0: ['Czech Republic', 'Estonia'], 98.0: ['Latvia', 'Poland', 'Netherlands', 'Portugal', 'Croatia', 'Spain', 'Slovenia', 'Finland', 'Germany'], 99.0: ['Luxembourg', 'Cyprus']}
+  CABRESTL EU-26 (1=must,2=cannot,3=may/may not): {1.0: ['Lithuania', 'Malta', 'Ireland'], 2.0: ['Luxembourg', 'Portugal', 'Cyprus', 'Belgium', 'Slovak Republic', 'France', 'Germany'], 3.0: ['Latvia', 'Romania', 'Denmark', 'Austria', 'Bulgaria', 'Sweden', 'Greece'], 96.0: ['Czech Republic', 'Finland'], 98.0: ['Poland', 'Netherlands', 'Croatia', 'Spain', 'Italy', 'Slovenia', 'Estonia']}
+HoG decree power HOGDEC=1                                      raw 24 EU 38 EUw 38 nEU 10 cand 50 | HU=1.0
+  HOGTERM EU-26 distribution: {'0': ['Latvia', 'Poland', 'Netherlands', 'Romania', 'Malta', 'Portugal', 'Croatia', 'Denmark', 'Austria', 'Belgium', 'Ireland', 'Italy', 'Estonia', 'Finland', 'France', 'Sweden'], '4': ['Lithuania', 'Czech Republic', 'Bulgaria', 'Spain', 'Slovenia', 'Slovak Republic', 'Germany', 'Greece'], '99': ['Luxembourg', 'Cyprus']}
+
+### ART56 — no-confidence (constructive uncoded)
+Govt/HoG dismissable HOGDISS=1                                 raw 64 EU 88 EUw 88 nEU 40 cand100 | HU=1.0
+ └ on no-confidence ground HOGDCOND_1=1                        raw 53 EU 81 EUw 80 nEU 35 cand 75 | HU=1.0
+
+### ART86 — armed forces / civilian control / war
+Military/armed forces mentioned MILITARY=1                     raw 86 EU100 EUw100 nEU 85 cand100 | HU=1.0
+  COMCHIEF EU-26 (1=HoS,2=HoG,96=other): {1.0: ['Latvia', 'Poland', 'Lithuania', 'Luxembourg', 'Romania', 'Portugal', 'Croatia', 'Czech Republic', 'Austria', 'Belgium', 'Bulgaria', 'Spain', 'Ireland', 'Italy', 'Slovenia', 'Slovak Republic', 'Estonia', 'Finland', 'France', 'Greece'], 96.0: ['Netherlands', 'Denmark', 'Sweden', 'Germany'], 98.0: ['Malta', 'Cyprus']}
+Commander-in-chief = HoS COMCHIEF=1                            raw 66 EU 77 EUw 76 nEU 55 cand100 | HU=1.0
+Commander-in-chief = HoG COMCHIEF=2                            raw  2 EU  0 EUw  0 nEU  0 cand  0 | HU=1.0
+Commander-in-chief = other/civilian-min COMCHIEF=96            raw  8 EU 15 EUw 16 nEU 20 cand  0 | HU=1.0
+  WAR declare EU-26 (who):
+    war_1: EU50 EUw50 raw40 members=['Belgium', 'Bulgaria', 'Denmark', 'Estonia', 'Finland', 'Greece', 'Latvia', 'Luxembourg', 'Poland', 'Portugal', 'Slovak Republic', 'Slovenia', 'Spain']
+    war_3: EU8 EUw8 raw4 members=['Cyprus', 'Sweden']
+    war_4: EU27 EUw26 raw11 members=['Bulgaria', 'Croatia', 'Cyprus', 'Czech Republic', 'Ireland', 'Poland', 'Slovenia']
+    war_7: EU12 EUw11 raw5 members=['Austria', 'Italy', 'Romania']
+Legislature (1st chamber) declares war WAR_4=1                 raw 11 EU 27 EUw 26 nEU  0 cand 75 | HU=1.0
+HoS declares war WAR_1=1                                       raw 40 EU 50 EUw 50 nEU 40 cand 50 | HU=0.0
+
+### ART58 — civil service / merit
+Meritocratic civil service CIVIL=1                             raw 30 EU 19 EUw 19 nEU 30 cand  0 | HU=1.0

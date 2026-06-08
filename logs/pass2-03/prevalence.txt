@@ -1,0 +1,95 @@
+N=200  EU=26  nonEU=20  cand=4
+
+
+### PROPERTY (Art 18) & OCCUPATION/ENTERPRISE (Art 19)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Right to own property (`PROPRGHT`=1)                             78   88   88   70  100    1
+Inheritance rights (`INHERIT`=1)                                 28   42   42   15   50    1
+Right of testate / bequest (`TESTATE`=1)                          8    8    8    0   25    2
+Free transfer of property (`TRANSFER`=1)                         16   12   12    5   25    2
+Govt may expropriate (`EXPROP`=1)                                83   88   88   85  100    1
+  └ compensation = full (`EXPRCOMP`=2)                           12   19   19   20   75    2
+  └ compensation = fair/just (`EXPRCOMP`=1)                      36   27   26   35    0    2
+  └ compensation = adequate (`EXPRCOMP`=4)                        8    8    8    5    0    2
+  └ ANY compensation standard (`EXPRCOMP`∈1-4)                   61   58   57   60   75    2
+  └ expropriation only via legal process/court (`EXPLIM_4`=1)    38   46   45   25   75    1
+Right to choose occupation (`OCCUPATE`=1)                        52   65   64   60  100    1
+Right to conduct/establish business (`BUSINES`=1)                36   50   50   35   75    1
+Free/competitive market (`FREECOMP`=1)                           20   35   34   15  100    1
+Forced labour prohibited - universal (`SLAVE`=1)                 32   27   25   35   50    2
+Forced labour prohibited - ANY (`SLAVE`∈1-3)                     64   58   56   55  100    2
+
+### WORK & LABOUR (Art 27)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Just remuneration / fair pay (`REMUNER`=1)                       43   50   48   30   75    2
+Trade-union freedom (`JOINTRDE`=1)                               70   77   77   65  100    1
+Right to strike - unconditional (`STRIKE`=1)                     36   58   56   30   75    1
+Right to strike - with limitations (`STRIKE`=2)                  10    4    3   10   25    1
+Right to strike - ANY (`STRIKE`∈1,2)                             45   62   60   40  100    1
+Rest and leisure (`LEISURE`=1)                                   36   42   41   20   75    1
+Safe working conditions - right (`SAFEWORK`=1)                   36   35   33   25   75    1
+Safe working conditions - state duty (`SAFEWORK`=3)               2    0    0    5    0    1
+Safe working conditions - right OR duty (`SAFEWORK`∈1,3)         38   35   33   30   75    1
+Limits on child employment (`CHILDWRK`=1)                        36   27   27   40  100    1
+Uses term '(socio-)economic rights' (`SOCECON`=1)                28   38   38   10   75    2
+
+### SOCIAL SECURITY (Art 28)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Social security of society/nation (`SOCSEC`=1)                   46   46   46   50   50    1
+Adequate standard of living (`STANDLIV`=1)                       20   31   30   15   50   96
+Financial support - elderly (`FINSUP_1`=1)                       57   58   58   55   50    1
+Financial support - unemployed (`FINSUP_2`=1)                    33   50   50   40  100    1
+Financial support - disabled (`FINSUP_3`=1)                      62   62   61   55  100    1
+Financial support - children/orphans (`FINSUP_4`=1)              54   54   53   55   75    1
+
+### HEALTH (Art 26)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Right to health care (`HEALTHR`=1)                               48   50   48   20  100    1
+Health care free of charge (`HEALTHF`=1; cond. on HEALTHR=1)     20   19   20   10   25    2
+
+### FAMILY & MARRIAGE (Art 29)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Right to marry - general/neutral (`MARRIAGE`=1)                   8   12   12   10    0   96
+Right to marry - man & woman (`MARRIAGE`=2)                      10    8    7    0   50   96
+Right to marry - ANY (`MARRIAGE`∈1,2)                            18   19   19   10   50   96
+Same-sex marriage right (`SAMESEXM`=1)                            0    4    5    0    0    2
+Right to found a family (`FNDFAM`=1)                             29   27   27   10   50   96
+Matrimonial equality (`MATEQUAL`=1)                              32   35   33   25   75   96
+Civil marriage provision (`CIVMAR`=1)                             8   19   18    5    0    2
+
+### CHILDREN (Art 30)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Guarantees rights of children (`CHILDPRO`=1)                     44   42   41   40   75   96
+Limits on child employment (`CHILDWRK`=1)                        36   27   27   40  100    1
+
+### DISABILITY & ELDERLY (Art 31)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Financial support - disabled (`FINSUP_3`=1)                      62   62   61   55  100    1
+Financial support - elderly (`FINSUP_1`=1)                       57   58   58   55   50    1
+
+### ENVIRONMENT (Art 32)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Environment protection/preservation (`ENV`=1)                    74   88   88   55  100    1
+  └ Duty of State to protect (`ENVREF_1`=1)                      64   77   77   55  100    1
+  └ Duty of People to protect (`ENVREF_2`=1)                     38   42   41   20   75    1
+  └ Right of People to enjoy (`ENVREF_3`=1)                      36   42   41   35  100    1
+  └ General reference (`ENVREF_4`=1)                             16   15   15   10   25    0
+  └ biodiversity/ecosystem named (`ENVPART_11`=1)                10    8    7   20    0    1
+Ownership of natural resources (`RESRCE`=1)                      59   50   50   45  100   96
+
+### EDUCATION (Art 25)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Education provisions (`EDUCATE`=1)                               86   96   96   70  100    1
+Compulsory education (`EDCOMP`=1)                                58   77   77   45  100    1
+Free education, some level (`EDFREE`=1)                          61   77   77   55  100    1
+  └ free to primary only (`EDFREEL`=1)                           20   42   43   10   50    2
+  └ free to secondary (`EDFREEL`=2)                              18   19   19   10   25    2
+  └ free at all levels (`EDFREEL`=3)                             10    8    8   10   25    2
+Academic freedom (`ACFREE`=1)                                    40   65   64   50   75    1
+Equal access to higher ed - yes (`ACHIGHED`=1)                    9    8    8   10   25    2
+Equal access to higher ed - qualified (`ACHIGHED`=2)             18   27   27   25   25    2
+Benefits of scientific progress (`SCIFREE`=1)                    10    8    8    0    0   96
+
+### HOUSING (candidate; SKELETON omits)
+pattern                                                         raw   EU  EUw  nEU cand   HU
+Right to shelter or housing (`SHELTER`=1)                        28   19   19   25   25   96

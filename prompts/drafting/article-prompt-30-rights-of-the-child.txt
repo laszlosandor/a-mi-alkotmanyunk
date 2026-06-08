@@ -1,0 +1,129 @@
+# Claude Code Session: Article 30 — Rights of the child
+
+## Session Name
+constitution-draft-30-rights-of-the-child
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-draft-30-rights-of-the-child
+
+---
+
+## Task
+
+Draft **Article 30: Rights of the child** of the proposed Hungarian constitution.
+
+This article belongs to Part III — Social, Economic, and Cultural Rights.
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/hungarian-baseline.md` — Hungarian constitutional history
+10. The following topic research files:
+    - `research/topics/social-and-economic-rights.md`
+    - `research/topics/fundamental-rights-and-freedoms.md`
+11. Previously drafted articles in `articles/` that this article references:
+    - `articles/29-*.md` (Article 29)
+
+### Primary source constitutions (per SKELETON.md)
+
+- FI, Article 6(3): child treated as an individual with own rights
+- PT, Article 69: detailed protection including against exploitation
+
+### Hungarian baseline use
+
+Hungarian constitutional tradition has a workable provision
+on this topic. Adapt and modernize rather than starting from
+scratch. The baseline file documents what to keep and what
+to discard.
+
+### Skeleton summary for this article
+
+> Every child has the right to the care and protection necessary for their well-being. The best interests of the child shall be a primary consideration in all actions concerning children, whether undertaken by public authorities or by private institutions.
+
+### Drafting instructions
+
+Draft the article in `articles/30-rights-of-the-child.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 30
+title: Rights of the child
+part: III — Social, Economic, and Cultural Rights
+primary_sources:
+  - country: FI
+    article: 6(3)
+    why: child treated as an individual with own rights
+  - country: PT
+    article: 69
+    why: detailed protection including against exploitation
+hungarian_baseline_used: True
+references_articles: [29]
+referenced_by_articles: [29]
+status: draft-v1
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+### Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks,
+for example:
+- A subagent to fetch the exact text of the primary source articles from the
+  Constitute Project and produce a brief comparison
+- A subagent to verify the draft does not contradict any existing article in
+  `articles/`
+- A subagent to check compatibility with current Hungarian ordinary law
+  (election code, criminal code, civil code, administrative procedure code,
+  cardinal Acts) and flag any provision that would invalidate existing law
+  that should reasonably survive
+
+Use your judgment about which parts benefit from parallel execution.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
+   plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+
+Commit with message: `feat(article-30): draft Rights of the child`
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/30-rights-of-the-child.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 30 complete: Rights of the child"

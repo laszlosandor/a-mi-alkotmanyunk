@@ -1,59 +1,254 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Guidance to Claude Code (claude.ai/code) when working in this repository.
+Read this file at the start of every session before touching anything else.
 
-## Project Overview
+---
 
-This is a crowdsourced draft for a new Hungarian constitution. It is a pure text/Markdown project — no code, no build system, no tests. The working language is English; the final deliverable includes a Hungarian translation.
+## Project overview
 
-## Repository Structure
+A crowdsourced draft for a new Hungarian constitution. Working language is
+English; the deliverable includes a Hungarian translation. Public-facing
+materials are in Hungarian. Research and drafting artefacts are in English.
 
-- `README.md` — Hungarian-language landing page
-- `CONTRIBUTING.md` — Hungarian-language contributor guide (GitHub web UI workflow)
-- `constitution.md` — Master document assembling all articles
-- `articles/` — One Markdown file per article (e.g., `01-alapveto-rendelkezesek.md`)
-- `translation/` — Hungarian translations mirroring `articles/` structure
-- `research/` — Working notes, comparative analysis, source summaries (not public-facing)
-- `SOURCES.md` — Attribution for all constitutions consulted
+The project is **past the open-ended research phase** and now follows a
+structured drafting protocol with shared scaffolding files. Read the
+scaffolding first; do not improvise.
 
-## Article File Format
+## Project status (as of 2026-05-28)
 
-Every file in `articles/` must begin with a YAML-style comment block:
+- **First-pass research:** complete. 20 topic files in `research/topics/`.
+- **Scaffolding:** complete and reconciled. SKELETON, STYLE, GLOSSARY,
+  DECISIONS, CROSS-REFS, HANDOFF are the single source of truth for
+  drafting.
+- **Second-pass research:** in preparation. Prompts in
+  `prompts/research/pass-2/` will extend coverage from the top-50 in
+  `research/country-weights.md` to all 193 constitutions using local CCP
+  data.
+- **Drafting:** the 102 per-article prompts in `prompts/drafting/` (+ 1
+  Preamble prompt = 103 total) are generated from `research/SKELETON.md`
+  by `scripts/generate-article-prompts.py`. Drafting has not yet started.
+- **Hungarian translation:** downstream phase. See `research/PLAN.md` §6.
+- **Public website:** planned. See `site/ARCHITECTURE.md` once it exists.
 
-```markdown
-<!--
-inspired_by:
-  - Constitution/Country: <reason>
-  - ...
--->
+## Repository structure
+
+```
+README.md                          Hungarian-language landing page (repo root)
+CONTRIBUTING.md                    Hungarian contributor guide (GitHub web UI)
+SOURCES.md                         Attribution for all consulted constitutions
+constitution.md                    Master document assembling all articles
+
+articles/                          Drafted articles (English), one file per article
+translation/                       Hungarian translations mirroring articles/
+
+research/
+  PLAN.md                          Research plan (methodology, weighting, etc.)
+  country-weights.md               Top-50 ranked sources with composite scores
+  SKELETON.md                      Authoritative outline (Preamble + 100 + 42a articles)
+  STYLE.md                         Drafting style guide
+  GLOSSARY.md                      Defined terms
+  DECISIONS.md                     Append-only log of non-obvious choices
+  CROSS-REFS.md                    Article-to-article reference map
+  HANDOFF.md                       Current state and next action
+  topics/                          First-pass topic research (20 files)
+  reviews/                         Scaffolding reconciliation, future review files
+  weighing/                        Distance/SCI datasets (gitignored, not redistributable)
+  nature/                          April 2026 meta-science preprints (gitignored)
+
+data/                              Local CCP datasets (use these, not the API, for prevalence/durability)
+  characteristics/ccpcnc_v5.csv    All in-force constitutions × hundreds of variables
+  characteristics/codebook_v5.pdf  Variable definitions (158 pages, hierarchical TOC)
+  chronology/ccpcce_v6.csv         Constitutional-event timeline since 1789
+  chronology/codebook_v6.pdf       Chronology variable definitions
+
+prompts/
+  research/
+    pass-1/                        16 topic-research prompts (consumed; archived)
+    pass-2/                        Second-pass prompts (CCP-data-centric; to run)
+  drafting/                        103 per-article prompts (generated from SKELETON.md)
+  workflow/                        Cross-cutting prompts (adversarial-review,
+                                   consistency-pass, cross-reference-audit,
+                                   resume-after-interruption)
+
+scripts/
+  generate-article-prompts.py      Regenerates prompts/drafting/ from SKELETON.md
+
+site/                              Public website (Astro on Cloudflare Pages; planned)
 ```
 
-Hungarian translations in `translation/` mirror this structure.
+## Article file format
 
-## Writing Principles
+Every file in `articles/` begins with YAML frontmatter:
 
-- Plain prose over legalese; solemn but modern tone in Hungarian.
-- Prefer provisions with long track records in stable, prosperous democracies.
-- Avoid contentious provisions that have been added and later repealed in other constitutions.
-- Frame articles so they do not contradict existing Hungarian ordinary law.
+```yaml
+---
+article: 7                         # or "Preamble" or "42a"
+title: Human dignity
+part: II — Fundamental Rights and Freedoms
+primary_sources:
+  - country: DE
+    article: 1
+    why: foundational, inviolable, binds all state authority
+hungarian_baseline_used: True      # True | False | "partial"
+references_articles: [24]
+referenced_by_articles: []
+status: draft-v1                   # draft-v1 → draft-v2 → final
+---
+```
+
+The body that follows is the constitutional text only — no commentary, no
+inline citations. Commentary belongs in `research/topics/*.md` or in the
+DECISIONS log.
+
+Hungarian translations in `translation/` mirror filename and frontmatter,
+with the Hungarian column of GLOSSARY.md driving terminology.
+
+## Writing principles
+
+- Plain prose over legalese; dignified-but-modern register. See
+  `research/STYLE.md` for the full guide; read it before drafting.
+- Prefer provisions with long track records in stable democracies. Apply
+  the four-bucket provision-durability classification from `PLAN.md` §3b.
+- Avoid contentious flip-flop provisions (added and later repealed across
+  multiple constitutions). Use local CCP chronology data to detect these.
+- Frame articles so they do not contradict existing Hungarian ordinary
+  law that should reasonably survive.
 - EU membership compatibility is a hard constraint.
+- No ethno-religious essentialism. The constituent subject is civic. See
+  `PLAN.md` §4a.
 
-## Research Methodology
+## Research methodology — data sources
 
-Primary source: [Constitute Project](https://constituteproject.org) (CC BY-NC 3.0).
+**Primary, local:**
 
-When evaluating which constitutional provisions to draw from, weight sources by:
-1. EU member states over non-members
-2. Long-standing provisions over recent experiments
-3. Higher Democracy Index scores
-4. Faster PPP per-capita growth over 50 years
-5. Stronger social connections to Hungary (Facebook Social Connectedness Index)
-6. Cultural/religious proximity to Hungary (geopoliticaldistance.org)
+1. **CCP Characteristics (`data/characteristics/ccpcnc_v5.csv`).** For any
+   "how do other constitutions handle X" question, query this dataset
+   first. Each row is a country-year × hundreds of variables organised by
+   topic (Basic Principles, Judiciary, Rights, Federalism, etc. — see
+   `data/characteristics/codebook_v5.pdf`). Use it to compute prevalence
+   across all 193 in-force constitutions, not just the top-50 in
+   `research/country-weights.md`.
+2. **CCP Chronology (`data/chronology/ccpcce_v6.csv`).** Adoption,
+   amendment, suspension, and reinstatement events since 1789. Use it for
+   provision-durability analysis (PLAN §3b) — how often a clause type has
+   been added, amended, or dropped.
+3. **First-pass topic files (`research/topics/*.md`).** Verbatim quotations
+   from priority constitutions, already extracted. Read before re-fetching.
 
-Hungarian constitutional history is the baseline, filtered for abuse-resistance.
+**Secondary, remote:**
 
-## Git Workflow
+4. **Constitute Project API** (`constituteproject.org/service/`). Use for
+   exact-text retrieval *only*. The local CCP data already covers
+   prevalence and durability — do not waste tokens re-deriving what is in
+   the CSVs.
+5. **Comparative Constitutions Project website**
+   (`comparativeconstitutionsproject.org`). Source citations and codebook
+   updates.
 
-- Commit messages in English
-- One logical change per commit
-- Conventional commit prefixes: `feat:`, `fix:`, `docs:`, `research:`
+Empirical claims about social/economic effects of constitutional rules
+must follow `PLAN.md` §5 (Credibility-Revolution sourcing + April 2026
+Nature meta-science calibration). See `research/nature/` for the four
+preprints that anchor that calibration.
+
+## Weighting and source ranking
+
+`research/country-weights.md` is the lookup sheet for which constitutions
+get the most weight in any borrowing decision. Top-26 are all EU
+members (the EU multiplier ensures this). Non-EU sources (Switzerland,
+Norway, Iceland, etc.) carry a × 0.65 multiplier and are consulted where
+EU sources are silent or weak on a specific topic.
+
+Hungarian baseline is the historical anchor, filtered for
+abuse-resistance per `research/topics/hungarian-baseline.md`.
+
+## Drafting protocol
+
+Each article is drafted in a dedicated session using the corresponding
+prompt in `prompts/drafting/article-prompt-NN-slug.txt`. Every drafting
+session, without exception:
+
+1. Reads STYLE.md, SKELETON.md, GLOSSARY.md, DECISIONS.md, CROSS-REFS.md,
+   HANDOFF.md, and the relevant topic file(s) before writing any prose.
+2. Stays within the SKELETON summary for that article. If drafting
+   reveals the summary is wrong, flags it in HANDOFF and does not silently
+   expand scope.
+3. Updates GLOSSARY (new defined terms), DECISIONS (non-obvious choices),
+   CROSS-REFS (if outbound refs shifted), and HANDOFF (status) before
+   declaring completion.
+4. Commits with `feat(article-NN): draft <title>`.
+
+See `research/HANDOFF.md` for the recommended drafting order (Batch 1–6).
+
+## Workflow prompts
+
+After every batch of 3–5 articles:
+
+- `prompts/workflow/consistency-pass.txt` — runs the terminological,
+  stylistic, structural, substantive, source-diversity, and Hungarian-
+  baseline checks against the new articles.
+- `prompts/workflow/cross-reference-audit.txt` — regenerates
+  `cross_refs_in` from the authoritative `cross_refs_out`.
+
+After the full draft exists:
+
+- `prompts/workflow/adversarial-review.txt` — seven adversarial personas
+  (constitutional lawyer, authoritarian, opposition leader, citizen,
+  Venice Commission, economist, historian) produce parallel critiques.
+
+On resumption after any interruption:
+
+- `prompts/workflow/resume-after-interruption.txt` — restores context from
+  the scaffolding files and HANDOFF.
+
+## Regenerating article prompts
+
+If `research/SKELETON.md` changes (a new article, a renumbering, a
+substantive summary edit), regenerate:
+
+```
+python scripts/generate-article-prompts.py
+```
+
+The script is idempotent. Manual edits to a generated prompt will be
+overwritten on the next run; move customised prompts elsewhere first.
+
+## Git workflow
+
+- Commits in English. Conventional prefixes: `feat:`, `fix:`, `docs:`,
+  `research:`, `chore:`, `review:`.
+- One logical change per commit.
+- Prefer creating new commits over amending; never force-push to `main`
+  without explicit request.
+- Don't skip pre-commit hooks unless the user asks.
+- For article drafts: `feat(article-NN): draft <title>`.
+- For research updates: `research: <one-line summary>`.
+
+## Files that must not be redistributed
+
+Already in `.gitignore`:
+
+- `research/weighing/*.csv` — Facebook SCI, PSW Cultural Distance, PSW
+  Religious Distance (research use only).
+- `research/nature/*.pdf` — April 2026 Nature preprints (not for public
+  hosting).
+- `data/characteristics/ccpcnc_v5.csv` — large CCP file (gitignored to
+  keep the repo clone-friendly; available from
+  comparativeconstitutionsproject.org under CC BY-NC 3.0).
+- `data/chronology/ccpcce_v6.csv` — smaller, but treated the same for
+  consistency.
+- `.DS_Store`, `.claude/`.
+
+If any of these were committed in early history, `PLAN.md` §11 explains
+how to strip them.
+
+## When in doubt
+
+- Source of truth for *structure*: `research/SKELETON.md`.
+- Source of truth for *terminology*: `research/GLOSSARY.md`.
+- Source of truth for *style*: `research/STYLE.md`.
+- Source of truth for *past decisions*: `research/DECISIONS.md`.
+- Source of truth for *project state*: `research/HANDOFF.md`.
+- Source of truth for *what to consult per topic*:
+  `research/topics/*.md` + (after second-pass research lands)
+  `research/topics/*-pass2.md`.

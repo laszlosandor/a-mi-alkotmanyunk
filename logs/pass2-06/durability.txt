@@ -1,0 +1,59 @@
+=== BINARY adopt(1)/deny(2) durability (executive) ===
+HoS dismissable HOSDISS        adopters=150  repeals_total=49  within-sys= 1  modern-W= 0  modern-W-PEER= 0  net90=+28
+HoS decree HOSDEC              adopters=107  repeals_total=42  within-sys= 1  modern-W= 1  modern-W-PEER= 0  net90=-2
+      modern within-sys repeals (non-peer): [('Panama', 1994)]
+HoS pardon HOSPARD             adopters=169  repeals_total=39  within-sys= 0  modern-W= 0  modern-W-PEER= 0  net90=+5
+HoG dismissable HOGDISS        adopters=128  repeals_total=16  within-sys= 0  modern-W= 0  modern-W-PEER= 0  net90=+9
+HoG decree HOGDEC              adopters= 47  repeals_total=11  within-sys= 1  modern-W= 1  modern-W-PEER= 0  net90=+3
+      modern within-sys repeals (non-peer): [('Belarus', 1996)]
+Deputy exec DEPEXEC            adopters=121  repeals_total=79  within-sys= 8  modern-W= 4  modern-W-PEER= 1  net90=+14
+      PEER modern within-sys repeals: [('Israel', 1968, 1992)]
+Cabinet CABINET                adopters=187  repeals_total= 5  within-sys= 0  modern-W= 0  modern-W-PEER= 0  net90=+1
+Military MILITARY              adopters=176  repeals_total= 8  within-sys= 0  modern-W= 0  modern-W-PEER= 0  net90=+1
+Civil service CIVIL            adopters= 61  repeals_total=54  within-sys= 1  modern-W= 1  modern-W-PEER= 1  net90=+15
+      PEER modern within-sys repeals: [('Netherlands', 1848, 2002)]
+
+=== CHECKBOX-style 1(checked)/... durability (looser; 0=unchecked not explicit deny) ===
+HoS removal ground: constn HOSDCOND_4 adopters= 67  repeals: 0 total
+HoS dismissal via CC HOSADISS_8 adopters= 25  repeals: 0 total
+No-confidence ground HOGDCOND_1 adopters=107  repeals: 0 total
+Cabinet appointed by HoG CABAPPT_2 adopters= 92  repeals: 0 total
+Legislature declares war WAR_4 adopters= 22  repeals: 0 total
+
+=== CATEGORICAL directional switches (peers, with modern flag) ===
+
+HoS selection HOSELECT: peer switches total=48, peer MODERN switches=11
+    Poland 1992: 3->2 
+    Serbia 1992: 3->2 
+    Serbia 2003: 2->3 
+    Serbia 2006: 3->2 (W)
+    Montenegro 2006: 1->2 
+    Bulgaria 1991: 3->2 (W)
+    Romania 1991: 3->2 (W)
+    Estonia 1992: 2->3 (W)
+    Lithuania 1992: 3->2 (W)
+    Ukraine 1991: 3->2 
+    Taiwan 1992: 3->2 (W)
+
+HoS term limits HOSTERML: peer switches total=27, peer MODERN switches=6
+    Brazil 1997: 3->2 (W)
+    Serbia 1992: 5->2 
+    Lithuania 1992: 5->4 (W)
+    South Africa 1996: 5->2 (W)
+    Israel 1998: 4->1 (W)
+    Taiwan 2000: 2->4 (W)
+
+HoS immunity HOSIMM: peer switches total=25, peer MODERN switches=4
+    Poland 1992: 2->3 
+    Montenegro 2006: 1->2 
+    Romania 1991: 1->2 (W)
+    Ukraine 1996: 2->1 (W)
+
+Commander-in-chief COMCHIEF: peer switches total=0, peer MODERN switches=0
+
+HoG selection HOGELECT: peer switches total=10, peer MODERN switches=5
+    Bulgaria 1991: 3->4 (W)
+    Romania 1991: 3->4 (W)
+    Finland 1999: 4->3 (W)
+    Israel 1992: 4->2 (W)
+    Israel 2003: 2->4 (W)

@@ -1,0 +1,129 @@
+# Claude Code Session: Article 70 — Principle of local self-government
+
+## Session Name
+constitution-draft-70-local-self-government-principle
+
+## Resume Command
+To resume this session later, run:
+  claude --resume constitution-draft-70-local-self-government-principle
+
+---
+
+## Task
+
+Draft **Article 70: Principle of local self-government** of the proposed Hungarian constitution.
+
+This article belongs to Part X — Local Self-Government.
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/hungarian-baseline.md` — Hungarian constitutional history
+10. The following topic research files:
+    - `research/topics/local-government.md`
+11. Previously drafted articles in `articles/` that this article references:
+    - `articles/71-*.md` (Article 71)
+    - `articles/72-*.md` (Article 72)
+
+### Primary source constitutions (per SKELETON.md)
+
+- DE, Article 28(2): municipal self-government as constitutional guarantee
+- ES, Article 137, 140: territorial self-government plus autonomy
+
+### Hungarian baseline use
+
+Hungarian constitutional tradition has a workable provision
+on this topic. Adapt and modernize rather than starting from
+scratch. The baseline file documents what to keep and what
+to discard.
+
+### Skeleton summary for this article
+
+> Local communities have the right of self-government. They administer their affairs through elected councils within the framework of law. Public responsibilities are exercised, so far as practicable, by the level of government closest to the citizen at which they can be discharged effectively.
+
+### Drafting instructions
+
+Draft the article in `articles/70-local-self-government-principle.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 70
+title: Principle of local self-government
+part: X — Local Self-Government
+primary_sources:
+  - country: DE
+    article: 28(2)
+    why: municipal self-government as constitutional guarantee
+  - country: ES
+    article: 137, 140
+    why: territorial self-government plus autonomy
+hungarian_baseline_used: True
+references_articles: [71, 72]
+referenced_by_articles: []
+status: draft-v1
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+### Subagent Instructions
+
+You are encouraged to **freely spawn subagents** for parallelizable subtasks,
+for example:
+- A subagent to fetch the exact text of the primary source articles from the
+  Constitute Project and produce a brief comparison
+- A subagent to verify the draft does not contradict any existing article in
+  `articles/`
+- A subagent to check compatibility with current Hungarian ordinary law
+  (election code, criminal code, civil code, administrative procedure code,
+  cardinal Acts) and flag any provision that would invalidate existing law
+  that should reasonably survive
+
+Use your judgment about which parts benefit from parallel execution.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
+   plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+
+Commit with message: `feat(article-70): draft Principle of local self-government`
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/70-local-self-government-principle.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 70 complete: Principle of local self-government"

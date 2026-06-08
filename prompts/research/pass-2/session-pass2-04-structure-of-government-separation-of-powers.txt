@@ -1,0 +1,74 @@
+# Pass-2 research session 4 — structure-of-government-separation-of-powers
+
+## Session name
+constitution-research-pass2-04-structure-of-government-separation-of-powers
+
+## Resume command
+  claude --resume constitution-research-pass2-04-structure-of-government-separation-of-powers
+
+---
+
+## Task
+
+Run the pass-2 quantitative complement for topic 04 — **Structure of Government Separation of Powers**.
+
+Produce `research/topics/structure-of-government-separation-of-powers-pass2.md` following the procedure in
+`prompts/research/pass-2/_TEMPLATE.md`. Read that template before
+starting; the per-topic parameters below fill in the slots it leaves
+open.
+
+---
+
+## Topic-specific parameters
+
+### First-pass file(s) to read
+
+- `research/topics/structure-of-government-separation-of-powers.md`
+
+### SKELETON articles tagged with this topic (scope of §4 design check)
+
+Articles **1, 2, 3, 37, 42a, 45, 47, 49, 50, 52, 59** — from `research/SKELETON.md`.
+
+Open `research/SKELETON.md` and locate every one of these articles.
+For each: extract the YAML metadata block (`primary_sources`,
+`hungarian_baseline`, `cross_refs_out`, `cross_refs_in`) and the summary
+paragraph. These are the design choices §4 of the output will check.
+
+### Codebook entry points
+
+Start in `data/characteristics/codebook_v5.pdf` at these section(s):
+
+Basic Principles; Constitutional Form and Structure
+
+Use the codebook TOC (pp. 1–4) to expand into sub-sections as needed.
+Record every variable you actually use in §1 of the output with its
+page reference and value scheme.
+
+### Output
+
+- Primary file: `research/topics/structure-of-government-separation-of-powers-pass2.md`
+- Appended findings: `research/HANDOFF.md`
+- Commit: `research: pass-2 quantitative complement for structure-of-government-separation-of-powers`
+
+### Subagents
+
+Useful subagents:
+- One per CCP variable to compute the prevalence and cross-tabs in
+  parallel.
+- One to scan the chronology for that variable's flip history.
+- A synthesis subagent to write §4 (SKELETON design check) once §2 and
+  §3 are complete.
+
+### Discipline reminders (from `_TEMPLATE.md`, condensed)
+
+- No internet calls. Local CCP + first-pass topic file are sufficient.
+- No edits to SKELETON, STYLE, DECISIONS, GLOSSARY, CROSS-REFS, or
+  article files. Surface, do not decide.
+- Quote codebook variable names verbatim.
+- Cite cells, not impressions. Every §4 / §5 claim points to a §2 / §3
+  number.
+- Hostile-witness rule: surface outliers and flip-flops even when the
+  topic file or DECISIONS make the case for keeping them. Let the
+  human reader weigh.
+
+End by printing: "Pass-2 research 04 complete: structure-of-government-separation-of-powers"

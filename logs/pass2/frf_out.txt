@@ -1,0 +1,205 @@
+N: 200 EU: 26 nonEU: 20 cand: 4
+
+=== §2 PREVALENCE  var | pos | raw | EU | EUw | nEU | cand | HU ===
+dignity    pos=[1]        | raw  70 | EU  73 | EUw  72 | nEU  45 | cand 100 | HU 1
+equal      pos=[1]        | raw  91 | EU 100 | EUw 100 | nEU  85 | cand 100 | HU 1
+rulelaw    pos=[1]        | raw  52 | EU  58 | EUw  58 | nEU  30 | cand 100 | HU 1
+binding    pos=[1]        | raw  25 | EU  15 | EUw  15 | nEU  15 | cand  25 | HU 98
+inalrght   pos=[1]        | raw  58 | EU  73 | EUw  73 | nEU  45 | cand 100 | HU 1
+devlpers   pos=[1]        | raw  16 | EU  27 | EUw  26 | nEU   0 | cand  50 | HU 2
+equalgr_1  pos=[1]        | raw  79 | EU  88 | EUw  88 | nEU  60 | cand 100 | HU 1
+equalgr_2  pos=[1]        | raw  22 | EU  38 | EUw  37 | nEU  10 | cand  75 | HU 0
+equalgr_4  pos=[1]        | raw  69 | EU  69 | EUw  68 | nEU  50 | cand 100 | HU 1
+equalgr_5  pos=[1]        | raw  36 | EU  50 | EUw  49 | nEU  20 | cand  75 | HU 1
+equalgr_6  pos=[1]        | raw  62 | EU  65 | EUw  64 | nEU  40 | cand 100 | HU 1
+equalgr_7  pos=[1]        | raw   4 | EU   8 | EUw   8 | nEU   5 | cand   0 | HU 0
+equalgr_8  pos=[1]        | raw  12 | EU   8 | EUw   8 | nEU  20 | cand  25 | HU 0
+equalgr_9  pos=[1]        | raw  20 | EU  27 | EUw  28 | nEU  20 | cand  25 | HU 1
+equalgr_10 pos=[1]        | raw  33 | EU  27 | EUw  27 | nEU  30 | cand  25 | HU 1
+equalgr_12 pos=[1]        | raw  44 | EU  46 | EUw  43 | nEU  25 | cand  50 | HU 1
+life       pos=[1]        | raw  70 | EU  69 | EUw  70 | nEU  70 | cand 100 | HU 1
+torture    pos=[1, 2, 3]  | raw  73 | EU  62 | EUw  60 | nEU  55 | cand 100 | HU 1
+cruelty    pos=[1, 2]     | raw  76 | EU  65 | EUw  64 | nEU  65 | cand 100 | HU 1
+cappun     pos=[1]        | raw  28 | EU  62 | EUw  62 | nEU  20 | cand  75 | HU 96
+corppun    pos=[1, 2]     | raw   6 | EU   8 | EUw   8 | nEU   5 | cand   0 | HU 98
+slave      pos=[1, 2, 3]  | raw  64 | EU  58 | EUw  56 | nEU  55 | cand 100 | HU 2
+habcorp    pos=[1]        | raw  76 | EU  92 | EUw  92 | nEU  85 | cand 100 | HU 1
+dueproc    pos=[1]        | raw  21 | EU   4 | EUw   3 | nEU  25 | cand   0 | HU 2
+fairtri    pos=[1]        | raw  50 | EU  38 | EUw  38 | nEU  40 | cand  75 | HU 1
+speedtri   pos=[1]        | raw  50 | EU  46 | EUw  47 | nEU  60 | cand  50 | HU 1
+pubtri     pos=[1]        | raw  64 | EU  73 | EUw  73 | nEU  55 | cand 100 | HU 1
+presinoc   pos=[1]        | raw  69 | EU  58 | EUw  56 | nEU  40 | cand 100 | HU 1
+wolaw      pos=[1]        | raw  64 | EU  77 | EUw  77 | nEU  65 | cand 100 | HU 2
+expost     pos=[1]        | raw  75 | EU  73 | EUw  73 | nEU  65 | cand 100 | HU 1
+doubjep    pos=[1]        | raw  49 | EU  38 | EUw  39 | nEU  40 | cand 100 | HU 1
+miranda    pos=[1]        | raw  50 | EU  35 | EUw  34 | nEU  60 | cand 100 | HU 2
+couns      pos=[1]        | raw  68 | EU  62 | EUw  60 | nEU  60 | cand 100 | HU 96
+counscos   pos=[1]        | raw  30 | EU  12 | EUw  11 | nEU  40 | cand  75 | HU 99
+examwit    pos=[3]        | raw   2 | EU   0 | EUw   0 | nEU   0 | cand   0 | HU 4
+rghtapp    pos=[1]        | raw  32 | EU  42 | EUw  42 | nEU  25 | cand 100 | HU 98
+falseimp   pos=[1]        | raw  36 | EU  46 | EUw  45 | nEU  45 | cand 100 | HU 1
+jury       pos=[1]        | raw  16 | EU  31 | EUw  31 | nEU  30 | cand  25 | HU 96
+prerel     pos=[1]        | raw  32 | EU  27 | EUw  26 | nEU  55 | cand  75 | HU 2
+trilang    pos=[1]        | raw  34 | EU  35 | EUw  34 | nEU  15 | cand  25 | HU 2
+juvenile   pos=[1]        | raw  14 | EU   8 | EUw   8 | nEU  15 | cand  50 | HU 2
+debtors    pos=[1]        | raw  15 | EU   8 | EUw   8 | nEU  15 | cand   0 | HU 2
+vicright   pos=[1]        | raw  14 | EU  15 | EUw  15 | nEU  10 | cand   0 | HU 2
+privacy    pos=[1]        | raw  80 | EU  85 | EUw  84 | nEU  65 | cand 100 | HU 1
+infoacc    pos=[1]        | raw  40 | EU  42 | EUw  41 | nEU  30 | cand 100 | HU 1
+libel      pos=[1]        | raw  29 | EU  35 | EUw  34 | nEU  20 | cand  25 | HU 1
+freerel    pos=[1]        | raw  86 | EU  92 | EUw  92 | nEU  85 | cand 100 | HU 1
+opinion    pos=[1]        | raw  76 | EU  77 | EUw  78 | nEU  70 | cand 100 | HU 1
+offrel     pos=[3]        | raw  26 | EU  31 | EUw  32 | nEU  25 | cand 100 | HU 3
+seprel     pos=[1]        | raw  30 | EU  38 | EUw  37 | nEU  35 | cand 100 | HU 1
+rellawv    pos=[1]        | raw   4 | EU   0 | EUw   0 | nEU   0 | cand   0 | HU 2
+reltax     pos=[1]        | raw   3 | EU   0 | EUw   0 | nEU  15 | cand   0 | HU 98
+nomil      pos=[1]        | raw  24 | EU  42 | EUw  43 | nEU  15 | cand  75 | HU 1
+express    pos=[1]        | raw  87 | EU  88 | EUw  88 | nEU  80 | cand 100 | HU 1
+press      pos=[1]        | raw  60 | EU  65 | EUw  64 | nEU  50 | cand  75 | HU 1
+censor     pos=[1]        | raw  28 | EU  58 | EUw  56 | nEU  45 | cand  75 | HU 3
+medcom     pos=[1]        | raw  16 | EU  15 | EUw  16 | nEU  20 | cand  25 | HU 1
+govmed     pos=[3]        | raw   0 | EU   0 | EUw   0 | nEU   0 | cand   0 | HU 98
+medmark_3  pos=[1]        | raw   6 | EU   0 | EUw   0 | nEU   0 | cand   0 | HU 0
+petition   pos=[1]        | raw  58 | EU  81 | EUw  79 | nEU  60 | cand 100 | HU 1
+assem      pos=[1]        | raw  86 | EU  92 | EUw  92 | nEU  75 | cand 100 | HU 1
+assoc      pos=[1]        | raw  86 | EU  88 | EUw  88 | nEU  75 | cand 100 | HU 1
+part       pos=[1]        | raw  78 | EU  85 | EUw  84 | nEU  75 | cand 100 | HU 1
+partrght   pos=[1]        | raw  56 | EU  54 | EUw  53 | nEU  30 | cand 100 | HU 1
+partprh    pos=[1, 2, 3]  | raw  26 | EU  31 | EUw  29 | nEU  10 | cand  50 | HU 4
+freemove   pos=[1]        | raw  81 | EU  73 | EUw  72 | nEU  80 | cand 100 | HU 1
+resenex    pos=[4]        | raw  72 | EU  85 | EUw  84 | nEU  85 | cand  75 | HU 4
+nat        pos=[1, 2, 3, 4] | raw  92 | EU 100 | EUw 100 | nEU  90 | cand 100 | HU 2
+natcit     pos=[1]        | raw  56 | EU  31 | EUw  30 | nEU  60 | cand  25 | HU 96
+citren     pos=[1]        | raw  24 | EU  12 | EUw  11 | nEU  20 | cand  50 | HU 98
+citdep     pos=[2]        | raw  40 | EU  23 | EUw  23 | nEU  30 | cand  75 | HU 2
+citrev_1   pos=[1]        | raw  17 | EU  15 | EUw  16 | nEU  20 | cand   0 | HU 0
+citrev_2   pos=[1]        | raw   6 | EU   0 | EUw   0 | nEU  10 | cand   0 | HU 0
+citrev_4   pos=[1]        | raw  16 | EU  23 | EUw  22 | nEU   5 | cand  50 | HU 1
+asylum     pos=[1]        | raw  41 | EU  54 | EUw  53 | nEU  20 | cand 100 | HU 1
+excrim     pos=[2, 3]     | raw  36 | EU  62 | EUw  61 | nEU  20 | cand  50 | HU 3
+lang       pos=[1, 3]     | raw  56 | EU  62 | EUw  61 | nEU  30 | cand 100 | HU 1
+langprot   pos=[1]        | raw  43 | EU  54 | EUw  53 | nEU  40 | cand  75 | HU 1
+childpro   pos=[1]        | raw  44 | EU  42 | EUw  41 | nEU  40 | cand  75 | HU 96
+ombuds     pos=[1]        | raw  34 | EU  54 | EUw  55 | nEU  20 | cand 100 | HU 1
+hr         pos=[1]        | raw  19 | EU   0 | EUw   0 | nEU   5 | cand   0 | HU 2
+
+=== §2b ALT readings (var:posset -> raw/EU/EUw/nEU/cand) ===
+torture_univ         torture:[1] | raw 72 EU 62 EUw 60 nEU 55 cand 100
+cruelty_univ         cruelty:[1] | raw 76 EU 65 EUw 64 nEU 65 cand 100
+cappun_any           cappun:[1, 2] | raw 34 EU 69 EUw 70 nEU 25 cand 75
+slave_univ           slave:[1] | raw 32 EU 27 EUw 25 nEU 35 cand 50
+censor_incl_exc      censor:[1, 2] | raw 39 EU 62 EUw 60 nEU 50 cand 100
+examwit_any          examwit:[1, 2, 3] | raw 30 EU 12 EUw 12 nEU 20 cand 25
+lang_official_only   lang:[1] | raw 40 EU 54 EUw 52 nEU 25 cand 100
+offrel_establish     offrel:[1, 2] | raw 24 EU 19 EUw 20 nEU 30 cand 0
+citrev4_irrev        citrev_4:[1] | raw 16 EU 23 EUw 22 nEU 5 cand 50
+excrim_prohibits     excrim:[2] | raw 1 EU 0 EUw 0 nEU 0 cand 0
+resenex_restricts    resenex:[1, 2, 3] | raw 10 EU 12 EUw 11 nEU 10 cand 0
+
+=== §2c EU member lists (adopters of positive set) ===
+dignity    (19/26): ['Belgium', 'Bulgaria', 'Croatia', 'Czech Republic', 'Estonia', 'Finland', 'Germany', 'Greece', 'Ireland', 'Italy', 'Latvia', 'Lithuania', 'Poland', 'Portugal', 'Romania', 'Slovak Republic', 'Slovenia', 'Spain', 'Sweden']
+equalgr_7  (2/26): ['Malta', 'Portugal']
+equalgr_8  (2/26): ['Finland', 'Portugal']
+censor     (15/26): ['Belgium', 'Bulgaria', 'Croatia', 'Czech Republic', 'Denmark', 'Estonia', 'Germany', 'Italy', 'Latvia', 'Lithuania', 'Luxembourg', 'Poland', 'Portugal', 'Romania', 'Spain']
+medcom     (4/26): ['Greece', 'Malta', 'Poland', 'Portugal']
+seprel     (10/26): ['Bulgaria', 'Croatia', 'France', 'Germany', 'Italy', 'Latvia', 'Poland', 'Portugal', 'Slovak Republic', 'Slovenia']
+offrel     (8/26): ['Croatia', 'Estonia', 'Germany', 'Ireland', 'Lithuania', 'Portugal', 'Slovak Republic', 'Spain']
+habcorp    (24/26): ['Belgium', 'Bulgaria', 'Croatia', 'Cyprus', 'Czech Republic', 'Denmark', 'Estonia', 'Finland', 'France', 'Germany', 'Greece', 'Ireland', 'Italy', 'Lithuania', 'Luxembourg', 'Malta', 'Netherlands', 'Poland', 'Portugal', 'Romania', 'Slovak Republic', 'Slovenia', 'Spain', 'Sweden']
+presinoc   (15/26): ['Bulgaria', 'Croatia', 'Cyprus', 'Czech Republic', 'Estonia', 'Italy', 'Latvia', 'Lithuania', 'Malta', 'Poland', 'Portugal', 'Romania', 'Slovak Republic', 'Slovenia', 'Spain']
+wolaw      (20/26): ['Belgium', 'Cyprus', 'Czech Republic', 'Denmark', 'Estonia', 'Finland', 'Germany', 'Greece', 'Ireland', 'Italy', 'Latvia', 'Lithuania', 'Luxembourg', 'Netherlands', 'Poland', 'Portugal', 'Romania', 'Slovak Republic', 'Slovenia', 'Sweden']
+miranda    (9/26): ['Bulgaria', 'Croatia', 'Czech Republic', 'Estonia', 'Lithuania', 'Malta', 'Slovak Republic', 'Slovenia', 'Spain']
+dueproc    (1/26): ['Italy']
+binding    (4/26): ['Bulgaria', 'Greece', 'Lithuania', 'Portugal']
+inalrght   (19/26): ['Bulgaria', 'Croatia', 'Cyprus', 'Czech Republic', 'Denmark', 'Estonia', 'Finland', 'Germany', 'Greece', 'Ireland', 'Italy', 'Lithuania', 'Netherlands', 'Poland', 'Portugal', 'Romania', 'Slovak Republic', 'Slovenia', 'Spain']
+langprot   (14/26): ['Austria', 'Bulgaria', 'Czech Republic', 'Finland', 'Italy', 'Latvia', 'Lithuania', 'Poland', 'Portugal', 'Romania', 'Slovak Republic', 'Slovenia', 'Spain', 'Sweden']
+asylum     (14/26): ['Bulgaria', 'Croatia', 'Czech Republic', 'Estonia', 'Finland', 'France', 'Germany', 'Greece', 'Italy', 'Poland', 'Portugal', 'Romania', 'Slovak Republic', 'Slovenia']
+partrght   (14/26): ['Croatia', 'Czech Republic', 'Estonia', 'Germany', 'Greece', 'Italy', 'Latvia', 'Lithuania', 'Poland', 'Portugal', 'Romania', 'Slovak Republic', 'Spain', 'Sweden']
+citrev_4   (6/26): ['Bulgaria', 'Croatia', 'Estonia', 'Poland', 'Romania', 'Spain']
+speedtri   (12/26): ['Cyprus', 'Czech Republic', 'Finland', 'Greece', 'Malta', 'Netherlands', 'Poland', 'Portugal', 'Romania', 'Slovenia', 'Spain', 'Sweden']
+counscos   (3/26): ['Cyprus', 'Italy', 'Malta']
+nomil      (11/26): ['Austria', 'Croatia', 'Cyprus', 'Czech Republic', 'Estonia', 'Germany', 'Malta', 'Portugal', 'Romania', 'Slovak Republic', 'Slovenia']
+libel      (9/26): ['Bulgaria', 'Estonia', 'Germany', 'Greece', 'Lithuania', 'Poland', 'Romania', 'Slovak Republic', 'Slovenia']
+devlpers   (7/26): ['Bulgaria', 'Estonia', 'Germany', 'Greece', 'Portugal', 'Romania', 'Spain']
+
+=== §3 DURABILITY (in-force adopters; within-system change; modern removals; spreading) ===
+dignity    adopters_inforce=139 changed_within= 5 life_repeals=22 add_post1990= 38 | modernW=['Gabon 2018']
+equal      adopters_inforce=182 changed_within= 3 life_repeals=17 add_post1990=  6 | modernW=[]
+rulelaw    adopters_inforce=103 changed_within= 2 life_repeals=17 add_post1990= 49 | modernW=[]
+binding    adopters_inforce= 50 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+inalrght   adopters_inforce=116 changed_within= 4 life_repeals=53 add_post1990= 32 | modernW=[]
+devlpers   adopters_inforce= 32 changed_within= 1 life_repeals= 9 add_post1990= 19 | modernW=[]
+equalgr_1  adopters_inforce=158 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+equalgr_2  adopters_inforce= 44 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+equalgr_4  adopters_inforce=138 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+equalgr_5  adopters_inforce= 73 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+equalgr_6  adopters_inforce=124 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+equalgr_7  adopters_inforce=  7 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+equalgr_8  adopters_inforce= 25 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+equalgr_9  adopters_inforce= 41 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+equalgr_10 adopters_inforce= 66 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+equalgr_12 adopters_inforce= 88 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+life       adopters_inforce=141 changed_within= 3 life_repeals=22 add_post1990= 45 | modernW=[]
+torture    adopters_inforce=146 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+cruelty    adopters_inforce=152 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+cappun     adopters_inforce= 56 changed_within= 4 life_repeals= 3 add_post1990= 11 | modernW=[]
+corppun    adopters_inforce= 13 changed_within= 0 life_repeals= 1 add_post1990=  1 | modernW=[]
+slave      adopters_inforce=127 changed_within= 2 life_repeals= 1 add_post1990=  2 | modernW=[]
+habcorp    adopters_inforce=152 changed_within= 2 life_repeals=61 add_post1990= 34 | modernW=['North Korea 1998']
+dueproc    adopters_inforce= 42 changed_within= 2 life_repeals=34 add_post1990= 25 | modernW=['Armenia 2015']
+fairtri    adopters_inforce=100 changed_within= 4 life_repeals=16 add_post1990= 45 | modernW=[]
+speedtri   adopters_inforce=100 changed_within= 7 life_repeals=21 add_post1990= 40 | modernW=[]
+pubtri     adopters_inforce=127 changed_within= 5 life_repeals=49 add_post1990= 30 | modernW=['Ireland 2001(PEER)']
+presinoc   adopters_inforce=138 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+wolaw      adopters_inforce=127 changed_within= 5 life_repeals=67 add_post1990= 20 | modernW=['North Korea 1998']
+expost     adopters_inforce=150 changed_within= 4 life_repeals=42 add_post1990= 32 | modernW=[]
+doubjep    adopters_inforce= 98 changed_within= 4 life_repeals=16 add_post1990= 28 | modernW=[]
+miranda    adopters_inforce=101 changed_within= 5 life_repeals=15 add_post1990= 27 | modernW=[]
+couns      adopters_inforce=136 changed_within= 4 life_repeals=36 add_post1990= 38 | modernW=[]
+counscos   adopters_inforce= 60 changed_within= 1 life_repeals= 2 add_post1990=  8 | modernW=[]
+examwit    adopters_inforce=  5 changed_within= 1 life_repeals= 3 add_post1990=  5 | modernW=[]
+rghtapp    adopters_inforce= 64 changed_within= 1 life_repeals= 3 add_post1990=  6 | modernW=[]
+falseimp   adopters_inforce= 73 changed_within= 2 life_repeals=53 add_post1990= 26 | modernW=['China 2004', 'Ireland 1999(PEER)']
+jury       adopters_inforce= 33 changed_within= 2 life_repeals=36 add_post1990= 12 | modernW=['Armenia 2005']
+prerel     adopters_inforce= 64 changed_within= 6 life_repeals=42 add_post1990= 20 | modernW=['Ireland 1999(PEER)']
+trilang    adopters_inforce= 69 changed_within= 3 life_repeals=15 add_post1990= 21 | modernW=[]
+juvenile   adopters_inforce= 29 changed_within= 1 life_repeals=13 add_post1990= 19 | modernW=[]
+debtors    adopters_inforce= 30 changed_within= 1 life_repeals=10 add_post1990= 13 | modernW=[]
+vicright   adopters_inforce= 27 changed_within= 1 life_repeals= 7 add_post1990= 22 | modernW=[]
+privacy    adopters_inforce=161 changed_within= 1 life_repeals=42 add_post1990= 27 | modernW=['United States 1992(PEER)']
+infoacc    adopters_inforce= 81 changed_within= 4 life_repeals=10 add_post1990= 60 | modernW=[]
+libel      adopters_inforce= 58 changed_within= 2 life_repeals=30 add_post1990= 29 | modernW=['Norway 2004(PEER)', 'Gabon 1997']
+freerel    adopters_inforce=171 changed_within= 3 life_repeals=34 add_post1990= 14 | modernW=[]
+opinion    adopters_inforce=152 changed_within= 5 life_repeals=49 add_post1990= 27 | modernW=[]
+offrel     adopters_inforce= 51 changed_within= 0 life_repeals= 3 add_post1990=  7 | modernW=[]
+seprel     adopters_inforce= 60 changed_within= 1 life_repeals=31 add_post1990= 21 | modernW=[]
+rellawv    adopters_inforce=  7 changed_within= 0 life_repeals= 3 add_post1990=  5 | modernW=[]
+reltax     adopters_inforce=  6 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+nomil      adopters_inforce= 48 changed_within= 5 life_repeals=11 add_post1990= 18 | modernW=['Moldova 2003']
+express    adopters_inforce=174 changed_within= 2 life_repeals=40 add_post1990= 20 | modernW=[]
+press      adopters_inforce=120 changed_within= 3 life_repeals=58 add_post1990= 35 | modernW=['Gabon 2018']
+censor     adopters_inforce= 57 changed_within= 2 life_repeals=27 add_post1990= 24 | modernW=[]
+medcom     adopters_inforce= 32 changed_within= 2 life_repeals= 9 add_post1990= 27 | modernW=['Gambia 2004', 'Gabon 2018']
+govmed     adopters_inforce=  1 changed_within= 0 life_repeals= 1 add_post1990=  1 | modernW=[]
+medmark_3  adopters_inforce= 13 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+petition   adopters_inforce=115 changed_within= 2 life_repeals=40 add_post1990= 31 | modernW=['Gabon 1994']
+assem      adopters_inforce=173 changed_within= 3 life_repeals=39 add_post1990= 20 | modernW=[]
+assoc      adopters_inforce=171 changed_within= 3 life_repeals=33 add_post1990= 20 | modernW=['Netherlands 2002(PEER)']
+part       adopters_inforce=155 changed_within= 4 life_repeals=19 add_post1990= 17 | modernW=[]
+partrght   adopters_inforce=111 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+partprh    adopters_inforce= 53 changed_within= 2 life_repeals=44 add_post1990= 23 | modernW=[]
+freemove   adopters_inforce=162 changed_within= 4 life_repeals=34 add_post1990= 41 | modernW=['Ireland 2018(PEER)']
+resenex    adopters_inforce=145 changed_within= 1 life_repeals=38 add_post1990= 10 | modernW=['Cyprus 2006(PEER)', 'Armenia 2015']
+nat        adopters_inforce=184 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+natcit     adopters_inforce=111 changed_within= 3 life_repeals=34 add_post1990= 25 | modernW=['Netherlands 2002(PEER)', 'Luxembourg 2008(PEER)', 'Malta 2000(PEER)']
+citren     adopters_inforce= 47 changed_within= 0 life_repeals= 0 add_post1990=  1 | modernW=[]
+citdep     adopters_inforce= 80 changed_within= 2 life_repeals=13 add_post1990= 10 | modernW=['Armenia 2005']
+citrev_1   adopters_inforce= 34 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+citrev_2   adopters_inforce= 11 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+citrev_4   adopters_inforce= 31 changed_within= 0 life_repeals= 0 add_post1990=  0 | modernW=[]
+asylum     adopters_inforce= 82 changed_within= 1 life_repeals=22 add_post1990= 20 | modernW=[]
+excrim     adopters_inforce= 71 changed_within= 0 life_repeals= 3 add_post1990=  1 | modernW=[]
+lang       adopters_inforce=111 changed_within= 1 life_repeals=23 add_post1990= 27 | modernW=[]
+langprot   adopters_inforce= 86 changed_within= 3 life_repeals=21 add_post1990= 38 | modernW=[]
+childpro   adopters_inforce= 89 changed_within= 3 life_repeals=16 add_post1990= 43 | modernW=['Czech Republic 2002(PEER)']
+ombuds     adopters_inforce= 67 changed_within= 5 life_repeals=13 add_post1990= 47 | modernW=['Armenia 2015']
+hr         adopters_inforce= 38 changed_within= 1 life_repeals= 1 add_post1990= 36 | modernW=[]

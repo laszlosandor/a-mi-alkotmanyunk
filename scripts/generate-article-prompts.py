@@ -3,8 +3,8 @@
 generate-article-prompts.py
 
 Reads research/SKELETON.md and produces one Claude Code prompt file per
-article in articles-prompts/. Matches the format of the topic research
-prompts in session-NN-*.txt.
+article in prompts/drafting/. Matches the format of the first-pass research
+prompts in prompts/research/pass-1/session-NN-*.txt.
 
 Usage:
     python scripts/generate-article-prompts.py
@@ -45,8 +45,11 @@ except ImportError:
                 key, val = m.group(1), m.group(2).strip()
                 current_dict[key] = _coerce(val)
                 continue
-            # top-level key: value
-            m = re.match(r"^(\w+): (.*)$", line)
+            # top-level key: value. The value may be empty (e.g.
+            # "primary_sources:" opens a nested list on the following lines),
+            # so the space after the colon must be optional — otherwise the
+            # key is never recognised and its block is silently dropped.
+            m = re.match(r"^(\w+):\s*(.*)$", line)
             if m:
                 key, val = m.group(1), m.group(2).strip()
                 if val == "":
@@ -79,7 +82,7 @@ except ImportError:
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SKELETON_PATH = REPO_ROOT / "research" / "SKELETON.md"
-OUTPUT_DIR = REPO_ROOT / "articles-prompts"
+OUTPUT_DIR = REPO_ROOT / "prompts" / "drafting"
 
 
 def extract_articles(skeleton_text):
@@ -303,17 +306,18 @@ def main():
             filename = "00-preamble.md"
             prompt_filename = "article-prompt-00-preamble.txt"
         else:
-            try:
-                n = int(article_id)
-            except (ValueError, TypeError):
-                print(f"WARN: skipping article with non-integer id: {article_id}",
+            # Accept integer ids (1, 2, …) and integer-with-suffix ids (42a, 42b).
+            m = re.match(r"^(\d+)([a-z]?)$", str(article_id))
+            if not m:
+                print(f"WARN: skipping article with unrecognised id: {article_id}",
                       file=sys.stderr)
                 continue
-            id_label = str(n)
-            id_for_yaml = n
-            session_name = f"constitution-draft-{n:02d}-{slug}"
-            filename = f"{n:02d}-{slug}.md"
-            prompt_filename = f"article-prompt-{n:02d}-{slug}.txt"
+            n, suffix = int(m.group(1)), m.group(2)
+            id_label = f"{n}{suffix}"
+            id_for_yaml = id_label
+            session_name = f"constitution-draft-{n:02d}{suffix}-{slug}"
+            filename = f"{n:02d}{suffix}-{slug}.md"
+            prompt_filename = f"article-prompt-{n:02d}{suffix}-{slug}.txt"
 
         content = PROMPT_TEMPLATE.format(
             id_label=id_label,
