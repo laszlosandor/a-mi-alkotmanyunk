@@ -45,8 +45,11 @@ except ImportError:
                 key, val = m.group(1), m.group(2).strip()
                 current_dict[key] = _coerce(val)
                 continue
-            # top-level key: value
-            m = re.match(r"^(\w+): (.*)$", line)
+            # top-level key: value. The value may be empty (e.g.
+            # "primary_sources:" opens a nested list on the following lines),
+            # so the space after the colon must be optional — otherwise the
+            # key is never recognised and its block is silently dropped.
+            m = re.match(r"^(\w+):\s*(.*)$", line)
             if m:
                 key, val = m.group(1), m.group(2).strip()
                 if val == "":
