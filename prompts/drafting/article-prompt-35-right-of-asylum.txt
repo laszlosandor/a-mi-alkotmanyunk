@@ -31,6 +31,7 @@ This article belongs to Part IV — Duties and Citizenship.
     - `research/topics/misc-provisions.md`
     - `research/topics/fundamental-rights-and-freedoms.md`
 11. Previously drafted articles in `articles/` that this article references:
+    - `articles/09-*.md` (Article 9)
     - `articles/34-*.md` (Article 34)
 
 ### Primary source constitutions (per SKELETON.md)
@@ -66,8 +67,8 @@ primary_sources:
     article: 10
     why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline_used: partial
-references_articles: [34]
-referenced_by_articles: []
+references_articles: [9, 34]
+referenced_by_articles: [34]
 status: draft-v1
 ---
 ```

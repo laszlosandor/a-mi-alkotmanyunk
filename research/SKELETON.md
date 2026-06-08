@@ -239,7 +239,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [24]
-cross_refs_in: [5]
+cross_refs_in: [5, 31]
 ```
 
 Every person is equal before the law. No person may be discriminated against
@@ -263,7 +263,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [24]
-cross_refs_in: [24]
+cross_refs_in: [24, 35]
 ```
 
 Every person has the right to life and to the integrity of person and mind.
@@ -504,7 +504,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: [24, 27]
-cross_refs_in: []
+cross_refs_in: [27]
 ```
 
 Every person has the right to choose an occupation and to pursue economic
@@ -575,7 +575,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [74, 76]
-cross_refs_in: []
+cross_refs_in: [74]
 ```
 
 Every Hungarian citizen of voting age has the right to vote and to stand for
@@ -754,7 +754,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [30]
-cross_refs_in: []
+cross_refs_in: [30]
 ```
 
 Marriage and family enjoy the protection of the State. The right and duty of
@@ -777,7 +777,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [29]
-cross_refs_in: []
+cross_refs_in: [29]
 ```
 
 Every child has the right to the care and protection necessary for their
@@ -876,7 +876,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: [35]
-cross_refs_in: []
+cross_refs_in: [35]
 ```
 
 Foreigners present in Hungary enjoy the fundamental rights set out in this
@@ -898,8 +898,8 @@ primary_sources:
     why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline: partial
 length: short
-cross_refs_out: [34]
-cross_refs_in: []
+cross_refs_out: [9, 34]
+cross_refs_in: [34]
 ```
 
 Hungary grants asylum on the conditions set by law and by international
@@ -1069,8 +1069,8 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline: yes
 length: long
-cross_refs_out: [43, 44, 49, 65, "42a"]
-cross_refs_in: []
+cross_refs_out: ["42a", 43, 44, 49, 65, 77]
+cross_refs_in: [49]
 ```
 
 Legislation may be initiated by the Government, any member, a committee, or
@@ -1130,7 +1130,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [79]
-cross_refs_in: [42]
+cross_refs_in: [42, 79]
 ```
 
 The National Assembly adopts the state budget annually on the proposal of
@@ -1458,7 +1458,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [46]
-cross_refs_in: [45, 53]
+cross_refs_in: [45, 46, 53]
 ```
 
 The National Assembly may express no confidence in the Prime Minister only
@@ -1481,8 +1481,8 @@ primary_sources:
     why: direction of domestic and foreign policy and administration
 hungarian_baseline: yes
 length: medium
-cross_refs_out: []
-cross_refs_in: []
+cross_refs_out: [86, 87]
+cross_refs_in: [45]
 ```
 
 The Government directs domestic and foreign policy, civil administration, and
@@ -1554,7 +1554,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [59]
+cross_refs_in: [20, 59]
 ```
 
 The court system consists of the Curia as the supreme judicial body, regional
@@ -1601,7 +1601,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [61, 63]
+cross_refs_in: [59, 61, 63]
 ```
 
 The administration of the judiciary is conducted by a National Council of
@@ -1750,7 +1750,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [67, "42a"]
+cross_refs_in: ["42a", 67]
 ```
 
 Detailed rules of procedure are set out in a cardinal Act. Every person whose
@@ -1901,8 +1901,8 @@ primary_sources:
     why: parallel treatment of universality and secrecy
 hungarian_baseline: yes
 length: short
-cross_refs_out: [38, 75]
-cross_refs_in: [2, 22]
+cross_refs_out: [22, 38, 75]
+cross_refs_in: [22, 38]
 ```
 
 Elections in Hungary are universal, equal, direct, free, and secret. The
@@ -1930,7 +1930,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [38]
-cross_refs_in: [74, "42a"]
+cross_refs_in: ["42a", 74]
 ```
 
 Elections and referenda are administered by an independent National Election
@@ -2040,7 +2040,7 @@ primary_sources:
     why: clear annual budget cycle
 hungarian_baseline: yes
 length: medium
-cross_refs_out: []
+cross_refs_out: [43]
 cross_refs_in: [43, 78]
 ```
 
@@ -2064,7 +2064,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [78, "42a"]
+cross_refs_in: ["42a", 78]
 ```
 
 Public debt shall be maintained at a level consistent with sustainability
@@ -2218,7 +2218,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [87, 88]
-cross_refs_in: []
+cross_refs_in: [57]
 ```
 
 The armed forces serve the defence of Hungary, the protection of its
@@ -2241,7 +2241,7 @@ primary_sources:
 hungarian_baseline: partial
 length: long
 cross_refs_out: [88, 89, 90]
-cross_refs_in: [24, 49, 86, 95]
+cross_refs_in: [24, "42a", 49, 57, 86, 95]
 ```
 
 The National Assembly may declare a state of war, a state of emergency, or
@@ -2266,7 +2266,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [24, 89]
-cross_refs_in: [87, "42a"]
+cross_refs_in: [24, "42a", 86, 87]
 ```
 
 During a state of exception, the Government may take measures necessary to
@@ -2291,7 +2291,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [87, 88, "42a"]
+cross_refs_in: ["42a", 87, 88]
 ```
 
 The Constitutional Court continues to exercise its full jurisdiction during
@@ -2314,7 +2314,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [87, "42a"]
+cross_refs_in: ["42a", 87]
 ```
 
 A state of exception terminates upon expiry of its term, upon decision of
@@ -2342,7 +2342,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [92]
-cross_refs_in: []
+cross_refs_in: [44]
 ```
 
 The generally recognized rules of international law form part of the legal

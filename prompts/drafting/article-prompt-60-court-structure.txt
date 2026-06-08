@@ -67,7 +67,7 @@ primary_sources:
     why: organization plus highest tribunal
 hungarian_baseline_used: True
 references_articles: []
-referenced_by_articles: [59]
+referenced_by_articles: [20, 59]
 status: draft-v1
 ---
 ```

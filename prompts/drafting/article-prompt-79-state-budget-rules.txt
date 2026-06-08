@@ -30,7 +30,7 @@ This article belongs to Part XII — Public Finances.
 10. The following topic research files:
     - `research/topics/public-finances-and-fiscal-rules.md`
 11. Previously drafted articles in `articles/` that this article references:
-    (none — this article references no others)
+    - `articles/43-*.md` (Article 43)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -66,7 +66,7 @@ primary_sources:
     article: 219-225
     why: clear annual budget cycle
 hungarian_baseline_used: True
-references_articles: []
+references_articles: [43]
 referenced_by_articles: [43, 78]
 status: draft-v1
 ---

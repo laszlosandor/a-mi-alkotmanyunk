@@ -30,7 +30,8 @@ This article belongs to Part VII — The Government.
 10. The following topic research files:
     - `research/topics/the-executive.md`
 11. Previously drafted articles in `articles/` that this article references:
-    (none — this article references no others)
+    - `articles/86-*.md` (Article 86)
+    - `articles/87-*.md` (Article 87)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -66,8 +67,8 @@ primary_sources:
     article: 97
     why: direction of domestic and foreign policy and administration
 hungarian_baseline_used: True
-references_articles: []
-referenced_by_articles: []
+references_articles: [86, 87]
+referenced_by_articles: [45]
 status: draft-v1
 ---
 ```

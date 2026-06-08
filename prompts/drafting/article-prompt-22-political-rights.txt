@@ -69,7 +69,7 @@ primary_sources:
     why: comprehensive treatment of political participation
 hungarian_baseline_used: True
 references_articles: [74, 76]
-referenced_by_articles: []
+referenced_by_articles: [74]
 status: draft-v1
 ---
 ```

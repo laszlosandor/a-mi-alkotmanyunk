@@ -66,7 +66,7 @@ primary_sources:
     why: maximum duration and renewal limits
 hungarian_baseline_used: partial
 references_articles: []
-referenced_by_articles: [87, '42a']
+referenced_by_articles: ['42a', 87]
 status: draft-v1
 ---
 ```

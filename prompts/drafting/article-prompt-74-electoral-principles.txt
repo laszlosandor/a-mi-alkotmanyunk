@@ -30,6 +30,7 @@ This article belongs to Part XI — Elections and Direct Democracy.
 10. The following topic research files:
     - `research/topics/elections-and-referenda.md`
 11. Previously drafted articles in `articles/` that this article references:
+    - `articles/22-*.md` (Article 22)
     - `articles/38-*.md` (Article 38)
     - `articles/75-*.md` (Article 75)
 
@@ -67,8 +68,8 @@ primary_sources:
     article: 96, 97
     why: parallel treatment of universality and secrecy
 hungarian_baseline_used: True
-references_articles: [38, 75]
-referenced_by_articles: [2, 22]
+references_articles: [22, 38, 75]
+referenced_by_articles: [22, 38]
 status: draft-v1
 ---
 ```

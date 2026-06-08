@@ -68,7 +68,7 @@ primary_sources:
     why: graduated parliamentary controls; Joint Committee design as fall-back; non-derogable rights floor
 hungarian_baseline_used: partial
 references_articles: [88, 89, 90]
-referenced_by_articles: [24, 49, 86, 95]
+referenced_by_articles: [24, '42a', 49, 57, 86, 95]
 status: draft-v1
 ---
 ```

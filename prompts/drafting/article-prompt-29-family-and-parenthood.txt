@@ -67,7 +67,7 @@ primary_sources:
     why: protection of family without exclusive definition
 hungarian_baseline_used: True
 references_articles: [30]
-referenced_by_articles: []
+referenced_by_articles: [30]
 status: draft-v1
 ---
 ```

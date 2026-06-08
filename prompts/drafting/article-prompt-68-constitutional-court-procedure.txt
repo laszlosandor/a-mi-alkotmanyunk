@@ -67,7 +67,7 @@ primary_sources:
     why: standing rules and referral by ordinary judges
 hungarian_baseline_used: True
 references_articles: []
-referenced_by_articles: [67, '42a']
+referenced_by_articles: ['42a', 67]
 status: draft-v1
 ---
 ```

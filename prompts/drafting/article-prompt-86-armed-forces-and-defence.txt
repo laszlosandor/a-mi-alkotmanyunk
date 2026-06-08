@@ -69,7 +69,7 @@ primary_sources:
     why: clear principles for national defence
 hungarian_baseline_used: True
 references_articles: [87, 88]
-referenced_by_articles: []
+referenced_by_articles: [57]
 status: draft-v1
 ---
 ```

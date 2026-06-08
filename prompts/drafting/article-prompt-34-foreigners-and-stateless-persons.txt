@@ -67,7 +67,7 @@ primary_sources:
     why: foreigners enjoy public freedoms under treaty and law
 hungarian_baseline_used: partial
 references_articles: [35]
-referenced_by_articles: []
+referenced_by_articles: [35]
 status: draft-v1
 ---
 ```

@@ -1075,13 +1075,19 @@ Round-2 reconciliation (2026-06-08) has been applied to SKELETON, DECISIONS,
 GLOSSARY, and CROSS-REFS, and the drafting prompts in `prompts/drafting/` have
 been regenerated from the revised SKELETON.
 
-Before drafting begins:
-1. Run the cross-reference audit (`prompts/workflow/cross-reference-audit.txt`)
-   to fully regenerate `cross_refs_in` against the edited `cross_refs_out`
-   (Article 42a gained 80/84/85; Article 63 gained 62).
-2. Then launch Batch 1 anchors per `prompts/drafting/RUNNER.md` (serial,
-   in-tree): Article 24, the Constitutional Court family (65–69), and the
-   foundations (1–3).
+The cross-reference audit ran on 2026-06-08
+(`research/reviews/cross-refs-2026-06-08.md`) and is **clean** — 0 dangling, 0
+inbound/outbound mismatches across 102 articles. It fixed 5 missing out-edges
+(35→9, 42→77, 57→86/87, 74→22, 79→43) and regenerated every `cross_refs_in`;
+`CROSS-REFS.md` and the drafting prompts were regenerated to match.
+
+**The scaffolding is now ready for drafting.** Next action: launch Batch 1
+anchors per `prompts/drafting/RUNNER.md` (serial, in-tree, since each session
+writes the shared scaffolding): Article 24, the Constitutional Court family
+(65–69), and the foundations (1–3). Then proceed through Batches 2–6, running
+the consistency pass after each batch of 3–5 articles and re-running the
+**full** cross-reference audit (text-level, lower-law, master document) once
+first drafts exist.
 
 If revising the structure further: edit `research/SKELETON.md`, then re-run
 `python scripts/generate-article-prompts.py` to regenerate the per-article

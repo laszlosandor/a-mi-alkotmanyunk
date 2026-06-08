@@ -68,7 +68,7 @@ primary_sources:
     why: limits on duration and content of a state of exception
 hungarian_baseline_used: partial
 references_articles: []
-referenced_by_articles: [87, 88, '42a']
+referenced_by_articles: ['42a', 87, 88]
 status: draft-v1
 ---
 ```

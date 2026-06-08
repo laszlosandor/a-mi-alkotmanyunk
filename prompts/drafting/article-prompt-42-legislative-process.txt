@@ -34,6 +34,7 @@ This article belongs to Part V — The National Assembly.
     - `articles/44-*.md` (Article 44)
     - `articles/49-*.md` (Article 49)
     - `articles/65-*.md` (Article 65)
+    - `articles/77-*.md` (Article 77)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -69,8 +70,8 @@ primary_sources:
     article: 87-91
     why: clear initiative, procedure, and promulgation
 hungarian_baseline_used: True
-references_articles: [43, 44, 49, 65, '42a']
-referenced_by_articles: []
+references_articles: ['42a', 43, 44, 49, 65, 77]
+referenced_by_articles: [49]
 status: draft-v1
 ---
 ```

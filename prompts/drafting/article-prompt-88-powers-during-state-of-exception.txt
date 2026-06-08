@@ -67,7 +67,7 @@ primary_sources:
     why: parliament continues in session; no dissolution
 hungarian_baseline_used: partial
 references_articles: [24, 89]
-referenced_by_articles: [87, '42a']
+referenced_by_articles: [24, '42a', 86, 87]
 status: draft-v1
 ---
 ```

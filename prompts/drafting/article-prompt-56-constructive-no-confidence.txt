@@ -72,7 +72,7 @@ primary_sources:
     why: widely-spreading-and-durable adoption of the constructive mechanism
 hungarian_baseline_used: True
 references_articles: [46]
-referenced_by_articles: [45, 53]
+referenced_by_articles: [45, 46, 53]
 status: draft-v1
 ---
 ```

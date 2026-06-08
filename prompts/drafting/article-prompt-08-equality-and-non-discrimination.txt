@@ -67,7 +67,7 @@ primary_sources:
     why: broad equality plus express prohibition on grounds including age
 hungarian_baseline_used: True
 references_articles: [24]
-referenced_by_articles: [5]
+referenced_by_articles: [5, 31]
 status: draft-v1
 ---
 ```

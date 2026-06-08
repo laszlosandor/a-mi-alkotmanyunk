@@ -75,7 +75,7 @@ primary_sources:
     why: independent constituency design within parliamentary control
 hungarian_baseline_used: partial
 references_articles: [38]
-referenced_by_articles: [74, '42a']
+referenced_by_articles: ['42a', 74]
 status: draft-v1
 ---
 ```

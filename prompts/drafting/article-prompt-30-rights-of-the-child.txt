@@ -68,7 +68,7 @@ primary_sources:
     why: detailed protection including against exploitation
 hungarian_baseline_used: True
 references_articles: [29]
-referenced_by_articles: []
+referenced_by_articles: [29]
 status: draft-v1
 ---
 ```
