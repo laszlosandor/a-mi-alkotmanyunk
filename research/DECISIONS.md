@@ -391,3 +391,15 @@ constitutional court (first-pass §5b lists it among the composition essentials)
 reviews ordinary law against the Constitution, so it cannot be subordinate to it.
 Introduced **justice** as the GLOSSARY term for a member of the Constitutional
 Court (vs *judge* for the ordinary courts), resolving the standing GLOSSARY note.
+
+**Article 66 (election and term of justices).** Wrote in the three load-bearing
+safeguards HANDOFF flagged as CCP-invisible: the **two-thirds** National-Assembly
+majority, the **thirds staggering** (one-third every three years), and the
+**judicial/expert nomination gate**. Added an explicit anti-bypass sentence — the
+National Assembly "may not elect a person who has not been so nominated" — to
+close the 2010–14 capture failure mode in which a nominating committee the
+majority controlled could be ignored (first-pass §3c). Kept the SKELETON's
+"jurist of high standing" and did **not** import numeric age/experience
+thresholds (first-pass §5b floated 45+/20 years) or incompatibility rules; those
+are left to law and flagged in HANDOFF. The **initial** staggered terms for the
+first Court are a transitional matter for Article 100, not Article 66.
