@@ -5,7 +5,7 @@ at the end of every session.
 
 ---
 
-## Status: Batch 1 (anchors) drafted and consistency-checked; ready for Batch 2
+## Status: Batches 1–2 drafted and consistency-checked; ready for Batch 3 (rights)
 
 The shared scaffolding files are in place:
 
@@ -74,6 +74,47 @@ Batch 2):
 
 Note for the **Art 100** drafter: the initial staggered terms for the Art 66
 thirds rotation must be set in the transitional Act (Art 100 already cross-refs 65).
+
+## 2026-06-09 — Batch 2 drafted (core institutions)
+
+All 23 Batch 2 articles are drafted, committed (one `feat(article-NN)` each), and
+consistency-checked in five waves on the `drafting` branch:
+
+- **National Assembly (Part V, 37–46 + 42a):** composition + free mandate (37);
+  election, four-year term, **proportional floor** (38); immunity with the
+  **five-sixths** waiver (39); sessions/quorum/rules (40); committees + inquiry
+  powers (41); legislative process with **no absolute veto** + **pre-promulgation CC
+  referral** (42); the **closed cardinal-Act list** (42a); budget with rollover (43);
+  treaty ratification (44); oversight (45); **conditional** dissolution (46).
+- **President (Part VI, 47–51):** indirect election with a **two-thirds** threshold
+  (47 — see flag); five-year term, single re-election, Speaker acts (48); enumerated
+  powers, **decree power omitted** (49); countersignature with a centralised
+  exemption list (50); **CC-tried removal** on a 2/3 initiative (51).
+- **Government (Part VII, 52–58):** status (52); formation 60-day/3-attempt +
+  **caretaker clause** (53); PM + *Richtlinienkompetenz* (54); Ministers (55);
+  **constructive** no-confidence + confidence-to-dissolution (56); Government powers,
+  regulation subordinate to law (57); merit civil service (58).
+
+Scaffolding: DECISIONS "2026-06-09 — Batch 2" (per-article sub-entries); consistency
+review `research/reviews/consistency-2026-06-09-batch2.md` (per wave: a handful of
+30-word-cap splits and one "must"→"shall", all fixed; substance clean); cross-ref
+audit `research/reviews/cross-refs-2026-06-09-batch2.md` — **32 drafted articles
+resolve clean, 0 mismatches; CROSS-REFS.md unchanged.** No new GLOSSARY terms.
+
+**Flagged for human decision (Batch 2; none blocks Batch 3):**
+1. **Art 47** — the **two-thirds presidential-election threshold** (absolute-majority
+   fallback) was written in though the summary is silent; confirm, or choose the
+   Greek Art 32 dissolution-on-deadlock alternative. *(Most consequential addition.)*
+2. **Art 55** — **numeric cabinet cap** (Ireland 7–15) not adopted; the
+   `candidate-additions.md` row is retained — decide whether to add, and the number.
+3. **Art 50** — Norway Art 31 personal-liability-for-unconstitutional-countersignature
+   not added; accept omission or add?
+4. **Art 41** — German Art 44 minority-trigger (¼ of members compel an inquiry) not
+   added; **Art 40** — public-sittings clause (`PUBMEET` 84% EUw) not added.
+5. Confirm the source-grounded additions: Art 46 no-dissolution-while-no-confidence-
+   pending; Art 51 interim CC suspension; Art 53 caretaker clause; Art 54 full
+   *Richtlinienkompetenz* + direct PM appointment of Ministers; Art 56 one-fifth
+   proposal threshold + confidence-to-dissolution; Art 39 non-impedance limb.
 
 ## Recommended drafting order
 
@@ -1131,14 +1172,14 @@ inbound/outbound mismatches across 102 articles. It fixed 5 missing out-edges
 (35→9, 42→77, 57→86/87, 74→22, 79→43) and regenerated every `cross_refs_in`;
 `CROSS-REFS.md` and the drafting prompts were regenerated to match.
 
-**Batch 1 is drafted and committed** (Articles 24, 65–69, 1–3; see the 2026-06-08
-Batch 1 section above). Next action: **Batch 2 — core institutions** per
-`prompts/drafting/RUNNER.md`: the National Assembly (Articles 37–46), the
-President (47–51), and the Government (52–58). Batch 1 has written the shared
-scaffolding, so Batch 2 articles may be parallelised on worktrees (RUNNER Mode B);
-run the consistency pass after each batch of 3–5 articles. Re-run the **full**
-cross-reference audit (text-level, lower-law, master document) once first drafts
-exist.
+**Batches 1–2 are drafted and committed** (32 articles: 1–3, 24, 65–69, 37–46 incl.
+42a, 47–58; see the dated sections above). Next action: **Batch 3 — rights**: the
+fundamental rights (Articles 7–23), the social, economic, and cultural rights
+(25–32), and the duties-and-citizenship articles (33–36). These are largely
+independent of one another and all reference the drafted anchor Article 24, so the
+wave cadence (draft 3–5 → consistency pass → repeat) continues. Re-run the **full**
+cross-reference audit (text-level, lower-law, master document) once first drafts of
+all articles exist.
 
 If revising the structure further: edit `research/SKELETON.md`, then re-run
 `python scripts/generate-article-prompts.py` to regenerate the per-article

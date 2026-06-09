@@ -17,6 +17,13 @@ mechanically derived from those `cross_refs_out` values.
 > inbound/outbound mismatches across all 102 articles. The full text-level
 > audit (reference resolution against article prose, lower-law compatibility,
 > master document) re-runs once articles are drafted.
+>
+> **Batch-scoped text-level audit 2026-06-09**
+> (`research/reviews/cross-refs-2026-06-09-batch2.md`): the 32 drafted articles
+> (Batch 1: 1–3, 24, 65–69; Batch 2: 37–46 incl. 42a, 47–58) resolve clean — 0
+> prose/frontmatter mismatches. No `cross_refs_out` changed from SKELETON, so the
+> tables below are unchanged. Forward references into still-undrafted targets, the
+> master document, and lower-law compatibility re-run with the full audit.
 
 ## Outbound references (article references → which articles)
 
