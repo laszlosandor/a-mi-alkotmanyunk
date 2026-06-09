@@ -12,13 +12,13 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 97 — Entry into force and repeal of the Fundamental Law of 2011
 
 (1) This Constitution enters into force on the date set out in its
-proclamation.
+proclamation, and no later than one year after its promulgation.
 
 (2) On that date, the Fundamental Law of Hungary of 2011 and its amendments
 cease to have effect.
