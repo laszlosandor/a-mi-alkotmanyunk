@@ -892,3 +892,32 @@ rule so legality review cannot be stretched into policy review. Court
 protection of self-government (PL Art 165) and the EU-citizen local franchise
 are **not** added (beyond summary; the franchise is EU-treaty-locked anyway);
 flagged in HANDOFF.
+
+**Article 74 (electoral principles).** Faithful; carries the full five-element
+formula (universal, equal, direct, free, secret — DE Art 38). The "free"
+element lives here, not in Article 38, whose summary lists four and defers to
+74 — the layering is deliberate.
+
+**Article 75 (electoral administration).** Faithful rendering of the
+2026-05-28 reconciliation design (NEC + Boundary Commission + cycle floor).
+The constituency criteria the summary says are "fixed by this Constitution"
+are stated in paragraph (3): equality of the population represented +
+territorial coherence (IE Art 16.2 "due regard to population" tradition). The
+deliberate-minority status of the constitutional commission (20% EUw vs the
+72% "leave it to organic law" majority) is already logged (2026-06-08).
+
+**Article 76 (referendum).** Two source-grounded sharpenings, both from the
+Hungarian baseline the SKELETON names as primary source: (i) on a
+two-hundred-thousand-voter initiative the National Assembly **shall order**
+the referendum (the mandatory limb, FL Art 8(1) structure — without it the
+citizens' initiation right in paragraph (1) would be decorative); (ii) **the
+decision of a valid referendum binds the National Assembly** (the 1989
+Art 28/C tradition; presupposed by Article 2's "direct exercise of
+sovereignty" and by the validity quorum — a non-binding result needs no
+quorum). Exclusions and the majority + one-third-of-electorate validity rule
+rendered exactly per the summary. No outbound cross-reference, per the map.
+
+**Article 77 (citizens' initiative).** Faithful: agenda-setting only (AT/FI
+model) — consider on the merits within six months, reply with reasons; not
+binding. The pass-2 Ukraine-2004 single-peer removal is noted as below the
+flip-flop bar (HANDOFF 2026-06-01).

@@ -84,3 +84,40 @@ map; 71 and 73 carry no outbound references, per the map.
 for 70–72, partial for 73.
 
 **Verdict: clean** (0 high, 0 medium, 0 low).
+
+---
+
+## Wave 4d (Articles 74–77, Part XI — Elections and Direct Democracy), 2026-06-09
+
+**Terminology.** "the National Election Commission", "Boundary Commission",
+"referendum", "legislative initiative" per GLOSSARY; "registered voters" used
+identically in 76(1)–(2) and 77(1). No new defined terms.
+
+**Style.** All sentences ≤30 words; no "must"; "shall" only for genuine
+obligations (76(2), 77(2)).
+
+**Substance.**
+- Suffrage formulas verified: 74(1) carries the five-element principle set
+  (with "free"); 38(1) lists its summary's four and defers to 74; 71(2) local
+  four-element set per its summary. Deliberate, consistent layering.
+- Cardinal-Act discipline: Part XI's only cardinal-Act referrals are in
+  Article 75 (NEC composition, Boundary Commission, electoral-system cycle
+  floor) — matching Article 42a(a) (electoral system → 38) and 42a(d) (NEC
+  rules → 75). Articles 74, 76, 77 refer only to ordinary law. Correct.
+- 75(3) states the constituency criteria (population equality + territorial
+  coherence) in the text, as the summary's "criteria fixed by this
+  Constitution" requires.
+- 76's validity quorum is the summary's majority + one-third-of-electorate
+  design; no conflict with Article 95's separate amendment-referendum rules
+  (drafted in Batch 6).
+- 76 carries no outbound references per the map — verified no article number
+  appears in its prose.
+
+**Cross-references.** 74→22/38/75 and 75→38 in prose match frontmatter and the
+map; inbound 22→74/76, 2→76, 42→77, 42a→75 all resolve against the drafted
+prose.
+
+**Source diversity.** DE, PL, PT, IE, NL, HU, IT, CH, AT, ES; Hungarian
+baseline full for 74/76, partial for 75/77.
+
+**Verdict: clean** (0 high, 0 medium, 0 low).
