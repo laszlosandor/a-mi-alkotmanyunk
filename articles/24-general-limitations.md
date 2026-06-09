@@ -1,0 +1,39 @@
+---
+article: 24
+title: General provisions on rights and their limitation
+part: II — Fundamental Rights and Freedoms
+primary_sources:
+  - country: DE
+    article: 19
+    why: limitation only by general law, never touching the essential content
+  - country: EU CFR
+    article: 52
+    why: necessity and proportionality test in modern form
+  - country: ECHR
+    article: 15(2)
+    why: non-derogable rights floor
+hungarian_baseline_used: partial
+references_articles: [7, 9, 13, 21, 87, 88]
+referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88]
+status: draft-v1
+---
+
+## Article 24 — General provisions on rights and their limitation
+
+(1) A fundamental right may be limited only by law, and only in pursuit of a
+legitimate aim recognized by this Constitution. A limitation is permitted only
+where it is necessary to achieve that aim and proportionate to it.
+
+(2) The essential content of a fundamental right may not be restricted.
+
+(3) No state of exception declared under Article 87, and no exercise of
+emergency powers under Article 88, may suspend or limit the following rights:
+human dignity, under Article 7; the right to life and to the integrity of person
+and mind, including the prohibition of torture, under Article 9; freedom of
+conscience, religion, and belief, under Article 13; and the principle of
+legality in criminal matters, under Article 21.
+
+(4) Where this Constitution reserves a right to Hungarian citizens, that right
+extends to nationals of other member states of the European Union and to other
+foreigners only as expressly provided by this Constitution or by a treaty
+binding on Hungary.

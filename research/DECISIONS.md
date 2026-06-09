@@ -361,3 +361,24 @@ four below were the standing open questions; pass-2 now informs each (see the
 
 Further candidate additions surfaced by pass-2 but not adopted are tracked in
 `research/candidate-additions.md` for per-article resolution during drafting.
+
+---
+
+## 2026-06-08 — Batch 1 drafting decisions
+
+Decisions taken while drafting the Batch 1 anchor articles (Article 24; the
+Constitutional Court family, Articles 65–69; the foundations, Articles 1–3),
+following `research/HANDOFF.md`. One sub-entry per article; non-obvious choices
+only.
+
+**Article 24 (general limitations).** Rendered the EU-Charter-Art-52 /
+Switzerland-Art-36 four-part test as two paragraphs: (1) legal basis + legitimate
+aim + necessity + proportionality; (2) the essential-content guarantee as a
+stand-alone sentence, for emphasis — it is the load-bearing anti-salami-slicing
+safeguard (first-pass §1.15, §2.3, "the single most durable rights-protection
+mechanism in the corpus"). The non-derogable floor (paragraph 3) is written to
+bind **both** Article 87 (declaration) **and** Article 88 (emergency powers), so
+the floor constrains the powers article directly, not merely the declaration.
+Did **not** import the German Art 19(1) general-law / citation (*Zitiergebot*)
+requirements, to stay within the SKELETON summary; surfaced in HANDOFF as an
+available strengthening for human decision.
