@@ -5,7 +5,14 @@ at the end of every session.
 
 ---
 
-## Status: FIRST DRAFT COMPLETE — all 102 units drafted (Batches 1–6); next: assemble + full audit + adversarial review
+## Status: FIRST DRAFT COMPLETE and all human flags resolved (2026-06-09); next: assemble + full audit + adversarial review
+
+All 33 per-batch human-decision flags were resolved on 2026-06-09 (see
+DECISIONS "Human flag-resolution round"): twelve articles amended to
+draft-v2 (3, 18, 24, 40, 41, 68, 69, 82, 85, 90, 97 + the confirmed 71),
+thirteen SKELETON summaries updated, prompts regenerated,
+candidate-additions fully closed. The Batch 1–6 flag lists below are kept
+as historical record — every item in them is decided.
 
 The shared scaffolding files are in place:
 
@@ -1416,15 +1423,15 @@ order (RUNNER §§3–4):
    what remains is **lower-law compatibility** (no article invalidates
    ordinary law that should survive Article 98) and the assembled document.
 3. **Adversarial review** (`prompts/workflow/adversarial-review.txt`) — seven
-   personas. Queue for them: the Part XIV known gaps (no Joint Committee, no
-   numeric duration caps, no electoral moratorium, no criminal-liability
-   clause); Art 93 (no shielding clause) + Art 96 (EU not in the eternity
-   core); the Art 47 two-thirds presidential election; the accumulated
-   per-batch flags in the sections above.
-4. Resolve the per-batch human-decision flags (Batches 1–6 lists), edit
-   SKELETON where flagged (71 Budapest sentence; 87 "cardinal Act"), re-run
-   `scripts/generate-article-prompts.py`, and bump affected articles to
-   draft-v2.
+   personas. The 2026-06-09 flag-resolution round narrowed its queue to the
+   items the human expressly deferred to it: the **Art 93 shielding clause**
+   (the shield-vs-eternity-core interaction); the remaining **Part XIV
+   gaps** — Joint Committee substitute parliament, numeric duration caps,
+   criminal liability for emergency abuse (the electoral moratorium is now
+   in Art 90(3)). Everything else in the old flag lists is decided.
+4. ~~Resolve the per-batch flags~~ — **done 2026-06-09**: all 33 flags
+   decided; twelve articles at draft-v2; SKELETON and prompts regenerated;
+   candidate-additions closed.
 5. Then the **Hungarian translation phase** (PLAN §6) and the public website
    (`site/ARCHITECTURE.md`).
 

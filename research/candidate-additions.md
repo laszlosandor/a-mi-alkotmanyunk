@@ -11,9 +11,15 @@ conformity review, boundary-change consent + anti-targeting, subsidiarity,
 access to data of public interest, conscientious objection) are now in the
 SKELETON and recorded in `DECISIONS.md` (2026-06-08); they are not repeated here.
 
+**All rows are resolved.** The last open row (numeric cabinet cap, Art 55) was
+**rejected** in the 2026-06-09 human flag-resolution round (see DECISIONS):
+cabinet size is for ordinary law, and a ministerial cap that does not cover
+deputy ranks is cosmetic. Resolution history for every row lives in
+DECISIONS.md (Batch 2–6 drafting entries + the 2026-06-09 flag-resolution
+round).
+
 | Candidate | Target article | Source | Pass-2 note | Decision when drafting |
 |---|---|---|---|---|
-| Numeric cabinet cap (e.g. Ireland 7–15 ministers) | 55 | first-pass (topic 06) | uncoded import; caps cabinet size to limit patronage | **deferred at drafting** (Batch 2): not adopted in draft-v1; the number is a policy choice for the human — the one row deliberately left open |
 
 ## How to use this file
 

@@ -1169,3 +1169,78 @@ left to the Act. 100(2) is "in particular" (non-exhaustive) so the Article
 66 rotation, Article 82, and Article 83 first-appointment clocks ride the
 same Act without new cross-references. The cabinet-cap row (Art 55) remains
 the one deliberately open candidate row, per the Batch 2 decision.
+
+---
+
+## 2026-06-09 — Human flag-resolution round (all six batches)
+
+Every flag carried in HANDOFF's Batch 1–6 lists was put to the human, one
+question per flag, and decided. Outcomes, in flag order. Twelve articles
+changed to **draft-v2**; thirteen SKELETON summaries were edited and the
+prompts regenerated.
+
+**Confirmed as drafted (no change):** Art 1 "single and indivisible" (the
+sovereignty reading governs); Art 66 "jurist of high standing" without
+numeric eligibility or incompatibility list; Art 47 Italian election model
+(2/3, absolute-majority fallback from the third ballot); Art 50 without the
+Norwegian countersignature-liability clause; the six Batch 2 source-grounded
+additions (39, 46, 51, 53, 54, 56); Art 8 full explicit grounds list (incl.
+sexual orientation, gender identity, age); Art 13 derogability split — and
+Art 24(3)(c) stays as written, the split being the authoritative gloss; Art
+27 without a strike carve-out (Art 24 suffices); Art 29 marriage protected
+without definition; the Batch 3 discard/restoration bundle; Art 61 phase-in
+only (no constitutional retirement age); Art 80 absolute-majority debt
+escape + no constitutional fiscal council; the Art 62/59/63 judiciary
+additions and the Art 63 no-autonomy-clause restraint; the Batch 4 smaller
+bundle (72/73/78 omissions; 76/83 additions; single Commissioner); Art 86
+names no commander-in-chief; Art 4 symbols restraint; the Preamble as
+composed (no God formula; three history clauses); Art 96 eternity core
+WITHOUT EU membership; Art 95(4) one-third referendum quorum.
+
+**Rejected and closed:** Art 55 numeric cabinet cap — the last
+candidate-additions row is closed as rejected; cabinet size is for ordinary
+law, and a ministerial cap without covering deputy ranks is cosmetic.
+
+**Deferred to the adversarial review (explicitly):** Art 93 shielding
+clause (the shield-vs-eternity-core interaction goes to the EU-law and
+constitutional-lawyer personas); the Part XIV Joint Committee, numeric
+duration caps, and criminal-liability clause (the electoral moratorium was
+adopted instead — see below).
+
+**Adopted — twelve draft-v2 amendments:**
+1. **Art 3(2)** — separation-of-powers clause ("State power is exercised by
+   separate legislative, executive, and judicial branches, which check and
+   balance one another"); placed in Art 3, not Art 1.
+2. **Art 24(1)** — general-law rule appended ("A law limiting a fundamental
+   right shall apply generally and not to a single case" — DE Art 19(1)
+   first limb); the *Zitiergebot* was rejected. Paragraph numbering
+   unchanged, so 88(2)'s "Article 24(3)" citation is unaffected.
+3. **Art 68(2)** — abstract-review standing floor: one-fifth of members,
+   the President, the Government, or the Commissioner for Fundamental
+   Rights; the cardinal Act may widen but not narrow (68(3)).
+4. **Art 69(3)** — dissenting/concurring opinions permitted and published
+   (ES Art 164).
+5. **Art 40(2)** — public sittings; closure only per the rules of
+   procedure by two-thirds of members present (`PUBMEET` 84% EUw).
+6. **Art 41(3)** — one-quarter minority inquiry trigger (DE Art 44).
+7. **Art 18(3)** — expropriation compensation "adequate" → "**fair**" (the
+   EU modal standard).
+8. **Art 82(3)** — audit presidency twelve → **nine years** (RO Art 140
+   added as source); aligns the senior-office clocks (CC justices,
+   Prosecutor General, Audit president all at nine).
+9. **Art 85(3)** — anti-capture composition principle: the cardinal Act
+   shall guarantee, through composition, terms, and staggered renewal, that
+   no single political force can determine an authority's decisions.
+10. **Art 90(3)** — post-emergency electoral moratorium: no general
+    election or referendum during a state of exception or within ninety
+    days after; expiring terms extend (PL Art 228(7)).
+11. **Art 97(1)** — entry into force by proclamation **with a one-year
+    backstop** ("no later than one year after its promulgation") — the
+    proclamation-plus-backstop option, chosen over the fixed interval.
+12. **Art 71(4)** — Budapest dual-status sentence confirmed; SKELETON 71
+    updated to match (procedural).
+
+**SKELETON reconciliations confirmed:** 87(1) tier definitions are cardinal
+(42a(h) governs over the old "defined by law" summary); SKELETON 87 and the
+twelve summaries above edited; `generate-article-prompts.py` re-run (13
+prompts changed).
