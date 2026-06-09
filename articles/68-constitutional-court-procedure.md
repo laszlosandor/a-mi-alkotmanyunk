@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: ['42a', 67]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 68 — Procedure and access to the Constitutional Court
@@ -22,6 +22,11 @@ of a court or of an administrative authority may bring an individual
 constitutional complaint to the Constitutional Court, after exhausting the
 ordinary remedies available against that decision.
 
-(2) The detailed rules of procedure before the Constitutional Court, and the
+(2) Review of the conformity of a law with this Constitution may be requested by
+one-fifth of the members of the National Assembly, by the President of the
+Republic, by the Government, or by the Commissioner for Fundamental Rights.
+
+(3) The detailed rules of procedure before the Constitutional Court, and the
 conditions of access to it, are set out in a cardinal Act. That Act may not deny
-the right of individual complaint guaranteed by paragraph (1).
+the right of individual complaint guaranteed by paragraph (1), and may widen but
+not narrow the standing set out in paragraph (2).
