@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: [24]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 18 — Right to property
@@ -22,7 +22,7 @@ status: draft-v1
 (2) Property entails obligations; its use shall also serve the public good.
 
 (3) Expropriation is permitted only in the public interest, on the basis of law,
-and against prompt and adequate compensation.
+and against prompt and fair compensation.
 
 (4) The right of inheritance is guaranteed.
 
