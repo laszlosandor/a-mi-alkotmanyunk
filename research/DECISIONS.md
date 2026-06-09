@@ -995,3 +995,55 @@ composition design** (PT Art 39 co-option + AT proportional nomination +
 staggered terms — first-pass §3h calls this the strongest combination) is
 left to the cardinal Act and carried in HANDOFF as the highest-stakes open
 design question in the topic.
+
+---
+
+## 2026-06-09 — Batch 5 drafting decisions (system-level provisions)
+
+Decisions taken while drafting Batch 5 — defence and emergency (86–90),
+international law and EU (91–94), the late foundations (4–6), and the
+Preamble. One sub-entry per article where a choice was non-obvious.
+
+**Article 86 (armed forces).** Faithful; "civilian command" stated as the
+principle without naming a commander-in-chief — the pass-2 open question
+(`COMCHIEF` 76% EUw names the HoS; the DE Art 65a civilian-minister cluster
+is 16%) is left for the human; naming no office keeps both routes open in
+law. Government direction is already in Article 57(2).
+
+**Article 87 (declaration of states of exception).** Three choices: (i) the
+tier definitions go to a **cardinal Act**, not ordinary law — the SKELETON
+summary's "defined by law" is reconciled against the Article 42a(h)
+reservation (the framework of states of exception is on the closed list; the
+summary should be touched up — flagged in HANDOFF). (ii) Added the
+**specificity rule** (declaration states grounds, territorial scope,
+duration — CZ Constitutional Act 110/1998 Art 5; first-pass §3d.9 "forces
+transparency at the moment of declaration"). (iii) The flat **two-thirds
+declaration threshold** is retained as the deliberate stricter-than-any-peer
+choice (DECISIONS 2026-06-08 C4). The three-tier consolidation of the 2011
+six-tier structure is per the 2026-05-18 decision (first-pass §3d.1).
+
+**Article 88 (emergency powers).** Faithful to the design pass-2 vindicated
+("necessary … as permitted by Article 24" removes Hungary's `EMOTHER_3`
+all-necessary-measures and `EMOTHER_4` HoS-decree residues). Added an express
+**proportionality sentence** (first-pass shared pattern §3a.6 — FI/SI/HR/PL/
+LT/GR; also implicit in Article 24(1)). 88(3) adds "continues to sit" to the
+no-dissolution bar (ES Art 116(5) pairs them); the bar deliberately restates
+Article 46(3) — both summaries carry it; identical substance, no divergence.
+
+**Article 89 (oversight during emergency).** Added "The courts continue to
+function" (PT Art 19 — courts retain full powers) alongside the summary's
+Constitutional Court clause, so ordinary judicial protection is covered, not
+only constitutional review. Written without article numbers (empty out-edge
+set per the map); the Court's jurisdiction-floor in Article 67(2) does the
+anti-stripping work. The first-pass Joint-Committee (DE Art 53a) substitute
+parliament was **not** added — a structural innovation beyond every Part XIV
+summary; flagged in HANDOFF as the known remaining gap for adversarial
+review.
+
+**Article 90 (termination).** Added the **renewal-by-same-procedure rule**
+("prolonged only by a new declaration, adopted in the same manner as the
+first" — ES Art 116 renewal logic): with 87(3)'s mandatory duration, every
+prolongation re-runs the two-thirds gate, which is the abuse lever the
+HANDOFF safeguards list names. Numeric maximum durations per tier are left
+to the cardinal Act (42a(h)); the Polish 90-day post-emergency electoral
+moratorium was **not** added (beyond summary); both flagged in HANDOFF.
