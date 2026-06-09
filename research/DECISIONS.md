@@ -1078,3 +1078,45 @@ the adversarial review's EU-law persona.
 **Article 94 (international cooperation).** Faithful one-sentence rendering;
 the value list (peace, justice, human rights, rule of law, environment) is
 the summary's, unaltered.
+
+**Article 4 (symbols, capital, holidays).** The coat of arms is named as
+"its historical coat of arms, as described in law" — the text neither
+describes the heraldry nor mentions the crown, avoiding the 2011 register
+while keeping the 1990 consensus arms through ordinary law (the A1 downgrade:
+heraldic detail is **ordinary**, not cardinal). The anthem named as the
+Himnusz without naming its author (named figures are the 0%-EUw Avowal
+register; naming the work is the FR Art 2 *La Marseillaise* convention). The
+three national holidays listed per the summary (15 March, 20 August,
+23 October — the established set; their content left undescribed).
+
+**Article 5 (languages).** Faithful; minority-language *conditions* to law
+(the Estonia §51-style residency threshold is statutory altitude — first-pass
+§7; no named-language list, avoiding the Croatia closed-list problem).
+"Recognizes and supports Hungarian Sign Language" renders the summary without
+the 2011 "part of Hungarian culture" framing.
+
+**Article 6 (citizenship principles).** 6(1) repeats Article 33(2)'s
+anti-arbitrary-deprivation sentence verbatim — the SKELETON's deliberate
+principle/detail split (reciprocal 6↔33 edges); divergent wording would
+invite interpretive mischief. Protection abroad rendered "including during
+their stay abroad" (PL Art 36 register).
+
+**Preamble.** Composed to the first-pass §12 recipe and the 2026-06-08
+resolutions, eight clauses, one page: (i) **civic enacting subject** — "We,
+the citizens of Hungary" (CZ model; a deliberate, genre-bound exception to
+STYLE's third-person rule, logged here — operative articles remain
+third-person); (ii) **God omitted** (the resolved open question — the Polish
+symmetric formula was the fallback, not used); (iii) history held to three
+restrained clauses — a thousand years of statehood (no named kings, no Holy
+Crown doctrine), the twentieth-century dictatorships (the Latvia
+both-dictatorships precedent, rendered without naming regimes), and the
+1989–90 democratic renewal (the DE completed-fact register) — respecting the
+`PREVCOND` high-churn warning; (iv) **nationalities as constituent parts of
+the political community** — the established Hungarian concept
+(államalkotó tényezők), civic-compatible since the subject is already the
+citizenry; (v) **belonging clause** — "the home of all who live in it" (the
+ZA mechanism, adapted); (vi) explicit **EU membership** clause; (vii)
+**future-generations stewardship** (natural environment + cultural
+heritage); (viii) enactment "through our freely elected representatives"
+(CZ). No motto, no "social market economy" (still open, not preamble
+material), no programmatic policy content.

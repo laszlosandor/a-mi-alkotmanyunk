@@ -79,3 +79,46 @@ outbound references, per the map; inbound 44→91/92 and 42a→93 resolve.
 91–93, partial for 94.
 
 **Verdict: clean** (0 high, 0 medium, 0 low).
+
+---
+
+## Waves 5d–5e (Articles 4–6 and the Preamble), 2026-06-09
+
+**Terminology.** "the nationalities living in Hungary" per GLOSSARY (5(2),
+Preamble); "the People" capitalized per GLOSSARY in the Preamble's 1989–90
+clause. No new defined terms.
+
+**Style.**
+- Articles 4–6: all sentences ≤30 words; no "must"; declarative indicative.
+- Preamble: first-person plural ("We, the citizens") — a deliberate,
+  logged exception to the STYLE third-person rule; the preamble is the one
+  genre where the enacting subject speaks (CZ/DE/PL models; STYLE itself
+  exempts the Preamble from the programmatic-language bar and the 30-word
+  cap). All operative articles remain third-person.
+
+**Substance.**
+- Article 4 names the symbols and lists the three holidays; heraldic detail
+  goes to **ordinary law**, honouring the 2026-06-08 A1 downgrade. No Holy
+  Crown description in the text ("its historical coat of arms, as described
+  in law").
+- Article 5's minority-language clause defers conditions to law (the
+  Estonia-style threshold lives at statutory level); 5(4) routes language
+  discrimination to Article 8, per the map.
+- Article 6(1) repeats Article 33(2)'s first sentence verbatim — the
+  principle/detail split the SKELETON's reciprocal 6↔33 edges intend.
+- Preamble checklist against PLAN §4a and the 2026-06-08 resolutions: civic
+  enacting subject ✓; no God reference (resolved: omit) ✓; no named figures ✓;
+  no Holy Crown doctrine or Conquest ancestry ✓; minimal history (statehood,
+  the dictatorships clause, 1989–90 — each one restrained clause, the
+  `PREVCOND` churn warning respected) ✓; European commitment ✓;
+  future-generations stewardship ✓; inclusive belonging ("home of all who
+  live in it", the ZA mechanism) ✓; nationalities as constituent parts (the
+  established civic-compatible Hungarian concept) ✓. One page ✓.
+
+**Cross-references.** 5→8 and 6→33 in prose match the map; 4 and the Preamble
+carry none, per the map; inbound 33→6 resolves.
+
+**Source diversity.** FR, DE, PL, FI, ES, CZ, EE; Hungarian baseline full for
+4–6, partial for the Preamble.
+
+**Verdict: clean** (0 high, 0 medium, 0 low).
