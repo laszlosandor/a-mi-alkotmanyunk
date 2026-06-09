@@ -1,0 +1,24 @@
+---
+article: 41
+title: Committees and powers of inquiry
+part: V — The National Assembly
+primary_sources:
+  - country: DE
+    article: 44-45a
+    why: explicit inquiry committees with judicial-like powers
+  - country: IT
+    article: 82
+    why: inquiry committees mirror parliamentary composition
+hungarian_baseline_used: partial
+references_articles: []
+referenced_by_articles: ['42a']
+status: draft-v1
+---
+
+## Article 41 — Committees and powers of inquiry
+
+(1) The National Assembly may establish standing and ad hoc committees.
+
+(2) The National Assembly may set up committees of inquiry. A committee of inquiry
+has the right to require information, documents, and the testimony of witnesses,
+as set out in a cardinal Act.
