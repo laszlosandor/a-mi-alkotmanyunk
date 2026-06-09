@@ -434,3 +434,17 @@ date or other temporal effects," giving the Court explicit power to defer or
 modulate effects (*pro futuro* annulment, transitional grace periods) — Spain
 Art 164, German practice. Dissent-opinion publication (first-pass §7 Q6, Spain
 Art 164) was not added; flagged in HANDOFF.
+
+**Article 1 (the State and its form).** Synthesised the convergent
+state-definition core (Germany Art 20 + Austria Art 1 + Estonia Art 1):
+independent, democratic, parliamentary republic, rule of law, inviolable human
+dignity. Retained **both** limbs of the Slovakia-Art-1 neutrality clause —
+ideology *and* religion (per the 2026-05-28 decision); the ideology limb is a
+near-unique minority choice, kept deliberately as a PLAN §7 anti-capture device.
+Rendered the SKELETON's "indivisibility" as "a single and indivisible State" in
+the **sovereignty** sense (one, non-appropriable sovereign authority — see
+Article 2), distinct from the territorial/irredentist reading hungarian-baseline
+§1 warns against. The standing open question "indivisible vs the codeable
+'unitary' (37% EUw)" is left for the human and flagged in HANDOFF. Used
+"independent" (not "sovereign") in Article 1 because sovereignty is the subject
+of Article 2.
