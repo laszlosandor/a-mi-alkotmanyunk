@@ -36,3 +36,27 @@ Items flagged for human decision (carried to HANDOFF):
   accept omission or add?
 - [Art 41] German Art 44 minority-trigger (¼ of members compel an inquiry) **not**
   added — a strong opposition-oversight feature; accept omission or add?
+
+## Wave 2b — National Assembly II (Arts 42, 42a, 43, 44)
+
+**3 low (sentence-length), all fixed; 0 high, 0 medium open.**
+
+- Fixed (low): three normative sentences over the 30-word cap — Art 42(1) initiator
+  list (33w → reformatted as lettered items (a)–(d)); Art 43(2) rollover rule (33w →
+  split); Art 44(2) ratification trigger (31w → split). All now within cap.
+- Cross-references resolve fully: 42→{42a,43,44,49,65,77}; 42a→{38,41,68,75,80,84,
+  85,87,88,89,90,93} (states-of-exception written out as "87, 88, 89, and 90" so each
+  resolves); 43→{79}; 44→{91,92}. Every prose reference matches frontmatter and
+  SKELETON `cross_refs_out`.
+- Terminology/style: "cardinal Act", "the Government", "National Assembly" per
+  GLOSSARY; no "must"; no lowercase "the people". Enumerations use the lettered form.
+- Substance: 42 (process, no absolute veto, CC pre-review) couples to 42a (closed
+  cardinal-Act list), 43 (budget → 79), 44 (treaties → 91, 92). Internally coherent;
+  the cardinal-Act threshold (2/3 of all members) is consistent with the GLOSSARY
+  definition and Art 66's CC-election 2/3.
+
+Items flagged for human decision (carried to HANDOFF):
+- [Art 42] pre-promulgation CC referral written in to honour the 42→65 cross-ref,
+  though the one-paragraph summary names only the political return — confirm intended.
+- [Art 42a] states-of-exception rendered "87, 88, 89, and 90" rather than the range
+  "87 to 90"; substance identical.

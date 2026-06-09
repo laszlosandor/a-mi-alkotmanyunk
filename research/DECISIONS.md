@@ -509,3 +509,33 @@ information/document/testimony powers (`INVEXE` 62% EUw; HU currently lacks it �
 move to the EU norm). Did **not** add the German Art 44 minority-trigger
 (one-quarter of members may compel an inquiry), a strong opposition-oversight
 feature beyond the summary; flagged for human.
+
+**Article 42 (legislative process).** Implemented the no-absolute-veto design: the
+President promulgates within fifteen days, or — once per law — either returns it
+with reasoned objections (re-adoption by the National Assembly overrides, with no
+special majority, so there is no absolute veto; first-pass §8; pass-2 notes a
+supermajority override is unique to Poland) or refers it to the Constitutional
+Court for pre-promulgation review (the cross_refs_out [65] link; Ireland Art 26 /
+Portugal model, structure first-pass §4b/§11). The summary names only the political
+return; the CC-referral limb is written in to honour the SKELETON's own 42→65
+cross-reference. Initiator list reformatted as lettered items; citizens' initiative
+routed to Article 77.
+
+**Article 42a (cardinal Acts).** Faithful rendering of the SKELETON's closed list —
+the project's central anti-entrenchment device. Threshold is two-thirds of **all**
+members (not "of those present", the lower 2011 bar). Wrote the states-of-exception
+entry as "Articles 87, 88, 89, and 90" (rather than the summary's "87 to 90" range)
+so the cross-reference audit resolves each target. The two negative sentences (no
+other matter cardinal; no reserved matter by ordinary law) are kept verbatim — they
+are the load-bearing closure.
+
+**Article 43 (budget).** Faithful; the rollover rule (DE Art 111 / Romania Art 138)
+is scaled to each month. Detailed rules referred to Article 79.
+
+**Article 44 (treaties).** President represents and concludes (`HEADFORN` 83% /
+`TREATINI_1` 64% EUw); the National Assembly ratifies treaties touching fundamental
+rights, the public finances, or matters reserved to legislation (DE Art 59(2);
+`TREATAP_4` 70% EUw). Place of treaties in the legal order referred to Articles
+91–92. (Pass-2 hostile-witness: the Netherlands moved treaty initiation off the head
+of state in 2002 — the one genuine peer repeal; SKELETON keeps "President
+concludes," with Government control secured through the Article 50 countersignature.)
