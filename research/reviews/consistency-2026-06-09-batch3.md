@@ -30,3 +30,23 @@ Items flagged for human decision (carried to HANDOFF):
   identity to "other status".
 - [Art 8] DE Art 3.2 substantive-equality limb ("promote equality in practice")
   added beyond the bare "men and women have equal rights" — confirm.
+
+## Wave 3b — Rights II (Arts 12–16)
+
+**Clean: 0 high, 0 medium, 0 low.** No fixes required.
+
+- Cross-references resolve: 12→{84} (no 24, per map); 13→{24}; 14→{24}; 15→{24};
+  16→{24}. All match frontmatter and SKELETON.
+- Style: no "must"; all sentences within the cap; limitation-reference pattern uniform.
+- Substance: 12 (data, lawful-basis limits + independent authority) ↔ 11; 13
+  (religion, non-derogable inner freedom + limitable manifestation) routes to 24
+  precisely; 14 (expression, censorship bar, source protection, broadcasting
+  independence, info access), 15 (assembly), 16 (association) all route to 24.
+
+Items flagged for human decision (carried to HANDOFF):
+- [Art 13] derogability **split** written in (manifestation limitable per Art 24; the
+  inner freedom non-derogable) — refines the flat Art 24(3) listing; confirm.
+- [Art 13/14] D3 additions present in text: **conscientious objection** (13) and
+  **access to data of public interest** (14) — confirm placement.
+- [Art 12] **no Art 24 reference** (per the SKELETON map; lawful-basis is its own
+  limitation regime) — confirm.

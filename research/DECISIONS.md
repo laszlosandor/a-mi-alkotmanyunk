@@ -672,3 +672,30 @@ counsel) → Article 20; limitation → Article 24.
 **Article 11 (privacy).** Private and family life, home, correspondence; searches and
 surveillance only by law and, where required, by judicial order; data protection →
 Article 12; limitation → Article 24.
+
+**Article 12 (data protection).** Right to data protection; processing only on
+consent or another lawful basis; independent supervisory authority → Article 84
+(hardening the DPA's independence against a repeat of C-288/12). **No Article 24
+reference** — the lawful-basis rule is data protection's own limitation framework and
+the SKELETON map routes 12→84 only (CCP-uncoded; first-pass governs).
+
+**Article 13 (conscience/religion).** Inner freedom (thought/conscience/religion/
+belief, incl. change of conviction) + manifestation (worship/teaching/practice/
+observance); **religious neutrality + separation + equal rights, no tiered
+recognition** (Slovenia Art 7 frame; answers the ECtHR *Magyar Keresztény* ruling and
+PLAN §7); **conscientious objection** named (the 2026-06-08 D3 addition). Distinguished
+derogability precisely (ECHR Art 9 / 15(2)): manifestation is limitable per Article
+24; the inner freedom is non-derogable. This refines the flat Article 24(3) listing —
+the inner freedom is what the emergency floor shields.
+
+**Article 14 (expression/media).** Expression in any form; press/media freedom +
+pluralism; **no prior censorship** (improves HU `CENSOR`=3); journalistic-source
+protection; public-broadcasting independence; **access to data of public interest**
+(D3, `INFOACC`, the fastest-spreading provision in the topic). Limitation → Article 24.
+
+**Article 15 (assembly).** Peaceful, unarmed; notification — not permission — for
+public assemblies (DE Art 8); limitation → Article 24.
+
+**Article 16 (association).** Form/join associations incl. parties and trade unions,
+no prior authorization; dissolution of criminal/unconstitutional associations only by
+a court (DE Art 9); limitation → Article 24.
