@@ -88,3 +88,24 @@ Items flagged / resolved for human decision (carried to HANDOFF):
   text had narrowed to citizens — confirm.
 - [Art 27] **just-remuneration right restored** (B3); full employment as a state duty;
   **strike-restricted-personnel carve-out not added** — accept or add a tight list?
+
+## Wave 3e — Social II (Arts 28–32)
+
+**Clean: 0 high, 0 medium, 0 low.** No fixes required.
+
+- Cross-references resolve: 28/32 self-contained; 29↔30 (reciprocal); 31→{8}. All
+  match frontmatter and SKELETON.
+- Style: no "must"; all sentences within the cap; mixed subjective-right / state-duty
+  register per B3.
+- **Marriage neutrality verified:** Article 29 contains no gendered (or genderless)
+  definition — no "man and woman", "husband", or "wife"; the forms are left to
+  ordinary law. This is the PLAN §7 abuse-resistance core and discards the 2011 Art L
+  clause.
+- Substance: 28 (social security, principle-level contingencies) → law; 29 (family,
+  neutral) ↔ 30 (child, best-interests); 31 (disability/elderly) → equality (8); 32
+  (environment, right + duty + polluter-pays + intergenerational). Part III coheres.
+
+Items flagged for human decision (carried to HANDOFF):
+- [Art 29] **marriage protected without definition** (the §7 core) — confirm.
+- [Art 32] **polluter-pays** retained from HU XXI(2); intergenerational "common
+  heritage" framing — confirm.

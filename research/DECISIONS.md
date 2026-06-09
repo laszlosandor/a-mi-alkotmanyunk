@@ -749,3 +749,29 @@ pitched as a **state duty** (the Finnish/German register, B3 latitude — avoids
 justiciability paradox); collective labour rights (organize/bargain/industrial
 action). The strike-restricted-personnel carve-out (judges/military/essential
 services; social-economic §7) was **not** added — flagged for human.
+
+**Article 28 (social security).** A social-security system; a **principle-level**
+contingency list (old age, disability, sickness, parenthood, unemployment) with terms
+in law (pass-2: parenthood support is the churniest welfare clause, so a principle
+list + details-to-law is the right altitude); solidarity + personal contribution.
+State-duty register (DE Art 20(1) *Sozialstaat*).
+
+**Article 29 (marriage/family) — ABUSE-RESISTANCE CORE.** Marriage and the family are
+protected **without any definition** — the PLAN §7 / social-economic §4e/§7
+requirement: do **not** constitutionalize a gendered *or* genderless definition; the
+forms are left to ordinary law so social consensus can move without
+constitutional-amendment machinery (DE Art 6 / PL Art 18). This discards the 2011 Art
+L "man and woman" clause (and is in tension with no peer EU constitution that
+*textually* defines marriage). Parental right + duty; best interests → Article 30.
+
+**Article 30 (child).** Child's care/protection (FI 6(3), child as an individual);
+best-interests-as-primary-consideration (CRC Art 3); → family, Article 29.
+
+**Article 31 (disabilities/elderly).** Autonomy, participation, inclusion + dignity
+(the CRPD register; PT 71–72, ES 49–50); equal protection → Article 8.
+
+**Article 32 (environment).** State duty (natural environment, biodiversity, cultural
+heritage, present and future generations — retains the HU "common heritage"
+intergenerational framing); individual right to a healthy environment; individual
+duty + **polluter-pays** (HU XXI(2) retained per social-economic §4g). DE Art 20a +
+FR Environmental Charter blend.
