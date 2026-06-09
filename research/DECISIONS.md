@@ -634,3 +634,41 @@ pass-2 Defensible-minority on coded regulation).
 **Article 58 (civil service).** Faithful; merit, professionalism, political
 neutrality. (Pass-2: the merit limb reads 19% EUw only because `CIVIL` under-measures
 the equal-access principle — Defensible-minority, kept.)
+
+---
+
+## 2026-06-09 — Batch 3 drafting decisions (rights)
+
+Decisions taken while drafting Batch 3 — fundamental rights (7–23), social/economic/
+cultural rights (25–32), and duties & citizenship (33–36). Article 24 (the general
+limitation clause) was drafted in Batch 1. **Limitation-reference pattern:** each
+Part II article closes with a short reference to Article 24 (its `cross_refs_out`);
+non-derogable rights (7, 9, 13, 21) instead reference Article 24 as the floor that
+shields them. This matches the SKELETON cross-reference design and the STYLE
+limitation example.
+
+**Article 7 (dignity).** DE Art 1 — inviolable, State duty to respect and protect;
+all rights flow from dignity (the Sólyom "invisible constitution" lineage, baseline
+§5b). Dignity stated as **absolute** (may not be restricted); the Article 24 link is
+the non-derogable floor, not a limitation — consistent with Article 24(3).
+
+**Article 8 (equality).** Full grounds list per the SKELETON, **including sexual
+orientation, gender identity, and age** — each a deliberate forward-signalling /
+abuse-resistance choice that pass-2 flags as sub-bar or uncoded (sexual orientation
+8% EUw, age 8%, gender identity not a CCP category). The standing open question (keep
+explicit vs move gender identity to "other status") is carried for the human. Added
+the DE Art 3.2 substantive-equality limb (State promotes equality in practice).
+Grounds kept as a conventional inline enumeration (lettering 14 grounds would be
+aberrant).
+
+**Article 9 (life/integrity).** Life + integrity of person and mind; torture and
+inhuman-treatment bar (ECHR Art 3); **explicit death-penalty prohibition** (improves
+HU `CAPPUN`=96). Non-derogable (Article 24 floor).
+
+**Article 10 (liberty).** Liberty + security; deprivation only on a legal
+basis/procedure; the habeas guarantees (informed promptly, prompt judicial review,
+counsel) → Article 20; limitation → Article 24.
+
+**Article 11 (privacy).** Private and family life, home, correspondence; searches and
+surveillance only by law and, where required, by judicial order; data protection →
+Article 12; limitation → Article 24.
