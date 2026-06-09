@@ -1120,3 +1120,52 @@ ZA mechanism, adapted); (vi) explicit **EU membership** clause; (vii)
 heritage); (viii) enactment "through our freely elected representatives"
 (CZ). No motto, no "social market economy" (still open, not preamble
 material), no programmatic policy content.
+
+---
+
+## 2026-06-09 — Batch 6 drafting decisions (closing provisions)
+
+**Article 95 (amendment procedure).** Faithful to the 2026-05-28 layered
+design; two renderings to note: (i) the referendum quorum (95(4)) mirrors
+Article 76(4)'s phrasing ("majority of the valid votes … at least one-third
+of the electorate") for internal consistency, while remaining a free-standing
+rule — the amendment referendum does not route through Article 76 and the two
+articles are deliberately uncoupled (no cross-reference); (ii) the
+"other than to extend their protection" ratchet carve-out from the summary
+is kept, so strengthening the Article 96 core needs no referendum but
+weakening it always does.
+
+**Article 96 (eternity clause).** The four protected subjects are named **by
+matter, not by article number** ("the provisions of this Constitution
+concerning…") — protection attaches to substance wherever it sits, so a
+renumbering amendment cannot strip it; this also keeps the out-edge set
+empty per the map. "Essential content" deliberately echoes Article 24(2):
+the eternity clause is the amendment-level analogue of the
+essential-content guarantee. **EU membership is not added to the core** (0
+peers, the pass-2 "untested" bucket) — the standing defer-to-human question
+is carried in HANDOFF, unresolved by drafting.
+
+**Article 97 (entry into force/repeal).** Faithful; the repeal names "the
+Fundamental Law of Hungary of 2011 and its amendments" — the express-repeal
+model (ES Final Provisions), avoiding any implied-survival argument.
+
+**Article 98 (continuity of legislation).** Faithful one-sentence rendering
+of the non-contradiction principle (laws survive to the extent not contrary
+— the 2026-05-18 foundational decision operationalized at the transition).
+
+**Article 99 (continuity of officeholders).** Faithful; "whichever is
+sooner" cuts both ways by design — it prevents transition-day purges (terms
+are honoured) and prevents holdover entrenchment (new-Constitution
+designation ends the old mandate).
+
+**Article 100 (transitional measures) — sunset candidate ACCEPTED in minimal
+form.** The last substantive `candidate-additions.md` row (sunset /
+anti-accretion, first-pass §5.9, the one candidate with quantitative backing
+— Austria's 58 amendments) is resolved by paragraph (4): the transitional
+constitutional Act fixes the duration of its measures and ceases to have
+effect when they are carried out. The conformity-review-with-lapse (D3) is
+rendered with the lapse stated in the text ("ceases to have effect"), not
+left to the Act. 100(2) is "in particular" (non-exhaustive) so the Article
+66 rotation, Article 82, and Article 83 first-appointment clocks ride the
+same Act without new cross-references. The cabinet-cap row (Art 55) remains
+the one deliberately open candidate row, per the Batch 2 decision.

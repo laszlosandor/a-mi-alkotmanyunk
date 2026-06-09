@@ -13,8 +13,7 @@ SKELETON and recorded in `DECISIONS.md` (2026-06-08); they are not repeated here
 
 | Candidate | Target article | Source | Pass-2 note | Decision when drafting |
 |---|---|---|---|---|
-| Numeric cabinet cap (e.g. Ireland 7–15 ministers) | 55 | first-pass (topic 06) | uncoded import; caps cabinet size to limit patronage | accept / reject |
-| Sunset / anti-accretion review clause | 100 | first-pass §5.9 | the one candidate with quantitative backing — Austria's 58 amendments are the cautionary case for transitional-chapter bloat (topic 15) | accept / reject |
+| Numeric cabinet cap (e.g. Ireland 7–15 ministers) | 55 | first-pass (topic 06) | uncoded import; caps cabinet size to limit patronage | **deferred at drafting** (Batch 2): not adopted in draft-v1; the number is a policy choice for the human — the one row deliberately left open |
 
 ## How to use this file
 
