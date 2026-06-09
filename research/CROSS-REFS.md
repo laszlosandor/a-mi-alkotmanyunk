@@ -37,6 +37,12 @@ mechanically derived from those `cross_refs_out` values.
 > forward references into Batch 4 now resolve; the cardinal-Act closure (42a(d)–(g)
 > ↔ 75/80/84/85) verified at text level. Tables still unchanged. Only Batch 5–6
 > targets (86–100, 4–6, Preamble) remain as forward references.
+>
+> **Batch 5 extended the audit to 96 units 2026-06-09**
+> (`research/reviews/cross-refs-2026-06-09-batch5.md`): adding Batch 5 (86–94,
+> 4–6, Preamble) all units resolve clean — 0 mismatches; the Article 24(3) ↔
+> 87/88 emergency coupling verified both ways; cardinal-Act closure extended to
+> 42a(h)–(i) ↔ 87–90/93. Tables still unchanged. Only Batch 6 (95–100) remains.
 
 ## Outbound references (article references → which articles)
 

@@ -5,7 +5,7 @@ at the end of every session.
 
 ---
 
-## Status: Batches 1–4 drafted and consistency-checked; ready for Batch 5
+## Status: Batches 1–5 drafted and consistency-checked; ready for Batch 6 (closing)
 
 The shared scaffolding files are in place:
 
@@ -244,6 +244,69 @@ ordinary-referendum rule; the amendment referendum has its own rules in Art 95 �
 keep them distinct. Note for the **Art 100** drafter: Art 82's twelve-year and
 Art 83's six-year clocks plus the Art 66 thirds rotation all need transitional
 staggering.
+
+## 2026-06-09 — Batch 5 drafted (system-level provisions)
+
+All 13 Batch 5 units are drafted, committed (one `feat` each), and
+consistency-checked in five waves on the `drafting` branch:
+
+- **Defence and emergency (Part XIV, 86–90):** armed forces under civilian
+  command, no commander-in-chief named (86 — see flag 1); three-tier state of
+  exception, **two-thirds declaration**, presidential temporary declaration with
+  15-day confirmation, **specificity rule** (grounds/territory/duration), tier
+  definitions to the 42a(h) **cardinal Act** (87 — summary said "law"; see flag
+  2); emergency powers "necessary … as permitted by Article 24" + express
+  proportionality + non-derogable floor + parliament-continues/no-dissolution
+  (88); **CC full jurisdiction + courts continue + judicial review of measures**
+  (89); termination + **renewal-by-same-procedure** (90).
+- **International law and EU (Part XV, 91–94):** customary law "part of the
+  legal order" (the milder B2 rank) + good-faith performance (91); treaties
+  above ordinary law (92 — treaty-review candidate row **rejected from text**,
+  prior review can ride the Art 67(2) floor / Art 68 cardinal Act); EU clause —
+  "Hungary **is a member**", effect "in accordance with their terms", 42a(i)
+  cardinal participation, two-thirds transfer, **no identity clause** (93);
+  cooperation values (94).
+- **Late foundations (4–6):** symbols/capital/holidays, heraldry to ordinary
+  law, no crown description (4); official language + nationality languages +
+  Hungarian Sign Language (5); citizenship principles mirroring Article 33 (6).
+- **Preamble:** eight clauses, one page — civic subject, God omitted, three
+  restrained history clauses (statehood / dictatorships / 1989–90),
+  nationalities as constituent parts, "home of all who live in it", EU
+  membership, future generations.
+
+Scaffolding: DECISIONS "2026-06-09 — Batch 5" (per-article sub-entries);
+consistency review `research/reviews/consistency-2026-06-09-batch5.md` (five
+waves, all clean); cross-ref audit `research/reviews/cross-refs-2026-06-09-batch5.md`
+— **96 units resolve clean, 0 mismatches; the 24(3)↔87/88 coupling verified both
+ways; CROSS-REFS.md unchanged.** One `candidate-additions.md` row resolved
+(treaty review — rejected); two remain (cabinet cap → 55, sunset clause → 100).
+
+**Flagged for human decision (Batch 5; none blocks Batch 6):**
+1. **Art 86** — no commander-in-chief named (`COMCHIEF` 76% EUw names the HoS);
+   "civilian command" keeps both routes open in law — confirm or name an office.
+2. **Art 87(1)** — tier definitions sent to a **cardinal Act**, reconciling the
+   summary's "defined by law" with the Art 42a(h) reservation. **Edit SKELETON
+   87's summary and re-run `scripts/generate-article-prompts.py`.**
+3. **Arts 87–90 known gaps for adversarial review:** no German-53a Joint
+   Committee substitute parliament; no numeric maximum durations in the text
+   (cardinal Act sets them); no Polish 90-day post-emergency electoral
+   moratorium; no Spanish 55.2 criminal-liability-for-abuse clause. Each is
+   first-pass-recommended but beyond every Part XIV summary.
+4. **Art 93** — no Ireland-29.4.6° shielding clause (EU-required acts immune
+   from constitutional attack); the one identified gap for the EU-law persona.
+   Confirm the omission or add.
+5. **Art 4** — confirm "historical coat of arms, as described in law" (no
+   in-text heraldry, no crown wording) and the bare holiday list.
+6. **Preamble** — confirm the three history clauses and the omission of any
+   God formula (the Polish symmetric construction remains the documented
+   fallback if one is wanted).
+
+Note for the **Art 95** drafter: the no-amendment-during-emergency bar must
+cite Article 87's declaration mechanics; Art 76's ordinary-referendum quorum
+stays distinct from the amendment referendum. Note for the **Art 100**
+drafter: transitional staggering now also covers the first declaration-free
+period — none needed for Part XIV — but Art 66 thirds, Art 82's twelve-year,
+and Art 83's six-year clocks all need first-appointment rules.
 
 ## Recommended drafting order
 
@@ -1301,17 +1364,19 @@ inbound/outbound mismatches across 102 articles. It fixed 5 missing out-edges
 (35→9, 42→77, 57→86/87, 74→22, 79→43) and regenerated every `cross_refs_in`;
 `CROSS-REFS.md` and the drafting prompts were regenerated to match.
 
-**Batches 1–4 are drafted and committed** (83 articles: 1–3, 7–24, 25–64 incl.
-42a, 65–85; see the dated sections above). Next action: **Batch 5 —
-system-level provisions**: defence and emergency (Articles 86–90), international
-law and EU (91–94), the late foundations (4–6), and the Preamble (draft last
-within the batch). Articles 86–90 carry the drafting-time safeguards no
-prevalence check can validate (the Art 24 non-derogable floor coupling, the
-duration/renewal caps, CC review during emergency) — draft with care and queue
-for adversarial review. Then Batch 6 (closing: 95–100). The wave cadence
-(draft 3–5 → consistency pass → repeat) continues. Re-run the **full**
-cross-reference audit (text-level, lower-law, master document) once first
-drafts of all articles exist.
+**Batches 1–5 are drafted and committed** (96 units: Preamble, 1–24, 25–64
+incl. 42a, 65–94; see the dated sections above). Next action: **Batch 6 —
+closing**: amendment (Articles 95–96) and final/transitional provisions
+(97–100). Article 95 implements the layered amendment procedure (2/3 + 60-day
+two-reading interval + mandatory referendum for core changes + no amendment
+during a state of exception, now citable to the drafted Article 87); Article
+96 the narrow eternity clause; Article 100 the transitional constitutional
+Act (GLOSSARY term), the cardinal-law conformity review (D3), the
+first-appointment staggering (Arts 66, 82, 83), and the open sunset-clause
+candidate row. After Batch 6: assemble `constitution.md`, run the **full**
+cross-reference audit (text-level, lower-law, master document), then the
+adversarial review (seven personas), then the Hungarian translation phase
+(PLAN §6).
 
 If revising the structure further: edit `research/SKELETON.md`, then re-run
 `python scripts/generate-article-prompts.py` to regenerate the per-article
