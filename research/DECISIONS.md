@@ -448,3 +448,10 @@ Article 2), distinct from the territorial/irredentist reading hungarian-baseline
 'unitary' (37% EUw)" is left for the human and flagged in HANDOFF. Used
 "independent" (not "sovereign") in Article 1 because sovereignty is the subject
 of Article 2.
+
+**Article 2 (sovereignty).** Faithful rendering of the SKELETON (Germany Art
+20(2) + Poland Art 4): direct exercise through referendum (cross-referenced to
+Article 76) and indirect exercise through elected representatives. Kept the
+anti-appropriation sentence to the summary's terms ("No body and no person may
+appropriate the exercise of sovereign authority"); did not add the Polish "or
+exercise it without constitutional authority" extension.

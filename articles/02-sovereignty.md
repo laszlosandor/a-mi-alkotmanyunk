@@ -1,0 +1,26 @@
+---
+article: 2
+title: Sovereignty and source of authority
+part: I — Foundational Provisions
+primary_sources:
+  - country: DE
+    article: 20(2)
+    why: all state authority emanates from the people
+  - country: PL
+    article: 4
+    why: supreme power vested in the Nation; exercised directly or through representatives
+hungarian_baseline_used: True
+references_articles: [76]
+referenced_by_articles: [1]
+status: draft-v1
+---
+
+## Article 2 — Sovereignty and source of authority
+
+(1) Sovereignty belongs to the People.
+
+(2) The People exercise their sovereignty directly through referendum, as
+provided in Article 76, and indirectly through the representatives whom they
+elect.
+
+(3) No body and no person may appropriate the exercise of sovereign authority.
