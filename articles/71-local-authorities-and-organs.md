@@ -1,0 +1,33 @@
+---
+article: 71
+title: Local authorities and their organs
+part: X — Local Self-Government
+primary_sources:
+  - country: PL
+    article: 164-165
+    why: tiered local government with elected councils
+  - country: PT
+    article: 235-243
+    why: detailed but flexible local structure
+  - country: AT
+    article: 108
+    why: capital with combined municipal and county-tier functions (Vienna model)
+hungarian_baseline_used: True
+references_articles: []
+referenced_by_articles: [70]
+status: draft-v1
+---
+
+## Article 71 — Local authorities and their organs
+
+(1) Hungary is divided into municipalities and counties. The municipality is the
+basic unit of local self-government.
+
+(2) Each local community has a representative body elected by universal, equal,
+direct, and secret suffrage.
+
+(3) Each local community has a mayor or a president of the council, elected as
+set out in law.
+
+(4) The capital, Budapest, is a municipality that also performs the functions of
+a county. Its division into districts is set out in law.
