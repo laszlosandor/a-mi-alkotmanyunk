@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: ['42a', 87]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 90 — Termination of states of exception
@@ -24,5 +24,9 @@ cease.
 (2) A state of exception may be prolonged only by a new declaration, adopted in
 the same manner as the first.
 
-(3) Measures taken during a state of exception cease to have effect on its
+(3) No general election and no referendum may be held during a state of
+exception or within ninety days after its termination. An electoral term that
+would expire in that period is extended until the election is held.
+
+(4) Measures taken during a state of exception cease to have effect on its
 termination, unless specifically continued by law.
