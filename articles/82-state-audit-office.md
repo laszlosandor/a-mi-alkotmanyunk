@@ -5,7 +5,10 @@ part: XII — Public Finances
 primary_sources:
   - country: AT
     article: 122
-    why: Rechnungshof — 12-year non-renewable presidential term, parliamentary election
+    why: Rechnungshof — parliamentary election of a non-renewable presidency
+  - country: RO
+    article: 140
+    why: nine-year non-renewable terms with judge-equivalent independence
   - country: DE
     article: 114
     why: independent audit of federal finances; members enjoy judicial independence
@@ -15,7 +18,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [78]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 82 — The State Audit Office
@@ -28,7 +31,7 @@ management of public funds and national assets.
 
 (3) The president of the State Audit Office is elected by a majority of
 two-thirds of all the members of the National Assembly. The president's term is
-twelve years and may not be renewed.
+nine years and may not be renewed.
 
 (4) The president and auditors of the State Audit Office enjoy the independence
 of judges in the performance of their duties.
