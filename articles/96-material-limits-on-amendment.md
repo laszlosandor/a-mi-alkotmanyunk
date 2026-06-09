@@ -1,0 +1,31 @@
+---
+article: 96
+title: Material limits on amendment
+part: XVI — Amendment of the Constitution
+primary_sources:
+  - country: DE
+    article: 79(3)
+    why: eternity clause protecting human dignity, federalism, democracy
+  - country: IT
+    article: 139
+    why: minimal eternity clause (republican form)
+hungarian_baseline_used: False
+references_articles: []
+referenced_by_articles: [95]
+status: draft-v1
+---
+
+## Article 96 — Material limits on amendment
+
+(1) Certain provisions of this Constitution may not be amended in a manner that
+affects their essential content.
+
+(2) They are the provisions concerning:
+
+(a) human dignity;
+
+(b) the rule of law;
+
+(c) the democratic and parliamentary character of the State; and
+
+(d) the review jurisdiction of the Constitutional Court.
