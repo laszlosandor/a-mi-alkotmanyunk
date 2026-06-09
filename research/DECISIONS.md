@@ -858,3 +858,37 @@ the adversarial review.
 **Article 64 (legal profession).** Faithful, minimal: independence +
 self-regulation under conditions set by law. CCP has no variable for the legal
 profession; first-pass governs.
+
+**Article 70 (local self-government principle).** Faithful, with the
+2026-06-08 D3 subsidiarity sentence (IT Art 118) as its own paragraph.
+
+**Article 71 (local authorities) — Budapest candidate-addition ACCEPTED in
+minimal form.** The `candidate-additions.md` Budapest special-status row is
+resolved by one dual-status sentence (the Vienna model, AT Art 108): Budapest
+is a municipality that also performs county functions; districts to ordinary
+law. Rationale: the summary's "Hungary is divided into municipalities and
+counties" leaves the capital structurally unplaced — Budapest fits neither
+category under current law, so silence would be a genuine gap, not a deferral.
+The row is deleted; the SKELETON 71 summary should gain the sentence (flagged
+in HANDOFF for regeneration). A fuller special-status article was **rejected**:
+anti-targeting (72(3)), connectivity (73(2)), and legality-only supervision
+(73(3)) already carry the abuse-resistance load for the capital. Also added
+"The municipality is the basic unit of local self-government" (SK Art 64; this
+is the GLOSSARY definition stated in the text).
+
+**Article 72 (local powers).** Faithful; carries the two D3 adoptions —
+boundary-change consent and the Japan-Art-95 anti-targeting rule. The local
+**ordinance power** (SK Art 68 / PL Arts 87+94, first-pass roster item 8) is
+**not** added — beyond the summary; flagged in HANDOFF for human decision.
+
+**Article 73 (local finances/supervision).** Two source-grounded sharpenings
+of the summary, both logged: (i) the **connectivity rule** stated expressly —
+a law conferring a new task shall provide the resources to perform it (FR
+Art 72-2 / PL Art 167(4) / EE Art 154(2); first-pass calls it the
+highest-yield abuse-resistance clause in the topic — unfunded mandates were
+the post-2011 pattern); (ii) the Greek Art 102 second limb — supervision "may
+not impede their initiative or freedom of action" — added to the legality-only
+rule so legality review cannot be stretched into policy review. Court
+protection of self-government (PL Art 165) and the EU-citizen local franchise
+are **not** added (beyond summary; the franchise is EU-treaty-locked anyway);
+flagged in HANDOFF.
