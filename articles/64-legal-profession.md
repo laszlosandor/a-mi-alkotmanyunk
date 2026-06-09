@@ -1,0 +1,23 @@
+---
+article: 64
+title: The legal profession
+part: VIII — The Judiciary
+primary_sources:
+  - country: DE
+    article: 12 (in conjunction with case law)
+    why: independent profession constitutionally protected
+  - country: PT
+    article: 208
+    why: lawyers as independent collaborators with the administration of justice
+hungarian_baseline_used: partial
+references_articles: []
+referenced_by_articles: []
+status: draft-v1
+---
+
+## Article 64 — The legal profession
+
+(1) The legal profession is independent.
+
+(2) Lawyers and their bar associations regulate themselves under the conditions
+set by law.
