@@ -18,6 +18,7 @@ The Hungarian column will be populated during the translation phase.
 | the Prime Minister | The head of the Government. | a Miniszterelnök | passim |
 | Minister | A member of the Government heading a ministry. | miniszter | 52, 54, 55 |
 | the Constitutional Court | The supreme body of constitutional interpretation. | az Alkotmánybíróság | passim |
+| justice | A member of the Constitutional Court; distinguished from a judge of the ordinary courts. | alkotmánybíró | 65, 66, 67 |
 | the Curia | The supreme judicial body of the ordinary court system. | a Kúria | 60 |
 | the Public Prosecution Service | The body exercising state prosecution authority. | az Ügyészség | 63 |
 | the Prosecutor General | The head of the Public Prosecution Service. | a Legfőbb Ügyész | 63 |

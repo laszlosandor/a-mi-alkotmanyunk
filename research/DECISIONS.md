@@ -382,3 +382,12 @@ the floor constrains the powers article directly, not merely the declaration.
 Did **not** import the German Art 19(1) general-law / citation (*Zitiergebot*)
 requirements, to stay within the SKELETON summary; surfaced in HANDOFF as an
 available strengthening for human decision.
+
+**Article 65 (Constitutional Court status).** Added a one-sentence independence
+guarantee ("independent and bound only by this Constitution") to the SKELETON's
+minimal status sentence — independence is the defining quality of a
+constitutional court (first-pass §5b lists it among the composition essentials).
+"Bound only by this Constitution" (not "and the law") is deliberate: the Court
+reviews ordinary law against the Constitution, so it cannot be subordinate to it.
+Introduced **justice** as the GLOSSARY term for a member of the Constitutional
+Court (vs *judge* for the ordinary courts), resolving the standing GLOSSARY note.
