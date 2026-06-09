@@ -722,3 +722,30 @@ Article 24. Presumption of innocence lives in Article 21, not duplicated here.
 **Article 21 (legality).** *Nullum crimen / nulla poena* (a law in force defining the
 act); no heavier penalty + *lex mitior*; presumption of innocence. Non-derogable
 (Article 24 floor). Improves HU `WOLAW`=2.
+
+**Article 22 (political rights).** Citizen vote/candidacy → electoral principles
+(Article 74); **voting age "not higher than eighteen"** — the resolved open question
+(`VOTEMIN`=1, 73% EUw, the only ≥66%-EUw candidate addition in the pass-2 corpus;
+phrased as a floor to preserve a future 16-year EP franchise; DECISIONS 2026-06-08
+D1); equal access to public office (DE Art 33); participation incl. the referendum
+(Article 76).
+
+**Article 23 (petition / good administration).** Petition + complaints with a
+reasoned reply (DE Art 17); good administration (EU CFR Art 41); the Commissioner for
+Fundamental Rights → Article 83.
+
+**Article 25 (education).** **Universal** ("every person") — restoring the universal
+formulation that HU XI had narrowed to citizens (social-economic §3e); free
+compulsory primary; access to secondary/higher on the basis of ability; academic and
+scientific-research freedom. Self-contained (no cross-refs).
+
+**Article 26 (health).** Health-protection right; accessible health-care system;
+public-health and safe-environment promotion (IT Art 32 framing). Self-contained.
+
+**Article 27 (work).** Free work/occupation → Article 19; **restored the explicit
+just-remuneration right** (DECISIONS 2026-06-08 B3 — the 2011 text dropped what the
+1949 text carried) plus rest/leisure and unfair-dismissal protection; full employment
+pitched as a **state duty** (the Finnish/German register, B3 latitude — avoids the
+justiciability paradox); collective labour rights (organize/bargain/industrial
+action). The strike-restricted-personnel carve-out (judges/military/essential
+services; social-economic §7) was **not** added — flagged for human.

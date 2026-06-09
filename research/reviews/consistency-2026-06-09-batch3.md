@@ -68,3 +68,23 @@ Items flagged for human decision (carried to HANDOFF):
 Items flagged for human decision (carried to HANDOFF):
 - [Art 18] **compensation standard** rendered "adequate" per the summary (8% EUw, a
   rare coded standard); EU mode is "fair/just" then "full" — confirm or adjust.
+
+## Wave 3d — Rights IV + Social I (Arts 22, 23, 25, 26, 27)
+
+**Clean: 0 high, 0 medium, 0 low.** No fixes required.
+
+- Cross-references resolve: 22→{74,76}; 23→{83}; 25/26 self-contained; 27→{19}.
+  All match frontmatter and SKELETON.
+- Style: no "must"; all sentences within the cap; the social-rights articles use the
+  mixed subjective-right / state-duty register per DECISIONS 2026-06-08 B3.
+- Substance: 22 (political rights, voting-age floor) routes to elections (74, 76); 23
+  (petition/good-admin) to the ombudsman (83); 25 (education, universal), 26 (health),
+  27 (work, → occupation 19) open Part III coherently.
+
+Items flagged / resolved for human decision (carried to HANDOFF):
+- [Art 22] **voting age "not higher than eighteen"** — the resolved standing question
+  (D1); confirm the floor phrasing.
+- [Art 25] **universal** education ("every person") restores universality the 2011
+  text had narrowed to citizens — confirm.
+- [Art 27] **just-remuneration right restored** (B3); full employment as a state duty;
+  **strike-restricted-personnel carve-out not added** — accept or add a tight list?
