@@ -86,3 +86,26 @@ exceeds the summary and is escalated (Art 47).
 Carried for human decision:
 - [Art 46] "no dissolution while a no-confidence vote is pending" (Spain Art 115)
   added as a safeguard — confirm.
+
+## Wave 2d — President II + Government I (Arts 49–53)
+
+**2 low (sentence-length), fixed; 0 high, 0 medium open.**
+
+- Fixed (low): Art 51(2) removal grounds (35w → split); Art 53(1) formation
+  (37w → split).
+- Cross-references resolve: 49→{42,44,46,50,87}; 50 self-contained; 51→{65,67};
+  52→{54,55}; 53→{54,56}. All match frontmatter and SKELETON.
+- Style: no "must"; enumerations lettered; all sentences within the cap.
+- Substance: 49 (powers, decree power omitted) ↔ 50 (countersignature, exemptions
+  centralised) ↔ 51 (CC-tried removal, 2/3 initiative) cohere; 52 (Government =
+  PM+Ministers) → 53 (formation, 60-day/3-attempt, caretaker clause) → 54/56.
+  Reciprocal links 49↔42/46 and 53→54/56 consistent.
+
+Items flagged / resolved for human decision:
+- [Art 49] presidential **decree power omitted** (vindicated by pass-2) — confirm.
+- [Art 50] Norway Art 31 personal-liability-for-unconstitutional-countersignature
+  **not** added — accept omission or add?
+- [Art 51] interim **suspension** by the Court during proceedings (DE Art 61(2))
+  added — confirm.
+- [Art 53] **caretaker-government clause accepted** from `candidate-additions.md`
+  (row removed); confirm.

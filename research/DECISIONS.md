@@ -572,3 +572,37 @@ Indirect election retained as the deliberate rival-mandate choice (DECISIONS
 **Article 48 (term/replacement).** Faithful; single re-election; the Speaker of the
 National Assembly acts during vacancy or incapacity. Split the acting-President
 sentence to meet the 30-word cap.
+
+**Article 49 (President's powers).** Enumerated the ceremonial/reserve toolkit per
+the summary, cross-referenced to promulgation (42), treaties (44), dissolution (46),
+countersignature (50), and emergency (87). **Decree power deliberately omitted**
+(`HOSDEC`, the most-stripped HoS power, net-negative post-1990; DECISIONS 2026-06-08
+omissions-vindicated). Pardon limited to individual cases (general amnesty is the
+legislature's).
+
+**Article 50 (countersignature).** Centralised the countersignature-exemption list
+in this article (German Art 58 approach), **by description rather than article
+number**, so the outbound-reference set stays empty per the map. The exempt acts are
+the President's own guardianship checks (PM proposal, dissolution, return/refer a
+law, convene, address). Did **not** add the Norway Art 31
+personal-liability-for-unconstitutional-countersignature clause (executive §15.2.9) —
+flagged for human.
+
+**Article 51 (removal).** Constitutional-Court-tried impeachment on a two-thirds
+National-Assembly initiative, for grave constitutional violation or a serious offence
+— the durable EU-republic model (executive §5.1; DECISIONS 2026-06-08 Art 51
+architecture). Added the standard interim **suspension** by the Court while
+proceedings are pending (DE Art 61(2)). References 65, 67.
+
+**Article 52 (Government status).** Faithful; the Government conducts the executive
+functions and consists of the Prime Minister and Ministers, detailed in 54/55.
+
+**Article 53 (Government formation).** President proposes; election by an absolute
+majority of all members; three attempts within sixty days, else dissolution (the
+synthesised window — German 14-day stages + Spanish two-month envelope; the
+explanatory note is kept here, not in the article text, per STYLE). The formation
+window is refinable by **ordinary** law (downgraded from cardinal, DECISIONS
+2026-06-08). **Accepted the caretaker-government candidate-addition** (paragraph 4;
+executive §15.2.10; the `candidate-additions.md` row): the outgoing Government
+continues, on ordinary administration only, until the successor takes office — a
+genuine continuity gap every formation needs. The candidate-additions row is removed.
