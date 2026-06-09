@@ -1,0 +1,30 @@
+---
+article: 40
+title: Sessions, quorum, and rules of procedure
+part: V — The National Assembly
+primary_sources:
+  - country: DE
+    article: 39, 40
+    why: short, functional treatment
+  - country: PL
+    article: 109-112
+    why: parallel articles on quorum, presiding, rules of procedure
+hungarian_baseline_used: True
+references_articles: []
+referenced_by_articles: []
+status: draft-v1
+---
+
+## Article 40 — Sessions, quorum, and rules of procedure
+
+(1) The National Assembly meets in ordinary session in accordance with its rules
+of procedure. It may be convened in extraordinary session in the cases set out in
+this Constitution and in those rules.
+
+(2) The National Assembly adopts its own rules of procedure.
+
+(3) A decision of the National Assembly is valid only if a majority of its
+members is present.
+
+(4) The National Assembly takes its decisions by a majority of the votes cast,
+unless this Constitution or a cardinal Act requires a higher majority.
