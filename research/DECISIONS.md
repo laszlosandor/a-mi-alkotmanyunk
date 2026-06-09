@@ -606,3 +606,31 @@ window is refinable by **ordinary** law (downgraded from cardinal, DECISIONS
 executive §15.2.10; the `candidate-additions.md` row): the outgoing Government
 continues, on ordinary administration only, until the successor takes office — a
 genuine continuity gap every formation needs. The candidate-additions row is removed.
+
+**Article 54 (Prime Minister).** Wrote the *Richtlinienkompetenz* in full (DE Art 65,
+the named source): the PM determines the general guidelines, within which each
+Minister runs their ministry — the executive research's recommended formulation
+(§8.5; "Hungary's current Art 18 is weaker"). Per the summary, the PM appoints and
+dismisses Ministers directly.
+
+**Article 55 (Ministers).** Faithful. The numeric cabinet-cap candidate-addition
+(Ireland 7–15; executive §15.2.1) is **not adopted** in draft-v1 — it is a pure
+import with no Hungarian precedent, and the specific number is a policy choice for
+the human; the `candidate-additions.md` row is **retained** and flagged in HANDOFF.
+
+**Article 56 (constructive no confidence).** The German Art 67 gold standard (elect
+a successor by an absolute majority → the Prime Minister resigns → the successor
+takes office). Added the proposal threshold (the motion names the successor and needs
+one-fifth of members; executive §15.2.4) and the German Art 68 companion (the PM may
+stake a confidence vote; if it is refused and no successor is elected, the President
+may dissolve — the 56→46 link the map requires; executive §7.4 insists the two pair).
+
+**Article 57 (Government powers).** Directs domestic and foreign policy, the civil
+administration, and the armed forces (subject to 86/87). Regulatory power within the
+limits of law, with an explicit subordination clause ("a regulation may not conflict
+with a law"), closing the decree-with-force-of-statute vector (executive §15.2;
+pass-2 Defensible-minority on coded regulation).
+
+**Article 58 (civil service).** Faithful; merit, professionalism, political
+neutrality. (Pass-2: the merit limb reads 19% EUw only because `CIVIL` under-measures
+the equal-access principle — Defensible-minority, kept.)

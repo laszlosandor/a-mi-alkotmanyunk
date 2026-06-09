@@ -109,3 +109,25 @@ Items flagged / resolved for human decision:
   added — confirm.
 - [Art 53] **caretaker-government clause accepted** from `candidate-additions.md`
   (row removed); confirm.
+
+## Wave 2e — Government II (Arts 54–58)
+
+**Clean: 0 high, 0 medium, 0 low.** No fixes required.
+
+- Cross-references resolve: 54→{55}; 56→{46}; 57→{86,87}; 55 and 58 self-contained.
+  All match frontmatter and SKELETON.
+- Style: no "must"; all sentences within the 30-word cap; enumeration uniform.
+- Substance: 54 (PM + *Richtlinienkompetenz*) → 55 (Ministers responsible to NA) →
+  56 (constructive no-confidence + confidence-to-dissolution → 46) → 57 (Government
+  powers, regulation subordinate to law → 86/87) → 58 (merit civil service). The
+  executive chain (52–58) and its links to the legislature (45, 46) and President
+  (49, 50) are internally consistent.
+
+Items flagged for human decision (carried to HANDOFF):
+- [Art 54] full *Richtlinienkompetenz* written in (DE Art 65, the named source) —
+  confirm; and confirm direct PM appointment/dismissal of Ministers (per summary)
+  rather than presidential appointment on PM proposal.
+- [Art 55] **numeric cabinet cap not adopted** (Ireland 7–15, executive §15.2.1) —
+  `candidate-additions.md` row retained; decide whether to add and at what number.
+- [Art 56] proposal threshold (one-fifth) and the Art 68 confidence-to-dissolution
+  companion added beyond the bare summary — confirm.
