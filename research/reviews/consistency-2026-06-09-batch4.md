@@ -157,3 +157,38 @@ references, per the map.
 78/79/81/82, partial for 80.
 
 **Verdict: clean** (0 high, 0 medium, 0 low).
+
+---
+
+## Wave 4f (Articles 83–85, Part XIII — Independent Oversight Bodies), 2026-06-09
+
+**Terminology.** "the Commissioner for Fundamental Rights" per GLOSSARY and the
+STYLE capitalization list; "the nationalities living in Hungary" (84(1)) is the
+exact GLOSSARY term (its "Appears in" column already lists 84). No new defined
+terms.
+
+**Style.** All sentences ≤30 words; no "must"; permissive "may" carries 84(1)
+and 85(1) by design. Both permissive articles state substance (independence,
+enumerated fields) beyond the bare cardinal-Act referral, satisfying the STYLE
+bar on reference-only provisions.
+
+**Substance.**
+- Two-thirds formula in 83(2) matches the project standard (42a, 62, 82).
+- Cardinal-Act discipline: 84 and 85 are the batch's last two referrals,
+  matching Article 42a(f) and (g) exactly. Article 83 itself is **not** on the
+  closed list — the Commissioner's detail goes to ordinary law (83(4)).
+- 84(1) carries the data-protection commissioner limb that Article 12's
+  inbound reference requires; 12(prose)→84 verified.
+- 85 keeps the SKELETON's thin permissive + independence-guaranteed reframe;
+  the anti-capture composition design (PT Art 39 co-option + staggering)
+  remains the flagged open question — see HANDOFF.
+
+**Cross-references.** 83, 84, 85 carry no outbound references, per the map
+(the Constitutional Court in 83(4) is named without an article number, keeping
+the out-edge set empty as in Article 50's exemption-list technique). Inbound
+23→83, 12→84, 42a→84/85 all resolve in prose.
+
+**Source diversity.** PL, PT, EU-GDPR, ES, IT; Hungarian baseline full for 83,
+partial for 84/85.
+
+**Verdict: clean** (0 high, 0 medium, 0 low).

@@ -967,3 +967,31 @@ president and auditors (DE Art 114 — first-pass calls it the strongest
 reusable SAI-independence design), plus the audit-scope and public-reports
 sentences (universal SAI content; the summary's bare "supreme financial and
 audit body" would otherwise fail the STYLE substantive-content bar).
+
+**Article 83 (Commissioner for Fundamental Rights).** Three source-grounded
+additions to the summary, each the comparative minimum for an effective
+ombudsman (first-pass §3d, §5b): (i) the **access right** — any person may
+apply to the Commissioner (PL Art 80, mirrored by Article 23's complaint
+route); (ii) **annual reporting** to the National Assembly (near-universal);
+(iii) **standing to apply to the Constitutional Court** under conditions in
+law — Hungary's current arrangement, which first-pass calls "the minimum for
+an effective ombudsman"; dropping it would degrade existing ordinary law that
+should survive. Written without article numbers so the out-edge set stays
+empty per the map (the Article 50 technique). The Austrian collegial-board
+alternative (3 members, proportional nomination) was **not** adopted — the
+summary fixes the single-Commissioner model; noted for adversarial review.
+
+**Article 84 (specialized commissioners).** Faithful: Slovenia-Art-159-style
+authorisation, but by **cardinal Act** per the Article 42a(f) reservation;
+enumerated fields (children, nationalities, personal data) + independence.
+The data-protection limb answers Article 12's inbound reference and the
+C-288/12 independence vector; the DPA's design stays in the cardinal Act.
+
+**Article 85 (independent regulatory authorities).** Faithful to the
+deliberate thin reframe (permissive + independence-guaranteed) that misc
+pass-2 recorded: the constitutional text neither mandates a media regulator
+(16% EUw, the NMHH capture vector) nor forbids one. The **anti-capture
+composition design** (PT Art 39 co-option + AT proportional nomination +
+staggered terms — first-pass §3h calls this the strongest combination) is
+left to the cardinal Act and carried in HANDOFF as the highest-stakes open
+design question in the topic.
