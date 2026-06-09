@@ -62,7 +62,7 @@ for n in 24 65 66 67 68 69 1 2 3; do
 done
 ```
 
-`scripts/run-drafting-one.sh` calls `claude --model claude-opus-4-8 --effort max
+`scripts/run-drafting-one.sh` calls `claude --model claude-fable-5 --effort auto
 --print --dangerously-skip-permissions` against the prompt and tees to
 `logs/drafting/`. The prompt itself instructs the session to update the four
 shared files and `git commit` with `feat(article-NN): draft <title>`.

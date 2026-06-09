@@ -37,8 +37,8 @@ run_claude() {
   # --dangerously-skip-permissions: unattended; the session edits the repo and
   #   commits. Review the resulting commit/diff afterwards.
   claude \
-      --model claude-opus-4-8 \
-      --effort max \
+      --model claude-fable-5 \
+      --effort auto \
       --print \
       --output-format json \
       --dangerously-skip-permissions \

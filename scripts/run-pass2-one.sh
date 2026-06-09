@@ -28,8 +28,8 @@ echo "[$(date -Iseconds)] starting $name" | tee -a "$log"
 # working tree (read CCP CSVs, write one pass-2 file, append to
 # HANDOFF, commit). Review the diff after the batch completes.
 claude \
-    --model claude-opus-4-8 \
-    --effort max \
+    --model claude-fable-5 \
+    --effort auto \
     --print \
     --output-format json \
     --dangerously-skip-permissions \
