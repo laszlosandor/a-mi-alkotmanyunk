@@ -1,0 +1,31 @@
+---
+article: 62
+title: Administration of the judiciary
+part: VIII — The Judiciary
+primary_sources:
+  - country: IT
+    article: 104-105
+    why: self-governing judicial council balancing political and judicial members
+  - country: PT
+    article: 217-218
+    why: comparable autonomous body
+hungarian_baseline_used: partial
+references_articles: []
+referenced_by_articles: [59, 61, 63]
+status: draft-v1
+---
+
+## Article 62 — Administration of the judiciary
+
+(1) The administration of the judiciary is conducted by the National Council of
+the Judiciary.
+
+(2) The Council consists of judges elected by their peers and of further members
+elected by a two-thirds majority of all the members of the National Assembly.
+The judges elected by their peers form the majority of the Council.
+
+(3) The Council appoints judges and decides on their assignment, promotion, and
+discipline.
+
+(4) The administration of the courts may not be concentrated in a single
+official.
