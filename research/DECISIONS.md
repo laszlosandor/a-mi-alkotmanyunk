@@ -467,3 +467,45 @@ Added "and act within the limits of the powers it confers on them" to paragraph
 recommended by structure-of-government first-pass §3/§10b but absent from the
 Batch-1 SKELETON summaries; flagged in HANDOFF for a human placement decision
 (Article 1 or Article 3).
+
+---
+
+## 2026-06-09 — Batch 2 drafting decisions (core institutions)
+
+Decisions taken while drafting Batch 2 — the National Assembly (37–46, incl. 42a),
+the President (47–51), the Government (52–58). One sub-entry per article where a
+choice was non-obvious. Drafted inline, serially, per `prompts/drafting/RUNNER.md`.
+
+**Article 37 (Assembly status/composition).** Spelled out the free mandate as "not
+bound by any instruction" (DE Art 38, IT 67) — the standard content of "exercise
+their mandate freely." "One hundred and ninety-nine members" matches the STYLE
+institutional example.
+
+**Article 38 (election/term).** Rendered the SKELETON's "proportional or mixed" as
+"proportional, or mixed with a proportional element," locking a **proportional
+floor** against a majoritarian rewrite (first-pass §3c; pass-2 logs this as a
+Defensible-minority, deliberate counter to the split post-communist trend).
+Suffrage principles cross-referenced to Art 74 (which carries the full
+universal/equal/direct/free/secret set); Art 38 lists the four named in its
+summary. Electoral-system detail referred to "a cardinal Act" generically (the
+reservation sits on the Art 42a closed list, 42a→38; no outbound ref, per the map).
+
+**Article 39 (member status / immunity).** Wrote in the **five-sixths** waiver
+threshold (Sweden IG Ch 4 Art 12 / Finland §30; the HANDOFF-flagged safeguard) so a
+bare majority cannot strip an opponent's immunity. Moved the summary's "so that a
+bare majority cannot…" rationale out of the article text (commentary → DECISIONS)
+per STYLE. Added the non-impedance protection (para 4, DE Art 48(2)) — squarely the
+"prohibition of impedance" the SKELETON's own primary-source rationale names —
+slightly beyond the one-paragraph summary; logged here as a conscious,
+source-grounded addition.
+
+**Article 40 (sessions/quorum/rules).** Added a quorum rule (a valid decision needs
+a majority of members present) to fulfil the article's titled scope, which the
+summary left implicit. Did **not** add an explicit public-sittings clause (`PUBMEET`
+84% EUw, a pass-2 candidate) — flagged for human.
+
+**Article 41 (committees/inquiry).** Committees of inquiry given the
+information/document/testimony powers (`INVEXE` 62% EUw; HU currently lacks it — a
+move to the EU norm). Did **not** add the German Art 44 minority-trigger
+(one-quarter of members may compel an inquiry), a strong opposition-oversight
+feature beyond the summary; flagged for human.
