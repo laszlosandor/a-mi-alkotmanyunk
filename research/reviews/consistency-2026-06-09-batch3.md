@@ -109,3 +109,20 @@ Items flagged for human decision (carried to HANDOFF):
 - [Art 29] **marriage protected without definition** (the §7 core) — confirm.
 - [Art 32] **polluter-pays** retained from HU XXI(2); intergenerational "common
   heritage" framing — confirm.
+
+## Wave 3f — Duties & citizenship (Arts 33–36)
+
+**Clean: 0 high, 0 medium, 0 low.** No fixes required.
+
+- Cross-references resolve: 33→{6}; 34↔35 (reciprocal); 35→{9,34}; 36 self-contained.
+  All match frontmatter and SKELETON.
+- Style: no "must"; all sentences within the cap.
+- Substance: 33 (citizenship, non-expulsion) → 6; 34 (foreigners, protective default)
+  ↔ 35 (asylum, non-refoulement → 9); 36 (duties). Part IV coheres and is consistent
+  with the Art 24(4) foreigner/citizen scope rule.
+
+Items flagged / resolved for human decision (carried to HANDOFF):
+- [Art 33] **2011 dual-national citizenship-stripping clause discarded** (EU
+  citizenship / *Rottmann*, *Tjebbes*; 1961 Convention) — confirm.
+- [Art 35] **2011 "no settlement of foreign populations" clause discarded**; asylum
+  conditions referred to international law — confirm.

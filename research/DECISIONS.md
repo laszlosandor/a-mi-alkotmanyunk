@@ -775,3 +775,26 @@ heritage, present and future generations — retains the HU "common heritage"
 intergenerational framing); individual right to a healthy environment; individual
 duty + **polluter-pays** (HU XXI(2) retained per social-economic §4g). DE Art 20a +
 FR Environmental Charter blend.
+
+**Article 33 (citizenship).** Descent + naturalization by law (DE 116 / PL 34 —
+standard *ius sanguinis*, no ethnic category; the diaspora cultural-affinity question
+is left out of this legal-status clause, per misc §3); anti-arbitrary-deprivation + no
+involuntary loss for birthright citizens; **non-expulsion** (D2, `CITDEP`=2); → Art 6.
+**Discards the 2011 15th-Amendment dual-national citizenship-stripping clause** —
+incompatible with EU citizenship (*Rottmann*, *Tjebbes*) and the 1961 Statelessness
+Convention.
+
+**Article 34 (foreigners).** Foreigners enjoy the fundamental rights except those
+expressly reserved to citizens (the protective default, consistent with Art 24(4));
+stateless protection by international law; → asylum, Article 35.
+
+**Article 35 (asylum).** Asylum on conditions in law + binding international
+agreements; **non-refoulement** → Article 9; → foreigners, Article 34. Conditions
+referred to international law — does **not** constitutionalize a restrictive migration
+policy; discards the 2011 7th-Amendment "no settlement of foreign populations" clause
+(PLAN §7).
+
+**Article 36 (civic duties).** Loyalty to the Constitution + laws (every person);
+contribution to public burdens **according to ability** (ability-to-pay, the HU
+framing); defence duty under law. Discards the 2011 `BUILDSOC` build-society duty
+(already SKELETON-omitted, misc §6).
