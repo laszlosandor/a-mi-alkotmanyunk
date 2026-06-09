@@ -416,3 +416,14 @@ Fourth-Amendment budget/tax jurisdiction strip and the project's central CC
 abuse-resistance fix (first-pass §3e, §5b). Did **not** fix abstract-review
 standing (wide opposition standing / one-fifth of members) or ex-ante review;
 both are left to the Article 68 cardinal Act and flagged in HANDOFF.
+
+**Article 68 (procedure and access).** Put the individual complaint at
+constitutional rank (final court/administrative decision + exhaustion of ordinary
+remedies, per the SKELETON) and added a lock: the cardinal Act setting procedure
+"may not deny the right of individual complaint" — so the procedural Act cannot
+hollow out the complaint the way the 2011 reform abolished the *actio popularis*
+(first-pass §5b). The "cardinal Act" reference is generic (the matter is on the
+Article 42a closed list, 42a→68); the article carries no outbound article
+reference, per the SKELETON map. It satisfies STYLE's bar on by-reference-only
+provisions because the substance (the complaint right) is stated, not merely
+delegated.
