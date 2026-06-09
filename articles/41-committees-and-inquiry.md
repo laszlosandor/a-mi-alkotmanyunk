@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: ['42a']
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 41 — Committees and powers of inquiry
@@ -22,3 +22,6 @@ status: draft-v1
 (2) The National Assembly may set up committees of inquiry. A committee of inquiry
 has the right to require information, documents, and the testimony of witnesses,
 as set out in a cardinal Act.
+
+(3) A committee of inquiry shall be established at the request of one-quarter of
+the members of the National Assembly.
