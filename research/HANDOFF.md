@@ -5,7 +5,7 @@ at the end of every session.
 
 ---
 
-## Status: Batches 1–2 drafted and consistency-checked; ready for Batch 3 (rights)
+## Status: Batches 1–3 drafted and consistency-checked; ready for Batch 4
 
 The shared scaffolding files are in place:
 
@@ -115,6 +115,55 @@ resolve clean, 0 mismatches; CROSS-REFS.md unchanged.** No new GLOSSARY terms.
    pending; Art 51 interim CC suspension; Art 53 caretaker clause; Art 54 full
    *Richtlinienkompetenz* + direct PM appointment of Ministers; Art 56 one-fifth
    proposal threshold + confidence-to-dissolution; Art 39 non-impedance limb.
+
+## 2026-06-09 — Batch 3 drafted (rights)
+
+All 29 Batch 3 articles are drafted, committed (one `feat(article-NN)` each), and
+consistency-checked in six waves on the `drafting` branch. (Article 24, the general
+limitation clause, was drafted in Batch 1.)
+
+- **Fundamental rights (Part II, 7–23):** dignity (7, absolute); equality with the
+  full grounds list incl. sexual orientation / gender identity / age (8); life +
+  integrity + death-penalty bar (9, non-derogable); liberty + habeas (10); privacy
+  (11); data protection + independent authority → 84 (12); conscience/religion with
+  neutrality, no tiering, conscientious objection (13); expression/media with
+  no-censorship, source protection, broadcasting independence, access-to-information
+  (14); assembly (15); association (16); movement (17); property (18); occupation
+  (19); fair trial → 59/60 (20); criminal legality (21, non-derogable); political
+  rights with the **eighteen-year voting-age floor** → 74/76 (22); petition/good
+  administration → 83 (23).
+- **Social/economic/cultural rights (Part III, 25–32):** education (25, **universal**);
+  health (26); work with the **restored just-remuneration right** → 19 (27); social
+  security (28); **marriage/family protected without definition** (29, the §7 core);
+  child (30); disability/elderly → 8 (31); environment + polluter-pays (32).
+- **Duties & citizenship (Part IV, 33–36):** citizenship with non-expulsion, **2011
+  stripping clause discarded** (33); foreigners (34); asylum + non-refoulement, **2011
+  anti-settlement clause discarded** (35); civic duties (36).
+
+Each Part II article carries its Article 24 limitation link (non-derogable framing for
+7, 9, 13, 21; the general limitation for the rest); Article 12 references {84} only, by
+design. Scaffolding: DECISIONS "2026-06-09 — Batch 3" (per-article sub-entries);
+consistency review `research/reviews/consistency-2026-06-09-batch3.md` (six waves: a
+handful of 30-word-cap splits, all fixed; substance clean); cross-ref audit
+`research/reviews/cross-refs-2026-06-09-batch3.md` — **61 drafted articles resolve
+clean, 0 mismatches; CROSS-REFS.md unchanged.** No new GLOSSARY terms.
+
+**Flagged for human decision (Batch 3; none blocks Batch 4):**
+1. **Art 8** — sexual orientation, gender identity, age kept **explicit** (sub-20%
+   EUw / uncoded); DE Art 3.2 substantive-equality limb added. Confirm, or move gender
+   identity to "other status".
+2. **Art 13** — derogability **split** (manifestation limitable per 24; inner freedom
+   non-derogable) refines the flat Art 24(3) listing — confirm.
+3. **Art 18** — compensation standard rendered "**adequate**" per summary (8% EUw);
+   EU mode is "fair/just" then "full" — confirm or adjust.
+4. **Art 27** — strike-restricted-personnel carve-out (judges/military/essential
+   services) **not** added — accept or add a tight list?
+5. **Art 29** — **marriage protected without any definition** (the PLAN §7 core;
+   discards 2011 Art L) — confirm.
+6. Discards to confirm: **Art 33** dual-national citizenship-stripping; **Art 35**
+   "no settlement of foreign populations". Restorations to confirm: **Art 22**
+   voting-age floor (D1); **Art 25** universal education; **Art 27** just remuneration
+   (B3); **Art 32** polluter-pays.
 
 ## Recommended drafting order
 
@@ -1172,14 +1221,15 @@ inbound/outbound mismatches across 102 articles. It fixed 5 missing out-edges
 (35→9, 42→77, 57→86/87, 74→22, 79→43) and regenerated every `cross_refs_in`;
 `CROSS-REFS.md` and the drafting prompts were regenerated to match.
 
-**Batches 1–2 are drafted and committed** (32 articles: 1–3, 24, 65–69, 37–46 incl.
-42a, 47–58; see the dated sections above). Next action: **Batch 3 — rights**: the
-fundamental rights (Articles 7–23), the social, economic, and cultural rights
-(25–32), and the duties-and-citizenship articles (33–36). These are largely
-independent of one another and all reference the drafted anchor Article 24, so the
-wave cadence (draft 3–5 → consistency pass → repeat) continues. Re-run the **full**
-cross-reference audit (text-level, lower-law, master document) once first drafts of
-all articles exist.
+**Batches 1–3 are drafted and committed** (61 articles: 1–24, 25–58 incl. 42a, 65–69;
+see the dated sections above). Next action: **Batch 4 — specialized institutions**:
+the judiciary (Articles 59–64), local government (70–73), elections and direct
+democracy (74–77), public finances (78–82), and oversight bodies (83–85). These fill
+the forward-reference targets the drafted articles already point to (59/60, 74–77,
+79/80, 83–85, …). The wave cadence (draft 3–5 → consistency pass → repeat) continues.
+Then Batch 5 (system-level: 86–94, the late foundations 4–6, and the Preamble) and
+Batch 6 (closing: 95–100). Re-run the **full** cross-reference audit (text-level,
+lower-law, master document) once first drafts of all articles exist.
 
 If revising the structure further: edit `research/SKELETON.md`, then re-run
 `python scripts/generate-article-prompts.py` to regenerate the per-article

@@ -24,6 +24,12 @@ mechanically derived from those `cross_refs_out` values.
 > prose/frontmatter mismatches. No `cross_refs_out` changed from SKELETON, so the
 > tables below are unchanged. Forward references into still-undrafted targets, the
 > master document, and lower-law compatibility re-run with the full audit.
+>
+> **Batch 3 extended the audit to 61 articles 2026-06-09**
+> (`research/reviews/cross-refs-2026-06-09-batch3.md`): adding Batch 3 (7–23, 25–36)
+> the 61 drafted articles resolve clean — 0 mismatches; reciprocal pairs and the Part
+> II → Article 24 limitation pattern verified. Tables still unchanged. Only Batch 4–6
+> targets remain as forward references.
 
 ## Outbound references (article references → which articles)
 
