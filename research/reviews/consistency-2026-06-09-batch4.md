@@ -121,3 +121,39 @@ prose.
 baseline full for 74/76, partial for 75/77.
 
 **Verdict: clean** (0 high, 0 medium, 0 low).
+
+---
+
+## Wave 4e (Articles 78–82, Part XII — Public Finances), 2026-06-09
+
+**Terminology.** "the National Bank of Hungary", "the State Audit Office" per
+GLOSSARY and the STYLE capitalization list; the Office's president is
+lowercase ("president of the State Audit Office") to avoid collision with
+"the President of the Republic" — follows the SKELETON summary's own casing.
+No new defined terms.
+
+**Style.** All sentences ≤30 words; no "must"; "shall" reserved for the two
+genuine legislator obligations (78(3), 80(1)).
+
+**Substance.**
+- Ability-to-pay (78(2)) matches Article 36's "according to ability" framing —
+  the duty (36) and the principle (78) are the same standard.
+- Cardinal-Act discipline: the only cardinal-Act referral in Part XII is
+  Article 80(2), matching Article 42a(e) ("the public-debt exceptions for
+  extraordinary circumstances") word-for-word in subject. Articles 79, 81, 82
+  refer to ordinary law — implementing the 2026-06-08 downgrade of budget
+  mechanics (A1) and leaving no residual tax/pension cardinal reservation
+  (the first-pass §7(F) narrowing is satisfied by omission).
+- 76(3)'s referendum exclusion of the budget and taxes coheres with Part XII:
+  no fiscal rule can be overridden by referendum.
+- No numeric debt ceiling anywhere — consistent with the resolved open
+  question (number deferred to the Article 80 cardinal Act).
+
+**Cross-references.** 78→79/80/81/82 (pointer paragraph) and 79→43 match the
+map; 43(drafted)→79 reciprocal verified. 80, 81, 82 carry no outbound
+references, per the map.
+
+**Source diversity.** DE, PT, IT, PL, AT, ES; Hungarian baseline full for
+78/79/81/82, partial for 80.
+
+**Verdict: clean** (0 high, 0 medium, 0 low).

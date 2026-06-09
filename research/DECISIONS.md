@@ -921,3 +921,49 @@ rendered exactly per the summary. No outbound cross-reference, per the map.
 model) — consider on the merits within six months, reply with reasons; not
 binding. The pass-2 Ukraine-2004 single-peer removal is noted as below the
 flip-flop bar (HANDOFF 2026-06-01).
+
+**Article 78 (public-finance principles).** Faithful; carries the D3
+funding-identification rule (IT Art 81). "Taxes may be imposed only by law"
+states the universal legality principle the summary's "principles of taxation
+are set by law" implies. The Portugal Art 105 secret-funds ban (first-pass
+§7(J)) is **not** added — the transparency principle in (1) covers the ground
+at the constitutional altitude; flagged in HANDOFF. **No tax/pension cardinal
+reservation anywhere in Part XII** — the first-pass §7(F) narrowing of
+Hungary's Art 40 is implemented by omission (taxation is ordinary law,
+referendum-excluded per Article 76(3)).
+
+**Article 79 (state budget).** Faithful; detail to **ordinary law** per the
+2026-06-08 A1 downgrade (budget mechanics off the cardinal list). The
+"Detailed rules" sentence is attached to a substantive paragraph, not
+free-standing, to respect the STYLE bar on reference-only provisions.
+
+**Article 80 (public debt) — fiscal-council candidate REJECTED from the
+text.** The `candidate-additions.md` advisory-fiscal-council row is resolved:
+**not constitutionalized**. An advisory monitoring body can be established by
+the Article 80 cardinal Act itself; writing a new body into the Constitution
+would expand SKELETON, and the 2011 lesson cuts against constitutional fiscal
+gatekeepers (the veto Budget Council was the EU outlier — first-pass §3.6).
+Row deleted; flagged in HANDOFF for confirmation. The summary's "qualified
+majority" for invoking a debt exception is rendered as **a majority of all
+the members** of the National Assembly (the IT Art 81 / DE Art 115 / ES
+Art 135 escape-clause cluster); two-thirds was rejected because letting
+one-third of members block crisis borrowing would weaponize the brake —
+noted for human confirmation. No numeric ceiling (stock rules are the
+"problematic" durability bucket — HU's own 50% has been in escape mode since
+adoption; first-pass §3.3, §7(B)).
+
+**Article 81 (National Bank).** Faithful: independence + mandate-in-law in
+conformity with EU obligations (`BANKGOAL`=90, the modal EU choice — the
+explicit price-stability mandate (CZ/PL, 8% EUw) stays in law; pass-2 topic 13
+§5 open question recorded, not adopted). Governor appointment and term left
+to law, per the summary's silence.
+
+**Article 82 (State Audit Office).** Kept the summary's **twelve-year**
+non-renewable two-thirds-elected presidency (AT Art 122 source) — the
+first-pass §7(E) / pass-2 preference for nine years + rotation is **not**
+silently substituted; the 12-vs-9 question is carried in HANDOFF as the
+standing open flag. Added the **judicial-independence analogue** for the
+president and auditors (DE Art 114 — first-pass calls it the strongest
+reusable SAI-independence design), plus the audit-scope and public-reports
+sentences (universal SAI content; the summary's bare "supreme financial and
+audit body" would otherwise fail the STYLE substantive-content bar).

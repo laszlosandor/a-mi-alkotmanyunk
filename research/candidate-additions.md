@@ -14,7 +14,6 @@ SKELETON and recorded in `DECISIONS.md` (2026-06-08); they are not repeated here
 | Candidate | Target article | Source | Pass-2 note | Decision when drafting |
 |---|---|---|---|---|
 | Numeric cabinet cap (e.g. Ireland 7–15 ministers) | 55 | first-pass (topic 06) | uncoded import; caps cabinet size to limit patronage | accept / reject |
-| Advisory fiscal-council clause (explicitly **not** the rejected 2011 binding-veto Budget Council) | 80 | first-pass §7(C) | uncoded; an advisory body only, to avoid the EU-outlier veto Hungary's 2011 text gave the Budget Council | accept / reject |
 | Sunset / anti-accretion review clause | 100 | first-pass §5.9 | the one candidate with quantitative backing — Austria's 58 amendments are the cautionary case for transitional-chapter bloat (topic 15) | accept / reject |
 | Pre-ratification (prior) treaty constitutionality review | 44 / 92 | first-pass §4.3.F | `TREATRVW`=1 is 49% EUw (near-even); keep distinct from the **posterior** identity review that DECISIONS 2026-05-18 rejected (topic 12) | accept / reject |
 
