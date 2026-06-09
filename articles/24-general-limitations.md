@@ -15,14 +15,15 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: [7, 9, 13, 21, 87, 88]
 referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 24 — General provisions on rights and their limitation
 
 (1) A fundamental right may be limited only by law, and only in pursuit of a
 legitimate aim recognized by this Constitution. A limitation is permitted only
-where it is necessary to achieve that aim and proportionate to it.
+where it is necessary to achieve that aim and proportionate to it. A law
+limiting a fundamental right shall apply generally and not to a single case.
 
 (2) The essential content of a fundamental right may not be restricted.
 
