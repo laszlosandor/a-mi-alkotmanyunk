@@ -35,7 +35,8 @@ This article belongs to Part XII — Public Finances.
 
 ### Primary source constitutions (per SKELETON.md)
 
-- AT, Article 122: Rechnungshof — 12-year non-renewable presidential term, parliamentary election
+- AT, Article 122: Rechnungshof — parliamentary election of a non-renewable presidency
+- RO, Article 140: nine-year non-renewable terms with judge-equivalent independence
 - DE, Article 114: independent audit of federal finances
 - PL, Article 202-207: Supreme Audit Office with clear mandate
 
@@ -48,7 +49,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The State Audit Office is the supreme financial and audit body of the National Assembly. Its president is elected by a two-thirds majority of the members of the National Assembly for a non-renewable term of twelve years.
+> The State Audit Office is the supreme financial and audit body of the National Assembly. Its president is elected by a two-thirds majority of the members of the National Assembly for a non-renewable term of nine years.
 
 ### Drafting instructions
 
@@ -63,7 +64,10 @@ part: XII — Public Finances
 primary_sources:
   - country: AT
     article: 122
-    why: Rechnungshof — 12-year non-renewable presidential term, parliamentary election
+    why: Rechnungshof — parliamentary election of a non-renewable presidency
+  - country: RO
+    article: 140
+    why: nine-year non-renewable terms with judge-equivalent independence
   - country: DE
     article: 114
     why: independent audit of federal finances

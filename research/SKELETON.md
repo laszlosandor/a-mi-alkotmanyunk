@@ -120,9 +120,10 @@ cross_refs_out: [65, 67]
 cross_refs_in: [1]
 ```
 
-This Constitution is the supreme law of Hungary. All legislative, executive,
-and judicial authorities are bound by it. Laws and other legal acts inconsistent
-with this Constitution have no force.
+This Constitution is the supreme law of Hungary. State power is exercised by
+separate legislative, executive, and judicial branches, which check and balance
+one another. All legislative, executive, and judicial authorities are bound by
+it. Laws and other legal acts inconsistent with this Constitution have no force.
 
 ```yaml
 id: 4
@@ -485,7 +486,7 @@ cross_refs_in: []
 
 The right to property is guaranteed. Property entails social obligations.
 Expropriation is permitted only in the public interest, on the basis of law,
-and with prompt and adequate compensation. The right of inheritance is
+and with prompt and fair compensation. The right of inheritance is
 guaranteed.
 
 ```yaml
@@ -632,7 +633,8 @@ cross_refs_in: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88]
 
 Fundamental rights may be limited only by law, in pursuit of a legitimate aim
 recognized by this Constitution, where the limitation is necessary and
-proportionate. The essential content of a fundamental right may not be
+proportionate. A law limiting a fundamental right applies generally and not to
+a single case. The essential content of a fundamental right may not be
 restricted. Notwithstanding any state of exception declared under Article 87,
 the rights set out in Article 7 (human dignity), Article 9 (life and integrity,
 including the prohibition of torture), Article 13 (freedom of conscience and
@@ -1026,10 +1028,12 @@ cross_refs_in: []
 ```
 
 The National Assembly meets in ordinary session as set out in its rules of
-procedure, and may be convened in extraordinary session. The rules of procedure
-are adopted by the National Assembly itself. Decisions are taken by a majority
-of votes cast, except where this Constitution or a cardinal Act requires a
-higher majority.
+procedure, and may be convened in extraordinary session. Its sittings are
+public; a sitting may be closed only in the cases set out in the rules of
+procedure, by a two-thirds majority of the members present. The rules of
+procedure are adopted by the National Assembly itself. Decisions are taken by a
+majority of votes cast, except where this Constitution or a cardinal Act
+requires a higher majority.
 
 ```yaml
 id: 41
@@ -1052,7 +1056,8 @@ cross_refs_in: ["42a"]
 
 The National Assembly may establish standing and ad hoc committees. It may
 appoint committees of inquiry, which have the right to demand information,
-documents, and testimony as set out in a cardinal Act.
+documents, and testimony as set out in a cardinal Act. A committee of inquiry
+shall be established at the request of one-quarter of the members.
 
 ```yaml
 id: 42
@@ -1756,7 +1761,10 @@ cross_refs_in: ["42a", 67]
 Detailed rules of procedure are set out in a cardinal Act. Every person whose
 fundamental right has been violated by a final judicial or administrative
 decision may bring an individual constitutional complaint after exhausting
-ordinary remedies.
+ordinary remedies. Abstract review of a law may be requested by one-fifth of
+the members of the National Assembly, the President of the Republic, the
+Government, or the Commissioner for Fundamental Rights; the cardinal Act may
+widen but not narrow this standing.
 
 ```yaml
 id: 69
@@ -1780,7 +1788,8 @@ cross_refs_in: [67]
 Decisions of the Constitutional Court are final and binding on all public
 authorities and on all persons. A finding of unconstitutionality of a law
 takes effect on publication, with such temporal effects as the Court
-determines.
+determines. A justice may attach a dissenting or concurring opinion, published
+with the decision.
 
 ---
 
@@ -1832,6 +1841,8 @@ cross_refs_in: [70]
 Hungary is divided into municipalities and counties. Each local community
 has a representative body elected by universal, equal, direct, and secret
 suffrage, and a mayor or president of the council elected as set out in law.
+The capital, Budapest, is a municipality that also performs the functions of
+a county; its division into districts is set out in law.
 
 ```yaml
 id: 72
@@ -2104,7 +2115,10 @@ topics: [public-finances-and-fiscal-rules, ombudsman-and-oversight-bodies]
 primary_sources:
   - country: AT
     article: 122
-    why: Rechnungshof — 12-year non-renewable presidential term, parliamentary election
+    why: Rechnungshof — parliamentary election of a non-renewable presidency
+  - country: RO
+    article: 140
+    why: nine-year non-renewable terms with judge-equivalent independence
   - country: DE
     article: 114
     why: independent audit of federal finances
@@ -2119,7 +2133,7 @@ cross_refs_in: [78]
 
 The State Audit Office is the supreme financial and audit body of the
 National Assembly. Its president is elected by a two-thirds majority of the
-members of the National Assembly for a non-renewable term of twelve years.
+members of the National Assembly for a non-renewable term of nine years.
 
 ---
 
@@ -2196,7 +2210,9 @@ cross_refs_in: ["42a"]
 Independent regulatory authorities may be established by cardinal Act for
 sectors requiring expertise and insulation from short-term political
 pressures, including media, competition, electronic communications, and
-financial supervision. Their independence is guaranteed by law.
+financial supervision. Their independence is guaranteed by law. The cardinal
+Act guarantees, through composition, terms, and staggered renewal, that no
+single political force can determine an authority's decisions.
 
 ---
 
@@ -2245,7 +2261,7 @@ cross_refs_in: [24, "42a", 49, 57, 86, 95]
 ```
 
 The National Assembly may declare a state of war, a state of emergency, or
-a state of natural disaster, each defined by law. Declarations require a
+a state of natural disaster, each defined by a cardinal Act. Declarations require a
 two-thirds majority of the members of the National Assembly. Where the
 National Assembly cannot be convened in time, the President may declare a
 temporary state of exception, subject to confirmation within fifteen days.
@@ -2318,9 +2334,12 @@ cross_refs_in: ["42a", 87]
 ```
 
 A state of exception terminates upon expiry of its term, upon decision of
-the National Assembly, or when the conditions justifying it cease. Measures
-taken during a state of exception cease to have effect on its termination,
-unless specifically continued by law.
+the National Assembly, or when the conditions justifying it cease. No general
+election and no referendum may be held during a state of exception or within
+ninety days after its termination; an electoral term expiring in that period
+is extended until the election is held. Measures taken during a state of
+exception cease to have effect on its termination, unless specifically
+continued by law.
 
 ---
 
@@ -2504,9 +2523,9 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-This Constitution enters into force on a date set out in its proclamation.
-On that date the Fundamental Law of Hungary of 2011 and its amendments cease
-to have effect.
+This Constitution enters into force on a date set out in its proclamation,
+and no later than one year after its promulgation. On that date the
+Fundamental Law of Hungary of 2011 and its amendments cease to have effect.
 
 ```yaml
 id: 98
