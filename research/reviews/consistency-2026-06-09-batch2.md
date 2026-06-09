@@ -60,3 +60,29 @@ Items flagged for human decision (carried to HANDOFF):
   though the one-paragraph summary names only the political return — confirm intended.
 - [Art 42a] states-of-exception rendered "87, 88, 89, and 90" rather than the range
   "87 to 90"; substance identical.
+
+## Wave 2c — Assembly III + President I (Arts 45–48)
+
+**1 low (sentence-length), fixed; 0 high, 0 medium open.** One substantive item
+exceeds the summary and is escalated (Art 47).
+
+- Fixed (low): Art 48(2) acting-President sentence (41w → split).
+- Cross-references resolve: 45→{56,57}; 46→{49,56}; 47→{48,49}; 48 self-contained.
+- Style: "shall reply" replaces the summary's banned "must"; no other "must"; "the
+  unity of the nation" (Art 47) is the one use of "nation", deliberate and flagged
+  for civic translation.
+- Substance coheres: 45 (oversight → 56/57), 46 (conditional dissolution; no
+  dissolution during emergency or pending no-confidence), 47 (indirect election,
+  guardian role, oath), 48 (one re-election, Speaker acts).
+
+**ESCALATED — needs human decision:**
+- [Art 47] **election majority written in (two-thirds, absolute-majority fallback
+  from the third ballot) though the summary is silent.** Rationale: an
+  indirectly-elected president by simple majority is a capture point (structure §4a);
+  parallels the CC and "2/3 for key offices". Confirm the threshold, or choose the
+  Greek Art 32 dissolution-on-deadlock alternative. This is the most consequential
+  Batch-2 addition beyond a summary.
+
+Carried for human decision:
+- [Art 46] "no dissolution while a no-confidence vote is pending" (Spain Art 115)
+  added as a safeguard — confirm.

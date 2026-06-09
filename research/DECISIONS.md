@@ -539,3 +539,36 @@ rights, the public finances, or matters reserved to legislation (DE Art 59(2);
 91–92. (Pass-2 hostile-witness: the Netherlands moved treaty initiation off the head
 of state in 2002 — the one genuine peer repeal; SKELETON keeps "President
 concludes," with Government control secured through the Article 50 countersignature.)
+
+**Article 45 (oversight).** Faithful; rendered the summary's "must respond" as
+"shall reply" (STYLE bars "must"). Added interpellations alongside questions (the
+standard EU oversight toolkit, legislature §3f). Other mechanisms referred to
+Articles 56–57.
+
+**Article 46 (dissolution).** Conditional dissolution only — "only in the cases set
+out in this Constitution," the post-1990 EU norm (structure §6, executive §10).
+Paragraph 3 adds two safeguards: no dissolution during a state of exception
+(DECISIONS 2026-05-18) and none while an Article 56 no-confidence vote is pending
+(Spain Art 115). The specific triggers live in Articles 53 (failed formation) and 56;
+46 references the presidential power (49) and the no-confidence link (56) per the map.
+
+**Article 47 (President status/election) — EXCEEDS SUMMARY; FLAGGED FOR HUMAN.** The
+one-paragraph summary says only "elected by the National Assembly for a term of five
+years" and is **silent on the election majority**. An indirectly-elected presidency
+decided by simple majority is the capture point the structure research flags (§4a:
+"Hungary's current text requires only a simple majority … structurally this is a
+point of capture"). I wrote in a **two-thirds** requirement with an
+**absolute-majority fallback from the third ballot** (Italy Art 83; head-of-state
+§4b), parallel to the Constitutional Court (Art 66) and the project's "two-thirds for
+key offices" principle (DECISIONS 2026-05-18 — though that entry did not name the
+President). This **exceeds the summary**: confirm the threshold, and note the human
+may prefer the Greek Art 32 *dissolution-on-deadlock* alternative to the
+absolute-majority fallback. Kept "represents the unity of the nation" from the
+summary; "nation" here is the **civic** political-community sense — the translation
+must use the civic register (GLOSSARY: "a Nép", not the ethno-cultural "a nemzet").
+Indirect election retained as the deliberate rival-mandate choice (DECISIONS
+2026-05-18 / 2026-06-08).
+
+**Article 48 (term/replacement).** Faithful; single re-election; the Speaker of the
+National Assembly acts during vacancy or incapacity. Split the acting-President
+sentence to meet the 30-word cap.
