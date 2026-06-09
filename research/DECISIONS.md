@@ -403,3 +403,16 @@ majority controlled could be ignored (first-pass §3c). Kept the SKELETON's
 thresholds (first-pass §5b floated 45+/20 years) or incompatibility rules; those
 are left to law and flagged in HANDOFF. The **initial** staggered terms for the
 first Court are a transitional matter for Article 100, not Article 66.
+
+**Article 67 (jurisdiction).** Enumerated the SKELETON's jurisdiction heads
+(conformity of laws and of other legal acts; individual complaint; inter-organ
+disputes; party constitutionality; a catch-all for matters the Constitution
+confers — which carries presidential removal under Article 51 without a
+back-reference, keeping outbound refs = [68, 69]). Added a **jurisdiction-floor
+clause** (paragraph 2): law may *add* powers (Germany Art 93, "floor not
+ceiling") but the constitutionally conferred powers "may not be withdrawn or
+curtailed by law" (Bulgaria Art 149) — the precise textual answer to the 2013
+Fourth-Amendment budget/tax jurisdiction strip and the project's central CC
+abuse-resistance fix (first-pass §3e, §5b). Did **not** fix abstract-review
+standing (wide opposition standing / one-fifth of members) or ex-ante review;
+both are left to the Article 68 cardinal Act and flagged in HANDOFF.
