@@ -25,7 +25,7 @@ The Hungarian column will be populated during the translation phase.
 | the National Bank of Hungary | The central bank of the State. | a Magyar Nemzeti Bank | 81 |
 | the State Audit Office | The supreme financial and audit body. | az Állami Számvevőszék | 82 |
 | the Commissioner for Fundamental Rights | The constitutional ombudsman. | az Alapvető Jogok Biztosa | 83 |
-| the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 62 |
+| the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 61, 62, 63 |
 | the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 75 |
 | Hungarian citizen | A natural person holding Hungarian citizenship. | magyar állampolgár | passim |
 | person | A natural person, including citizens, foreigners, and stateless persons present in Hungary, except where context restricts the term. | személy | passim |

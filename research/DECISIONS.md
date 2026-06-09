@@ -798,3 +798,63 @@ policy; discards the 2011 7th-Amendment "no settlement of foreign populations" c
 contribution to public burdens **according to ability** (ability-to-pay, the HU
 framing); defence duty under law. Discards the 2011 `BUILDSOC` build-society duty
 (already SKELETON-omitted, misc §6).
+
+---
+
+## 2026-06-09 — Batch 4 drafting decisions (specialized institutions)
+
+Decisions taken while drafting Batch 4 — the judiciary (59–64), local government
+(70–73), elections and direct democracy (74–77), public finances (78–82), and
+oversight bodies (83–85). One sub-entry per article where a choice was
+non-obvious. A batch-wide rule applied throughout: **only Articles 75, 80, 84,
+and 85 may refer detail to a cardinal Act** (the Article 42a closed list);
+every other Batch 4 article refers detail to ordinary law.
+
+**Article 59 (judicial power).** Added the Sweden IG Ch. 11 Art. 3 **functional
+independence** clause (no authority may direct the decision of an individual
+case; no authority other than a court may distribute cases among judges) on top
+of the summary's personal-independence clause — first-pass §3g calls combining
+the two "joint best practice", and case allocation is a named abuse vector the
+2011 NJO single-director design exploited. Source-grounded addition beyond the
+summary; flagged in HANDOFF.
+
+**Article 60 (court structure).** Specialized courts "including administrative
+justice" may be established **only within** the single court structure — the
+textual bar against a parallel apex court (the abandoned 2018 separate
+administrative high court). Added "Extraordinary courts may not be established"
+(IT Art 102; also the German Art 101 tradition; present in Hungary's 1989
+text). Did **not** give the Curia the uniformity-of-case-law function — left to
+law to avoid constitutionalizing the contested uniformity-complaint mechanism.
+
+**Article 61 (status of judges).** Kept the summary's "retirement age set by
+law" but added the **phase-in rule**: a law lowering the retirement age applies
+only to judges appointed after its entry into force — the first-pass §3i
+minimum answer to the 2012 forced-retirement purge (C-286/12) without fixing a
+number in the text. The pass-2 open question (constitutionalize the age itself,
+37.8% EUw) remains for the human — the phase-in is the floor, not the ceiling.
+Removal/suspension/transfer/sanction requires a decision **by a court or by the
+National Council of the Judiciary** (DE Art 97 / IT Art 107 register), closing
+the "procedures set out in law" loophole the summary alone would have left.
+
+**Article 62 (administration of the judiciary).** Wrote in that the peer-elected
+judges **form the majority of the Council** (the European norm — IT 2/3, SI
+6/11, HR 7/11; the Polish 2017 lesson is that the mode of selection must be
+constitutional, the summary's "elected by their peers" + the majority rule
+closes it). Rendered the summary's "qualified majority" for lay members as the
+project-standard **two-thirds of all the members**. Added the
+**anti-concentration sentence** ("The administration of the courts may not be
+concentrated in a single official") — the precise anti-NJO device; first-pass
+§3j finds the single-director model in no comparator. Did **not**
+constitutionalize Council size or term lengths (left to law).
+
+**Article 63 (Public Prosecution Service).** Faithful implementation of the
+2026-06-08 reconciliation decision: nomination by the National Council of the
+Judiciary, confirmation by the National Assembly, **nine years, non-renewable**
+(supersedes the 2/3-election model; hungarian-baseline §5b). No express
+independence clause beyond the appointment insulation — the Service acts under
+law; adding an autonomy clause (PT Art 219) would exceed the summary; noted for
+the adversarial review.
+
+**Article 64 (legal profession).** Faithful, minimal: independence +
+self-regulation under conditions set by law. CCP has no variable for the legal
+profession; first-pass governs.

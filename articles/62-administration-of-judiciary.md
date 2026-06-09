@@ -21,7 +21,7 @@ status: draft-v1
 the Judiciary.
 
 (2) The Council consists of judges elected by their peers and of further members
-elected by a two-thirds majority of all the members of the National Assembly.
+elected by a majority of two-thirds of all the members of the National Assembly.
 The judges elected by their peers form the majority of the Council.
 
 (3) The Council appoints judges and decides on their assignment, promotion, and
