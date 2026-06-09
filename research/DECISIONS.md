@@ -427,3 +427,10 @@ Article 42a closed list, 42a→68); the article carries no outbound article
 reference, per the SKELETON map. It satisfies STYLE's bar on by-reference-only
 provisions because the substance (the complaint right) is stated, not merely
 delegated.
+
+**Article 69 (effects of decisions).** Faithful rendering of the SKELETON.
+Annulment takes effect on publication "unless the Court determines a different
+date or other temporal effects," giving the Court explicit power to defer or
+modulate effects (*pro futuro* annulment, transitional grace periods) — Spain
+Art 164, German practice. Dissent-opinion publication (first-pass §7 Q6, Spain
+Art 164) was not added; flagged in HANDOFF.

@@ -1,0 +1,25 @@
+---
+article: 69
+title: Effects of decisions of the Constitutional Court
+part: IX — The Constitutional Court
+primary_sources:
+  - country: DE
+    article: 94(2)
+    why: binding effect on all authorities
+  - country: ES
+    article: 164
+    why: clear distinction between general and inter partes effect
+hungarian_baseline_used: partial
+references_articles: []
+referenced_by_articles: [67]
+status: draft-v1
+---
+
+## Article 69 — Effects of decisions of the Constitutional Court
+
+(1) The decisions of the Constitutional Court are final and binding on all public
+authorities and on all persons. No appeal lies against them.
+
+(2) Where the Constitutional Court finds that a law is contrary to this
+Constitution, the law ceases to have effect on the day the decision is published,
+unless the Court determines a different date or other temporal effects.
