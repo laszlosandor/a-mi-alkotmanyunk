@@ -1047,3 +1047,34 @@ prolongation re-runs the two-thirds gate, which is the abuse lever the
 HANDOFF safeguards list names. Numeric maximum durations per tier are left
 to the cardinal Act (42a(h)); the Polish 90-day post-emergency electoral
 moratorium was **not** added (beyond summary); both flagged in HANDOFF.
+
+**Article 91 (international law).** Faithful; the milder `CUSTLAW2`=1 rank
+("form part of the legal order") per the 2026-06-08 B2 decision. Added the
+**good-faith performance sentence** (the 1989/2011 Q-cikk "ensures harmony"
+tradition rendered in plain prose; pacta sunt servanda) — without it the
+article would state reception but no duty of compliance.
+
+**Article 92 (treaties) — treaty-review candidate REJECTED from the text.**
+The `candidate-additions.md` pre-ratification-treaty-review row (FR Art 54 /
+ES Art 95 / RO Art 11(3); `TREATRVW` 49% EUw, a near-even split) is resolved:
+**not constitutionalized**. Batch 1 already deferred ex-ante review to the
+Article 68 cardinal Act (Article 67's jurisdiction floor is a floor, not a
+ceiling — law may *add* prior treaty review). Row deleted; flagged in HANDOFF
+for confirmation. The article renders the summary's precedence-over-
+ordinary-law rule with the "in accordance with their terms" qualifier intact.
+
+**Article 93 (EU membership).** Faithful to the summary and the 2026-05-18
+decisions: **no constitutional-identity reservation** (deliberate; the Court
+may develop doctrine case by case), two-thirds consent for further
+competence transfers, National-Assembly participation per the Article 42a(i)
+cardinal Act. One sharpening: the opening sentence states membership as a
+fact ("Hungary is a member of the European Union" — FI §1 / SE Ch 1 §10
+foundational register), which the summary's "participates in" implies; this
+makes withdrawal a constitutional question, not a statutory one. The
+Ireland-29.4.6°-style **shielding clause** (first-pass §4.3.C) was **not**
+added — beyond the summary; flagged in HANDOFF as the one identified gap for
+the adversarial review's EU-law persona.
+
+**Article 94 (international cooperation).** Faithful one-sentence rendering;
+the value list (peace, justice, human rights, rule of law, environment) is
+the summary's, unaltered.

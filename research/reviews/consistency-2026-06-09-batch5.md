@@ -42,3 +42,40 @@ generic per STYLE. No new defined terms.
 for 87–90.
 
 **Verdict: clean** (0 high, 0 medium, 0 low).
+
+---
+
+## Wave 5c (Articles 91–94, Part XV — International Relations and EU), 2026-06-09
+
+**Terminology.** "the Treaties" (capitalized, the EU founding treaties) vs
+"international treaties" (generic) used consistently; "ordinary law" per
+GLOSSARY in 92(2). No new defined terms.
+
+**Style.** All sentences ≤30 words; no "must"; declarative indicative
+throughout — the register of Part XV is monist statement of fact.
+
+**Substance.**
+- **Article 91 keeps the milder customary-law rank** ("form part of the legal
+  order", `CUSTLAW2`=1) per the 2026-06-08 B2 decision — not the 1989
+  "superior to statute" rank.
+- **Article 92's precedence-over-ordinary-law** does not collide with Article
+  3 (constitutional supremacy): treaties sit above ordinary law, below the
+  Constitution; 92(2)'s "in accordance with their terms" preserves the
+  summary's qualifier.
+- **Article 93 contains no constitutional-identity reservation** — the
+  2026-05-18 decision verified textually. The "take effect in accordance
+  with their terms" formulation carries primacy/direct effect without the
+  contested vocabulary. The cardinal-Act referral (93(3)) matches Article
+  42a(i).
+- Treaty ratification mechanics stay in Article 44 (which references 91/92
+  inbound); no duplication.
+- 76(3)'s referendum exclusion ("obligations under ratified international
+  treaties") coheres with 92's monist placement.
+
+**Cross-references.** 91→92 in prose matches the map; 92, 93, 94 carry no
+outbound references, per the map; inbound 44→91/92 and 42a→93 resolve.
+
+**Source diversity.** DE, IT, ES, PL, FI, PT; Hungarian baseline full for
+91–93, partial for 94.
+
+**Verdict: clean** (0 high, 0 medium, 0 low).
