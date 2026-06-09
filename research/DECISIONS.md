@@ -455,3 +455,15 @@ Article 76) and indirect exercise through elected representatives. Kept the
 anti-appropriation sentence to the summary's terms ("No body and no person may
 appropriate the exercise of sovereign authority"); did not add the Polish "or
 exercise it without constitutional authority" extension.
+
+**Article 3 (rule of law and constitutional supremacy).** Rendered the SKELETON's
+three propositions (supremacy; binding force on all branches; inconsistent acts
+void) and added paragraph (4) naming the Constitutional Court (Articles 65, 67)
+as the guarantor of conformity — the cross_refs_out [65, 67] require the
+reference, and it makes supremacy enforceable rather than merely declaratory.
+Added "and act within the limits of the powers it confers on them" to paragraph
+(2), the Germany Art 20(3) legality principle. Did **not** insert a stand-alone
+**separation-of-powers** clause (Poland Art 10 / Portugal Art 111), strongly
+recommended by structure-of-government first-pass §3/§10b but absent from the
+Batch-1 SKELETON summaries; flagged in HANDOFF for a human placement decision
+(Article 1 or Article 3).

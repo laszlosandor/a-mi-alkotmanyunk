@@ -1,0 +1,31 @@
+---
+article: 3
+title: Rule of law and constitutional supremacy
+part: I — Foundational Provisions
+primary_sources:
+  - country: DE
+    article: 20(3)
+    why: legislature bound by constitutional order; executive and judiciary by law and justice
+  - country: PL
+    article: 8
+    why: the Constitution is the supreme law of the Republic
+hungarian_baseline_used: partial
+references_articles: [65, 67]
+referenced_by_articles: [1]
+status: draft-v1
+---
+
+## Article 3 — Rule of law and constitutional supremacy
+
+(1) This Constitution is the supreme law of Hungary.
+
+(2) The legislative, executive, and judicial authorities, and every other organ
+of the State, are bound by this Constitution and act within the limits of the
+powers it confers on them.
+
+(3) A law or other legal act that is inconsistent with this Constitution has no
+force.
+
+(4) Conformity with this Constitution is guaranteed by the Constitutional Court,
+which is established under Article 65 and exercises the powers set out in
+Article 67.
