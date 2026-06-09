@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 40 — Sessions, quorum, and rules of procedure
@@ -21,10 +21,14 @@ status: draft-v1
 of procedure. It may be convened in extraordinary session in the cases set out in
 this Constitution and in those rules.
 
-(2) The National Assembly adopts its own rules of procedure.
+(2) The sittings of the National Assembly are public. A sitting may be closed
+only in the cases set out in the rules of procedure, by a majority of two-thirds
+of the members present.
 
-(3) A decision of the National Assembly is valid only if a majority of its
+(3) The National Assembly adopts its own rules of procedure.
+
+(4) A decision of the National Assembly is valid only if a majority of its
 members is present.
 
-(4) The National Assembly takes its decisions by a majority of the votes cast,
+(5) The National Assembly takes its decisions by a majority of the votes cast,
 unless this Constitution or a cardinal Act requires a higher majority.
