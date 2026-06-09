@@ -43,6 +43,14 @@ mechanically derived from those `cross_refs_out` values.
 > 4–6, Preamble) all units resolve clean — 0 mismatches; the Article 24(3) ↔
 > 87/88 emergency coupling verified both ways; cardinal-Act closure extended to
 > 42a(h)–(i) ↔ 87–90/93. Tables still unchanged. Only Batch 6 (95–100) remains.
+>
+> **Batch 6 completed the draft 2026-06-09**
+> (`research/reviews/cross-refs-2026-06-09-batch6.md`): all **102 units**
+> (Preamble + 1–100 + 42a) resolve clean — 0 mismatches, **0 forward references
+> remaining**; vehicle discipline (cardinal Act only on the 42a list;
+> transitional constitutional Act in Part XVII; ordinary law elsewhere) verified
+> at corpus level. Tables unchanged from 2026-06-08. Remaining for the full
+> audit: lower-law compatibility + the assembled master document.
 
 ## Outbound references (article references → which articles)
 

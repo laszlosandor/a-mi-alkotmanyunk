@@ -5,7 +5,7 @@ at the end of every session.
 
 ---
 
-## Status: Batches 1–5 drafted and consistency-checked; ready for Batch 6 (closing)
+## Status: FIRST DRAFT COMPLETE — all 102 units drafted (Batches 1–6); next: assemble + full audit + adversarial review
 
 The shared scaffolding files are in place:
 
@@ -307,6 +307,46 @@ stays distinct from the amendment referendum. Note for the **Art 100**
 drafter: transitional staggering now also covers the first declaration-free
 period — none needed for Part XIV — but Art 66 thirds, Art 82's twelve-year,
 and Art 83's six-year clocks all need first-appointment rules.
+
+## 2026-06-09 — Batch 6 drafted (closing provisions) — FIRST DRAFT COMPLETE
+
+All 6 Batch 6 articles are drafted, committed (one `feat(article-NN)` each), and
+consistency-checked in two waves on the `drafting` branch. With them, **all 102
+units (Preamble + Articles 1–100 + 42a) exist in `articles/` at draft-v1.**
+
+- **Amendment (Part XVI, 95–96):** the full 2026-05-28 layered procedure —
+  one-fifth/President/Government initiative, two-thirds of all members, **two
+  readings sixty days apart**, **mandatory referendum** for the 96-core /
+  95-self / 38-electoral-system triggers (with the "extend their protection"
+  ratchet carve-out), the 76(4)-mirrored quorum, **no amendment during a state
+  of exception** (95); the narrow eternity clause naming its four subjects **by
+  matter, not article number**, with "essential content" echoing 24(2) (96).
+- **Final and transitional (Part XVII, 97–100):** entry into force + express
+  repeal of the 2011 Fundamental Law (97); continuity of non-contrary law (98);
+  officeholder bridging, "whichever is sooner" (99); the **transitional
+  constitutional Act** with the three first-election/appointment bridges
+  (65/47/38, non-exhaustive "in particular"), the **cardinal-law conformity
+  review with lapse in the text**, and the **sunset clause** — the Act expires
+  when its measures are carried out (100; the last substantive
+  candidate-additions row, accepted minimally).
+
+Scaffolding: DECISIONS "2026-06-09 — Batch 6"; consistency review
+`research/reviews/consistency-2026-06-09-batch6.md` (clean); cross-ref audit
+`research/reviews/cross-refs-2026-06-09-batch6.md` — **102 units resolve clean,
+0 mismatches, 0 forward references remaining; vehicle discipline verified at
+corpus level.** `candidate-additions.md` now holds a single deliberately open
+row (Art 55 cabinet cap, deferred per the Batch 2 decision).
+
+**Flagged for human decision (Batch 6):**
+1. **Art 96** — EU membership is **not** in the eternity core (0 peers,
+   "untested" bucket) — the standing defer-to-human question; decide before
+   adversarial review if possible, since the EU-law persona will probe it
+   together with the absent Art 93 shielding clause.
+2. **Art 95** — confirm the referendum-quorum mirror of 76(4) (one-third of
+   the electorate) rather than the Irish bare-majority model the source list
+   also cites.
+3. **Art 97** — the entry-into-force date is left to the proclamation;
+   confirm, or fix a date/mechanism.
 
 ## Recommended drafting order
 
@@ -1364,19 +1404,29 @@ inbound/outbound mismatches across 102 articles. It fixed 5 missing out-edges
 (35→9, 42→77, 57→86/87, 74→22, 79→43) and regenerated every `cross_refs_in`;
 `CROSS-REFS.md` and the drafting prompts were regenerated to match.
 
-**Batches 1–5 are drafted and committed** (96 units: Preamble, 1–24, 25–64
-incl. 42a, 65–94; see the dated sections above). Next action: **Batch 6 —
-closing**: amendment (Articles 95–96) and final/transitional provisions
-(97–100). Article 95 implements the layered amendment procedure (2/3 + 60-day
-two-reading interval + mandatory referendum for core changes + no amendment
-during a state of exception, now citable to the drafted Article 87); Article
-96 the narrow eternity clause; Article 100 the transitional constitutional
-Act (GLOSSARY term), the cardinal-law conformity review (D3), the
-first-appointment staggering (Arts 66, 82, 83), and the open sunset-clause
-candidate row. After Batch 6: assemble `constitution.md`, run the **full**
-cross-reference audit (text-level, lower-law, master document), then the
-adversarial review (seven personas), then the Hungarian translation phase
-(PLAN §6).
+**The first draft is complete** — all 102 units (Preamble + Articles 1–100 +
+42a) drafted and committed across Batches 1–6; see the dated sections above.
+The drafting phase of `prompts/drafting/RUNNER.md` is closed. Next actions, in
+order (RUNNER §§3–4):
+
+1. **Assemble `constitution.md`** from `articles/` (Preamble, Parts I–XVII in
+   SKELETON order) — the master-document limb of the full audit.
+2. **Full cross-reference audit** at draft-complete scope: the mechanical
+   reference resolution is already clean (cross-refs-2026-06-09-batch6.md);
+   what remains is **lower-law compatibility** (no article invalidates
+   ordinary law that should survive Article 98) and the assembled document.
+3. **Adversarial review** (`prompts/workflow/adversarial-review.txt`) — seven
+   personas. Queue for them: the Part XIV known gaps (no Joint Committee, no
+   numeric duration caps, no electoral moratorium, no criminal-liability
+   clause); Art 93 (no shielding clause) + Art 96 (EU not in the eternity
+   core); the Art 47 two-thirds presidential election; the accumulated
+   per-batch flags in the sections above.
+4. Resolve the per-batch human-decision flags (Batches 1–6 lists), edit
+   SKELETON where flagged (71 Budapest sentence; 87 "cardinal Act"), re-run
+   `scripts/generate-article-prompts.py`, and bump affected articles to
+   draft-v2.
+5. Then the **Hungarian translation phase** (PLAN §6) and the public website
+   (`site/ARCHITECTURE.md`).
 
 If revising the structure further: edit `research/SKELETON.md`, then re-run
 `python scripts/generate-article-prompts.py` to regenerate the per-article
