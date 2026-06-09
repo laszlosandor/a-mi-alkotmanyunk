@@ -1,0 +1,25 @@
+---
+article: 85
+title: Independent regulatory authorities
+part: XIII — Independent Oversight Bodies
+primary_sources:
+  - country: ES
+    article: 103, 149
+    why: independent authorities under law
+  - country: IT
+    article: various, as developed in practice
+    why: jurisprudential basis for independent agencies
+hungarian_baseline_used: partial
+references_articles: []
+referenced_by_articles: ['42a']
+status: draft-v1
+---
+
+## Article 85 — Independent regulatory authorities
+
+(1) Independent regulatory authorities may be established by cardinal Act for
+sectors that require expertise and insulation from short-term political
+pressures. These sectors include the media, competition, electronic
+communications, and financial supervision.
+
+(2) Their independence is guaranteed by law.
