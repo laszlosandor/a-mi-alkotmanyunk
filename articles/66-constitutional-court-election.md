@@ -29,4 +29,4 @@ re-elected.
 
 (4) One-third of the justices is renewed every three years.
 
-(5) A justice must be a jurist of high standing.
+(5) Only a jurist of high standing may be elected as a justice.

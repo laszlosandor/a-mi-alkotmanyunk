@@ -5,7 +5,7 @@ at the end of every session.
 
 ---
 
-## Status: Scaffolding complete and reconciled; ready for article drafting
+## Status: Batch 1 (anchors) drafted and consistency-checked; ready for Batch 2
 
 The shared scaffolding files are in place:
 
@@ -24,6 +24,56 @@ made are recorded in `research/reviews/scaffolding-reconciliation.md` and
 the 2026-05-28 entry in `DECISIONS.md`. Note in particular: the amendment
 procedure (Art 95) was reworked, a new Art 42a was added for cardinal Acts,
 and Art 24 now enumerates non-derogable rights.
+
+## 2026-06-08 — Batch 1 drafted (anchors)
+
+The nine Batch 1 anchor articles are drafted, committed (one `feat(article-NN)`
+commit each), and consistency-checked on the `drafting` branch:
+
+- **Article 24** — general limitations: four-part proportionality test +
+  essential-content guarantee; non-derogable floor (dignity 7, life/integrity 9,
+  conscience/religion 13, criminal legality 21) written to bind **both** Article
+  87 and Article 88; citizen / EU-national / foreigner scope.
+- **Articles 65–69** — Constitutional Court: 15-justice independent Court (65);
+  2/3 election + thirds rotation + judicial/expert nomination gate with an
+  explicit anti-bypass rule (66); enumerated jurisdiction **with a
+  jurisdiction-floor clause** answering the 2013 strip (67); individual complaint
+  at constitutional rank **locked against the cardinal Act** (68); final/binding
+  decisions with temporal modulation (69).
+- **Articles 1–3** — foundations: independent democratic parliamentary republic +
+  rule of law + dignity + Slovakia ideology/religion neutrality (1); sovereignty
+  of the People, direct (referendum, Art 76) and indirect (2); constitutional
+  supremacy enforced by the Constitutional Court (3).
+
+Scaffolding updated: GLOSSARY (+ "justice"); DECISIONS ("2026-06-08 — Batch 1
+drafting decisions", one sub-entry per article); consistency review
+`research/reviews/consistency-2026-06-08-batch1.md` (0 high, 3 medium, 1 low — all
+fixed; committed `fix(consistency)`). Cross-refs verified at batch scope: every
+article's prose matches its frontmatter `references_articles`, no outbound edge
+shifted from SKELETON, so `CROSS-REFS.md` is unchanged. The **full** text-level /
+lower-law / master-document audit still waits for the complete draft.
+
+**Article-file convention established** (follow in later batches): body begins with
+`## Article N — Title`; paragraphs numbered `(1)`, `(2)`; items lettered `(a)`,
+`(b)`; constitutional text only, no commentary.
+
+**Flagged for human decision** (carried from the consistency review; none blocks
+Batch 2):
+1. **Art 1** — keep "indivisible" or switch to the codeable "unitary" (37% EUw)?
+2. **Art 1 / Art 3** — add an explicit separation-of-powers clause (PL Art 10 /
+   PT Art 111; structure first-pass §3/§10b)? If yes, choose placement and re-run
+   `scripts/generate-article-prompts.py`.
+3. **Art 24** — import the German Art 19(1) general-law / *Zitiergebot* citation
+   requirement as extra anti-targeting protection?
+4. **Art 67** — fix abstract-review standing (one-fifth of members / wide
+   opposition standing) and/or ex-ante review in the text, or leave to the Art 68
+   cardinal Act?
+5. **Art 69** — permit publication of dissenting opinions (ES Art 164)?
+6. **Art 66** — add numeric eligibility (45+/20 years) and incompatibility rules,
+   or keep "jurist of high standing" + law?
+
+Note for the **Art 100** drafter: the initial staggered terms for the Art 66
+thirds rotation must be set in the transitional Act (Art 100 already cross-refs 65).
 
 ## Recommended drafting order
 
@@ -1081,13 +1131,14 @@ inbound/outbound mismatches across 102 articles. It fixed 5 missing out-edges
 (35→9, 42→77, 57→86/87, 74→22, 79→43) and regenerated every `cross_refs_in`;
 `CROSS-REFS.md` and the drafting prompts were regenerated to match.
 
-**The scaffolding is now ready for drafting.** Next action: launch Batch 1
-anchors per `prompts/drafting/RUNNER.md` (serial, in-tree, since each session
-writes the shared scaffolding): Article 24, the Constitutional Court family
-(65–69), and the foundations (1–3). Then proceed through Batches 2–6, running
-the consistency pass after each batch of 3–5 articles and re-running the
-**full** cross-reference audit (text-level, lower-law, master document) once
-first drafts exist.
+**Batch 1 is drafted and committed** (Articles 24, 65–69, 1–3; see the 2026-06-08
+Batch 1 section above). Next action: **Batch 2 — core institutions** per
+`prompts/drafting/RUNNER.md`: the National Assembly (Articles 37–46), the
+President (47–51), and the Government (52–58). Batch 1 has written the shared
+scaffolding, so Batch 2 articles may be parallelised on worktrees (RUNNER Mode B);
+run the consistency pass after each batch of 3–5 articles. Re-run the **full**
+cross-reference audit (text-level, lower-law, master document) once first drafts
+exist.
 
 If revising the structure further: edit `research/SKELETON.md`, then re-run
 `python scripts/generate-article-prompts.py` to regenerate the per-article
