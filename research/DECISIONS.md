@@ -699,3 +699,26 @@ public assemblies (DE Art 8); limitation → Article 24.
 **Article 16 (association).** Form/join associations incl. parties and trade unions,
 no prior authorization; dissolution of criminal/unconstitutional associations only by
 a court (DE Art 9); limitation → Article 24.
+
+**Article 17 (movement).** Lawfully-present persons move and reside freely; citizens
+leave and return (DE Art 11, PL 52); limitation → Article 24.
+
+**Article 18 (property).** Property guaranteed; "entails obligations; its use shall
+also serve the public good" (DE Art 14(2) — preferred over the 2011 "social
+responsibility" wording, baseline §7); expropriation in the public interest, by law,
+against prompt and adequate compensation; inheritance guaranteed. **Compensation
+standard flagged:** the summary's "adequate" is an 8%-EUw coded standard (pass-2); the
+EU mode is "fair/just", then "full" — carried for the human. Limitation → Article 24.
+
+**Article 19 (occupation).** Free occupation + economic activity; forced-labour bar;
+right to work → Article 27; limitation → Article 24.
+
+**Article 20 (fair trial).** Access + fair/public hearing + independent tribunal,
+with the courts set out in Articles 59–60; criminal guarantees (informed of charge;
+legal assistance, incl. free aid where justice requires; examine witnesses; reasoned
+decision; ECHR Art 6); effective remedy (ECHR Art 13 / DE 19(4)); limitation →
+Article 24. Presumption of innocence lives in Article 21, not duplicated here.
+
+**Article 21 (legality).** *Nullum crimen / nulla poena* (a law in force defining the
+act); no heavier penalty + *lex mitior*; presumption of innocence. Non-derogable
+(Article 24 floor). Improves HU `WOLAW`=2.

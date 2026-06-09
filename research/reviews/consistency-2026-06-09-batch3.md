@@ -50,3 +50,21 @@ Items flagged for human decision (carried to HANDOFF):
   **access to data of public interest** (14) — confirm placement.
 - [Art 12] **no Art 24 reference** (per the SKELETON map; lawful-basis is its own
   limitation regime) — confirm.
+
+## Wave 3c — Rights III (Arts 17–21)
+
+**1 low (sentence-length), fixed; 0 high, 0 medium open.**
+
+- Fixed (low): Art 20(1) access/hearing sentence (31w → split into access /
+  tribunal-quality / courts-reference).
+- Cross-references resolve: 17→{24}; 18→{24}; 19→{24,27}; 20→{24,59,60}; 21→{24}.
+  All match frontmatter and SKELETON.
+- Style: no "must"; enumerations lettered (Art 20(2)); limitation pattern uniform;
+  the Art 8(2)-style inline lists kept where conventional.
+- Substance: 17–19 (movement, property, occupation) limitable → 24; 20 (fair trial)
+  links to the judiciary (59, 60) and to liberty (10←20); 21 (legality) non-derogable.
+  Presumption of innocence placed once (Art 21), referenced-not-duplicated by 20.
+
+Items flagged for human decision (carried to HANDOFF):
+- [Art 18] **compensation standard** rendered "adequate" per the summary (8% EUw, a
+  rare coded standard); EU mode is "fair/just" then "full" — confirm or adjust.
