@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: [67]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 69 — Effects of decisions of the Constitutional Court
@@ -23,3 +23,6 @@ authorities and on all persons. No appeal lies against them.
 (2) Where the Constitutional Court finds that a law is contrary to this
 Constitution, the law ceases to have effect on the day the decision is published.
 The Court may instead set a different date or determine other temporal effects.
+
+(3) A justice may attach a dissenting or concurring opinion to a decision. The
+opinion is published with the decision.
