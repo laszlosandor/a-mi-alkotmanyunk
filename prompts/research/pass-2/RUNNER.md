@@ -1,12 +1,12 @@
 # Batch runner for pass-2 research
 
 The 16 second-pass research prompts in this folder are independent and
-can run in parallel. The user has stipulated **Claude Opus 4.8 at the
-"max" thinking-effort tier**.
+can run in parallel. The user has stipulated **Claude Fable 5 at the
+"auto" thinking-effort tier**.
 
 ## Estimated cost / time
 
-Per session (Opus 4.8, max effort, conservative estimate):
+Per session (Fable 5, auto effort, conservative estimate):
 - Reads ~50–200 MB of local CSV (filtered, never loaded whole).
 - ~20–50 K input tokens (codebook excerpts, first-pass file, SKELETON).
 - ~15–40 K output tokens (the pass-2 file ranges 5–15 K words plus
@@ -41,7 +41,7 @@ ls prompts/research/pass-2/session-pass2-16*.txt | \
 ```
 
 The wrapper (`scripts/run-pass2-one.sh`) is short and editable. It
-calls `claude --model claude-opus-4-8 --effort max --print
+calls `claude --model claude-fable-5 --effort auto --print
 --output-format json --dangerously-skip-permissions` against the prompt
 file passed as `$1` and tees stdout/stderr into `logs/pass2/`. Inspect
 the script to confirm the flags match your install — adjust the model
@@ -158,7 +158,7 @@ This is the option chosen if you want to inspect each session's output
 as it lands without setting up a CI pipeline.
 
 ```
-/batch model=opus-4.8 effort=max parallel=16 prompts=prompts/research/pass-2/session-pass2-*.txt
+/batch model=fable-5 effort=auto parallel=16 prompts=prompts/research/pass-2/session-pass2-*.txt
 ```
 
 (Exact `/batch` flags depend on the runtime version. Check `/batch
@@ -196,12 +196,12 @@ from claude_agent_sdk import Agent
 PROMPT_PATH = Path(sys.argv[1])
 prompt = PROMPT_PATH.read_text()
 
-# Opus 4.8 at max thinking effort. The Agent SDK accepts the same
+# Fable 5 at max thinking effort. The Agent SDK accepts the same
 # --effort levels exposed by the CLI, so no explicit token budget is
 # needed — the SDK picks the current ceiling for the chosen model.
 agent = Agent(
-    model="claude-opus-4-8",
-    effort="max",
+    model="claude-fable-5",
+    effort="auto",
     tools=["Read", "Write", "Edit", "Bash"],
     permission_mode="acceptAll",     # unattended; review the diff afterwards
 )

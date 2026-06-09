@@ -103,7 +103,7 @@ appends, then run the reconciliation passes in §4 to make them consistent.
 ### Mode C — `/batch` skill
 
 ```
-/batch model=opus-4.8 effort=max parallel=5 prompts=prompts/drafting/article-prompt-0[7-9]*.txt,prompts/drafting/article-prompt-1[0-1]*.txt
+/batch model=fable-5 effort=auto parallel=5 prompts=prompts/drafting/article-prompt-0[7-9]*.txt,prompts/drafting/article-prompt-1[0-1]*.txt
 ```
 
 Use only for articles in the *same* batch (no cross-dependencies), and prefer

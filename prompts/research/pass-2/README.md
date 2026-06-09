@@ -48,7 +48,7 @@ authoritative.)
 ## Running the batch
 
 All 16 sessions are independent and may run in parallel. The user has
-prepared the batch to use **Opus 4.8 at max thinking effort**. See
+prepared the batch to use **Fable 5 at auto thinking effort**. See
 `RUNNER.md` in this folder for the invocation script.
 
 Recommended order if running serially: 11 → 10 → 04 → 07 → 06 → 05 →
