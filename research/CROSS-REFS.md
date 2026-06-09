@@ -30,6 +30,13 @@ mechanically derived from those `cross_refs_out` values.
 > the 61 drafted articles resolve clean — 0 mismatches; reciprocal pairs and the Part
 > II → Article 24 limitation pattern verified. Tables still unchanged. Only Batch 4–6
 > targets remain as forward references.
+>
+> **Batch 4 extended the audit to 83 articles 2026-06-09**
+> (`research/reviews/cross-refs-2026-06-09-batch4.md`): adding Batch 4 (59–64,
+> 70–85) the 83 drafted articles resolve clean — 0 mismatches; all nine inbound
+> forward references into Batch 4 now resolve; the cardinal-Act closure (42a(d)–(g)
+> ↔ 75/80/84/85) verified at text level. Tables still unchanged. Only Batch 5–6
+> targets (86–100, 4–6, Preamble) remain as forward references.
 
 ## Outbound references (article references → which articles)
 

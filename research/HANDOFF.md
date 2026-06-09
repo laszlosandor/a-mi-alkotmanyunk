@@ -5,7 +5,7 @@ at the end of every session.
 
 ---
 
-## Status: Batches 1–3 drafted and consistency-checked; ready for Batch 4
+## Status: Batches 1–4 drafted and consistency-checked; ready for Batch 5
 
 The shared scaffolding files are in place:
 
@@ -164,6 +164,86 @@ clean, 0 mismatches; CROSS-REFS.md unchanged.** No new GLOSSARY terms.
    "no settlement of foreign populations". Restorations to confirm: **Art 22**
    voting-age floor (D1); **Art 25** universal education; **Art 27** just remuneration
    (B3); **Art 32** polluter-pays.
+
+## 2026-06-09 — Batch 4 drafted (specialized institutions)
+
+All 22 Batch 4 articles are drafted, committed (one `feat(article-NN)` each), and
+consistency-checked in six waves on the `drafting` branch (drafted in-session,
+Fable 5; the runner scripts were retargeted `chore(runner)` accordingly):
+
+- **Judiciary (Part VIII, 59–64):** judicial power + personal **and functional**
+  independence incl. the case-allocation bar (59); Curia + single court structure,
+  specialized courts only within it, **no extraordinary courts** (60); judge status
+  with the **retirement-age phase-in rule** answering C-286/12 (61); National
+  Council of the Judiciary with **peer-elected judicial majority** + 2/3 lay
+  election + **anti-concentration clause** (62); Prosecutor General via **NCJ
+  nomination + NA confirmation, 9 years non-renewable** per the 2026-06-08
+  decision (63); independent self-regulating legal profession (64).
+- **Local government (Part X, 70–73):** principle + subsidiarity (70); two tiers +
+  **Budapest dual-status sentence** (the candidate-additions row, accepted in
+  minimal form — see flag 4) (71); powers + boundary-consent + **Japan-95
+  anti-targeting** (72); own revenues + **connectivity rule** + **legality-only
+  supervision that may not impede initiative** (73).
+- **Elections (Part XI, 74–77):** five-element principles (74); NEC + Boundary
+  Commission + constituency criteria in the text + the **one-year/twelve-month
+  cycle floor** (75); referendum with the mandatory-order limb, exclusions, the
+  majority + 1/3-of-electorate quorum, and **binding effect** (76); agenda-setting
+  citizens' initiative (77).
+- **Public finances (Part XII, 78–82):** principles + legality of taxation +
+  **funding-identification rule** (78); budget to ordinary law per the A1
+  downgrade (79); debt sustainability + cardinal-Act exceptions invoked by **a
+  majority of all members** (80); independent National Bank, mandate-in-law (81);
+  State Audit Office with the 12-year presidency **plus the DE-114
+  judicial-independence analogue** (82).
+- **Oversight (Part XIII, 83–85):** Commissioner with access right, annual report,
+  **CC standing** (83); specialized commissioners by cardinal Act incl. data
+  protection (84); thin permissive independent-regulators clause (85).
+
+Scaffolding: DECISIONS "2026-06-09 — Batch 4" (per-article sub-entries); GLOSSARY
+(NCJ "Appears in" extended); consistency review
+`research/reviews/consistency-2026-06-09-batch4.md` (six waves; one medium fixed
+pre-commit, rest clean); cross-ref audit
+`research/reviews/cross-refs-2026-06-09-batch4.md` — **83 drafted articles resolve
+clean, 0 mismatches; CROSS-REFS.md tables unchanged; cardinal-Act closure
+(42a(d)–(g) ↔ 75/80/84/85) verified at text level.** Two `candidate-additions.md`
+rows resolved (Budapest — accepted minimally; fiscal council — rejected from
+text); two rows remain (cabinet cap → 55 done-but-retained, treaty review → 44/92,
+sunset clause → 100).
+
+**Flagged for human decision (Batch 4; none blocks Batch 5):**
+1. **Art 61** — retirement age kept "set by law" + phase-in rule; the pass-2
+   alternative (constitutionalize the age, 37.8% EUw, first-pass-preferred §3i)
+   remains open. Phase-in is the floor; confirm or upgrade.
+2. **Art 82** — **12-year vs 9-year audit presidency** (first-pass §7(E) calls 12
+   "disproportionate"; summary fixes 12; drafted 12 + judicial-independence
+   analogue). The standing 12-vs-9 question from topics 13/14 is still open.
+3. **Art 80** — "qualified majority" for invoking a debt exception rendered as
+   **absolute majority of all members** (IT/DE/ES cluster), not two-thirds —
+   confirm. Fiscal-council clause rejected from the text (cardinal Act may create
+   an advisory body) — confirm.
+4. **Art 71** — Budapest dual-status sentence exceeds the SKELETON summary
+   (accepted candidate row; flagged per protocol). **Edit SKELETON 71's summary
+   and re-run `scripts/generate-article-prompts.py`** to bake it in.
+5. **Art 85** — the anti-capture composition design for regulators (PT-39
+   co-option + AT proportional nomination + staggered terms, first-pass §3h) is
+   left entirely to the cardinal Act. Pass-2 calls this the highest-stakes design
+   gap in the topic — decide whether to lift a composition principle into the
+   text.
+6. **Art 62** — Council size/term left to law; confirm the peer-elected-majority
+   + anti-concentration additions. **Art 59** — confirm the functional-
+   independence (case-allocation) addition. **Art 63** — no express autonomy
+   clause for the Prosecution Service beyond appointment insulation; confirm.
+7. Smaller confirmations: Art 72 local **ordinance power** not added; Art 73
+   court-protection of self-government + EU-citizen local franchise not added;
+   Art 76 mandatory-order + binding-effect additions; Art 78 secret-funds ban
+   (PT 105) not added; Art 83 single-Commissioner model retained (vs Austrian
+   collegial board).
+
+Note for the **Art 95** drafter (Batch 6): Art 76's validity quorum is the
+ordinary-referendum rule; the amendment referendum has its own rules in Art 95 —
+keep them distinct. Note for the **Art 100** drafter: Art 82's twelve-year and
+Art 83's six-year clocks plus the Art 66 thirds rotation all need transitional
+staggering.
 
 ## Recommended drafting order
 
@@ -1221,15 +1301,17 @@ inbound/outbound mismatches across 102 articles. It fixed 5 missing out-edges
 (35→9, 42→77, 57→86/87, 74→22, 79→43) and regenerated every `cross_refs_in`;
 `CROSS-REFS.md` and the drafting prompts were regenerated to match.
 
-**Batches 1–3 are drafted and committed** (61 articles: 1–24, 25–58 incl. 42a, 65–69;
-see the dated sections above). Next action: **Batch 4 — specialized institutions**:
-the judiciary (Articles 59–64), local government (70–73), elections and direct
-democracy (74–77), public finances (78–82), and oversight bodies (83–85). These fill
-the forward-reference targets the drafted articles already point to (59/60, 74–77,
-79/80, 83–85, …). The wave cadence (draft 3–5 → consistency pass → repeat) continues.
-Then Batch 5 (system-level: 86–94, the late foundations 4–6, and the Preamble) and
-Batch 6 (closing: 95–100). Re-run the **full** cross-reference audit (text-level,
-lower-law, master document) once first drafts of all articles exist.
+**Batches 1–4 are drafted and committed** (83 articles: 1–3, 7–24, 25–64 incl.
+42a, 65–85; see the dated sections above). Next action: **Batch 5 —
+system-level provisions**: defence and emergency (Articles 86–90), international
+law and EU (91–94), the late foundations (4–6), and the Preamble (draft last
+within the batch). Articles 86–90 carry the drafting-time safeguards no
+prevalence check can validate (the Art 24 non-derogable floor coupling, the
+duration/renewal caps, CC review during emergency) — draft with care and queue
+for adversarial review. Then Batch 6 (closing: 95–100). The wave cadence
+(draft 3–5 → consistency pass → repeat) continues. Re-run the **full**
+cross-reference audit (text-level, lower-law, master document) once first
+drafts of all articles exist.
 
 If revising the structure further: edit `research/SKELETON.md`, then re-run
 `python scripts/generate-article-prompts.py` to regenerate the per-article
