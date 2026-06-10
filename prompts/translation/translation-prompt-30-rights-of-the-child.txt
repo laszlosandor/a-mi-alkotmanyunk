@@ -1,0 +1,113 @@
+# Translation brief — Article 30: Rights of the child
+
+## Task
+
+Translate **Article 30 (Rights of the child)** into Hungarian, producing
+`translation/30-rights-of-the-child.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 30")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v1)
+
+### Output
+
+`translation/30-rights-of-the-child.md` — frontmatter copied from the original plus
+`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-30): translate Rights of the child`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 30
+title: Rights of the child
+part: III — Social, Economic, and Cultural Rights
+primary_sources:
+  - country: FI
+    article: 6(3)
+    why: child treated as an individual with own rights
+  - country: PT
+    article: 69
+    why: detailed protection including against exploitation
+hungarian_baseline_used: full
+durability: Mainstream child-protection cluster; best-interests standard uncoded (topic 03)
+references_articles: [29]
+referenced_by_articles: [29]
+status: draft-v1
+---
+
+## Article 30 — Rights of the child
+
+(1) Every child has the right to the care and protection necessary for their
+well-being.
+
+(2) In all actions concerning children, whether by public authorities or by private
+institutions, the best interests of the child shall be a primary consideration.
+
+(3) The protection of the family, within which children are raised, is set out in
+Article 29.
+````

@@ -1,0 +1,118 @@
+# Translation brief — Article 68: Procedure and access to the Constitutional Court
+
+## Task
+
+Translate **Article 68 (Procedure and access to the Constitutional Court)** into Hungarian, producing
+`translation/68-constitutional-court-procedure.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 68")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v2)
+
+### Output
+
+`translation/68-constitutional-court-procedure.md` — frontmatter copied from the original plus
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-68): translate Procedure and access to the Constitutional Court`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 68
+title: Procedure and access to the Constitutional Court
+part: IX — The Constitutional Court
+primary_sources:
+  - country: DE
+    article: 93, 94
+    why: individual complaint as central feature
+  - country: ES
+    article: 162-163
+    why: standing rules and referral by ordinary judges
+hungarian_baseline_used: full
+durability: individual complaint is a coding gap (best proxy 27% EUw; AMPARO misses the Verfassungsbeschwerde); standing floor uncoded (topic 07)
+references_articles: []
+referenced_by_articles: ['42a', 67]
+status: draft-v2
+---
+
+## Article 68 — Procedure and access to the Constitutional Court
+
+(1) Every person whose fundamental right has been violated by a final decision
+of a court or of an administrative authority may bring an individual
+constitutional complaint to the Constitutional Court, after exhausting the
+ordinary remedies available against that decision.
+
+(2) Review of the conformity of a law with this Constitution may be requested by
+one-fifth of the members of the National Assembly, by the President of the
+Republic, by the Government, or by the Commissioner for Fundamental Rights.
+
+(3) The detailed rules of procedure before the Constitutional Court, and the
+conditions of access to it, are set out in a cardinal Act. That Act may not deny
+the right of individual complaint guaranteed by paragraph (1), and may widen but
+not narrow the standing set out in paragraph (2).
+````

@@ -1,0 +1,112 @@
+# Translation brief — Article 29: Protection of marriage, family, and parenthood
+
+## Task
+
+Translate **Article 29 (Protection of marriage, family, and parenthood)** into Hungarian, producing
+`translation/29-family-and-parenthood.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 29")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v1)
+
+### Output
+
+`translation/29-family-and-parenthood.md` — frontmatter copied from the original plus
+`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-29): translate Protection of marriage, family, and parenthood`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 29
+title: Protection of marriage, family, and parenthood
+part: III — Social, Economic, and Cultural Rights
+primary_sources:
+  - country: DE
+    article: 6
+    why: marriage, family, parenthood under special protection
+  - country: PL
+    article: 18
+    why: protection of family without exclusive definition
+hungarian_baseline_used: full
+durability: definition uncodeable; protect-without-defining is the abuse-resistance core; no EU peer defines marriage in text (topic 03)
+references_articles: [30]
+referenced_by_articles: [30]
+status: draft-v1
+---
+
+## Article 29 — Protection of marriage, family, and parenthood
+
+(1) Marriage and the family enjoy the protection of the State.
+
+(2) The right and the duty of parents to raise and provide for their children are
+protected. In these matters the best interests of the child, under Article 30, are
+a primary consideration.
+
+(3) The forms of marriage and of family relationships are set out in ordinary law.
+````

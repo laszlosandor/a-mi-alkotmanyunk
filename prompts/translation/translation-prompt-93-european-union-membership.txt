@@ -1,0 +1,119 @@
+# Translation brief — Article 93: Membership of the European Union
+
+## Task
+
+Translate **Article 93 (Membership of the European Union)** into Hungarian, producing
+`translation/93-european-union-membership.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 93")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v1)
+
+### Output
+
+`translation/93-european-union-membership.md` — frontmatter copied from the original plus
+`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-93): translate Membership of the European Union`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 93
+title: Membership of the European Union
+part: XV — International Relations and EU Membership
+primary_sources:
+  - country: DE
+    article: 23
+    why: structured EU clause with parliamentary participation
+  - country: PL
+    article: 90
+    why: transfer of competences procedure
+  - country: FI
+    article: 1
+    why: membership stated as a foundational fact
+hungarian_baseline_used: full
+durability: INTORGS 96% EUw (sole EU non-adopter Malta); the article's substance is CCP-invisible — no EU variable exists (topic 12)
+references_articles: []
+referenced_by_articles: ['42a', 44]
+status: draft-v1
+---
+
+## Article 93 — Membership of the European Union
+
+(1) Hungary is a member of the European Union. It participates in the Union for
+the purpose of the common exercise of competences set out in the Treaties.
+
+(2) The Treaties and the law of the European Union take effect in Hungary in
+accordance with their terms.
+
+(3) The National Assembly participates in matters of European Union law as set
+out in a cardinal Act.
+
+(4) The transfer of further competences to the European Union requires the
+consent of the National Assembly by a majority of two-thirds of all its members.
+````

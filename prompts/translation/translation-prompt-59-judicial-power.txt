@@ -1,0 +1,119 @@
+# Translation brief — Article 59: Judicial power and independence
+
+## Task
+
+Translate **Article 59 (Judicial power and independence)** into Hungarian, producing
+`translation/59-judicial-power.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 59")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v1)
+
+### Output
+
+`translation/59-judicial-power.md` — frontmatter copied from the original plus
+`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-59): translate Judicial power and independence`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 59
+title: Judicial power and independence
+part: VIII — The Judiciary
+primary_sources:
+  - country: DE
+    article: 92, 97
+    why: judicial power vested in courts; judicial independence
+  - country: IT
+    article: 101-104
+    why: judges subject only to the law; autonomous order
+  - country: SE
+    article: Instrument of Government Ch. 11 Art. 3
+    why: functional independence — no outside direction of individual cases or case allocation
+hungarian_baseline_used: full
+durability: JUDIND 80% EUw, +85 additions, no amendment removal ever; the functional limb (case allocation) uncoded (topics 04/07)
+references_articles: [60, 61, 62]
+referenced_by_articles: [20]
+status: draft-v1
+---
+
+## Article 59 — Judicial power and independence
+
+(1) Judicial power is exercised by independent courts established by law, within
+the structure set out in Article 60.
+
+(2) Judges are independent and subject only to this Constitution and to the law.
+They may not be instructed in the exercise of their judicial functions.
+
+(3) No public authority may determine how a court decides an individual case. No
+authority other than a court may determine how cases are distributed among judges.
+
+(4) The status of judges is governed by Article 61 and the administration of the
+judiciary by Article 62.
+````
