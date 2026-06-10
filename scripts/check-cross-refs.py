@@ -15,7 +15,13 @@ Layers (all read-only by default):
   7. GLOSSARY "Appears in": every explicitly listed article actually
      contains the term (rows listing "passim" are skipped);
   8. frontmatter schema: status matches draft-vN; hungarian_baseline_used
-     is full/partial/none; durability is present and non-placeholder.
+     is full/partial/none; durability is present and non-placeholder;
+  9. translation mirror: every translation/*.md has an English counterpart
+     with the same article number; translated_from equals the English
+     file's current status (stale = re-verify); translation_status matches
+     hu-vN/hu-final; the Hungarian heading is present; the sequence of
+     line-start paragraph/item markers mirrors the English exactly.
+     Untranslated articles are not findings while the phase is running.
 
 With --write, regenerates the derived data from the authoritative
 out-edges: article `referenced_by_articles`, SKELETON `cross_refs_in`, and
@@ -32,6 +38,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ARTICLES = ROOT / "articles"
+TRANSLATION = ROOT / "translation"
 MASTER = ROOT / "constitution.md"
 SKELETON = ROOT / "research" / "SKELETON.md"
 CROSSREFS = ROOT / "research" / "CROSS-REFS.md"
@@ -216,6 +223,53 @@ def main():
         if not a["durability"] or a["durability"].startswith("TBD"):
             findings.append(f"Article {n}: durability missing or placeholder")
 
+    # Layer 9 — translation mirror
+    def body_markers(body):
+        return [m.group(1) for m in re.finditer(r"^\((\d+|[a-z])\)", body, re.M)]
+
+    tr_files = [p for p in sorted(TRANSLATION.glob("*.md")) if p.name != "README.md"]
+    for p in tr_files:
+        rel = f"translation/{p.name}"
+        if not (ARTICLES / p.name).exists():
+            findings.append(f"{rel}: no English counterpart in articles/")
+            continue
+        parts = p.read_text(encoding="utf-8").split("---", 2)
+        if len(parts) < 3:
+            findings.append(f"{rel}: missing frontmatter")
+            continue
+        fm, body = parts[1], parts[2]
+        num_m = re.search(r"^article:\s*(.+)$", fm, re.M)
+        num = norm(num_m.group(1)) if num_m else None
+        a = arts.get(num)
+        if a is None or a["path"].name != p.name:
+            findings.append(f"{rel}: article field {num!r} does not match its English file")
+            continue
+        tfrom = re.search(r"^translated_from:\s*(.+)$", fm, re.M)
+        tstat = re.search(r"^translation_status:\s*(.+)$", fm, re.M)
+        if not tfrom:
+            findings.append(f"{rel}: missing translated_from")
+        elif norm(tfrom.group(1)) != a["status"]:
+            findings.append(f"{rel}: translated_from {norm(tfrom.group(1))!r} stale — "
+                            f"English status is {a['status']!r}; re-translate or re-verify")
+        if not tstat or not re.match(r"hu-(v\d+|final)$", norm(tstat.group(1))):
+            findings.append(f"{rel}: translation_status "
+                            f"{norm(tstat.group(1)) if tstat else None!r} not hu-vN/hu-final")
+        if num == "Preamble":
+            head = r"^## Preambulum"
+        elif num == "42a":
+            head = r"^## 42/A\. cikk — "
+        else:
+            head = rf"^## {num}\. cikk — "
+        if not re.search(head, body, re.M):
+            findings.append(f"{rel}: Hungarian heading ({head.lstrip('^')}…) missing")
+        hu_m, en_m = body_markers(body), body_markers(a["body"])
+        if hu_m != en_m:
+            div = next((i for i, (x, y) in enumerate(zip(hu_m, en_m)) if x != y),
+                       min(len(hu_m), len(en_m)))
+            findings.append(f"{rel}: paragraph/item markers diverge from English at "
+                            f"position {div} (hu {len(hu_m)} markers {hu_m[:div+1][-3:]}, "
+                            f"en {len(en_m)} markers {en_m[:div+1][-3:]})")
+
     if args.write:
         # Regenerate article referenced_by + SKELETON cross_refs_in.
         for n, a in arts.items():
@@ -236,8 +290,9 @@ def main():
         for f in findings:
             print("  -", f)
         sys.exit(1)
-    print(f"clean: {len(nums)} units; layers 1-8 "
-          f"(prose/dangling/inbound/master/SKELETON/CROSS-REFS/GLOSSARY/schema) all consistent")
+    print(f"clean: {len(nums)} units, {len(tr_files)} translated; layers 1-9 "
+          f"(prose/dangling/inbound/master/SKELETON/CROSS-REFS/GLOSSARY/schema/"
+          f"translation) all consistent")
 
 
 if __name__ == "__main__":
