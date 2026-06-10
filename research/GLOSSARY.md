@@ -3,9 +3,11 @@
 Every defined term used in the constitution. Drafting sessions consult this
 file before introducing a term and update it when introducing a new one.
 
-The Hungarian column will be populated during the translation phase.
+The Hungarian column is filled but unverified: the translation phase's first
+session checks every rendering against the 1989/2011 reference texts
+(`prompts/translation/RUNNER.md`, step 1) before any article is translated.
 
-| Term | English definition | Hungarian (TBD) | Appears in |
+| Term | English definition | Hungarian (to verify) | Appears in |
 |------|-------------------|-----------------|------------|
 | Hungary | The sovereign State whose constitution is set out in this document. | Magyarország | passim |
 | the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az Állam | passim |

@@ -8,10 +8,12 @@ at the end of every session. Dated history lives in
 
 ## 📌 PINNED — next steps
 
-1. **PR from `drafting` → `main`.** The branch carries the complete draft,
-   both review rounds, and the applied Fable 5 repo-review change sets —
-   **all twelve executed 2026-06-10** (CS-1 in prepare-only form; see
-   `research/reviews/fable5-repo-review-2026-06-10.md` and DECISIONS).
+1. **Merge PR #20** (`drafting` → `main`, opened 2026-06-10:
+   github.com/laszlosandor/uj-magyar-alkotmany/pull/20). The branch carries
+   the complete draft, both review rounds, and the applied Fable 5
+   repo-review change sets — **all twelve executed 2026-06-10** (CS-1 in
+   prepare-only form; see `research/reviews/fable5-repo-review-2026-06-10.md`
+   and DECISIONS).
 2. **Hungarian translation phase** (PLAN §6): scaffolding exists —
    `research/STYLE-HU.md`, `prompts/translation/` briefs + RUNNER,
    `translation/` target directory. Civic-edition companion alongside.
