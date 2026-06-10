@@ -55,7 +55,7 @@ A „fork" egy saját másolat a projektből, amelyen szabadon dolgozhatsz anél
 - **`articles/`** mappa: az alkotmánycikkelyek angolul
 - **`translation/`** mappa: a magyar fordítások
 
-A fájlnevekből kiderül a tartalom, pl. `01-alapveto-rendelkezesek.md` az Alapvető rendelkezések cikkelye.
+A fájlnevek angolul, a cikkely számával kezdődnek: pl. `articles/32-environment.md` a 32. cikkely (környezetvédelem). A magyar fordítások ugyanezzel a fájlnévvel a `translation/` mappában készülnek.
 
 ### A szerkesztés lépései
 
@@ -86,22 +86,33 @@ Ha teljesen új cikkelyt szeretnél javasolni:
 2. Kattints az **„Add file"** gombra (jobb oldal, a ceruza közelében)
 3. Válaszd: **„Create new file"**
 4. A fájlnév mezőbe írd be a fájl nevét a mappa megadásával együtt, pl.:
-   `articles/15-kornyezetvedelmi-rendelkezesek.md`
+   `articles/101-uj-cikkely-javaslat.md` (a tervezet 102 cikkelye már elkészült —
+   új cikkely javaslata előtt nyiss Issue-t, hogy megbeszélhessük a helyét)
 5. Az alatta lévő nagy mezőbe írd a tartalmat (Markdown formátumban)
 
-### Minden cikkelyfájlnak így kell kezdődnie:
+### Minden cikkelyfájl így kezdődik (YAML-fejléc):
 
 ```markdown
-<!--
-inspired_by:
-  - Németország Alaptörvénye (1949): [ok, pl. "a természeti erőforrások védelme kötelezettségként jelenik meg"]
-  - Finnország Alkotmánya (1999): [ok]
--->
+---
+article: 32
+title: Environmental protection and sustainability
+part: III — Social, Economic, and Cultural Rights
+primary_sources:
+  - country: DE
+    article: 20a
+    why: a környezetvédelem állami kötelezettségként
+hungarian_baseline_used: full
+references_articles: []
+referenced_by_articles: []
+status: draft-v1
+---
 
-# [Cikkely száma és neve]
+## Article 32 — Environmental protection and sustainability
 
-...
+(1) ...
 ```
+
+A meglévő fájlok formátuma a minta — másold egy hasonló cikkely fejlécét.
 
 6. Mentsd el ugyanúgy, mint a szerkesztésnél (ld. fentebb)
 

@@ -1,7 +1,9 @@
 # DECISIONS
 
 Append-only log of non-obvious drafting decisions. Each entry: date, decision,
-short rationale. Newest at the bottom.
+short rationale. Newest at the bottom. Dated sections are append-only once a
+later-dated section exists below them; the newest section may be edited while
+its working round is still open.
 
 When a drafting session faces a non-trivial choice, the choice and its reason
 go here so future sessions don't re-litigate it.
