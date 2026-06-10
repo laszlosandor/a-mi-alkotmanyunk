@@ -11,8 +11,8 @@ primary_sources:
     why: qualified majority requirement
 hungarian_baseline_used: partial
 references_articles: []
-referenced_by_articles: [65]
-status: draft-v1
+referenced_by_articles: [65, 100]
+status: draft-v2
 ---
 
 ## Article 66 — Election and term of justices
@@ -21,8 +21,9 @@ status: draft-v1
 Assembly by a majority of two-thirds of all its members.
 
 (2) The National Assembly elects each justice from among the candidates put
-forward, for that office, through a judicial or expert nomination process set out
-in law. It may not elect a person who has not been so nominated.
+forward, for that office, by a nominating body in which judges elected by their
+peers form the majority. It may not elect a person who has not been so
+nominated. The nomination process is set out in law.
 
 (3) A justice is elected for a single term of nine years and may not be
 re-elected.
@@ -30,3 +31,7 @@ re-elected.
 (4) One-third of the justices is renewed every three years.
 
 (5) Only a jurist of high standing may be elected as a justice.
+
+(6) A justice remains in office until the successor takes office. Where a seat
+has been unfilled for one year, election requires a majority of three-fifths of
+all the members.
