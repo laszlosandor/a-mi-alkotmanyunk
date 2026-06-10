@@ -2,16 +2,21 @@
 """
 generate-article-prompts.py
 
-Reads research/SKELETON.md and produces one Claude Code prompt file per
-article in prompts/drafting/. Matches the format of the first-pass research
-prompts in prompts/research/pass-1/session-NN-*.txt.
+Reads research/SKELETON.md and produces one drafting brief per article in
+prompts/drafting/. The briefs serve targeted (re)drafts of single articles;
+batch drafting reads the scaffolding directly (see prompts/drafting/RUNNER.md).
 
 Usage:
     python scripts/generate-article-prompts.py
 
-Re-run whenever SKELETON.md changes. The script is idempotent — it overwrites
-existing prompt files. If you have customized a prompt manually and want to
-keep your version, move it out before re-running.
+Re-run whenever SKELETON.md changes or article statuses move. Idempotent —
+overwrites existing prompt files. If you have customized a prompt manually
+and want to keep your version, move it out before re-running.
+
+Status/durability/baseline behaviour: if articles/<file> already exists, the
+brief embeds its current `status` and `durability` so a re-draft session
+does not regress them; `hungarian_baseline` (yes/no/partial in SKELETON) is
+mapped to the article-schema values full/none/partial.
 """
 
 import re
@@ -33,7 +38,6 @@ except ImportError:
         for line in text.splitlines():
             if not line.strip() or line.lstrip().startswith("#"):
                 continue
-            # nested list item under primary_sources
             m = re.match(r"^  - (\w+): (.*)$", line)
             if m and current_list is not None:
                 key, val = m.group(1), m.group(2).strip()
@@ -45,10 +49,6 @@ except ImportError:
                 key, val = m.group(1), m.group(2).strip()
                 current_dict[key] = _coerce(val)
                 continue
-            # top-level key: value. The value may be empty (e.g.
-            # "primary_sources:" opens a nested list on the following lines),
-            # so the space after the colon must be optional — otherwise the
-            # key is never recognised and its block is silently dropped.
             m = re.match(r"^(\w+):\s*(.*)$", line)
             if m:
                 key, val = m.group(1), m.group(2).strip()
@@ -82,12 +82,13 @@ except ImportError:
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SKELETON_PATH = REPO_ROOT / "research" / "SKELETON.md"
+ARTICLES_DIR = REPO_ROOT / "articles"
+TOPICS_DIR = REPO_ROOT / "research" / "topics"
 OUTPUT_DIR = REPO_ROOT / "prompts" / "drafting"
 
 
 def extract_articles(skeleton_text):
     """Pull (yaml_block, summary_paragraph) tuples from SKELETON.md."""
-    # Find all yaml code blocks
     pattern = re.compile(r"```yaml\n(.*?)\n```\n+(.+?)(?=\n---|\n```yaml|\Z)",
                          re.DOTALL)
     out = []
@@ -99,14 +100,10 @@ def extract_articles(skeleton_text):
     return out
 
 
-PROMPT_TEMPLATE = """# Claude Code Session: Article {id_label} — {title}
+PROMPT_TEMPLATE = """# Drafting brief — Article {id_label}: {title}
 
-## Session Name
-{session_name}
-
-## Resume Command
-To resume this session later, run:
-  claude --resume {session_name}
+This brief serves a targeted draft or re-draft of one article. For batch
+work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 ---
 
@@ -114,7 +111,8 @@ To resume this session later, run:
 
 Draft **Article {id_label}: {title}** of the proposed Hungarian constitution.
 
-This article belongs to Part {part}.
+This article belongs to Part {part}. Current file status: **{status}**
+(write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
 
@@ -127,10 +125,12 @@ This article belongs to Part {part}.
 6. `research/DECISIONS.md` — prior decisions that constrain this article
 7. `research/CROSS-REFS.md` — what this article references and is referenced by
 8. `research/HANDOFF.md` — current project state
-9. `research/hungarian-baseline.md` — Hungarian constitutional history
-10. The following topic research files:
+9. `research/topics/hungarian-baseline.md` — Hungarian constitutional history
+10. The topic research files (first pass AND the pass-2 quantitative
+    complement where it exists):
 {topic_files}
-11. Previously drafted articles in `articles/` that this article references:
+11. The drafted articles this article references (and, when re-drafting, the
+    article's own current file in `articles/`):
 {ref_articles}
 
 ### Primary source constitutions (per SKELETON.md)
@@ -158,9 +158,10 @@ part: {part}
 primary_sources:
 {primary_sources_yaml}
 hungarian_baseline_used: {hungarian_baseline}
+durability: {durability}
 references_articles: {refs_out}
 referenced_by_articles: {refs_in}
-status: draft-v1
+status: {status}
 ---
 ```
 
@@ -173,20 +174,9 @@ the summary is wrong or incomplete, do NOT silently expand the scope — flag
 the issue in HANDOFF.md and ask for a human decision before exceeding the
 summary.
 
-### Subagent Instructions
-
-You are encouraged to **freely spawn subagents** for parallelizable subtasks,
-for example:
-- A subagent to fetch the exact text of the primary source articles from the
-  Constitute Project and produce a brief comparison
-- A subagent to verify the draft does not contradict any existing article in
-  `articles/`
-- A subagent to check compatibility with current Hungarian ordinary law
-  (election code, criminal code, civil code, administrative procedure code,
-  cardinal Acts) and flag any provision that would invalidate existing law
-  that should reasonably survive
-
-Use your judgment about which parts benefit from parallel execution.
+Work inline in this session — read everything yourself rather than
+delegating; the scaffolding files are the context that keeps 102 articles
+consistent.
 
 ### Post-draft discipline (CRITICAL)
 
@@ -195,12 +185,15 @@ After writing the article and before declaring completion:
 1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
 2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
    a one-sentence rationale.
-3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
-   plan.
+3. **Update `research/CROSS-REFS.md`** and the SKELETON edges if
+   cross-references shifted from the plan.
 4. **Update `research/HANDOFF.md`** with: what was just completed, what should
    come next, and any concerns flagged for human attention.
+5. **Run** `scripts/check-cross-refs.py` and
+   `scripts/assemble-constitution.py`; both must pass.
 
-Commit with message: `feat(article-{id_label}): draft {title}`
+Commit a first draft with `feat({commit_label}): draft {title}`; commit a
+revision with `fix({commit_label}): <short summary of the change>`.
 
 ### Self-review pass
 
@@ -224,14 +217,25 @@ Before declaring done, re-read the article and verify:
 def format_topic_files(topics):
     if not topics:
         return "    (none)"
-    return "\n".join(f"    - `research/topics/{t}.md`" for t in topics)
+    lines = []
+    for t in topics:
+        lines.append(f"    - `research/topics/{t}.md`")
+        if (TOPICS_DIR / f"{t}-pass2.md").exists():
+            lines.append(f"    - `research/topics/{t}-pass2.md`")
+    return "\n".join(lines)
 
 
 def format_ref_articles(refs):
     if not refs:
         return "    (none — this article references no others)"
-    return "\n".join(f"    - `articles/{r:02d}-*.md` (Article {r})"
-                     for r in refs if isinstance(r, int))
+    lines = []
+    for r in refs:
+        m = re.match(r"^(\d+)([a-z]?)$", str(r))
+        if not m:
+            continue
+        n, suffix = int(m.group(1)), m.group(2)
+        lines.append(f"    - `articles/{n:02d}{suffix}-*.md` (Article {n}{suffix})")
+    return "\n".join(lines) if lines else "    (none — this article references no others)"
 
 
 def format_primary_sources(sources):
@@ -258,6 +262,15 @@ def format_primary_sources_yaml(sources):
     return "\n".join(out)
 
 
+def map_baseline(baseline):
+    """SKELETON yes/no/partial -> article-schema full/none/partial."""
+    if baseline is True:
+        return "full"
+    if baseline is False or str(baseline).lower() == "no":
+        return "none"
+    return str(baseline).lower()
+
+
 def format_hungarian_baseline_block(baseline):
     if baseline is True:
         return ("Hungarian constitutional tradition has a workable provision\n"
@@ -273,6 +286,20 @@ def format_hungarian_baseline_block(baseline):
                 "primary source constitutions listed above.")
     else:
         return f"See SKELETON.md (hungarian_baseline: {baseline})"
+
+
+def read_existing(filename):
+    """Return (status, durability) from an existing article file, if any."""
+    path = ARTICLES_DIR / filename
+    if not path.exists():
+        return "draft-v1", "TBD — record the pass-2 verdict or 'uncoded'"
+    fm = path.read_text(encoding="utf-8").split("---", 2)[1]
+    status_m = re.search(r"^status:\s*(.+)$", fm, re.M)
+    dur_m = re.search(r"^durability:\s*(.+)$", fm, re.M)
+    status = status_m.group(1).strip() if status_m else "draft-v1"
+    durability = dur_m.group(1).strip() if dur_m else \
+        "TBD — record the pass-2 verdict or 'uncoded'"
+    return status, durability
 
 
 def main():
@@ -302,11 +329,10 @@ def main():
         if article_id == "P":
             id_label = "P (Preamble)"
             id_for_yaml = "Preamble"
-            session_name = "constitution-draft-preamble"
+            commit_label = "preamble"
             filename = "00-preamble.md"
             prompt_filename = "article-prompt-00-preamble.txt"
         else:
-            # Accept integer ids (1, 2, …) and integer-with-suffix ids (42a, 42b).
             m = re.match(r"^(\d+)([a-z]?)$", str(article_id))
             if not m:
                 print(f"WARN: skipping article with unrecognised id: {article_id}",
@@ -315,22 +341,26 @@ def main():
             n, suffix = int(m.group(1)), m.group(2)
             id_label = f"{n}{suffix}"
             id_for_yaml = id_label
-            session_name = f"constitution-draft-{n:02d}{suffix}-{slug}"
+            commit_label = f"article-{id_label}"
             filename = f"{n:02d}{suffix}-{slug}.md"
             prompt_filename = f"article-prompt-{n:02d}{suffix}-{slug}.txt"
+
+        status, durability = read_existing(filename)
 
         content = PROMPT_TEMPLATE.format(
             id_label=id_label,
             id_for_yaml=id_for_yaml,
             title=title,
             part=part,
-            session_name=session_name,
+            commit_label=commit_label,
             filename=filename,
+            status=status,
+            durability=durability,
             topic_files=format_topic_files(topics),
             ref_articles=format_ref_articles(refs_out),
             primary_sources=format_primary_sources(primary_sources),
             primary_sources_yaml=format_primary_sources_yaml(primary_sources),
-            hungarian_baseline=baseline,
+            hungarian_baseline=map_baseline(baseline),
             hungarian_baseline_block=format_hungarian_baseline_block(baseline),
             refs_out=refs_out,
             refs_in=refs_in,
