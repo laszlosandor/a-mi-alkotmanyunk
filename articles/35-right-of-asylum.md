@@ -12,13 +12,14 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: [9, 34]
 referenced_by_articles: [34]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 35 — Right of asylum
 
 (1) Hungary grants asylum on the conditions set out in law and in the international
-agreements binding on Hungary.
+agreements binding on Hungary. Every application for asylum is examined
+individually.
 
 (2) No person may be returned to a country where they would face a real risk of
 persecution, or of treatment contrary to Article 9.
