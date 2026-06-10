@@ -15,13 +15,14 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: [72]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 73 — Local finances and supervision
 
 (1) Local governments dispose of their own revenues. They receive transfers from
-the central budget sufficient for the performance of their tasks.
+the central budget sufficient, as determined under criteria set out in law, for
+the performance of their tasks.
 
 (2) Where a law confers a new task on local governments, it shall provide the
 resources required to perform it.
