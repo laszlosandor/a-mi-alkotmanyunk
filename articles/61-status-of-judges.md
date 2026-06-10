@@ -11,7 +11,7 @@ primary_sources:
     why: detailed protections by self-governing body
 hungarian_baseline_used: True
 references_articles: [62]
-referenced_by_articles: [59]
+referenced_by_articles: [59, 63]
 status: draft-v1
 ---
 

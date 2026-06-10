@@ -10,9 +10,9 @@ primary_sources:
     article: 219-220
     why: detailed autonomous prosecution
 hungarian_baseline_used: partial
-references_articles: [62]
+references_articles: [61, 62]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 63 — The Public Prosecution Service
@@ -28,3 +28,9 @@ of the Judiciary under Article 62, subject to confirmation by the National
 Assembly.
 
 (4) The term of the Prosecutor General is nine years and may not be renewed.
+
+(5) The Prosecutor General may be removed before the end of the term only on the
+grounds, and by the procedure, that Article 61(3) provides for judges.
+
+(6) The Public Prosecution Service exercises its functions subject only to the
+law.
