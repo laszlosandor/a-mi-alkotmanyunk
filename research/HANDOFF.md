@@ -5,6 +5,33 @@ at the end of every session.
 
 ---
 
+## 📌 PINNED — next steps (before and after the PR from `drafting`)
+
+State as of 2026-06-10: the full English draft (102 units) is complete,
+assembled, audited, adversarially reviewed, and revised through the
+2026-06-10 triage round. The `drafting` branch is PR-ready in substance;
+a Fable 5 full-repo review (stale docs, pipeline defects, proposed change
+sets) is being prepared and should be triaged before or alongside the PR.
+
+1. **PR from `drafting` → `main`** once the repo review's change sets are
+   triaged (some are docs-only and belong in the same PR: CLAUDE.md status,
+   README, RUNNER).
+2. **Hungarian translation phase** (PLAN §6): build `prompts/translation/`
+   scaffolding + a translation style guide; GLOSSARY's Hungarian column is
+   the terminology source; civic-edition companion alongside.
+3. **Final consolidation (once, immediately before adoption):** renumber 42a
+   away; define "cardinal Act" before first use; re-run
+   `scripts/check-cross-refs.py` + `scripts/assemble-constitution.py` +
+   prompt regeneration.
+4. **Transitional constitutional Act brief** — six confirmed items in
+   DECISIONS 2026-06-10.
+5. **Public website** (`site/ARCHITECTURE.md` — does not exist yet).
+
+Everything below is the running session log (newest sections first after
+this pin; the batch history follows).
+
+---
+
 ## Status: REVISION ROUND COMPLETE (2026-06-10) — adversarial findings triaged and applied; next: Hungarian translation phase (PLAN §6)
 
 The 2026-06-10 adversarial-triage round resolved all ten convergent clusters
