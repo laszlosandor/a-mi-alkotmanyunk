@@ -67,7 +67,7 @@ primary_sources:
     article: 51 et seq.
     why: structural independence for data protection
 hungarian_baseline_used: partial
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: specialised commissioners uncoded; a separate HR commission is 0% EUw — the unified architecture is the EU-correct one (topic 14)
 references_articles: []
 referenced_by_articles: [12, '42a']
 status: draft-v1

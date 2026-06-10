@@ -10,6 +10,7 @@ primary_sources:
     article: 217-218
     why: comparable autonomous body
 hungarian_baseline_used: partial
+durability: judicial council the topic's fastest riser (+91); reverses HU's 2011 abolition, rejoins the 63% EUw norm (topic 07)
 references_articles: []
 referenced_by_articles: [59, 61, 63]
 status: draft-v2

@@ -15,7 +15,8 @@ primary_sources:
   - country: CH
     article: various
     why: mature direct democracy as inspiration, scaled down
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: REFEREN 85% EUw durable; quorum and exclusions uncoded (topic 09)
 references_articles: [96]
 referenced_by_articles: [2, 22]
 status: draft-v2

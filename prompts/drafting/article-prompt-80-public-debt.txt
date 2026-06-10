@@ -65,7 +65,7 @@ primary_sources:
     article: fiscal pact compatibility
     why: EU-compatible fiscal discipline
 hungarian_baseline_used: partial
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: CCP fiscally blind — no debt-rule variable exists; the flow-model choice rests on first-pass 3.3 (topic 13)
 references_articles: []
 referenced_by_articles: ['42a', 78, 100]
 status: draft-v1

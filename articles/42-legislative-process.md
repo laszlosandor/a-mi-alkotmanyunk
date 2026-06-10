@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 87-91
     why: clear initiative, procedure, and promulgation
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: ['42a', 43, 44, 49, 65, 77]
 referenced_by_articles: [49, 95]
 status: draft-v2

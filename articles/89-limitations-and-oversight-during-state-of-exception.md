@@ -10,6 +10,7 @@ primary_sources:
     article: 19
     why: limits on duration and content of a state of exception; courts retain full powers
 hungarian_baseline_used: partial
+durability: judicial review during emergency uncoded — deliberately ahead of the pool (topic 10)
 references_articles: []
 referenced_by_articles: ['42a', 87, 88]
 status: draft-v2

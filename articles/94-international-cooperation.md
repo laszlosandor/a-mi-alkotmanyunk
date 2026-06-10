@@ -10,6 +10,7 @@ primary_sources:
     article: 7
     why: open framing of international cooperation
 hungarian_baseline_used: partial
+durability: declaratory cooperation values, Mainstream (topic 12)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

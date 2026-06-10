@@ -10,6 +10,7 @@ primary_sources:
     article: 90
     why: criminal liability only for treason or against the Constitution
 hungarian_baseline_used: partial
+durability: CC-tried removal matches the durable EU-republic model cell-for-cell (zero peer removals, net +10) (topic 06)
 references_articles: [65, 67]
 referenced_by_articles: []
 status: draft-v1

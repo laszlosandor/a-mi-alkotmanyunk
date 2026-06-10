@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 95-96
     why: combined institutional and compositional treatment
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream composition; free mandate uncoded (topic 05)
 references_articles: [38, 39]
 referenced_by_articles: []
 status: draft-v1

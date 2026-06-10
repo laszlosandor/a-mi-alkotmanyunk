@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 219-225
     why: clear procedure plus deadlines
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: special budget process 92% EUw (topics 05/13)
 references_articles: [79]
 referenced_by_articles: [42, 79]
 status: draft-v1

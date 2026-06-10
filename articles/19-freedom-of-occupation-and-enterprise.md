@@ -10,6 +10,7 @@ primary_sources:
     article: 41
     why: free economic initiative subject to social purpose
 hungarian_baseline_used: partial
+durability: Mainstream; forced-labour bar ~0 post-1990 repeals (topics 02/03)
 references_articles: [24, 27]
 referenced_by_articles: [27]
 status: draft-v1

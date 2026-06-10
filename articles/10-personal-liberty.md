@@ -9,7 +9,8 @@ primary_sources:
   - country: FI
     article: 7
     why: clear procedural protections
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
 references_articles: [20, 24]
 referenced_by_articles: []
 status: draft-v1

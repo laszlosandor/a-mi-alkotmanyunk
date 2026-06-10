@@ -66,7 +66,7 @@ primary_sources:
     article: 117, 123
     why: organization plus highest tribunal
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: structured hierarchy Mainstream; extraordinary-courts ban classic and durable (topic 07)
 references_articles: []
 referenced_by_articles: [20, 59]
 status: draft-v1

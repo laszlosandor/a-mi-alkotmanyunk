@@ -10,6 +10,7 @@ primary_sources:
     article: 19(5)
     why: maximum duration and renewal limits
 hungarian_baseline_used: partial
+durability: no-dissolution rule 42% EUw bordering Mainstream (one genuine peer repeal); the electoral moratorium uncoded (PL model) (topic 10)
 references_articles: []
 referenced_by_articles: ['42a', 87]
 status: draft-v3

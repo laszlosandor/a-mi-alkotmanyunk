@@ -9,7 +9,8 @@ primary_sources:
   - country: FR
     article: Charter for the Environment
     why: integrated rights-and-duties framing
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: ENV 88% EUw, fastest-spreading provision in its topic (+63 since 1990) (topic 03)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

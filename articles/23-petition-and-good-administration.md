@@ -10,6 +10,7 @@ primary_sources:
     article: 41
     why: modern right to good administration
 hungarian_baseline_used: partial
+durability: PETITION 79% EUw; good administration uncoded (EU CFR 41 register) (topics 02/14)
 references_articles: [83]
 referenced_by_articles: []
 status: draft-v1

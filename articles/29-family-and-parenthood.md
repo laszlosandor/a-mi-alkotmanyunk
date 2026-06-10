@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 18
     why: protection of family without exclusive definition
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: definition uncodeable; protect-without-defining is the abuse-resistance core; no EU peer defines marriage in text (topic 03)
 references_articles: [30]
 referenced_by_articles: [30]
 status: draft-v1

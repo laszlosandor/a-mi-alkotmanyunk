@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 34-36
     why: citizenship by descent, naturalization, protection abroad
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: citizenship irrevocability/non-expulsion Defensible minority, durable (22-23% EUw); NATCIT flip-trigger is reclassification only (topics 02/16)
 references_articles: [33]
 referenced_by_articles: [33]
 status: draft-v1

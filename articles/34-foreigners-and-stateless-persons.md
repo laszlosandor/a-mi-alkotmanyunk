@@ -10,6 +10,7 @@ primary_sources:
     article: 13
     why: foreigners enjoy public freedoms under treaty and law
 hungarian_baseline_used: partial
+durability: protective default Mainstream; collective-expulsion ban is the ECHR P4-4 floor (topic 02)
 references_articles: [35]
 referenced_by_articles: [35]
 status: draft-v2

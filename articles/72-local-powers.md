@@ -12,7 +12,8 @@ primary_sources:
   - country: JP
     article: 95
     why: a law aimed at a single community requires that community's consent (anti-targeting)
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: competences largely uncoded; boundary-consent and anti-targeting rest on the qualitative record (JP Art 95) (topic 08)
 references_articles: [73]
 referenced_by_articles: [70, 100]
 status: draft-v1

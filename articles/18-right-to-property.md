@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 33
     why: clear expropriation procedure with compensation
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: EXPROP Mainstream with ~0 post-1990 repeals; 'fair' is the EU modal compensation standard (topics 02/03)
 references_articles: [24]
 referenced_by_articles: []
 status: draft-v2

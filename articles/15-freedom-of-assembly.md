@@ -9,7 +9,8 @@ primary_sources:
   - country: FI
     article: 13
     why: combined treatment with freedom of association
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: ASSEM 92% EUw anchor-grade (topic 02)
 references_articles: [24]
 referenced_by_articles: []
 status: draft-v1

@@ -9,7 +9,8 @@ primary_sources:
   - country: NL
     article: 44
     why: ministries established by Royal Decree
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: cabinet 100% EUw; collective responsibility 89% EUw (topic 06)
 references_articles: []
 referenced_by_articles: [52, 54]
 status: draft-v1

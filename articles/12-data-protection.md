@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 18(4)
     why: explicit protection in the constitutional text
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: uncoded — data protection has no CCP variable; first-pass governs (topic 02)
 references_articles: [84]
 referenced_by_articles: [11]
 status: draft-v1

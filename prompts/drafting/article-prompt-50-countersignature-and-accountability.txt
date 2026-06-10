@@ -68,7 +68,7 @@ primary_sources:
     article: 89
     why: countersignature requirement with named exceptions
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: countersignature uncoded (zero codebook hits); first-pass governs (topics 04/06)
 references_articles: []
 referenced_by_articles: [49]
 status: draft-v1

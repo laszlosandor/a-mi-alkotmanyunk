@@ -67,7 +67,7 @@ primary_sources:
     article: 7
     why: clear procedural protections
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
 references_articles: [20, 24]
 referenced_by_articles: []
 status: draft-v1

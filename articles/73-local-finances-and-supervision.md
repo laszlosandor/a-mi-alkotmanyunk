@@ -13,6 +13,7 @@ primary_sources:
     article: 102
     why: supervision consists exclusively in review of legality and may not impede initiative
 hungarian_baseline_used: partial
+durability: connectivity rule and legality-only supervision uncoded — first-pass's highest-yield abuse-resistance clauses (topic 08)
 references_articles: []
 referenced_by_articles: [72]
 status: draft-v2

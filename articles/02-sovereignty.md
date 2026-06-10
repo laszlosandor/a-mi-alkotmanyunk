@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 4
     why: supreme power vested in the Nation; exercised directly or through representatives
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream; popular sovereignty coding gap — anti-appropriation limb uncoded (topic 01)
 references_articles: [76]
 referenced_by_articles: [1]
 status: draft-v1

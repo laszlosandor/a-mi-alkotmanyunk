@@ -12,7 +12,8 @@ primary_sources:
   - country: PL
     article: 158
     why: widely-spreading-and-durable adoption of the constructive mechanism
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: no-confidence ground 80% EUw; the constructive variant uncoded — DE Art 67 track record governs (topics 04/06)
 references_articles: [46]
 referenced_by_articles: [45, 46, 53]
 status: draft-v1

@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 98(2)
     why: directs and coordinates government activity
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Richtlinienkompetenz uncoded; first-pass-recommended formulation (topic 06)
 references_articles: [55]
 referenced_by_articles: [52, 53]
 status: draft-v1

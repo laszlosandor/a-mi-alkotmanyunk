@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: 64
     why: detailed but flexible system organization
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream by first-pass; subjective-right coding understates the duty register (topic 03)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

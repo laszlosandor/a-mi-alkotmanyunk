@@ -66,7 +66,7 @@ primary_sources:
     article: 64
     why: detailed but flexible system organization
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: Mainstream by first-pass; subjective-right coding understates the duty register (topic 03)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

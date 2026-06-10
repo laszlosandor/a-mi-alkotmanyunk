@@ -10,6 +10,7 @@ primary_sources:
     article: 269
     why: impartiality and rule of law in administration
 hungarian_baseline_used: partial
+durability: merit limb 19% EUw under-measured (equal access lives in the equality module); rising +15 post-1990 (topics 06/16)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

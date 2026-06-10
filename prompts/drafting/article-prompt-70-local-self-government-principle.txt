@@ -67,7 +67,7 @@ primary_sources:
     article: 137, 140
     why: territorial self-government plus autonomy
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: local-tier recognition 100% EUw with zero peer removals ever (topic 08)
 references_articles: [71, 72]
 referenced_by_articles: []
 status: draft-v1

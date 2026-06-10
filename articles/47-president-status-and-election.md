@@ -15,7 +15,8 @@ primary_sources:
   - country: FI
     article: 54
     why: oath of office before parliament; status formulation
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: indirect election Defensible minority (35% EUw among EU republics, trend-bucking, deliberate); 5-yr term ~75%; oath 93% EUw (topics 04/06)
 references_articles: [48, 49]
 referenced_by_articles: [100]
 status: draft-v2

@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 109-112
     why: parallel articles on quorum, presiding, rules of procedure
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
 references_articles: []
 referenced_by_articles: []
 status: draft-v4

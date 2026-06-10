@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: 273-276
     why: clear principles for national defence
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: MILITARY 100% EUw; the commander-in-chief office question left open deliberately (topics 10/16)
 references_articles: [87, 88]
 referenced_by_articles: [57]
 status: draft-v1

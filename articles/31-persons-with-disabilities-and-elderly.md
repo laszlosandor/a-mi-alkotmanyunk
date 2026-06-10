@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 49-50
     why: state action duty plus dignity guarantee
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream state-duty register; CRPD framing uncoded (topic 03)
 references_articles: [8]
 referenced_by_articles: []
 status: draft-v1

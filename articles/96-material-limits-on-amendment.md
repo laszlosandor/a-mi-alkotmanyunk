@@ -9,7 +9,8 @@ primary_sources:
   - country: IT
     article: 139
     why: minimal eternity clause (republican form)
-hungarian_baseline_used: False
+hungarian_baseline_used: none
+durability: UNAMEND=1 a 37% EUw minority but the single most-added entrenchment device (net +18, zero EU within-system repeals) (topic 11)
 references_articles: []
 referenced_by_articles: [76, 95]
 status: draft-v3

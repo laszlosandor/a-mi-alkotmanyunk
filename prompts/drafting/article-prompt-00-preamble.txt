@@ -69,7 +69,7 @@ primary_sources:
     article: Preamble
     why: short, lyrical, oriented to future generations
 hungarian_baseline_used: partial
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: Mainstream/Defensible identity choices; high-churn elements (GOD, FIGURES, PREVCOND) deliberately omitted (pass-2 topic 01)
 references_articles: []
 referenced_by_articles: []
 status: draft-v2

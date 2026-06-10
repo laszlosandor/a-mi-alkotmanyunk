@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 93-96
     why: treaty hierarchy and procedure clearly set out
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: HEADFORN 83% / TREATINI_1 64% / TREATAP_4 70% EUw; one peer repeal (NL 2002) noted, below the bar (topics 05/12)
 references_articles: [91, 92, 93]
 referenced_by_articles: [42, 49]
 status: draft-v2

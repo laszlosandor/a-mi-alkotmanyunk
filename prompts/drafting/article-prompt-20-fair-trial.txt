@@ -70,7 +70,7 @@ primary_sources:
     article: 6, 13
     why: convention-aligned wording for predictable interpretation
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: Mainstream + durable criminal-procedure cluster (topic 02)
 references_articles: [24, 59, 60]
 referenced_by_articles: [10]
 status: draft-v1

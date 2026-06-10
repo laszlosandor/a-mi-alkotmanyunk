@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 82-86
     why: loyalty, defence, taxes, environment in compact form
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: MILSERV 69% EUw; ability-to-pay framing understated by coding (HU=96 is that framing); BUILDSOC residue dropped (topic 16)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

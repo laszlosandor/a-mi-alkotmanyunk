@@ -12,7 +12,8 @@ primary_sources:
   - country: FI
     article: 1
     why: membership stated as a foundational fact
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: INTORGS 96% EUw (sole EU non-adopter Malta); the article's substance is CCP-invisible — no EU variable exists (topic 12)
 references_articles: []
 referenced_by_articles: ['42a', 44]
 status: draft-v1

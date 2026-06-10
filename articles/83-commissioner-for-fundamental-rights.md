@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: 23
     why: ombudsman as guarantor of fundamental rights
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: OMBUDS 55% EUw (a floor), net +38, zero genuine peer repeals (topic 14)
 references_articles: []
 referenced_by_articles: [23]
 status: draft-v2

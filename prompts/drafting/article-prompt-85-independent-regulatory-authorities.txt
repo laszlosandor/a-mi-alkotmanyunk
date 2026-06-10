@@ -67,7 +67,7 @@ primary_sources:
     article: various, as developed in practice
     why: jurisprudential basis for independent agencies
 hungarian_baseline_used: partial
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: MEDCOM 16% EUw below-bar but durable where adopted; kept permissive with an anti-capture composition rule, deliberate (topics 14/16)
 references_articles: []
 referenced_by_articles: ['42a']
 status: draft-v2

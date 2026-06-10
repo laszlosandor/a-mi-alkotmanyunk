@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: 46
     why: clear treatment of formation and dissolution
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: ASSOC 88% EUw anchor-grade (topic 02)
 references_articles: [24]
 referenced_by_articles: []
 status: draft-v1

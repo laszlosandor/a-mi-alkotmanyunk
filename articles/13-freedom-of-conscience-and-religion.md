@@ -10,6 +10,7 @@ primary_sources:
     article: 6
     why: parallel treatment of religious and non-religious convictions
 hungarian_baseline_used: partial
+durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
 references_articles: [24]
 referenced_by_articles: [24]
 status: draft-v1

@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 91
     why: hierarchy of ratified treaties above ordinary law
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: TREAT 100% EUw; treaty-over-statute 37% literal but the modal specified rank (44% code not-specified) (topic 12)
 references_articles: []
 referenced_by_articles: [44, 91]
 status: draft-v1

@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 97
     why: direction of domestic and foreign policy and administration
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: coded government regulation Defensible minority (38% EUw, HU's own coding) (topic 06)
 references_articles: [86, 87]
 referenced_by_articles: [45]
 status: draft-v1

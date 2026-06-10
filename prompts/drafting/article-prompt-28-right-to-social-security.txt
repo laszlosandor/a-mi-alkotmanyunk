@@ -66,7 +66,7 @@ primary_sources:
     article: 63
     why: structured but adaptable system
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: principle-level list deliberate — parenthood support is the churniest welfare clause (22 post-1990 repeals) (topic 03)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

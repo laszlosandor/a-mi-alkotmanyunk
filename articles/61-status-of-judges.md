@@ -9,7 +9,8 @@ primary_sources:
   - country: IT
     article: 105-107
     why: detailed protections by self-governing body
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: retirement-age-by-law the EU plurality (58% EUw); the phase-in rule uncoded — anti-C-286/12 device (topic 07)
 references_articles: [62]
 referenced_by_articles: [59, 63]
 status: draft-v1

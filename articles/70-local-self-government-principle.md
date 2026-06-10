@@ -12,7 +12,8 @@ primary_sources:
   - country: IT
     article: 118
     why: subsidiarity as the principle of competence assignment
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: local-tier recognition 100% EUw with zero peer removals ever (topic 08)
 references_articles: [71, 72]
 referenced_by_articles: []
 status: draft-v1

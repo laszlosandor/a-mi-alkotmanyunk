@@ -12,7 +12,8 @@ primary_sources:
   - country: AT
     article: 108
     why: capital with combined municipal and county-tier functions (Vienna model)
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: two-tier naming 53% EUw, durable where adopted (HU moves 0->1); Budapest status uncoded (topic 08)
 references_articles: []
 referenced_by_articles: [70]
 status: draft-v2

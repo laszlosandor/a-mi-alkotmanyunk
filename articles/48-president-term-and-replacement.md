@@ -9,7 +9,8 @@ primary_sources:
   - country: IT
     article: 86
     why: continuity through acting president
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: two-term cap 81% of EU republics; no peer weakened a term limit post-1990 (topic 06)
 references_articles: []
 referenced_by_articles: [47]
 status: draft-v1

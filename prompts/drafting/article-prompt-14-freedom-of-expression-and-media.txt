@@ -65,7 +65,7 @@ primary_sources:
     article: Freedom of Press Act / Fundamental Law on Freedom of Expression
     why: gold standard for media pluralism and protection of sources
 hungarian_baseline_used: partial
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: EXPRESS 88% EUw; no-censorship improves the HU baseline; pluralism wording ahead of the coded field, deliberate; INFOACC fastest-spreading (topic 02)
 references_articles: [24]
 referenced_by_articles: []
 status: draft-v1

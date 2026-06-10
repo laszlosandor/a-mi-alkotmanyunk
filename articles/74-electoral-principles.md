@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 96, 97
     why: parallel treatment of universality and secrecy
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: principles Mainstream and durable (universal 76%, secret 87%, direct 100% EUw, zero modern peer removals) (topic 09)
 references_articles: [22, 38, 75]
 referenced_by_articles: [22, 38]
 status: draft-v1

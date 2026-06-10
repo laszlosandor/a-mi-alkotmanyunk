@@ -12,7 +12,8 @@ primary_sources:
   - country: SE
     article: Instrument of Government Ch. 11 Art. 3
     why: functional independence — no outside direction of individual cases or case allocation
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: JUDIND 80% EUw, +85 additions, no amendment removal ever; the functional limb (case allocation) uncoded (topics 04/07)
 references_articles: [60, 61, 62]
 referenced_by_articles: [20]
 status: draft-v1

@@ -13,6 +13,7 @@ primary_sources:
     article: Constitutional Act 110/1998, Art. 5
     why: declaration must state grounds, territory, and duration (specificity rule)
 hungarian_baseline_used: partial
+durability: EM 81% EUw; legislative involvement 60% EUw / 76% of EU regimes; the flat 2/3 threshold is stricter than any coded peer, deliberate (topic 10)
 references_articles: [88, 89, 90]
 referenced_by_articles: [24, '42a', 49, 57, 86, 88, 95, 100]
 status: draft-v2

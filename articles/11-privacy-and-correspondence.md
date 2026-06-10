@@ -9,7 +9,8 @@ primary_sources:
   - country: FI
     article: 10
     why: integrated treatment of privacy, communications, and the home
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: PRIVACY 84% EUw anchor-grade (topic 02)
 references_articles: [12, 24]
 referenced_by_articles: []
 status: draft-v1

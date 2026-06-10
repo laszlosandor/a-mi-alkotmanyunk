@@ -66,7 +66,7 @@ primary_sources:
     article: 235-243
     why: comprehensive local competences
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: competences largely uncoded; boundary-consent and anti-targeting rest on the qualitative record (JP Art 95) (topic 08)
 references_articles: [73]
 referenced_by_articles: [70, 100]
 status: draft-v1

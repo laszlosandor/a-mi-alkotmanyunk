@@ -13,6 +13,7 @@ primary_sources:
     article: T (2011 Fundamental Law)
     why: cardinal-Act concept retained per hungarian-baseline §6e, but narrowed to a closed list
 hungarian_baseline_used: partial
+durability: SPECLEG_1 29% EUw durable (net +26, zero removals); the closed list itself uncodeable — rests on the Hungarian abuse record (topics 04/05)
 references_articles: [38, 41, 68, 75, 80, 84, 85, 87, 88, 89, 90, 93]
 referenced_by_articles: [42, 95]
 status: draft-v1

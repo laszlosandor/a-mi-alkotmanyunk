@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: Article 290
     why: continuity subject to constitutional conformity
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: continuity-of-law near-universal in function; uncoded (topic 15)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

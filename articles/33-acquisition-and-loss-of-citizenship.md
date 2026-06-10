@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 34
     why: balanced treatment of descent and naturalization
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: descent + naturalization Mainstream; stripping-clause discard EU-law-compelled; non-expulsion 23% EUw durable (topics 02/16)
 references_articles: [6]
 referenced_by_articles: [6]
 status: draft-v1

@@ -15,7 +15,8 @@ primary_sources:
   - country: SK
     article: 1
     why: explicit ideological and religious neutrality clause (PLAN §7 watchlist)
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream + durable core (democratic republic, rule of law, dignity); neutrality clause Defensible minority, deliberate (topics 01/04)
 references_articles: [2, 3]
 referenced_by_articles: []
 status: draft-v1

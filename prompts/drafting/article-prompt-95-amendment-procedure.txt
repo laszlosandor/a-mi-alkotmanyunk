@@ -73,7 +73,7 @@ primary_sources:
     article: 46-47
     why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 hungarian_baseline_used: partial
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
 references_articles: [38, 42, '42a', 87, 96]
 referenced_by_articles: []
 status: draft-v2

@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 52
     why: freedom of movement plus right to leave and return
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream durable; no-extradition limit 61% EUw distinctively EU (topic 02)
 references_articles: [24]
 referenced_by_articles: []
 status: draft-v1

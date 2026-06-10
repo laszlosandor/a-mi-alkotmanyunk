@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 97-98
     why: government as executive of policy and administration
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: dual-executive parliamentary structure 92% EUw (topics 04/06)
 references_articles: [54, 55]
 referenced_by_articles: []
 status: draft-v1

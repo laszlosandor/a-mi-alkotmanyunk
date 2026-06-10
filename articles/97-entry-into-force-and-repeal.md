@@ -10,6 +10,7 @@ primary_sources:
     article: Final and Transitional Provisions
     why: phased entry into force
 hungarian_baseline_used: partial
+durability: TRANPROV 73% EUw; the entry/repeal core near-universal in function (topic 15)
 references_articles: []
 referenced_by_articles: []
 status: draft-v2

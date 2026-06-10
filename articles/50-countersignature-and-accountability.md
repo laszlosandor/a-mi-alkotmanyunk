@@ -9,7 +9,8 @@ primary_sources:
   - country: IT
     article: 89
     why: countersignature requirement with named exceptions
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: countersignature uncoded (zero codebook hits); first-pass governs (topics 04/06)
 references_articles: []
 referenced_by_articles: [49]
 status: draft-v1

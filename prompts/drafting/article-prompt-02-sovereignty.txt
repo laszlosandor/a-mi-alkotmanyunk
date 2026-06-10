@@ -68,7 +68,7 @@ primary_sources:
     article: 4
     why: supreme power vested in the Nation; exercised directly or through representatives
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: Mainstream; popular sovereignty coding gap — anti-appropriation limb uncoded (topic 01)
 references_articles: [76]
 referenced_by_articles: [1]
 status: draft-v1

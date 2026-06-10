@@ -16,6 +16,7 @@ primary_sources:
     article: 53
     why: independent constituency design within parliamentary control
 hungarian_baseline_used: partial
+durability: constitutional electoral commission Defensible minority (20% EUw vs a 72% leave-to-law majority; zero repeals where adopted, net +29) — deliberate PLAN-7 fix (topic 09)
 references_articles: [38]
 referenced_by_articles: ['42a', 74]
 status: draft-v2

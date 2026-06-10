@@ -10,6 +10,7 @@ primary_sources:
     article: 82
     why: inquiry committees mirror parliamentary composition
 hungarian_baseline_used: partial
+durability: INVEXE 62% EUw — a move to the EU norm HU lacked; minority trigger DE Art 44 import (topic 05)
 references_articles: []
 referenced_by_articles: ['42a']
 status: draft-v3

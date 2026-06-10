@@ -9,7 +9,8 @@ primary_sources:
   - country: FI
     article: 1(2)
     why: incorporates dignity into the foundational article
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: uncoded — dignity has no CCP variable; first-pass support maximal (topic 02)
 references_articles: [24]
 referenced_by_articles: [24]
 status: draft-v1

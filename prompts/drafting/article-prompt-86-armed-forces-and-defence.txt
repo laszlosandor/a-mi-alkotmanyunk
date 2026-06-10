@@ -69,7 +69,7 @@ primary_sources:
     article: 273-276
     why: clear principles for national defence
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: MILITARY 100% EUw; the commander-in-chief office question left open deliberately (topics 10/16)
 references_articles: [87, 88]
 referenced_by_articles: [57]
 status: draft-v1

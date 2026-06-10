@@ -9,7 +9,8 @@ primary_sources:
   - country: ECHR
     article: 6, 13
     why: convention-aligned wording for predictable interpretation
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream + durable criminal-procedure cluster (topic 02)
 references_articles: [24, 59, 60]
 referenced_by_articles: [10]
 status: draft-v1

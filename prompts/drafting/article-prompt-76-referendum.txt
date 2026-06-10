@@ -74,7 +74,7 @@ primary_sources:
     article: various
     why: mature direct democracy as inspiration, scaled down
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: REFEREN 85% EUw durable; quorum and exclusions uncoded (topic 09)
 references_articles: [96]
 referenced_by_articles: [2, 22]
 status: draft-v2

@@ -10,6 +10,7 @@ primary_sources:
     article: 159
     why: qualified majority requirement
 hungarian_baseline_used: partial
+durability: 9-year term is the EU norm (43% EUw; the 12-year shell was a 2011 HU innovation at 5%); the 2/3, staggering, and gate are uncoded load-bearing safeguards (topic 07)
 references_articles: []
 referenced_by_articles: [65, 100]
 status: draft-v2

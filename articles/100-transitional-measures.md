@@ -13,6 +13,7 @@ primary_sources:
     article: 236-243
     why: institutional bridging plus deadlines
 hungarian_baseline_used: partial
+durability: the TRANPROV flip-trigger resolved as designed obsolescence — the separate-Act vehicle is the migration target; sunset clause Austria-58-backed (topic 15)
 references_articles: [38, 47, 65, 66, 72, 80, 87]
 referenced_by_articles: []
 status: draft-v2

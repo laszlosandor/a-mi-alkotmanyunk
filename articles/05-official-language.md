@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 3
     why: official language plus recognition of regional languages
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: LANGPROT fastest-spreading identity provision (+40 since 1990); sign language uncoded (topic 01)
 references_articles: [8]
 referenced_by_articles: []
 status: draft-v1

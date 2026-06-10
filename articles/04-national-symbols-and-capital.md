@@ -12,7 +12,8 @@ primary_sources:
   - country: PL
     article: 28-29
     why: emblem, colours, anthem, capital in parallel articles
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: state symbols the most within-system-durable pattern (never repealed in a living system); holidays uncoded (topic 16)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

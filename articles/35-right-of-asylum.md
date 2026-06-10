@@ -10,6 +10,7 @@ primary_sources:
     article: 10
     why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline_used: partial
+durability: ASYLUM 53% EUw, distinctively EU; individual examination ECHR-aligned (topics 02/16)
 references_articles: [9, 34]
 referenced_by_articles: [34]
 status: draft-v2

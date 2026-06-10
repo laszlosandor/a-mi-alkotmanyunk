@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: 69
     why: detailed protection including against exploitation
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream child-protection cluster; best-interests standard uncoded (topic 03)
 references_articles: [29]
 referenced_by_articles: [29]
 status: draft-v1

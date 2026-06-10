@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 35
     why: right to work plus dignity and remuneration
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: JOINTRDE 77% EUw; just remuneration restores the 1949 right the 2011 text dropped (topic 03)
 references_articles: [19]
 referenced_by_articles: [19]
 status: draft-v1

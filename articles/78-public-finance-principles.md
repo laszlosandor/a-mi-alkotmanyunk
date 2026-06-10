@@ -12,7 +12,8 @@ primary_sources:
   - country: IT
     article: 81
     why: a law creating new expenditure shall identify the resources to cover it
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: tax legality universal; ability-to-pay 25% EUw understated (HU=96 is that framing); funding-identification spreading (IT/HR/RO/LV) (topic 13)
 references_articles: [79, 80, 81, 82]
 referenced_by_articles: []
 status: draft-v2

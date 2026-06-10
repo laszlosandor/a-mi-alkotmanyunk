@@ -9,7 +9,8 @@ primary_sources:
   - country: ECHR
     article: 7
     why: convention-aligned wording
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream; improves HU WOLAW/MIRANDA gaps; ECHR-aligned non-derogable floor (topic 02)
 references_articles: [24]
 referenced_by_articles: [24]
 status: draft-v1

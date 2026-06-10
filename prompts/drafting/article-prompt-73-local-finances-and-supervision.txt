@@ -67,7 +67,7 @@ primary_sources:
     article: 238-242
     why: local resources plus state supervision limited to legality
 hungarian_baseline_used: partial
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: connectivity rule and legality-only supervision uncoded — first-pass's highest-yield abuse-resistance clauses (topic 08)
 references_articles: []
 referenced_by_articles: [72]
 status: draft-v2

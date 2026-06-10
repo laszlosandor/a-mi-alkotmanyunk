@@ -13,6 +13,7 @@ primary_sources:
     article: 81
     why: recourse to exceptional borrowing only by an absolute majority of members
 hungarian_baseline_used: partial
+durability: CCP fiscally blind — no debt-rule variable exists; the flow-model choice rests on first-pass 3.3 (topic 13)
 references_articles: []
 referenced_by_articles: ['42a', 78, 100]
 status: draft-v1

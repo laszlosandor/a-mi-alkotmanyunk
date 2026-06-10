@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 162-163
     why: standing rules and referral by ordinary judges
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: individual complaint is a coding gap (best proxy 27% EUw; AMPARO misses the Verfassungsbeschwerde); standing floor uncoded (topic 07)
 references_articles: []
 referenced_by_articles: ['42a', 67]
 status: draft-v2

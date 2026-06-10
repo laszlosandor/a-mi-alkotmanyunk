@@ -69,7 +69,7 @@ primary_sources:
     article: 97-98
     why: government as executive of policy and administration
 hungarian_baseline_used: full
-durability: TBD — record the pass-2 verdict or 'uncoded'
+durability: dual-executive parliamentary structure 92% EUw (topics 04/06)
 references_articles: [54, 55]
 referenced_by_articles: []
 status: draft-v1

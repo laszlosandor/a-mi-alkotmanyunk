@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 68
     why: detailed electoral framework reserved to ordinary law
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: 4-year term 69% EUw post-1990 convergence point; PR floor Defensible minority, deliberate (topics 05/09)
 references_articles: [74]
 referenced_by_articles: [37, '42a', 74, 75, 95, 100]
 status: draft-v2

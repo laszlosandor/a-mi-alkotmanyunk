@@ -10,6 +10,7 @@ primary_sources:
     article: 164
     why: clear distinction between general and inter partes effect
 hungarian_baseline_used: partial
+durability: final/binding Mainstream; dissent publication ES Art 164 model (topic 07)
 references_articles: []
 referenced_by_articles: [67]
 status: draft-v2

@@ -9,7 +9,8 @@ primary_sources:
   - country: IT
     article: 87
     why: representative function plus specific powers
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
 references_articles: [42, 44, 46, 50, 87]
 referenced_by_articles: [42, 46, 47]
 status: draft-v1

@@ -9,7 +9,8 @@ primary_sources:
   - country: IT
     article: 67-69
     why: free mandate plus immunity plus remuneration
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: IMMUNITY=2 100% EUw (HU alone coded absolute); 5/6 waiver threshold uncoded safeguard (topic 05)
 references_articles: []
 referenced_by_articles: [37]
 status: draft-v1

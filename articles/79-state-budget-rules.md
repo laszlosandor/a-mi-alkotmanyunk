@@ -9,7 +9,8 @@ primary_sources:
   - country: PL
     article: 219-225
     why: clear annual budget cycle
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: special budget process 92% EUw; mechanics ordinary law per the A1 downgrade (topic 13)
 references_articles: [43]
 referenced_by_articles: [43, 78]
 status: draft-v1

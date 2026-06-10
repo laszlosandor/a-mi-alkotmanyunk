@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 161-162
     why: clear list of competences and standing
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
 references_articles: [68, 69]
 referenced_by_articles: [3, 51, 65]
 status: draft-v1

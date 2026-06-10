@@ -10,6 +10,7 @@ primary_sources:
     article: 208
     why: lawyers as independent collaborators with the administration of justice
 hungarian_baseline_used: partial
+durability: uncoded — CCP has no variable for the legal profession (topics 07/16)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

@@ -15,7 +15,8 @@ primary_sources:
   - country: PL
     article: 202-207
     why: Supreme Audit Office with clear mandate
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
 references_articles: []
 referenced_by_articles: [78]
 status: draft-v3

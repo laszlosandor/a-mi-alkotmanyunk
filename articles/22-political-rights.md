@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: 48-50
     why: comprehensive treatment of political participation
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: VOTEMIN=1 73% EUw — the only >=66% candidate addition in pass-2, adopted; principles Mainstream (topic 09)
 references_articles: [74, 76]
 referenced_by_articles: [74]
 status: draft-v1

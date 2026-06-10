@@ -10,6 +10,7 @@ primary_sources:
     article: 115
     why: dissolution power balanced with cooling-off
 hungarian_baseline_used: partial
+durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
 references_articles: [49, 56]
 referenced_by_articles: [49, 56]
 status: draft-v1

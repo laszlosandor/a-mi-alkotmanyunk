@@ -12,7 +12,8 @@ primary_sources:
   - country: IT
     article: 102
     why: prohibition of extraordinary courts; specialized courts only within the ordinary structure
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: structured hierarchy Mainstream; extraordinary-courts ban classic and durable (topic 07)
 references_articles: []
 referenced_by_articles: [20, 59]
 status: draft-v1

@@ -9,7 +9,8 @@ primary_sources:
   - country: FI
     article: 6
     why: broad equality plus express prohibition on grounds including age
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: EQUAL 100% EUw Mainstream; explicit SO/GI/age grounds sub-20%/uncoded — deliberate forward-signalling (topic 02)
 references_articles: [24]
 referenced_by_articles: [5, 31]
 status: draft-v1

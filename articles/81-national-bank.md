@@ -9,7 +9,8 @@ primary_sources:
   - country: ES
     article: 149(1)(11)
     why: independence within EU framework
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: BANK 50% EUw and the most durable fiscal cell (net +52, zero removals ever) (topics 13/14)
 references_articles: []
 referenced_by_articles: [78]
 status: draft-v2

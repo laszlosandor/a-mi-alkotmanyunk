@@ -10,6 +10,7 @@ primary_sources:
     article: Articles 295-296
     why: phased renewal of officeholders
 hungarian_baseline_used: partial
+durability: officeholder bridging uncoded; continuity-over-renewal chosen deliberately (topic 15)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

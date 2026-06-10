@@ -16,6 +16,7 @@ primary_sources:
     article: Preamble
     why: civic enacting subject ("we, the citizens"); European anchoring
 hungarian_baseline_used: partial
+durability: Mainstream/Defensible identity choices; high-churn elements (GOD, FIGURES, PREVCOND) deliberately omitted (pass-2 topic 01)
 references_articles: []
 referenced_by_articles: []
 status: draft-v2

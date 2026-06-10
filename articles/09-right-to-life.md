@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: 24-25
     why: explicit prohibition of torture and inhuman treatment
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: Mainstream + durable; death-penalty bar 70% EUw, distinctively EU (topic 02)
 references_articles: [24]
 referenced_by_articles: [24, 35]
 status: draft-v1

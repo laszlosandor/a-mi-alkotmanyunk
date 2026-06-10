@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: 73-77
     why: comprehensive but not prescriptive
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: EDUCATE 96% EUw anchor-grade, near-immovable (topic 03)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

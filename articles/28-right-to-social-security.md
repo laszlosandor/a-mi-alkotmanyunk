@@ -9,7 +9,8 @@ primary_sources:
   - country: PT
     article: 63
     why: structured but adaptable system
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: principle-level list deliberate — parenthood support is the churniest welfare clause (22 post-1990 repeals) (topic 03)
 references_articles: []
 referenced_by_articles: []
 status: draft-v1

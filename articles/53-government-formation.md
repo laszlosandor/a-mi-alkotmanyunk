@@ -12,7 +12,8 @@ primary_sources:
   - country: GR
     article: 37
     why: three-attempts-then-dissolution timing close to the synthesised 60-day window
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: multi-body investiture 88% EUw; formation window and caretaker clause uncoded (topic 06)
 references_articles: [54, 56]
 referenced_by_articles: []
 status: draft-v3

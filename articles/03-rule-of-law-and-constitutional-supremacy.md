@@ -10,6 +10,7 @@ primary_sources:
     article: 8
     why: the Constitution is the supreme law of the Republic
 hungarian_baseline_used: partial
+durability: Mainstream + durable (constitutional-supremacy/court cluster 76% EUw, zero peer removals); separation clause uncoded (topic 04)
 references_articles: [65, 67]
 referenced_by_articles: [1]
 status: draft-v2
