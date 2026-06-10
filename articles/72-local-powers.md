@@ -14,7 +14,7 @@ primary_sources:
     why: a law aimed at a single community requires that community's consent (anti-targeting)
 hungarian_baseline_used: True
 references_articles: [73]
-referenced_by_articles: [70]
+referenced_by_articles: [70, 100]
 status: draft-v1
 ---
 

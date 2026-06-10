@@ -13,9 +13,9 @@ primary_sources:
     article: 236-243
     why: institutional bridging plus deadlines
 hungarian_baseline_used: partial
-references_articles: [38, 47, 65]
+references_articles: [38, 47, 65, 66, 72, 80, 87]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 100 — Transitional measures
@@ -27,17 +27,22 @@ required for the adoption of this Constitution.
 
 (2) The transitional constitutional Act provides, in particular, for:
 
-(a) the staggered first appointments to the Constitutional Court (Article 65);
+(a) the staggered first appointments to the Constitutional Court (Articles 65
+and 66);
 
 (b) the first election of the President of the Republic under this Constitution
-(Article 47); and
+(Article 47);
 
-(c) the first general election of the National Assembly (Article 38).
+(c) the first general election of the National Assembly (Article 38); and
+
+(d) the bridging of laws in force that are directed at a single named local
+community (Article 72).
 
 (3) The Act also provides for the review of the cardinal Acts in force on that
-day for their conformity with this Constitution. A cardinal Act not confirmed
-within the period the transitional constitutional Act fixes ceases to have
-effect.
+day for their conformity with this Constitution. The cardinal Acts that
+Articles 80 and 87 require are confirmed or replaced before this Constitution
+enters into force. A cardinal Act not confirmed within the period the
+transitional constitutional Act fixes ceases to have effect.
 
 (4) The transitional constitutional Act fixes the duration of its measures and
 ceases to have effect when they have been carried out.

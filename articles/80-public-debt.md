@@ -14,7 +14,7 @@ primary_sources:
     why: recourse to exceptional borrowing only by an absolute majority of members
 hungarian_baseline_used: partial
 references_articles: []
-referenced_by_articles: ['42a', 78]
+referenced_by_articles: ['42a', 78, 100]
 status: draft-v1
 ---
 
