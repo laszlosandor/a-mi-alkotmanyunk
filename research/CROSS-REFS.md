@@ -51,6 +51,18 @@ mechanically derived from those `cross_refs_out` values.
 > transitional constitutional Act in Part XVII; ordinary law elsewhere) verified
 > at corpus level. Tables unchanged from 2026-06-08. Remaining for the full
 > audit: lower-law compatibility + the assembled master document.
+>
+> **FULL AUDIT 2026-06-09** (`research/reviews/cross-refs-2026-06-09-full.md`,
+> draft-complete scope, after assembly of `constitution.md`): mechanical layers
+> **clean** via the new `scripts/check-cross-refs.py` (prose ↔ frontmatter,
+> dangling targets, inbound regeneration, master document — 102 units, 0
+> findings). Judgment layers surfaced **7 findings** (5 medium, 2 low), none
+> mechanical: the 88(1)↔24(1) legal-basis chain, the 87(4) confirmation
+> majority, the missing Article 42 promulgation backstop (Speaker rule), the
+> missing amendment-promulgation rule in 95, and the 72(3) transition for
+> pre-existing single-community laws. Lower-law compatibility reviewed
+> part-by-part: intended supersessions all trace to logged decisions; one
+> transitional-Act checklist item added (F7). Tables below remain valid.
 
 ## Outbound references (article references → which articles)
 
