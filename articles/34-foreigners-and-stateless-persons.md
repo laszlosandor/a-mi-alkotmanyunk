@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: [35]
 referenced_by_articles: [35]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 34 — Foreigners and stateless persons
@@ -22,4 +22,6 @@ Constitution, except those expressly reserved to Hungarian citizens.
 
 (2) Stateless persons enjoy protection on the basis of international law and of law.
 
-(3) The right of asylum is set out in Article 35.
+(3) The collective expulsion of foreigners is prohibited.
+
+(4) The right of asylum is set out in Article 35.
