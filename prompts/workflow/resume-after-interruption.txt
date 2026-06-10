@@ -36,10 +36,9 @@ Then wait for confirmation before proceeding.
 
 ### Once confirmed
 
-Use the appropriate per-article prompt (in `articles-prompts/`) or workflow
-prompt (in `workflow-prompts/`) for the work that needs doing. Apply Plan
-Mode. End the session by updating `HANDOFF.md` so the next resume is just
-as smooth.
+Use the appropriate per-article brief (in `prompts/drafting/`) or workflow
+prompt (in `prompts/workflow/`) for the work that needs doing. End the
+session by updating `HANDOFF.md` so the next resume is just as smooth.
 
 ### Discipline reminder
 

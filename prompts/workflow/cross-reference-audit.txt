@@ -86,9 +86,12 @@ Spawn subagents for:
 - A lower-law-compatibility subagent that consults current Hungarian
   legislation
 
-### Plan Mode
+### Plan
 
-Begin in Plan Mode. Outline what you'll check and how. Wait for approval.
+State what you will check and how at the top of the review file, then run the
+audit in the same session. Do not wait for approval — this prompt also runs
+non-interactively. Prefer `scripts/check-cross-refs.py` for the mechanical
+layers and spend the session's judgment on the rest.
 
 ---
 

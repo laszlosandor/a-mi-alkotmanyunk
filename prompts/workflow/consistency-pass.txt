@@ -91,10 +91,11 @@ prominently at the top of the review file.
 End by updating `research/HANDOFF.md` with the consistency status and what
 needs human attention.
 
-### Plan Mode
+### Plan
 
-Begin in Plan Mode. Outline what you'll check and in what order. Wait for
-approval before running the full pass.
+State your checking plan (what, in what order) at the top of the review file
+before the findings, then run the full pass in the same session. Do not wait
+for approval — this prompt also runs non-interactively.
 
 ---
 
