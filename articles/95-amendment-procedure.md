@@ -13,9 +13,9 @@ primary_sources:
     article: 46-47
     why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 hungarian_baseline_used: partial
-references_articles: [38, 87, 96]
+references_articles: [38, 42, '42a', 87, 96]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 95 — Initiative and procedure for amendment
@@ -30,11 +30,15 @@ days.
 
 (3) An amendment is also submitted to a national referendum where it affects
 the provisions enumerated in Article 96, other than to extend their protection.
-The same applies to an amendment of this Article or of Article 38.
+The same applies to an amendment of this Article or of Article 38, and to an
+amendment that extends the matters reserved to a cardinal Act under
+Article 42a.
 
-(4) An amendment requiring a referendum is adopted only if approved by a
-majority of the valid votes, and only if that majority amounts to at least
-one-third of the electorate.
+(4) An amendment requiring a referendum is adopted only if it is approved by a
+majority of the valid votes and by at least one-third of all registered voters.
 
 (5) No amendment may be initiated or adopted during a state of exception
 declared under Article 87.
+
+(6) An adopted amendment is promulgated under Article 42, after the referendum
+where one is required.
