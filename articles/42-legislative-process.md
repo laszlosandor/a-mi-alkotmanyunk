@@ -13,7 +13,7 @@ hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: ['42a', 43, 44, 49, 65, 77]
 referenced_by_articles: [49, 95]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 42 — Legislative process
@@ -42,7 +42,8 @@ conformity with this Constitution.
 
 (4) One-third of the members of the National Assembly may likewise refer an
 adopted law to the Constitutional Court before its promulgation. The Court
-decides such a referral as a priority matter.
+decides such a referral as a priority matter; promulgation is suspended while
+the referral is pending.
 
 (5) Where a returned law is adopted again by the National Assembly, the President
 promulgates it. Where a referred law is found by the Constitutional Court to

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 42: Legislative process** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v2**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -51,7 +51,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Legislation may be initiated by the Government, any member, a committee, or by citizens under the conditions set out in Article 77. Laws are adopted by the National Assembly. The President of the Republic promulgates the law within fifteen days, or — once per law — returns it to the National Assembly with reasoned objections or refers it to the Constitutional Court. One-third of the members may likewise refer an adopted law to the Constitutional Court before promulgation, decided as a priority matter. Where the President neither promulgates nor acts within the fifteen days, the Speaker signs and promulgates the law.
+> Legislation may be initiated by the Government, any member, a committee, or by citizens under the conditions set out in Article 77. Laws are adopted by the National Assembly. The President of the Republic promulgates the law within fifteen days, or — once per law — returns it to the National Assembly with reasoned objections or refers it to the Constitutional Court. One-third of the members may likewise refer an adopted law to the Constitutional Court before promulgation, decided as a priority matter with promulgation suspended meanwhile. Where the President neither promulgates nor acts within the fifteen days, the Speaker signs and promulgates the law.
 
 ### Drafting instructions
 
@@ -74,7 +74,7 @@ hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: ['42a', 43, 44, 49, 65, 77]
 referenced_by_articles: [49, 95]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

@@ -1094,7 +1094,8 @@ the National Assembly. The President of the Republic promulgates the law
 within fifteen days, or — once per law — returns it to the National Assembly
 with reasoned objections or refers it to the Constitutional Court. One-third
 of the members may likewise refer an adopted law to the Constitutional Court
-before promulgation, decided as a priority matter. Where the President
+before promulgation, decided as a priority matter with promulgation suspended
+meanwhile. Where the President
 neither promulgates nor acts within the fifteen days, the Speaker signs and
 promulgates the law.
 
