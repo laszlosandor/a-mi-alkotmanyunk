@@ -15,7 +15,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [70]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 71 — Local authorities and their organs
@@ -24,7 +24,8 @@ status: draft-v1
 basic unit of local self-government.
 
 (2) Each local community has a representative body elected by universal, equal,
-direct, and secret suffrage.
+direct, and secret suffrage. The representative body is elected for a term of
+five years.
 
 (3) Each local community has a mayor or a president of the council, elected as
 set out in law.
