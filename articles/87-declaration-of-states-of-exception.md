@@ -14,8 +14,8 @@ primary_sources:
     why: declaration must state grounds, territory, and duration (specificity rule)
 hungarian_baseline_used: partial
 references_articles: [88, 89, 90]
-referenced_by_articles: [24, '42a', 49, 57, 86, 95]
-status: draft-v1
+referenced_by_articles: [24, '42a', 49, 57, 86, 88, 95, 100]
+status: draft-v2
 ---
 
 ## Article 87 — Declaration of states of exception
@@ -29,9 +29,10 @@ requires a majority of two-thirds of all the members of the National Assembly.
 
 (3) The declaration states its grounds, its territorial scope, and its duration.
 
-(4) Where the National Assembly cannot convene in time, the President of the
-Republic may declare a temporary state of exception. The declaration lapses
-unless the National Assembly confirms it within fifteen days.
+(4) Where the Speaker of the National Assembly certifies that the National
+Assembly cannot convene in time, the President of the Republic may declare a
+temporary state of exception. The declaration lapses unless the National
+Assembly confirms it within fifteen days under paragraph (2).
 
 (5) Powers during a state of exception are governed by Article 88, its
 oversight by Article 89, and its termination by Article 90.
