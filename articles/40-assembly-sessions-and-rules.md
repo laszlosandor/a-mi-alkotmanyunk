@@ -12,15 +12,16 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 40 — Sessions, quorum, and rules of procedure
 
 (1) The National Assembly meets in ordinary session in accordance with its rules
 of procedure. It may be convened in extraordinary session in the cases set out in
-this Constitution and in those rules. An extraordinary session shall be convened
-at the request of one-fifth of the members.
+this Constitution and in those rules. At the request of one-fifth of the members,
+the Speaker of the National Assembly convenes an extraordinary session within
+fifteen days.
 
 (2) The sittings of the National Assembly are public. A sitting may be closed
 only in the cases set out in the rules of procedure, by a majority of two-thirds

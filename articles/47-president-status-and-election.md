@@ -18,7 +18,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: [48, 49]
 referenced_by_articles: [100]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 47 — Status and election of the President of the Republic
@@ -28,7 +28,7 @@ the unity of the nation and is the guardian of this Constitution.
 
 (2) The President is elected by the National Assembly for a term of five years.
 
-(3) Election requires a majority of two-thirds of the members of the National
+(3) Election requires a majority of two-thirds of all the members of the National
 Assembly. If no candidate obtains that majority in two ballots, a third ballot
 elects the candidate who obtains the votes of a majority of all the members.
 

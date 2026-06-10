@@ -15,7 +15,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: [54, 56]
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 53 — Formation of the Government
@@ -29,6 +29,7 @@ Assembly vote in favour.
 
 (3) If no candidate is elected within sixty days, after three attempts, the
 President dissolves the National Assembly. This period may be shortened by law.
+The period, and the duty to dissolve, are suspended during a state of exception.
 
 (4) The outgoing Government remains in office until the new Government takes office.
 In that time it conducts only the ordinary affairs of administration.

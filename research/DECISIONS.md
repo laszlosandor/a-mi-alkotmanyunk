@@ -1337,3 +1337,36 @@ continuity-over-renewal choice for officeholders (Article 99), renewal at
 natural vacancies only; the fiscal-rule cardinal Act confirmed/replaced
 before entry into force; the states-of-exception cardinal Act in force at
 entry (Part XIV is otherwise inoperable).
+
+---
+
+## 2026-06-10 — Fable 5 repo review: CS-9 text micro-round (T-1…T-10)
+
+From `research/reviews/fable5-repo-review-2026-06-10.md` §4, all change sets
+approved; the gating decisions taken by the human:
+
+- **T-9 DECIDED — separation of powers enters the eternity core.** New
+  96(2)(d) "the separation of the branches of state power" (CC review
+  reletters to (e)). Completes the PLAN §8 Phase 7 minimum core except EU
+  membership, which stays excluded per the 2026-06-10 triage decision. The
+  Article 95(3) referendum trigger now shields Article 3(2).
+- **T-1** — 53(3): the formation period and the duty to dissolve are
+  suspended during a state of exception (resolves the 46(3)/88(3) collision).
+- **T-2** — 90(3): the post-emergency moratorium covers local elections.
+- **T-3** — 47(3): "two-thirds of **all** the members" (the last non-standard
+  majority formula; SKELETON 47 also gains the threshold sentence the flag
+  round had omitted — sync gap closed).
+- **T-4** — 45(3): Article 57 no longer mislabeled as an oversight mechanism.
+- **T-5** — 40(1): the Speaker convenes a requested extraordinary session
+  within fifteen days (the convener was unassigned).
+- **T-6** — 44(2): competence-transfer treaties expressly subject to Article
+  93 (new 44→93 edge).
+- **T-7/T-8** — GLOSSARY: promulgation and proclamation defined; registered
+  voter, political group, general election, national assets added; Speaker
+  row +40; "justice" row corrected (67→69).
+- **T-10** — recorded for adversarial round 2: with a suspended President,
+  the Speaker holds both the 87(4) certification and the acting-President
+  declaration power; candidate fix (Deputy Speaker certifies) not applied.
+- **Correction to the repo review (§1.5):** the GitHub remote is
+  `uj-magyar-alkotmany`, so README/CONTRIBUTING's repo-name references were
+  correct; only the local folder name differs. That sub-finding is withdrawn.

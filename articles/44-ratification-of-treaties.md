@@ -10,9 +10,9 @@ primary_sources:
     article: 93-96
     why: treaty hierarchy and procedure clearly set out
 hungarian_baseline_used: True
-references_articles: [91, 92]
+references_articles: [91, 92, 93]
 referenced_by_articles: [42, 49]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 44 — Ratification of international treaties
@@ -22,7 +22,8 @@ and concludes international treaties.
 
 (2) A treaty requires ratification by the National Assembly if it affects
 fundamental rights, binds the public finances, or concerns a matter reserved to
-legislation. Hungary is bound by such a treaty only upon ratification.
+legislation. Hungary is bound by such a treaty only upon ratification. A treaty
+transferring competences to the European Union is subject to Article 93.
 
 (3) The place of international law and of treaties in the legal order of Hungary is
 set out in Articles 91 and 92.

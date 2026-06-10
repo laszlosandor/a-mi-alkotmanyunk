@@ -111,7 +111,7 @@ Format: `Source Article → Target Article(s) : nature of reference`
 | 42 | 42a, 43, 44, 49, 65, 77 | legislative process linked to cardinal-Act regime, budget, treaties, presidential review, constitutional review, citizens' initiative |
 | 42a | 38, 41, 68, 75, 80, 84, 85, 87, 88, 89, 90, 93 | closed (exhaustive) list of cardinal-Act subjects |
 | 43 | 79 | budget procedure detailed in finance article |
-| 44 | 91, 92 | treaty ratification linked to international law articles |
+| 44 | 91, 92, 93 | treaty ratification linked to international law articles; competence-transfer treaties subject to the EU clause |
 | 45 | 56, 57 | oversight linked to no-confidence and government powers |
 | 46 | 49, 56 | dissolution linked to presidential power and no-confidence |
 | 47 | 48, 49 | presidential status linked to term and powers |
@@ -213,7 +213,7 @@ at least one referencer are listed; the rest appear under "no cross-references."
 | 90 | 42a, 87 |
 | 91 | 44 |
 | 92 | 44, 91 |
-| 93 | 42a |
+| 93 | 42a, 44 |
 | 96 | 76, 95 |
 
 ## High-coupling articles

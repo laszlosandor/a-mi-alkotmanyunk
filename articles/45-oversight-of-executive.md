@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: [56, 57]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 45 — Oversight and accountability of the executive
@@ -23,5 +23,6 @@ status: draft-v1
 the Government and to its members, who shall reply within the time the rules of
 procedure set.
 
-(3) Further means of oversight and accountability, including the vote of no
-confidence, are set out in Articles 56 and 57.
+(3) Further means of oversight, including the vote of no confidence, are set
+out in Article 56. The Government exercises its powers under Article 57 subject
+to this accountability.

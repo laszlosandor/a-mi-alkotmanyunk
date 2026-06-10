@@ -14,7 +14,7 @@ primary_sources:
     why: membership stated as a foundational fact
 hungarian_baseline_used: True
 references_articles: []
-referenced_by_articles: ['42a']
+referenced_by_articles: ['42a', 44]
 status: draft-v1
 ---
 

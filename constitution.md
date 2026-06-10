@@ -585,8 +585,9 @@ member.
 
 (1) The National Assembly meets in ordinary session in accordance with its rules
 of procedure. It may be convened in extraordinary session in the cases set out in
-this Constitution and in those rules. An extraordinary session shall be convened
-at the request of one-fifth of the members.
+this Constitution and in those rules. At the request of one-fifth of the members,
+the Speaker of the National Assembly convenes an extraordinary session within
+fifteen days.
 
 (2) The sittings of the National Assembly are public. A sitting may be closed
 only in the cases set out in the rules of procedure, by a majority of two-thirds
@@ -702,7 +703,8 @@ and concludes international treaties.
 
 (2) A treaty requires ratification by the National Assembly if it affects
 fundamental rights, binds the public finances, or concerns a matter reserved to
-legislation. Hungary is bound by such a treaty only upon ratification.
+legislation. Hungary is bound by such a treaty only upon ratification. A treaty
+transferring competences to the European Union is subject to Article 93.
 
 (3) The place of international law and of treaties in the legal order of Hungary is
 set out in Articles 91 and 92.
@@ -716,8 +718,9 @@ set out in Articles 91 and 92.
 the Government and to its members, who shall reply within the time the rules of
 procedure set.
 
-(3) Further means of oversight and accountability, including the vote of no
-confidence, are set out in Articles 56 and 57.
+(3) Further means of oversight, including the vote of no confidence, are set
+out in Article 56. The Government exercises its powers under Article 57 subject
+to this accountability.
 
 
 ### Article 46 — Dissolution and end of term
@@ -743,7 +746,7 @@ the unity of the nation and is the guardian of this Constitution.
 
 (2) The President is elected by the National Assembly for a term of five years.
 
-(3) Election requires a majority of two-thirds of the members of the National
+(3) Election requires a majority of two-thirds of all the members of the National
 Assembly. If no candidate obtains that majority in two ballots, a third ballot
 elects the candidate who obtains the votes of a majority of all the members.
 
@@ -851,6 +854,7 @@ Assembly vote in favour.
 
 (3) If no candidate is elected within sixty days, after three attempts, the
 President dissolves the National Assembly. This period may be shortened by law.
+The period, and the duty to dissolve, are suspended during a state of exception.
 
 (4) The outgoing Government remains in office until the new Government takes office.
 In that time it conducts only the ordinary affairs of administration.
@@ -1421,9 +1425,9 @@ cease.
 (2) A state of exception may be prolonged only by a new declaration, adopted in
 the same manner as the first.
 
-(3) No general election and no referendum may be held during a state of
-exception or within ninety days after its termination. An electoral term that
-would expire in that period is extended until the election is held.
+(3) No general election, local election, or referendum may be held during a
+state of exception or within ninety days after its termination. An electoral
+term that would expire in that period is extended until the election is held.
 
 (4) Measures taken during a state of exception cease to have effect on its
 termination, unless specifically continued by law.
@@ -1511,9 +1515,11 @@ affects their essential content.
 
 (b) the rule of law;
 
-(c) the democratic and parliamentary character of the State; and
+(c) the democratic and parliamentary character of the State;
 
-(d) the review jurisdiction of the Constitutional Court.
+(d) the separation of the branches of state power; and
+
+(e) the review jurisdiction of the Constitutional Court.
 
 (3) A provision concerns a subject in paragraph (2) where its amendment would
 diminish the protection that subject enjoys under this Constitution.

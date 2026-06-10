@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: False
 references_articles: []
 referenced_by_articles: [76, 95]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 96 — Material limits on amendment
@@ -26,9 +26,11 @@ affects their essential content.
 
 (b) the rule of law;
 
-(c) the democratic and parliamentary character of the State; and
+(c) the democratic and parliamentary character of the State;
 
-(d) the review jurisdiction of the Constitutional Court.
+(d) the separation of the branches of state power; and
+
+(e) the review jurisdiction of the Constitutional Court.
 
 (3) A provision concerns a subject in paragraph (2) where its amendment would
 diminish the protection that subject enjoys under this Constitution.

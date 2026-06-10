@@ -1035,8 +1035,9 @@ cross_refs_in: []
 ```
 
 The National Assembly meets in ordinary session as set out in its rules of
-procedure, and may be convened in extraordinary session; an extraordinary
-session shall be convened at the request of one-fifth of the members. Its
+procedure, and may be convened in extraordinary session; at the request of
+one-fifth of the members the Speaker convenes an extraordinary session within
+fifteen days. Its
 sittings are public; a sitting may be closed only in the cases set out in the
 rules of procedure, by a two-thirds majority of all the members. The rules of
 procedure are adopted by the National Assembly itself. Decisions are taken by a
@@ -1171,14 +1172,15 @@ primary_sources:
     why: treaty hierarchy and procedure clearly set out
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [91, 92]
+cross_refs_out: [91, 92, 93]
 cross_refs_in: [42, 49]
 ```
 
 The President of the Republic represents Hungary in international relations
 and concludes international treaties. Treaties affecting fundamental rights,
 state finances, or matters reserved to legislation require ratification by
-the National Assembly.
+the National Assembly. A treaty transferring competences to the European Union
+is subject to Article 93.
 
 ```yaml
 id: 45
@@ -1201,7 +1203,9 @@ cross_refs_in: []
 
 The Government is collectively responsible to the National Assembly. Members
 of the Government may be questioned by members of the National Assembly and
-must respond. Other oversight mechanisms are set out in Articles 56 and 57.
+must respond. Further oversight, including the vote of no confidence, is set
+out in Article 56; the Government exercises its powers under Article 57 subject
+to this accountability.
 
 ```yaml
 id: 46
@@ -1257,7 +1261,9 @@ cross_refs_in: [100]
 
 The President of the Republic is the head of state, represents the unity of
 the nation, and stands guardian for this Constitution. The President is
-elected by the National Assembly for a term of five years. Before assuming
+elected by the National Assembly for a term of five years, by a majority of
+two-thirds of all the members; from the third ballot a majority of all the
+members suffices. Before assuming
 office the President takes the oath of office before the National Assembly;
 the text of the oath is set out in law.
 
@@ -1409,7 +1415,8 @@ Minister to the National Assembly. The candidate is elected on the absolute
 majority of members. Failing election on three attempts within sixty days, the
 National Assembly is dissolved. The sixty-day duration synthesises the German
 14-day stages and the Spanish two-month outer envelope, and may be shortened
-(only) by law.
+(only) by law. The period and the duty to dissolve are suspended during a
+state of exception.
 
 ```yaml
 id: 54
@@ -2374,7 +2381,7 @@ cross_refs_in: ["42a", 87]
 
 A state of exception terminates upon expiry of its term, upon decision of
 the National Assembly, or when the conditions justifying it cease. No general
-election and no referendum may be held during a state of exception or within
+election, local election, or referendum may be held during a state of exception or within
 ninety days after its termination; an electoral term expiring in that period
 is extended until the election is held. Measures taken during a state of
 exception cease to have effect on its termination, unless specifically
@@ -2445,7 +2452,7 @@ primary_sources:
 hungarian_baseline: yes
 length: long
 cross_refs_out: []
-cross_refs_in: ["42a"]
+cross_refs_in: ["42a", 44]
 ```
 
 Hungary participates in the European Union for the purpose of the common
@@ -2537,7 +2544,8 @@ cross_refs_in: [76, 95]
 ```
 
 The provisions of this Constitution concerning human dignity, the rule of
-law, the democratic and parliamentary character of the State, and the
+law, the democratic and parliamentary character of the State, the separation
+of the branches of state power, and the
 review jurisdiction of the Constitutional Court may not be amended in a
 manner that affects their essential content. A provision concerns one of
 these subjects where its amendment would diminish the protection that
