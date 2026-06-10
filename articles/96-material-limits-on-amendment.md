@@ -11,8 +11,8 @@ primary_sources:
     why: minimal eternity clause (republican form)
 hungarian_baseline_used: False
 references_articles: []
-referenced_by_articles: [95]
-status: draft-v1
+referenced_by_articles: [76, 95]
+status: draft-v2
 ---
 
 ## Article 96 — Material limits on amendment
@@ -29,3 +29,6 @@ affects their essential content.
 (c) the democratic and parliamentary character of the State; and
 
 (d) the review jurisdiction of the Constitutional Court.
+
+(3) A provision concerns a subject in paragraph (2) where its amendment would
+diminish the protection that subject enjoys under this Constitution.
