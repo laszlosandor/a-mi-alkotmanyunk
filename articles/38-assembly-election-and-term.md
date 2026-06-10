@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: [74]
 referenced_by_articles: [37, '42a', 74, 75, 95, 100]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 38 — Election and term of the National Assembly
@@ -22,3 +22,6 @@ universal, equal, direct, and secret suffrage, in accordance with Article 74.
 
 (2) The electoral system is proportional, or mixed with a proportional element.
 The detailed rules of election are set out in a cardinal Act.
+
+(3) The participation of the nationalities living in Hungary in the work of the
+National Assembly is guaranteed, as set out in the cardinal Act.
