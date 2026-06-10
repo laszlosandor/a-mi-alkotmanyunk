@@ -11,8 +11,8 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline_used: True
 references_articles: ['42a', 43, 44, 49, 65, 77]
-referenced_by_articles: [49]
-status: draft-v1
+referenced_by_articles: [49, 95]
+status: draft-v2
 ---
 
 ## Article 42 — Legislative process
@@ -39,9 +39,15 @@ may instead, and only once for the same law:
 (b) refer the law to the Constitutional Court, under Article 65, to examine its
 conformity with this Constitution.
 
-(4) Where a returned law is adopted again by the National Assembly, the President
-promulgates it. Where a referred law is found by the Constitutional Court to
-conform with this Constitution, the President promulgates it.
+(4) One-third of the members of the National Assembly may likewise refer an
+adopted law to the Constitutional Court before its promulgation. The Court
+decides such a referral as a priority matter.
 
-(5) The state budget is adopted under Article 43, and international treaties are
+(5) Where a returned law is adopted again by the National Assembly, the President
+promulgates it. Where a referred law is found by the Constitutional Court to
+conform with this Constitution, the President promulgates it. Where the President
+neither promulgates a law nor acts under paragraph (3) within the fifteen days,
+the Speaker of the National Assembly signs and promulgates it.
+
+(6) The state budget is adopted under Article 43, and international treaties are
 ratified under Article 44.
