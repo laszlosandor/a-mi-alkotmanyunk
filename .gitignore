@@ -3,6 +3,7 @@ research/weighing/country_SCI.csv
 research/weighing/cultural_distance_PSW2024.csv
 research/weighing/religious_distance_PSW2024.csv
 data/characteristics/ccpcnc_v5.csv
+data/chronology/ccpcce_v6.csv
 
 # Preprints — not for public hosting
 research/nature/*.pdf
