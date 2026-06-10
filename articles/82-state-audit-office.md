@@ -18,7 +18,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [78]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 82 — The State Audit Office
@@ -35,3 +35,7 @@ nine years and may not be renewed.
 
 (4) The president and auditors of the State Audit Office enjoy the independence
 of judges in the performance of their duties.
+
+(5) The president remains in office until the successor takes office. Where the
+office has been vacant for one year, election requires a majority of
+three-fifths of all the members.
