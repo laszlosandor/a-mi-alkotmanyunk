@@ -1372,3 +1372,38 @@ approved; the gating decisions taken by the human:
 - **Correction to the repo review (§1.5):** the GitHub remote is
   `uj-magyar-alkotmany`, so README/CONTRIBUTING's repo-name references were
   correct; only the local folder name differs. That sub-finding is withdrawn.
+
+---
+
+## 2026-06-10 — Repo-review change sets executed (CS-1…CS-12)
+
+All twelve change sets applied in the suggested order, with the four gating
+human decisions recorded above (T-9; CC BY-SA 4.0 + MIT; per-article
+durability; CS-1 prepare-only). Highlights beyond the per-CS commits:
+
+- **CS-10 verification: all 10 load-bearing pass-2 statistics re-derived
+  and PASS** (votemin 73.1 vs 73; immunity 100.0; lhterm 69.5 vs 69;
+  oversght 20.5 vs 20; conterm 4.1 vs 5.4 within tolerance — the variable
+  loads as strings, which the script now coerces; em 80.5 vs 81; unamend
+  36.9 vs 37; amndapct 49.5 vs 50; referen 85.0; env 87.9 vs 88). The
+  "earlier models did the sums" exposure is closed;
+  `research/country-weights-extract.csv` now exists (PLAN §10b).
+- **CS-11 found and fixed one incompleteness in an adopted fix:** the 42(4)
+  minority referral gained suspensive effect ("promulgation is suspended
+  while the referral is pending"); without it the President could moot a
+  referral by promulgating immediately. Article 42 → draft-v3.
+- **CS-7's new checker layers caught real drift the old layers missed:**
+  three outbound CROSS-REFS rows had been absent since generation (27, 33,
+  86) and five GLOSSARY "Appears in" rows were stale (incl. "justice"
+  listing Article 67, which never uses the word). All fixed; the checker now
+  validates eight layers and `--write` can regenerate the derived inbound
+  data.
+- **CS-8 schema:** `hungarian_baseline_used` normalized to
+  full/partial/none; every article carries a `durability:` verdict sourced
+  from its pass-2 digest ("uncoded — first-pass governs" where CCP is
+  blind), satisfying PLAN §4c(iv) at the granularity decided above.
+- **CS-1 (safe part):** `.DS_Store` ×2 and `data/chronology/ccpcce_v6.csv`
+  untracked; `.gitignore` extended; `scripts/strip-history.sh` written with
+  pre-flight checks and dry-run default — **the history rewrite itself is
+  deliberately NOT run** (prepare-only decision); it must run once,
+  immediately before the repo goes public.
