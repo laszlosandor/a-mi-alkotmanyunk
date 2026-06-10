@@ -1407,3 +1407,31 @@ durability; CS-1 prepare-only). Highlights beyond the per-CS commits:
   pre-flight checks and dry-run default — **the history rewrite itself is
   deliberately NOT run** (prepare-only decision); it must run once,
   immediately before the repo goes public.
+
+---
+
+## 2026-06-10 — GLOSSARY Hungarian column settled (translation RUNNER step 1)
+
+Every rendering checked against the 1989 text and the 2011 Alaptörvény
+before any article is translated. Outcome: one correction, two pending
+decisions resolved, five conventions made explicit (full list in GLOSSARY
+"Hungarian rendering conventions"). The load-bearing calls:
+
+- **választópolgár** replaces the unverified "választójogosult" for
+  "registered voter" — both reference texts use "választópolgár" in the
+  franchise/threshold contexts the term appears in (Articles 76–77).
+- **"a Nép"** confirmed over "a nemzet" (civic constituent subject,
+  PLAN §4a); **"alkotmánybíró"** confirmed for "justice".
+- **"Alkotmány", not "Alaptörvény"** — the 1989 register; "Alaptörvény"
+  reserved for naming the 2011 document (Article 97 repeal clause).
+- **"megye", not "vármegye"** — the 2022 renaming is the politicised
+  register PLAN §6b(3) resolves against.
+- **Capitalised unique organs/offices** (a Köztársasági Elnök, az
+  Országgyűlés Elnöke…) kept as a deliberate defined-term convention
+  (STYLE-HU §4) although the reference texts lowercase office names.
+- Verified-as-established without change: sarkalatos törvény, különleges
+  jogrend, a Magyarországon élő nemzetiségek, nemzeti vagyon, kihirdetés,
+  helyi önkormányzat, képviselőcsoport (2011 register); alkotmányerejű
+  törvény, a Köztársaság, önkényes megfosztás vocabulary (1989 register);
+  Választókerületi Bizottság and kihirdetési nyilatkozat stand as coined
+  terms for genuinely novel institutions (STYLE-HU §6).

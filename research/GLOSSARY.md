@@ -3,11 +3,13 @@
 Every defined term used in the constitution. Drafting sessions consult this
 file before introducing a term and update it when introducing a new one.
 
-The Hungarian column is filled but unverified: the translation phase's first
-session checks every rendering against the 1989/2011 reference texts
-(`prompts/translation/RUNNER.md`, step 1) before any article is translated.
+The Hungarian column was verified end to end against the 1989 and 2011
+reference texts on 2026-06-10 (RUNNER step 1; DECISIONS entry of the same
+date). It is binding for every file in `translation/`: competing renderings
+are defects. Conventions that deliberately deviate from the reference texts
+are listed under "Hungarian rendering conventions" below.
 
-| Term | English definition | Hungarian (to verify) | Appears in |
+| Term | English definition | Hungarian | Appears in |
 |------|-------------------|-----------------|------------|
 | Hungary | The sovereign State whose constitution is set out in this document. | Magyarország | passim |
 | the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az Állam | passim |
@@ -44,7 +46,7 @@ session checks every rendering against the 1989/2011 reference texts
 | municipality | The basic unit of local self-government in Hungary. | település | 71 |
 | county | The intermediate tier of local self-government in Hungary, between the municipality and the State. | megye | 71 |
 | Boundary Commission | The independent body responsible for the drawing of constituency boundaries. | Választókerületi Bizottság | 75 |
-| registered voter | A Hungarian citizen entered in the electoral register under law. | választójogosult | 76, 77 |
+| registered voter | A Hungarian citizen entered in the electoral register under law. | választópolgár | 76, 77 |
 | political group | A group of members of the National Assembly formed under its rules of procedure. | képviselőcsoport | 41 |
 | general election | The election of all the members of the National Assembly under Article 38. | általános választás | 46, 53, 75, 90 |
 | national assets | The property of the State and of local governments, as defined by law. | nemzeti vagyon | 82 |
@@ -65,11 +67,33 @@ session checks every rendering against the 1989/2011 reference texts
 - "Cardinal Act" replaces the looser "cardinal law" of prior usage to make
   the term unambiguous in translation.
 
-## Pending decisions
+## Hungarian rendering conventions (settled 2026-06-10)
 
-- Translation of "the People" as "a Nép" vs "a nemzet" — to be decided in the
-  translation phase. "A Nép" is preferred because "a nemzet" carries
-  ethno-cultural rather than civic connotations.
-- Whether "judge" and "justice" should be distinguished in Hungarian. In
-  English, "justice" is reserved for Constitutional Court members; in
-  Hungarian, "alkotmánybíró" is the established term.
+- **"the People" = "a Nép"** (not "a nemzet"). Settled: "a nemzet" carries
+  ethno-cultural connotations; the constituent subject is civic (PLAN §4a).
+  Capitalised as a defined term; the 1989 text's lowercase "nép" register
+  ("minden hatalom a népé") remains the stylistic model.
+- **"justice" = "alkotmánybíró"; "judge" = "bíró".** Settled: Hungarian has
+  an established one-word term for Constitutional Court members, so the
+  English judge/justice distinction maps cleanly.
+- **"this Constitution" inflects naturally.** Nominative and accusative use
+  the demonstrative ("ez az Alkotmány", "ezt az Alkotmányt"); in oblique
+  cases where the demonstrative chain is unbearable ("ennek az Alkotmánynak
+  az…"), plain "az Alkotmány" (capital A) is the same defined term.
+- **"Alkotmány", not "Alaptörvény".** This document replaces the 2011
+  Alaptörvény and returns to the 1989 register; "Alaptörvény" appears only
+  when naming the 2011 document itself (e.g. in Article 97's repeal clause).
+- **Unique constitutional organs and offices are capitalised** (az
+  Országgyűlés, a Kormány, a Köztársasági Elnök, a Miniszterelnök, az
+  Alkotmánybíróság, a Kúria, az Országgyűlés Elnöke, a Legfőbb Ügyész…).
+  The reference texts lowercase office names ("köztársasági elnök"); the
+  capitals are a deliberate defined-term convention (STYLE-HU §4) so that
+  GLOSSARY terms are visible in the Hungarian text.
+- **"megye", not "vármegye".** The 2022 renaming to "vármegye" is exactly
+  the politicised-register move PLAN §6b(3) resolves in favour of the 1989
+  vocabulary.
+- **"választópolgár", not "választójogosult"** for "registered voter": both
+  reference texts use "választópolgár" in the franchise and referendum-
+  threshold contexts (1989: 28/C §; 2011: XXIII. and 8. cikk), and electoral
+  law renders the register requirement as "a névjegyzékben szereplő
+  választópolgár". (Corrected from the unverified first fill.)
