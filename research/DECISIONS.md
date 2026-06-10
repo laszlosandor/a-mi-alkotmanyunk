@@ -1244,3 +1244,96 @@ adopted instead — see below).
 (42a(h) governs over the old "defined by law" summary); SKELETON 87 and the
 twelve summaries above edited; `generate-article-prompts.py` re-run (13
 prompts changed).
+
+---
+
+## 2026-06-10 — Adversarial-triage round (full audit + seven personas)
+
+The ten convergent clusters and every standalone persona/audit item were put
+to the human, one question per item (19 questions). Outcomes below. The
+revision touched **23 article files** (Preamble, 34, 35, 38, 40, 41, 42, 53,
+62, 63, 66, 71, 73, 75, 76, 78, 81, 82, 83, 87, 88, 89, 95, 96, 100 — plus
+frontmatter mirrors on 42a, 61, 72, 80), 25 SKELETON summaries, and 13
+SKELETON edge sets; prompts and the master document were regenerated;
+`check-cross-refs.py` is clean.
+
+**Adopted — text changes:**
+1. **Referendum hardening (76):** exclusion of fundamental-rights limitation
+   and the Article 96 subjects; one-quantity validity rule (majority of valid
+   votes + one-third of all registered voters); binding effect bounded (period
+   and conditions in law; irreversible within the same parliamentary term).
+2. **Emergency machinery (87–89):** 88(1) measures "on the basis of the
+   cardinal Act provided for in Article 87"; 87(4) Speaker certification of
+   non-convening + confirmation "under paragraph (2)" (two-thirds); 89(4)
+   priority review of declarations. **Dual-key recorded:** the 87(4)
+   presidential declaration deliberately requires countersignature under
+   Article 50 — the Government co-signs entry into the temporary emergency.
+3. **Two-thirds-office deadlock rule (62, 66, 82, 83):** uniform holdover
+   ("remains in office until the successor takes office") + escalation valve
+   (after a year's vacancy the election threshold falls to three-fifths of
+   all members). Symmetric: blocks both decay-by-vacancy and
+   keep-my-incumbent strategies.
+4. **Nomination-gate anchor (66(2)):** candidates come from a nominating body
+   in which judges elected by their peers form the majority (parallels 62(2));
+   process detail stays in law.
+5. **42a ratchet (95(3)):** an amendment extending the cardinal-Act list
+   triggers the mandatory referendum; shrinking it does not.
+6. **Local-election protection (71, 75):** five-year council term in the
+   text; the 75 cycle lock extended to laws regulating local elections
+   (75(5)). The local election code itself stays ordinary law — no
+   cardinal-list expansion.
+7. **Prosecutor General (63(5)–(6)):** removable before term only on the
+   grounds and by the procedure of Article 61(3); the Service exercises its
+   functions subject only to the law.
+8. **Nationality participation (38(3)):** guaranteed, rules in the electoral
+   cardinal Act — answers the FCNM retrogression finding.
+9. **Preamble:** the 1848/1956 clause; "regained" → "established";
+   beyond-the-borders solidarity clause in the Preamble (culture-and-language
+   register, deliberately non-operative — Article 94 placement rejected).
+10. **Seven one-sentence fixes:** 42(5) Speaker promulgation backstop; 95(6)
+    amendment promulgation under Article 42; 53(3) "shortened by law"; the
+    76(4)/95(4) one-quantity rewording; 83(4) no prior conditions on the
+    Commissioner's CC application; 34(3) collective-expulsion ban + 35(1)
+    individual asylum examination; 100(2)(a) cites Articles 65 and 66.
+11. **Lawyer items:** 96(3) definitional metric ("…where its amendment would
+    diminish the protection that subject enjoys"); plus a 42(4) one-third
+    pre-promulgation referral, 40(1) one-fifth convening right, 41(1)
+    committee proportionality, 40(2) closure by two-thirds of all members
+    (the full minority bundle was adopted).
+12. **Fiscal fixes:** 81(3) monetary-financing bar; 78(3) verification
+    procedure; 73(1) sufficiency criteria channel; 100(3) the Articles 80/87
+    cardinal Acts are confirmed or replaced before entry into force (the
+    empty-shell cure); 100(2)(d) single-community-law bridge.
+
+**Adopted — records only (no text):** A3 — Article 24(1)'s "legitimate aim
+recognized by this Constitution" is read through the EU Charter/ECHR aims via
+Article 92's reception of ratified treaties; this is the authoritative
+interpretation. F3 — Part III enforcement register: courts review the
+existence and non-discrimination of the statutory systems, not their
+generosity (the 2026-05-18 justiciable-but-programmatic decision stated in
+full). C5 — civil society is protected through Articles 8/14/16/24 and the
+hardened Court, deliberately without a bespoke clause. **Article 93:** no
+shielding clause and no identity clause, both deliberate and final; 93(2) is
+the primacy vehicle; a court may not derive an identity reservation contrary
+to this record.
+
+**Rejected (final):** A4 "essential rules" qualifier in 42a(3) (would hand
+the penumbra to ordinary law); routing Article 98 old-law review through the
+CC (ordinary courts disapply pre-constitutional law, the German practice);
+the Part XIV Joint Committee, numeric duration caps, and criminal-liability
+clause (closed with persona verdicts: no independent support beyond the
+first-pass file; 88(3) + the new 87(4) machinery cover the need).
+
+**Final-consolidation plans (recorded, to execute once before adoption):**
+renumber 42a away (full cross-reference shift, run with `check-cross-refs`);
+define "cardinal Act" before first use; produce the civic-edition companion
+alongside the translation. The Part IV "Duties" refold was **rejected** —
+the framing stands.
+
+**Transitional constitutional Act checklist (confirmed, six items):**
+single-community-law bridge (72(3)); first NCJ composition; office-clock
+staggering (66 thirds, 82 nine-year, 83 six-year); the deliberate
+continuity-over-renewal choice for officeholders (Article 99), renewal at
+natural vacancies only; the fiscal-rule cardinal Act confirmed/replaced
+before entry into force; the states-of-exception cardinal Act in force at
+entry (Part XIV is otherwise inoperable).

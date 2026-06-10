@@ -63,6 +63,14 @@ mechanically derived from those `cross_refs_out` values.
 > pre-existing single-community laws. Lower-law compatibility reviewed
 > part-by-part: intended supersessions all trace to logged decisions; one
 > transitional-Act checklist item added (F7). Tables below remain valid.
+>
+> **REVISION ROUND 2026-06-10** (adversarial triage, 19 decisions): the tables
+> below changed for the first time since 2026-06-08. New/extended edges: 76→96
+> (referendum exclusion), 88→24/87/89 (basis chain; the 88 outbound row had
+> also been missing since generation — fixed), 95→42/42a (promulgation +
+> ratchet trigger), 63→61 (PG removal), 100→66/72/80/87 (transitional
+> bridges). Inbound mirrors updated (42, 42a, 61, 66, 72, 80, 87, 96).
+> `scripts/check-cross-refs.py` clean after the round (102 units).
 
 ## Outbound references (article references → which articles)
 
@@ -116,20 +124,22 @@ Format: `Source Article → Target Article(s) : nature of reference`
 | 57 | 86, 87 | Government directs the armed forces, subject to the defence and emergency articles |
 | 59 | 60, 61, 62 | judiciary structure |
 | 61 | 62 | judge status linked to administration |
-| 63 | 62 | Prosecutor General nominated by the National Council of the Judiciary |
+| 63 | 61, 62 | Prosecutor General nominated by the Council; removable only per Article 61(3) |
 | 65 | 66, 67 | Constitutional Court status |
 | 67 | 68, 69 | jurisdiction linked to procedure and effects |
 | 70 | 71, 72 | local government structure |
 | 72 | 73 | competences linked to finance |
 | 74 | 22, 38, 75 | electoral principles linked to political rights, assembly election, and administration |
 | 75 | 38 | electoral-system cycle floor coupling |
+| 76 | 96 | referendum may not concern the subjects Article 96 protects |
 | 78 | 79, 80, 81, 82 | finance principles to specific institutions |
 | 79 | 43 | budget adoption follows the Article 43 procedure |
 | 87 | 88, 89, 90 | emergency declaration to powers, oversight, termination |
+| 88 | 24, 87, 89 | emergency measures based on the Article 87 cardinal Act; limited per 24; reviewed per 89 |
 | 91 | 92 | international law in general linked to treaties |
 | 93 | (none — self-contained) | EU clause |
-| 95 | 38, 87, 96 | amendment procedure: referendum-trigger references to electoral system; bar on amendment during emergency; coupling to material limits |
-| 100 | 38, 47, 65 | transitional measures bridge first elections of NA, President, and Constitutional Court |
+| 95 | 38, 42, 42a, 87, 96 | amendment procedure: referendum triggers (96-core, 38, 42a-expansion); promulgation under 42; bar during emergency |
+| 100 | 38, 47, 65, 66, 72, 80, 87 | transitional measures bridge first elections/appointments, single-community laws, and the 80/87 cardinal Acts |
 
 ## Inbound references (who references which article)
 
@@ -160,8 +170,8 @@ at least one referencer are listed; the rest appear under "no cross-references."
 | 38 | 37, 42a, 74, 75, 95, 100 |
 | 39 | 37 |
 | 41 | 42a |
-| 42 | 49 |
-| 42a | 42 |
+| 42 | 49, 95 |
+| 42a | 42, 95 |
 | 43 | 42, 79 |
 | 44 | 42, 49 |
 | 46 | 49, 56 |
@@ -175,36 +185,36 @@ at least one referencer are listed; the rest appear under "no cross-references."
 | 57 | 45 |
 | 59 | 20 |
 | 60 | 20, 59 |
-| 61 | 59 |
+| 61 | 59, 63 |
 | 62 | 59, 61, 63 |
 | 65 | 3, 42, 51, 100 |
-| 66 | 65 |
+| 66 | 65, 100 |
 | 67 | 3, 51, 65 |
 | 68 | 42a, 67 |
 | 69 | 67 |
 | 71 | 70 |
-| 72 | 70 |
+| 72 | 70, 100 |
 | 73 | 72 |
 | 74 | 22, 38 |
 | 75 | 42a, 74 |
 | 76 | 2, 22 |
 | 77 | 42 |
 | 79 | 43, 78 |
-| 80 | 42a, 78 |
+| 80 | 42a, 78, 100 |
 | 81 | 78 |
 | 82 | 78 |
 | 83 | 23 |
 | 84 | 12, 42a |
 | 85 | 42a |
 | 86 | 57 |
-| 87 | 24, 42a, 49, 57, 86, 95 |
+| 87 | 24, 42a, 49, 57, 86, 88, 95, 100 |
 | 88 | 24, 42a, 86, 87 |
 | 89 | 42a, 87, 88 |
 | 90 | 42a, 87 |
 | 91 | 44 |
 | 92 | 44, 91 |
 | 93 | 42a |
-| 96 | 95 |
+| 96 | 76, 95 |
 
 ## High-coupling articles
 
@@ -224,8 +234,8 @@ should trigger an immediate cross-reference audit.
 - **Article 87, 88** (emergency): coupled with the limitation framework (24),
   presidential powers (49), government powers (57), armed forces (86), and
   the amendment bar (95).
-- **Article 76** (referendum): coupled with sovereignty (2) and political
-  rights (22).
+- **Article 76** (referendum): coupled with sovereignty (2), political
+  rights (22), and the Article 96 protected subjects (exclusion).
 - **Article 95** (amendment): references 38 (electoral system), 87 (no
   amendment during a state of exception), and 96 (material limits).
 

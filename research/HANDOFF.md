@@ -5,7 +5,20 @@ at the end of every session.
 
 ---
 
-## Status: ASSEMBLED + FULLY AUDITED + ADVERSARIALLY REVIEWED (2026-06-09); next: human triage of adversarial findings → revision round → translation
+## Status: REVISION ROUND COMPLETE (2026-06-10) — adversarial findings triaged and applied; next: Hungarian translation phase (PLAN §6)
+
+The 2026-06-10 adversarial-triage round resolved all ten convergent clusters
+and every standalone audit/persona item (19 human decisions; see DECISIONS
+"2026-06-10 — Adversarial-triage round"). 23 articles revised (draft-v2/v3),
+25 SKELETON summaries + 13 edge sets updated, prompts and `constitution.md`
+regenerated, CROSS-REFS tables updated for the first time since generation
+(incl. the missing Article 88 outbound row), `check-cross-refs.py` clean.
+The remaining queue: **(1) Hungarian translation** (PLAN §6) with the
+civic-edition companion; **(2) the final-consolidation plans** (renumber 42a,
+forward-define "cardinal Act") to execute once, immediately before adoption;
+**(3) the transitional constitutional Act checklist** (six confirmed items,
+see DECISIONS). The adversarial-review files remain the reference for
+anything a future revision reopens.
 
 All 33 per-batch human-decision flags were resolved on 2026-06-09 (see
 DECISIONS "Human flag-resolution round"): twelve articles amended to
