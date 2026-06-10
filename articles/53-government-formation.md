@@ -15,7 +15,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: [54, 56]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 53 — Formation of the Government
@@ -28,7 +28,7 @@ the National Assembly. The office of Prime Minister is set out in Article 54.
 Assembly vote in favour.
 
 (3) If no candidate is elected within sixty days, after three attempts, the
-President dissolves the National Assembly. This period may be refined by law.
+President dissolves the National Assembly. This period may be shortened by law.
 
 (4) The outgoing Government remains in office until the new Government takes office.
 In that time it conducts only the ordinary affairs of administration.
