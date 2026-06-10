@@ -16,9 +16,9 @@ primary_sources:
     article: various
     why: mature direct democracy as inspiration, scaled down
 hungarian_baseline_used: True
-references_articles: []
+references_articles: [96]
 referenced_by_articles: [2, 22]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 76 — Referendum
@@ -30,9 +30,13 @@ or by two hundred thousand registered voters.
 National Assembly shall order it.
 
 (3) A referendum may not concern the state budget, taxes, obligations under
-ratified international treaties, or the personal status of officeholders.
+ratified international treaties, or the personal status of officeholders. Nor
+may a referendum limit a fundamental right or concern the subjects that
+Article 96 protects.
 
-(4) A referendum is valid if a majority of the valid votes supports one answer
-and that majority amounts to at least one-third of the electorate.
+(4) A referendum is valid if one answer is supported by a majority of the valid
+votes and by at least one-third of all registered voters.
 
-(5) The decision of a valid referendum binds the National Assembly.
+(5) The decision of a valid referendum binds the National Assembly, for the
+period and under the conditions set out in law. Within the parliamentary term
+in which the decision was made, it may not be reversed.
