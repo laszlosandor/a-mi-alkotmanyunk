@@ -45,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Justices are elected by the National Assembly by a two-thirds majority, from candidates put forward through a judicial or expert nomination process, for a non-renewable term of nine years. One-third of the Court is renewed every three years. Justices must be jurists of high standing.
+> Justices are elected by the National Assembly by a two-thirds majority, from candidates put forward by a nominating body in which judges elected by their peers form the majority, for a non-renewable term of nine years. One-third of the Court is renewed every three years. Justices must be jurists of high standing. A justice remains in office until the successor takes office; after a year's vacancy the election threshold falls to three-fifths of all members.
 
 ### Drafting instructions
 
@@ -66,7 +66,7 @@ primary_sources:
     why: qualified majority requirement
 hungarian_baseline_used: partial
 references_articles: []
-referenced_by_articles: [65]
+referenced_by_articles: [65, 100]
 status: draft-v1
 ---
 ```

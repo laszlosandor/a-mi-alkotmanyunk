@@ -50,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Legislation may be initiated by the Government, any member, a committee, or by citizens under the conditions set out in Article 77. Laws are adopted by the National Assembly. The President of the Republic promulgates the law within fifteen days, or returns it to the National Assembly with reasoned objections.
+> Legislation may be initiated by the Government, any member, a committee, or by citizens under the conditions set out in Article 77. Laws are adopted by the National Assembly. The President of the Republic promulgates the law within fifteen days, or — once per law — returns it to the National Assembly with reasoned objections or refers it to the Constitutional Court. One-third of the members may likewise refer an adopted law to the Constitutional Court before promulgation, decided as a priority matter. Where the President neither promulgates nor acts within the fifteen days, the Speaker signs and promulgates the law.
 
 ### Drafting instructions
 
@@ -71,7 +71,7 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline_used: True
 references_articles: ['42a', 43, 44, 49, 65, 77]
-referenced_by_articles: [49]
+referenced_by_articles: [49, 95]
 status: draft-v1
 ---
 ```

@@ -37,7 +37,7 @@ The Hungarian column will be populated during the translation phase.
 | referendum | A direct vote of the People on a question of public importance, conducted under Article 76. | népszavazás | 76 |
 | legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 42, 77 |
 | local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 70, 71, 72, 73 |
-| Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés Elnöke | 42, 48 |
+| Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés Elnöke | 42, 48, 87 |
 | nationalities living in Hungary | Communities of Hungarian citizens identifying with a non-Hungarian national or ethnic community recognised under this Constitution and the law. | a Magyarországon élő nemzetiségek | 5, 84 |
 | municipality | The basic unit of local self-government in Hungary. | település | 71 |
 | county | The intermediate tier of local self-government in Hungary, between the municipality and the State. | megye | 71 |

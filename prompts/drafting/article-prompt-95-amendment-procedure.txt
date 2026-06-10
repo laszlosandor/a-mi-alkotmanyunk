@@ -31,6 +31,7 @@ This article belongs to Part XVI — Amendment of the Constitution.
     - `research/topics/amendment-procedures.md`
 11. Previously drafted articles in `articles/` that this article references:
     - `articles/38-*.md` (Article 38)
+    - `articles/42-*.md` (Article 42)
     - `articles/87-*.md` (Article 87)
     - `articles/96-*.md` (Article 96)
 
@@ -48,7 +49,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> This Constitution may be amended on the initiative of the President, the Government, or one-fifth of the members of the National Assembly. An amendment requires adoption by a two-thirds majority of all members of the National Assembly in two successive readings separated by at least sixty days. Where an amendment affects the provisions enumerated in Article 96 (other than to extend their protection), or alters this Article 95, or alters Article 38 (electoral system), it shall in addition be submitted to a national referendum and is adopted only if approved by a majority of valid votes representing at least one-third of the electorate. No amendment may be initiated or adopted during a state of exception.
+> This Constitution may be amended on the initiative of the President, the Government, or one-fifth of the members of the National Assembly. An amendment requires adoption by a two-thirds majority of all members of the National Assembly in two successive readings separated by at least sixty days. Where an amendment affects the provisions enumerated in Article 96 (other than to extend their protection), or alters this Article 95, or alters Article 38 (electoral system), or extends the matters reserved to a cardinal Act under Article 42a, it shall in addition be submitted to a national referendum and is adopted only if approved by a majority of the valid votes and by at least one-third of all registered voters. No amendment may be initiated or adopted during a state of exception. An adopted amendment is promulgated under Article 42, after the referendum where one is required.
 
 ### Drafting instructions
 
@@ -71,7 +72,7 @@ primary_sources:
     article: 46-47
     why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 hungarian_baseline_used: partial
-references_articles: [38, 87, 96]
+references_articles: [38, 42, '42a', 87, 96]
 referenced_by_articles: []
 status: draft-v1
 ---

@@ -48,7 +48,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Elections and referenda are administered by an independent National Election Commission. The Commission's composition guarantees its independence from political authorities, as set out in a cardinal Act. The drawing of constituency boundaries is conducted by an independent Boundary Commission established under the same Act, on the basis of population and territorial-coherence criteria fixed by this Constitution. Any cardinal Act regulating the electoral system, including constituency boundaries, takes effect no earlier than one year after its promulgation; it may not be amended within twelve months before a general election.
+> Elections and referenda are administered by an independent National Election Commission. The Commission's composition guarantees its independence from political authorities, as set out in a cardinal Act. The drawing of constituency boundaries is conducted by an independent Boundary Commission established under the same Act, on the basis of population and territorial-coherence criteria fixed by this Constitution. Any cardinal Act regulating the electoral system, including constituency boundaries, takes effect no earlier than one year after its promulgation; it may not be amended within twelve months before a general election. The same cycle lock applies to a law regulating local elections, relative to a local election.
 
 ### Drafting instructions
 

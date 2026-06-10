@@ -40,9 +40,13 @@ cross_refs_in: []
 ```
 
 Acknowledges Hungary's history, culture, and people without ethno-religious
-essentialism. Affirms commitment to democracy, the rule of law, human dignity,
-European cooperation, peace, and stewardship of the natural and cultural
-heritage for future generations. Avoids partisan formulations. One page maximum.
+essentialism — including the revolutions of 1848 and 1956 and the democratic
+order established in 1989–1990. Affirms commitment to democracy, the rule of
+law, human dignity, European cooperation, peace, and stewardship of the natural
+and cultural heritage for future generations. Cherishes the bonds with
+Hungarians living beyond the borders in the culture-and-language register (no
+citizenship or territorial content). Avoids partisan formulations. One page
+maximum.
 
 ---
 
@@ -884,6 +888,7 @@ cross_refs_in: [35]
 Foreigners present in Hungary enjoy the fundamental rights set out in this
 Constitution except where rights are expressly reserved to citizens.
 Stateless persons enjoy protection on the basis of international law and law.
+The collective expulsion of foreigners is prohibited.
 
 ```yaml
 id: 35
@@ -905,9 +910,9 @@ cross_refs_in: [34]
 ```
 
 Hungary grants asylum on the conditions set by law and by international
-agreements binding on Hungary. No person may be returned to a country where
-they would face a real risk of persecution or of treatment contrary to
-Article 9.
+agreements binding on Hungary. Every application for asylum is examined
+individually. No person may be returned to a country where they would face a
+real risk of persecution or of treatment contrary to Article 9.
 
 ```yaml
 id: 36
@@ -980,7 +985,9 @@ cross_refs_in: [37, "42a", 74, 75, 95, 100]
 
 Members of the National Assembly are elected for a term of four years by
 universal, equal, direct, and secret suffrage. The electoral system shall be
-proportional or mixed, set out in a cardinal Act.
+proportional or mixed, set out in a cardinal Act. The participation of the
+nationalities living in Hungary in the work of the National Assembly is
+guaranteed, as set out in the cardinal Act.
 
 ```yaml
 id: 39
@@ -1028,9 +1035,10 @@ cross_refs_in: []
 ```
 
 The National Assembly meets in ordinary session as set out in its rules of
-procedure, and may be convened in extraordinary session. Its sittings are
-public; a sitting may be closed only in the cases set out in the rules of
-procedure, by a two-thirds majority of the members present. The rules of
+procedure, and may be convened in extraordinary session; an extraordinary
+session shall be convened at the request of one-fifth of the members. Its
+sittings are public; a sitting may be closed only in the cases set out in the
+rules of procedure, by a two-thirds majority of all the members. The rules of
 procedure are adopted by the National Assembly itself. Decisions are taken by a
 majority of votes cast, except where this Constitution or a cardinal Act
 requires a higher majority.
@@ -1054,7 +1062,8 @@ cross_refs_out: []
 cross_refs_in: ["42a"]
 ```
 
-The National Assembly may establish standing and ad hoc committees. It may
+The National Assembly may establish standing and ad hoc committees, with seats
+reflecting the proportions of the political groups. It may
 appoint committees of inquiry, which have the right to demand information,
 documents, and testimony as set out in a cardinal Act. A committee of inquiry
 shall be established at the request of one-quarter of the members.
@@ -1075,14 +1084,18 @@ primary_sources:
 hungarian_baseline: yes
 length: long
 cross_refs_out: ["42a", 43, 44, 49, 65, 77]
-cross_refs_in: [49]
+cross_refs_in: [49, 95]
 ```
 
 Legislation may be initiated by the Government, any member, a committee, or
 by citizens under the conditions set out in Article 77. Laws are adopted by
 the National Assembly. The President of the Republic promulgates the law
-within fifteen days, or returns it to the National Assembly with reasoned
-objections.
+within fifteen days, or — once per law — returns it to the National Assembly
+with reasoned objections or refers it to the Constitutional Court. One-third
+of the members may likewise refer an adopted law to the Constitutional Court
+before promulgation, decided as a priority matter. Where the President
+neither promulgates nor acts within the fifteen days, the Speaker signs and
+promulgates the law.
 
 ```yaml
 id: 42a
@@ -1103,7 +1116,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [38, 41, 68, 75, 80, 84, 85, 87, 88, 89, 90, 93]
-cross_refs_in: [42]
+cross_refs_in: [42, 95]
 ```
 
 A cardinal Act is a law adopted by a two-thirds majority of all members of
@@ -1395,8 +1408,8 @@ After parliamentary elections, the President proposes a candidate for Prime
 Minister to the National Assembly. The candidate is elected on the absolute
 majority of members. Failing election on three attempts within sixty days, the
 National Assembly is dissolved. The sixty-day duration synthesises the German
-14-day stages and the Spanish two-month outer envelope, and may be refined by
-law.
+14-day stages and the Spanish two-month outer envelope, and may be shortened
+(only) by law.
 
 ```yaml
 id: 54
@@ -1582,7 +1595,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [62]
-cross_refs_in: [59]
+cross_refs_in: [59, 63]
 ```
 
 Judges are appointed for life, until the retirement age set by law. Judges
@@ -1613,6 +1626,9 @@ The administration of the judiciary is conducted by a National Council of
 the Judiciary, composed of judges elected by their peers and additional
 members elected by the National Assembly by a qualified majority. The Council
 appoints judges and decides on their assignment, discipline, and promotion.
+A member elected by the National Assembly remains in office until the
+successor takes office; after a year's vacancy the election threshold falls
+to three-fifths of all members.
 
 ```yaml
 id: 63
@@ -1629,7 +1645,7 @@ primary_sources:
     why: detailed autonomous prosecution
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [62]
+cross_refs_out: [61, 62]
 cross_refs_in: []
 ```
 
@@ -1637,7 +1653,10 @@ The Public Prosecution Service exercises the State's authority to prosecute
 criminal offences and to represent the public interest in proceedings set
 out by law. The Prosecutor General is appointed for a non-renewable term of
 nine years on the nomination of the National Council of the Judiciary,
-subject to confirmation by the National Assembly.
+subject to confirmation by the National Assembly. The Prosecutor General may
+be removed before the end of the term only on the grounds and by the
+procedure applicable to judges (Article 61); the Service exercises its
+functions subject only to the law.
 
 ```yaml
 id: 64
@@ -1706,13 +1725,15 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [65]
+cross_refs_in: [65, 100]
 ```
 
 Justices are elected by the National Assembly by a two-thirds majority, from
-candidates put forward through a judicial or expert nomination process, for a
-non-renewable term of nine years. One-third of the Court is renewed every
-three years. Justices must be jurists of high standing.
+candidates put forward by a nominating body in which judges elected by their
+peers form the majority, for a non-renewable term of nine years. One-third of
+the Court is renewed every three years. Justices must be jurists of high
+standing. A justice remains in office until the successor takes office; after
+a year's vacancy the election threshold falls to three-fifths of all members.
 
 ```yaml
 id: 67
@@ -1840,7 +1861,8 @@ cross_refs_in: [70]
 
 Hungary is divided into municipalities and counties. Each local community
 has a representative body elected by universal, equal, direct, and secret
-suffrage, and a mayor or president of the council elected as set out in law.
+suffrage for a term of five years, and a mayor or president of the council
+elected as set out in law.
 The capital, Budapest, is a municipality that also performs the functions of
 a county; its division into districts is set out in law.
 
@@ -1860,7 +1882,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [73]
-cross_refs_in: [70]
+cross_refs_in: [70, 100]
 ```
 
 Local governments manage local public affairs within their territory,
@@ -1890,8 +1912,9 @@ cross_refs_in: [72]
 ```
 
 Local governments dispose of their own revenues and receive transfers from
-the central budget sufficient to perform their tasks. State supervision of
-local governments is limited to verification of legality.
+the central budget sufficient, as determined under criteria set out in law,
+to perform their tasks. State supervision of local governments is limited to
+verification of legality.
 
 ---
 
@@ -1952,7 +1975,8 @@ established under the same Act, on the basis of population and
 territorial-coherence criteria fixed by this Constitution. Any cardinal Act
 regulating the electoral system, including constituency boundaries, takes
 effect no earlier than one year after its promulgation; it may not be amended
-within twelve months before a general election.
+within twelve months before a general election. The same cycle lock applies
+to a law regulating local elections, relative to a local election.
 
 ```yaml
 id: 76
@@ -1975,15 +1999,19 @@ primary_sources:
     why: mature direct democracy as inspiration, scaled down
 hungarian_baseline: yes
 length: medium
-cross_refs_out: []
+cross_refs_out: [96]
 cross_refs_in: [2, 22]
 ```
 
 A referendum may be initiated by the National Assembly, by the Government,
 or by two hundred thousand registered voters. Referenda may not concern the
 state budget, taxes, ratified international treaties, or the personal status
-of officeholders. A referendum is valid if a majority of valid votes is cast
-and represents at least one-third of the electorate.
+of officeholders; nor may a referendum limit a fundamental right or concern
+the subjects protected by Article 96. A referendum is valid if one answer is
+supported by a majority of the valid votes and by at least one-third of all
+registered voters. The decision of a valid referendum binds the National
+Assembly, for the period and under conditions set out in law, and may not be
+reversed within the same parliamentary term.
 
 ```yaml
 id: 77
@@ -2034,7 +2062,8 @@ cross_refs_in: []
 Public revenues and expenditures rest on principles of legality, equity,
 transparency, and sustainability. The principles of taxation are set by law,
 under which every person contributes according to ability. A law that creates
-or increases a public expenditure shall identify the resources to meet it.
+or increases a public expenditure shall identify the resources to meet it, as
+verified under the procedure set out in law.
 
 ```yaml
 id: 79
@@ -2075,7 +2104,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: ["42a", 78]
+cross_refs_in: ["42a", 78, 100]
 ```
 
 Public debt shall be maintained at a level consistent with sustainability
@@ -2104,7 +2133,8 @@ cross_refs_in: [78]
 
 The National Bank of Hungary is the central bank of the State. It is
 independent in the performance of its mandate, which is set out in law in
-conformity with the obligations of Hungary under European Union law.
+conformity with the obligations of Hungary under European Union law. The Bank
+may not finance public expenditure.
 
 ```yaml
 id: 82
@@ -2133,7 +2163,9 @@ cross_refs_in: [78]
 
 The State Audit Office is the supreme financial and audit body of the
 National Assembly. Its president is elected by a two-thirds majority of the
-members of the National Assembly for a non-renewable term of nine years.
+members of the National Assembly for a non-renewable term of nine years, and
+remains in office until the successor takes office; after a year's vacancy
+the election threshold falls to three-fifths of all members.
 
 ---
 
@@ -2159,10 +2191,13 @@ cross_refs_in: [23]
 ```
 
 The Commissioner for Fundamental Rights protects the fundamental rights of
-persons and investigates complaints against public authorities. The
-Commissioner is elected by the National Assembly by a two-thirds majority
-for a non-renewable term of six years and is independent in the exercise of
-the mandate.
+persons and investigates complaints against public authorities; any person
+may apply to the Commissioner. The Commissioner is elected by the National
+Assembly by a two-thirds majority for a non-renewable term of six years, is
+independent in the exercise of the mandate, reports annually, and may apply
+to the Constitutional Court (the law may not impose prior conditions). The
+Commissioner remains in office until the successor takes office; after a
+year's vacancy the election threshold falls to three-fifths of all members.
 
 ```yaml
 id: 84
@@ -2257,14 +2292,15 @@ primary_sources:
 hungarian_baseline: partial
 length: long
 cross_refs_out: [88, 89, 90]
-cross_refs_in: [24, "42a", 49, 57, 86, 95]
+cross_refs_in: [24, "42a", 49, 57, 86, 88, 95, 100]
 ```
 
 The National Assembly may declare a state of war, a state of emergency, or
 a state of natural disaster, each defined by a cardinal Act. Declarations require a
 two-thirds majority of the members of the National Assembly. Where the
-National Assembly cannot be convened in time, the President may declare a
-temporary state of exception, subject to confirmation within fifteen days.
+Speaker certifies that the National Assembly cannot be convened in time, the
+President may declare a temporary state of exception, which lapses unless
+confirmed within fifteen days by the same two-thirds majority.
 
 ```yaml
 id: 88
@@ -2281,11 +2317,12 @@ primary_sources:
     why: parliament continues in session; no dissolution
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [24, 89]
+cross_refs_out: [24, 87, 89]
 cross_refs_in: [24, "42a", 86, 87]
 ```
 
-During a state of exception, the Government may take measures necessary to
+During a state of exception, the Government may, on the basis of the cardinal
+Act provided for in Article 87, take measures necessary to
 address the emergency, including measures limiting fundamental rights as
 permitted by Article 24. The non-derogable rights set out in Article 24 may
 not be suspended. The National Assembly may not be dissolved during a state
@@ -2312,7 +2349,9 @@ cross_refs_in: ["42a", 87, 88]
 
 The Constitutional Court continues to exercise its full jurisdiction during
 a state of exception. Measures taken during a state of exception are subject
-to judicial review on their conformity with this Constitution.
+to judicial review on their conformity with this Constitution. The
+Constitutional Court decides on the review of a declaration as a priority
+matter.
 
 ```yaml
 id: 90
@@ -2461,7 +2500,7 @@ primary_sources:
     why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [38, 87, 96]
+cross_refs_out: [38, 42, "42a", 87, 96]
 cross_refs_in: []
 ```
 
@@ -2471,10 +2510,12 @@ amendment requires adoption by a two-thirds majority of all members of the
 National Assembly in two successive readings separated by at least sixty
 days. Where an amendment affects the provisions enumerated in Article 96
 (other than to extend their protection), or alters this Article 95, or alters
-Article 38 (electoral system), it shall in addition be submitted to a
-national referendum and is adopted only if approved by a majority of valid
-votes representing at least one-third of the electorate. No amendment may be
-initiated or adopted during a state of exception.
+Article 38 (electoral system), or extends the matters reserved to a cardinal
+Act under Article 42a, it shall in addition be submitted to a national
+referendum and is adopted only if approved by a majority of the valid votes
+and by at least one-third of all registered voters. No amendment may be
+initiated or adopted during a state of exception. An adopted amendment is
+promulgated under Article 42, after the referendum where one is required.
 
 ```yaml
 id: 96
@@ -2492,13 +2533,15 @@ primary_sources:
 hungarian_baseline: no
 length: short
 cross_refs_out: []
-cross_refs_in: [95]
+cross_refs_in: [76, 95]
 ```
 
 The provisions of this Constitution concerning human dignity, the rule of
 law, the democratic and parliamentary character of the State, and the
 review jurisdiction of the Constitutional Court may not be amended in a
-manner that affects their essential content.
+manner that affects their essential content. A provision concerns one of
+these subjects where its amendment would diminish the protection that
+subject enjoys under this Constitution.
 
 ---
 
@@ -2591,7 +2634,7 @@ primary_sources:
     why: institutional bridging plus deadlines
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [38, 47, 65]
+cross_refs_out: [38, 47, 65, 66, 72, 80, 87]
 cross_refs_in: []
 ```
 
@@ -2600,8 +2643,11 @@ existing on the day this Constitution enters into force are set out in a
 transitional constitutional Act adopted with the same majority required for
 the adoption of this Constitution. The transitional constitutional Act shall
 provide for the staggered first appointments to the Constitutional Court
-(Article 65), the first election of the President under this Constitution
-(Article 47), and the first general election of the National Assembly
-(Article 38). It shall also provide for the review, for conformity with this
-Constitution, of the cardinal Acts in force on that day; any such Act not
-confirmed within the period it fixes ceases to have effect.
+(Articles 65 and 66), the first election of the President under this
+Constitution (Article 47), the first general election of the National
+Assembly (Article 38), and the bridging of laws in force that are directed at
+a single named local community (Article 72). It shall also provide for the
+review, for conformity with this Constitution, of the cardinal Acts in force
+on that day; the cardinal Acts that Articles 80 and 87 require are confirmed
+or replaced before entry into force, and any Act not confirmed within the
+period it fixes ceases to have effect.

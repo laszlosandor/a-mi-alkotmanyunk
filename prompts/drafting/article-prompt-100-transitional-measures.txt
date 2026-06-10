@@ -33,6 +33,10 @@ This article belongs to Part XVII — Final and Transitional Provisions.
     - `articles/38-*.md` (Article 38)
     - `articles/47-*.md` (Article 47)
     - `articles/65-*.md` (Article 65)
+    - `articles/66-*.md` (Article 66)
+    - `articles/72-*.md` (Article 72)
+    - `articles/80-*.md` (Article 80)
+    - `articles/87-*.md` (Article 87)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -48,7 +52,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Detailed transitional measures bridging the institutions, offices, and laws existing on the day this Constitution enters into force are set out in a transitional constitutional Act adopted with the same majority required for the adoption of this Constitution. The transitional constitutional Act shall provide for the staggered first appointments to the Constitutional Court (Article 65), the first election of the President under this Constitution (Article 47), and the first general election of the National Assembly (Article 38). It shall also provide for the review, for conformity with this Constitution, of the cardinal Acts in force on that day; any such Act not confirmed within the period it fixes ceases to have effect.
+> Detailed transitional measures bridging the institutions, offices, and laws existing on the day this Constitution enters into force are set out in a transitional constitutional Act adopted with the same majority required for the adoption of this Constitution. The transitional constitutional Act shall provide for the staggered first appointments to the Constitutional Court (Articles 65 and 66), the first election of the President under this Constitution (Article 47), the first general election of the National Assembly (Article 38), and the bridging of laws in force that are directed at a single named local community (Article 72). It shall also provide for the review, for conformity with this Constitution, of the cardinal Acts in force on that day; the cardinal Acts that Articles 80 and 87 require are confirmed or replaced before entry into force, and any Act not confirmed within the period it fixes ceases to have effect.
 
 ### Drafting instructions
 
@@ -71,7 +75,7 @@ primary_sources:
     article: 236-243
     why: institutional bridging plus deadlines
 hungarian_baseline_used: partial
-references_articles: [38, 47, 65]
+references_articles: [38, 47, 65, 66, 72, 80, 87]
 referenced_by_articles: []
 status: draft-v1
 ---

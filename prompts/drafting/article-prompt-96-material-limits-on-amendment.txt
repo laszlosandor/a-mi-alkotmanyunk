@@ -44,7 +44,7 @@ here. Draw from the primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The provisions of this Constitution concerning human dignity, the rule of law, the democratic and parliamentary character of the State, and the review jurisdiction of the Constitutional Court may not be amended in a manner that affects their essential content.
+> The provisions of this Constitution concerning human dignity, the rule of law, the democratic and parliamentary character of the State, and the review jurisdiction of the Constitutional Court may not be amended in a manner that affects their essential content. A provision concerns one of these subjects where its amendment would diminish the protection that subject enjoys under this Constitution.
 
 ### Drafting instructions
 
@@ -65,7 +65,7 @@ primary_sources:
     why: minimal eternity clause (republican form)
 hungarian_baseline_used: False
 references_articles: []
-referenced_by_articles: [95]
+referenced_by_articles: [76, 95]
 status: draft-v1
 ---
 ```
