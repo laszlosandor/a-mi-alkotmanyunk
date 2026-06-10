@@ -10,16 +10,16 @@ primary_sources:
     article: 116(5)
     why: parliament continues in session; no dissolution
 hungarian_baseline_used: partial
-references_articles: [24, 89]
+references_articles: [24, 87, 89]
 referenced_by_articles: [24, '42a', 86, 87]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 88 — Powers during a state of exception
 
-(1) During a state of exception, the Government may take the measures necessary
-to address the emergency. Each measure shall be proportionate to the danger it
-addresses.
+(1) During a state of exception, the Government may, on the basis of the
+cardinal Act provided for in Article 87, take the measures necessary to address
+the emergency. Each measure shall be proportionate to the danger it addresses.
 
 (2) A measure may limit fundamental rights only as permitted by Article 24. The
 non-derogable rights set out in Article 24(3) may not be suspended or limited.
