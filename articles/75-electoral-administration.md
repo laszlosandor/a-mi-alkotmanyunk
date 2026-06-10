@@ -18,7 +18,7 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: [38]
 referenced_by_articles: ['42a', 74]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 75 — Electoral administration and constituency delimitation
@@ -36,4 +36,8 @@ represented and of territorial coherence.
 (4) A cardinal Act regulating the electoral system under Article 38, including
 constituency boundaries, takes effect no earlier than one year after its
 promulgation. It may not be amended within the twelve months before a general
+election.
+
+(5) A law regulating local elections takes effect no earlier than one year after
+its promulgation. It may not be amended within the twelve months before a local
 election.
