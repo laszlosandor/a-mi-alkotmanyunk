@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [78]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 81 — The National Bank of Hungary
@@ -22,3 +22,5 @@ status: draft-v1
 (2) The Bank is independent in the performance of its mandate. Its mandate is
 set out in law, in conformity with the obligations of Hungary under European
 Union law.
+
+(3) The Bank may not finance public expenditure.
