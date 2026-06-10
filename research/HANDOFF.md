@@ -5,7 +5,7 @@ at the end of every session.
 
 ---
 
-## Status: FIRST DRAFT COMPLETE and all human flags resolved (2026-06-09); next: assemble + full audit + adversarial review
+## Status: ASSEMBLED + FULLY AUDITED + ADVERSARIALLY REVIEWED (2026-06-09); next: human triage of adversarial findings → revision round → translation
 
 All 33 per-batch human-decision flags were resolved on 2026-06-09 (see
 DECISIONS "Human flag-resolution round"): twelve articles amended to
@@ -354,6 +354,73 @@ row (Art 55 cabinet cap, deferred per the Batch 2 decision).
    also cites.
 3. **Art 97** — the entry-into-force date is left to the proclamation;
    confirm, or fix a date/mechanism.
+
+## 2026-06-09 — Assembly, full audit, and adversarial review complete
+
+**Assembly.** `constitution.md` is generated from `articles/` by the new
+`scripts/assemble-constitution.py` (idempotent; re-run after any article
+change). Preamble + Parts I–XVII, articles 1–42, 42a, 43–100 verified in
+order.
+
+**Full audit** (`research/reviews/cross-refs-2026-06-09-full.md`). Mechanical
+layers clean via the new `scripts/check-cross-refs.py` (102 units; prose ↔
+frontmatter ↔ regenerated inbound ↔ master document; 0 findings). Judgment
+layers surfaced 7 findings (F1 88(1)↔24(1) basis chain; F2 87(4) confirmation
+majority; F3 100(2)(a) cites 65 vs 66; F4 missing Article 42 promulgation
+backstop — the STYLE-example Speaker rule; F5 missing amendment-promulgation
+rule in 95; F6 53(3) "refined by law" wording; F7 72(3) transition for
+pre-existing single-community laws → transitional-Act checklist). Lower-law
+compatibility reviewed part-by-part; all intended supersessions trace to
+logged decisions.
+
+**Adversarial review** — seven personas, seven files
+(`research/reviews/adversarial-{A–G}-2026-06-09.md`), top findings:
+
+- **A (constitutional lawyer):** 96/95(3) "provisions concerning" hands the
+  Court amendment-gatekeeping with no metric; 88(1) basis chain (=F1); 24(1)
+  names no legitimate aims; 42a(3) boundary doctrine missing; 76(5) binding
+  effect temporally/materially open.
+- **B (authoritarian, 51%):** two-thirds-office vacancy veto game (no
+  deadlock/holdover rule); the referendum as plebiscite engine (no rights
+  exclusion, low quorum, unbounded binding effect); 53(3) formation clock
+  "refined" by ordinary law; rules-of-procedure majority control + no
+  minority convening right; local electoral rules left to bare majority.
+- **C (opposition):** 42a list expandable by 2/3 amendment **without
+  referendum** (add 42a to the 95(3) triggers); Article 66 nomination gate
+  has no anchored gatekeeper; local elections unprotected; nationality
+  participation vanished; no minority pre-promulgation referral.
+- **D (citizen):** law-type opacity (cardinal vs ordinary); Article 24
+  abstraction; Part III promise-then-"set out in law" pattern; 76(4)
+  referendum math needs the one-quantity rewording; renumber 42a in the
+  final consolidation.
+- **E (Venice):** Article 63 — PG removal entirely unregulated + no
+  functional-independence statement (top finding of the whole review);
+  collective-expulsion ban and individual-assessment guarantee missing
+  (P4-4 ECHR); 87(4) machinery under-specified; judicial-council detail one
+  level too low; nationality-participation retrogression (FCNM Art 15).
+- **F (economist):** Article 80 is an empty shell if the cardinal Act never
+  passes (default rule or transitional instruction needed); 73
+  unfunded-mandate litigation unpriced; Part III justiciability creep; 78(3)
+  has no verifier; no monetary-financing bar in 81.
+- **G (historian):** 1848/1956 absent from the Preamble; "regained" in the
+  1989–90 clause asserts a false golden age ("established"); total
+  beyond-the-borders silence is the most attackable gap (one
+  cultural-solidarity sentence, no citizenship/territory content); the
+  Article 99 continuity-over-renewal default must be chosen consciously;
+  borrowings needing translation care (Boundary Commission, duties
+  framing).
+
+**Convergent clusters for the revision round (multiple personas + audit):**
+(1) referendum hardening — 76(3) rights/96-core exclusion + bounded binding
+effect [A5+B2+E]; (2) emergency machinery — 88(1) basis chain, 87(4)
+certification/confirmation, priority CC review of declarations [F1+F2+A2+E3];
+(3) two-thirds-office deadlock/holdover rule [B1+G4]; (4) 66 nominating-body
+anchoring [C2+E4]; (5) 42a → 95(3) trigger [C1]; (6) local-election
+protection [B5+C3]; (7) PG removal/independence [E1]; (8) nationality
+participation [C4+E5]; (9) Preamble identity items [G1–G3]; (10) one-sentence
+mechanical fixes — Speaker backstop (F4), amendment promulgation (F5), 53(3)
+wording, 76(4)/95(4) rewording, 83(4) conditions floor, collective-expulsion
+ban (E2).
 
 ## Recommended drafting order
 
@@ -1411,28 +1478,29 @@ inbound/outbound mismatches across 102 articles. It fixed 5 missing out-edges
 (35→9, 42→77, 57→86/87, 74→22, 79→43) and regenerated every `cross_refs_in`;
 `CROSS-REFS.md` and the drafting prompts were regenerated to match.
 
-**The first draft is complete** — all 102 units (Preamble + Articles 1–100 +
-42a) drafted and committed across Batches 1–6; see the dated sections above.
-The drafting phase of `prompts/drafting/RUNNER.md` is closed. Next actions, in
-order (RUNNER §§3–4):
+**The post-draft phase of RUNNER §§3–4 is complete** (2026-06-09): the master
+document is assembled and script-generated; the full audit is clean on every
+mechanical layer with 7 judgment findings surfaced; the seven-persona
+adversarial review is done, with its findings consolidated into ten
+convergent clusters (see the section above). Next actions, in order:
 
-1. **Assemble `constitution.md`** from `articles/` (Preamble, Parts I–XVII in
-   SKELETON order) — the master-document limb of the full audit.
-2. **Full cross-reference audit** at draft-complete scope: the mechanical
-   reference resolution is already clean (cross-refs-2026-06-09-batch6.md);
-   what remains is **lower-law compatibility** (no article invalidates
-   ordinary law that should survive Article 98) and the assembled document.
-3. **Adversarial review** (`prompts/workflow/adversarial-review.txt`) — seven
-   personas. The 2026-06-09 flag-resolution round narrowed its queue to the
-   items the human expressly deferred to it: the **Art 93 shielding clause**
-   (the shield-vs-eternity-core interaction); the remaining **Part XIV
-   gaps** — Joint Committee substitute parliament, numeric duration caps,
-   criminal liability for emergency abuse (the electoral moratorium is now
-   in Art 90(3)). Everything else in the old flag lists is decided.
-4. ~~Resolve the per-batch flags~~ — **done 2026-06-09**: all 33 flags
-   decided; twelve articles at draft-v2; SKELETON and prompts regenerated;
-   candidate-additions closed.
-5. Then the **Hungarian translation phase** (PLAN §6) and the public website
+1. **Human triage of the adversarial findings** — walk the ten clusters (and
+   the per-persona open-question lists) the way the 2026-06-09
+   flag-resolution round walked the batch flags: accept / reject / defer
+   each. Note the two items the human already deferred TO this review now
+   return with persona verdicts: the Art 93 shielding clause (persona E:
+   **not required** — primacy via 93(2) suffices; record the omission as
+   deliberate) and the remaining Part XIV gaps (persona E presses the 87(4)
+   machinery; the Joint Committee and criminal-liability clause drew no
+   independent persona support beyond the first-pass file).
+2. **Revision round** — apply accepted fixes (draft-v3 where text changes),
+   SKELETON edits + prompt regeneration, re-run
+   `scripts/check-cross-refs.py` and `scripts/assemble-constitution.py`,
+   consistency log.
+3. **Brief the transitional-Act checklist** (now: F7 single-community-law
+   bridge; first NCJ composition; office-clock staggering; G4
+   continuity-over-renewal record; F1-econ Stability-Act confirm-or-replace).
+4. Then the **Hungarian translation phase** (PLAN §6) and the public website
    (`site/ARCHITECTURE.md`).
 
 If revising the structure further: edit `research/SKELETON.md`, then re-run
