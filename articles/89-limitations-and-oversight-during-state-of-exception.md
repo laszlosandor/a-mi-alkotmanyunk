@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: ['42a', 87, 88]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 89 — Limitations and oversight during a state of exception
@@ -24,3 +24,6 @@ a state of exception.
 
 (3) Measures taken during a state of exception are subject to judicial review of
 their conformity with this Constitution.
+
+(4) The Constitutional Court decides on the review of a declaration of a state
+of exception as a priority matter.
