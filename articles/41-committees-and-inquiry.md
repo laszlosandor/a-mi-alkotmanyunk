@@ -12,12 +12,14 @@ primary_sources:
 hungarian_baseline_used: partial
 references_articles: []
 referenced_by_articles: ['42a']
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 41 — Committees and powers of inquiry
 
-(1) The National Assembly may establish standing and ad hoc committees.
+(1) The National Assembly may establish standing and ad hoc committees. The
+seats on committees reflect the proportions of the political groups in the
+National Assembly.
 
 (2) The National Assembly may set up committees of inquiry. A committee of inquiry
 has the right to require information, documents, and the testimony of witnesses,
