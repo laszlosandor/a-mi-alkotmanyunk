@@ -1,0 +1,114 @@
+# Translation brief — Article 69: Effects of decisions of the Constitutional Court
+
+## Task
+
+Translate **Article 69 (Effects of decisions of the Constitutional Court)** into Hungarian, producing
+`translation/69-constitutional-court-decisions.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 69")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v2)
+
+### Output
+
+`translation/69-constitutional-court-decisions.md` — frontmatter copied from the original plus
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-69): translate Effects of decisions of the Constitutional Court`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 69
+title: Effects of decisions of the Constitutional Court
+part: IX — The Constitutional Court
+primary_sources:
+  - country: DE
+    article: 94(2)
+    why: binding effect on all authorities
+  - country: ES
+    article: 164
+    why: clear distinction between general and inter partes effect
+hungarian_baseline_used: partial
+durability: final/binding Mainstream; dissent publication ES Art 164 model (topic 07)
+references_articles: []
+referenced_by_articles: [67]
+status: draft-v2
+---
+
+## Article 69 — Effects of decisions of the Constitutional Court
+
+(1) The decisions of the Constitutional Court are final and binding on all public
+authorities and on all persons. No appeal lies against them.
+
+(2) Where the Constitutional Court finds that a law is contrary to this
+Constitution, the law ceases to have effect on the day the decision is published.
+The Court may instead set a different date or determine other temporal effects.
+
+(3) A justice may attach a dissenting or concurring opinion to a decision. The
+opinion is published with the decision.
+````

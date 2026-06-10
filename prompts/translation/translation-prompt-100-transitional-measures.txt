@@ -1,0 +1,134 @@
+# Translation brief — Article 100: Transitional measures
+
+## Task
+
+Translate **Article 100 (Transitional measures)** into Hungarian, producing
+`translation/100-transitional-measures.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 100")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v2)
+
+### Output
+
+`translation/100-transitional-measures.md` — frontmatter copied from the original plus
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-100): translate Transitional measures`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 100
+title: Transitional measures
+part: XVII — Final and Transitional Provisions
+primary_sources:
+  - country: PT
+    article: Articles 292-299
+    why: detailed transitional regime
+  - country: ES
+    article: Transitional Provision 9
+    why: staggered first appointments to the Constitutional Court
+  - country: PL
+    article: 236-243
+    why: institutional bridging plus deadlines
+hungarian_baseline_used: partial
+durability: the TRANPROV flip-trigger resolved as designed obsolescence — the separate-Act vehicle is the migration target; sunset clause Austria-58-backed (topic 15)
+references_articles: [38, 47, 65, 66, 72, 80, 87]
+referenced_by_articles: []
+status: draft-v2
+---
+
+## Article 100 — Transitional measures
+
+(1) Detailed transitional measures bridging the institutions, offices, and laws
+existing on the day this Constitution enters into force are set out in a
+transitional constitutional Act. That Act is adopted with the same majority
+required for the adoption of this Constitution.
+
+(2) The transitional constitutional Act provides, in particular, for:
+
+(a) the staggered first appointments to the Constitutional Court (Articles 65
+and 66);
+
+(b) the first election of the President of the Republic under this Constitution
+(Article 47);
+
+(c) the first general election of the National Assembly (Article 38); and
+
+(d) the bridging of laws in force that are directed at a single named local
+community (Article 72).
+
+(3) The Act also provides for the review of the cardinal Acts in force on that
+day for their conformity with this Constitution. The cardinal Acts that
+Articles 80 and 87 require are confirmed or replaced before this Constitution
+enters into force. A cardinal Act not confirmed within the period the
+transitional constitutional Act fixes ceases to have effect.
+
+(4) The transitional constitutional Act fixes the duration of its measures and
+ceases to have effect when they have been carried out.
+````

@@ -252,6 +252,10 @@ Relevant work is published by multiple teams in their orbit — co-author lists 
 2. Identify the *mechanism* each source uses — not just the wording.
 3. Rewrite in English in plain modern constitutional prose, adjusting the mechanism for Hungarian legal, demographic, and cultural facts.
 4. Record in the `inspired_by` block: (i) source, (ii) what was borrowed, (iii) what was adapted and why, (iv) provision-durability bucket from §3b.
+   *(Implemented in the article files as the `primary_sources` frontmatter
+   (i–ii, with `why` carrying iii in brief) plus a per-article `durability:`
+   field (iv, added 2026-06-10); the full borrowed/adapted narrative lives in
+   the per-article DECISIONS entries rather than in the article files.)*
 5. Translate to Hungarian per §6.
 
 ---
@@ -522,6 +526,16 @@ Do not draft later articles until Phase 1 is settled.
 
 **Key question:** What belongs in the unamendable core? At minimum: human dignity (Art. 2), EU membership (Art. 3), the democratic republic, the separation of powers, and the rights enforcement mechanism.
 
+> **Resolved during drafting (2026-06):** Article 96 protects human dignity,
+> the rule of law, the democratic and parliamentary character of the State,
+> the separation of the branches of state power (added 2026-06-10, CS-9/T-9),
+> and the Constitutional Court's review jurisdiction. **EU membership was
+> deliberately excluded** from the core (triage decision 2026-06-10: zero peer
+> precedent; membership is constitutionally anchored in Art 93(1) and shielded
+> by the Art 95(3) referendum trigger instead). This paragraph's "at minimum"
+> list is therefore superseded by DECISIONS — do not re-add EU on its
+> authority.
+
 ---
 
 ## 9. Landing site (Cloudflare Pages)
@@ -649,7 +663,7 @@ preamble_rate = (latest["preamble"]
                    .sort_index())
 
 # Cross-tab with country score
-weights = pd.read_csv("research/country-weights-extract.csv")  # name → score
+weights = pd.read_csv("research/country-weights-extract.csv")  # name → score (generated 2026-06-10 by CS-10; created from the §2c table)
 m = latest.merge(weights, left_on="country", right_on="name", how="left")
 weighted = (m.groupby("preamble")["score"].mean(),
             m.groupby("preamble").size())
@@ -726,7 +740,13 @@ research/nature/szászi.pdf                         (preprint)
 research/nature/tyner.pdf                          (preprint)
 ```
 
-All are already in `.gitignore` and untracked. If any of them were committed in early history, rewrite history before going public:
+In addition, two files committed in early history must be stripped before
+going public: `research/weighing/country_SCI.csv` (commit `f9b7d5a`) and
+`data/chronology/ccpcce_v6.csv` (untracked as of 2026-06-10 but present in
+history); the tracked `.DS_Store` files were removed the same day. Use
+`scripts/strip-history.sh`, which wraps the recipe below with pre-flight
+checks. If any of the others were committed in early history, rewrite history
+before going public:
 
 ```bash
 git filter-repo --path research/weighing/country_SCI.csv --invert-paths

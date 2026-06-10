@@ -3,13 +3,15 @@
 Every defined term used in the constitution. Drafting sessions consult this
 file before introducing a term and update it when introducing a new one.
 
-The Hungarian column will be populated during the translation phase.
+The Hungarian column is filled but unverified: the translation phase's first
+session checks every rendering against the 1989/2011 reference texts
+(`prompts/translation/RUNNER.md`, step 1) before any article is translated.
 
-| Term | English definition | Hungarian (TBD) | Appears in |
+| Term | English definition | Hungarian (to verify) | Appears in |
 |------|-------------------|-----------------|------------|
 | Hungary | The sovereign State whose constitution is set out in this document. | Magyarország | passim |
 | the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az Állam | passim |
-| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a Nép | 2, 37, 76 |
+| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a Nép | 2, 37 |
 | this Constitution | The present document, in force from the date of its entry into force. | ez az Alkotmány | passim |
 | the Republic | Hungary as a parliamentary republic; equivalent to "Hungary" but emphasizing its form. | a Köztársaság | 1, 47 |
 | the Government | The cabinet of ministers led by the Prime Minister; the executive branch in its collective capacity. | a Kormány | passim |
@@ -18,13 +20,14 @@ The Hungarian column will be populated during the translation phase.
 | the Prime Minister | The head of the Government. | a Miniszterelnök | passim |
 | Minister | A member of the Government heading a ministry. | miniszter | 52, 54, 55 |
 | the Constitutional Court | The supreme body of constitutional interpretation. | az Alkotmánybíróság | passim |
+| justice | A member of the Constitutional Court; distinguished from a judge of the ordinary courts. | alkotmánybíró | 65, 66, 69 |
 | the Curia | The supreme judicial body of the ordinary court system. | a Kúria | 60 |
 | the Public Prosecution Service | The body exercising state prosecution authority. | az Ügyészség | 63 |
 | the Prosecutor General | The head of the Public Prosecution Service. | a Legfőbb Ügyész | 63 |
 | the National Bank of Hungary | The central bank of the State. | a Magyar Nemzeti Bank | 81 |
 | the State Audit Office | The supreme financial and audit body. | az Állami Számvevőszék | 82 |
 | the Commissioner for Fundamental Rights | The constitutional ombudsman. | az Alapvető Jogok Biztosa | 83 |
-| the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 62 |
+| the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 61, 62, 63 |
 | the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 75 |
 | Hungarian citizen | A natural person holding Hungarian citizenship. | magyar állampolgár | passim |
 | person | A natural person, including citizens, foreigners, and stateless persons present in Hungary, except where context restricts the term. | személy | passim |
@@ -34,13 +37,19 @@ The Hungarian column will be populated during the translation phase.
 | transitional constitutional Act | The implementing Act under Article 100, adopted with the majority required to adopt this Constitution (not the ordinary two-thirds cardinal-Act majority); it bridges institutions, offices, and laws and reviews the cardinal Acts in force for conformity. | átmeneti alkotmányerejű törvény | 100 |
 | state of exception | A state of war, state of emergency, or state of natural disaster declared under Article 87. | különleges jogrend | 87, 88, 89, 90 |
 | referendum | A direct vote of the People on a question of public importance, conducted under Article 76. | népszavazás | 76 |
-| legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 42, 77 |
-| local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 70, 71, 72, 73 |
-| Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés Elnöke | 42, 48 |
+| legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 77 |
+| local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 70, 71 |
+| Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés Elnöke | 40, 42, 48, 87 |
 | nationalities living in Hungary | Communities of Hungarian citizens identifying with a non-Hungarian national or ethnic community recognised under this Constitution and the law. | a Magyarországon élő nemzetiségek | 5, 84 |
 | municipality | The basic unit of local self-government in Hungary. | település | 71 |
 | county | The intermediate tier of local self-government in Hungary, between the municipality and the State. | megye | 71 |
 | Boundary Commission | The independent body responsible for the drawing of constituency boundaries. | Választókerületi Bizottság | 75 |
+| registered voter | A Hungarian citizen entered in the electoral register under law. | választójogosult | 76, 77 |
+| political group | A group of members of the National Assembly formed under its rules of procedure. | képviselőcsoport | 41 |
+| general election | The election of all the members of the National Assembly under Article 38. | általános választás | 46, 53, 75, 90 |
+| national assets | The property of the State and of local governments, as defined by law. | nemzeti vagyon | 82 |
+| promulgation | The official signing and publication of an adopted law or amendment, under Article 42. | kihirdetés | 42, 75, 97 |
+| proclamation | The instrument by which the adoption of this Constitution is declared, setting its entry into force (Article 97). | kihirdetési nyilatkozat | 97 |
 
 ## Notes on terminology
 

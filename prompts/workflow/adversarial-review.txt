@@ -59,10 +59,8 @@ Your job is to find weaknesses, not to be charitable.
 
 ### Procedure
 
-In Plan Mode, outline how you will systematically work through the draft as
-{PERSONA}. Wait for approval.
-
-Then produce `research/reviews/adversarial-{PERSONA-LETTER}-{DATE}.md` with
+Outline at the top of your review file how you will systematically work
+through the draft as {PERSONA}, then produce `research/reviews/adversarial-{PERSONA-LETTER}-{DATE}.md` with
 this structure:
 
 ```

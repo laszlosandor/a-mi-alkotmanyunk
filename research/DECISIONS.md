@@ -1,7 +1,9 @@
 # DECISIONS
 
 Append-only log of non-obvious drafting decisions. Each entry: date, decision,
-short rationale. Newest at the bottom.
+short rationale. Newest at the bottom. Dated sections are append-only once a
+later-dated section exists below them; the newest section may be edited while
+its working round is still open.
 
 When a drafting session faces a non-trivial choice, the choice and its reason
 go here so future sessions don't re-litigate it.
@@ -361,3 +363,1047 @@ four below were the standing open questions; pass-2 now informs each (see the
 
 Further candidate additions surfaced by pass-2 but not adopted are tracked in
 `research/candidate-additions.md` for per-article resolution during drafting.
+
+---
+
+## 2026-06-08 — Batch 1 drafting decisions
+
+Decisions taken while drafting the Batch 1 anchor articles (Article 24; the
+Constitutional Court family, Articles 65–69; the foundations, Articles 1–3),
+following `research/HANDOFF.md`. One sub-entry per article; non-obvious choices
+only.
+
+**Article 24 (general limitations).** Rendered the EU-Charter-Art-52 /
+Switzerland-Art-36 four-part test as two paragraphs: (1) legal basis + legitimate
+aim + necessity + proportionality; (2) the essential-content guarantee as a
+stand-alone sentence, for emphasis — it is the load-bearing anti-salami-slicing
+safeguard (first-pass §1.15, §2.3, "the single most durable rights-protection
+mechanism in the corpus"). The non-derogable floor (paragraph 3) is written to
+bind **both** Article 87 (declaration) **and** Article 88 (emergency powers), so
+the floor constrains the powers article directly, not merely the declaration.
+Did **not** import the German Art 19(1) general-law / citation (*Zitiergebot*)
+requirements, to stay within the SKELETON summary; surfaced in HANDOFF as an
+available strengthening for human decision.
+
+**Article 65 (Constitutional Court status).** Added a one-sentence independence
+guarantee ("independent and bound only by this Constitution") to the SKELETON's
+minimal status sentence — independence is the defining quality of a
+constitutional court (first-pass §5b lists it among the composition essentials).
+"Bound only by this Constitution" (not "and the law") is deliberate: the Court
+reviews ordinary law against the Constitution, so it cannot be subordinate to it.
+Introduced **justice** as the GLOSSARY term for a member of the Constitutional
+Court (vs *judge* for the ordinary courts), resolving the standing GLOSSARY note.
+
+**Article 66 (election and term of justices).** Wrote in the three load-bearing
+safeguards HANDOFF flagged as CCP-invisible: the **two-thirds** National-Assembly
+majority, the **thirds staggering** (one-third every three years), and the
+**judicial/expert nomination gate**. Added an explicit anti-bypass sentence — the
+National Assembly "may not elect a person who has not been so nominated" — to
+close the 2010–14 capture failure mode in which a nominating committee the
+majority controlled could be ignored (first-pass §3c). Kept the SKELETON's
+"jurist of high standing" and did **not** import numeric age/experience
+thresholds (first-pass §5b floated 45+/20 years) or incompatibility rules; those
+are left to law and flagged in HANDOFF. The **initial** staggered terms for the
+first Court are a transitional matter for Article 100, not Article 66.
+
+**Article 67 (jurisdiction).** Enumerated the SKELETON's jurisdiction heads
+(conformity of laws and of other legal acts; individual complaint; inter-organ
+disputes; party constitutionality; a catch-all for matters the Constitution
+confers — which carries presidential removal under Article 51 without a
+back-reference, keeping outbound refs = [68, 69]). Added a **jurisdiction-floor
+clause** (paragraph 2): law may *add* powers (Germany Art 93, "floor not
+ceiling") but the constitutionally conferred powers "may not be withdrawn or
+curtailed by law" (Bulgaria Art 149) — the precise textual answer to the 2013
+Fourth-Amendment budget/tax jurisdiction strip and the project's central CC
+abuse-resistance fix (first-pass §3e, §5b). Did **not** fix abstract-review
+standing (wide opposition standing / one-fifth of members) or ex-ante review;
+both are left to the Article 68 cardinal Act and flagged in HANDOFF.
+
+**Article 68 (procedure and access).** Put the individual complaint at
+constitutional rank (final court/administrative decision + exhaustion of ordinary
+remedies, per the SKELETON) and added a lock: the cardinal Act setting procedure
+"may not deny the right of individual complaint" — so the procedural Act cannot
+hollow out the complaint the way the 2011 reform abolished the *actio popularis*
+(first-pass §5b). The "cardinal Act" reference is generic (the matter is on the
+Article 42a closed list, 42a→68); the article carries no outbound article
+reference, per the SKELETON map. It satisfies STYLE's bar on by-reference-only
+provisions because the substance (the complaint right) is stated, not merely
+delegated.
+
+**Article 69 (effects of decisions).** Faithful rendering of the SKELETON.
+Annulment takes effect on publication "unless the Court determines a different
+date or other temporal effects," giving the Court explicit power to defer or
+modulate effects (*pro futuro* annulment, transitional grace periods) — Spain
+Art 164, German practice. Dissent-opinion publication (first-pass §7 Q6, Spain
+Art 164) was not added; flagged in HANDOFF.
+
+**Article 1 (the State and its form).** Synthesised the convergent
+state-definition core (Germany Art 20 + Austria Art 1 + Estonia Art 1):
+independent, democratic, parliamentary republic, rule of law, inviolable human
+dignity. Retained **both** limbs of the Slovakia-Art-1 neutrality clause —
+ideology *and* religion (per the 2026-05-28 decision); the ideology limb is a
+near-unique minority choice, kept deliberately as a PLAN §7 anti-capture device.
+Rendered the SKELETON's "indivisibility" as "a single and indivisible State" in
+the **sovereignty** sense (one, non-appropriable sovereign authority — see
+Article 2), distinct from the territorial/irredentist reading hungarian-baseline
+§1 warns against. The standing open question "indivisible vs the codeable
+'unitary' (37% EUw)" is left for the human and flagged in HANDOFF. Used
+"independent" (not "sovereign") in Article 1 because sovereignty is the subject
+of Article 2.
+
+**Article 2 (sovereignty).** Faithful rendering of the SKELETON (Germany Art
+20(2) + Poland Art 4): direct exercise through referendum (cross-referenced to
+Article 76) and indirect exercise through elected representatives. Kept the
+anti-appropriation sentence to the summary's terms ("No body and no person may
+appropriate the exercise of sovereign authority"); did not add the Polish "or
+exercise it without constitutional authority" extension.
+
+**Article 3 (rule of law and constitutional supremacy).** Rendered the SKELETON's
+three propositions (supremacy; binding force on all branches; inconsistent acts
+void) and added paragraph (4) naming the Constitutional Court (Articles 65, 67)
+as the guarantor of conformity — the cross_refs_out [65, 67] require the
+reference, and it makes supremacy enforceable rather than merely declaratory.
+Added "and act within the limits of the powers it confers on them" to paragraph
+(2), the Germany Art 20(3) legality principle. Did **not** insert a stand-alone
+**separation-of-powers** clause (Poland Art 10 / Portugal Art 111), strongly
+recommended by structure-of-government first-pass §3/§10b but absent from the
+Batch-1 SKELETON summaries; flagged in HANDOFF for a human placement decision
+(Article 1 or Article 3).
+
+---
+
+## 2026-06-09 — Batch 2 drafting decisions (core institutions)
+
+Decisions taken while drafting Batch 2 — the National Assembly (37–46, incl. 42a),
+the President (47–51), the Government (52–58). One sub-entry per article where a
+choice was non-obvious. Drafted inline, serially, per `prompts/drafting/RUNNER.md`.
+
+**Article 37 (Assembly status/composition).** Spelled out the free mandate as "not
+bound by any instruction" (DE Art 38, IT 67) — the standard content of "exercise
+their mandate freely." "One hundred and ninety-nine members" matches the STYLE
+institutional example.
+
+**Article 38 (election/term).** Rendered the SKELETON's "proportional or mixed" as
+"proportional, or mixed with a proportional element," locking a **proportional
+floor** against a majoritarian rewrite (first-pass §3c; pass-2 logs this as a
+Defensible-minority, deliberate counter to the split post-communist trend).
+Suffrage principles cross-referenced to Art 74 (which carries the full
+universal/equal/direct/free/secret set); Art 38 lists the four named in its
+summary. Electoral-system detail referred to "a cardinal Act" generically (the
+reservation sits on the Art 42a closed list, 42a→38; no outbound ref, per the map).
+
+**Article 39 (member status / immunity).** Wrote in the **five-sixths** waiver
+threshold (Sweden IG Ch 4 Art 12 / Finland §30; the HANDOFF-flagged safeguard) so a
+bare majority cannot strip an opponent's immunity. Moved the summary's "so that a
+bare majority cannot…" rationale out of the article text (commentary → DECISIONS)
+per STYLE. Added the non-impedance protection (para 4, DE Art 48(2)) — squarely the
+"prohibition of impedance" the SKELETON's own primary-source rationale names —
+slightly beyond the one-paragraph summary; logged here as a conscious,
+source-grounded addition.
+
+**Article 40 (sessions/quorum/rules).** Added a quorum rule (a valid decision needs
+a majority of members present) to fulfil the article's titled scope, which the
+summary left implicit. Did **not** add an explicit public-sittings clause (`PUBMEET`
+84% EUw, a pass-2 candidate) — flagged for human.
+
+**Article 41 (committees/inquiry).** Committees of inquiry given the
+information/document/testimony powers (`INVEXE` 62% EUw; HU currently lacks it — a
+move to the EU norm). Did **not** add the German Art 44 minority-trigger
+(one-quarter of members may compel an inquiry), a strong opposition-oversight
+feature beyond the summary; flagged for human.
+
+**Article 42 (legislative process).** Implemented the no-absolute-veto design: the
+President promulgates within fifteen days, or — once per law — either returns it
+with reasoned objections (re-adoption by the National Assembly overrides, with no
+special majority, so there is no absolute veto; first-pass §8; pass-2 notes a
+supermajority override is unique to Poland) or refers it to the Constitutional
+Court for pre-promulgation review (the cross_refs_out [65] link; Ireland Art 26 /
+Portugal model, structure first-pass §4b/§11). The summary names only the political
+return; the CC-referral limb is written in to honour the SKELETON's own 42→65
+cross-reference. Initiator list reformatted as lettered items; citizens' initiative
+routed to Article 77.
+
+**Article 42a (cardinal Acts).** Faithful rendering of the SKELETON's closed list —
+the project's central anti-entrenchment device. Threshold is two-thirds of **all**
+members (not "of those present", the lower 2011 bar). Wrote the states-of-exception
+entry as "Articles 87, 88, 89, and 90" (rather than the summary's "87 to 90" range)
+so the cross-reference audit resolves each target. The two negative sentences (no
+other matter cardinal; no reserved matter by ordinary law) are kept verbatim — they
+are the load-bearing closure.
+
+**Article 43 (budget).** Faithful; the rollover rule (DE Art 111 / Romania Art 138)
+is scaled to each month. Detailed rules referred to Article 79.
+
+**Article 44 (treaties).** President represents and concludes (`HEADFORN` 83% /
+`TREATINI_1` 64% EUw); the National Assembly ratifies treaties touching fundamental
+rights, the public finances, or matters reserved to legislation (DE Art 59(2);
+`TREATAP_4` 70% EUw). Place of treaties in the legal order referred to Articles
+91–92. (Pass-2 hostile-witness: the Netherlands moved treaty initiation off the head
+of state in 2002 — the one genuine peer repeal; SKELETON keeps "President
+concludes," with Government control secured through the Article 50 countersignature.)
+
+**Article 45 (oversight).** Faithful; rendered the summary's "must respond" as
+"shall reply" (STYLE bars "must"). Added interpellations alongside questions (the
+standard EU oversight toolkit, legislature §3f). Other mechanisms referred to
+Articles 56–57.
+
+**Article 46 (dissolution).** Conditional dissolution only — "only in the cases set
+out in this Constitution," the post-1990 EU norm (structure §6, executive §10).
+Paragraph 3 adds two safeguards: no dissolution during a state of exception
+(DECISIONS 2026-05-18) and none while an Article 56 no-confidence vote is pending
+(Spain Art 115). The specific triggers live in Articles 53 (failed formation) and 56;
+46 references the presidential power (49) and the no-confidence link (56) per the map.
+
+**Article 47 (President status/election) — EXCEEDS SUMMARY; FLAGGED FOR HUMAN.** The
+one-paragraph summary says only "elected by the National Assembly for a term of five
+years" and is **silent on the election majority**. An indirectly-elected presidency
+decided by simple majority is the capture point the structure research flags (§4a:
+"Hungary's current text requires only a simple majority … structurally this is a
+point of capture"). I wrote in a **two-thirds** requirement with an
+**absolute-majority fallback from the third ballot** (Italy Art 83; head-of-state
+§4b), parallel to the Constitutional Court (Art 66) and the project's "two-thirds for
+key offices" principle (DECISIONS 2026-05-18 — though that entry did not name the
+President). This **exceeds the summary**: confirm the threshold, and note the human
+may prefer the Greek Art 32 *dissolution-on-deadlock* alternative to the
+absolute-majority fallback. Kept "represents the unity of the nation" from the
+summary; "nation" here is the **civic** political-community sense — the translation
+must use the civic register (GLOSSARY: "a Nép", not the ethno-cultural "a nemzet").
+Indirect election retained as the deliberate rival-mandate choice (DECISIONS
+2026-05-18 / 2026-06-08).
+
+**Article 48 (term/replacement).** Faithful; single re-election; the Speaker of the
+National Assembly acts during vacancy or incapacity. Split the acting-President
+sentence to meet the 30-word cap.
+
+**Article 49 (President's powers).** Enumerated the ceremonial/reserve toolkit per
+the summary, cross-referenced to promulgation (42), treaties (44), dissolution (46),
+countersignature (50), and emergency (87). **Decree power deliberately omitted**
+(`HOSDEC`, the most-stripped HoS power, net-negative post-1990; DECISIONS 2026-06-08
+omissions-vindicated). Pardon limited to individual cases (general amnesty is the
+legislature's).
+
+**Article 50 (countersignature).** Centralised the countersignature-exemption list
+in this article (German Art 58 approach), **by description rather than article
+number**, so the outbound-reference set stays empty per the map. The exempt acts are
+the President's own guardianship checks (PM proposal, dissolution, return/refer a
+law, convene, address). Did **not** add the Norway Art 31
+personal-liability-for-unconstitutional-countersignature clause (executive §15.2.9) —
+flagged for human.
+
+**Article 51 (removal).** Constitutional-Court-tried impeachment on a two-thirds
+National-Assembly initiative, for grave constitutional violation or a serious offence
+— the durable EU-republic model (executive §5.1; DECISIONS 2026-06-08 Art 51
+architecture). Added the standard interim **suspension** by the Court while
+proceedings are pending (DE Art 61(2)). References 65, 67.
+
+**Article 52 (Government status).** Faithful; the Government conducts the executive
+functions and consists of the Prime Minister and Ministers, detailed in 54/55.
+
+**Article 53 (Government formation).** President proposes; election by an absolute
+majority of all members; three attempts within sixty days, else dissolution (the
+synthesised window — German 14-day stages + Spanish two-month envelope; the
+explanatory note is kept here, not in the article text, per STYLE). The formation
+window is refinable by **ordinary** law (downgraded from cardinal, DECISIONS
+2026-06-08). **Accepted the caretaker-government candidate-addition** (paragraph 4;
+executive §15.2.10; the `candidate-additions.md` row): the outgoing Government
+continues, on ordinary administration only, until the successor takes office — a
+genuine continuity gap every formation needs. The candidate-additions row is removed.
+
+**Article 54 (Prime Minister).** Wrote the *Richtlinienkompetenz* in full (DE Art 65,
+the named source): the PM determines the general guidelines, within which each
+Minister runs their ministry — the executive research's recommended formulation
+(§8.5; "Hungary's current Art 18 is weaker"). Per the summary, the PM appoints and
+dismisses Ministers directly.
+
+**Article 55 (Ministers).** Faithful. The numeric cabinet-cap candidate-addition
+(Ireland 7–15; executive §15.2.1) is **not adopted** in draft-v1 — it is a pure
+import with no Hungarian precedent, and the specific number is a policy choice for
+the human; the `candidate-additions.md` row is **retained** and flagged in HANDOFF.
+
+**Article 56 (constructive no confidence).** The German Art 67 gold standard (elect
+a successor by an absolute majority → the Prime Minister resigns → the successor
+takes office). Added the proposal threshold (the motion names the successor and needs
+one-fifth of members; executive §15.2.4) and the German Art 68 companion (the PM may
+stake a confidence vote; if it is refused and no successor is elected, the President
+may dissolve — the 56→46 link the map requires; executive §7.4 insists the two pair).
+
+**Article 57 (Government powers).** Directs domestic and foreign policy, the civil
+administration, and the armed forces (subject to 86/87). Regulatory power within the
+limits of law, with an explicit subordination clause ("a regulation may not conflict
+with a law"), closing the decree-with-force-of-statute vector (executive §15.2;
+pass-2 Defensible-minority on coded regulation).
+
+**Article 58 (civil service).** Faithful; merit, professionalism, political
+neutrality. (Pass-2: the merit limb reads 19% EUw only because `CIVIL` under-measures
+the equal-access principle — Defensible-minority, kept.)
+
+---
+
+## 2026-06-09 — Batch 3 drafting decisions (rights)
+
+Decisions taken while drafting Batch 3 — fundamental rights (7–23), social/economic/
+cultural rights (25–32), and duties & citizenship (33–36). Article 24 (the general
+limitation clause) was drafted in Batch 1. **Limitation-reference pattern:** each
+Part II article closes with a short reference to Article 24 (its `cross_refs_out`);
+non-derogable rights (7, 9, 13, 21) instead reference Article 24 as the floor that
+shields them. This matches the SKELETON cross-reference design and the STYLE
+limitation example.
+
+**Article 7 (dignity).** DE Art 1 — inviolable, State duty to respect and protect;
+all rights flow from dignity (the Sólyom "invisible constitution" lineage, baseline
+§5b). Dignity stated as **absolute** (may not be restricted); the Article 24 link is
+the non-derogable floor, not a limitation — consistent with Article 24(3).
+
+**Article 8 (equality).** Full grounds list per the SKELETON, **including sexual
+orientation, gender identity, and age** — each a deliberate forward-signalling /
+abuse-resistance choice that pass-2 flags as sub-bar or uncoded (sexual orientation
+8% EUw, age 8%, gender identity not a CCP category). The standing open question (keep
+explicit vs move gender identity to "other status") is carried for the human. Added
+the DE Art 3.2 substantive-equality limb (State promotes equality in practice).
+Grounds kept as a conventional inline enumeration (lettering 14 grounds would be
+aberrant).
+
+**Article 9 (life/integrity).** Life + integrity of person and mind; torture and
+inhuman-treatment bar (ECHR Art 3); **explicit death-penalty prohibition** (improves
+HU `CAPPUN`=96). Non-derogable (Article 24 floor).
+
+**Article 10 (liberty).** Liberty + security; deprivation only on a legal
+basis/procedure; the habeas guarantees (informed promptly, prompt judicial review,
+counsel) → Article 20; limitation → Article 24.
+
+**Article 11 (privacy).** Private and family life, home, correspondence; searches and
+surveillance only by law and, where required, by judicial order; data protection →
+Article 12; limitation → Article 24.
+
+**Article 12 (data protection).** Right to data protection; processing only on
+consent or another lawful basis; independent supervisory authority → Article 84
+(hardening the DPA's independence against a repeat of C-288/12). **No Article 24
+reference** — the lawful-basis rule is data protection's own limitation framework and
+the SKELETON map routes 12→84 only (CCP-uncoded; first-pass governs).
+
+**Article 13 (conscience/religion).** Inner freedom (thought/conscience/religion/
+belief, incl. change of conviction) + manifestation (worship/teaching/practice/
+observance); **religious neutrality + separation + equal rights, no tiered
+recognition** (Slovenia Art 7 frame; answers the ECtHR *Magyar Keresztény* ruling and
+PLAN §7); **conscientious objection** named (the 2026-06-08 D3 addition). Distinguished
+derogability precisely (ECHR Art 9 / 15(2)): manifestation is limitable per Article
+24; the inner freedom is non-derogable. This refines the flat Article 24(3) listing —
+the inner freedom is what the emergency floor shields.
+
+**Article 14 (expression/media).** Expression in any form; press/media freedom +
+pluralism; **no prior censorship** (improves HU `CENSOR`=3); journalistic-source
+protection; public-broadcasting independence; **access to data of public interest**
+(D3, `INFOACC`, the fastest-spreading provision in the topic). Limitation → Article 24.
+
+**Article 15 (assembly).** Peaceful, unarmed; notification — not permission — for
+public assemblies (DE Art 8); limitation → Article 24.
+
+**Article 16 (association).** Form/join associations incl. parties and trade unions,
+no prior authorization; dissolution of criminal/unconstitutional associations only by
+a court (DE Art 9); limitation → Article 24.
+
+**Article 17 (movement).** Lawfully-present persons move and reside freely; citizens
+leave and return (DE Art 11, PL 52); limitation → Article 24.
+
+**Article 18 (property).** Property guaranteed; "entails obligations; its use shall
+also serve the public good" (DE Art 14(2) — preferred over the 2011 "social
+responsibility" wording, baseline §7); expropriation in the public interest, by law,
+against prompt and adequate compensation; inheritance guaranteed. **Compensation
+standard flagged:** the summary's "adequate" is an 8%-EUw coded standard (pass-2); the
+EU mode is "fair/just", then "full" — carried for the human. Limitation → Article 24.
+
+**Article 19 (occupation).** Free occupation + economic activity; forced-labour bar;
+right to work → Article 27; limitation → Article 24.
+
+**Article 20 (fair trial).** Access + fair/public hearing + independent tribunal,
+with the courts set out in Articles 59–60; criminal guarantees (informed of charge;
+legal assistance, incl. free aid where justice requires; examine witnesses; reasoned
+decision; ECHR Art 6); effective remedy (ECHR Art 13 / DE 19(4)); limitation →
+Article 24. Presumption of innocence lives in Article 21, not duplicated here.
+
+**Article 21 (legality).** *Nullum crimen / nulla poena* (a law in force defining the
+act); no heavier penalty + *lex mitior*; presumption of innocence. Non-derogable
+(Article 24 floor). Improves HU `WOLAW`=2.
+
+**Article 22 (political rights).** Citizen vote/candidacy → electoral principles
+(Article 74); **voting age "not higher than eighteen"** — the resolved open question
+(`VOTEMIN`=1, 73% EUw, the only ≥66%-EUw candidate addition in the pass-2 corpus;
+phrased as a floor to preserve a future 16-year EP franchise; DECISIONS 2026-06-08
+D1); equal access to public office (DE Art 33); participation incl. the referendum
+(Article 76).
+
+**Article 23 (petition / good administration).** Petition + complaints with a
+reasoned reply (DE Art 17); good administration (EU CFR Art 41); the Commissioner for
+Fundamental Rights → Article 83.
+
+**Article 25 (education).** **Universal** ("every person") — restoring the universal
+formulation that HU XI had narrowed to citizens (social-economic §3e); free
+compulsory primary; access to secondary/higher on the basis of ability; academic and
+scientific-research freedom. Self-contained (no cross-refs).
+
+**Article 26 (health).** Health-protection right; accessible health-care system;
+public-health and safe-environment promotion (IT Art 32 framing). Self-contained.
+
+**Article 27 (work).** Free work/occupation → Article 19; **restored the explicit
+just-remuneration right** (DECISIONS 2026-06-08 B3 — the 2011 text dropped what the
+1949 text carried) plus rest/leisure and unfair-dismissal protection; full employment
+pitched as a **state duty** (the Finnish/German register, B3 latitude — avoids the
+justiciability paradox); collective labour rights (organize/bargain/industrial
+action). The strike-restricted-personnel carve-out (judges/military/essential
+services; social-economic §7) was **not** added — flagged for human.
+
+**Article 28 (social security).** A social-security system; a **principle-level**
+contingency list (old age, disability, sickness, parenthood, unemployment) with terms
+in law (pass-2: parenthood support is the churniest welfare clause, so a principle
+list + details-to-law is the right altitude); solidarity + personal contribution.
+State-duty register (DE Art 20(1) *Sozialstaat*).
+
+**Article 29 (marriage/family) — ABUSE-RESISTANCE CORE.** Marriage and the family are
+protected **without any definition** — the PLAN §7 / social-economic §4e/§7
+requirement: do **not** constitutionalize a gendered *or* genderless definition; the
+forms are left to ordinary law so social consensus can move without
+constitutional-amendment machinery (DE Art 6 / PL Art 18). This discards the 2011 Art
+L "man and woman" clause (and is in tension with no peer EU constitution that
+*textually* defines marriage). Parental right + duty; best interests → Article 30.
+
+**Article 30 (child).** Child's care/protection (FI 6(3), child as an individual);
+best-interests-as-primary-consideration (CRC Art 3); → family, Article 29.
+
+**Article 31 (disabilities/elderly).** Autonomy, participation, inclusion + dignity
+(the CRPD register; PT 71–72, ES 49–50); equal protection → Article 8.
+
+**Article 32 (environment).** State duty (natural environment, biodiversity, cultural
+heritage, present and future generations — retains the HU "common heritage"
+intergenerational framing); individual right to a healthy environment; individual
+duty + **polluter-pays** (HU XXI(2) retained per social-economic §4g). DE Art 20a +
+FR Environmental Charter blend.
+
+**Article 33 (citizenship).** Descent + naturalization by law (DE 116 / PL 34 —
+standard *ius sanguinis*, no ethnic category; the diaspora cultural-affinity question
+is left out of this legal-status clause, per misc §3); anti-arbitrary-deprivation + no
+involuntary loss for birthright citizens; **non-expulsion** (D2, `CITDEP`=2); → Art 6.
+**Discards the 2011 15th-Amendment dual-national citizenship-stripping clause** —
+incompatible with EU citizenship (*Rottmann*, *Tjebbes*) and the 1961 Statelessness
+Convention.
+
+**Article 34 (foreigners).** Foreigners enjoy the fundamental rights except those
+expressly reserved to citizens (the protective default, consistent with Art 24(4));
+stateless protection by international law; → asylum, Article 35.
+
+**Article 35 (asylum).** Asylum on conditions in law + binding international
+agreements; **non-refoulement** → Article 9; → foreigners, Article 34. Conditions
+referred to international law — does **not** constitutionalize a restrictive migration
+policy; discards the 2011 7th-Amendment "no settlement of foreign populations" clause
+(PLAN §7).
+
+**Article 36 (civic duties).** Loyalty to the Constitution + laws (every person);
+contribution to public burdens **according to ability** (ability-to-pay, the HU
+framing); defence duty under law. Discards the 2011 `BUILDSOC` build-society duty
+(already SKELETON-omitted, misc §6).
+
+---
+
+## 2026-06-09 — Batch 4 drafting decisions (specialized institutions)
+
+Decisions taken while drafting Batch 4 — the judiciary (59–64), local government
+(70–73), elections and direct democracy (74–77), public finances (78–82), and
+oversight bodies (83–85). One sub-entry per article where a choice was
+non-obvious. A batch-wide rule applied throughout: **only Articles 75, 80, 84,
+and 85 may refer detail to a cardinal Act** (the Article 42a closed list);
+every other Batch 4 article refers detail to ordinary law.
+
+**Article 59 (judicial power).** Added the Sweden IG Ch. 11 Art. 3 **functional
+independence** clause (no authority may direct the decision of an individual
+case; no authority other than a court may distribute cases among judges) on top
+of the summary's personal-independence clause — first-pass §3g calls combining
+the two "joint best practice", and case allocation is a named abuse vector the
+2011 NJO single-director design exploited. Source-grounded addition beyond the
+summary; flagged in HANDOFF.
+
+**Article 60 (court structure).** Specialized courts "including administrative
+justice" may be established **only within** the single court structure — the
+textual bar against a parallel apex court (the abandoned 2018 separate
+administrative high court). Added "Extraordinary courts may not be established"
+(IT Art 102; also the German Art 101 tradition; present in Hungary's 1989
+text). Did **not** give the Curia the uniformity-of-case-law function — left to
+law to avoid constitutionalizing the contested uniformity-complaint mechanism.
+
+**Article 61 (status of judges).** Kept the summary's "retirement age set by
+law" but added the **phase-in rule**: a law lowering the retirement age applies
+only to judges appointed after its entry into force — the first-pass §3i
+minimum answer to the 2012 forced-retirement purge (C-286/12) without fixing a
+number in the text. The pass-2 open question (constitutionalize the age itself,
+37.8% EUw) remains for the human — the phase-in is the floor, not the ceiling.
+Removal/suspension/transfer/sanction requires a decision **by a court or by the
+National Council of the Judiciary** (DE Art 97 / IT Art 107 register), closing
+the "procedures set out in law" loophole the summary alone would have left.
+
+**Article 62 (administration of the judiciary).** Wrote in that the peer-elected
+judges **form the majority of the Council** (the European norm — IT 2/3, SI
+6/11, HR 7/11; the Polish 2017 lesson is that the mode of selection must be
+constitutional, the summary's "elected by their peers" + the majority rule
+closes it). Rendered the summary's "qualified majority" for lay members as the
+project-standard **two-thirds of all the members**. Added the
+**anti-concentration sentence** ("The administration of the courts may not be
+concentrated in a single official") — the precise anti-NJO device; first-pass
+§3j finds the single-director model in no comparator. Did **not**
+constitutionalize Council size or term lengths (left to law).
+
+**Article 63 (Public Prosecution Service).** Faithful implementation of the
+2026-06-08 reconciliation decision: nomination by the National Council of the
+Judiciary, confirmation by the National Assembly, **nine years, non-renewable**
+(supersedes the 2/3-election model; hungarian-baseline §5b). No express
+independence clause beyond the appointment insulation — the Service acts under
+law; adding an autonomy clause (PT Art 219) would exceed the summary; noted for
+the adversarial review.
+
+**Article 64 (legal profession).** Faithful, minimal: independence +
+self-regulation under conditions set by law. CCP has no variable for the legal
+profession; first-pass governs.
+
+**Article 70 (local self-government principle).** Faithful, with the
+2026-06-08 D3 subsidiarity sentence (IT Art 118) as its own paragraph.
+
+**Article 71 (local authorities) — Budapest candidate-addition ACCEPTED in
+minimal form.** The `candidate-additions.md` Budapest special-status row is
+resolved by one dual-status sentence (the Vienna model, AT Art 108): Budapest
+is a municipality that also performs county functions; districts to ordinary
+law. Rationale: the summary's "Hungary is divided into municipalities and
+counties" leaves the capital structurally unplaced — Budapest fits neither
+category under current law, so silence would be a genuine gap, not a deferral.
+The row is deleted; the SKELETON 71 summary should gain the sentence (flagged
+in HANDOFF for regeneration). A fuller special-status article was **rejected**:
+anti-targeting (72(3)), connectivity (73(2)), and legality-only supervision
+(73(3)) already carry the abuse-resistance load for the capital. Also added
+"The municipality is the basic unit of local self-government" (SK Art 64; this
+is the GLOSSARY definition stated in the text).
+
+**Article 72 (local powers).** Faithful; carries the two D3 adoptions —
+boundary-change consent and the Japan-Art-95 anti-targeting rule. The local
+**ordinance power** (SK Art 68 / PL Arts 87+94, first-pass roster item 8) is
+**not** added — beyond the summary; flagged in HANDOFF for human decision.
+
+**Article 73 (local finances/supervision).** Two source-grounded sharpenings
+of the summary, both logged: (i) the **connectivity rule** stated expressly —
+a law conferring a new task shall provide the resources to perform it (FR
+Art 72-2 / PL Art 167(4) / EE Art 154(2); first-pass calls it the
+highest-yield abuse-resistance clause in the topic — unfunded mandates were
+the post-2011 pattern); (ii) the Greek Art 102 second limb — supervision "may
+not impede their initiative or freedom of action" — added to the legality-only
+rule so legality review cannot be stretched into policy review. Court
+protection of self-government (PL Art 165) and the EU-citizen local franchise
+are **not** added (beyond summary; the franchise is EU-treaty-locked anyway);
+flagged in HANDOFF.
+
+**Article 74 (electoral principles).** Faithful; carries the full five-element
+formula (universal, equal, direct, free, secret — DE Art 38). The "free"
+element lives here, not in Article 38, whose summary lists four and defers to
+74 — the layering is deliberate.
+
+**Article 75 (electoral administration).** Faithful rendering of the
+2026-05-28 reconciliation design (NEC + Boundary Commission + cycle floor).
+The constituency criteria the summary says are "fixed by this Constitution"
+are stated in paragraph (3): equality of the population represented +
+territorial coherence (IE Art 16.2 "due regard to population" tradition). The
+deliberate-minority status of the constitutional commission (20% EUw vs the
+72% "leave it to organic law" majority) is already logged (2026-06-08).
+
+**Article 76 (referendum).** Two source-grounded sharpenings, both from the
+Hungarian baseline the SKELETON names as primary source: (i) on a
+two-hundred-thousand-voter initiative the National Assembly **shall order**
+the referendum (the mandatory limb, FL Art 8(1) structure — without it the
+citizens' initiation right in paragraph (1) would be decorative); (ii) **the
+decision of a valid referendum binds the National Assembly** (the 1989
+Art 28/C tradition; presupposed by Article 2's "direct exercise of
+sovereignty" and by the validity quorum — a non-binding result needs no
+quorum). Exclusions and the majority + one-third-of-electorate validity rule
+rendered exactly per the summary. No outbound cross-reference, per the map.
+
+**Article 77 (citizens' initiative).** Faithful: agenda-setting only (AT/FI
+model) — consider on the merits within six months, reply with reasons; not
+binding. The pass-2 Ukraine-2004 single-peer removal is noted as below the
+flip-flop bar (HANDOFF 2026-06-01).
+
+**Article 78 (public-finance principles).** Faithful; carries the D3
+funding-identification rule (IT Art 81). "Taxes may be imposed only by law"
+states the universal legality principle the summary's "principles of taxation
+are set by law" implies. The Portugal Art 105 secret-funds ban (first-pass
+§7(J)) is **not** added — the transparency principle in (1) covers the ground
+at the constitutional altitude; flagged in HANDOFF. **No tax/pension cardinal
+reservation anywhere in Part XII** — the first-pass §7(F) narrowing of
+Hungary's Art 40 is implemented by omission (taxation is ordinary law,
+referendum-excluded per Article 76(3)).
+
+**Article 79 (state budget).** Faithful; detail to **ordinary law** per the
+2026-06-08 A1 downgrade (budget mechanics off the cardinal list). The
+"Detailed rules" sentence is attached to a substantive paragraph, not
+free-standing, to respect the STYLE bar on reference-only provisions.
+
+**Article 80 (public debt) — fiscal-council candidate REJECTED from the
+text.** The `candidate-additions.md` advisory-fiscal-council row is resolved:
+**not constitutionalized**. An advisory monitoring body can be established by
+the Article 80 cardinal Act itself; writing a new body into the Constitution
+would expand SKELETON, and the 2011 lesson cuts against constitutional fiscal
+gatekeepers (the veto Budget Council was the EU outlier — first-pass §3.6).
+Row deleted; flagged in HANDOFF for confirmation. The summary's "qualified
+majority" for invoking a debt exception is rendered as **a majority of all
+the members** of the National Assembly (the IT Art 81 / DE Art 115 / ES
+Art 135 escape-clause cluster); two-thirds was rejected because letting
+one-third of members block crisis borrowing would weaponize the brake —
+noted for human confirmation. No numeric ceiling (stock rules are the
+"problematic" durability bucket — HU's own 50% has been in escape mode since
+adoption; first-pass §3.3, §7(B)).
+
+**Article 81 (National Bank).** Faithful: independence + mandate-in-law in
+conformity with EU obligations (`BANKGOAL`=90, the modal EU choice — the
+explicit price-stability mandate (CZ/PL, 8% EUw) stays in law; pass-2 topic 13
+§5 open question recorded, not adopted). Governor appointment and term left
+to law, per the summary's silence.
+
+**Article 82 (State Audit Office).** Kept the summary's **twelve-year**
+non-renewable two-thirds-elected presidency (AT Art 122 source) — the
+first-pass §7(E) / pass-2 preference for nine years + rotation is **not**
+silently substituted; the 12-vs-9 question is carried in HANDOFF as the
+standing open flag. Added the **judicial-independence analogue** for the
+president and auditors (DE Art 114 — first-pass calls it the strongest
+reusable SAI-independence design), plus the audit-scope and public-reports
+sentences (universal SAI content; the summary's bare "supreme financial and
+audit body" would otherwise fail the STYLE substantive-content bar).
+
+**Article 83 (Commissioner for Fundamental Rights).** Three source-grounded
+additions to the summary, each the comparative minimum for an effective
+ombudsman (first-pass §3d, §5b): (i) the **access right** — any person may
+apply to the Commissioner (PL Art 80, mirrored by Article 23's complaint
+route); (ii) **annual reporting** to the National Assembly (near-universal);
+(iii) **standing to apply to the Constitutional Court** under conditions in
+law — Hungary's current arrangement, which first-pass calls "the minimum for
+an effective ombudsman"; dropping it would degrade existing ordinary law that
+should survive. Written without article numbers so the out-edge set stays
+empty per the map (the Article 50 technique). The Austrian collegial-board
+alternative (3 members, proportional nomination) was **not** adopted — the
+summary fixes the single-Commissioner model; noted for adversarial review.
+
+**Article 84 (specialized commissioners).** Faithful: Slovenia-Art-159-style
+authorisation, but by **cardinal Act** per the Article 42a(f) reservation;
+enumerated fields (children, nationalities, personal data) + independence.
+The data-protection limb answers Article 12's inbound reference and the
+C-288/12 independence vector; the DPA's design stays in the cardinal Act.
+
+**Article 85 (independent regulatory authorities).** Faithful to the
+deliberate thin reframe (permissive + independence-guaranteed) that misc
+pass-2 recorded: the constitutional text neither mandates a media regulator
+(16% EUw, the NMHH capture vector) nor forbids one. The **anti-capture
+composition design** (PT Art 39 co-option + AT proportional nomination +
+staggered terms — first-pass §3h calls this the strongest combination) is
+left to the cardinal Act and carried in HANDOFF as the highest-stakes open
+design question in the topic.
+
+---
+
+## 2026-06-09 — Batch 5 drafting decisions (system-level provisions)
+
+Decisions taken while drafting Batch 5 — defence and emergency (86–90),
+international law and EU (91–94), the late foundations (4–6), and the
+Preamble. One sub-entry per article where a choice was non-obvious.
+
+**Article 86 (armed forces).** Faithful; "civilian command" stated as the
+principle without naming a commander-in-chief — the pass-2 open question
+(`COMCHIEF` 76% EUw names the HoS; the DE Art 65a civilian-minister cluster
+is 16%) is left for the human; naming no office keeps both routes open in
+law. Government direction is already in Article 57(2).
+
+**Article 87 (declaration of states of exception).** Three choices: (i) the
+tier definitions go to a **cardinal Act**, not ordinary law — the SKELETON
+summary's "defined by law" is reconciled against the Article 42a(h)
+reservation (the framework of states of exception is on the closed list; the
+summary should be touched up — flagged in HANDOFF). (ii) Added the
+**specificity rule** (declaration states grounds, territorial scope,
+duration — CZ Constitutional Act 110/1998 Art 5; first-pass §3d.9 "forces
+transparency at the moment of declaration"). (iii) The flat **two-thirds
+declaration threshold** is retained as the deliberate stricter-than-any-peer
+choice (DECISIONS 2026-06-08 C4). The three-tier consolidation of the 2011
+six-tier structure is per the 2026-05-18 decision (first-pass §3d.1).
+
+**Article 88 (emergency powers).** Faithful to the design pass-2 vindicated
+("necessary … as permitted by Article 24" removes Hungary's `EMOTHER_3`
+all-necessary-measures and `EMOTHER_4` HoS-decree residues). Added an express
+**proportionality sentence** (first-pass shared pattern §3a.6 — FI/SI/HR/PL/
+LT/GR; also implicit in Article 24(1)). 88(3) adds "continues to sit" to the
+no-dissolution bar (ES Art 116(5) pairs them); the bar deliberately restates
+Article 46(3) — both summaries carry it; identical substance, no divergence.
+
+**Article 89 (oversight during emergency).** Added "The courts continue to
+function" (PT Art 19 — courts retain full powers) alongside the summary's
+Constitutional Court clause, so ordinary judicial protection is covered, not
+only constitutional review. Written without article numbers (empty out-edge
+set per the map); the Court's jurisdiction-floor in Article 67(2) does the
+anti-stripping work. The first-pass Joint-Committee (DE Art 53a) substitute
+parliament was **not** added — a structural innovation beyond every Part XIV
+summary; flagged in HANDOFF as the known remaining gap for adversarial
+review.
+
+**Article 90 (termination).** Added the **renewal-by-same-procedure rule**
+("prolonged only by a new declaration, adopted in the same manner as the
+first" — ES Art 116 renewal logic): with 87(3)'s mandatory duration, every
+prolongation re-runs the two-thirds gate, which is the abuse lever the
+HANDOFF safeguards list names. Numeric maximum durations per tier are left
+to the cardinal Act (42a(h)); the Polish 90-day post-emergency electoral
+moratorium was **not** added (beyond summary); both flagged in HANDOFF.
+
+**Article 91 (international law).** Faithful; the milder `CUSTLAW2`=1 rank
+("form part of the legal order") per the 2026-06-08 B2 decision. Added the
+**good-faith performance sentence** (the 1989/2011 Q-cikk "ensures harmony"
+tradition rendered in plain prose; pacta sunt servanda) — without it the
+article would state reception but no duty of compliance.
+
+**Article 92 (treaties) — treaty-review candidate REJECTED from the text.**
+The `candidate-additions.md` pre-ratification-treaty-review row (FR Art 54 /
+ES Art 95 / RO Art 11(3); `TREATRVW` 49% EUw, a near-even split) is resolved:
+**not constitutionalized**. Batch 1 already deferred ex-ante review to the
+Article 68 cardinal Act (Article 67's jurisdiction floor is a floor, not a
+ceiling — law may *add* prior treaty review). Row deleted; flagged in HANDOFF
+for confirmation. The article renders the summary's precedence-over-
+ordinary-law rule with the "in accordance with their terms" qualifier intact.
+
+**Article 93 (EU membership).** Faithful to the summary and the 2026-05-18
+decisions: **no constitutional-identity reservation** (deliberate; the Court
+may develop doctrine case by case), two-thirds consent for further
+competence transfers, National-Assembly participation per the Article 42a(i)
+cardinal Act. One sharpening: the opening sentence states membership as a
+fact ("Hungary is a member of the European Union" — FI §1 / SE Ch 1 §10
+foundational register), which the summary's "participates in" implies; this
+makes withdrawal a constitutional question, not a statutory one. The
+Ireland-29.4.6°-style **shielding clause** (first-pass §4.3.C) was **not**
+added — beyond the summary; flagged in HANDOFF as the one identified gap for
+the adversarial review's EU-law persona.
+
+**Article 94 (international cooperation).** Faithful one-sentence rendering;
+the value list (peace, justice, human rights, rule of law, environment) is
+the summary's, unaltered.
+
+**Article 4 (symbols, capital, holidays).** The coat of arms is named as
+"its historical coat of arms, as described in law" — the text neither
+describes the heraldry nor mentions the crown, avoiding the 2011 register
+while keeping the 1990 consensus arms through ordinary law (the A1 downgrade:
+heraldic detail is **ordinary**, not cardinal). The anthem named as the
+Himnusz without naming its author (named figures are the 0%-EUw Avowal
+register; naming the work is the FR Art 2 *La Marseillaise* convention). The
+three national holidays listed per the summary (15 March, 20 August,
+23 October — the established set; their content left undescribed).
+
+**Article 5 (languages).** Faithful; minority-language *conditions* to law
+(the Estonia §51-style residency threshold is statutory altitude — first-pass
+§7; no named-language list, avoiding the Croatia closed-list problem).
+"Recognizes and supports Hungarian Sign Language" renders the summary without
+the 2011 "part of Hungarian culture" framing.
+
+**Article 6 (citizenship principles).** 6(1) repeats Article 33(2)'s
+anti-arbitrary-deprivation sentence verbatim — the SKELETON's deliberate
+principle/detail split (reciprocal 6↔33 edges); divergent wording would
+invite interpretive mischief. Protection abroad rendered "including during
+their stay abroad" (PL Art 36 register).
+
+**Preamble.** Composed to the first-pass §12 recipe and the 2026-06-08
+resolutions, eight clauses, one page: (i) **civic enacting subject** — "We,
+the citizens of Hungary" (CZ model; a deliberate, genre-bound exception to
+STYLE's third-person rule, logged here — operative articles remain
+third-person); (ii) **God omitted** (the resolved open question — the Polish
+symmetric formula was the fallback, not used); (iii) history held to three
+restrained clauses — a thousand years of statehood (no named kings, no Holy
+Crown doctrine), the twentieth-century dictatorships (the Latvia
+both-dictatorships precedent, rendered without naming regimes), and the
+1989–90 democratic renewal (the DE completed-fact register) — respecting the
+`PREVCOND` high-churn warning; (iv) **nationalities as constituent parts of
+the political community** — the established Hungarian concept
+(államalkotó tényezők), civic-compatible since the subject is already the
+citizenry; (v) **belonging clause** — "the home of all who live in it" (the
+ZA mechanism, adapted); (vi) explicit **EU membership** clause; (vii)
+**future-generations stewardship** (natural environment + cultural
+heritage); (viii) enactment "through our freely elected representatives"
+(CZ). No motto, no "social market economy" (still open, not preamble
+material), no programmatic policy content.
+
+---
+
+## 2026-06-09 — Batch 6 drafting decisions (closing provisions)
+
+**Article 95 (amendment procedure).** Faithful to the 2026-05-28 layered
+design; two renderings to note: (i) the referendum quorum (95(4)) mirrors
+Article 76(4)'s phrasing ("majority of the valid votes … at least one-third
+of the electorate") for internal consistency, while remaining a free-standing
+rule — the amendment referendum does not route through Article 76 and the two
+articles are deliberately uncoupled (no cross-reference); (ii) the
+"other than to extend their protection" ratchet carve-out from the summary
+is kept, so strengthening the Article 96 core needs no referendum but
+weakening it always does.
+
+**Article 96 (eternity clause).** The four protected subjects are named **by
+matter, not by article number** ("the provisions of this Constitution
+concerning…") — protection attaches to substance wherever it sits, so a
+renumbering amendment cannot strip it; this also keeps the out-edge set
+empty per the map. "Essential content" deliberately echoes Article 24(2):
+the eternity clause is the amendment-level analogue of the
+essential-content guarantee. **EU membership is not added to the core** (0
+peers, the pass-2 "untested" bucket) — the standing defer-to-human question
+is carried in HANDOFF, unresolved by drafting.
+
+**Article 97 (entry into force/repeal).** Faithful; the repeal names "the
+Fundamental Law of Hungary of 2011 and its amendments" — the express-repeal
+model (ES Final Provisions), avoiding any implied-survival argument.
+
+**Article 98 (continuity of legislation).** Faithful one-sentence rendering
+of the non-contradiction principle (laws survive to the extent not contrary
+— the 2026-05-18 foundational decision operationalized at the transition).
+
+**Article 99 (continuity of officeholders).** Faithful; "whichever is
+sooner" cuts both ways by design — it prevents transition-day purges (terms
+are honoured) and prevents holdover entrenchment (new-Constitution
+designation ends the old mandate).
+
+**Article 100 (transitional measures) — sunset candidate ACCEPTED in minimal
+form.** The last substantive `candidate-additions.md` row (sunset /
+anti-accretion, first-pass §5.9, the one candidate with quantitative backing
+— Austria's 58 amendments) is resolved by paragraph (4): the transitional
+constitutional Act fixes the duration of its measures and ceases to have
+effect when they are carried out. The conformity-review-with-lapse (D3) is
+rendered with the lapse stated in the text ("ceases to have effect"), not
+left to the Act. 100(2) is "in particular" (non-exhaustive) so the Article
+66 rotation, Article 82, and Article 83 first-appointment clocks ride the
+same Act without new cross-references. The cabinet-cap row (Art 55) remains
+the one deliberately open candidate row, per the Batch 2 decision.
+
+---
+
+## 2026-06-09 — Human flag-resolution round (all six batches)
+
+Every flag carried in HANDOFF's Batch 1–6 lists was put to the human, one
+question per flag, and decided. Outcomes, in flag order. Twelve articles
+changed to **draft-v2**; thirteen SKELETON summaries were edited and the
+prompts regenerated.
+
+**Confirmed as drafted (no change):** Art 1 "single and indivisible" (the
+sovereignty reading governs); Art 66 "jurist of high standing" without
+numeric eligibility or incompatibility list; Art 47 Italian election model
+(2/3, absolute-majority fallback from the third ballot); Art 50 without the
+Norwegian countersignature-liability clause; the six Batch 2 source-grounded
+additions (39, 46, 51, 53, 54, 56); Art 8 full explicit grounds list (incl.
+sexual orientation, gender identity, age); Art 13 derogability split — and
+Art 24(3)(c) stays as written, the split being the authoritative gloss; Art
+27 without a strike carve-out (Art 24 suffices); Art 29 marriage protected
+without definition; the Batch 3 discard/restoration bundle; Art 61 phase-in
+only (no constitutional retirement age); Art 80 absolute-majority debt
+escape + no constitutional fiscal council; the Art 62/59/63 judiciary
+additions and the Art 63 no-autonomy-clause restraint; the Batch 4 smaller
+bundle (72/73/78 omissions; 76/83 additions; single Commissioner); Art 86
+names no commander-in-chief; Art 4 symbols restraint; the Preamble as
+composed (no God formula; three history clauses); Art 96 eternity core
+WITHOUT EU membership; Art 95(4) one-third referendum quorum.
+
+**Rejected and closed:** Art 55 numeric cabinet cap — the last
+candidate-additions row is closed as rejected; cabinet size is for ordinary
+law, and a ministerial cap without covering deputy ranks is cosmetic.
+
+**Deferred to the adversarial review (explicitly):** Art 93 shielding
+clause (the shield-vs-eternity-core interaction goes to the EU-law and
+constitutional-lawyer personas); the Part XIV Joint Committee, numeric
+duration caps, and criminal-liability clause (the electoral moratorium was
+adopted instead — see below).
+
+**Adopted — twelve draft-v2 amendments:**
+1. **Art 3(2)** — separation-of-powers clause ("State power is exercised by
+   separate legislative, executive, and judicial branches, which check and
+   balance one another"); placed in Art 3, not Art 1.
+2. **Art 24(1)** — general-law rule appended ("A law limiting a fundamental
+   right shall apply generally and not to a single case" — DE Art 19(1)
+   first limb); the *Zitiergebot* was rejected. Paragraph numbering
+   unchanged, so 88(2)'s "Article 24(3)" citation is unaffected.
+3. **Art 68(2)** — abstract-review standing floor: one-fifth of members,
+   the President, the Government, or the Commissioner for Fundamental
+   Rights; the cardinal Act may widen but not narrow (68(3)).
+4. **Art 69(3)** — dissenting/concurring opinions permitted and published
+   (ES Art 164).
+5. **Art 40(2)** — public sittings; closure only per the rules of
+   procedure by two-thirds of members present (`PUBMEET` 84% EUw).
+6. **Art 41(3)** — one-quarter minority inquiry trigger (DE Art 44).
+7. **Art 18(3)** — expropriation compensation "adequate" → "**fair**" (the
+   EU modal standard).
+8. **Art 82(3)** — audit presidency twelve → **nine years** (RO Art 140
+   added as source); aligns the senior-office clocks (CC justices,
+   Prosecutor General, Audit president all at nine).
+9. **Art 85(3)** — anti-capture composition principle: the cardinal Act
+   shall guarantee, through composition, terms, and staggered renewal, that
+   no single political force can determine an authority's decisions.
+10. **Art 90(3)** — post-emergency electoral moratorium: no general
+    election or referendum during a state of exception or within ninety
+    days after; expiring terms extend (PL Art 228(7)).
+11. **Art 97(1)** — entry into force by proclamation **with a one-year
+    backstop** ("no later than one year after its promulgation") — the
+    proclamation-plus-backstop option, chosen over the fixed interval.
+12. **Art 71(4)** — Budapest dual-status sentence confirmed; SKELETON 71
+    updated to match (procedural).
+
+**SKELETON reconciliations confirmed:** 87(1) tier definitions are cardinal
+(42a(h) governs over the old "defined by law" summary); SKELETON 87 and the
+twelve summaries above edited; `generate-article-prompts.py` re-run (13
+prompts changed).
+
+---
+
+## 2026-06-10 — Adversarial-triage round (full audit + seven personas)
+
+The ten convergent clusters and every standalone persona/audit item were put
+to the human, one question per item (19 questions). Outcomes below. The
+revision touched **23 article files** (Preamble, 34, 35, 38, 40, 41, 42, 53,
+62, 63, 66, 71, 73, 75, 76, 78, 81, 82, 83, 87, 88, 89, 95, 96, 100 — plus
+frontmatter mirrors on 42a, 61, 72, 80), 25 SKELETON summaries, and 13
+SKELETON edge sets; prompts and the master document were regenerated;
+`check-cross-refs.py` is clean.
+
+**Adopted — text changes:**
+1. **Referendum hardening (76):** exclusion of fundamental-rights limitation
+   and the Article 96 subjects; one-quantity validity rule (majority of valid
+   votes + one-third of all registered voters); binding effect bounded (period
+   and conditions in law; irreversible within the same parliamentary term).
+2. **Emergency machinery (87–89):** 88(1) measures "on the basis of the
+   cardinal Act provided for in Article 87"; 87(4) Speaker certification of
+   non-convening + confirmation "under paragraph (2)" (two-thirds); 89(4)
+   priority review of declarations. **Dual-key recorded:** the 87(4)
+   presidential declaration deliberately requires countersignature under
+   Article 50 — the Government co-signs entry into the temporary emergency.
+3. **Two-thirds-office deadlock rule (62, 66, 82, 83):** uniform holdover
+   ("remains in office until the successor takes office") + escalation valve
+   (after a year's vacancy the election threshold falls to three-fifths of
+   all members). Symmetric: blocks both decay-by-vacancy and
+   keep-my-incumbent strategies.
+4. **Nomination-gate anchor (66(2)):** candidates come from a nominating body
+   in which judges elected by their peers form the majority (parallels 62(2));
+   process detail stays in law.
+5. **42a ratchet (95(3)):** an amendment extending the cardinal-Act list
+   triggers the mandatory referendum; shrinking it does not.
+6. **Local-election protection (71, 75):** five-year council term in the
+   text; the 75 cycle lock extended to laws regulating local elections
+   (75(5)). The local election code itself stays ordinary law — no
+   cardinal-list expansion.
+7. **Prosecutor General (63(5)–(6)):** removable before term only on the
+   grounds and by the procedure of Article 61(3); the Service exercises its
+   functions subject only to the law.
+8. **Nationality participation (38(3)):** guaranteed, rules in the electoral
+   cardinal Act — answers the FCNM retrogression finding.
+9. **Preamble:** the 1848/1956 clause; "regained" → "established";
+   beyond-the-borders solidarity clause in the Preamble (culture-and-language
+   register, deliberately non-operative — Article 94 placement rejected).
+10. **Seven one-sentence fixes:** 42(5) Speaker promulgation backstop; 95(6)
+    amendment promulgation under Article 42; 53(3) "shortened by law"; the
+    76(4)/95(4) one-quantity rewording; 83(4) no prior conditions on the
+    Commissioner's CC application; 34(3) collective-expulsion ban + 35(1)
+    individual asylum examination; 100(2)(a) cites Articles 65 and 66.
+11. **Lawyer items:** 96(3) definitional metric ("…where its amendment would
+    diminish the protection that subject enjoys"); plus a 42(4) one-third
+    pre-promulgation referral, 40(1) one-fifth convening right, 41(1)
+    committee proportionality, 40(2) closure by two-thirds of all members
+    (the full minority bundle was adopted).
+12. **Fiscal fixes:** 81(3) monetary-financing bar; 78(3) verification
+    procedure; 73(1) sufficiency criteria channel; 100(3) the Articles 80/87
+    cardinal Acts are confirmed or replaced before entry into force (the
+    empty-shell cure); 100(2)(d) single-community-law bridge.
+
+**Adopted — records only (no text):** A3 — Article 24(1)'s "legitimate aim
+recognized by this Constitution" is read through the EU Charter/ECHR aims via
+Article 92's reception of ratified treaties; this is the authoritative
+interpretation. F3 — Part III enforcement register: courts review the
+existence and non-discrimination of the statutory systems, not their
+generosity (the 2026-05-18 justiciable-but-programmatic decision stated in
+full). C5 — civil society is protected through Articles 8/14/16/24 and the
+hardened Court, deliberately without a bespoke clause. **Article 93:** no
+shielding clause and no identity clause, both deliberate and final; 93(2) is
+the primacy vehicle; a court may not derive an identity reservation contrary
+to this record.
+
+**Rejected (final):** A4 "essential rules" qualifier in 42a(3) (would hand
+the penumbra to ordinary law); routing Article 98 old-law review through the
+CC (ordinary courts disapply pre-constitutional law, the German practice);
+the Part XIV Joint Committee, numeric duration caps, and criminal-liability
+clause (closed with persona verdicts: no independent support beyond the
+first-pass file; 88(3) + the new 87(4) machinery cover the need).
+
+**Final-consolidation plans (recorded, to execute once before adoption):**
+renumber 42a away (full cross-reference shift, run with `check-cross-refs`);
+define "cardinal Act" before first use; produce the civic-edition companion
+alongside the translation. The Part IV "Duties" refold was **rejected** —
+the framing stands.
+
+**Transitional constitutional Act checklist (confirmed, six items):**
+single-community-law bridge (72(3)); first NCJ composition; office-clock
+staggering (66 thirds, 82 nine-year, 83 six-year); the deliberate
+continuity-over-renewal choice for officeholders (Article 99), renewal at
+natural vacancies only; the fiscal-rule cardinal Act confirmed/replaced
+before entry into force; the states-of-exception cardinal Act in force at
+entry (Part XIV is otherwise inoperable).
+
+---
+
+## 2026-06-10 — Fable 5 repo review: CS-9 text micro-round (T-1…T-10)
+
+From `research/reviews/fable5-repo-review-2026-06-10.md` §4, all change sets
+approved; the gating decisions taken by the human:
+
+- **T-9 DECIDED — separation of powers enters the eternity core.** New
+  96(2)(d) "the separation of the branches of state power" (CC review
+  reletters to (e)). Completes the PLAN §8 Phase 7 minimum core except EU
+  membership, which stays excluded per the 2026-06-10 triage decision. The
+  Article 95(3) referendum trigger now shields Article 3(2).
+- **T-1** — 53(3): the formation period and the duty to dissolve are
+  suspended during a state of exception (resolves the 46(3)/88(3) collision).
+- **T-2** — 90(3): the post-emergency moratorium covers local elections.
+- **T-3** — 47(3): "two-thirds of **all** the members" (the last non-standard
+  majority formula; SKELETON 47 also gains the threshold sentence the flag
+  round had omitted — sync gap closed).
+- **T-4** — 45(3): Article 57 no longer mislabeled as an oversight mechanism.
+- **T-5** — 40(1): the Speaker convenes a requested extraordinary session
+  within fifteen days (the convener was unassigned).
+- **T-6** — 44(2): competence-transfer treaties expressly subject to Article
+  93 (new 44→93 edge).
+- **T-7/T-8** — GLOSSARY: promulgation and proclamation defined; registered
+  voter, political group, general election, national assets added; Speaker
+  row +40; "justice" row corrected (67→69).
+- **T-10** — recorded for adversarial round 2: with a suspended President,
+  the Speaker holds both the 87(4) certification and the acting-President
+  declaration power; candidate fix (Deputy Speaker certifies) not applied.
+- **Correction to the repo review (§1.5):** the GitHub remote is
+  `uj-magyar-alkotmany`, so README/CONTRIBUTING's repo-name references were
+  correct; only the local folder name differs. That sub-finding is withdrawn.
+
+---
+
+## 2026-06-10 — Repo-review change sets executed (CS-1…CS-12)
+
+All twelve change sets applied in the suggested order, with the four gating
+human decisions recorded above (T-9; CC BY-SA 4.0 + MIT; per-article
+durability; CS-1 prepare-only). Highlights beyond the per-CS commits:
+
+- **CS-10 verification: all 10 load-bearing pass-2 statistics re-derived
+  and PASS** (votemin 73.1 vs 73; immunity 100.0; lhterm 69.5 vs 69;
+  oversght 20.5 vs 20; conterm 4.1 vs 5.4 within tolerance — the variable
+  loads as strings, which the script now coerces; em 80.5 vs 81; unamend
+  36.9 vs 37; amndapct 49.5 vs 50; referen 85.0; env 87.9 vs 88). The
+  "earlier models did the sums" exposure is closed;
+  `research/country-weights-extract.csv` now exists (PLAN §10b).
+- **CS-11 found and fixed one incompleteness in an adopted fix:** the 42(4)
+  minority referral gained suspensive effect ("promulgation is suspended
+  while the referral is pending"); without it the President could moot a
+  referral by promulgating immediately. Article 42 → draft-v3.
+- **CS-7's new checker layers caught real drift the old layers missed:**
+  three outbound CROSS-REFS rows had been absent since generation (27, 33,
+  86) and five GLOSSARY "Appears in" rows were stale (incl. "justice"
+  listing Article 67, which never uses the word). All fixed; the checker now
+  validates eight layers and `--write` can regenerate the derived inbound
+  data.
+- **CS-8 schema:** `hungarian_baseline_used` normalized to
+  full/partial/none; every article carries a `durability:` verdict sourced
+  from its pass-2 digest ("uncoded — first-pass governs" where CCP is
+  blind), satisfying PLAN §4c(iv) at the granularity decided above.
+- **CS-1 (safe part):** `.DS_Store` ×2 and `data/chronology/ccpcce_v6.csv`
+  untracked; `.gitignore` extended; `scripts/strip-history.sh` written with
+  pre-flight checks and dry-run default — **the history rewrite itself is
+  deliberately NOT run** (prepare-only decision); it must run once,
+  immediately before the repo goes public.

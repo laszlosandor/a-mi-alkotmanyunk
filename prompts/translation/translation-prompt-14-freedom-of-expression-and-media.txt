@@ -1,0 +1,120 @@
+# Translation brief — Article 14: Freedom of expression and freedom of the media
+
+## Task
+
+Translate **Article 14 (Freedom of expression and freedom of the media)** into Hungarian, producing
+`translation/14-freedom-of-expression-and-media.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 14")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v1)
+
+### Output
+
+`translation/14-freedom-of-expression-and-media.md` — frontmatter copied from the original plus
+`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-14): translate Freedom of expression and freedom of the media`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 14
+title: Freedom of expression and freedom of the media
+part: II — Fundamental Rights and Freedoms
+primary_sources:
+  - country: DE
+    article: 5
+    why: speech, press, broadcasting, art and scholarship in one article
+  - country: SE
+    article: Freedom of Press Act / Fundamental Law on Freedom of Expression
+    why: gold standard for media pluralism and protection of sources
+hungarian_baseline_used: partial
+durability: EXPRESS 88% EUw; no-censorship improves the HU baseline; pluralism wording ahead of the coded field, deliberate; INFOACC fastest-spreading (topic 02)
+references_articles: [24]
+referenced_by_articles: []
+status: draft-v1
+---
+
+## Article 14 — Freedom of expression and freedom of the media
+
+(1) Every person has the right to express opinions freely, in speech, writing,
+image, or any other form.
+
+(2) The freedom and the pluralism of the press and of the other media are
+guaranteed. There shall be no prior censorship.
+
+(3) The protection of journalistic sources is guaranteed by law.
+
+(4) Public-service broadcasting serves the public interest and operates
+independently of political control.
+
+(5) Every person has the right of access to data of public interest held by public
+authorities, subject to limits set out in law.
+
+(6) The rights under this Article may be limited only as provided in Article 24.
+````

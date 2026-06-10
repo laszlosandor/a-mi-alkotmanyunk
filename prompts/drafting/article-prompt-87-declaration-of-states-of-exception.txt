@@ -1,11 +1,7 @@
-# Claude Code Session: Article 87 — Declaration of states of exception
+# Drafting brief — Article 87: Declaration of states of exception
 
-## Session Name
-constitution-draft-87-declaration-of-states-of-exception
-
-## Resume Command
-To resume this session later, run:
-  claude --resume constitution-draft-87-declaration-of-states-of-exception
+This brief serves a targeted draft or re-draft of one article. For batch
+work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 ---
 
@@ -13,7 +9,8 @@ To resume this session later, run:
 
 Draft **Article 87: Declaration of states of exception** of the proposed Hungarian constitution.
 
-This article belongs to Part XIV — National Defence and Emergency Powers.
+This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v2**
+(write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
 
@@ -26,10 +23,13 @@ This article belongs to Part XIV — National Defence and Emergency Powers.
 6. `research/DECISIONS.md` — prior decisions that constrain this article
 7. `research/CROSS-REFS.md` — what this article references and is referenced by
 8. `research/HANDOFF.md` — current project state
-9. `research/hungarian-baseline.md` — Hungarian constitutional history
-10. The following topic research files:
+9. `research/topics/hungarian-baseline.md` — Hungarian constitutional history
+10. The topic research files (first pass AND the pass-2 quantitative
+    complement where it exists):
     - `research/topics/emergency-powers.md`
-11. Previously drafted articles in `articles/` that this article references:
+    - `research/topics/emergency-powers-pass2.md`
+11. The drafted articles this article references (and, when re-drafting, the
+    article's own current file in `articles/`):
     - `articles/88-*.md` (Article 88)
     - `articles/89-*.md` (Article 89)
     - `articles/90-*.md` (Article 90)
@@ -47,7 +47,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The National Assembly may declare a state of war, a state of emergency, or a state of natural disaster, each defined by law. Declarations require a two-thirds majority of the members of the National Assembly. Where the National Assembly cannot be convened in time, the President may declare a temporary state of exception, subject to confirmation within fifteen days.
+> The National Assembly may declare a state of war, a state of emergency, or a state of natural disaster, each defined by a cardinal Act. Declarations require a two-thirds majority of the members of the National Assembly. Where the Speaker certifies that the National Assembly cannot be convened in time, the President may declare a temporary state of exception, which lapses unless confirmed within fifteen days by the same two-thirds majority.
 
 ### Drafting instructions
 
@@ -67,9 +67,10 @@ primary_sources:
     article: 80a, 115a, 115c-115k
     why: graduated parliamentary controls; Joint Committee design as fall-back; non-derogable rights floor
 hungarian_baseline_used: partial
+durability: EM 81% EUw; legislative involvement 60% EUw / 76% of EU regimes; the flat 2/3 threshold is stricter than any coded peer, deliberate (topic 10)
 references_articles: [88, 89, 90]
-referenced_by_articles: [24, '42a', 49, 57, 86, 95]
-status: draft-v1
+referenced_by_articles: [24, '42a', 49, 57, 86, 88, 95, 100]
+status: draft-v2
 ---
 ```
 
@@ -82,20 +83,9 @@ the summary is wrong or incomplete, do NOT silently expand the scope — flag
 the issue in HANDOFF.md and ask for a human decision before exceeding the
 summary.
 
-### Subagent Instructions
-
-You are encouraged to **freely spawn subagents** for parallelizable subtasks,
-for example:
-- A subagent to fetch the exact text of the primary source articles from the
-  Constitute Project and produce a brief comparison
-- A subagent to verify the draft does not contradict any existing article in
-  `articles/`
-- A subagent to check compatibility with current Hungarian ordinary law
-  (election code, criminal code, civil code, administrative procedure code,
-  cardinal Acts) and flag any provision that would invalidate existing law
-  that should reasonably survive
-
-Use your judgment about which parts benefit from parallel execution.
+Work inline in this session — read everything yourself rather than
+delegating; the scaffolding files are the context that keeps 102 articles
+consistent.
 
 ### Post-draft discipline (CRITICAL)
 
@@ -104,12 +94,15 @@ After writing the article and before declaring completion:
 1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
 2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
    a one-sentence rationale.
-3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
-   plan.
+3. **Update `research/CROSS-REFS.md`** and the SKELETON edges if
+   cross-references shifted from the plan.
 4. **Update `research/HANDOFF.md`** with: what was just completed, what should
    come next, and any concerns flagged for human attention.
+5. **Run** `scripts/check-cross-refs.py` and
+   `scripts/assemble-constitution.py`; both must pass.
 
-Commit with message: `feat(article-87): draft Declaration of states of exception`
+Commit a first draft with `feat(article-87): draft Declaration of states of exception`; commit a
+revision with `fix(article-87): <short summary of the change>`.
 
 ### Self-review pass
 

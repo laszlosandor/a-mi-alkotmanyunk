@@ -1,0 +1,134 @@
+# Translation brief — Article 42a: Cardinal Acts
+
+## Task
+
+Translate **Article 42a (Cardinal Acts)** into Hungarian, producing
+`translation/42a-cardinal-acts.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 42a")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v1)
+
+### Output
+
+`translation/42a-cardinal-acts.md` — frontmatter copied from the original plus
+`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-42a): translate Cardinal Acts`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 42a
+title: Cardinal Acts
+part: V — The National Assembly
+primary_sources:
+  - country: ES
+    article: 81
+    why: organic-law concept with a closed catalogue reserved by the Constitution itself
+  - country: DE
+    article: 79
+    why: distinction between ordinary and constitutional legislation; bounded supermajority entrenchment
+  - country: HU
+    article: T (2011 Fundamental Law)
+    why: cardinal-Act concept retained per hungarian-baseline §6e, but narrowed to a closed list
+hungarian_baseline_used: partial
+durability: SPECLEG_1 29% EUw durable (net +26, zero removals); the closed list itself uncodeable — rests on the Hungarian abuse record (topics 04/05)
+references_articles: [38, 41, 68, 75, 80, 84, 85, 87, 88, 89, 90, 93]
+referenced_by_articles: [42, 95]
+status: draft-v1
+---
+
+## Article 42a — Cardinal Acts
+
+(1) A cardinal Act is a law adopted by a majority of two-thirds of all the members
+of the National Assembly.
+
+(2) A cardinal Act may govern only the matters that this Constitution reserves to
+it. Those matters are, exhaustively:
+
+(a) the electoral system (Article 38);
+
+(b) the rules of the National Assembly's committees of inquiry (Article 41);
+
+(c) the procedure of the Constitutional Court (Article 68);
+
+(d) the rules of the National Election Commission (Article 75);
+
+(e) the public-debt exceptions for extraordinary circumstances (Article 80);
+
+(f) the establishment of specialized commissioners (Article 84);
+
+(g) the establishment of independent regulatory authorities (Article 85);
+
+(h) the framework of the states of exception (Articles 87, 88, 89, and 90); and
+
+(i) the rules of Hungary's participation in the European Union (Article 93).
+
+(3) No other matter may be governed by a cardinal Act, and no matter reserved to a
+cardinal Act may be regulated by ordinary law.
+````

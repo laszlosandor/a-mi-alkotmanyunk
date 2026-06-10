@@ -1,11 +1,7 @@
-# Claude Code Session: Article 42 — Legislative process
+# Drafting brief — Article 42: Legislative process
 
-## Session Name
-constitution-draft-42-legislative-process
-
-## Resume Command
-To resume this session later, run:
-  claude --resume constitution-draft-42-legislative-process
+This brief serves a targeted draft or re-draft of one article. For batch
+work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 ---
 
@@ -13,7 +9,8 @@ To resume this session later, run:
 
 Draft **Article 42: Legislative process** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly.
+This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
+(write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
 
@@ -26,10 +23,14 @@ This article belongs to Part V — The National Assembly.
 6. `research/DECISIONS.md` — prior decisions that constrain this article
 7. `research/CROSS-REFS.md` — what this article references and is referenced by
 8. `research/HANDOFF.md` — current project state
-9. `research/hungarian-baseline.md` — Hungarian constitutional history
-10. The following topic research files:
+9. `research/topics/hungarian-baseline.md` — Hungarian constitutional history
+10. The topic research files (first pass AND the pass-2 quantitative
+    complement where it exists):
     - `research/topics/the-legislature.md`
-11. Previously drafted articles in `articles/` that this article references:
+    - `research/topics/the-legislature-pass2.md`
+11. The drafted articles this article references (and, when re-drafting, the
+    article's own current file in `articles/`):
+    - `articles/42a-*.md` (Article 42a)
     - `articles/43-*.md` (Article 43)
     - `articles/44-*.md` (Article 44)
     - `articles/49-*.md` (Article 49)
@@ -50,7 +51,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Legislation may be initiated by the Government, any member, a committee, or by citizens under the conditions set out in Article 77. Laws are adopted by the National Assembly. The President of the Republic promulgates the law within fifteen days, or returns it to the National Assembly with reasoned objections.
+> Legislation may be initiated by the Government, any member, a committee, or by citizens under the conditions set out in Article 77. Laws are adopted by the National Assembly. The President of the Republic promulgates the law within fifteen days, or — once per law — returns it to the National Assembly with reasoned objections or refers it to the Constitutional Court. One-third of the members may likewise refer an adopted law to the Constitutional Court before promulgation, decided as a priority matter with promulgation suspended meanwhile. Where the President neither promulgates nor acts within the fifteen days, the Speaker signs and promulgates the law.
 
 ### Drafting instructions
 
@@ -69,10 +70,11 @@ primary_sources:
   - country: ES
     article: 87-91
     why: clear initiative, procedure, and promulgation
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: ['42a', 43, 44, 49, 65, 77]
-referenced_by_articles: [49]
-status: draft-v1
+referenced_by_articles: [49, 95]
+status: draft-v3
 ---
 ```
 
@@ -85,20 +87,9 @@ the summary is wrong or incomplete, do NOT silently expand the scope — flag
 the issue in HANDOFF.md and ask for a human decision before exceeding the
 summary.
 
-### Subagent Instructions
-
-You are encouraged to **freely spawn subagents** for parallelizable subtasks,
-for example:
-- A subagent to fetch the exact text of the primary source articles from the
-  Constitute Project and produce a brief comparison
-- A subagent to verify the draft does not contradict any existing article in
-  `articles/`
-- A subagent to check compatibility with current Hungarian ordinary law
-  (election code, criminal code, civil code, administrative procedure code,
-  cardinal Acts) and flag any provision that would invalidate existing law
-  that should reasonably survive
-
-Use your judgment about which parts benefit from parallel execution.
+Work inline in this session — read everything yourself rather than
+delegating; the scaffolding files are the context that keeps 102 articles
+consistent.
 
 ### Post-draft discipline (CRITICAL)
 
@@ -107,12 +98,15 @@ After writing the article and before declaring completion:
 1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
 2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
    a one-sentence rationale.
-3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
-   plan.
+3. **Update `research/CROSS-REFS.md`** and the SKELETON edges if
+   cross-references shifted from the plan.
 4. **Update `research/HANDOFF.md`** with: what was just completed, what should
    come next, and any concerns flagged for human attention.
+5. **Run** `scripts/check-cross-refs.py` and
+   `scripts/assemble-constitution.py`; both must pass.
 
-Commit with message: `feat(article-42): draft Legislative process`
+Commit a first draft with `feat(article-42): draft Legislative process`; commit a
+revision with `fix(article-42): <short summary of the change>`.
 
 ### Self-review pass
 

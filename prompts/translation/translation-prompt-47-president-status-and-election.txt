@@ -1,0 +1,125 @@
+# Translation brief — Article 47: Status and election of the President of the Republic
+
+## Task
+
+Translate **Article 47 (Status and election of the President of the Republic)** into Hungarian, producing
+`translation/47-president-status-and-election.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 47")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v2)
+
+### Output
+
+`translation/47-president-status-and-election.md` — frontmatter copied from the original plus
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-47): translate Status and election of the President of the Republic`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 47
+title: Status and election of the President of the Republic
+part: VI — The President of the Republic
+primary_sources:
+  - country: DE
+    article: 54
+    why: indirect election; ceremonial role; fixed term
+  - country: IT
+    article: 83-85
+    why: indirect election; representation function
+  - country: IE
+    article: 12
+    why: ceremonial presidency with codified reserve powers (top-ranked peer)
+  - country: FI
+    article: 54
+    why: oath of office before parliament; status formulation
+hungarian_baseline_used: full
+durability: indirect election Defensible minority (35% EUw among EU republics, trend-bucking, deliberate); 5-yr term ~75%; oath 93% EUw (topics 04/06)
+references_articles: [48, 49]
+referenced_by_articles: [100]
+status: draft-v2
+---
+
+## Article 47 — Status and election of the President of the Republic
+
+(1) The President of the Republic is the head of state. The President represents
+the unity of the nation and is the guardian of this Constitution.
+
+(2) The President is elected by the National Assembly for a term of five years.
+
+(3) Election requires a majority of two-thirds of all the members of the National
+Assembly. If no candidate obtains that majority in two ballots, a third ballot
+elects the candidate who obtains the votes of a majority of all the members.
+
+(4) Before assuming office, the President takes the oath of office before the
+National Assembly. The text of the oath is set out in law.
+
+(5) The term and replacement of the President are governed by Article 48, and the
+powers and duties of the President by Article 49.
+````

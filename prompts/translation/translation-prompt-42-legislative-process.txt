@@ -1,0 +1,140 @@
+# Translation brief — Article 42: Legislative process
+
+## Task
+
+Translate **Article 42 (Legislative process)** into Hungarian, producing
+`translation/42-legislative-process.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 42")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v3)
+
+### Output
+
+`translation/42-legislative-process.md` — frontmatter copied from the original plus
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-42): translate Legislative process`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 42
+title: Legislative process
+part: V — The National Assembly
+primary_sources:
+  - country: DE
+    article: 76-82
+    why: structured process with executive and legislative initiative
+  - country: ES
+    article: 87-91
+    why: clear initiative, procedure, and promulgation
+hungarian_baseline_used: full
+durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
+references_articles: ['42a', 43, 44, 49, 65, 77]
+referenced_by_articles: [49, 95]
+status: draft-v3
+---
+
+## Article 42 — Legislative process
+
+(1) A law may be initiated by:
+
+(a) the Government;
+
+(b) any member of the National Assembly;
+
+(c) a committee of the National Assembly; or
+
+(d) citizens, under the conditions set out in Article 77.
+
+(2) Laws are adopted by the National Assembly. A cardinal Act is adopted as
+provided in Article 42a.
+
+(3) The President of the Republic promulgates an adopted law within fifteen days;
+this power is among those set out in Article 49. Within that period the President
+may instead, and only once for the same law:
+
+(a) return the law to the National Assembly with reasoned objections; or
+
+(b) refer the law to the Constitutional Court, under Article 65, to examine its
+conformity with this Constitution.
+
+(4) One-third of the members of the National Assembly may likewise refer an
+adopted law to the Constitutional Court before its promulgation. The Court
+decides such a referral as a priority matter; promulgation is suspended while
+the referral is pending.
+
+(5) Where a returned law is adopted again by the National Assembly, the President
+promulgates it. Where a referred law is found by the Constitutional Court to
+conform with this Constitution, the President promulgates it. Where the President
+neither promulgates a law nor acts under paragraph (3) within the fifteen days,
+the Speaker of the National Assembly signs and promulgates it.
+
+(6) The state budget is adopted under Article 43, and international treaties are
+ratified under Article 44.
+````

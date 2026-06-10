@@ -100,7 +100,7 @@ CONTRIBUTING.md    — Részletes közreműködési útmutató
 
 ## Licenc és források
 
-Az összehasonlító alkotmányjogi kutatáshoz a [Constitute Project](https://constituteproject.org) adatbázisát használjuk (CC BY-NC 3.0 licenc). Az itt létrehozott szöveg nyílt és közösségi — a licencfeltételeket lásd a [LICENSE](LICENSE) fájlban.
+Az összehasonlító alkotmányjogi kutatáshoz a [Constitute Project](https://constituteproject.org) adatbázisát használjuk (CC BY-NC 3.0 licenc). Az itt létrehozott szöveg nyílt és közösségi: az alkotmányszöveg, a fordítások és a kutatási anyagok **CC BY-SA 4.0**, a szkriptek **MIT** licenc alatt állnak — részletek a [LICENSE](LICENSE) fájlban. A felhasznált alkotmányok teljes listája a [SOURCES.md](SOURCES.md) fájlban található.
 
 ---
 

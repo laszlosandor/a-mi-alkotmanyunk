@@ -1,11 +1,7 @@
-# Claude Code Session: Article 65 — Status and composition of the Constitutional Court
+# Drafting brief — Article 65: Status and composition of the Constitutional Court
 
-## Session Name
-constitution-draft-65-constitutional-court-status
-
-## Resume Command
-To resume this session later, run:
-  claude --resume constitution-draft-65-constitutional-court-status
+This brief serves a targeted draft or re-draft of one article. For batch
+work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 ---
 
@@ -13,7 +9,8 @@ To resume this session later, run:
 
 Draft **Article 65: Status and composition of the Constitutional Court** of the proposed Hungarian constitution.
 
-This article belongs to Part IX — The Constitutional Court.
+This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v1**
+(write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
 
@@ -26,10 +23,13 @@ This article belongs to Part IX — The Constitutional Court.
 6. `research/DECISIONS.md` — prior decisions that constrain this article
 7. `research/CROSS-REFS.md` — what this article references and is referenced by
 8. `research/HANDOFF.md` — current project state
-9. `research/hungarian-baseline.md` — Hungarian constitutional history
-10. The following topic research files:
+9. `research/topics/hungarian-baseline.md` — Hungarian constitutional history
+10. The topic research files (first pass AND the pass-2 quantitative
+    complement where it exists):
     - `research/topics/the-judiciary-and-constitutional-court.md`
-11. Previously drafted articles in `articles/` that this article references:
+    - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
+11. The drafted articles this article references (and, when re-drafting, the
+    article's own current file in `articles/`):
     - `articles/66-*.md` (Article 66)
     - `articles/67-*.md` (Article 67)
 
@@ -70,7 +70,8 @@ primary_sources:
   - country: ES
     article: 159
     why: staggered renewal by thirds every three years
-hungarian_baseline_used: True
+hungarian_baseline_used: full
+durability: constitutional court anchor-grade: 76% EUw, zero peer within-system removals ever (topic 07)
 references_articles: [66, 67]
 referenced_by_articles: [3, 42, 51, 100]
 status: draft-v1
@@ -86,20 +87,9 @@ the summary is wrong or incomplete, do NOT silently expand the scope — flag
 the issue in HANDOFF.md and ask for a human decision before exceeding the
 summary.
 
-### Subagent Instructions
-
-You are encouraged to **freely spawn subagents** for parallelizable subtasks,
-for example:
-- A subagent to fetch the exact text of the primary source articles from the
-  Constitute Project and produce a brief comparison
-- A subagent to verify the draft does not contradict any existing article in
-  `articles/`
-- A subagent to check compatibility with current Hungarian ordinary law
-  (election code, criminal code, civil code, administrative procedure code,
-  cardinal Acts) and flag any provision that would invalidate existing law
-  that should reasonably survive
-
-Use your judgment about which parts benefit from parallel execution.
+Work inline in this session — read everything yourself rather than
+delegating; the scaffolding files are the context that keeps 102 articles
+consistent.
 
 ### Post-draft discipline (CRITICAL)
 
@@ -108,12 +98,15 @@ After writing the article and before declaring completion:
 1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
 2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
    a one-sentence rationale.
-3. **Update `research/CROSS-REFS.md`** if cross-references shifted from the
-   plan.
+3. **Update `research/CROSS-REFS.md`** and the SKELETON edges if
+   cross-references shifted from the plan.
 4. **Update `research/HANDOFF.md`** with: what was just completed, what should
    come next, and any concerns flagged for human attention.
+5. **Run** `scripts/check-cross-refs.py` and
+   `scripts/assemble-constitution.py`; both must pass.
 
-Commit with message: `feat(article-65): draft Status and composition of the Constitutional Court`
+Commit a first draft with `feat(article-65): draft Status and composition of the Constitutional Court`; commit a
+revision with `fix(article-65): <short summary of the change>`.
 
 ### Self-review pass
 

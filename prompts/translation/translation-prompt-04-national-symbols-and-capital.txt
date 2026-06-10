@@ -1,0 +1,119 @@
+# Translation brief — Article 4: National symbols, capital, and official holidays
+
+## Task
+
+Translate **Article 4 (National symbols, capital, and official holidays)** into Hungarian, producing
+`translation/04-national-symbols-and-capital.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 4")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v1)
+
+### Output
+
+`translation/04-national-symbols-and-capital.md` — frontmatter copied from the original plus
+`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-4): translate National symbols, capital, and official holidays`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 4
+title: National symbols, capital, and official holidays
+part: I — Foundational Provisions
+primary_sources:
+  - country: FR
+    article: 2
+    why: consolidated single-article model for symbols, capital, and motto
+  - country: DE
+    article: 22
+    why: short, factual treatment of capital and flag
+  - country: PL
+    article: 28-29
+    why: emblem, colours, anthem, capital in parallel articles
+hungarian_baseline_used: full
+durability: state symbols the most within-system-durable pattern (never repealed in a living system); holidays uncoded (topic 16)
+references_articles: []
+referenced_by_articles: []
+status: draft-v1
+---
+
+## Article 4 — National symbols, capital, and official holidays
+
+(1) The flag of Hungary is the red, white, and green tricolour.
+
+(2) The coat of arms of Hungary is its historical coat of arms, as described in
+law.
+
+(3) The national anthem of Hungary is the Himnusz.
+
+(4) The capital of Hungary is Budapest.
+
+(5) The national holidays are 15 March, 20 August, and 23 October. Further rules
+on the symbols and holidays are set out in law.
+````

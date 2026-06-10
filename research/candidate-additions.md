@@ -11,14 +11,15 @@ conformity review, boundary-change consent + anti-targeting, subsidiarity,
 access to data of public interest, conscientious objection) are now in the
 SKELETON and recorded in `DECISIONS.md` (2026-06-08); they are not repeated here.
 
+**All rows are resolved.** The last open row (numeric cabinet cap, Art 55) was
+**rejected** in the 2026-06-09 human flag-resolution round (see DECISIONS):
+cabinet size is for ordinary law, and a ministerial cap that does not cover
+deputy ranks is cosmetic. Resolution history for every row lives in
+DECISIONS.md (Batch 2–6 drafting entries + the 2026-06-09 flag-resolution
+round).
+
 | Candidate | Target article | Source | Pass-2 note | Decision when drafting |
 |---|---|---|---|---|
-| Caretaker-government continuity clause | 53 | first-pass §15.2 | uncoded import (topic 06) — fills the gap between a government's resignation and its successor taking office | accept / reject |
-| Numeric cabinet cap (e.g. Ireland 7–15 ministers) | 55 | first-pass (topic 06) | uncoded import; caps cabinet size to limit patronage | accept / reject |
-| Advisory fiscal-council clause (explicitly **not** the rejected 2011 binding-veto Budget Council) | 80 | first-pass §7(C) | uncoded; an advisory body only, to avoid the EU-outlier veto Hungary's 2011 text gave the Budget Council | accept / reject |
-| Sunset / anti-accretion review clause | 100 | first-pass §5.9 | the one candidate with quantitative backing — Austria's 58 amendments are the cautionary case for transitional-chapter bloat (topic 15) | accept / reject |
-| Pre-ratification (prior) treaty constitutionality review | 44 / 92 | first-pass §4.3.F | `TREATRVW`=1 is 49% EUw (near-even); keep distinct from the **posterior** identity review that DECISIONS 2026-05-18 rejected (topic 12) | accept / reject |
-| Budapest special-status clause | Part X | first-pass §6 (topic 08) | Budapest is named only in Art 4 symbols; a capital-city special-status clause is common but uncoded | accept / reject |
 
 ## How to use this file
 

@@ -1,0 +1,131 @@
+# Translation brief — Article 24: General provisions on rights and their limitation
+
+## Task
+
+Translate **Article 24 (General provisions on rights and their limitation)** into Hungarian, producing
+`translation/24-general-limitations.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 24")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v2)
+
+### Output
+
+`translation/24-general-limitations.md` — frontmatter copied from the original plus
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-24): translate General provisions on rights and their limitation`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a Nép |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választójogosult |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 24
+title: General provisions on rights and their limitation
+part: II — Fundamental Rights and Freedoms
+primary_sources:
+  - country: DE
+    article: 19
+    why: limitation only by general law, never touching the essential content
+  - country: EU CFR
+    article: 52
+    why: necessity and proportionality test in modern form
+  - country: ECHR
+    article: 15(2)
+    why: non-derogable rights floor
+hungarian_baseline_used: partial
+durability: uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)
+references_articles: [7, 9, 13, 21, 87, 88]
+referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88]
+status: draft-v2
+---
+
+## Article 24 — General provisions on rights and their limitation
+
+(1) A fundamental right may be limited only by law, and only in pursuit of a
+legitimate aim recognized by this Constitution. A limitation is permitted only
+where it is necessary to achieve that aim and proportionate to it. A law
+limiting a fundamental right shall apply generally and not to a single case.
+
+(2) The essential content of a fundamental right may not be restricted.
+
+(3) No state of exception declared under Article 87, and no exercise of
+emergency powers under Article 88, may suspend or limit:
+
+(a) human dignity, under Article 7;
+
+(b) the right to life and to the integrity of person and mind, including the
+prohibition of torture, under Article 9;
+
+(c) freedom of conscience, religion, and belief, under Article 13; and
+
+(d) the principle of legality in criminal matters, under Article 21.
+
+(4) Some rights under this Constitution are reserved to Hungarian citizens. Such
+a right extends to nationals of other member states of the European Union, and to
+other foreigners, only as this Constitution or a treaty binding on Hungary
+expressly provides.
+````

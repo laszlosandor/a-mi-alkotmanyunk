@@ -33,12 +33,12 @@ log="${log_dir}/${slug}.log"
 mkdir -p "$log_dir"
 
 run_claude() {
-  # --effort max: top thinking tier for Opus 4.8.
+  # --effort auto: thinking tier for Fable 5
   # --dangerously-skip-permissions: unattended; the session edits the repo and
   #   commits. Review the resulting commit/diff afterwards.
   claude \
-      --model claude-opus-4-8 \
-      --effort max \
+      --model claude-fable-5 \
+      --effort auto \
       --print \
       --output-format json \
       --dangerously-skip-permissions \

@@ -15,21 +15,23 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-05-28)
+## Project status (as of 2026-06-10)
 
-- **First-pass research:** complete. 20 topic files in `research/topics/`.
-- **Scaffolding:** complete and reconciled. SKELETON, STYLE, GLOSSARY,
-  DECISIONS, CROSS-REFS, HANDOFF are the single source of truth for
-  drafting.
-- **Second-pass research:** in preparation. Prompts in
-  `prompts/research/pass-2/` will extend coverage from the top-50 in
-  `research/country-weights.md` to all 193 constitutions using local CCP
-  data.
-- **Drafting:** the 102 per-article prompts in `prompts/drafting/` (+ 1
-  Preamble prompt = 103 total) are generated from `research/SKELETON.md`
-  by `scripts/generate-article-prompts.py`. Drafting has not yet started.
-- **Hungarian translation:** downstream phase. See `research/PLAN.md` §6.
+- **Research (both passes):** complete. 20 first-pass + 16 pass-2 topic
+  files in `research/topics/`; two reconciliation rounds applied.
+- **Scaffolding:** complete. SKELETON, STYLE, GLOSSARY, DECISIONS,
+  CROSS-REFS, HANDOFF are the single source of truth; HANDOFF's history
+  lives in `research/HANDOFF-archive.md`.
+- **Drafting:** COMPLETE. All 102 units (Preamble + Articles 1–100 + 42a)
+  drafted in Batches 1–6, assembled into `constitution.md`, fully audited
+  (`scripts/check-cross-refs.py` clean), adversarially reviewed by seven
+  personas, and revised through the 2026-06-09/10 triage rounds. Statuses
+  run draft-v1…v4; every change is logged in DECISIONS.
+- **Hungarian translation:** the CURRENT phase. See `research/PLAN.md` §6,
+  `research/STYLE-HU.md`, and `prompts/translation/RUNNER.md`.
 - **Public website:** planned. See `site/ARCHITECTURE.md` once it exists.
+- **Before going public:** run `scripts/strip-history.sh` (restricted data
+  in early git history — see PLAN §11).
 
 ## Repository structure
 
@@ -50,8 +52,10 @@ research/
   GLOSSARY.md                      Defined terms
   DECISIONS.md                     Append-only log of non-obvious choices
   CROSS-REFS.md                    Article-to-article reference map
-  HANDOFF.md                       Current state and next action
-  topics/                          First-pass topic research (20 files)
+  HANDOFF.md                       Current state and next action (pin + status only)
+  HANDOFF-archive.md               Dated session history moved out of HANDOFF
+  STYLE-HU.md                      Hungarian translation style guide
+  topics/                          Topic research (20 first-pass + 16 pass-2 files)
   reviews/                         Scaffolding reconciliation, future review files
   weighing/                        Distance/SCI datasets (gitignored, not redistributable)
   nature/                          April 2026 meta-science preprints (gitignored)
@@ -66,13 +70,20 @@ prompts/
   research/
     pass-1/                        16 topic-research prompts (consumed; archived)
     pass-2/                        Second-pass prompts (CCP-data-centric; to run)
-  drafting/                        103 per-article prompts (generated from SKELETON.md)
+  drafting/                        102 per-article prompts (generated from SKELETON.md)
+  translation/                     Per-article translation prompts (generated)
   workflow/                        Cross-cutting prompts (adversarial-review,
                                    consistency-pass, cross-reference-audit,
                                    resume-after-interruption)
 
 scripts/
   generate-article-prompts.py      Regenerates prompts/drafting/ from SKELETON.md
+  generate-translation-prompts.py  Regenerates prompts/translation/ from articles/
+  generate-sources.py              Regenerates SOURCES.md from article frontmatter
+  assemble-constitution.py         Regenerates constitution.md from articles/
+  check-cross-refs.py              Mechanical consistency checker (run after any edit)
+  verify-pass2-claims.py           Re-derives the load-bearing pass-2 statistics
+  strip-history.sh                 Pre-public git history strip (destructive; read first)
 
 site/                              Public website (Astro on Cloudflare Pages; planned)
 ```
@@ -164,21 +175,27 @@ abuse-resistance per `research/topics/hungarian-baseline.md`.
 
 ## Drafting protocol
 
-Each article is drafted in a dedicated session using the corresponding
-prompt in `prompts/drafting/article-prompt-NN-slug.txt`. Every drafting
-session, without exception:
+**Primary mode (proven in Batches 1–6): interactive batch sessions.** One
+session drafts a wave of 3–5 related articles, reading the scaffolding once.
+The per-article prompts in `prompts/drafting/` remain the briefs for
+**targeted redrafts** of single articles (draft-v2+ work). Every drafting or
+revision session, without exception:
 
 1. Reads STYLE.md, SKELETON.md, GLOSSARY.md, DECISIONS.md, CROSS-REFS.md,
-   HANDOFF.md, and the relevant topic file(s) before writing any prose.
+   HANDOFF.md, and the relevant topic file(s) — first-pass AND `-pass2` —
+   before writing any prose.
 2. Stays within the SKELETON summary for that article. If drafting
    reveals the summary is wrong, flags it in HANDOFF and does not silently
    expand scope.
 3. Updates GLOSSARY (new defined terms), DECISIONS (non-obvious choices),
-   CROSS-REFS (if outbound refs shifted), and HANDOFF (status) before
-   declaring completion.
-4. Commits with `feat(article-NN): draft <title>`.
+   CROSS-REFS (if outbound refs shifted), and HANDOFF (status); keeps
+   SKELETON summaries and edges in sync with any approved text change.
+4. Runs `scripts/check-cross-refs.py` and `scripts/assemble-constitution.py`
+   before declaring completion.
+5. Commits with `feat(article-NN): draft <title>` (first draft) or
+   `fix(article-NN): <change>` (revision).
 
-See `research/HANDOFF.md` for the recommended drafting order (Batch 1–6).
+Batch history and the wave cadence live in `research/HANDOFF-archive.md`.
 
 ## Workflow prompts
 
@@ -232,15 +249,16 @@ Already in `.gitignore`:
   Religious Distance (research use only).
 - `research/nature/*.pdf` — April 2026 Nature preprints (not for public
   hosting).
-- `data/characteristics/ccpcnc_v5.csv` — large CCP file (gitignored to
-  keep the repo clone-friendly; available from
-  comparativeconstitutionsproject.org under CC BY-NC 3.0).
-- `data/chronology/ccpcce_v6.csv` — smaller, but treated the same for
-  consistency.
+- `data/characteristics/ccpcnc_v5.csv` and `data/chronology/ccpcce_v6.csv`
+  — CCP files (gitignored/untracked; available from
+  comparativeconstitutionsproject.org under CC BY-NC 3.0; the local
+  `manifest` files record what to download).
 - `.DS_Store`, `.claude/`.
 
-If any of these were committed in early history, `PLAN.md` §11 explains
-how to strip them.
+**Known history exposure:** `research/weighing/country_SCI.csv` (and the
+chronology CSV) were committed in early history. Run
+`scripts/strip-history.sh` (PLAN §11) before the repo is shared or made
+public — it is destructive and force-pushes.
 
 ## When in doubt
 
