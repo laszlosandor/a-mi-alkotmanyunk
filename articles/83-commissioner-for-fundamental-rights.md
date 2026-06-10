@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: []
 referenced_by_articles: [23]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 83 — The Commissioner for Fundamental Rights
@@ -28,4 +28,8 @@ of the National Assembly, for a non-renewable term of six years.
 annually to the National Assembly.
 
 (4) The Commissioner may apply to the Constitutional Court, under the conditions
-set out in law.
+set out in law. The law may not subject the application to prior conditions.
+
+(5) The Commissioner remains in office until the successor takes office. Where
+the office has been vacant for one year, election requires a majority of
+three-fifths of all the members.
