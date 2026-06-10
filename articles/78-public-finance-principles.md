@@ -15,7 +15,7 @@ primary_sources:
 hungarian_baseline_used: True
 references_articles: [79, 80, 81, 82]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 78 — Principles of public finance
@@ -27,7 +27,7 @@ transparency, and sustainability.
 public expenditure according to ability.
 
 (3) A law that creates or increases a public expenditure shall identify the
-resources to meet it.
+resources to meet it, as verified under the procedure set out in law.
 
 (4) The state budget is governed by Article 79, public debt by Article 80, the
 National Bank of Hungary by Article 81, and the State Audit Office by Article 82.
