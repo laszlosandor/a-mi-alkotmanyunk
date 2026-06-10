@@ -9,7 +9,7 @@ The Hungarian column will be populated during the translation phase.
 |------|-------------------|-----------------|------------|
 | Hungary | The sovereign State whose constitution is set out in this document. | Magyarország | passim |
 | the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az Állam | passim |
-| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a Nép | 2, 37, 76 |
+| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a Nép | 2, 37 |
 | this Constitution | The present document, in force from the date of its entry into force. | ez az Alkotmány | passim |
 | the Republic | Hungary as a parliamentary republic; equivalent to "Hungary" but emphasizing its form. | a Köztársaság | 1, 47 |
 | the Government | The cabinet of ministers led by the Prime Minister; the executive branch in its collective capacity. | a Kormány | passim |
@@ -35,8 +35,8 @@ The Hungarian column will be populated during the translation phase.
 | transitional constitutional Act | The implementing Act under Article 100, adopted with the majority required to adopt this Constitution (not the ordinary two-thirds cardinal-Act majority); it bridges institutions, offices, and laws and reviews the cardinal Acts in force for conformity. | átmeneti alkotmányerejű törvény | 100 |
 | state of exception | A state of war, state of emergency, or state of natural disaster declared under Article 87. | különleges jogrend | 87, 88, 89, 90 |
 | referendum | A direct vote of the People on a question of public importance, conducted under Article 76. | népszavazás | 76 |
-| legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 42, 77 |
-| local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 70, 71, 72, 73 |
+| legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 77 |
+| local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 70, 71 |
 | Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés Elnöke | 40, 42, 48, 87 |
 | nationalities living in Hungary | Communities of Hungarian citizens identifying with a non-Hungarian national or ethnic community recognised under this Constitution and the law. | a Magyarországon élő nemzetiségek | 5, 84 |
 | municipality | The basic unit of local self-government in Hungary. | település | 71 |
@@ -44,9 +44,9 @@ The Hungarian column will be populated during the translation phase.
 | Boundary Commission | The independent body responsible for the drawing of constituency boundaries. | Választókerületi Bizottság | 75 |
 | registered voter | A Hungarian citizen entered in the electoral register under law. | választójogosult | 76, 77 |
 | political group | A group of members of the National Assembly formed under its rules of procedure. | képviselőcsoport | 41 |
-| general election | The election of all the members of the National Assembly under Article 38. | általános választás | 38, 46, 53, 75, 90 |
+| general election | The election of all the members of the National Assembly under Article 38. | általános választás | 46, 53, 75, 90 |
 | national assets | The property of the State and of local governments, as defined by law. | nemzeti vagyon | 82 |
-| promulgation | The official signing and publication of an adopted law or amendment, under Article 42. | kihirdetés | 42, 75, 95, 97 |
+| promulgation | The official signing and publication of an adopted law or amendment, under Article 42. | kihirdetés | 42, 75, 97 |
 | proclamation | The instrument by which the adoption of this Constitution is declared, setting its entry into force (Article 97). | kihirdetési nyilatkozat | 97 |
 
 ## Notes on terminology

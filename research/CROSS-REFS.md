@@ -101,9 +101,11 @@ Format: `Source Article → Target Article(s) : nature of reference`
 | 22 | 74, 76 | political rights detailed in elections and referendum |
 | 23 | 83 | good administration linked to Commissioner |
 | 24 | 7, 9, 13, 21, 87, 88 | non-derogable rights enumeration; emergency framework limits |
+| 27 | 19 | right to work linked to freedom of occupation |
 | 29 | 30 | family linked to child rights |
 | 30 | 29 | child rights linked to family |
 | 31 | 8 | special protection within equality framework |
+| 33 | 6 | citizenship detail points back to the Part I principles |
 | 34 | 35 | foreigners linked to asylum |
 | 35 | 9, 34 | non-refoulement (no return to risk of treatment contrary to Article 9); asylum linked to foreigners |
 | 37 | 38, 39 | composition detailed in election and member status |
@@ -134,6 +136,7 @@ Format: `Source Article → Target Article(s) : nature of reference`
 | 76 | 96 | referendum may not concern the subjects Article 96 protects |
 | 78 | 79, 80, 81, 82 | finance principles to specific institutions |
 | 79 | 43 | budget adoption follows the Article 43 procedure |
+| 86 | 87, 88 | armed forces linked to declaration and emergency powers |
 | 87 | 88, 89, 90 | emergency declaration to powers, oversight, termination |
 | 88 | 24, 87, 89 | emergency measures based on the Article 87 cardinal Act; limited per 24; reviewed per 89 |
 | 91 | 92 | international law in general linked to treaties |
