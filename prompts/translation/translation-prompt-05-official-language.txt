@@ -37,7 +37,7 @@ English structure exactly (same paragraphs, same items). Commit:
 |---|---|
 | Hungary | Magyarország |
 | the State | az Állam |
-| the People | a Nép |
+| the People | a nemzet |
 | this Constitution | ez az Alkotmány |
 | the Republic | a Köztársaság |
 | the Government | a Kormány |
@@ -70,7 +70,7 @@ English structure exactly (same paragraphs, same items). Commit:
 | municipality | település |
 | county | megye |
 | Boundary Commission | Választókerületi Bizottság |
-| registered voter | választójogosult |
+| registered voter | választópolgár |
 | political group | képviselőcsoport |
 | general election | általános választás |
 | national assets | nemzeti vagyon |

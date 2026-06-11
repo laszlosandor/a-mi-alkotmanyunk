@@ -1407,3 +1407,82 @@ durability; CS-1 prepare-only). Highlights beyond the per-CS commits:
   pre-flight checks and dry-run default — **the history rewrite itself is
   deliberately NOT run** (prepare-only decision); it must run once,
   immediately before the repo goes public.
+
+---
+
+## 2026-06-10 — GLOSSARY Hungarian column settled (translation RUNNER step 1)
+
+Every rendering checked against the 1989 text and the 2011 Alaptörvény
+before any article is translated. Outcome: one correction, two pending
+decisions resolved, five conventions made explicit (full list in GLOSSARY
+"Hungarian rendering conventions"). The load-bearing calls:
+
+- **választópolgár** replaces the unverified "választójogosult" for
+  "registered voter" — both reference texts use "választópolgár" in the
+  franchise/threshold contexts the term appears in (Articles 76–77).
+- **"a Nép"** confirmed over "a nemzet" (civic constituent subject,
+  PLAN §4a); **"alkotmánybíró"** confirmed for "justice".
+- **"Alkotmány", not "Alaptörvény"** — the 1989 register; "Alaptörvény"
+  reserved for naming the 2011 document (Article 97 repeal clause).
+- **"megye", not "vármegye"** — the 2022 renaming is the politicised
+  register PLAN §6b(3) resolves against.
+- **Capitalised unique organs/offices** (a Köztársasági Elnök, az
+  Országgyűlés Elnöke…) kept as a deliberate defined-term convention
+  (STYLE-HU §4) although the reference texts lowercase office names.
+- Verified-as-established without change: sarkalatos törvény, különleges
+  jogrend, a Magyarországon élő nemzetiségek, nemzeti vagyon, kihirdetés,
+  helyi önkormányzat, képviselőcsoport (2011 register); alkotmányerejű
+  törvény, a Köztársaság, önkényes megfosztás vocabulary (1989 register);
+  Választókerületi Bizottság and kihirdetési nyilatkozat stand as coined
+  terms for genuinely novel institutions (STYLE-HU §6).
+
+---
+
+## 2026-06-11 — Owner terminology round (supersedes two 2026-06-10 calls)
+
+- **"the People" renders as "a nemzet", not "a Nép."** The capitalised
+  defined term "a Nép" evokes the state-socialist register (Népköztársaság,
+  néphatalom, "a nép nevében"); contemporary Hungarian constitutional usage
+  prefers "nemzet" even where English is comfortable with "the people". The
+  civic (non-ethno-cultural) sense the 2026-06-10 settlement worried about
+  is fixed by the GLOSSARY English definition ("the Hungarian citizens
+  collectively"), the Preamble (nationalities as constituent parts; the
+  country the home of all who live in it), and PLAN §4a. English text
+  unchanged ("the People" stays). Affected: GLOSSARY row + conventions,
+  STYLE-HU §4, translation 2(1)-(2) ("A szuverenitás a nemzeté"), 37(1)
+  ("a nemzet legfőbb képviseleti szerve"). The 47(1) "kifejezi a nemzet
+  egységét" formula is now the rule, not an exception. Statutory nép-
+  compounds (népszavazás, népi kezdeményezés) unaffected.
+- **Article 4 title: "official holidays" → "national holidays"** (English
+  edited too — the one frozen-text exception this phase, owner-instructed).
+  "National holidays" is the natural English and matches the body; in
+  Hungarian the title becomes "a nemzeti ünnepek", preserving the
+  distinction between "nemzeti ünnep" (the three commemorative state
+  holidays the article names) and "munkaszüneti nap" (an ordinary
+  bank/work-rest holiday), which remains ordinary-law territory under
+  4(5)'s "further rules" clause. Article 4 → draft-v2; SKELETON title
+  synced; prompts regenerated; translation 04 re-synced
+  (translated_from: draft-v2).
+
+---
+
+## 2026-06-11 — Civic-edition companion produced; translation at hu-v2
+
+- **Bilingual review wave (RUNNER step 4) executed**: all 102 EN/HU pairs
+  re-read side by side; five exactness fixes (3(4) hatálytalan; 26(2)
+  ellátórendszer; 29(2)/30(2) indefinite "elsődleges szempont"; 43(2)
+  indicative scaling); statuses hu-v1 → hu-v2. Full log:
+  `research/reviews/bilingual-review-2026-06-11.md`.
+- **Civic-edition companion** (`kozertheto-kiadas.md`, repo root, Hungarian
+  only — the commissioned deliverable from adversarial persona D,
+  2026-06-09/10). Scope decisions: a guide, expressly non-binding, six
+  chapters — reader's key with the key-numbers table (D1, incl. the
+  cardinal-Act closed-list explanation); part-by-part plain-language map;
+  Article 24 in practice with the demonstration and expropriation examples
+  (D2); the social-rights honesty chapter separating directly enforceable
+  guarantees, mandatory systems ("legalább" list), and statute-filled
+  content (D3); a "where to go" chain (23 → courts → 68(1) panasz → 83
+  Biztos); the referendum-arithmetic worked example with the 76(4) two-case
+  computation, mirrored to 95(4) (D4). Register: STYLE-HU §2
+  (sixteen-year-old readable). It is a companion, not part of the
+  constitutional text; it does not bind interpretation.

@@ -1,6 +1,6 @@
 ---
 article: 4
-title: National symbols, capital, and official holidays
+title: National symbols, capital, and national holidays
 part: I — Foundational Provisions
 primary_sources:
   - country: FR
@@ -16,10 +16,10 @@ hungarian_baseline_used: full
 durability: state symbols the most within-system-durable pattern (never repealed in a living system); holidays uncoded (topic 16)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
-## Article 4 — National symbols, capital, and official holidays
+## Article 4 — National symbols, capital, and national holidays
 
 (1) The flag of Hungary is the red, white, and green tricolour.
 

@@ -1,0 +1,31 @@
+---
+article: 41
+title: Committees and powers of inquiry
+part: V — The National Assembly
+primary_sources:
+  - country: DE
+    article: 44-45a
+    why: explicit inquiry committees with judicial-like powers
+  - country: IT
+    article: 82
+    why: inquiry committees mirror parliamentary composition
+hungarian_baseline_used: partial
+durability: INVEXE 62% EUw — a move to the EU norm HU lacked; minority trigger DE Art 44 import (topic 05)
+references_articles: []
+referenced_by_articles: ['42a']
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v2
+---
+
+## 41. cikk — A bizottságok és a vizsgálati jog
+
+(1) Az Országgyűlés állandó és eseti bizottságokat hozhat létre. A bizottsági
+helyek a képviselőcsoportok Országgyűlésen belüli arányát tükrözik.
+
+(2) Az Országgyűlés vizsgálóbizottságot állíthat fel. A vizsgálóbizottság
+jogosult tájékoztatást, iratokat és tanúvallomást megkövetelni, a sarkalatos
+törvényben meghatározottak szerint.
+
+(3) A képviselők egynegyedének kérelmére az Országgyűlés vizsgálóbizottságot
+állít fel.

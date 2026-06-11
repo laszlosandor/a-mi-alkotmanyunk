@@ -48,8 +48,11 @@ count as one word; do not chain clauses to stay under it).
   Jogok Biztosa, a Nemzeti Választási Bizottság, az Országos Bírói Tanács,
   a Magyar Nemzeti Bank.
 - "this Constitution" → "ez az Alkotmány" (nagy A); "the State" (sovereign
-  capacity) → "az Állam"; "the People" → "a Nép" (per the GLOSSARY pending
-  note — civic register, not "a nemzet").
+  capacity) → "az Állam"; "the People" → "a nemzet" (lowercase; GLOSSARY
+  convention, owner-settled 2026-06-11 — the capital-N "Nép" register was
+  rejected for its state-socialist echo; the civic sense is fixed by the
+  GLOSSARY definition; nép- statutory compounds like népszavazás are
+  unaffected).
 - "cardinal Act" → "sarkalatos törvény"; "ordinary law" → "törvény";
   "transitional constitutional Act" → "átmeneti alkotmányerejű törvény".
 - Spelled-out numbers follow the English original's practice (egyszázkilencvenkilenc

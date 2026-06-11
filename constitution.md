@@ -88,7 +88,7 @@ which is established under Article 65 and exercises the powers set out in
 Article 67.
 
 
-### Article 4 — National symbols, capital, and official holidays
+### Article 4 — National symbols, capital, and national holidays
 
 (1) The flag of Hungary is the red, white, and green tricolour.
 
