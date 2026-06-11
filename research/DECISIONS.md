@@ -1463,3 +1463,26 @@ decisions resolved, five conventions made explicit (full list in GLOSSARY
   4(5)'s "further rules" clause. Article 4 → draft-v2; SKELETON title
   synced; prompts regenerated; translation 04 re-synced
   (translated_from: draft-v2).
+
+---
+
+## 2026-06-11 — Civic-edition companion produced; translation at hu-v2
+
+- **Bilingual review wave (RUNNER step 4) executed**: all 102 EN/HU pairs
+  re-read side by side; five exactness fixes (3(4) hatálytalan; 26(2)
+  ellátórendszer; 29(2)/30(2) indefinite "elsődleges szempont"; 43(2)
+  indicative scaling); statuses hu-v1 → hu-v2. Full log:
+  `research/reviews/bilingual-review-2026-06-11.md`.
+- **Civic-edition companion** (`kozertheto-kiadas.md`, repo root, Hungarian
+  only — the commissioned deliverable from adversarial persona D,
+  2026-06-09/10). Scope decisions: a guide, expressly non-binding, six
+  chapters — reader's key with the key-numbers table (D1, incl. the
+  cardinal-Act closed-list explanation); part-by-part plain-language map;
+  Article 24 in practice with the demonstration and expropriation examples
+  (D2); the social-rights honesty chapter separating directly enforceable
+  guarantees, mandatory systems ("legalább" list), and statute-filled
+  content (D3); a "where to go" chain (23 → courts → 68(1) panasz → 83
+  Biztos); the referendum-arithmetic worked example with the 76(4) two-case
+  computation, mirrored to 95(4) (D4). Register: STYLE-HU §2
+  (sixteen-year-old readable). It is a companion, not part of the
+  constitutional text; it does not bind interpretation.
