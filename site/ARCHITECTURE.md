@@ -1,222 +1,227 @@
 # Landing site — architecture
 
-*Companion to `research/PLAN.md` §9. This file is the in-repo design
-document for the public-facing website. The website itself will be
-built when the drafting phase has produced enough articles to warrant
-publication.*
+*Companion to `research/PLAN.md` §9 and `site/DESIGN-SYSTEM.md` (visual
+language, tokens, components — the design authority). This file is the
+in-repo engineering design for the public-facing website. Revised
+2026-06-11 with a fresh eye, after the draft reached completion
+(102 units, Preamble + Articles 1–101, Hungarian layer at hu-v2).*
 
 ---
 
 ## 1. Goals (in priority order)
 
-1. **Present the current draft beautifully.** The Hungarian-language
-   text is the primary deliverable. English is the working text and the
-   bridge to comparative sources. Both are shown.
-2. **Invite contributions through GitHub** — both web-UI edits to the
-   Hungarian text and full fork-and-PR workflows. The site is a
-   gateway to the repository, not a replacement for it.
-3. **Explain the work** — methodology, sources, acknowledgements,
-   licence. The reader should understand *how* the draft was produced
-   and *who* contributed.
-4. **Be unobtrusive about analytics.** No cookie banner, no PII, no
-   third-party trackers. Cloudflare Web Analytics is the chosen
-   provider.
-5. **Work everywhere.** Modern phones, tablets, desktops; landscape and
-   portrait; major browsers; Lighthouse 100/100/100/100 as the
-   non-negotiable baseline.
+1. **Present the draft with ceremony, not clutter.** The Hungarian text
+   is the public face; English is the working layer and the bridge to
+   comparative sources. The presentation should feel like a civic
+   document, not a blog: dignified, contemporary, reassuringly
+   competent. Markdown is the source; the site is its formal dress.
+2. **Invite participation without intimidating anyone.** A reader with
+   no GitHub account should reach a Hungarian-language suggestion form
+   in one tap; a developer should reach the file in the web editor in
+   two. The site is a gateway to the repository, not a replacement.
+3. **Explain the method** — peer-nation learning, CCP/Constitute data,
+   the decision log. The reader should be able to check *why* any
+   article says what it says.
+4. **No surveillance.** No cookie banner, no PII, no third-party
+   trackers. Cloudflare Web Analytics only.
+5. **Work everywhere, fast.** Progressive enhancement throughout;
+   Lighthouse 100/100/100/100 as the baseline; the text must be fully
+   readable with CSS effects unsupported, JS disabled, or motion off.
 
-## 2. Decisions confirmed by the user
+## 2. Decisions (confirmed + new)
 
-| Decision | Choice |
-|---|---|
-| Hosting | **Cloudflare Pages** with the Cloudflare-registered domain (TBD — see §6) |
-| Content scope | **Both Hungarian and English**, side-by-side toggle |
-| Analytics | **Cloudflare Web Analytics** (cookieless, no consent banner) |
-| Static-site generator | Astro 5 (per `PLAN.md` §9b — sober palette, dignified type) |
-| Folder layout | Single `prompts/` tree (consolidated) |
+| Decision | Choice | Status |
+|---|---|---|
+| Hosting | Cloudflare Pages, Cloudflare-registered domain | confirmed |
+| Languages | Hungarian primary, English layer, per-article toggle | confirmed |
+| Analytics | Cloudflare Web Analytics (cookieless) | confirmed |
+| Generator | Astro 5, no runtime framework; islands only where needed | confirmed |
+| Styling | Tailwind CSS v4 + design tokens from `DESIGN-SYSTEM.md` | confirmed |
+| Reading experience | **"Tekercs"** scroll-focus reader (§4) | new 2026-06-11 |
+| Apparatus | per-article **metadata rail** from frontmatter (§5) | new 2026-06-11 |
+| Participation | Hungarian GitHub **Issue Forms** first, web-edit PR second (§7) | new 2026-06-11 |
+| Bilingual drift | CI guard on `translated_from` + checker layer 9 (§6) | new 2026-06-11 |
+| Domain | `amialkotmanyunk.hu` is the working candidate (shortlist kept privately) | open |
 
 ## 3. Technology stack
 
-- **Astro 5** for the static-site generator.
-- **Tailwind CSS v4 (Oxide)** for styling, with the design tokens in §4.
-- **MDX** for any page that needs interactive components inline.
-- **View Transitions API** for the HU↔EN language toggle (instant,
-  client-side, no rebuild).
-- **Pagefind** for on-device full-text search (v2; not at launch).
-- **Cloudflare Pages** for hosting + CI/CD.
-- **Cloudflare Web Analytics** for traffic analytics.
-- **GitHub Actions** for build previews on PR.
+- **Astro 5** static output; content collections via the content-layer
+  `glob()` loader pointed **directly at `../translation/` and
+  `../articles/`** (base-path loaders; no symlinks — they break on
+  Windows checkouts and in some CI). The repo's Markdown stays the
+  single source of truth; the site has no copy step.
+- **Tailwind CSS v4 (Oxide)** with tokens defined once in
+  `DESIGN-SYSTEM.md` and exported as CSS custom properties.
+- **View Transitions** for HU↔EN toggle and article navigation
+  (`@view-transition` cross-document where supported; decorative, so
+  no fallback needed beyond instant navigation).
+- **Pagefind** for on-device full-text search (post-launch, v1.x).
+- **GitHub Actions**: build + deploy previews per PR — a reviewer who
+  edits one Hungarian sentence sees the rendered page in the PR.
+- **No runtime JS framework.** Islands budget: language toggle,
+  suggestion-link builder, search. ~5 KB each.
 
-No framework above Astro. No runtime JS framework. The interactive
-bits (language toggle, sidebar) are tiny Astro islands that ship
-~5 KB JS each.
+## 4. The reading experience: "Tekercs"
 
-## 4. Design tokens
+One continuous vertical document — the scroll as the metaphor (the
+object, not the skeuomorph). Three candidate patterns were weighed:
 
-```js
-// site/src/styles/tokens.js (abridged)
-export const colors = {
-  ink:    "#1c2118",   // deep green-black, body text
-  surface:"#fafaf7",   // warm off-white, page background
-  paper:  "#f4f2eb",   // subtle stone, article cards
-  rule:   "#d9d6cc",   // hairlines and dividers
-  accent: "#3a5a3a",   // forest green for links and active state
-  alert:  "#7a3a1a",   // umber for warnings; rare
-};
-export const type = {
-  serif:  '"Source Serif 4", "Literata", "Charter", Cambria, serif',
-  sans:   '"Geist", "Inter", system-ui, sans-serif',
-  mono:   '"JetBrains Mono", "Fira Code", ui-monospace, monospace',
-  scale:  { base: "1.125rem", lh: 1.6, h1: "3rem", h2: "2rem", h3: "1.375rem" },
-};
+- **Accordion** (collapse/expand per article) — rejected as the primary
+  reading mode: it hides text from find-in-page and from skimming, and
+  a constitution must be *searchable* above all. Retained only for the
+  apparatus (§5) using `<details>` + `hidden="until-found"`, which
+  keeps collapsed content findable, deep-linkable, and indexable.
+- **Carousel** (one article per slide) — rejected: horizontal paging
+  fights long legal text, deep links, and accessibility; it
+  miniaturises the document into cards.
+- **Scroll-focus reader** — **chosen.** The full text flows naturally;
+  the article in the viewport's focus band renders at full contrast
+  while preceding and following articles sit at reduced opacity,
+  resolving as they enter focus. Reading feels like moving a magnifier
+  along a scroll; the document never stops being one object.
+
+Implementation (per the modern-web-guidance patterns, 2026-05 snapshot):
+
+- **CSS scroll-driven animations**: each `<article>` carries an
+  anonymous `view()` timeline driving an opacity/letter-contrast
+  keyframe (compositor-friendly properties only: `opacity`,
+  `transform`). `animation-range` tuned so an article is at 100% for
+  the middle ~50% of its viewport traversal.
+- **Feature-gate**: `@supports ((animation-timeline: view()) and
+  (animation-range: entry))`. The effect is decorative → **progressive
+  enhancement, no JS fallback** (Firefox simply shows the clean static
+  page). Do not ship a scroll-listener polyfill.
+- **`@media (prefers-reduced-motion: reduce)`**: all scroll-linked
+  animation off, full opacity everywhere. Mandatory.
+- **Long-document hygiene**: `content-visibility: auto` +
+  `contain-intrinsic-size` on off-screen articles for the assembled
+  full-text page; Part headings as scroll-margin landmarks; the sticky
+  TOC rail highlights the focused article (same `view()` timelines).
+- Find-in-page must always work: no `display: none` over any
+  constitutional text, ever.
+
+Pages:
+
+```
+/                     landing: Preamble as hero, the invitation, the method in three sentences
+/alkotmany            the Tekercs — full Hungarian text, one page
+/alkotmany/[NN-slug]  one article per page (canonical deep link, metadata rail open)
+/kozerthetoen         the plain-language companion (kozertheto-kiadas.md)
+/modszertan           methodology: weights, data, decision log pointers
+/reszvetel            participation: forms, web-edit walkthrough, house rules
+/en/…                 English mirror (constitution, methodology, sources)
 ```
 
-Rationale:
-- Cool, sober palette. Deliberately *not* red-white-green nationalism;
-  the project is civic-republican in register.
-- Source Serif 4 / Literata both have proper Hungarian diacritics
-  including the long umlaut (`Ő`, `Ű`).
-- Generous type sizes (18 px base) for serious reading on mobile.
-- Zero emoji. Zero stock photography. The dignity is in the restraint.
+## 5. The metadata rail (apparatus around the text)
 
-## 5. Repo layout
+Everything the project already knows about an article — frontmatter
+`primary_sources` (country, article, why), `references_articles` /
+`referenced_by_articles`, status, Hungarian-baseline flag, the English
+counterpart — rendered **around** the focused article without competing
+with it:
 
-```
-site/
-├── ARCHITECTURE.md          ← this file
-├── astro.config.mjs
-├── package.json
-├── public/
-│   ├── favicon.svg
-│   ├── og-card.png          ← share preview card
-│   └── _headers             ← Cloudflare security headers
-├── src/
-│   ├── pages/
-│   │   ├── index.astro                       ← HU homepage
-│   │   ├── alkotmany/[slug].astro            ← one article page per article
-│   │   ├── alkotmany/index.astro             ← article index
-│   │   ├── modszertan.astro                  ← methodology in HU
-│   │   ├── forrasok.astro                    ← sources + acknowledgements
-│   │   ├── en/                               ← English mirror tree
-│   │   │   ├── index.astro
-│   │   │   ├── constitution/[slug].astro
-│   │   │   ├── methodology.astro
-│   │   │   └── sources.astro
-│   │   └── 404.astro
-│   ├── layouts/
-│   │   ├── Base.astro                        ← head, footer, lang attrs
-│   │   └── ArticlePage.astro                 ← article header, sidebar, toggle
-│   ├── components/
-│   │   ├── LangToggle.astro
-│   │   ├── InspiredBySidebar.astro
-│   │   ├── GlossaryTooltip.astro
-│   │   ├── ContributeCTA.astro
-│   │   └── StatusBadge.astro                 ← "draft v1", "approved" etc.
-│   ├── content/
-│   │   ├── config.ts
-│   │   ├── articles-hu/                      ← symlinks to /translation/*.md
-│   │   └── articles-en/                      ← symlinks to /articles/*.md
-│   └── styles/
-│       ├── tokens.js
-│       └── global.css
-└── tests/
-    ├── lighthouse.test.mjs                   ← perf/a11y/SEO/best-practices = 100
-    └── snapshots/
-.github/
-└── workflows/
-    └── site.yml                              ← build + deploy to Cloudflare Pages
-```
+- Desktop: a narrow margin column beside the focused article; small
+  type (`--step--1`), muted ink (§ DESIGN-SYSTEM "rail"), flag-free
+  country codes in small caps (DE 1, PL 4), each linking to the
+  Constitute Project's constitution page; cross-references as quiet
+  chips (→ 43); "EN" toggles the working text inline.
+- Mobile: the same rail folds into a `<details
+  class="rail">` *below* the article text, animated with
+  `interpolate-size: allow-keywords` → `block-size: auto` transitions,
+  content marked `hidden="until-found"` so found-in-page still opens it.
+- The rail never exceeds ~30% of visual weight: one ink colour at
+  reduced opacity, no boxes, hairline separation only.
+- Data pipeline: a small build script (`site/scripts/apparatus.ts`)
+  reads both frontmatter sets at build time and emits one JSON per
+  article; no client fetches.
 
-The `src/content/articles-hu/` and `articles-en/` are *symlinks* to
-`/translation/` and `/articles/` respectively, so the site stays in
-lockstep with the canonical Markdown without duplication.
+## 6. Bilingual sync: how the two layers stay honest
 
-## 6. Open hosting parameters
+- `articles/` is the **drafting master** (substance); `translation/`
+  is the **public equal text** (the deliverable). Every translation
+  frontmatter already carries `translated_from: <EN status>`; the
+  repo's `scripts/check-cross-refs.py` layer 9 fails when the English
+  moves and a translation goes stale.
+- **CI guard (to add at scaffold time)**: a GitHub Action runs
+  `scripts/check-cross-refs.py` on every PR; PRs that touch only one
+  language layer of an article get an automatic `needs-sync` label and
+  a Hungarian comment explaining what to do (template in §7).
+- The site renders the per-article `translated_from`/`status` pair as
+  the status badge, so drift is *visible in public*, not hidden.
 
-These need answers before the site launches:
+## 7. Participation: normie-first
 
-1. **Domain name.** The user has a Cloudflare-registered domain
-   reserved for this project. The site will be deployed at that
-   domain (e.g. `ujmagyaralkotmany.hu`, `alkotmany.org`, etc.).
-   Decision: TBD.
-2. **Cloudflare account / project name.** A new Cloudflare Pages
-   project is needed. Name suggestion: `uj-magyar-alkotmany`.
-3. **Build-time environment variables.** None at launch (no API keys
-   needed for the static build). Cloudflare Web Analytics is enabled
-   in the Cloudflare dashboard, not via env vars.
-4. **DNS records.** `A`/`AAAA` to Cloudflare Pages, `CAA` for Let's
-   Encrypt, `MX`/`TXT` if email or verification is needed.
+Primary path — **GitHub Issue Forms, in Hungarian** (no git, no fork,
+no Markdown required):
 
-## 7. Accessibility and i18n
+- `javaslat.yml` — "Szövegjavaslat egy cikkhez": article number field
+  (pre-filled when arriving from an article page), "jelenlegi szöveg" /
+  "javasolt szöveg" / "miért" textareas.
+- `eszrevetel.yml` — "Általános észrevétel" (anything that is not a
+  concrete text proposal).
+- `hiba.yml` — "Hiba a két nyelvi változat között" (mismatch reports).
+- `config.yml` — blank issues off; contact links to the participation
+  page and the méthodology page.
 
-- All pages have `lang="hu"` or `lang="en"` on `<html>`.
-- HU and EN articles are linked via `<link rel="alternate" hreflang>`.
-- Heading hierarchy is strict (one `<h1>` per page; `<h2>`, `<h3>`
-  nested correctly).
-- Contrast minimum 7:1 (AAA) for body text.
-- All interactive elements reachable via keyboard.
-- No autoplaying media, no animations beyond View Transitions.
-- Skip-to-main-content link on every page.
+Every article page renders a **"Javaslat ehhez a cikkhez"** button that
+deep-links the form with the article number and title pre-filled via
+URL parameters. Secondary path for the git-comfortable: "Szerkesztés
+GitHubon" linking the web editor at
+`github.com/<owner>/<repo>/edit/main/translation/<file>` (the web
+editor forks automatically), plus the PR-preview deploys from §3.
+The site hosts no comment system and no accounts.
 
-## 8. Performance budgets (Lighthouse and CWV)
+## 8. Accessibility and i18n
 
-- Largest Contentful Paint < 1.5 s on 4G (mid-range Android).
-- Cumulative Layout Shift < 0.01.
-- Total Blocking Time < 100 ms.
-- Page weight under 200 KB per article (HTML+CSS+fonts+JS combined,
-  excluding the article text itself).
-- All fonts self-hosted with `font-display: swap` and proper
-  preloading.
+- `lang="hu"` / `lang="en"` correct on every element that switches
+  language (the EN inline toggle swaps `lang` too); `hreflang`
+  alternates between mirrored pages.
+- WCAG 2.2 AA minimum; body text contrast ≥ 7:1 (AAA) per
+  DESIGN-SYSTEM; visible `:focus-visible` rings; skip-link; strict
+  heading hierarchy.
+- All motion behind `prefers-reduced-motion`; no autoplay; no
+  parallax beyond the focus fade.
+- Fonts subset **must include the full Hungarian set (ő, ű, Ő, Ű)** —
+  verify in the subsetting step, not by eye.
 
-## 9. Contribution flow exposed by the site
+## 9. Performance budgets
 
-Every article page has a "Javaslat" call-to-action that links to the
-GitHub web-UI edit URL for the article's Hungarian file
-(`https://github.com/USER/REPO/edit/main/translation/NN-slug.md`).
-A secondary "Fork és PR" link points to the repo fork page.
-
-The site does *not* host a comment system or any account flow. All
-contribution conversation happens in GitHub issues and PRs, which the
-existing `CONTRIBUTING.md` describes.
+- LCP < 1.5 s on mid-range Android over 4G; CLS < 0.01; TBT < 100 ms.
+- ≤ 200 KB per article page all-in (excl. article text);
+  the full Tekercs page relies on `content-visibility` and stays under
+  450 KB transferred at first paint.
+- Self-hosted fonts, `font-display: swap`, preloaded; zero third-party
+  requests.
 
 ## 10. Licensing on the site
 
-- **Constitution text (HU and EN):** CC BY-SA 4.0 (project licence
-  TBC — confirm in `LICENSE`).
-- **Site code (templates, styling, scripts):** MIT.
-- **Constitute Project quotations** in `inspired_by` blocks: CC BY-NC
-  3.0; attribution rendered in the per-article sidebar.
-- **CCP characteristics/chronology** data is not redistributed by the
-  site (only derived prevalence/durability figures may appear, with
-  attribution).
+- Constitution text (HU + EN): CC BY-SA 4.0 (confirm in `LICENSE`).
+- Site code: MIT.
+- Constitute Project quotations: CC BY-NC 3.0, attributed in the rail.
+- CCP datasets are not redistributed; only derived figures appear,
+  with attribution on /modszertan.
 
-## 11. Launch readiness checklist
+## 11. Launch checklist (state of 2026-06-11)
 
-When the drafting phase produces a coherent v1 (target: all 103
-articles drafted and consistency-reviewed), the site goes live. Before
-that:
+- [x] Draft complete (Preamble + 1–101, consolidated numbering).
+- [x] Hungarian layer complete (hu-v2, bilingual-reviewed).
+- [x] `SOURCES.md` regenerated (22 sources, 234 citations).
+- [x] Issue Forms added (`.github/ISSUE_TEMPLATE/`, 2026-06-11).
+- [x] Git history stripped of restricted data (`strip-history.sh`).
+- [ ] Domain confirmed (`amialkotmanyunk.hu` candidate) + DNS.
+- [ ] Cloudflare Pages project bound to the repo.
+- [ ] Astro scaffold under `site/` (next session: §12).
+- [ ] Native-speaker pass over site copy (after hu-final proofread).
+- [ ] OG card + favicon per DESIGN-SYSTEM.
+- [ ] Lighthouse 100×4 verified on the preview deploy.
 
-- [ ] Domain confirmed and DNS configured on Cloudflare.
-- [ ] Initial Astro project scaffold committed under `site/`.
-- [ ] Cloudflare Pages project created and bound to the repo.
-- [ ] At least 25 articles drafted (so the navigation has content).
-- [ ] `SOURCES.md` and acknowledgements page complete.
-- [ ] Lighthouse audit: 100/100/100/100.
-- [ ] OpenGraph card and favicon designed.
-- [ ] Hungarian copy reviewed by a native speaker.
-- [ ] Initial set of GitHub issue templates (`bug`, `proposal`,
-      `kérdés`, `vita`).
+## 12. Next concrete steps
 
-## 12. Next concrete site step
-
-When the user gives the go-ahead:
-
-1. Decide and provide the domain name (§6.1).
-2. Create the Cloudflare Pages project bound to this GitHub repo.
-3. Scaffold the Astro project (`pnpm create astro@latest site --
-   --template minimal --typescript strict`).
-4. Wire the symlinks and the build config.
-5. Land a placeholder homepage and one article page.
-6. Iterate on the typography and component design with the user.
-
-Until then, this file is the single design reference.
+1. Register the domain; create the Pages project.
+2. Scaffold Astro 5 (`site/` workspace), wire the glob loaders and the
+   apparatus build script, port tokens from DESIGN-SYSTEM.
+3. Build order: Base layout → Tekercs page → article page + rail →
+   landing → participation page → EN mirror → methodology.
+4. Re-run the modern-web-guidance searches at implementation time for
+   each pattern (scrollytelling, intrinsic-size animation,
+   search-hidden-content, view transitions) — guides move.

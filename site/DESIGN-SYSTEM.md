@@ -1,0 +1,199 @@
+# Design system — A Mi Alkotmányunk
+
+*The visual-language authority for the public site. ARCHITECTURE.md
+says how the site is built; this file says how it looks, sounds, and
+moves. Established 2026-06-11; iterate here, not in component code.*
+
+---
+
+## 1. Brand idea
+
+**A közös szöveg** — the shared text. The product is a document that
+belongs to everyone who reads it; the design's job is to make a
+Markdown file feel like a civic object without costume. Three rules
+fall out of this:
+
+1. **Typography carries the dignity.** No illustration, no stock
+   photography, no emoji, no gradient theatre. The text is the visual.
+2. **Restraint signals competence.** One accent colour, hairline
+   rules, generous whitespace, slow motion. Nothing blinks, nothing
+   slides in from the side, nothing asks for attention before the
+   reader does.
+3. **The apparatus whispers.** Everything that is *about* the text
+   (sources, cross-references, status, the English layer) renders
+   smaller, lighter, and later than the text itself.
+
+**Wordmark concept:** the lowercase phrase **a mi alkotmányunk** set in
+the text serif, with **mi** in the accent colour. Read it twice: *our*
+constitution / *MI* (= AI in Hungarian) constitution. The pun is there
+for those who see it and invisible to those who don't — which is the
+right volume for it. No coat of arms, no tricolor band.
+
+## 2. Colour
+
+Political colour math, made explicit: orange is claimed (Fidesz), red
+is claimed (the left, and the pre-1989 register), EU blue reads as
+institutional Brussels. Deep green is the least-claimed band of the
+tricolor — civic without costume — and it survives dark mode well.
+The warm paper keeps the document-feel; pure white reads as app, not
+text.
+
+```css
+:root {
+  /* paper & ink */
+  --paper:        #faf9f5;  /* warm off-white page */
+  --paper-raised: #f3f1e9;  /* cards, rail background on mobile */
+  --ink:          #1d2419;  /* green-black body text (≥7:1 on paper) */
+  --ink-muted:    #5a6153;  /* apparatus, captions (≥4.5:1) */
+  --rule:         #dcd9cd;  /* hairlines */
+
+  /* accent */
+  --accent:       #2f5233;  /* deep green: links, focus, the "mi" */
+  --accent-ink:   #f5f7f2;  /* text on accent */
+  --alert:        #7a3a1a;  /* umber; warnings only, rare */
+
+  /* focus band (Tekercs) */
+  --unfocused-opacity: 0.38;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper:        #161813;
+    --paper-raised: #1d2019;
+    --ink:          #e8e6dd;
+    --ink-muted:    #9aa191;
+    --rule:         #32362c;
+    --accent:       #8fbf94;  /* lifted green for dark contrast */
+    --accent-ink:   #10130e;
+  }
+}
+```
+
+Usage rules: body text is always `--ink` on `--paper`; the accent never
+sets body text; `--alert` appears only for genuine warnings (e.g. a
+stale-translation badge). Status badges use ink-muted outlines, not
+fills.
+
+## 3. Typography
+
+- **Text face: Literata** (variable, optical sizes). Designed for
+  long-form screen reading; complete Hungarian repertoire (ő ű Ő Ű)
+  with correct double-acute design; free (OFL), self-hostable.
+  Fallback stack: `"Literata", "Source Serif 4", Charter, Cambria,
+  serif`.
+- **UI face: Inter** (variable) for navigation, buttons, forms, the
+  rail. Fallback: `"Inter", system-ui, sans-serif`.
+- **Mono: JetBrains Mono** for file paths and the odd kbd; rare.
+
+```css
+:root {
+  /* fluid modular scale, 1.2 ratio @320px → 1.25 @1280px */
+  --step--1: clamp(0.83rem, 0.80rem + 0.15vw, 0.94rem); /* rail, captions */
+  --step-0:  clamp(1.06rem, 1.00rem + 0.33vw, 1.25rem); /* body — 17→20px */
+  --step-1:  clamp(1.28rem, 1.19rem + 0.45vw, 1.56rem); /* article titles */
+  --step-2:  clamp(1.53rem, 1.39rem + 0.70vw, 1.95rem); /* part titles */
+  --step-3:  clamp(1.84rem, 1.62rem + 1.10vw, 2.44rem); /* page titles */
+  --step-4:  clamp(2.21rem, 1.87rem + 1.70vw, 3.05rem); /* the Preamble hero */
+
+  --leading-text: 1.6;
+  --leading-tight: 1.25;
+  --measure: 38rem;          /* ~66ch at step-0; never exceed */
+}
+```
+
+Conventions:
+
+- Article headings (`43. cikk — A sarkalatos törvények`) in Literata
+  semibold at `--step-1`, the em-dash separator kept; no small-caps
+  titles — Hungarian title casing is sentence-style.
+- Paragraph numbers `(1) (2)` set as text, not list markers — they are
+  part of the legal text and must be selectable/findable.
+- The rail uses Inter at `--step--1`, `--ink-muted`, letter-spaced
+  small caps **only** for the country codes (DE, PL).
+- Hungarian typographic details: „lower-upper” quotes, true em-dash
+  with spaces for clause breaks, non-breaking space before the
+  `%`-style postfixes where law requires; hyphenation on
+  (`hyphens: auto; lang="hu"`) with `hyphenate-limit-chars: 6 3 2`.
+
+## 4. Space, layout, surfaces
+
+```css
+:root {
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 1rem;
+  --space-4: 1.5rem;  --space-5: 2.5rem; --space-6: 4rem;
+  --space-7: 6.5rem;  /* between articles in the Tekercs */
+  --radius:  4px;     /* forms and chips only; text never sits in boxes */
+}
+```
+
+- One column, centred, `max-inline-size: var(--measure)`; the rail
+  hangs in the margin from ≥ 75rem viewports, folds under the article
+  below that.
+- Part dividers: Roman numeral + part title + a single `--rule`
+  hairline; `--space-7` above and below. No background changes.
+- Shadows: none. Elevation is expressed by `--paper-raised` + hairline.
+
+## 5. Motion
+
+| Token | Value | Use |
+|---|---|---|
+| `--ease-out` | `cubic-bezier(0.22, 1, 0.36, 1)` | everything that moves |
+| `--dur-fast` | `150ms` | hover, focus ring |
+| `--dur-med` | `300ms` | details/rail expansion |
+| `--dur-slow` | `600ms` | view transitions between pages |
+
+- **Tekercs focus fade**: scroll-driven (`animation-timeline: view()`),
+  animating `opacity` between `--unfocused-opacity` and 1 (plus a
+  ≤ 4px `translateY` settle). Gate with
+  `@supports ((animation-timeline: view()) and (animation-range: entry))`;
+  no JS fallback (decorative).
+- **Rail expansion**: `interpolate-size: allow-keywords` and
+  `block-size` to `auto` over `--dur-med`; content inside uses
+  `hidden="until-found"`.
+- **Page navigation**: cross-document view transitions, fade-only.
+- **`prefers-reduced-motion: reduce`**: scroll-linked animation off and
+  every duration to `1ms`. Mandatory in every component. The page must
+  be fully legible with all motion removed.
+
+## 6. Components
+
+| Component | Spec |
+|---|---|
+| **TekercsArticle** | `<article>` with heading, legal text, anchor (`#cikk-43`); carries the view-timeline; focused = full ink, unfocused = `--unfocused-opacity` |
+| **MetaRail** | margin column / folded `<details>`; blocks: Források (country-code + article + one-line why), Kapcsolódik (→ chips to refs in/out), Állapot (status + translated_from badge), EN (inline toggle swapping `lang`) |
+| **RefChip** | `→ 43` quiet pill, `--ink-muted` outline, hover = accent underline; links to `#cikk-43` |
+| **StatusBadge** | outline chip: `hu-v2 · draft-v4`; turns `--alert` outline only when stale |
+| **PartDivider** | Roman numeral + title + hairline; TOC landmark |
+| **TocRail** | sticky right-edge list on the Tekercs page; current article highlighted via the same view-timelines; collapses to a progress hairline on mobile |
+| **JavaslatButton** | primary action on article pages: accent outline (not fill), opens the pre-filled Issue Form |
+| **PreambleHero** | landing: the Preamble set at `--step-4`/`--leading-tight`, no card, no image |
+| **KeyNumbers** | the kozertheto table (199 képviselő, 2/3, 100 000 …) as a quiet definition list, never infographic styling |
+| **Footer** | licence, repo link, "vibe-coded with Claude Code" honesty line, no social icons |
+
+## 7. Voice and tone (site copy, not the constitutional text)
+
+Follows `research/STYLE-HU.md` plus the kozerthetofogalmazas.hu
+addendum (STYLE-HU §8): one idea per sentence, ≤ 20 words, active
+voice, verbs over nominalisations, no "kerül"-passive, no
+"amennyiben", front-load conditions, define jargon at first use.
+Tone: meghívó, nem kioktató — invite, never lecture. The site never
+claims authority ("ez Magyarország alkotmánya" is wrong); it offers a
+draft ("ez egy tervezet — tedd jobbá").
+
+## 8. Iconography & imagery
+
+- Icons: none at launch except three line glyphs (search, language,
+  external-link), stroke `--ink-muted`, 1.5px, from a single sprite.
+- Imagery: none. The OG card is typographic: wordmark on `--paper`,
+  accent "mi".
+- Favicon: the accent-green "mi" ligature on transparent.
+
+## 9. Do / don't
+
+- **Do** let the text breathe; when in doubt, remove the element.
+- **Do** keep every apparatus element findable (until-found, anchors).
+- **Don't** use the tricolor as decoration, ever.
+- **Don't** animate anything the reader didn't cause (scroll counts as
+  cause; arrival on the page does not).
+- **Don't** introduce a second accent, a fill-style button, or a card
+  shadow without amending this file first.
