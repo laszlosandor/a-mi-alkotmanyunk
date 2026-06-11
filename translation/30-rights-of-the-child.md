@@ -24,7 +24,7 @@ translation_status: hu-v1
 védelemhez.
 
 (2) A gyermekeket érintő minden intézkedésben, akár közhatalmi szerv, akár
-magánintézmény jár el, a gyermek mindenek felett álló érdeke az elsődleges
+magánintézmény jár el, a gyermek mindenek felett álló érdeke elsődleges
 szempont.
 
 (3) A család védelméről, amelyben a gyermekek nevelkednek, a 29. cikk
