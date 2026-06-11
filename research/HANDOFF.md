@@ -8,27 +8,28 @@ at the end of every session. Dated history lives in
 
 ## 📌 PINNED — next steps
 
-1. **Hungarian translation hu-v1 COMPLETE** (PLAN §6) on the `translation`
-   branch (2026-06-10/11): all **102 units translated** (waves 1–22, one
-   commit per article; Preamble last per RUNNER). GLOSSARY Hungarian column
-   settled first (one correction — választópolgár); `check-cross-refs.py`
-   layer 9 (translation mirror) guards the corpus — clean at 102/102;
-   `alkotmany.md` assembled via the new `assemble-constitution.py --hu`.
-   The consistency log (24 binding rendering choices) is
-   `research/reviews/translation-consistency-2026-06-10.md`. **Next: the
-   bilingual review wave (RUNNER step 4) — does every Hungarian paragraph
-   carry exactly the English normative content? → hu-v2.** Then the
-   civic-edition companion (Hungarian-first). **Merge PR #21**
-   (`translation` → `main`, opened 2026-06-11:
-   github.com/laszlosandor/uj-magyar-alkotmany/pull/21).
-2. **Final consolidation (once, immediately before adoption):** renumber 42a
+1. **Hungarian translation phase COMPLETE at hu-v2** (PLAN §6; merged to
+   `main` via PR #21, 2026-06-11). All 102 units translated (waves 1–22),
+   bilingual-reviewed pair by pair (5 exactness fixes —
+   `research/reviews/bilingual-review-2026-06-11.md`), and the
+   **civic-edition companion delivered** (`kozertheto-kiadas.md`, the
+   persona-D commission). Owner terminology round applied: "the People" =
+   "a nemzet" (supersedes "a Nép"); Article 4 says "national holidays" in
+   both languages. Terminology authority: GLOSSARY + the two dated review
+   files. Tooling: checker layer 9 (translation mirror),
+   `assemble-constitution.py --hu` → `alkotmany.md`.
+2. **Possible next for the translation layer:** hu-final pass with a native
+   legal proofreader; re-run adversarial T-10 if translation-driven changes
+   accumulate (none so far beyond the logged fixes).
+3. **Final consolidation (once, immediately before adoption):** renumber 42a
    away; define "cardinal Act" before first use; re-run
-   `scripts/check-cross-refs.py`, `scripts/assemble-constitution.py`,
-   `scripts/generate-article-prompts.py`.
-3. **Before going public:** run `scripts/strip-history.sh` (restricted data
+   `scripts/check-cross-refs.py`, `scripts/assemble-constitution.py` (both
+   modes), `scripts/generate-article-prompts.py`; sync `translation/` and
+   `kozertheto-kiadas.md` to the renumbering.
+4. **Before going public:** run `scripts/strip-history.sh` (restricted data
    in early git history — destructive, force-pushes; read the script first).
 
-(PR #20 `drafting` → `main` merged 2026-06-10; pin retired.)
+(PR #20 merged 2026-06-10, PR #21 merged 2026-06-11; pins retired.)
 
 ## Status (2026-06-10)
 
@@ -40,15 +41,14 @@ flags → 19 triage decisions → the CS-9 micro-round incl. separation of
 powers entering the Article 96 core). Statuses run draft-v1…v4; every
 choice is in DECISIONS; `constitution.md` is generated, never hand-edited.
 
-**Hungarian translation (2026-06-10/11):** hu-v1 complete — all 102 units
-in `translation/`, master document `alkotmany.md` generated, never
-hand-edited. Terminology authority: settled GLOSSARY + the dated
-consistency log in `research/reviews/` (24 binding choices). The checker's
-layer 9 guards the mirror (file-for-file, `translated_from` staleness,
-paragraph markers); it caught one phantom-marker line-wrap during the run.
-English text stayed frozen — no English-side defects found (one cosmetic
-note logged: Article 4 title "official holidays" vs body "national
-holidays").
+**Hungarian translation (2026-06-10/11):** complete at **hu-v2** — all 102
+units in `translation/`, bilingual-reviewed pair by pair; master document
+`alkotmany.md` and companion `kozertheto-kiadas.md` generated/delivered.
+Terminology authority: GLOSSARY (incl. the 2026-06-11 owner round:
+a nemzet; nemzeti ünnepek) + the consistency log (24 binding choices) +
+the bilingual-review log (5 fixes). The checker's layer 9 guards the
+mirror. The English text moved once, owner-instructed (Article 4 title →
+"national holidays", draft-v2); otherwise frozen, no defects found.
 
 **Verification state:** mechanical cross-references clean at every layer;
 the ~10 load-bearing pass-2 statistics re-derived by

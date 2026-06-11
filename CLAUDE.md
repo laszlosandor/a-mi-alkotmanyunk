@@ -39,10 +39,12 @@ scaffolding first; do not improvise.
 README.md                          Hungarian-language landing page (repo root)
 CONTRIBUTING.md                    Hungarian contributor guide (GitHub web UI)
 SOURCES.md                         Attribution for all consulted constitutions
-constitution.md                    Master document assembling all articles
+constitution.md                    Master document assembling all articles (English)
+alkotmany.md                       Hungarian master document (assemble-constitution.py --hu)
+kozertheto-kiadas.md               Plain-language Hungarian companion (non-binding civic edition)
 
 articles/                          Drafted articles (English), one file per article
-translation/                       Hungarian translations mirroring articles/
+translation/                       Hungarian translations mirroring articles/ (hu-v2)
 
 research/
   PLAN.md                          Research plan (methodology, weighting, etc.)
