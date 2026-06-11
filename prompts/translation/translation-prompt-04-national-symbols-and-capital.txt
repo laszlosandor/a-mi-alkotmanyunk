@@ -1,8 +1,8 @@
-# Translation brief — Article 4: National symbols, capital, and official holidays
+# Translation brief — Article 4: National symbols, capital, and national holidays
 
 ## Task
 
-Translate **Article 4 (National symbols, capital, and official holidays)** into Hungarian, producing
+Translate **Article 4 (National symbols, capital, and national holidays)** into Hungarian, producing
 `translation/04-national-symbols-and-capital.md`.
 
 ### Required reading (in this order)
@@ -12,14 +12,14 @@ Translate **Article 4 (National symbols, capital, and official holidays)** into 
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 4")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/04-national-symbols-and-capital.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
-`feat(translation-4): translate National symbols, capital, and official holidays`.
+`feat(translation-4): translate National symbols, capital, and national holidays`.
 
 ### Discipline
 
@@ -37,7 +37,7 @@ English structure exactly (same paragraphs, same items). Commit:
 |---|---|
 | Hungary | Magyarország |
 | the State | az Állam |
-| the People | a Nép |
+| the People | a nemzet |
 | this Constitution | ez az Alkotmány |
 | the Republic | a Köztársaság |
 | the Government | a Kormány |
@@ -70,7 +70,7 @@ English structure exactly (same paragraphs, same items). Commit:
 | municipality | település |
 | county | megye |
 | Boundary Commission | Választókerületi Bizottság |
-| registered voter | választójogosult |
+| registered voter | választópolgár |
 | political group | képviselőcsoport |
 | general election | általános választás |
 | national assets | nemzeti vagyon |
@@ -84,7 +84,7 @@ English structure exactly (same paragraphs, same items). Commit:
 ````markdown
 ---
 article: 4
-title: National symbols, capital, and official holidays
+title: National symbols, capital, and national holidays
 part: I — Foundational Provisions
 primary_sources:
   - country: FR
@@ -100,10 +100,10 @@ hungarian_baseline_used: full
 durability: state symbols the most within-system-durable pattern (never repealed in a living system); holidays uncoded (topic 16)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
-## Article 4 — National symbols, capital, and official holidays
+## Article 4 — National symbols, capital, and national holidays
 
 (1) The flag of Hungary is the red, white, and green tricolour.
 
