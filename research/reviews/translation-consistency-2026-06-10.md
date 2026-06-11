@@ -11,10 +11,13 @@ STYLE-HU §7 after each wave; one dated file per session, extended per wave.
 | 2 | 7–12 | II — Fundamental Rights and Freedoms |
 | 3 | 13–18 | II — Fundamental Rights and Freedoms |
 | 4 | 19–24 | II — Fundamental Rights and Freedoms |
+| 5 | 25–28 | III — Social, Economic, and Cultural Rights |
+| 6 | 29–32 | III — Social, Economic, and Cultural Rights |
 
-Mechanical state after wave 4: `scripts/check-cross-refs.py` clean — 102
-units, 24 translated, layers 1–9 (incl. the new translation layer: mirror,
-staleness, schema, heading, paragraph markers) all consistent.
+Mechanical state after wave 6: `scripts/check-cross-refs.py` clean — 102
+units, 32 translated (Parts I–III complete), layers 1–9 (incl. the new
+translation layer: mirror, staleness, schema, heading, paragraph markers)
+all consistent.
 
 ## Terminology checks run (grep over `translation/*.md`)
 
@@ -41,11 +44,13 @@ staleness, schema, heading, paragraph markers) all consistent.
 
 ## Deliberate choices to carry forward (binding for later waves)
 
-1. **24(1) necessity test keeps "szükséges"** ("…amennyiben az e cél
-   eléréséhez szükséges és azzal arányos"). The STYLE-HU §3 ban targets
-   "szükséges" as a modal device for *shall/must*; here it is the
-   substantive necessity-proportionality term of art (1989 8. § register,
-   "szükségességi-arányossági teszt"). Not a defect.
+1. **"szükséges" is allowed where substantive, banned as a modal.** The
+   STYLE-HU §3 ban targets "szükséges" as a device for *shall/must*. Two
+   substantive uses stand: the 24(1) necessity test ("…amennyiben az e cél
+   eléréséhez szükséges és azzal arányos" — the 1989 8. § register,
+   "szükségességi-arányossági teszt") and attributive "necessary for"
+   (30(1) "a jólétéhez szükséges gondoskodáshoz és védelemhez" — the
+   1989 67. §/2011 XVI anchor phrase). Nothing else.
 2. **"this Constitution" inflection** per the settled GLOSSARY convention:
    "Ez az Alkotmány" in subject position (3(1)); plain "az Alkotmány"
    (capital A) in oblique cases (1(3), 3(3)–(5), 16(2), 24(1), 24(4)).
@@ -88,6 +93,20 @@ staleness, schema, heading, paragraph markers) all consistent.
     citizens (6(2), 2011 G register); "védi" elsewhere (7(1), 5(2));
     "kinyilvánítani" both for manifesting religion (13) and expressing
     opinion (14(1)) — the 1989/2011 verb in both contexts.
+13. **fair → "méltányos" mapping is fixed** (18(3) kártalanítás, 19(3)/27
+    munkafeltételek); "just remuneration" → "igazságos díjazás" (27(2)) —
+    *just* and *fair* stay distinguishable in Hungarian.
+14. **"parenthood" renders by context**: the social-security contingency in
+    28(2) is "gyermekvállalás"; the institution in Article 29's title is
+    "szülőség". Not a competing-rendering defect — different referents;
+    "parenthood" is not a GLOSSARY-defined term.
+15. **International-instrument anchors** (waves 5–6): "a gyermek mindenek
+    felett álló érdeke" (CRC Art 3 official Hungarian; 29(2), 30(2));
+    "fogyatékossággal élő személyek" (CRPD register; 31); "kollektív
+    tárgyalás és kollektív fellépés" (EU Charter Art 28; 27(4)); "Aki a
+    környezetben kárt okoz, viseli a helyreállítás költségét" (adapted
+    2011 XXI(2); 32(3)); "Mindenkinek joga van az egészséges környezethez"
+    (1989 18. § = 2011 XXI(1); 32(2)).
 
 ## English-side flags (translation does NOT edit `articles/`)
 

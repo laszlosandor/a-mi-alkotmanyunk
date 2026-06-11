@@ -8,21 +8,24 @@ at the end of every session. Dated history lives in
 
 ## 📌 PINNED — next steps
 
-1. **Merge PR #20** (`drafting` → `main`, opened 2026-06-10:
-   github.com/laszlosandor/uj-magyar-alkotmany/pull/20). The branch carries
-   the complete draft, both review rounds, and the applied Fable 5
-   repo-review change sets — **all twelve executed 2026-06-10** (CS-1 in
-   prepare-only form; see `research/reviews/fable5-repo-review-2026-06-10.md`
-   and DECISIONS).
-2. **Hungarian translation phase** (PLAN §6): scaffolding exists —
-   `research/STYLE-HU.md`, `prompts/translation/` briefs + RUNNER,
-   `translation/` target directory. Civic-edition companion alongside.
-3. **Final consolidation (once, immediately before adoption):** renumber 42a
+1. **Hungarian translation phase IN PROGRESS** (PLAN §6) on the
+   `translation` branch. Done 2026-06-10: GLOSSARY Hungarian column settled
+   (RUNNER step 1; one correction — választópolgár); **Parts I–III
+   translated (Articles 1–32, waves 1–6)**, one commit per article;
+   `check-cross-refs.py` layer 9 (translation mirror) added and clean;
+   consistency log `research/reviews/translation-consistency-2026-06-10.md`
+   is **binding for later waves** (15 carried-forward choices). **Next:
+   Part IV (33–36), then V–XVII in drafting order; Preamble last.** Then:
+   `assemble-constitution.py --hu`; bilingual review wave; civic-edition
+   companion alongside.
+2. **Final consolidation (once, immediately before adoption):** renumber 42a
    away; define "cardinal Act" before first use; re-run
    `scripts/check-cross-refs.py`, `scripts/assemble-constitution.py`,
    `scripts/generate-article-prompts.py`.
-4. **Before going public:** run `scripts/strip-history.sh` (restricted data
+3. **Before going public:** run `scripts/strip-history.sh` (restricted data
    in early git history — destructive, force-pushes; read the script first).
+
+(PR #20 `drafting` → `main` merged 2026-06-10; pin retired.)
 
 ## Status (2026-06-10)
 
@@ -33,6 +36,12 @@ reviewed by seven personas; revised through three decision rounds (33 batch
 flags → 19 triage decisions → the CS-9 micro-round incl. separation of
 powers entering the Article 96 core). Statuses run draft-v1…v4; every
 choice is in DECISIONS; `constitution.md` is generated, never hand-edited.
+
+**Hungarian translation (2026-06-10):** Parts I–III done (32/102 units,
+`translation/01…32`, all `hu-v1`). Terminology authority: settled GLOSSARY +
+the dated consistency log in `research/reviews/`. The checker's layer 9
+guards the mirror (file-for-file, `translated_from` staleness, paragraph
+markers). English text stayed frozen — no English-side defects found so far.
 
 **Verification state:** mechanical cross-references clean at every layer;
 the ~10 load-bearing pass-2 statistics re-derived by
