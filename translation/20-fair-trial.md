@@ -15,7 +15,7 @@ references_articles: [24, 59, 60]
 referenced_by_articles: [10]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 20. cikk — A tisztességes eljáráshoz és a hatékony jogorvoslathoz való jog

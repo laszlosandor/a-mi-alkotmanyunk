@@ -15,7 +15,7 @@ references_articles: [12, 24]
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 11. cikk — A magánélet, az otthon és a kapcsolattartás

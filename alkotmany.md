@@ -80,7 +80,7 @@ hatalmi ágak gyakorolják, amelyek egymást ellenőrzik és ellensúlyozzák.
 az Állam minden más szervére kötelező; e szervek az Alkotmányban rájuk
 ruházott hatáskörök keretei között járnak el.
 
-(4) Az Alkotmánnyal ellentétes törvény vagy más jogi aktus érvénytelen.
+(4) Az Alkotmánnyal ellentétes törvény vagy más jogi aktus hatálytalan.
 
 (5) Az Alkotmánnyal való összhangot az Alkotmánybíróság biztosítja, amelyet a
 65. cikk hoz létre, és amely a 67. cikkben meghatározott hatásköröket
@@ -421,7 +421,7 @@ feltételeit. A felsőfokú oktatáshoz való hozzáférés a képességeken ala
 (1) Mindenkinek joga van egészsége védelméhez.
 
 (2) Az Állam megszervezi a mindenki számára hozzáférhető egészségügyi
-ellátást.
+ellátórendszert.
 
 (3) Az Állam előmozdítja a közegészségügyet, az egészséges életfeltételeket
 és a biztonságos környezetet.
@@ -460,7 +460,7 @@ a gyermekvállalásra és a munkanélküliségre.
 
 (2) Védelemben részesül a szülők joga és kötelessége, hogy gyermekeiket
 neveljék és róluk gondoskodjanak. E kérdésekben a gyermeknek a 30. cikk
-szerinti mindenek felett álló érdeke az elsődleges szempont.
+szerinti mindenek felett álló érdeke elsődleges szempont.
 
 (3) A házasság és a családi kapcsolatok formáit törvény határozza meg.
 
@@ -471,7 +471,7 @@ szerinti mindenek felett álló érdeke az elsődleges szempont.
 védelemhez.
 
 (2) A gyermekeket érintő minden intézkedésben, akár közhatalmi szerv, akár
-magánintézmény jár el, a gyermek mindenek felett álló érdeke az elsődleges
+magánintézmény jár el, a gyermek mindenek felett álló érdeke elsődleges
 szempont.
 
 (3) A család védelméről, amelyben a gyermekek nevelkednek, a 29. cikk
@@ -713,8 +713,7 @@ alapján fogadja el.
 
 (2) Ha az állami költségvetést a költségvetési év kezdete előtt nem fogadják
 el, a kiadások teljesítése az előző költségvetés alapján folytatódik. E
-kiadások havonta időarányosan teljesíthetők, az új költségvetés
-elfogadásáig.
+kiadások teljesítése havonta időarányos, az új költségvetés elfogadásáig.
 
 (3) Az állami költségvetésre vonatkozó további szabályokról a 79. cikk
 rendelkezik.

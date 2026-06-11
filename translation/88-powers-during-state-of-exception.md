@@ -15,7 +15,7 @@ references_articles: [24, 87, 89]
 referenced_by_articles: [24, '42a', 86, 87]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 88. cikk — A különleges jogrend idején gyakorolható hatáskörök

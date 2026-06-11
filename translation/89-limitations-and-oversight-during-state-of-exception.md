@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: ['42a', 87, 88]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 89. cikk — Korlátok és ellenőrzés különleges jogrend idején

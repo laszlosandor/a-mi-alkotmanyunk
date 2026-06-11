@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: ['42a']
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 85. cikk — A független szabályozó hatóságok

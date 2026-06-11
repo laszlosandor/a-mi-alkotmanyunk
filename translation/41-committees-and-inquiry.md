@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: ['42a']
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 41. cikk — A bizottságok és a vizsgálati jog

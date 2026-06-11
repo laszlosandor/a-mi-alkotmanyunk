@@ -18,7 +18,7 @@ references_articles: [79, 80, 81, 82]
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 78. cikk — A közpénzügyek alapelvei

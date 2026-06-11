@@ -18,7 +18,7 @@ references_articles: []
 referenced_by_articles: [20, 59]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 60. cikk — A bíróságok és a bírósági szervezet

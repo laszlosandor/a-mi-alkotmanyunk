@@ -15,7 +15,7 @@ references_articles: [84]
 referenced_by_articles: [11]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 12. cikk — A személyes adatok védelme

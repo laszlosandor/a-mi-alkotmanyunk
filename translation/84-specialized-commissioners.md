@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: [12, '42a']
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 84. cikk — A külön biztosok

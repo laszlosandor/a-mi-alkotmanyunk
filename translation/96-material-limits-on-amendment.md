@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: [76, 95]
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 96. cikk — Az alkotmánymódosítás tartalmi korlátai

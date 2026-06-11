@@ -15,7 +15,7 @@ references_articles: [55]
 referenced_by_articles: [52, 53]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 54. cikk — A Miniszterelnök

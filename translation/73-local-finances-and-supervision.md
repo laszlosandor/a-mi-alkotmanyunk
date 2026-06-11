@@ -18,7 +18,7 @@ references_articles: []
 referenced_by_articles: [72]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 73. cikk — A helyi önkormányzatok pénzügyei és felügyelete

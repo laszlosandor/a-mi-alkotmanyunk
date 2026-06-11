@@ -15,7 +15,7 @@ references_articles: [35]
 referenced_by_articles: [35]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 34. cikk — A külföldiek és a hontalanok

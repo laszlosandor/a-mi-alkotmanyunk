@@ -15,7 +15,7 @@ references_articles: [24, 27]
 referenced_by_articles: [27]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 19. cikk — A foglalkozás és a vállalkozás szabadsága

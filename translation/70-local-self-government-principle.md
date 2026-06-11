@@ -18,7 +18,7 @@ references_articles: [71, 72]
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 70. cikk — A helyi önkormányzás elve

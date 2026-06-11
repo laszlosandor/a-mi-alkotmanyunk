@@ -15,7 +15,7 @@ references_articles: [29]
 referenced_by_articles: [29]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 30. cikk — A gyermek jogai

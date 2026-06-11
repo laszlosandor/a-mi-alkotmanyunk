@@ -15,7 +15,7 @@ references_articles: [62]
 referenced_by_articles: [59, 63]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 61. cikk — A bírák jogállása

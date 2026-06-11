@@ -15,7 +15,7 @@ references_articles: [24]
 referenced_by_articles: [24, 35]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 9. cikk — Az élethez, valamint a testi és szellemi sérthetetlenséghez való jog

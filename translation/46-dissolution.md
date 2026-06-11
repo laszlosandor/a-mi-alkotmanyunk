@@ -15,7 +15,7 @@ references_articles: [49, 56]
 referenced_by_articles: [49, 56]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 46. cikk — A feloszlatás és a megbízatás megszűnése

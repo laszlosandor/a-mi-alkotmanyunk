@@ -15,7 +15,7 @@ references_articles: [22, 38, 75]
 referenced_by_articles: [22, 38]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 74. cikk — A választási alapelvek

@@ -15,7 +15,7 @@ references_articles: [86, 87]
 referenced_by_articles: [45]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 57. cikk — A Kormány hatáskörei és feladatai

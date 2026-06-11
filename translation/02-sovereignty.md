@@ -15,7 +15,7 @@ references_articles: [76]
 referenced_by_articles: [1]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 2. cikk — A szuverenitás és a közhatalom forrása

@@ -15,7 +15,7 @@ references_articles: [92]
 referenced_by_articles: [44]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 91. cikk — A nemzetközi jog a magyar jogrendben

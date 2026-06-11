@@ -18,7 +18,7 @@ references_articles: [66, 67]
 referenced_by_articles: [3, 42, 51, 100]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 65. cikk — Az Alkotmánybíróság jogállása és összetétele

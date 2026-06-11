@@ -18,7 +18,7 @@ references_articles: [38, 47, 65, 66, 72, 80, 87]
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 100. cikk — Átmeneti intézkedések

@@ -15,7 +15,7 @@ references_articles: [30]
 referenced_by_articles: [30]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 29. cikk — A házasság, a család és a szülőség védelme

@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: [78]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 81. cikk — A Magyar Nemzeti Bank

@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v4
 translated_from: draft-v4
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 40. cikk — Az ülésezés, a határozatképesség és a házszabály

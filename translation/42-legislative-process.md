@@ -15,7 +15,7 @@ references_articles: ['42a', 43, 44, 49, 65, 77]
 referenced_by_articles: [49, 95]
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 42. cikk — A törvényalkotás

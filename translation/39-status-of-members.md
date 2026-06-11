@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: [37]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 39. cikk — Az országgyűlési képviselők jogállása

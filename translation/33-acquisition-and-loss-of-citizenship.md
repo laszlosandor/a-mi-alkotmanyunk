@@ -15,7 +15,7 @@ references_articles: [6]
 referenced_by_articles: [6]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 33. cikk — Az állampolgárság megszerzése és elvesztése

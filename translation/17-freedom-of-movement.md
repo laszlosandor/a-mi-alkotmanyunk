@@ -15,7 +15,7 @@ references_articles: [24]
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 17. cikk — A mozgás és a tartózkodási hely szabadsága

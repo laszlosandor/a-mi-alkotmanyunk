@@ -15,7 +15,7 @@ references_articles: [33]
 referenced_by_articles: [33]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 6. cikk — Az állampolgárság alapelvei

@@ -21,7 +21,7 @@ references_articles: []
 referenced_by_articles: [78]
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 82. cikk — Az Állami Számvevőszék

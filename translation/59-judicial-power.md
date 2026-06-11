@@ -18,7 +18,7 @@ references_articles: [60, 61, 62]
 referenced_by_articles: [20]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 59. cikk — A bírói hatalom és a bírói függetlenség

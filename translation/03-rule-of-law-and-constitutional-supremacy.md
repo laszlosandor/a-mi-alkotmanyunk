@@ -15,7 +15,7 @@ references_articles: [65, 67]
 referenced_by_articles: [1]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 3. cikk — A jogállamiság és az Alkotmány elsőbbsége

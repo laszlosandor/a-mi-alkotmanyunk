@@ -15,7 +15,7 @@ references_articles: [24]
 referenced_by_articles: [5, 31]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 8. cikk — A törvény előtti egyenlőség és a hátrányos megkülönböztetés tilalma

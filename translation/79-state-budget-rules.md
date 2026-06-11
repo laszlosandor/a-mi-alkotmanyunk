@@ -15,7 +15,7 @@ references_articles: [43]
 referenced_by_articles: [43, 78]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 79. cikk — Az állami költségvetés

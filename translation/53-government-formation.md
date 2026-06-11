@@ -18,7 +18,7 @@ references_articles: [54, 56]
 referenced_by_articles: []
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 53. cikk — A Kormány megalakulása

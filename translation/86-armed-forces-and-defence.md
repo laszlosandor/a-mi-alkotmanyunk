@@ -15,7 +15,7 @@ references_articles: [87, 88]
 referenced_by_articles: [57]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 86. cikk — A fegyveres erők és a honvédelem

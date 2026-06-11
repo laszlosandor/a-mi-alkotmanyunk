@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: [44, 91]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 92. cikk — A nemzetközi szerződések

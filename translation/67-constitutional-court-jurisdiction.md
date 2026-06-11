@@ -15,7 +15,7 @@ references_articles: [68, 69]
 referenced_by_articles: [3, 51, 65]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 67. cikk — Az Alkotmánybíróság hatásköre

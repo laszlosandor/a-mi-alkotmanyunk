@@ -15,7 +15,7 @@ references_articles: [83]
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 23. cikk — A petíciós jog és a megfelelő ügyintézéshez való jog

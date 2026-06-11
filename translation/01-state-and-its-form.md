@@ -21,7 +21,7 @@ references_articles: [2, 3]
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 1. cikk — Az Állam és államformája

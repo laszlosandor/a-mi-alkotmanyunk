@@ -15,7 +15,7 @@ references_articles: [42, 44, 46, 50, 87]
 referenced_by_articles: [42, 46, 47]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 49. cikk — A Köztársasági Elnök hatáskörei és feladatai

@@ -15,7 +15,7 @@ references_articles: [74]
 referenced_by_articles: [37, '42a', 74, 75, 95, 100]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 38. cikk — Az Országgyűlés megválasztása és megbízatási ideje

@@ -15,7 +15,7 @@ references_articles: [56, 57]
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 45. cikk — A végrehajtó hatalom ellenőrzése és felelőssége

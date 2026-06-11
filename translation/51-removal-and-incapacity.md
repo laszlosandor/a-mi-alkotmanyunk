@@ -15,7 +15,7 @@ references_articles: [65, 67]
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 51. cikk — A Köztársasági Elnök tisztségétől való megfosztása és akadályoztatása

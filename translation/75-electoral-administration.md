@@ -21,7 +21,7 @@ references_articles: [38]
 referenced_by_articles: ['42a', 74]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 75. cikk — A választási igazgatás és a választókerületek kialakítása

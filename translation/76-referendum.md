@@ -21,7 +21,7 @@ references_articles: [96]
 referenced_by_articles: [2, 22]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 76. cikk — A népszavazás

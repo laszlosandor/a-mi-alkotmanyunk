@@ -18,7 +18,7 @@ references_articles: [88, 89, 90]
 referenced_by_articles: [24, '42a', 49, 57, 86, 88, 95, 100]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 87. cikk — A különleges jogrend kihirdetése

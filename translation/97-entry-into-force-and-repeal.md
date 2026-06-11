@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 97. cikk — A hatálybalépés és a 2011. évi Alaptörvény hatályon kívül helyezése

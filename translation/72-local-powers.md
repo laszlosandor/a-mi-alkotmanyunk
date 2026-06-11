@@ -18,7 +18,7 @@ references_articles: [73]
 referenced_by_articles: [70, 100]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 72. cikk — A helyi önkormányzatok feladat- és hatáskörei

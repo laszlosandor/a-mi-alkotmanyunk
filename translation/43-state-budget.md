@@ -15,7 +15,7 @@ references_articles: [79]
 referenced_by_articles: [42, 79]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 43. cikk — Az állami költségvetés elfogadása

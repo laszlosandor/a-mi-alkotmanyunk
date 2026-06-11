@@ -18,7 +18,7 @@ references_articles: [38, 41, 68, 75, 80, 84, 85, 87, 88, 89, 90, 93]
 referenced_by_articles: [42, 95]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 42/A. cikk — A sarkalatos törvények

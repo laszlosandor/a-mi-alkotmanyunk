@@ -15,7 +15,7 @@ references_articles: [9, 34]
 referenced_by_articles: [34]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 35. cikk — A menedékjog

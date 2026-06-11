@@ -18,7 +18,7 @@ references_articles: []
 referenced_by_articles: ['42a', 78, 100]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 80. cikk — Az államadósság

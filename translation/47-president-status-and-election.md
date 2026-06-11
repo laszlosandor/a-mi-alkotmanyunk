@@ -21,7 +21,7 @@ references_articles: [48, 49]
 referenced_by_articles: [100]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 47. cikk — A Köztársasági Elnök jogállása és megválasztása

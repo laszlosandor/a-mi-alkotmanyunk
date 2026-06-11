@@ -15,7 +15,7 @@ references_articles: []
 referenced_by_articles: [49]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v1
+translation_status: hu-v2
 ---
 
 ## 50. cikk — Az ellenjegyzés és a felelősség
