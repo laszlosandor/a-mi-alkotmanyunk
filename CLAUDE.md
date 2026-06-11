@@ -15,23 +15,32 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-06-10)
+## Project status (as of 2026-06-11)
 
 - **Research (both passes):** complete. 20 first-pass + 16 pass-2 topic
   files in `research/topics/`; two reconciliation rounds applied.
 - **Scaffolding:** complete. SKELETON, STYLE, GLOSSARY, DECISIONS,
   CROSS-REFS, HANDOFF are the single source of truth; HANDOFF's history
   lives in `research/HANDOFF-archive.md`.
-- **Drafting:** COMPLETE. All 102 units (Preamble + Articles 1–100 + 42a)
-  drafted in Batches 1–6, assembled into `constitution.md`, fully audited
-  (`scripts/check-cross-refs.py` clean), adversarially reviewed by seven
-  personas, and revised through the 2026-06-09/10 triage rounds. Statuses
-  run draft-v1…v4; every change is logged in DECISIONS.
-- **Hungarian translation:** the CURRENT phase. See `research/PLAN.md` §6,
-  `research/STYLE-HU.md`, and `prompts/translation/RUNNER.md`.
-- **Public website:** planned. See `site/ARCHITECTURE.md` once it exists.
-- **Before going public:** run `scripts/strip-history.sh` (restricted data
-  in early git history — see PLAN §11).
+- **Drafting:** COMPLETE and CONSOLIDATED. 102 units = Preamble +
+  Articles 1–101 (the 2026-06-11 pre-adoption consolidation renumbered
+  42a → 43 and shifted old 43–100 to 44–101). Statuses run
+  draft-v1…v4; every change is logged in DECISIONS.
+- **Numbering watch:** live layers (articles/, translation/, scaffolding,
+  master documents, kozertheto, prompts) use the consolidated 1–101
+  numbering. Historical records (research/topics, DECISIONS,
+  reviews/, HANDOFF-archive, PLAN, pass-2 prompts) keep the numbering
+  of their time — pre-consolidation, 42a existed and 43–100 sat one
+  lower. `scripts/renumber-42a.py` holds the mapping.
+- **Hungarian translation:** complete at hu-v2, bilingual-reviewed; an
+  hu-final native-proofreader pass is pending (owner schedules).
+- **Public website:** the CURRENT phase. `site/ARCHITECTURE.md`
+  (engineering) and `site/DESIGN-SYSTEM.md` (visual authority) govern;
+  read both before site work, and run the `modern-web-guidance` skill
+  before writing any HTML/CSS.
+- **Git history:** stripped 2026-06-11 (`strip-history.sh` executed;
+  all commit hashes changed). Old hashes in dated notes refer to
+  pre-strip history.
 
 ## Repository structure
 
@@ -49,7 +58,7 @@ translation/                       Hungarian translations mirroring articles/ (h
 research/
   PLAN.md                          Research plan (methodology, weighting, etc.)
   country-weights.md               Top-50 ranked sources with composite scores
-  SKELETON.md                      Authoritative outline (Preamble + 100 + 42a articles)
+  SKELETON.md                      Authoritative outline (Preamble + Articles 1–101)
   STYLE.md                         Drafting style guide
   GLOSSARY.md                      Defined terms
   DECISIONS.md                     Append-only log of non-obvious choices
@@ -85,9 +94,15 @@ scripts/
   assemble-constitution.py         Regenerates constitution.md from articles/
   check-cross-refs.py              Mechanical consistency checker (run after any edit)
   verify-pass2-claims.py           Re-derives the load-bearing pass-2 statistics
-  strip-history.sh                 Pre-public git history strip (destructive; read first)
+  renumber-42a.py                  One-off 2026-06-11 consolidation (kept as the mapping record)
+  strip-history.sh                 Pre-public git history strip (executed 2026-06-11)
 
-site/                              Public website (Astro on Cloudflare Pages; planned)
+site/                              Public website (Astro on Cloudflare Pages)
+  ARCHITECTURE.md                  Engineering design (stack, Tekercs reader, participation)
+  DESIGN-SYSTEM.md                 Visual authority (tokens, type, motion, voice)
+
+.github/ISSUE_TEMPLATE/            Hungarian issue forms (javaslat/eszrevetel/hiba)
+private/                           Owner worksheets (gitignored; not for repo or site)
 ```
 
 ## Article file format
@@ -96,7 +111,7 @@ Every file in `articles/` begins with YAML frontmatter:
 
 ```yaml
 ---
-article: 7                         # or "Preamble" or "42a"
+article: 7                         # or "Preamble"
 title: Human dignity
 part: II — Fundamental Rights and Freedoms
 primary_sources:
@@ -121,6 +136,9 @@ with the Hungarian column of GLOSSARY.md driving terminology.
 
 - Plain prose over legalese; dignified-but-modern register. See
   `research/STYLE.md` for the full guide; read it before drafting.
+- Companion and site copy (kozertheto-kiadas, README, CONTRIBUTING,
+  website, issue forms) additionally follow STYLE-HU §8 (plain-language
+  minimums); the constitutional register itself follows STYLE-HU §2–4.
 - Prefer provisions with long track records in stable democracies. Apply
   the four-bucket provision-durability classification from `PLAN.md` §3b.
 - Avoid contentious flip-flop provisions (added and later repealed across
@@ -257,10 +275,10 @@ Already in `.gitignore`:
   `manifest` files record what to download).
 - `.DS_Store`, `.claude/`.
 
-**Known history exposure:** `research/weighing/country_SCI.csv` (and the
-chronology CSV) were committed in early history. Run
-`scripts/strip-history.sh` (PLAN §11) before the repo is shared or made
-public — it is destructive and force-pushes.
+**History strip executed 2026-06-11:** the restricted files are out of
+all git history (every commit hash changed; the pre-strip bundle lives
+outside the repo). `strip-history.sh` stays as the procedure record
+should history surgery ever be needed again.
 
 ## When in doubt
 
