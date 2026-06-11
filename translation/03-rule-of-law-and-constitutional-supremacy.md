@@ -29,7 +29,7 @@ hatalmi ágak gyakorolják, amelyek egymást ellenőrzik és ellensúlyozzák.
 az Állam minden más szervére kötelező; e szervek az Alkotmányban rájuk
 ruházott hatáskörök keretei között járnak el.
 
-(4) Az Alkotmánnyal ellentétes törvény vagy más jogi aktus érvénytelen.
+(4) Az Alkotmánnyal ellentétes törvény vagy más jogi aktus hatálytalan.
 
 (5) Az Alkotmánnyal való összhangot az Alkotmánybíróság biztosítja, amelyet a
 65. cikk hoz létre, és amely a 67. cikkben meghatározott hatásköröket
