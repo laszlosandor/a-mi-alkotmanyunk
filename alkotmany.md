@@ -60,10 +60,10 @@ az Alkotmány elsőbbségéről a 3. cikk rendelkezik.
 
 ### 2. cikk — A szuverenitás és a közhatalom forrása
 
-(1) A szuverenitás a Népé.
+(1) A szuverenitás a nemzeté.
 
-(2) A Nép a szuverenitását közvetlenül, a 76. cikk szerinti népszavazás útján,
-valamint közvetve, választott képviselői útján gyakorolja.
+(2) A nemzet a szuverenitását közvetlenül, a 76. cikk szerinti népszavazás
+útján, valamint közvetve, választott képviselői útján gyakorolja.
 
 (3) A szuverén hatalom gyakorlását egyetlen szerv vagy személy sem
 sajátíthatja ki.
@@ -87,7 +87,7 @@ ruházott hatáskörök keretei között járnak el.
 gyakorolja.
 
 
-### 4. cikk — A nemzeti jelképek, a főváros és a hivatalos ünnepek
+### 4. cikk — A nemzeti jelképek, a főváros és a nemzeti ünnepek
 
 (1) Magyarország zászlaja a piros-fehér-zöld trikolór.
 
@@ -559,7 +559,7 @@ meghatározott feltételek szerint.
 
 ### 37. cikk — Az Országgyűlés jogállása és összetétele
 
-(1) Az Országgyűlés a Nép legfőbb képviseleti szerve.
+(1) Az Országgyűlés a nemzet legfőbb képviseleti szerve.
 
 (2) Az Országgyűlés százkilencvenkilenc képviselőből áll, akiket a 38. cikk
 szerint választanak.
