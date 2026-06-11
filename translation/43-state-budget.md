@@ -25,8 +25,7 @@ alapján fogadja el.
 
 (2) Ha az állami költségvetést a költségvetési év kezdete előtt nem fogadják
 el, a kiadások teljesítése az előző költségvetés alapján folytatódik. E
-kiadások havonta időarányosan teljesíthetők, az új költségvetés
-elfogadásáig.
+kiadások teljesítése havonta időarányos, az új költségvetés elfogadásáig.
 
 (3) Az állami költségvetésre vonatkozó további szabályokról a 79. cikk
 rendelkezik.
