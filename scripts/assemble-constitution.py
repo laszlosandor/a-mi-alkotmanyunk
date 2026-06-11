@@ -1,21 +1,25 @@
 #!/usr/bin/env python3
-"""Assemble constitution.md from the drafted articles.
+"""Assemble constitution.md (and, with --hu, alkotmany.md) from the articles.
 
-Reads every file in articles/, orders them (Preamble, then Articles 1..42,
-42a, 43..100), strips the YAML frontmatter, demotes article headings one
-level, and inserts Part headings taken from each article's frontmatter.
+Reads every file in articles/ (or translation/ with --hu), orders them
+(Preamble, then Articles 1..42, 42a, 43..100), strips the YAML frontmatter,
+demotes article headings one level, and inserts Part headings taken from
+each article's frontmatter (rendered in Hungarian for --hu).
 
-Idempotent: regenerates constitution.md from scratch on every run. Run it
-after any change to articles/.
+Idempotent: regenerates the output from scratch on every run. Run it after
+any change to articles/ or translation/.
 """
 
+import argparse
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ARTICLES = ROOT / "articles"
+TRANSLATION = ROOT / "translation"
 OUT = ROOT / "constitution.md"
+OUT_HU = ROOT / "alkotmany.md"
 
 HEADER = """\
 # Új Magyar Alkotmány — Tervezet
@@ -28,6 +32,39 @@ a `translation/` mappában készül.*
 
 ---
 """
+
+HEADER_HU = """\
+# Új Magyar Alkotmány — Tervezet (magyar szöveg)
+
+*A magyar fordítás teljes munkapéldánya, a `translation/` mappából állítja
+össze a `scripts/assemble-constitution.py --hu`. Ezt a fájlt nem kézzel
+szerkesztjük: a fordítási fájlokat kell módosítani, majd a szkriptet újra
+lefuttatni. A kötelező terminológia a `research/GLOSSARY.md` magyar oszlopa;
+a fordítás szabályai a `research/STYLE-HU.md` fájlban találhatók.*
+
+---
+"""
+
+# Hungarian renderings of the English `part:` frontmatter values.
+PARTS_HU = {
+    "I — Foundational Provisions": "I. rész — Alapvető rendelkezések",
+    "II — Fundamental Rights and Freedoms": "II. rész — Alapvető jogok és szabadságok",
+    "III — Social, Economic, and Cultural Rights": "III. rész — Szociális, gazdasági és kulturális jogok",
+    "IV — Duties and Citizenship": "IV. rész — Kötelességek és állampolgárság",
+    "V — The National Assembly": "V. rész — Az Országgyűlés",
+    "VI — The President of the Republic": "VI. rész — A Köztársasági Elnök",
+    "VII — The Government": "VII. rész — A Kormány",
+    "VIII — The Judiciary": "VIII. rész — Az igazságszolgáltatás",
+    "IX — The Constitutional Court": "IX. rész — Az Alkotmánybíróság",
+    "X — Local Self-Government": "X. rész — A helyi önkormányzatok",
+    "XI — Elections and Direct Democracy": "XI. rész — Választások és közvetlen demokrácia",
+    "XII — Public Finances": "XII. rész — A közpénzügyek",
+    "XIII — Independent Oversight Bodies": "XIII. rész — A független ellenőrző szervek",
+    "XIV — National Defence and Emergency Powers": "XIV. rész — Honvédelem és különleges jogrend",
+    "XV — International Relations and EU Membership": "XV. rész — Nemzetközi kapcsolatok és európai uniós tagság",
+    "XVI — Amendment of the Constitution": "XVI. rész — Az Alkotmány módosítása",
+    "XVII — Final and Transitional Provisions": "XVII. rész — Záró és átmeneti rendelkezések",
+}
 
 
 def sort_key(path: Path):
@@ -46,11 +83,19 @@ def split_frontmatter(text: str, name: str):
 
 
 def main():
-    files = sorted(ARTICLES.glob("*.md"), key=sort_key)
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hu", action="store_true",
+                    help="assemble alkotmany.md from translation/ instead")
+    args = ap.parse_args()
+
+    src, out, header = (TRANSLATION, OUT_HU, HEADER_HU) if args.hu \
+        else (ARTICLES, OUT, HEADER)
+    files = sorted((f for f in src.glob("*.md") if f.name != "README.md"),
+                   key=sort_key)
     if not files:
         sys.exit("no articles found")
 
-    chunks = [HEADER]
+    chunks = [header]
     current_part = None
     for f in files:
         fm, body = split_frontmatter(f.read_text(encoding="utf-8"), f.name)
@@ -61,12 +106,18 @@ def main():
         if part != "Preamble":
             body = re.sub(r"^## ", "### ", body, flags=re.M)
         if part and part != current_part and part != "Preamble":
-            chunks.append(f"\n## Part {part}\n")
+            if args.hu:
+                hu = PARTS_HU.get(part)
+                if not hu:
+                    sys.exit(f"no Hungarian part name for {part!r} ({f.name})")
+                chunks.append(f"\n## {hu}\n")
+            else:
+                chunks.append(f"\n## Part {part}\n")
             current_part = part
         chunks.append("\n" + body + "\n")
 
-    OUT.write_text("\n".join(chunks), encoding="utf-8")
-    print(f"Assembled {len(files)} units into {OUT.relative_to(ROOT)}")
+    out.write_text("\n".join(chunks), encoding="utf-8")
+    print(f"Assembled {len(files)} units into {out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
