@@ -1,0 +1,39 @@
+name: "Szövegjavaslat egy cikkhez"
+description: "Konkrét módosítást javasolsz az alkotmánytervezet egy cikkén. Nem kell hozzá programozói tudás."
+title: "Javaslat: . cikk — "
+labels: ["javaslat"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Köszönjük, hogy időt szánsz rá! Töltsd ki, amit tudsz — a hiányos javaslat is javaslat.
+        A teljes magyar szöveget az [`alkotmany.md`](../blob/main/alkotmany.md) fájlban találod.
+  - type: input
+    id: cikk
+    attributes:
+      label: "Melyik cikkről van szó?"
+      description: "A cikk száma, vagy »Preambulum«. Ha több cikket érint, sorold fel."
+      placeholder: "pl. 43"
+    validations:
+      required: true
+  - type: textarea
+    id: jelenlegi
+    attributes:
+      label: "A jelenlegi szöveg"
+      description: "Másold ide azt a mondatot vagy bekezdést, amin változtatnál."
+    validations:
+      required: true
+  - type: textarea
+    id: javasolt
+    attributes:
+      label: "A javasolt szöveg"
+      description: "Írd le, hogyan szólna helyette. Nem baj, ha nem »jogászos« — a megfogalmazáson tudunk együtt dolgozni."
+    validations:
+      required: true
+  - type: textarea
+    id: miert
+    attributes:
+      label: "Miért jobb így?"
+      description: "Egy-két mondat indoklás. Ha tudsz példát más ország alkotmányából vagy a magyar tapasztalatból, az sokat segít — de nem feltétel."
+    validations:
+      required: true

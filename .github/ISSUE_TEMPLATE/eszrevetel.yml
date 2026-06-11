@@ -1,0 +1,24 @@
+name: "Általános észrevétel"
+description: "Vélemény, kérdés vagy felvetés, ami nem egyetlen cikk konkrét szövegét érinti."
+title: "Észrevétel: "
+labels: ["eszrevetel"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ide tartozik minden, ami nem konkrét szövegjavaslat: hiányzó téma,
+        szerkezeti felvetés, kérdés a módszerről, vita egy iránnyal.
+  - type: textarea
+    id: eszrevetel
+    attributes:
+      label: "Az észrevételed"
+      description: "Írd le a saját szavaiddal. Ha a tervezet egy részére vonatkozik, jelöld meg, melyikre."
+    validations:
+      required: true
+  - type: textarea
+    id: javaslat
+    attributes:
+      label: "Van javaslatod is?"
+      description: "Nem kötelező — a jól feltett kérdés önmagában is előrevisz."
+    validations:
+      required: false

@@ -1,0 +1,20 @@
+name: "Hibajelentés"
+description: "Elírás, következetlenség, vagy eltérés a magyar és az angol változat között."
+title: "Hiba: "
+labels: ["hiba"]
+body:
+  - type: input
+    id: hol
+    attributes:
+      label: "Hol találtad?"
+      description: "Cikk száma vagy fájlnév — amit tudsz."
+      placeholder: "pl. 43. cikk / translation/43-cardinal-acts.md"
+    validations:
+      required: true
+  - type: textarea
+    id: mi
+    attributes:
+      label: "Mi a hiba?"
+      description: "Idézd a hibás részt, és írd le, miért hibás. Magyar–angol eltérésnél idézd mindkét változatot."
+    validations:
+      required: true
