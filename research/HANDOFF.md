@@ -18,8 +18,9 @@ at the end of every session. Dated history lives in
    `research/reviews/translation-consistency-2026-06-10.md`. **Next: the
    bilingual review wave (RUNNER step 4) — does every Hungarian paragraph
    carry exactly the English normative content? → hu-v2.** Then the
-   civic-edition companion (Hungarian-first), and merge `translation` →
-   `main`.
+   civic-edition companion (Hungarian-first). **Merge PR #21**
+   (`translation` → `main`, opened 2026-06-11:
+   github.com/laszlosandor/uj-magyar-alkotmany/pull/21).
 2. **Final consolidation (once, immediately before adoption):** renumber 42a
    away; define "cardinal Act" before first use; re-run
    `scripts/check-cross-refs.py`, `scripts/assemble-constitution.py`,
