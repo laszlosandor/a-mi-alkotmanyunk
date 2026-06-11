@@ -20,7 +20,7 @@ translation_status: hu-v1
 
 ## 37. cikk — Az Országgyűlés jogállása és összetétele
 
-(1) Az Országgyűlés a Nép legfőbb képviseleti szerve.
+(1) Az Országgyűlés a nemzet legfőbb képviseleti szerve.
 
 (2) Az Országgyűlés százkilencvenkilenc képviselőből áll, akiket a 38. cikk
 szerint választanak.
