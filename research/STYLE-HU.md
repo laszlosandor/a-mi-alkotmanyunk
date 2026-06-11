@@ -95,3 +95,40 @@ over terminology (every GLOSSARY term rendered identically everywhere),
 logged in `research/reviews/translation-consistency-<date>.md`; update the
 GLOSSARY "Hungarian" column status notes; commit per article
 (`feat(translation-NN): translate <title>`).
+
+## 8. Közérthetőségi minimumok (kozerthetofogalmazas.hu nyomán; 2026-06-11)
+
+Kötelező a kísérő szövegekre: `kozertheto-kiadas.md`, README,
+CONTRIBUTING, a website teljes szövege, Issue-sablonok. Az
+alkotmányszövegre a §2–4 az úr; e lista ott annyiban él, amennyiben
+nem ütközik a normatív pontossággal (az igeközpontúság ott is jót tesz).
+
+**Mondat:**
+
+- Egy mondat egy gondolat. 15–20 szó fölött bontsd; legfeljebb két
+  tagmondat, a harmadikhoz erős indok kell.
+- Cselekvő szerkezet. A „kerül"-körülírás tilos: „kifizetésre kerül" →
+  „kifizetik"; a cselekvő megnevezése nem udvariatlanság, hanem
+  felelősség.
+- Állító mondat tagadó helyett; tiltásnál persze tilts.
+- A feltétel a mondat elejére („Ha…, akkor…") — az olvasó tudja,
+  rá vonatkozik-e.
+- Alany és állítmány minél előbb; a fontos információ a mondat elején
+  vagy végén, sosem középre temetve.
+- Kötőszóval kezdeni szabad. Felszólító módot használni szabad.
+
+**Szó:**
+
+- Töltelék el: „Tájékoztatjuk arról, hogy…" → mondd a tényt.
+- Erős ige a névszós szerkezet helyett: „előadást tart" → „előad";
+  „vallomás tételének megtagadása" → „nem tesz vallomást".
+- Fölös igekötő el: „kihangsúlyoz" → „hangsúlyoz".
+- „számára" → részeshatározó rag („a közönség számára" → „a
+  közönségnek"); „amennyiben" → „ha"; „tekintettel arra, hogy" →
+  „mert".
+- A közönség szavát használd („jogosítvány", nem „vezetői engedély");
+  szakszó csak definiálva, először kiírva (mozaikszó is).
+- Egy fogalom — egy szó; ne válts szinonimára változatosságból.
+- Idegen szó helyett magyar, ha van bevett („alkalmazás", nem
+  „applikáció"); a meghonosodott kivétel („fájl").
+- A kétértelmű szót kerüld („szignifikáns": a laikus „nagyot" ért).
