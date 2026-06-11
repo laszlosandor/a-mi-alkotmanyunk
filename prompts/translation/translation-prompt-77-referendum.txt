@@ -1,0 +1,128 @@
+# Translation brief — Article 77: Referendum
+
+## Task
+
+Translate **Article 77 (Referendum)** into Hungarian, producing
+`translation/77-referendum.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 77")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v2)
+
+### Output
+
+`translation/77-referendum.md` — frontmatter copied from the original plus
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-77): translate Referendum`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a nemzet |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választópolgár |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 77
+title: Referendum
+part: XI — Elections and Direct Democracy
+primary_sources:
+  - country: HU
+    article: 8 (2011 Fundamental Law)
+    why: existing Hungarian quorum and exclusions retained (hungarian-baseline §6e)
+  - country: IT
+    article: 75
+    why: abrogative referendum with quorum
+  - country: IE
+    article: 47
+    why: cleanest referendum model in the peer pool
+  - country: CH
+    article: various
+    why: mature direct democracy as inspiration, scaled down
+hungarian_baseline_used: full
+durability: REFEREN 85% EUw durable; quorum and exclusions uncoded (topic 09)
+references_articles: [97]
+referenced_by_articles: [2, 22]
+status: draft-v2
+---
+
+## Article 77 — Referendum
+
+(1) A referendum may be initiated by the National Assembly, by the Government,
+or by two hundred thousand registered voters.
+
+(2) Where two hundred thousand registered voters initiate a referendum, the
+National Assembly shall order it.
+
+(3) A referendum may not concern the state budget, taxes, obligations under
+ratified international treaties, or the personal status of officeholders. Nor
+may a referendum limit a fundamental right or concern the subjects that
+Article 97 protects.
+
+(4) A referendum is valid if one answer is supported by a majority of the valid
+votes and by at least one-third of all registered voters.
+
+(5) The decision of a valid referendum binds the National Assembly, for the
+period and under the conditions set out in law. Within the parliamentary term
+in which the decision was made, it may not be reversed.
+````

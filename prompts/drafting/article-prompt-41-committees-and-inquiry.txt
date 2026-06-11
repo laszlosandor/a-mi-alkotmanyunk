@@ -32,7 +32,7 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/ombudsman-and-oversight-bodies-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/43-*.md` (Article 43)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -47,7 +47,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The National Assembly may establish standing and ad hoc committees, with seats reflecting the proportions of the political groups. It may appoint committees of inquiry, which have the right to demand information, documents, and testimony as set out in a cardinal Act. A committee of inquiry shall be established at the request of one-quarter of the members.
+> The National Assembly may establish standing and ad hoc committees, with seats reflecting the proportions of the political groups. It may appoint committees of inquiry, which have the right to demand information, documents, and testimony as set out in a cardinal Act (Article 43). A committee of inquiry shall be established at the request of one-quarter of the members.
 
 ### Drafting instructions
 
@@ -68,8 +68,8 @@ primary_sources:
     why: inquiry committees mirror parliamentary composition
 hungarian_baseline_used: partial
 durability: INVEXE 62% EUw — a move to the EU norm HU lacked; minority trigger DE Art 44 import (topic 05)
-references_articles: []
-referenced_by_articles: ['42a']
+references_articles: [43]
+referenced_by_articles: [43]
 status: draft-v3
 ---
 ```

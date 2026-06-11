@@ -11,7 +11,7 @@ primary_sources:
     why: the Constitution is the supreme law of the Republic
 hungarian_baseline_used: partial
 durability: Mainstream + durable (constitutional-supremacy/court cluster 76% EUw, zero peer removals); separation clause uncoded (topic 04)
-references_articles: [65, 67]
+references_articles: [66, 68]
 referenced_by_articles: [1]
 status: draft-v2
 translated_from: draft-v2
@@ -32,5 +32,5 @@ ruházott hatáskörök keretei között járnak el.
 (4) Az Alkotmánnyal ellentétes törvény vagy más jogi aktus hatálytalan.
 
 (5) Az Alkotmánnyal való összhangot az Alkotmánybíróság biztosítja, amelyet a
-65. cikk hoz létre, és amely a 67. cikkben meghatározott hatásköröket
+66. cikk hoz létre, és amely a 68. cikkben meghatározott hatásköröket
 gyakorolja.

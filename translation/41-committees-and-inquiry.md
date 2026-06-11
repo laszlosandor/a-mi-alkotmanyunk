@@ -11,8 +11,8 @@ primary_sources:
     why: inquiry committees mirror parliamentary composition
 hungarian_baseline_used: partial
 durability: INVEXE 62% EUw — a move to the EU norm HU lacked; minority trigger DE Art 44 import (topic 05)
-references_articles: []
-referenced_by_articles: ['42a']
+references_articles: [43]
+referenced_by_articles: [43]
 status: draft-v3
 translated_from: draft-v3
 translation_status: hu-v2
@@ -25,7 +25,7 @@ helyek a képviselőcsoportok Országgyűlésen belüli arányát tükrözik.
 
 (2) Az Országgyűlés vizsgálóbizottságot állíthat fel. A vizsgálóbizottság
 jogosult tájékoztatást, iratokat és tanúvallomást megkövetelni, a sarkalatos
-törvényben meghatározottak szerint.
+törvényben (43. cikk) meghatározottak szerint.
 
 (3) A képviselők egynegyedének kérelmére az Országgyűlés vizsgálóbizottságot
 állít fel.

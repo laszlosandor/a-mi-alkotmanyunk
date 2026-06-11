@@ -1,0 +1,122 @@
+# Drafting brief — Article 10: Personal liberty and security
+
+This brief serves a targeted draft or re-draft of one article. For batch
+work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
+
+---
+
+## Task
+
+Draft **Article 10: Personal liberty and security** of the proposed Hungarian constitution.
+
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v1**
+(write your output at this status or bump it by one; never regress it).
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/topics/hungarian-baseline.md` — Hungarian constitutional history
+10. The topic research files (first pass AND the pass-2 quantitative
+    complement where it exists):
+    - `research/topics/fundamental-rights-and-freedoms.md`
+    - `research/topics/fundamental-rights-and-freedoms-pass2.md`
+11. The drafted articles this article references (and, when re-drafting, the
+    article's own current file in `articles/`):
+    - `articles/20-*.md` (Article 20)
+    - `articles/24-*.md` (Article 24)
+
+### Primary source constitutions (per SKELETON.md)
+
+- DE, Article 2(2), 104: deprivation only on legal basis and with judicial control
+- FI, Article 7: clear procedural protections
+
+### Hungarian baseline use
+
+Hungarian constitutional tradition has a workable provision
+on this topic. Adapt and modernize rather than starting from
+scratch. The baseline file documents what to keep and what
+to discard.
+
+### Skeleton summary for this article
+
+> Every person has the right to personal liberty and security. No person may be deprived of liberty except on grounds and according to procedures established by law. Anyone deprived of liberty has the right to prompt judicial review, to be informed promptly of the reasons, and to legal assistance.
+
+### Drafting instructions
+
+Draft the article in `articles/10-personal-liberty.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 10
+title: Personal liberty and security
+part: II — Fundamental Rights and Freedoms
+primary_sources:
+  - country: DE
+    article: 2(2), 104
+    why: deprivation only on legal basis and with judicial control
+  - country: FI
+    article: 7
+    why: clear procedural protections
+hungarian_baseline_used: full
+durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
+references_articles: [20, 24]
+referenced_by_articles: []
+status: draft-v1
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+Work inline in this session — read everything yourself rather than
+delegating; the scaffolding files are the context that keeps 102 articles
+consistent.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** and the SKELETON edges if
+   cross-references shifted from the plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+5. **Run** `scripts/check-cross-refs.py` and
+   `scripts/assemble-constitution.py`; both must pass.
+
+Commit a first draft with `feat(article-10): draft Personal liberty and security`; commit a
+revision with `fix(article-10): <short summary of the change>`.
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/10-personal-liberty.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 10 complete: Personal liberty and security"

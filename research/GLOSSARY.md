@@ -15,43 +15,43 @@ are listed under "Hungarian rendering conventions" below.
 | the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az Állam | passim |
 | the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a nemzet | 2, 37 |
 | this Constitution | The present document, in force from the date of its entry into force. | ez az Alkotmány | passim |
-| the Republic | Hungary as a parliamentary republic; equivalent to "Hungary" but emphasizing its form. | a Köztársaság | 1, 47 |
+| the Republic | Hungary as a parliamentary republic; equivalent to "Hungary" but emphasizing its form. | a Köztársaság | 1, 48 |
 | the Government | The cabinet of ministers led by the Prime Minister; the executive branch in its collective capacity. | a Kormány | passim |
 | the National Assembly | The unicameral parliament of Hungary. | az Országgyűlés | passim |
 | the President of the Republic | The head of state of Hungary. | a Köztársasági Elnök | passim |
 | the Prime Minister | The head of the Government. | a Miniszterelnök | passim |
-| Minister | A member of the Government heading a ministry. | miniszter | 52, 54, 55 |
+| Minister | A member of the Government heading a ministry. | miniszter | 53, 55, 56 |
 | the Constitutional Court | The supreme body of constitutional interpretation. | az Alkotmánybíróság | passim |
-| justice | A member of the Constitutional Court; distinguished from a judge of the ordinary courts. | alkotmánybíró | 65, 66, 69 |
-| the Curia | The supreme judicial body of the ordinary court system. | a Kúria | 60 |
-| the Public Prosecution Service | The body exercising state prosecution authority. | az Ügyészség | 63 |
-| the Prosecutor General | The head of the Public Prosecution Service. | a Legfőbb Ügyész | 63 |
-| the National Bank of Hungary | The central bank of the State. | a Magyar Nemzeti Bank | 81 |
-| the State Audit Office | The supreme financial and audit body. | az Állami Számvevőszék | 82 |
-| the Commissioner for Fundamental Rights | The constitutional ombudsman. | az Alapvető Jogok Biztosa | 83 |
-| the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 61, 62, 63 |
-| the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 75 |
+| justice | A member of the Constitutional Court; distinguished from a judge of the ordinary courts. | alkotmánybíró | 66, 67, 70 |
+| the Curia | The supreme judicial body of the ordinary court system. | a Kúria | 61 |
+| the Public Prosecution Service | The body exercising state prosecution authority. | az Ügyészség | 64 |
+| the Prosecutor General | The head of the Public Prosecution Service. | a Legfőbb Ügyész | 64 |
+| the National Bank of Hungary | The central bank of the State. | a Magyar Nemzeti Bank | 82 |
+| the State Audit Office | The supreme financial and audit body. | az Állami Számvevőszék | 83 |
+| the Commissioner for Fundamental Rights | The constitutional ombudsman. | az Alapvető Jogok Biztosa | 84 |
+| the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 62, 63, 64 |
+| the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 76 |
 | Hungarian citizen | A natural person holding Hungarian citizenship. | magyar állampolgár | passim |
 | person | A natural person, including citizens, foreigners, and stateless persons present in Hungary, except where context restricts the term. | személy | passim |
 | fundamental right | A right set out in Part II of this Constitution. | alapvető jog | passim |
-| cardinal Act | A law adopted by a two-thirds majority of all members of the National Assembly, governing only the matters exhaustively listed in Article 42a. | sarkalatos törvény | passim |
+| cardinal Act | A law adopted by a two-thirds majority of all members of the National Assembly, governing only the matters exhaustively listed in Article 43. | sarkalatos törvény | passim |
 | ordinary law | A law adopted by simple majority. | törvény | passim |
-| transitional constitutional Act | The implementing Act under Article 100, adopted with the majority required to adopt this Constitution (not the ordinary two-thirds cardinal-Act majority); it bridges institutions, offices, and laws and reviews the cardinal Acts in force for conformity. | átmeneti alkotmányerejű törvény | 100 |
-| state of exception | A state of war, state of emergency, or state of natural disaster declared under Article 87. | különleges jogrend | 87, 88, 89, 90 |
-| referendum | A direct vote of the People on a question of public importance, conducted under Article 76. | népszavazás | 76 |
-| legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 77 |
-| local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 70, 71 |
-| Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés Elnöke | 40, 42, 48, 87 |
-| nationalities living in Hungary | Communities of Hungarian citizens identifying with a non-Hungarian national or ethnic community recognised under this Constitution and the law. | a Magyarországon élő nemzetiségek | 5, 84 |
-| municipality | The basic unit of local self-government in Hungary. | település | 71 |
-| county | The intermediate tier of local self-government in Hungary, between the municipality and the State. | megye | 71 |
-| Boundary Commission | The independent body responsible for the drawing of constituency boundaries. | Választókerületi Bizottság | 75 |
-| registered voter | A Hungarian citizen entered in the electoral register under law. | választópolgár | 76, 77 |
+| transitional constitutional Act | The implementing Act under Article 101, adopted with the majority required to adopt this Constitution (not the ordinary two-thirds cardinal-Act majority); it bridges institutions, offices, and laws and reviews the cardinal Acts in force for conformity. | átmeneti alkotmányerejű törvény | 101 |
+| state of exception | A state of war, state of emergency, or state of natural disaster declared under Article 88. | különleges jogrend | 88, 89, 90, 91 |
+| referendum | A direct vote of the People on a question of public importance, conducted under Article 77. | népszavazás | 77 |
+| legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 78 |
+| local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 71, 72 |
+| Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés Elnöke | 40, 42, 49, 88 |
+| nationalities living in Hungary | Communities of Hungarian citizens identifying with a non-Hungarian national or ethnic community recognised under this Constitution and the law. | a Magyarországon élő nemzetiségek | 5, 85 |
+| municipality | The basic unit of local self-government in Hungary. | település | 72 |
+| county | The intermediate tier of local self-government in Hungary, between the municipality and the State. | megye | 72 |
+| Boundary Commission | The independent body responsible for the drawing of constituency boundaries. | Választókerületi Bizottság | 76 |
+| registered voter | A Hungarian citizen entered in the electoral register under law. | választópolgár | 77, 78 |
 | political group | A group of members of the National Assembly formed under its rules of procedure. | képviselőcsoport | 41 |
-| general election | The election of all the members of the National Assembly under Article 38. | általános választás | 46, 53, 75, 90 |
-| national assets | The property of the State and of local governments, as defined by law. | nemzeti vagyon | 82 |
-| promulgation | The official signing and publication of an adopted law or amendment, under Article 42. | kihirdetés | 42, 75, 97 |
-| proclamation | The instrument by which the adoption of this Constitution is declared, setting its entry into force (Article 97). | kihirdetési nyilatkozat | 97 |
+| general election | The election of all the members of the National Assembly under Article 38. | általános választás | 47, 54, 76, 91 |
+| national assets | The property of the State and of local governments, as defined by law. | nemzeti vagyon | 83 |
+| promulgation | The official signing and publication of an adopted law or amendment, under Article 42. | kihirdetés | 42, 76, 98 |
+| proclamation | The instrument by which the adoption of this Constitution is declared, setting its entry into force (Article 98). | kihirdetési nyilatkozat | 98 |
 
 ## Notes on terminology
 
@@ -80,7 +80,7 @@ are listed under "Hungarian rendering conventions" below.
   Hungarian citizens collectively"), by the Preamble (the nationalities are
   constituent parts of the political community; the country is the home of
   all who live in it), and by PLAN §4a — "a nemzet" in this Constitution
-  is the political nation. Aligns with the 47(1) "kifejezi a nemzet
+  is the political nation. Aligns with the 48(1) "kifejezi a nemzet
   egységét" formula. Statutory nép- compounds (népszavazás,
   népi kezdeményezés, népképviselet) are unaffected.
 - **"justice" = "alkotmánybíró"; "judge" = "bíró".** Settled: Hungarian has
@@ -92,7 +92,7 @@ are listed under "Hungarian rendering conventions" below.
   az…"), plain "az Alkotmány" (capital A) is the same defined term.
 - **"Alkotmány", not "Alaptörvény".** This document replaces the 2011
   Alaptörvény and returns to the 1989 register; "Alaptörvény" appears only
-  when naming the 2011 document itself (e.g. in Article 97's repeal clause).
+  when naming the 2011 document itself (e.g. in Article 98's repeal clause).
 - **Unique constitutional organs and offices are capitalised** (az
   Országgyűlés, a Kormány, a Köztársasági Elnök, a Miniszterelnök, az
   Alkotmánybíróság, a Kúria, az Országgyűlés Elnöke, a Legfőbb Ügyész…).

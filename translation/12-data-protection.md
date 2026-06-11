@@ -11,7 +11,7 @@ primary_sources:
     why: explicit protection in the constitutional text
 hungarian_baseline_used: full
 durability: uncoded — data protection has no CCP variable; first-pass governs (topic 02)
-references_articles: [84]
+references_articles: [85]
 referenced_by_articles: [11]
 status: draft-v1
 translated_from: draft-v1
@@ -25,5 +25,5 @@ translation_status: hu-v2
 (2) Személyes adat kizárólag az érintett hozzájárulásával vagy törvényben
 meghatározott más jogszerű alapon kezelhető.
 
-(3) A személyes adatok védelméhez való jog érvényesülését a 84. cikk szerint
+(3) A személyes adatok védelméhez való jog érvényesülését a 85. cikk szerint
 független hatóság ellenőrzi.

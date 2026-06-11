@@ -62,7 +62,7 @@ az Alkotmány elsőbbségéről a 3. cikk rendelkezik.
 
 (1) A szuverenitás a nemzeté.
 
-(2) A nemzet a szuverenitását közvetlenül, a 76. cikk szerinti népszavazás
+(2) A nemzet a szuverenitását közvetlenül, a 77. cikk szerinti népszavazás
 útján, valamint közvetve, választott képviselői útján gyakorolja.
 
 (3) A szuverén hatalom gyakorlását egyetlen szerv vagy személy sem
@@ -83,7 +83,7 @@ ruházott hatáskörök keretei között járnak el.
 (4) Az Alkotmánnyal ellentétes törvény vagy más jogi aktus hatálytalan.
 
 (5) Az Alkotmánnyal való összhangot az Alkotmánybíróság biztosítja, amelyet a
-65. cikk hoz létre, és amely a 67. cikkben meghatározott hatásköröket
+66. cikk hoz létre, és amely a 68. cikkben meghatározott hatásköröket
 gyakorolja.
 
 
@@ -203,7 +203,7 @@ az Alkotmány vagy törvény megköveteli, csak bírói engedéllyel rendelhető
 (2) Személyes adat kizárólag az érintett hozzájárulásával vagy törvényben
 meghatározott más jogszerű alapon kezelhető.
 
-(3) A személyes adatok védelméhez való jog érvényesülését a 84. cikk szerint
+(3) A személyes adatok védelméhez való jog érvényesülését a 85. cikk szerint
 független hatóság ellenőrzi.
 
 
@@ -311,7 +311,7 @@ korlátozhatók.
 (1) Mindenkinek joga van bírósághoz fordulni, és ahhoz, hogy ügyét
 tisztességes és nyilvános tárgyaláson, észszerű időn belül bírálják el. Az
 eljáró bíróság törvény által felállított, független és pártatlan. Az e
-hatáskört gyakorló bíróságokról az 59. és a 60. cikk rendelkezik.
+hatáskört gyakorló bíróságokról az 60. és a 61. cikk rendelkezik.
 
 (2) Minden bűncselekménnyel vádolt személynek joga van:
 
@@ -349,7 +349,7 @@ idején sem függeszthető fel és nem korlátozható.
 ### 22. cikk — Az állampolgárok politikai jogai
 
 (1) Minden választókorú magyar állampolgár a törvényben meghatározott
-feltételek szerint választó és választható. A választásokat a 74. cikkben
+feltételek szerint választó és választható. A választásokat a 75. cikkben
 foglalt választási alapelvek szerint tartják meg.
 
 (2) A választójogi korhatár nem magasabb tizennyolc évnél.
@@ -358,7 +358,7 @@ foglalt választási alapelvek szerint tartják meg.
 viselhet közhivatalt.
 
 (4) Az állampolgároknak joguk van a közügyek vitelében közvetlenül vagy
-szabadon választott képviselőik útján részt venni, ideértve a 76. cikk
+szabadon választott képviselőik útján részt venni, ideértve a 77. cikk
 szerinti népszavazást.
 
 
@@ -370,7 +370,7 @@ szervekhez, és észszerű időn belül indokolt választ kapni.
 (2) Mindenkinek joga van ahhoz, hogy ügyeit a közhatalmi szervek részrehajlás
 nélkül, tisztességesen és észszerű időn belül intézzék.
 
-(3) E jogok védelmét a 83. cikk szerint az Alapvető Jogok Biztosa segíti.
+(3) E jogok védelmét a 84. cikk szerint az Alapvető Jogok Biztosa segíti.
 
 
 ### 24. cikk — Az alapvető jogok és korlátozásuk általános szabályai
@@ -382,7 +382,7 @@ korlátozó törvény általánosan, nem pedig egyedi esetre szól.
 
 (2) Alapvető jog lényeges tartalma nem korlátozható.
 
-(3) A 87. cikk alapján kihirdetett különleges jogrend és a 88. cikk szerinti
+(3) A 88. cikk alapján kihirdetett különleges jogrend és a 89. cikk szerinti
 rendkívüli hatalomgyakorlás nem függesztheti fel és nem korlátozhatja:
 
 (a) az emberi méltóságot, a 7. cikk szerint;
@@ -573,10 +573,11 @@ mentelmi jogukról a 39. cikk rendelkezik.
 
 (1) Az országgyűlési képviselőket négyéves megbízatási időre, általános és
 egyenlő választójog alapján, közvetlen és titkos szavazással választják, a
-74. cikkel összhangban.
+75. cikkel összhangban.
 
 (2) A választási rendszer arányos vagy arányos elemet tartalmazó vegyes
-rendszer. A választás részletes szabályait sarkalatos törvény határozza meg.
+rendszer. A választás részletes szabályait sarkalatos törvény (43. cikk) határozza
+meg.
 
 (3) A Magyarországon élő nemzetiségek részvétele az Országgyűlés munkájában
 biztosított, a sarkalatos törvényben meghatározottak szerint.
@@ -615,7 +616,8 @@ tartható.
 jelen van.
 
 (5) Az Országgyűlés határozatait a leadott szavazatok többségével hozza,
-kivéve, ha az Alkotmány vagy sarkalatos törvény nagyobb többséget kíván meg.
+kivéve, ha az Alkotmány vagy sarkalatos törvény (43. cikk) nagyobb többséget
+kíván meg.
 
 
 ### 41. cikk — A bizottságok és a vizsgálati jog
@@ -625,7 +627,7 @@ helyek a képviselőcsoportok Országgyűlésen belüli arányát tükrözik.
 
 (2) Az Országgyűlés vizsgálóbizottságot állíthat fel. A vizsgálóbizottság
 jogosult tájékoztatást, iratokat és tanúvallomást megkövetelni, a sarkalatos
-törvényben meghatározottak szerint.
+törvényben (43. cikk) meghatározottak szerint.
 
 (3) A képviselők egynegyedének kérelmére az Országgyűlés vizsgálóbizottságot
 állít fel.
@@ -641,19 +643,19 @@ törvényben meghatározottak szerint.
 
 (c) az Országgyűlés bizottsága; vagy
 
-(d) az állampolgárok, a 77. cikkben meghatározott feltételek szerint.
+(d) az állampolgárok, a 78. cikkben meghatározott feltételek szerint.
 
 (2) A törvényeket az Országgyűlés fogadja el. A sarkalatos törvény
-elfogadásáról a 42/A. cikk rendelkezik.
+elfogadásáról a 43. cikk rendelkezik.
 
 (3) Az elfogadott törvényt a Köztársasági Elnök tizenöt napon belül
-kihirdeti; e hatáskör a 49. cikkben felsoroltak közé tartozik. E határidőn
+kihirdeti; e hatáskör a 50. cikkben felsoroltak közé tartozik. E határidőn
 belül a Köztársasági Elnök ehelyett, ugyanazon törvény tekintetében csak
 egyszer:
 
 (a) a törvényt indokolt kifogásaival visszaküldheti az Országgyűlésnek; vagy
 
-(b) a törvényt a 65. cikk szerint megküldheti az Alkotmánybíróságnak az
+(b) a törvényt a 66. cikk szerint megküldheti az Alkotmánybíróságnak az
 Alkotmánnyal való összhangjának vizsgálatára.
 
 (4) Az országgyűlési képviselők egyharmada az elfogadott törvényt annak
@@ -668,11 +670,11 @@ a Köztársasági Elnök a törvényt tizenöt napon belül sem ki nem hirdeti, 
 a (3) bekezdés szerint nem jár el, a törvényt az Országgyűlés Elnöke írja
 alá és hirdeti ki.
 
-(6) Az állami költségvetés elfogadásáról a 43. cikk, a nemzetközi szerződések
-megerősítéséről a 44. cikk rendelkezik.
+(6) Az állami költségvetés elfogadásáról a 44. cikk, a nemzetközi szerződések
+megerősítéséről a 45. cikk rendelkezik.
 
 
-### 42/A. cikk — A sarkalatos törvények
+### 43. cikk — A sarkalatos törvények
 
 (1) A sarkalatos törvény olyan törvény, amelyet az Országgyűlés az összes
 képviselő kétharmadának szavazatával fogad el.
@@ -685,28 +687,28 @@ következők:
 
 (b) az Országgyűlés vizsgálóbizottságainak szabályai (41. cikk);
 
-(c) az Alkotmánybíróság eljárása (68. cikk);
+(c) az Alkotmánybíróság eljárása (69. cikk);
 
-(d) a Nemzeti Választási Bizottság szabályai (75. cikk);
+(d) a Nemzeti Választási Bizottság szabályai (76. cikk);
 
 (e) az államadósság-szabály rendkívüli körülményekre vonatkozó kivételei
-(80. cikk);
+(81. cikk);
 
-(f) a külön biztosok létrehozása (84. cikk);
+(f) a külön biztosok létrehozása (85. cikk);
 
-(g) a független szabályozó hatóságok létrehozása (85. cikk);
+(g) a független szabályozó hatóságok létrehozása (86. cikk);
 
-(h) a különleges jogrend keretszabályai (87., 88., 89. és 90. cikk); és
+(h) a különleges jogrend keretszabályai (88., 89., 90. és 91. cikk); és
 
 (i) a Magyarország Európai Unióban való részvételére vonatkozó szabályok
-(93. cikk).
+(94. cikk).
 
 (3) Sarkalatos törvény más tárgykört nem szabályozhat; sarkalatos törvényre
 fenntartott tárgykört egyszerű többséggel elfogadott törvény nem
 szabályozhat.
 
 
-### 43. cikk — Az állami költségvetés elfogadása
+### 44. cikk — Az állami költségvetés elfogadása
 
 (1) Az Országgyűlés az állami költségvetést évente, a Kormány javaslata
 alapján fogadja el.
@@ -715,11 +717,11 @@ alapján fogadja el.
 el, a kiadások teljesítése az előző költségvetés alapján folytatódik. E
 kiadások teljesítése havonta időarányos, az új költségvetés elfogadásáig.
 
-(3) Az állami költségvetésre vonatkozó további szabályokról a 79. cikk
+(3) Az állami költségvetésre vonatkozó további szabályokról a 80. cikk
 rendelkezik.
 
 
-### 44. cikk — A nemzetközi szerződések megerősítése
+### 45. cikk — A nemzetközi szerződések megerősítése
 
 (1) A Köztársasági Elnök képviseli Magyarországot a nemzetközi
 kapcsolatokban, és nemzetközi szerződéseket köt.
@@ -727,13 +729,13 @@ kapcsolatokban, és nemzetközi szerződéseket köt.
 (2) A nemzetközi szerződés az Országgyűlés megerősítését igényli, ha alapvető
 jogokat érint, az államháztartást kötelezi, vagy törvényhozási tárgykörre
 vonatkozik. Magyarországot az ilyen szerződés csak a megerősítéssel köti. Az
-Európai Unióra hatáskört átruházó szerződésre a 93. cikket kell alkalmazni.
+Európai Unióra hatáskört átruházó szerződésre a 94. cikket kell alkalmazni.
 
 (3) A nemzetközi jognak és a nemzetközi szerződéseknek a magyar jogrendben
-elfoglalt helyéről a 91. és a 92. cikk rendelkezik.
+elfoglalt helyéről a 92. és a 93. cikk rendelkezik.
 
 
-### 45. cikk — A végrehajtó hatalom ellenőrzése és felelőssége
+### 46. cikk — A végrehajtó hatalom ellenőrzése és felelőssége
 
 (1) A Kormány az Országgyűlésnek testületileg felelős.
 
@@ -742,27 +744,27 @@ Kormányhoz és tagjaihoz, akik a házszabályban meghatározott időn belül
 válaszolnak.
 
 (3) Az ellenőrzés további eszközeiről, köztük a bizalmatlansági indítványról,
-az 56. cikk rendelkezik. A Kormány az 57. cikk szerinti hatásköreit e
+az 57. cikk rendelkezik. A Kormány az 58. cikk szerinti hatásköreit e
 felelősség mellett gyakorolja.
 
 
-### 46. cikk — A feloszlatás és a megbízatás megszűnése
+### 47. cikk — A feloszlatás és a megbízatás megszűnése
 
 (1) Az Országgyűlés megbízatása akkor szűnik meg, amikor a következő
 általános választáson megválasztott Országgyűlés alakuló ülését megtartja.
 
 (2) A Köztársasági Elnök az Országgyűlést csak az Alkotmányban meghatározott
-esetekben oszlathatja fel. E hatáskör a 49. cikkben meghatározott feladatok
+esetekben oszlathatja fel. E hatáskör a 50. cikkben meghatározott feladatok
 közé tartozik.
 
 (3) Az Országgyűlés nem oszlatható fel különleges jogrend idején, sem az
-56. cikk szerinti bizalmatlansági indítvány elbírálása alatt.
+57. cikk szerinti bizalmatlansági indítvány elbírálása alatt.
 
 
 ## VI. rész — A Köztársasági Elnök
 
 
-### 47. cikk — A Köztársasági Elnök jogállása és megválasztása
+### 48. cikk — A Köztársasági Elnök jogállása és megválasztása
 
 (1) A Köztársasági Elnök az államfő. A Köztársasági Elnök kifejezi a nemzet
 egységét, és az Alkotmány őre.
@@ -778,10 +780,10 @@ ilyen többséget, a harmadik szavazás azt a jelöltet választja meg, aki az
 tesz. Az eskü szövegét törvény állapítja meg.
 
 (5) A Köztársasági Elnök megbízatási idejéről és helyettesítéséről a
-48. cikk, hatásköreiről és feladatairól a 49. cikk rendelkezik.
+49. cikk, hatásköreiről és feladatairól a 50. cikk rendelkezik.
 
 
-### 48. cikk — A Köztársasági Elnök megbízatási ideje és helyettesítése
+### 49. cikk — A Köztársasági Elnök megbízatási ideje és helyettesítése
 
 (1) A Köztársasági Elnök egy alkalommal újraválasztható.
 
@@ -792,19 +794,19 @@ Elnököt meg nem választják, vagy a Köztársasági Elnök akadályoztatása 
 szűnik.
 
 
-### 49. cikk — A Köztársasági Elnök hatáskörei és feladatai
+### 50. cikk — A Köztársasági Elnök hatáskörei és feladatai
 
 (1) A Köztársasági Elnök:
 
 (a) kihirdeti a törvényeket, és a 42. cikk szerint visszaküldheti vagy az
 Alkotmánybíróságnak megküldheti azokat;
 
-(b) képviseli Magyarországot a nemzetközi kapcsolatokban, és a 44. cikk
+(b) képviseli Magyarországot a nemzetközi kapcsolatokban, és a 45. cikk
 szerint nemzetközi szerződéseket köt;
 
 (c) megbízza és fogadja a diplomáciai képviselőket;
 
-(d) a 46. cikkben meghatározott esetekben feloszlathatja az Országgyűlést;
+(d) a 47. cikkben meghatározott esetekben feloszlathatja az Országgyűlést;
 
 (e) rendkívüli ülésszakra hívja össze az Országgyűlést;
 
@@ -814,13 +816,13 @@ kegyelmezés jogát;
 (g) állami kitüntetéseket adományoz; és
 
 (h) gyakorolja az Alkotmányban ráruházott további hatásköröket, ideértve
-azokat, amelyek a 87. cikk szerint különleges jogrend idején illetik meg.
+azokat, amelyek a 88. cikk szerint különleges jogrend idején illetik meg.
 
-(2) A Köztársasági Elnök intézkedései az 50. cikk szerint ellenjegyzéshez
+(2) A Köztársasági Elnök intézkedései az 51. cikk szerint ellenjegyzéshez
 kötöttek.
 
 
-### 50. cikk — Az ellenjegyzés és a felelősség
+### 51. cikk — Az ellenjegyzés és a felelősség
 
 (1) A Köztársasági Elnök intézkedése csak a Miniszterelnök vagy a felelős
 miniszter ellenjegyzésével érvényes.
@@ -843,7 +845,7 @@ Alkotmánybíróságnak;
 intézkedésért felelősséget vállal az Országgyűlés előtt.
 
 
-### 51. cikk — A Köztársasági Elnök tisztségétől való megfosztása és akadályoztatása
+### 52. cikk — A Köztársasági Elnök tisztségétől való megfosztása és akadályoztatása
 
 (1) A Köztársasági Elnököt tisztségétől csak az Alkotmánybíróság foszthatja
 meg.
@@ -852,7 +854,7 @@ meg.
 határozatával indítható meg. Az eljárás csak az Alkotmány súlyos megsértése
 vagy súlyos bűncselekmény elkövetése miatt indítható meg.
 
-(3) Az ügyben az Alkotmánybíróság dönt, a 65. és a 67. cikkben meghatározott
+(3) Az ügyben az Alkotmánybíróság dönt, a 66. és a 68. cikkben meghatározott
 hatásköre szerint. Az eljárás ideje alatt az Alkotmánybíróság a Köztársasági
 Elnököt tisztségéből felfüggesztheti.
 
@@ -860,21 +862,21 @@ Elnököt tisztségéből felfüggesztheti.
 ## VII. rész — A Kormány
 
 
-### 52. cikk — A Kormány jogállása és összetétele
+### 53. cikk — A Kormány jogállása és összetétele
 
 (1) A Kormány látja el az Állam végrehajtó feladatait.
 
 (2) A Kormány a Miniszterelnökből és a miniszterekből áll.
 
-(3) A Kormányt a Miniszterelnök vezeti, az 54. cikk szerint; a
-minisztériumokat a miniszterek vezetik, az 55. cikk szerint.
+(3) A Kormányt a Miniszterelnök vezeti, az 55. cikk szerint; a
+minisztériumokat a miniszterek vezetik, az 56. cikk szerint.
 
 
-### 53. cikk — A Kormány megalakulása
+### 54. cikk — A Kormány megalakulása
 
 (1) Általános választás után, vagy ha a Miniszterelnök tisztsége más okból
 megüresedik, a Köztársasági Elnök miniszterelnök-jelöltet javasol az
-Országgyűlésnek. A Miniszterelnök tisztségéről az 54. cikk rendelkezik.
+Országgyűlésnek. A Miniszterelnök tisztségéről az 55. cikk rendelkezik.
 
 (2) Az Országgyűlés a jelöltet az összes képviselő többségének szavazatával
 választja meg.
@@ -887,24 +889,24 @@ különleges jogrend idején nyugszik.
 (4) A távozó Kormány az új Kormány hivatalba lépéséig hivatalban marad. Ez
 idő alatt csak az igazgatás rendes ügyeit intézi.
 
-(5) A Miniszterelnök személye az 56. cikk szerinti bizalmatlansági indítvány
+(5) A Miniszterelnök személye az 57. cikk szerinti bizalmatlansági indítvány
 útján is megváltozhat.
 
 
-### 54. cikk — A Miniszterelnök
+### 55. cikk — A Miniszterelnök
 
 (1) A Miniszterelnök irányítja a Kormány munkáját, és politikai felelősséget
 visel annak politikájáért.
 
 (2) A Miniszterelnök meghatározza a Kormány politikájának általános
 irányvonalát. Ezen irányvonal keretei között minden miniszter önálló
-felelősséggel vezeti minisztériuma ügyeit, az 55. cikk szerint.
+felelősséggel vezeti minisztériuma ügyeit, az 56. cikk szerint.
 
 (3) A Miniszterelnök kinevezi és felmenti a minisztereket, és javaslatot
 tehet a minisztériumok rendjének megváltoztatására.
 
 
-### 55. cikk — A miniszterek és a minisztériumok
+### 56. cikk — A miniszterek és a minisztériumok
 
 (1) A minisztériumokat a miniszterek vezetik.
 
@@ -914,7 +916,7 @@ felelősséggel tartozik az Országgyűlésnek.
 (3) A minisztériumok rendjét törvény határozza meg.
 
 
-### 56. cikk — A konstruktív bizalmatlansági indítvány
+### 57. cikk — A konstruktív bizalmatlansági indítvány
 
 (1) Az Országgyűlés a Miniszterelnökkel szemben bizalmatlanságát csak
 utódjának megválasztásával fejezheti ki, az összes képviselő többségének
@@ -926,21 +928,21 @@ országgyűlési képviselők legalább egyötödének támogatásával nyújtha
 
 (3) A Miniszterelnök bizalmi szavazást kérhet az Országgyűléstől. Ha az
 Országgyűlés a bizalmat megtagadja, és utódot nem választ, a Köztársasági
-Elnök a 46. cikk szerint feloszlathatja az Országgyűlést.
+Elnök a 47. cikk szerint feloszlathatja az Országgyűlést.
 
 
-### 57. cikk — A Kormány hatáskörei és feladatai
+### 58. cikk — A Kormány hatáskörei és feladatai
 
 (1) A Kormány irányítja a bel- és külpolitikát, valamint a közigazgatást.
 
-(2) A Kormány irányítja a fegyveres erőket, a 86. és a 87. cikk keretei
+(2) A Kormány irányítja a fegyveres erőket, a 87. és a 88. cikk keretei
 között.
 
 (3) A Kormány a törvényben meghatározott keretek között rendeleteket alkot.
 A rendelet törvénnyel nem lehet ellentétes.
 
 
-### 58. cikk — A közszolgálat és a közigazgatás
+### 59. cikk — A közszolgálat és a közigazgatás
 
 (1) A közigazgatás a törvénynek megfelelően, részrehajlás nélkül és a
 közérdek szolgálatában jár el.
@@ -954,10 +956,10 @@ alapul.
 ## VIII. rész — Az igazságszolgáltatás
 
 
-### 59. cikk — A bírói hatalom és a bírói függetlenség
+### 60. cikk — A bírói hatalom és a bírói függetlenség
 
 (1) A bírói hatalmat törvény által létrehozott független bíróságok
-gyakorolják, a 60. cikkben meghatározott szervezetben.
+gyakorolják, a 61. cikkben meghatározott szervezetben.
 
 (2) A bírák függetlenek, és csak az Alkotmánynak és a törvénynek vannak
 alárendelve. Ítélkezési tevékenységükben nem utasíthatók.
@@ -966,11 +968,11 @@ alárendelve. Ítélkezési tevékenységükben nem utasíthatók.
 ügyben hogyan döntsön. Bíróságon kívül más szerv nem határozhatja meg az
 ügyek bírák közötti elosztásának rendjét.
 
-(4) A bírák jogállásáról a 61. cikk, a bíróságok igazgatásáról a 62. cikk
+(4) A bírák jogállásáról a 62. cikk, a bíróságok igazgatásáról a 63. cikk
 rendelkezik.
 
 
-### 60. cikk — A bíróságok és a bírósági szervezet
+### 61. cikk — A bíróságok és a bírósági szervezet
 
 (1) A bírósági szervezet a Kúriából, az ítélőtáblákból és az elsőfokú
 bíróságokból áll.
@@ -984,7 +986,7 @@ létre.
 (4) Rendkívüli bíróság nem hozható létre.
 
 
-### 61. cikk — A bírák jogállása
+### 62. cikk — A bírák jogállása
 
 (1) A bírákat határozatlan időre nevezik ki, a törvényben meghatározott
 nyugdíjkorhatárig.
@@ -994,14 +996,14 @@ kinevezett bírákra alkalmazható.
 
 (3) Bírót elmozdítani, felfüggeszteni, hozzájárulása nélkül áthelyezni vagy
 más joghátránnyal sújtani csak törvényben meghatározott okból és eljárás
-szerint lehet. Ilyen döntést csak bíróság vagy a 62. cikk szerinti Országos
+szerint lehet. Ilyen döntést csak bíróság vagy a 63. cikk szerinti Országos
 Bírói Tanács hozhat.
 
 (4) A bírák nem lehetnek párt tagjai, nem tölthetnek be politikai tisztséget,
 és nem folytathatnak politikai tevékenységet.
 
 
-### 62. cikk — A bíróságok igazgatása
+### 63. cikk — A bíróságok igazgatása
 
 (1) A bíróságok igazgatását az Országos Bírói Tanács végzi.
 
@@ -1019,26 +1021,26 @@ fegyelmi ügyeikről.
 kezében.
 
 
-### 63. cikk — Az Ügyészség
+### 64. cikk — Az Ügyészség
 
 (1) Az Ügyészség érvényesíti az Állam büntetőigényét. A törvényben
 meghatározott eljárásokban képviseli a közérdeket.
 
 (2) Az Ügyészséget a Legfőbb Ügyész vezeti.
 
-(3) A Legfőbb Ügyészt a 62. cikk szerinti Országos Bírói Tanács jelölése
+(3) A Legfőbb Ügyészt a 63. cikk szerinti Országos Bírói Tanács jelölése
 alapján nevezik ki, az Országgyűlés megerősítésével.
 
 (4) A Legfőbb Ügyész megbízatása kilenc évre szól, és nem újítható meg.
 
 (5) A Legfőbb Ügyész megbízatásának lejárta előtt csak azon okokból és azon
-eljárás szerint mozdítható el, amelyeket a 61. cikk (3) bekezdése a bírákra
+eljárás szerint mozdítható el, amelyeket a 62. cikk (3) bekezdése a bírákra
 megállapít.
 
 (6) Az Ügyészség feladatait csak a törvénynek alávetve látja el.
 
 
-### 64. cikk — Az ügyvédi hivatás
+### 65. cikk — Az ügyvédi hivatás
 
 (1) Az ügyvédi hivatás független.
 
@@ -1049,17 +1051,17 @@ szerint önkormányzattal rendelkeznek.
 ## IX. rész — Az Alkotmánybíróság
 
 
-### 65. cikk — Az Alkotmánybíróság jogállása és összetétele
+### 66. cikk — Az Alkotmánybíróság jogállása és összetétele
 
 (1) Az Alkotmánybíróság az Alkotmányt értelmező és védő szerv. Az
 Alkotmánybíróság független, és csak az Alkotmánynak van alárendelve.
 
 (2) Az Alkotmánybíróság tizenöt alkotmánybíróból áll. Az Alkotmánybíróság a
-67. cikkben meghatározott hatásköröket gyakorolja; az alkotmánybírákat a
-66. cikkben meghatározott időre választják.
+68. cikkben meghatározott hatásköröket gyakorolja; az alkotmánybírákat a
+67. cikkben meghatározott időre választják.
 
 
-### 66. cikk — Az alkotmánybírák megválasztása és megbízatási ideje
+### 67. cikk — Az alkotmánybírák megválasztása és megbízatási ideje
 
 (1) Az alkotmánybírákat az Országgyűlés választja, az összes képviselő
 kétharmadának szavazatával.
@@ -1082,7 +1084,7 @@ tisztség egy éve betöltetlen, az Országgyűlés az alkotmánybírót az öss
 képviselő háromötödének szavazatával választja meg.
 
 
-### 67. cikk — Az Alkotmánybíróság hatásköre
+### 68. cikk — Az Alkotmánybíróság hatásköre
 
 (1) Az Alkotmánybíróság dönt:
 
@@ -1091,7 +1093,7 @@ képviselő háromötödének szavazatával választja meg.
 (b) a közhatalom más jogi aktusainak az Alkotmánnyal és a törvényekkel való
 összhangjáról;
 
-(c) az alapvető jogaikban sérelmet szenvedett személyek által a 68. cikk
+(c) az alapvető jogaikban sérelmet szenvedett személyek által a 69. cikk
 szerint benyújtott egyéni alkotmányjogi panaszokról;
 
 (d) az állami szervek közötti alkotmányos hatásköri vitákról;
@@ -1104,10 +1106,10 @@ szerint benyújtott egyéni alkotmányjogi panaszokról;
 Alkotmánybíróságnak az Alkotmányban biztosított hatáskörei törvénnyel nem
 vonhatók el és nem szűkíthetők.
 
-(3) Az Alkotmánybíróság határozatainak joghatásairól a 69. cikk rendelkezik.
+(3) Az Alkotmánybíróság határozatainak joghatásairól a 70. cikk rendelkezik.
 
 
-### 68. cikk — Az Alkotmánybíróság eljárása és az Alkotmánybírósághoz fordulás
+### 69. cikk — Az Alkotmánybíróság eljárása és az Alkotmánybírósághoz fordulás
 
 (1) Mindenki, akinek alapvető jogát bíróság vagy közigazgatási hatóság
 jogerős döntése megsértette, egyéni alkotmányjogi panasszal fordulhat az
@@ -1125,7 +1127,7 @@ jogát; a (2) bekezdés szerinti indítványozói kört bővítheti, de nem
 szűkítheti.
 
 
-### 69. cikk — Az Alkotmánybíróság határozatainak joghatásai
+### 70. cikk — Az Alkotmánybíróság határozatainak joghatásai
 
 (1) Az Alkotmánybíróság határozatai véglegesek; minden közhatalmi szervre és
 minden személyre kötelezőek. Ellenük jogorvoslatnak nincs helye.
@@ -1142,7 +1144,7 @@ csatolhat. Ezt a határozattal együtt közzéteszik.
 ## X. rész — A helyi önkormányzatok
 
 
-### 70. cikk — A helyi önkormányzás elve
+### 71. cikk — A helyi önkormányzás elve
 
 (1) A helyi közösségeket megilleti a helyi önkormányzás joga. Ügyeiket
 választott testületeik útján, a törvény keretei között intézik.
@@ -1150,11 +1152,11 @@ választott testületeik útján, a törvény keretei között intézik.
 (2) A közfeladatokat, amennyire lehetséges, az állampolgárokhoz legközelebbi
 olyan kormányzati szint gyakorolja, amelyen azok hatékonyan elláthatók.
 
-(3) A helyi önkormányzatok szervezetéről a 71. cikk, hatásköreikről a
-72. cikk rendelkezik.
+(3) A helyi önkormányzatok szervezetéről a 72. cikk, hatásköreikről a
+73. cikk rendelkezik.
 
 
-### 71. cikk — A helyi önkormányzatok és szerveik
+### 72. cikk — A helyi önkormányzatok és szerveik
 
 (1) Magyarország településekre és megyékre tagozódik. A település a helyi
 önkormányzás alapegysége.
@@ -1170,7 +1172,7 @@ polgármestere vagy közgyűlési elnöke van.
 ellátja. Kerületi tagozódását törvény határozza meg.
 
 
-### 72. cikk — A helyi önkormányzatok feladat- és hatáskörei
+### 73. cikk — A helyi önkormányzatok feladat- és hatáskörei
 
 (1) A helyi önkormányzatok intézik területük helyi közügyeit. Ezek közé
 tartoznak a helyi közszolgáltatások, a tervezés, a törvény keretei között a
@@ -1182,11 +1184,11 @@ nélkül nem változtathatók meg.
 (3) Az egyetlen, név szerint meghatározott helyi közösségre irányuló törvény
 e közösség hozzájárulása nélkül hatálytalan.
 
-(4) A helyi önkormányzatok pénzügyeiről és felügyeletéről a 73. cikk
+(4) A helyi önkormányzatok pénzügyeiről és felügyeletéről a 74. cikk
 rendelkezik.
 
 
-### 73. cikk — A helyi önkormányzatok pénzügyei és felügyelete
+### 74. cikk — A helyi önkormányzatok pénzügyei és felügyelete
 
 (1) A helyi önkormányzatok saját bevételeikkel önállóan gazdálkodnak. A
 központi költségvetésből a feladataik ellátásához törvényben meghatározott
@@ -1203,7 +1205,7 @@ szabadságukat.
 ## XI. rész — Választások és közvetlen demokrácia
 
 
-### 74. cikk — A választási alapelvek
+### 75. cikk — A választási alapelvek
 
 (1) Magyarországon a választások általánosak, egyenlőek, közvetlenek,
 szabadok és titkosak.
@@ -1212,10 +1214,10 @@ szabadok és titkosak.
 rendelkezik.
 
 (3) Az Országgyűlés megválasztásáról a 38. cikk, a választások és a
-népszavazások lebonyolításáról a 75. cikk rendelkezik.
+népszavazások lebonyolításáról a 76. cikk rendelkezik.
 
 
-### 75. cikk — A választási igazgatás és a választókerületek kialakítása
+### 76. cikk — A választási igazgatás és a választókerületek kialakítása
 
 (1) A választásokat és a népszavazásokat a független Nemzeti Választási
 Bizottság bonyolítja le. Összetétele biztosítja a politikai hatalomtól való
@@ -1237,7 +1239,7 @@ egy évvel lép hatályba. A helyi választást megelőző tizenkét hónapban n
 módosítható.
 
 
-### 76. cikk — A népszavazás
+### 77. cikk — A népszavazás
 
 (1) Népszavazást kezdeményezhet az Országgyűlés, a Kormány vagy kétszázezer
 választópolgár.
@@ -1248,7 +1250,7 @@ Országgyűlés elrendeli.
 (3) Népszavazás nem tartható az állami költségvetésről, az adókról, a
 megerősített nemzetközi szerződésekből eredő kötelezettségekről és a
 tisztségviselőket érintő személyi kérdésekről. Népszavazás nem korlátozhat
-alapvető jogot, és nem érintheti a 96. cikk által védett tárgyköröket.
+alapvető jogot, és nem érintheti a 97. cikk által védett tárgyköröket.
 
 (4) A népszavazás érvényes, ha az egyik választ az érvényes szavazatok
 többsége és egyben az összes választópolgár legalább egyharmada támogatja.
@@ -1258,7 +1260,7 @@ meghatározott ideig és feltételek szerint. A döntés abban a parlamenti
 ciklusban, amelyben meghozták, nem másítható meg.
 
 
-### 77. cikk — A népi kezdeményezés
+### 78. cikk — A népi kezdeményezés
 
 (1) Százezer választópolgár törvénykezdeményezést nyújthat be az
 Országgyűléshez.
@@ -1270,7 +1272,7 @@ Országgyűléshez.
 ## XII. rész — A közpénzügyek
 
 
-### 78. cikk — A közpénzügyek alapelvei
+### 79. cikk — A közpénzügyek alapelvei
 
 (1) A közbevételek és a közkiadások a törvényesség, a méltányosság, az
 átláthatóság és a fenntarthatóság elvein alapulnak.
@@ -1282,22 +1284,22 @@ mindenki teherbíró képessége szerint járul hozzá.
 szolgáló forrásokat; ennek ellenőrzése a törvényben meghatározott eljárás
 szerint történik.
 
-(4) Az állami költségvetésről a 79. cikk, az államadósságról a 80. cikk, a
-Magyar Nemzeti Bankról a 81. cikk, az Állami Számvevőszékről a 82. cikk
+(4) Az állami költségvetésről a 80. cikk, az államadósságról a 81. cikk, a
+Magyar Nemzeti Bankról a 82. cikk, az Állami Számvevőszékről a 83. cikk
 rendelkezik.
 
 
-### 79. cikk — Az állami költségvetés
+### 80. cikk — Az állami költségvetés
 
 (1) A Kormány elkészíti az állami költségvetés tervezetét és a
 végrehajtásáról szóló zárszámadást.
 
-(2) Az Országgyűlés a 43. cikkben meghatározott eljárás szerint fogadja el az
+(2) Az Országgyűlés a 44. cikkben meghatározott eljárás szerint fogadja el az
 állami költségvetést, és hagyja jóvá a zárszámadást. A részletes szabályokat
 törvény határozza meg.
 
 
-### 80. cikk — Az államadósság
+### 81. cikk — Az államadósság
 
 (1) Az államadósságot olyan szinten kell tartani, amely összhangban áll a
 fenntarthatósággal és Magyarországnak az európai uniós jogból eredő
@@ -1308,7 +1310,7 @@ határozza meg. Kivétel csak az összes képviselő többségének jóváhagyá
 alkalmazható.
 
 
-### 81. cikk — A Magyar Nemzeti Bank
+### 82. cikk — A Magyar Nemzeti Bank
 
 (1) A Magyar Nemzeti Bank az Állam központi bankja.
 
@@ -1319,7 +1321,7 @@ meg, Magyarországnak az európai uniós jogból eredő kötelezettségeivel
 (3) A Bank közkiadást nem finanszírozhat.
 
 
-### 82. cikk — Az Állami Számvevőszék
+### 83. cikk — Az Állami Számvevőszék
 
 (1) Az Állami Számvevőszék az Országgyűlés legfőbb pénzügyi és ellenőrző
 szerve. Ellenőrzi az állami költségvetés végrehajtását, valamint a
@@ -1342,7 +1344,7 @@ háromötödének szavazatával választja meg.
 ## XIII. rész — A független ellenőrző szervek
 
 
-### 83. cikk — Az Alapvető Jogok Biztosa
+### 84. cikk — Az Alapvető Jogok Biztosa
 
 (1) Az Alapvető Jogok Biztosa védi a személyek alapvető jogait, és
 kivizsgálja a közhatalmi szervekkel szembeni panaszokat. A Biztoshoz bárki
@@ -1363,7 +1365,7 @@ feltételekhez.
 háromötödének szavazatával választja meg.
 
 
-### 84. cikk — A külön biztosok
+### 85. cikk — A külön biztosok
 
 (1) Egyes jogok vagy területek védelmére sarkalatos törvény külön biztosokat
 hozhat létre. Ilyen különösen a gyermekek jogainak, a Magyarországon élő
@@ -1372,7 +1374,7 @@ nemzetiségek jogainak és a személyes adatoknak a védelme.
 (2) A külön biztosok megbízatásuk gyakorlásában függetlenek.
 
 
-### 85. cikk — A független szabályozó hatóságok
+### 86. cikk — A független szabályozó hatóságok
 
 (1) Sarkalatos törvény független szabályozó hatóságokat hozhat létre olyan
 ágazatokban, amelyek szakértelmet és a rövid távú politikai nyomástól való
@@ -1389,7 +1391,7 @@ politikai erő se határozhassa meg.
 ## XIV. rész — Honvédelem és különleges jogrend
 
 
-### 86. cikk — A fegyveres erők és a honvédelem
+### 87. cikk — A fegyveres erők és a honvédelem
 
 (1) A fegyveres erők Magyarország védelmét, területének, szuverenitásának és
 lakosságának megóvását szolgálják. Szolgálják Magyarország nemzetközi
@@ -1397,11 +1399,11 @@ kötelezettségeinek teljesítését is.
 
 (2) A fegyveres erők polgári irányítás alatt állnak.
 
-(3) A hadiállapot kihirdetéséről és a rendkívüli hatalomgyakorlásról a 87. és
-a 88. cikk rendelkezik.
+(3) A hadiállapot kihirdetéséről és a rendkívüli hatalomgyakorlásról a 88. és
+a 89. cikk rendelkezik.
 
 
-### 87. cikk — A különleges jogrend kihirdetése
+### 88. cikk — A különleges jogrend kihirdetése
 
 (1) A különleges jogrend: hadiállapot, szükségállapot vagy veszélyhelyzet.
 Kihirdetésük feltételeit sarkalatos törvény határozza meg.
@@ -1416,13 +1418,13 @@ Országgyűlés az összes képviselő kétharmadának szavazatával dönt.
 A kihirdetés hatályát veszti, ha az Országgyűlés tizenöt napon belül
 a (2) bekezdés szerint meg nem erősíti.
 
-(5) A különleges jogrend idején gyakorolható hatáskörökről a 88. cikk,
-ellenőrzéséről a 89. cikk, megszüntetéséről a 90. cikk rendelkezik.
+(5) A különleges jogrend idején gyakorolható hatáskörökről a 89. cikk,
+ellenőrzéséről a 90. cikk, megszüntetéséről a 91. cikk rendelkezik.
 
 
-### 88. cikk — A különleges jogrend idején gyakorolható hatáskörök
+### 89. cikk — A különleges jogrend idején gyakorolható hatáskörök
 
-(1) Különleges jogrend idején a Kormány a 87. cikk szerinti sarkalatos
+(1) Különleges jogrend idején a Kormány a 88. cikk szerinti sarkalatos
 törvény alapján megteheti a veszély elhárításához szükséges intézkedéseket.
 Minden intézkedésnek arányosnak kell lennie azzal a veszéllyel, amelyet
 elhárít.
@@ -1434,11 +1436,11 @@ függeszthetők fel és nem korlátozhatók.
 (3) Az Országgyűlés különleges jogrend idején is ülésezik. Nem oszlatható
 fel.
 
-(4) Az e cikk alapján hozott intézkedések a 89. cikk szerinti felülvizsgálat
+(4) Az e cikk alapján hozott intézkedések a 90. cikk szerinti felülvizsgálat
 alá tartoznak.
 
 
-### 89. cikk — Korlátok és ellenőrzés különleges jogrend idején
+### 90. cikk — Korlátok és ellenőrzés különleges jogrend idején
 
 (1) Az Alkotmánybíróság különleges jogrend idején is teljes hatáskörét
 gyakorolja.
@@ -1452,7 +1454,7 @@ gyakorolja.
 felülvizsgálatáról soron kívül dönt.
 
 
-### 90. cikk — A különleges jogrend megszüntetése
+### 91. cikk — A különleges jogrend megszüntetése
 
 (1) A különleges jogrend megszűnik a kihirdetett időtartam lejártával, az
 Országgyűlés döntésével, vagy ha az azt indokoló feltételek már nem állnak
@@ -1472,16 +1474,16 @@ hatályukat vesztik, kivéve, ha azokat törvény kifejezetten fenntartja.
 ## XV. rész — Nemzetközi kapcsolatok és európai uniós tagság
 
 
-### 91. cikk — A nemzetközi jog a magyar jogrendben
+### 92. cikk — A nemzetközi jog a magyar jogrendben
 
 (1) A nemzetközi jog általánosan elismert szabályai a magyar jogrend részét
 képezik.
 
 (2) Magyarország nemzetközi jogi kötelezettségeit jóhiszeműen teljesíti. A
-nemzetközi szerződések jogrendbeli helyéről a 92. cikk rendelkezik.
+nemzetközi szerződések jogrendbeli helyéről a 93. cikk rendelkezik.
 
 
-### 92. cikk — A nemzetközi szerződések
+### 93. cikk — A nemzetközi szerződések
 
 (1) A Magyarország által megerősített nemzetközi szerződések a magyar jogrend
 részét képezik.
@@ -1490,7 +1492,7 @@ részét képezik.
 elsőbbséget élveznek a velük ellentétes törvénnyel szemben.
 
 
-### 93. cikk — Az európai uniós tagság
+### 94. cikk — Az európai uniós tagság
 
 (1) Magyarország az Európai Unió tagja. Az Unióban a Szerződésekben
 meghatározott hatáskörök közös gyakorlása céljából vesz részt.
@@ -1506,7 +1508,7 @@ hozzájárulásával, az összes képviselő kétharmadának szavazatával lehet
 átruházni.
 
 
-### 94. cikk — A nemzetközi együttműködés
+### 95. cikk — A nemzetközi együttműködés
 
 (1) Magyarország együttműködik más államokkal és a nemzetközi szervezetekkel
 a béke, az igazságosság, az emberi jogok, a jogállamiság és a környezet
@@ -1516,7 +1518,7 @@ védelme érdekében.
 ## XVI. rész — Az Alkotmány módosítása
 
 
-### 95. cikk — Az alkotmánymódosítás kezdeményezése és eljárása
+### 96. cikk — Az alkotmánymódosítás kezdeményezése és eljárása
 
 (1) Az Alkotmány módosítását kezdeményezheti a Köztársasági Elnök, a Kormány
 vagy az országgyűlési képviselők egyötöde.
@@ -1525,24 +1527,24 @@ vagy az országgyűlési képviselők egyötöde.
 szavazatával fogadja el, két olvasatban, amelyek között legalább hatvan
 napnak kell eltelnie.
 
-(3) A módosítást országos népszavazásra is kell bocsátani, ha a 96. cikkben
+(3) A módosítást országos népszavazásra is kell bocsátani, ha a 97. cikkben
 felsorolt rendelkezéseket érinti, kivéve, ha védelmüket terjeszti ki. Ugyanez
 vonatkozik e cikk vagy a 38. cikk módosítására, valamint az olyan
-módosításra, amely a 42/A. cikk szerint sarkalatos törvényre fenntartott
+módosításra, amely a 43. cikk szerint sarkalatos törvényre fenntartott
 tárgyköröket bővíti.
 
 (4) A népszavazást igénylő módosítás csak akkor tekinthető elfogadottnak, ha
 azt az érvényes szavazatok többsége és egyben az összes választópolgár
 legalább egyharmada jóváhagyja.
 
-(5) A 87. cikk alapján kihirdetett különleges jogrend idején
+(5) A 88. cikk alapján kihirdetett különleges jogrend idején
 alkotmánymódosítás nem kezdeményezhető és nem fogadható el.
 
 (6) Az elfogadott módosítást a 42. cikk szerint hirdetik ki; ha népszavazást
 igényel, a népszavazást követően.
 
 
-### 96. cikk — Az alkotmánymódosítás tartalmi korlátai
+### 97. cikk — Az alkotmánymódosítás tartalmi korlátai
 
 (1) Az Alkotmány egyes rendelkezései nem módosíthatók oly módon, amely
 lényeges tartalmukat érinti.
@@ -1567,7 +1569,7 @@ módosítása csökkentené azt a védelmet, amelyet e tárgy az Alkotmány alap
 ## XVII. rész — Záró és átmeneti rendelkezések
 
 
-### 97. cikk — A hatálybalépés és a 2011. évi Alaptörvény hatályon kívül helyezése
+### 98. cikk — A hatálybalépés és a 2011. évi Alaptörvény hatályon kívül helyezése
 
 (1) Ez az Alkotmány a kihirdetési nyilatkozatában meghatározott napon lép
 hatályba, de legkésőbb a kihirdetését követő egy év elteltével.
@@ -1576,13 +1578,13 @@ hatályba, de legkésőbb a kihirdetését követő egy év elteltével.
 hatályukat vesztik.
 
 
-### 98. cikk — A jogszabályok folytonossága
+### 99. cikk — A jogszabályok folytonossága
 
 (1) Az Alkotmány hatálybalépésének napján hatályos törvények és más jogi
 aktusok hatályban maradnak, amennyiben az Alkotmánnyal nem ellentétesek.
 
 
-### 99. cikk — Az intézmények és a tisztségviselők folytonossága
+### 100. cikk — Az intézmények és a tisztségviselők folytonossága
 
 (1) A korábbi jog alapján megválasztott vagy kinevezett tisztségviselők
 hivatalukban maradnak megbízatási idejük lejártáig, vagy amíg utódaikat az
@@ -1592,7 +1594,7 @@ Alkotmány szerint ki nem jelölik, a kettő közül a korábbi időpontig.
 Alkotmány szerinti eljárásokat kell alkalmazni.
 
 
-### 100. cikk — Átmeneti intézkedések
+### 101. cikk — Átmeneti intézkedések
 
 (1) Az Alkotmány hatálybalépésének napján fennálló intézmények, tisztségek és
 jogszabályok átvezetését szolgáló részletes átmeneti intézkedéseket átmeneti
@@ -1601,19 +1603,19 @@ megkívánt többséggel fogadják el.
 
 (2) Az átmeneti alkotmányerejű törvény rendelkezik különösen:
 
-(a) az Alkotmánybíróság lépcsőzetes első kinevezéseiről (65. és 66. cikk);
+(a) az Alkotmánybíróság lépcsőzetes első kinevezéseiről (66. és 67. cikk);
 
 (b) a Köztársasági Elnöknek az Alkotmány szerinti első megválasztásáról
-(47. cikk);
+(48. cikk);
 
 (c) az Országgyűlés első általános választásáról (38. cikk); és
 
 (d) az egyetlen, név szerint meghatározott helyi közösségre irányuló hatályos
-törvények átvezetéséről (72. cikk).
+törvények átvezetéséről (73. cikk).
 
 (3) E törvény rendelkezik az e napon hatályos sarkalatos törvények
-felülvizsgálatáról is, az Alkotmánnyal való összhangjuk szempontjából. A 80.
-és a 87. cikk szerint megkívánt sarkalatos törvényeket az Alkotmány
+felülvizsgálatáról is, az Alkotmánnyal való összhangjuk szempontjából. A 81.
+és a 88. cikk szerint megkívánt sarkalatos törvényeket az Alkotmány
 hatálybalépése előtt megerősítik vagy újakkal váltják fel. Az a sarkalatos
 törvény, amelyet az átmeneti alkotmányerejű törvényben meghatározott
 határidőn belül nem erősítenek meg, hatályát veszti.

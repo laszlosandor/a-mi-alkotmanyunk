@@ -1,0 +1,121 @@
+# Drafting brief — Article 40: Sessions, quorum, and rules of procedure
+
+This brief serves a targeted draft or re-draft of one article. For batch
+work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
+
+---
+
+## Task
+
+Draft **Article 40: Sessions, quorum, and rules of procedure** of the proposed Hungarian constitution.
+
+This article belongs to Part V — The National Assembly. Current file status: **draft-v4**
+(write your output at this status or bump it by one; never regress it).
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/topics/hungarian-baseline.md` — Hungarian constitutional history
+10. The topic research files (first pass AND the pass-2 quantitative
+    complement where it exists):
+    - `research/topics/the-legislature.md`
+    - `research/topics/the-legislature-pass2.md`
+11. The drafted articles this article references (and, when re-drafting, the
+    article's own current file in `articles/`):
+    (none — this article references no others)
+
+### Primary source constitutions (per SKELETON.md)
+
+- DE, Article 39, 40: short, functional treatment
+- PL, Article 109-112: parallel articles on quorum, presiding, rules of procedure
+
+### Hungarian baseline use
+
+Hungarian constitutional tradition has a workable provision
+on this topic. Adapt and modernize rather than starting from
+scratch. The baseline file documents what to keep and what
+to discard.
+
+### Skeleton summary for this article
+
+> The National Assembly meets in ordinary session as set out in its rules of procedure, and may be convened in extraordinary session; at the request of one-fifth of the members the Speaker convenes an extraordinary session within fifteen days. Its sittings are public; a sitting may be closed only in the cases set out in the rules of procedure, by a two-thirds majority of all the members. The rules of procedure are adopted by the National Assembly itself. Decisions are taken by a majority of votes cast, except where this Constitution or a cardinal Act requires a higher majority.
+
+### Drafting instructions
+
+Draft the article in `articles/40-assembly-sessions-and-rules.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 40
+title: Sessions, quorum, and rules of procedure
+part: V — The National Assembly
+primary_sources:
+  - country: DE
+    article: 39, 40
+    why: short, functional treatment
+  - country: PL
+    article: 109-112
+    why: parallel articles on quorum, presiding, rules of procedure
+hungarian_baseline_used: full
+durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
+references_articles: []
+referenced_by_articles: []
+status: draft-v4
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+Work inline in this session — read everything yourself rather than
+delegating; the scaffolding files are the context that keeps 102 articles
+consistent.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** and the SKELETON edges if
+   cross-references shifted from the plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+5. **Run** `scripts/check-cross-refs.py` and
+   `scripts/assemble-constitution.py`; both must pass.
+
+Commit a first draft with `feat(article-40): draft Sessions, quorum, and rules of procedure`; commit a
+revision with `fix(article-40): <short summary of the change>`.
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/40-assembly-sessions-and-rules.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 40 complete: Sessions, quorum, and rules of procedure"

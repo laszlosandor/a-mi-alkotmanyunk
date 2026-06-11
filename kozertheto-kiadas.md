@@ -21,7 +21,7 @@ végén a pénzügyek, a különleges jogrend, a nemzetközi kapcsolatok és az
 Alkotmány módosításának szabályai állnak.
 
 **Mi az a „sarkalatos törvény"?** Olyan törvény, amelyhez az összes képviselő
-kétharmadának szavazata kell (42/A. cikk). Ez a tervezet egyik legfontosabb
+kétharmadának szavazata kell (43. cikk). Ez a tervezet egyik legfontosabb
 újítása: **zárt listát** ad — pontosan kilenc tárgykört —, és kimondja, hogy
 máshol sarkalatos törvény nem alkalmazható. Így a mindenkori kétharmad nem
 betonozhatja be a saját szakpolitikáját.
@@ -44,14 +44,14 @@ fordulhat.
 |---|---|
 | 199 | országgyűlési képviselő (37. cikk) |
 | 4 év | az Országgyűlés megbízatása (38. cikk) |
-| 5 év | a Köztársasági Elnök megbízatása, egyszer újraválasztható (47–48. cikk) |
-| 9 év | alkotmánybírák, Legfőbb Ügyész, ÁSZ-elnök — nem megújítható (63, 66, 82. cikk) |
-| 2/3 | sarkalatos törvény, elnökválasztás, alkotmánybíró-választás, alkotmánymódosítás (42/A, 47, 66, 95. cikk) |
+| 5 év | a Köztársasági Elnök megbízatása, egyszer újraválasztható (48–49. cikk) |
+| 9 év | alkotmánybírák, Legfőbb Ügyész, ÁSZ-elnök — nem megújítható (64., 67. és 83. cikk) |
+| 2/3 | sarkalatos törvény, elnökválasztás, alkotmánybíró-választás, alkotmánymódosítás (43., 48., 67. és 96. cikk) |
 | 15 nap | törvény kihirdetése vagy visszaküldése (42. cikk) |
-| 60 nap | kormányalakítási határidő (53. cikk); két olvasat közti idő alkotmánymódosításnál (95. cikk) |
-| 90 nap | különleges jogrend után választás nem tartható (90. cikk) |
-| 100 000 | választópolgár törvényt kezdeményezhet (77. cikk) |
-| 200 000 | választópolgár népszavazást kényszeríthet ki (76. cikk) |
+| 60 nap | kormányalakítási határidő (54. cikk); két olvasat közti idő alkotmánymódosításnál (96. cikk) |
+| 90 nap | különleges jogrend után választás nem tartható (91. cikk) |
+| 100 000 | választópolgár törvényt kezdeményezhet (78. cikk) |
+| 200 000 | választópolgár népszavazást kényszeríthet ki (77. cikk) |
 
 ## 2. Mi van benne — részről részre
 
@@ -79,71 +79,71 @@ vehető el önkényesen, magyar állampolgár nem utasítható ki; a kötelessé
 hűség az Alkotmányhoz, közteherviselés teherbíró képesség szerint,
 honvédelem.
 
-**V. Az Országgyűlés (37–46. cikk).** Hogyan választják, hogyan ülésezik,
-hogyan születik a törvény. A 42/A. cikk a sarkalatos törvények zárt
+**V. Az Országgyűlés (37–47. cikk).** Hogyan választják, hogyan ülésezik,
+hogyan születik a törvény. A 43. cikk a sarkalatos törvények zárt
 listája. A képviselők egynegyede vizsgálóbizottságot kényszeríthet ki — ez
 az ellenzék joga, nem a többségé.
 
-**VI. A Köztársasági Elnök (47–51. cikk).** Az Országgyűlés választja
+**VI. A Köztársasági Elnök (48–52. cikk).** Az Országgyűlés választja
 kétharmaddal; őrködő szerep, nem kormányzó; intézkedéseihez (kevés
 kivétellel) miniszteri ellenjegyzés kell; csak az Alkotmánybíróság
 mozdíthatja el.
 
-**VII. A Kormány (52–58. cikk).** A Miniszterelnököt az Országgyűlés
+**VII. A Kormány (53–59. cikk).** A Miniszterelnököt az Országgyűlés
 választja; leváltani csak **konstruktív** bizalmatlansággal lehet — úgy,
-hogy egyben megválasztják az utódját (56. cikk). A közigazgatás pártatlan
+hogy egyben megválasztják az utódját (57. cikk). A közigazgatás pártatlan
 és érdemalapú.
 
-**VIII. Az igazságszolgáltatás (59–64. cikk).** A bírák függetlenek, nem
+**VIII. Az igazságszolgáltatás (60–65. cikk).** A bírák függetlenek, nem
 utasíthatók; az ügyelosztásba senki külső nem szólhat bele; a bírákat az
 Országos Bírói Tanács nevezi ki, amelyben a bírák által választott bírák
 vannak többségben. A nyugdíjkorhatár-csökkentés csak az új kinevezésekre
 hat — bírót így sem lehet „kinyugdíjazni".
 
-**IX. Az Alkotmánybíróság (65–69. cikk).** Tizenöt bíró, kilenc évre,
+**IX. Az Alkotmánybíróság (66–70. cikk).** Tizenöt bíró, kilenc évre,
 kétharmaddal, szakmai jelölőtestület jelöltjei közül; harmaduk háromévente
 cserélődik, így egyetlen kétharmad sem töltheti fel egyszerre. Hatáskörét
 törvény nem szűkítheti. Döntése mindenkire kötelező.
 
-**X. A helyi önkormányzatok (70–73. cikk).** A döntés ott szülessen, ahol
+**X. A helyi önkormányzatok (71–74. cikk).** A döntés ott szülessen, ahol
 az emberek élnek. Az állami felügyelet csak törvényességi; új feladathoz
 forrás is jár; egyetlen településre szabott törvény a település
 hozzájárulása nélkül hatálytalan — várost büntetni törvénnyel nem lehet.
 
-**XI. Választások és közvetlen demokrácia (74–77. cikk).** A
+**XI. Választások és közvetlen demokrácia (75–78. cikk).** A
 választókerületeket független bizottság rajzolja; a választási szabályok a
 választás előtti évben már nem módosíthatók. Kétszázezer választópolgár
 népszavazást kényszeríthet ki; az eredmény köti az Országgyűlést.
 
-**XII. A közpénzügyek (78–82. cikk).** Adót csak törvény vethet ki; ami
+**XII. A közpénzügyek (79–83. cikk).** Adót csak törvény vethet ki; ami
 kiadást teremt, annak fedezetét is meg kell jelölni; a jegybank független;
 az Állami Számvevőszék jelentései nyilvánosak.
 
-**XIII. Független ellenőrző szervek (83–85. cikk).** Az Alapvető Jogok
+**XIII. Független ellenőrző szervek (84–86. cikk).** Az Alapvető Jogok
 Biztosa — hozzá **bárki** fordulhat, előfeltétel nélkül. Külön biztosok és
 független szabályozó hatóságok csak sarkalatos törvénnyel, beépített
 politikai-kiegyensúlyozottsági szabályokkal.
 
-**XIV. Honvédelem és különleges jogrend (86–90. cikk).** Vészhelyzetet csak
+**XIV. Honvédelem és különleges jogrend (87–91. cikk).** Vészhelyzetet csak
 az Országgyűlés hirdethet ki, kétharmaddal, megjelölt okkal, területtel és
 időtartammal. Közben az Országgyűlés ülésezik és nem oszlatható fel, az
 Alkotmánybíróság és a bíróságok teljes hatáskörrel működnek, és a 24. cikk
 védett jogai érinthetetlenek. A jogrend megszűntével az intézkedések
 maguktól hatályukat vesztik.
 
-**XV. Nemzetközi kapcsolatok és EU-tagság (91–94. cikk).** A vállalt
+**XV. Nemzetközi kapcsolatok és EU-tagság (92–95. cikk).** A vállalt
 nemzetközi kötelezettség köt; az EU-tagság alkotmányos tény; további
 hatáskör átadásához kétharmad kell.
 
-**XVI. Az Alkotmány módosítása (95–96. cikk).** Kétharmad, két olvasat,
+**XVI. Az Alkotmány módosítása (96–97. cikk).** Kétharmad, két olvasat,
 hatvan nap. Van egy védett mag: méltóság, jogállamiság, demokratikus és
 parlamentáris jelleg, hatalommegosztás, alkotmánybírósági felülvizsgálat.
 Az ezt érintő módosításhoz a kétharmadon túl népszavazás is kell
-(95. cikk); olyan módosítás pedig, amely e tárgyak lényeges tartalmát
-csorbítaná, egyáltalán nem fogadható el (96. cikk). Különleges jogrendben
+(96. cikk); olyan módosítás pedig, amely e tárgyak lényeges tartalmát
+csorbítaná, egyáltalán nem fogadható el (97. cikk). Különleges jogrendben
 az Alkotmányhoz nyúlni tilos.
 
-**XVII. Záró és átmeneti rendelkezések (97–100. cikk).** A 2011-es
+**XVII. Záró és átmeneti rendelkezések (98–101. cikk).** A 2011-es
 Alaptörvény hatályát veszti; a jogrend és a tisztségviselők nem cserélődnek
 le egyik napról a másikra — a hidat egy külön, az Alkotmánnyal azonos
 többséggel elfogadott átmeneti törvény adja, amely elvégzett feladata után
@@ -171,8 +171,8 @@ törvény alapján és **azonnali, méltányos kártalanítás** mellett lehet
 létezik.
 
 **Vészhelyzetben sem tűnik el a szűrő:** a kormány rendkívüli intézkedése is
-csak a 24. cikk szerint korlátozhat (88. cikk), és bíróság előtt
-megtámadható (89. cikk).
+csak a 24. cikk szerint korlátozhat (89. cikk), és bíróság előtt
+megtámadható (90. cikk).
 
 ## 4. A szociális jogok — őszintén
 
@@ -205,17 +205,17 @@ lényeges tartalma (24. cikk) törvénnyel sem üríthető ki.
 2. **Bíróság** (20. cikk): a közhatalom minden jogsértése ellen hatékony
    bírósági jogorvoslat jár — tisztességes, nyilvános eljárásban, észszerű
    időn belül.
-3. **Alkotmányjogi panasz** (68. cikk): ha a rendes jogorvoslatokat
+3. **Alkotmányjogi panasz** (69. cikk): ha a rendes jogorvoslatokat
    kimerítettem és alapvető jogomat jogerős döntés sértette meg, magához az
    Alkotmánybírósághoz fordulhatok. Ezt a jogot törvény sem veheti el.
-4. **Az Alapvető Jogok Biztosa** (83. cikk): hozzá **bárki, bármikor,
+4. **Az Alapvető Jogok Biztosa** (84. cikk): hozzá **bárki, bármikor,
    ingyen, előfeltétel nélkül** fordulhat — akkor is, ha pert nem akarok
    vagy nem tudok indítani. A Biztos vizsgál, jelent, és maga is az
    Alkotmánybírósághoz fordulhat.
 
 ## 6. A népszavazás számtana — egy kidolgozott példa
 
-A szabály (76. cikk): a népszavazás akkor érvényes, ha az egyik választ
+A szabály (77. cikk): a népszavazás akkor érvényes, ha az egyik választ
 **az érvényes szavazatok többsége** támogatja, **és** ez a többség eléri
 **az összes választópolgár egyharmadát**.
 
@@ -227,10 +227,10 @@ Tegyük fel, hogy 8 millió választópolgár van; az egyharmad így kb.
 - **„B" eset:** 5,6 millióan szavaznak, 3 millió igen. Többség is, és
   3 millió > 2,67 millió → a népszavazás **érvényes**, és az eredmény
   **köti az Országgyűlést**: abban a ciklusban vissza sem fordítható
-  (76. cikk (5) bekezdés).
+  (77. cikk (5) bekezdés).
 
 Ugyanez az egyharmados mérce védi az Alkotmány népszavazás-köteles
-módosítását is (95. cikk (4) bekezdés): a védett magot érintő változáshoz
+módosítását is (96. cikk (4) bekezdés): a védett magot érintő változáshoz
 nem elég a kétharmados Országgyűlés — a választópolgárok érdemi részvétele
 is kell.
 

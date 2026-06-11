@@ -63,7 +63,7 @@ Article 2, and the supremacy of this Constitution the subject of Article 3.
 (1) Sovereignty belongs to the People.
 
 (2) The People exercise their sovereignty directly through referendum, as
-provided in Article 76, and indirectly through the representatives whom they
+provided in Article 77, and indirectly through the representatives whom they
 elect.
 
 (3) No body and no person may appropriate the exercise of sovereign authority.
@@ -84,8 +84,8 @@ powers it confers on them.
 force.
 
 (5) Conformity with this Constitution is guaranteed by the Constitutional Court,
-which is established under Article 65 and exercises the powers set out in
-Article 67.
+which is established under Article 66 and exercises the powers set out in
+Article 68.
 
 
 ### Article 4 — National symbols, capital, and national holidays
@@ -200,7 +200,7 @@ this Constitution or law so requires, by judicial order.
 or on another lawful basis laid down by law.
 
 (3) Compliance with the right to the protection of personal data is supervised by
-an independent authority, as set out in Article 84.
+an independent authority, as set out in Article 85.
 
 
 ### Article 13 — Freedom of conscience, religion, and belief
@@ -303,7 +303,7 @@ freedoms under this Article may be limited only as provided in Article 24.
 (1) Every person has the right of access to a court and to a fair and public
 hearing within a reasonable time. The court shall be an independent and impartial
 tribunal established by law. The courts that exercise this jurisdiction are set out
-in Articles 59 and 60.
+in Articles 60 and 61.
 
 (2) Every person charged with a criminal offence has the right:
 
@@ -342,7 +342,7 @@ under Article 24, even during a state of exception.
 
 (1) Every Hungarian citizen of voting age has the right to vote and to stand for
 election, under the conditions set out in law. Elections are held in accordance
-with the electoral principles of Article 74.
+with the electoral principles of Article 75.
 
 (2) The voting age is not higher than eighteen years.
 
@@ -350,7 +350,7 @@ with the electoral principles of Article 74.
 qualification.
 
 (4) Citizens have the right to take part in public affairs, directly or through
-freely chosen representatives, including through the referendum under Article 76.
+freely chosen representatives, including through the referendum under Article 77.
 
 
 ### Article 23 — Right of petition and right to good administration
@@ -361,7 +361,7 @@ authorities and to receive a reasoned reply within a reasonable time.
 (2) Every person has the right to have their affairs handled by public authorities
 impartially, fairly, and within a reasonable time.
 
-(3) The Commissioner for Fundamental Rights, under Article 83, helps to protect
+(3) The Commissioner for Fundamental Rights, under Article 84, helps to protect
 these rights.
 
 
@@ -374,8 +374,8 @@ limiting a fundamental right shall apply generally and not to a single case.
 
 (2) The essential content of a fundamental right may not be restricted.
 
-(3) No state of exception declared under Article 87, and no exercise of
-emergency powers under Article 88, may suspend or limit:
+(3) No state of exception declared under Article 88, and no exercise of
+emergency powers under Article 89, may suspend or limit:
 
 (a) human dignity, under Article 7;
 
@@ -555,10 +555,10 @@ immunity are set out in Article 39.
 ### Article 38 — Election and term of the National Assembly
 
 (1) The members of the National Assembly are elected for a term of four years, by
-universal, equal, direct, and secret suffrage, in accordance with Article 74.
+universal, equal, direct, and secret suffrage, in accordance with Article 75.
 
 (2) The electoral system is proportional, or mixed with a proportional element.
-The detailed rules of election are set out in a cardinal Act.
+The detailed rules of election are set out in a cardinal Act (Article 43).
 
 (3) The participation of the nationalities living in Hungary in the work of the
 National Assembly is guaranteed, as set out in the cardinal Act.
@@ -599,7 +599,8 @@ of all the members.
 members is present.
 
 (5) The National Assembly takes its decisions by a majority of the votes cast,
-unless this Constitution or a cardinal Act requires a higher majority.
+unless this Constitution or a cardinal Act (Article 43) requires a higher
+majority.
 
 
 ### Article 41 — Committees and powers of inquiry
@@ -610,7 +611,7 @@ National Assembly.
 
 (2) The National Assembly may set up committees of inquiry. A committee of inquiry
 has the right to require information, documents, and the testimony of witnesses,
-as set out in a cardinal Act.
+as set out in a cardinal Act (Article 43).
 
 (3) A committee of inquiry shall be established at the request of one-quarter of
 the members of the National Assembly.
@@ -626,18 +627,18 @@ the members of the National Assembly.
 
 (c) a committee of the National Assembly; or
 
-(d) citizens, under the conditions set out in Article 77.
+(d) citizens, under the conditions set out in Article 78.
 
 (2) Laws are adopted by the National Assembly. A cardinal Act is adopted as
-provided in Article 42a.
+provided in Article 43.
 
 (3) The President of the Republic promulgates an adopted law within fifteen days;
-this power is among those set out in Article 49. Within that period the President
+this power is among those set out in Article 50. Within that period the President
 may instead, and only once for the same law:
 
 (a) return the law to the National Assembly with reasoned objections; or
 
-(b) refer the law to the Constitutional Court, under Article 65, to examine its
+(b) refer the law to the Constitutional Court, under Article 66, to examine its
 conformity with this Constitution.
 
 (4) One-third of the members of the National Assembly may likewise refer an
@@ -651,11 +652,11 @@ conform with this Constitution, the President promulgates it. Where the Presiden
 neither promulgates a law nor acts under paragraph (3) within the fifteen days,
 the Speaker of the National Assembly signs and promulgates it.
 
-(6) The state budget is adopted under Article 43, and international treaties are
-ratified under Article 44.
+(6) The state budget is adopted under Article 44, and international treaties are
+ratified under Article 45.
 
 
-### Article 42a — Cardinal Acts
+### Article 43 — Cardinal Acts
 
 (1) A cardinal Act is a law adopted by a majority of two-thirds of all the members
 of the National Assembly.
@@ -667,25 +668,25 @@ it. Those matters are, exhaustively:
 
 (b) the rules of the National Assembly's committees of inquiry (Article 41);
 
-(c) the procedure of the Constitutional Court (Article 68);
+(c) the procedure of the Constitutional Court (Article 69);
 
-(d) the rules of the National Election Commission (Article 75);
+(d) the rules of the National Election Commission (Article 76);
 
-(e) the public-debt exceptions for extraordinary circumstances (Article 80);
+(e) the public-debt exceptions for extraordinary circumstances (Article 81);
 
-(f) the establishment of specialized commissioners (Article 84);
+(f) the establishment of specialized commissioners (Article 85);
 
-(g) the establishment of independent regulatory authorities (Article 85);
+(g) the establishment of independent regulatory authorities (Article 86);
 
-(h) the framework of the states of exception (Articles 87, 88, 89, and 90); and
+(h) the framework of the states of exception (Articles 88, 89, 90, and 91); and
 
-(i) the rules of Hungary's participation in the European Union (Article 93).
+(i) the rules of Hungary's participation in the European Union (Article 94).
 
 (3) No other matter may be governed by a cardinal Act, and no matter reserved to a
 cardinal Act may be regulated by ordinary law.
 
 
-### Article 43 — Adoption of the state budget
+### Article 44 — Adoption of the state budget
 
 (1) The National Assembly adopts the state budget each year, on the proposal of
 the Government.
@@ -694,10 +695,10 @@ the Government.
 expenditure continues on the basis of the previous budget. That expenditure is
 scaled to each month, until a new budget is adopted.
 
-(3) The further rules governing the state budget are set out in Article 79.
+(3) The further rules governing the state budget are set out in Article 80.
 
 
-### Article 44 — Ratification of international treaties
+### Article 45 — Ratification of international treaties
 
 (1) The President of the Republic represents Hungary in international relations
 and concludes international treaties.
@@ -705,13 +706,13 @@ and concludes international treaties.
 (2) A treaty requires ratification by the National Assembly if it affects
 fundamental rights, binds the public finances, or concerns a matter reserved to
 legislation. Hungary is bound by such a treaty only upon ratification. A treaty
-transferring competences to the European Union is subject to Article 93.
+transferring competences to the European Union is subject to Article 94.
 
 (3) The place of international law and of treaties in the legal order of Hungary is
-set out in Articles 91 and 92.
+set out in Articles 92 and 93.
 
 
-### Article 45 — Oversight and accountability of the executive
+### Article 46 — Oversight and accountability of the executive
 
 (1) The Government is collectively responsible to the National Assembly.
 
@@ -720,27 +721,27 @@ the Government and to its members, who shall reply within the time the rules of
 procedure set.
 
 (3) Further means of oversight, including the vote of no confidence, are set
-out in Article 56. The Government exercises its powers under Article 57 subject
+out in Article 57. The Government exercises its powers under Article 58 subject
 to this accountability.
 
 
-### Article 46 — Dissolution and end of term
+### Article 47 — Dissolution and end of term
 
 (1) The term of the National Assembly ends when the National Assembly elected at
 the next general election holds its first sitting.
 
 (2) The President of the Republic may dissolve the National Assembly only in the
 cases set out in this Constitution. This power is among the duties set out in
-Article 49.
+Article 50.
 
 (3) The National Assembly may not be dissolved during a state of exception, nor
-while a vote of no confidence under Article 56 is pending.
+while a vote of no confidence under Article 57 is pending.
 
 
 ## Part VI — The President of the Republic
 
 
-### Article 47 — Status and election of the President of the Republic
+### Article 48 — Status and election of the President of the Republic
 
 (1) The President of the Republic is the head of state. The President represents
 the unity of the nation and is the guardian of this Constitution.
@@ -754,11 +755,11 @@ elects the candidate who obtains the votes of a majority of all the members.
 (4) Before assuming office, the President takes the oath of office before the
 National Assembly. The text of the oath is set out in law.
 
-(5) The term and replacement of the President are governed by Article 48, and the
-powers and duties of the President by Article 49.
+(5) The term and replacement of the President are governed by Article 49, and the
+powers and duties of the President by Article 50.
 
 
-### Article 48 — Term and replacement of the President
+### Article 49 — Term and replacement of the President
 
 (1) The President of the Republic may be re-elected once.
 
@@ -768,18 +769,18 @@ Speaker does so until a new President is elected or the President is again able 
 act.
 
 
-### Article 49 — Powers and duties of the President
+### Article 50 — Powers and duties of the President
 
 (1) The President of the Republic:
 
 (a) promulgates laws, and may return or refer them, as provided in Article 42;
 
 (b) represents Hungary in international relations and concludes treaties, as
-provided in Article 44;
+provided in Article 45;
 
 (c) accredits and receives diplomatic representatives;
 
-(d) may dissolve the National Assembly in the cases set out in Article 46;
+(d) may dissolve the National Assembly in the cases set out in Article 47;
 
 (e) convenes the National Assembly in extraordinary session;
 
@@ -789,12 +790,12 @@ law;
 (g) awards state honours; and
 
 (h) exercises the further powers conferred by this Constitution, including those in
-a state of exception under Article 87.
+a state of exception under Article 88.
 
-(2) The acts of the President require countersignature as provided in Article 50.
+(2) The acts of the President require countersignature as provided in Article 51.
 
 
-### Article 50 — Countersignature and accountability
+### Article 51 — Countersignature and accountability
 
 (1) An act of the President of the Republic is valid only with the countersignature
 of the Prime Minister or of the responsible Minister.
@@ -817,7 +818,7 @@ Constitutional Court;
 responsibility for the act before the National Assembly.
 
 
-### Article 51 — Removal and incapacity of the President
+### Article 52 — Removal and incapacity of the President
 
 (1) The President of the Republic may be removed from office only by the
 Constitutional Court.
@@ -827,28 +828,28 @@ members of the National Assembly. They may be initiated only for a grave violati
 of this Constitution, or for the commission of a serious criminal offence.
 
 (3) The Constitutional Court decides the matter under the jurisdiction set out in
-Articles 65 and 67. While the proceedings are pending, the Court may suspend the
+Articles 66 and 68. While the proceedings are pending, the Court may suspend the
 President from the exercise of office.
 
 
 ## Part VII — The Government
 
 
-### Article 52 — Status and composition of the Government
+### Article 53 — Status and composition of the Government
 
 (1) The Government conducts the executive functions of the State.
 
 (2) The Government consists of the Prime Minister and the Ministers.
 
-(3) The Prime Minister heads the Government, as set out in Article 54; the
-Ministers head the ministries, as set out in Article 55.
+(3) The Prime Minister heads the Government, as set out in Article 55; the
+Ministers head the ministries, as set out in Article 56.
 
 
-### Article 53 — Formation of the Government
+### Article 54 — Formation of the Government
 
 (1) After a general election, or when the office of Prime Minister otherwise falls
 vacant, the President of the Republic proposes a candidate for Prime Minister to
-the National Assembly. The office of Prime Minister is set out in Article 54.
+the National Assembly. The office of Prime Minister is set out in Article 55.
 
 (2) The candidate is elected if a majority of all the members of the National
 Assembly vote in favour.
@@ -861,23 +862,23 @@ The period, and the duty to dissolve, are suspended during a state of exception.
 In that time it conducts only the ordinary affairs of administration.
 
 (5) A change of Prime Minister may also occur through a vote of no confidence under
-Article 56.
+Article 57.
 
 
-### Article 54 — The Prime Minister
+### Article 55 — The Prime Minister
 
 (1) The Prime Minister directs the work of the Government and bears political
 responsibility for its policy.
 
 (2) The Prime Minister determines the general guidelines of the Government's
 policy. Within those guidelines, each Minister conducts the affairs of their
-ministry on their own responsibility, as set out in Article 55.
+ministry on their own responsibility, as set out in Article 56.
 
 (3) The Prime Minister appoints and dismisses the Ministers, and may propose
 changes in the structure of the ministries.
 
 
-### Article 55 — Ministers and ministries
+### Article 56 — Ministers and ministries
 
 (1) The Ministers head the ministries.
 
@@ -887,7 +888,7 @@ accountable to the National Assembly.
 (3) The structure of the ministries is set out in law.
 
 
-### Article 56 — Constructive vote of no confidence
+### Article 57 — Constructive vote of no confidence
 
 (1) The National Assembly may express no confidence in the Prime Minister only by
 electing a successor, by a majority of all its members. On that election, the Prime
@@ -898,21 +899,21 @@ support of at least one-fifth of the members of the National Assembly.
 
 (3) The Prime Minister may ask the National Assembly for a vote of confidence. If
 confidence is refused and no successor is elected, the President may dissolve the
-National Assembly under Article 46.
+National Assembly under Article 47.
 
 
-### Article 57 — Powers and duties of the Government
+### Article 58 — Powers and duties of the Government
 
 (1) The Government directs domestic and foreign policy and the civil
 administration.
 
-(2) The Government directs the armed forces, subject to Articles 86 and 87.
+(2) The Government directs the armed forces, subject to Articles 87 and 88.
 
 (3) The Government issues regulations within the limits set by law. A regulation
 may not conflict with a law.
 
 
-### Article 58 — Civil service and public administration
+### Article 59 — Civil service and public administration
 
 (1) Public administration acts according to law, impartially, and in the service
 of the public interest.
@@ -925,10 +926,10 @@ of the public interest.
 ## Part VIII — The Judiciary
 
 
-### Article 59 — Judicial power and independence
+### Article 60 — Judicial power and independence
 
 (1) Judicial power is exercised by independent courts established by law, within
-the structure set out in Article 60.
+the structure set out in Article 61.
 
 (2) Judges are independent and subject only to this Constitution and to the law.
 They may not be instructed in the exercise of their judicial functions.
@@ -936,11 +937,11 @@ They may not be instructed in the exercise of their judicial functions.
 (3) No public authority may determine how a court decides an individual case. No
 authority other than a court may determine how cases are distributed among judges.
 
-(4) The status of judges is governed by Article 61 and the administration of the
-judiciary by Article 62.
+(4) The status of judges is governed by Article 62 and the administration of the
+judiciary by Article 63.
 
 
-### Article 60 — Courts and structure of the judiciary
+### Article 61 — Courts and structure of the judiciary
 
 (1) The court system consists of the Curia, the regional courts of appeal, and
 the courts of first instance.
@@ -953,7 +954,7 @@ may be established by law only within the structure set out in paragraph (1).
 (4) Extraordinary courts may not be established.
 
 
-### Article 61 — Status of judges
+### Article 62 — Status of judges
 
 (1) Judges are appointed for an indefinite term, until the retirement age set by
 law.
@@ -964,13 +965,13 @@ appointed after its entry into force.
 (3) A judge may be removed, suspended, transferred without consent, or otherwise
 sanctioned only on the grounds and under the procedures set out in law. Such a
 decision may be taken only by a court or by the National Council of the Judiciary
-under Article 62.
+under Article 63.
 
 (4) Judges may not be members of a political party, hold political office, or
 engage in political activity.
 
 
-### Article 62 — Administration of the judiciary
+### Article 63 — Administration of the judiciary
 
 (1) The administration of the judiciary is conducted by the National Council of
 the Judiciary.
@@ -989,7 +990,7 @@ discipline.
 official.
 
 
-### Article 63 — The Public Prosecution Service
+### Article 64 — The Public Prosecution Service
 
 (1) The Public Prosecution Service exercises the State's authority to prosecute
 criminal offences. It represents the public interest in the proceedings set out
@@ -998,19 +999,19 @@ by law.
 (2) The Prosecutor General heads the Public Prosecution Service.
 
 (3) The Prosecutor General is appointed on the nomination of the National Council
-of the Judiciary under Article 62, subject to confirmation by the National
+of the Judiciary under Article 63, subject to confirmation by the National
 Assembly.
 
 (4) The term of the Prosecutor General is nine years and may not be renewed.
 
 (5) The Prosecutor General may be removed before the end of the term only on the
-grounds, and by the procedure, that Article 61(3) provides for judges.
+grounds, and by the procedure, that Article 62(3) provides for judges.
 
 (6) The Public Prosecution Service exercises its functions subject only to the
 law.
 
 
-### Article 64 — The legal profession
+### Article 65 — The legal profession
 
 (1) The legal profession is independent.
 
@@ -1021,17 +1022,17 @@ set by law.
 ## Part IX — The Constitutional Court
 
 
-### Article 65 — Status and composition of the Constitutional Court
+### Article 66 — Status and composition of the Constitutional Court
 
 (1) The Constitutional Court is the body that interprets and protects this
 Constitution. It is independent and bound only by this Constitution.
 
 (2) The Constitutional Court consists of fifteen justices. The Court exercises
-the powers set out in Article 67, and its justices are elected for the term
-provided in Article 66.
+the powers set out in Article 68, and its justices are elected for the term
+provided in Article 67.
 
 
-### Article 66 — Election and term of justices
+### Article 67 — Election and term of justices
 
 (1) The justices of the Constitutional Court are elected by the National
 Assembly by a majority of two-thirds of all its members.
@@ -1053,7 +1054,7 @@ has been unfilled for one year, election requires a majority of three-fifths of
 all the members.
 
 
-### Article 67 — Jurisdiction of the Constitutional Court
+### Article 68 — Jurisdiction of the Constitutional Court
 
 (1) The Constitutional Court rules on:
 
@@ -1062,7 +1063,7 @@ all the members.
 (b) the conformity of other legal acts of public authority with this
 Constitution and with the laws;
 
-(c) individual constitutional complaints, brought under Article 68 by persons
+(c) individual constitutional complaints, brought under Article 69 by persons
 whose fundamental rights have been violated;
 
 (d) disputes between organs of the State concerning their constitutional powers;
@@ -1077,10 +1078,10 @@ conferred on the Court by this Constitution may not be withdrawn or curtailed by
 law.
 
 (3) The effects of the decisions of the Constitutional Court are set out in
-Article 69.
+Article 70.
 
 
-### Article 68 — Procedure and access to the Constitutional Court
+### Article 69 — Procedure and access to the Constitutional Court
 
 (1) Every person whose fundamental right has been violated by a final decision
 of a court or of an administrative authority may bring an individual
@@ -1097,7 +1098,7 @@ the right of individual complaint guaranteed by paragraph (1), and may widen but
 not narrow the standing set out in paragraph (2).
 
 
-### Article 69 — Effects of decisions of the Constitutional Court
+### Article 70 — Effects of decisions of the Constitutional Court
 
 (1) The decisions of the Constitutional Court are final and binding on all public
 authorities and on all persons. No appeal lies against them.
@@ -1113,7 +1114,7 @@ opinion is published with the decision.
 ## Part X — Local Self-Government
 
 
-### Article 70 — Principle of local self-government
+### Article 71 — Principle of local self-government
 
 (1) Local communities have the right of self-government. They administer their
 affairs through elected councils, within the framework of law.
@@ -1122,11 +1123,11 @@ affairs through elected councils, within the framework of law.
 of government closest to the citizen at which they can be discharged
 effectively.
 
-(3) The structure of local self-government is set out in Article 71 and its
-powers in Article 72.
+(3) The structure of local self-government is set out in Article 72 and its
+powers in Article 73.
 
 
-### Article 71 — Local authorities and their organs
+### Article 72 — Local authorities and their organs
 
 (1) Hungary is divided into municipalities and counties. The municipality is the
 basic unit of local self-government.
@@ -1142,7 +1143,7 @@ set out in law.
 a county. Its division into districts is set out in law.
 
 
-### Article 72 — Powers and competences of local government
+### Article 73 — Powers and competences of local government
 
 (1) Local governments manage the local public affairs of their territory. These
 include local services, planning, local taxes within the limits of law, and
@@ -1155,10 +1156,10 @@ the community concerned.
 consent of that community.
 
 (4) The finances and supervision of local governments are governed by
-Article 73.
+Article 74.
 
 
-### Article 73 — Local finances and supervision
+### Article 74 — Local finances and supervision
 
 (1) Local governments dispose of their own revenues. They receive transfers from
 the central budget sufficient, as determined under criteria set out in law, for
@@ -1174,7 +1175,7 @@ legality. It may not impede their initiative or freedom of action.
 ## Part XI — Elections and Direct Democracy
 
 
-### Article 74 — Electoral principles
+### Article 75 — Electoral principles
 
 (1) Elections in Hungary are universal, equal, direct, free, and secret.
 
@@ -1182,10 +1183,10 @@ legality. It may not impede their initiative or freedom of action.
 by law.
 
 (3) The election of the National Assembly is governed by Article 38, and the
-administration of elections and referenda by Article 75.
+administration of elections and referenda by Article 76.
 
 
-### Article 75 — Electoral administration and constituency delimitation
+### Article 76 — Electoral administration and constituency delimitation
 
 (1) Elections and referenda are administered by an independent National Election
 Commission. Its composition guarantees its independence from political
@@ -1207,7 +1208,7 @@ its promulgation. It may not be amended within the twelve months before a local
 election.
 
 
-### Article 76 — Referendum
+### Article 77 — Referendum
 
 (1) A referendum may be initiated by the National Assembly, by the Government,
 or by two hundred thousand registered voters.
@@ -1218,7 +1219,7 @@ National Assembly shall order it.
 (3) A referendum may not concern the state budget, taxes, obligations under
 ratified international treaties, or the personal status of officeholders. Nor
 may a referendum limit a fundamental right or concern the subjects that
-Article 96 protects.
+Article 97 protects.
 
 (4) A referendum is valid if one answer is supported by a majority of the valid
 votes and by at least one-third of all registered voters.
@@ -1228,7 +1229,7 @@ period and under the conditions set out in law. Within the parliamentary term
 in which the decision was made, it may not be reversed.
 
 
-### Article 77 — Citizens' initiative
+### Article 78 — Citizens' initiative
 
 (1) One hundred thousand registered voters may submit a legislative initiative
 to the National Assembly.
@@ -1240,7 +1241,7 @@ months and shall reply with reasons.
 ## Part XII — Public Finances
 
 
-### Article 78 — Principles of public finance
+### Article 79 — Principles of public finance
 
 (1) Public revenues and expenditures rest on the principles of legality, equity,
 transparency, and sustainability.
@@ -1251,21 +1252,21 @@ public expenditure according to ability.
 (3) A law that creates or increases a public expenditure shall identify the
 resources to meet it, as verified under the procedure set out in law.
 
-(4) The state budget is governed by Article 79, public debt by Article 80, the
-National Bank of Hungary by Article 81, and the State Audit Office by Article 82.
+(4) The state budget is governed by Article 80, public debt by Article 81, the
+National Bank of Hungary by Article 82, and the State Audit Office by Article 83.
 
 
-### Article 79 — The state budget
+### Article 80 — The state budget
 
 (1) The Government prepares the draft state budget and the final accounts of its
 execution.
 
 (2) The National Assembly adopts the state budget and approves the final
-accounts under the procedure set out in Article 43. Detailed rules are set out
+accounts under the procedure set out in Article 44. Detailed rules are set out
 in law.
 
 
-### Article 80 — Public debt
+### Article 81 — Public debt
 
 (1) Public debt shall be maintained at a level consistent with sustainability
 and with the obligations of Hungary under European Union law.
@@ -1275,7 +1276,7 @@ Recourse to an exception requires the approval of a majority of all the members
 of the National Assembly.
 
 
-### Article 81 — The National Bank of Hungary
+### Article 82 — The National Bank of Hungary
 
 (1) The National Bank of Hungary is the central bank of the State.
 
@@ -1286,7 +1287,7 @@ Union law.
 (3) The Bank may not finance public expenditure.
 
 
-### Article 82 — The State Audit Office
+### Article 83 — The State Audit Office
 
 (1) The State Audit Office is the supreme financial and audit body of the
 National Assembly. It audits the execution of the state budget and the
@@ -1309,7 +1310,7 @@ three-fifths of all the members.
 ## Part XIII — Independent Oversight Bodies
 
 
-### Article 83 — The Commissioner for Fundamental Rights
+### Article 84 — The Commissioner for Fundamental Rights
 
 (1) The Commissioner for Fundamental Rights protects the fundamental rights of
 persons and investigates complaints against public authorities. Any person may
@@ -1329,7 +1330,7 @@ the office has been vacant for one year, election requires a majority of
 three-fifths of all the members.
 
 
-### Article 84 — Specialized commissioners
+### Article 85 — Specialized commissioners
 
 (1) Specialized commissioners may be established by cardinal Act to protect
 particular rights or sectors. These include the rights of children, the rights
@@ -1338,7 +1339,7 @@ of the nationalities living in Hungary, and the protection of personal data.
 (2) Specialized commissioners are independent in the exercise of their mandates.
 
 
-### Article 85 — Independent regulatory authorities
+### Article 86 — Independent regulatory authorities
 
 (1) Independent regulatory authorities may be established by cardinal Act for
 sectors that require expertise and insulation from short-term political
@@ -1355,7 +1356,7 @@ single political force can determine their decisions.
 ## Part XIV — National Defence and Emergency Powers
 
 
-### Article 86 — The armed forces and national defence
+### Article 87 — The armed forces and national defence
 
 (1) The armed forces serve the defence of Hungary and the protection of its
 territory, its sovereignty, and its population. They also serve the fulfilment
@@ -1364,10 +1365,10 @@ of Hungary's international obligations.
 (2) The armed forces are subject to civilian command.
 
 (3) The declaration of a state of war and the use of emergency powers are
-governed by Articles 87 and 88.
+governed by Articles 88 and 89.
 
 
-### Article 87 — Declaration of states of exception
+### Article 88 — Declaration of states of exception
 
 (1) A state of exception is a state of war, a state of emergency, or a state of
 natural disaster. The conditions for declaring each are defined by a cardinal
@@ -1383,14 +1384,14 @@ Assembly cannot convene in time, the President of the Republic may declare a
 temporary state of exception. The declaration lapses unless the National
 Assembly confirms it within fifteen days under paragraph (2).
 
-(5) Powers during a state of exception are governed by Article 88, its
-oversight by Article 89, and its termination by Article 90.
+(5) Powers during a state of exception are governed by Article 89, its
+oversight by Article 90, and its termination by Article 91.
 
 
-### Article 88 — Powers during a state of exception
+### Article 89 — Powers during a state of exception
 
 (1) During a state of exception, the Government may, on the basis of the
-cardinal Act provided for in Article 87, take the measures necessary to address
+cardinal Act provided for in Article 88, take the measures necessary to address
 the emergency. Each measure shall be proportionate to the danger it addresses.
 
 (2) A measure may limit fundamental rights only as permitted by Article 24. The
@@ -1400,10 +1401,10 @@ non-derogable rights set out in Article 24(3) may not be suspended or limited.
 not be dissolved.
 
 (4) Measures taken under this Article are subject to the review provided in
-Article 89.
+Article 90.
 
 
-### Article 89 — Limitations and oversight during a state of exception
+### Article 90 — Limitations and oversight during a state of exception
 
 (1) The Constitutional Court continues to exercise its full jurisdiction during
 a state of exception.
@@ -1417,7 +1418,7 @@ their conformity with this Constitution.
 of exception as a priority matter.
 
 
-### Article 90 — Termination of states of exception
+### Article 91 — Termination of states of exception
 
 (1) A state of exception terminates upon the expiry of its declared term, upon
 the decision of the National Assembly, or when the conditions justifying it
@@ -1437,16 +1438,16 @@ termination, unless specifically continued by law.
 ## Part XV — International Relations and EU Membership
 
 
-### Article 91 — International law in the domestic legal order
+### Article 92 — International law in the domestic legal order
 
 (1) The generally recognized rules of international law form part of the legal
 order of Hungary.
 
 (2) Hungary performs its obligations under international law in good faith. The
-status of international treaties is governed by Article 92.
+status of international treaties is governed by Article 93.
 
 
-### Article 92 — International treaties
+### Article 93 — International treaties
 
 (1) International treaties ratified by Hungary form part of its legal order.
 
@@ -1454,7 +1455,7 @@ status of international treaties is governed by Article 92.
 conflicting ordinary law.
 
 
-### Article 93 — Membership of the European Union
+### Article 94 — Membership of the European Union
 
 (1) Hungary is a member of the European Union. It participates in the Union for
 the purpose of the common exercise of competences set out in the Treaties.
@@ -1469,7 +1470,7 @@ out in a cardinal Act.
 consent of the National Assembly by a majority of two-thirds of all its members.
 
 
-### Article 94 — International cooperation
+### Article 95 — International cooperation
 
 (1) Hungary cooperates with other states and with international organizations in
 the pursuit of peace, justice, human rights, the rule of law, and the protection
@@ -1479,7 +1480,7 @@ of the environment.
 ## Part XVI — Amendment of the Constitution
 
 
-### Article 95 — Initiative and procedure for amendment
+### Article 96 — Initiative and procedure for amendment
 
 (1) An amendment to this Constitution may be initiated by the President of the
 Republic, by the Government, or by one-fifth of the members of the National
@@ -1490,22 +1491,22 @@ members of the National Assembly, in two readings separated by at least sixty
 days.
 
 (3) An amendment is also submitted to a national referendum where it affects
-the provisions enumerated in Article 96, other than to extend their protection.
+the provisions enumerated in Article 97, other than to extend their protection.
 The same applies to an amendment of this Article or of Article 38, and to an
 amendment that extends the matters reserved to a cardinal Act under
-Article 42a.
+Article 43.
 
 (4) An amendment requiring a referendum is adopted only if it is approved by a
 majority of the valid votes and by at least one-third of all registered voters.
 
 (5) No amendment may be initiated or adopted during a state of exception
-declared under Article 87.
+declared under Article 88.
 
 (6) An adopted amendment is promulgated under Article 42, after the referendum
 where one is required.
 
 
-### Article 96 — Material limits on amendment
+### Article 97 — Material limits on amendment
 
 (1) Certain provisions of this Constitution may not be amended in a manner that
 affects their essential content.
@@ -1529,7 +1530,7 @@ diminish the protection that subject enjoys under this Constitution.
 ## Part XVII — Final and Transitional Provisions
 
 
-### Article 97 — Entry into force and repeal of the Fundamental Law of 2011
+### Article 98 — Entry into force and repeal of the Fundamental Law of 2011
 
 (1) This Constitution enters into force on the date set out in its
 proclamation, and no later than one year after its promulgation.
@@ -1538,13 +1539,13 @@ proclamation, and no later than one year after its promulgation.
 cease to have effect.
 
 
-### Article 98 — Continuity of legislation
+### Article 99 — Continuity of legislation
 
 (1) Laws and other legal acts in force on the date this Constitution enters
 into force remain in force, to the extent that they are not contrary to it.
 
 
-### Article 99 — Continuity of institutions and officeholders
+### Article 100 — Continuity of institutions and officeholders
 
 (1) Officeholders elected or appointed under prior law continue in office until
 the expiry of their term, or until their successors are designated under this
@@ -1554,7 +1555,7 @@ Constitution, whichever is sooner.
 occurring after its entry into force.
 
 
-### Article 100 — Transitional measures
+### Article 101 — Transitional measures
 
 (1) Detailed transitional measures bridging the institutions, offices, and laws
 existing on the day this Constitution enters into force are set out in a
@@ -1563,20 +1564,20 @@ required for the adoption of this Constitution.
 
 (2) The transitional constitutional Act provides, in particular, for:
 
-(a) the staggered first appointments to the Constitutional Court (Articles 65
-and 66);
+(a) the staggered first appointments to the Constitutional Court (Articles 66
+and 67);
 
 (b) the first election of the President of the Republic under this Constitution
-(Article 47);
+(Article 48);
 
 (c) the first general election of the National Assembly (Article 38); and
 
 (d) the bridging of laws in force that are directed at a single named local
-community (Article 72).
+community (Article 73).
 
 (3) The Act also provides for the review of the cardinal Acts in force on that
 day for their conformity with this Constitution. The cardinal Acts that
-Articles 80 and 87 require are confirmed or replaced before this Constitution
+Articles 81 and 88 require are confirmed or replaced before this Constitution
 enters into force. A cardinal Act not confirmed within the period the
 transitional constitutional Act fixes ceases to have effect.
 

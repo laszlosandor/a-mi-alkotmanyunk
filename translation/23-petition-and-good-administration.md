@@ -11,7 +11,7 @@ primary_sources:
     why: modern right to good administration
 hungarian_baseline_used: partial
 durability: PETITION 79% EUw; good administration uncoded (EU CFR 41 register) (topics 02/14)
-references_articles: [83]
+references_articles: [84]
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
@@ -26,4 +26,4 @@ szervekhez, és észszerű időn belül indokolt választ kapni.
 (2) Mindenkinek joga van ahhoz, hogy ügyeit a közhatalmi szervek részrehajlás
 nélkül, tisztességesen és észszerű időn belül intézzék.
 
-(3) E jogok védelmét a 83. cikk szerint az Alapvető Jogok Biztosa segíti.
+(3) E jogok védelmét a 84. cikk szerint az Alapvető Jogok Biztosa segíti.

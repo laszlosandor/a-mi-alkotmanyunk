@@ -11,7 +11,7 @@ primary_sources:
     why: parallel articles on quorum, presiding, rules of procedure
 hungarian_baseline_used: full
 durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
-references_articles: []
+references_articles: [43]
 referenced_by_articles: []
 status: draft-v4
 ---
@@ -34,4 +34,5 @@ of all the members.
 members is present.
 
 (5) The National Assembly takes its decisions by a majority of the votes cast,
-unless this Constitution or a cardinal Act requires a higher majority.
+unless this Constitution or a cardinal Act (Article 43) requires a higher
+majority.

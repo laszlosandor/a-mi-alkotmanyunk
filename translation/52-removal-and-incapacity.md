@@ -1,0 +1,32 @@
+---
+article: 52
+title: Removal and incapacity of the President
+part: VI — The President of the Republic
+primary_sources:
+  - country: DE
+    article: 61
+    why: high threshold for impeachment via Constitutional Court
+  - country: IT
+    article: 90
+    why: criminal liability only for treason or against the Constitution
+hungarian_baseline_used: partial
+durability: CC-tried removal matches the durable EU-republic model cell-for-cell (zero peer removals, net +10) (topic 06)
+references_articles: [66, 68]
+referenced_by_articles: []
+status: draft-v1
+translated_from: draft-v1
+translation_status: hu-v2
+---
+
+## 52. cikk — A Köztársasági Elnök tisztségétől való megfosztása és akadályoztatása
+
+(1) A Köztársasági Elnököt tisztségétől csak az Alkotmánybíróság foszthatja
+meg.
+
+(2) A megfosztási eljárás csak az országgyűlési képviselők kétharmadának
+határozatával indítható meg. Az eljárás csak az Alkotmány súlyos megsértése
+vagy súlyos bűncselekmény elkövetése miatt indítható meg.
+
+(3) Az ügyben az Alkotmánybíróság dönt, a 66. és a 68. cikkben meghatározott
+hatásköre szerint. Az eljárás ideje alatt az Alkotmánybíróság a Köztársasági
+Elnököt tisztségéből felfüggesztheti.

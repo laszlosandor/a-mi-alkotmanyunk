@@ -95,8 +95,8 @@ primary_sources:
     why: comprehensive treatment of political participation
 hungarian_baseline_used: full
 durability: VOTEMIN=1 73% EUw — the only >=66% candidate addition in pass-2, adopted; principles Mainstream (topic 09)
-references_articles: [74, 76]
-referenced_by_articles: [74]
+references_articles: [75, 77]
+referenced_by_articles: [75]
 status: draft-v1
 ---
 
@@ -104,7 +104,7 @@ status: draft-v1
 
 (1) Every Hungarian citizen of voting age has the right to vote and to stand for
 election, under the conditions set out in law. Elections are held in accordance
-with the electoral principles of Article 74.
+with the electoral principles of Article 75.
 
 (2) The voting age is not higher than eighteen years.
 
@@ -112,5 +112,5 @@ with the electoral principles of Article 74.
 qualification.
 
 (4) Citizens have the right to take part in public affairs, directly or through
-freely chosen representatives, including through the referendum under Article 76.
+freely chosen representatives, including through the referendum under Article 77.
 ````

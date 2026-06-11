@@ -32,7 +32,8 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/elections-and-referenda-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/74-*.md` (Article 74)
+    - `articles/43-*.md` (Article 43)
+    - `articles/75-*.md` (Article 75)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -48,7 +49,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Members of the National Assembly are elected for a term of four years by universal, equal, direct, and secret suffrage. The electoral system shall be proportional or mixed, set out in a cardinal Act. The participation of the nationalities living in Hungary in the work of the National Assembly is guaranteed, as set out in the cardinal Act.
+> Members of the National Assembly are elected for a term of four years by universal, equal, direct, and secret suffrage. The electoral system shall be proportional or mixed, set out in a cardinal Act (Article 43). The participation of the nationalities living in Hungary in the work of the National Assembly is guaranteed, as set out in the cardinal Act.
 
 ### Drafting instructions
 
@@ -69,8 +70,8 @@ primary_sources:
     why: detailed electoral framework reserved to ordinary law
 hungarian_baseline_used: full
 durability: 4-year term 69% EUw post-1990 convergence point; PR floor Defensible minority, deliberate (topics 05/09)
-references_articles: [74]
-referenced_by_articles: [37, '42a', 74, 75, 95, 100]
+references_articles: [43, 75]
+referenced_by_articles: [37, 43, 75, 76, 96, 101]
 status: draft-v2
 ---
 ```

@@ -1,0 +1,130 @@
+# Translation brief — Article 96: Initiative and procedure for amendment
+
+## Task
+
+Translate **Article 96 (Initiative and procedure for amendment)** into Hungarian, producing
+`translation/96-amendment-procedure.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 96")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v2)
+
+### Output
+
+`translation/96-amendment-procedure.md` — frontmatter copied from the original plus
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-96): translate Initiative and procedure for amendment`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a nemzet |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választópolgár |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 96
+title: Initiative and procedure for amendment
+part: XVI — Amendment of the Constitution
+primary_sources:
+  - country: DE
+    article: 79(1)-(2)
+    why: clear procedure with super-majority; coupling to eternity clause
+  - country: ES
+    article: 167-168
+    why: tiered procedures (selective referendum for core or total revision)
+  - country: IE
+    article: 46-47
+    why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
+hungarian_baseline_used: partial
+durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
+references_articles: [38, 42, 43, 88, 97]
+referenced_by_articles: []
+status: draft-v2
+---
+
+## Article 96 — Initiative and procedure for amendment
+
+(1) An amendment to this Constitution may be initiated by the President of the
+Republic, by the Government, or by one-fifth of the members of the National
+Assembly.
+
+(2) An amendment requires adoption by a majority of two-thirds of all the
+members of the National Assembly, in two readings separated by at least sixty
+days.
+
+(3) An amendment is also submitted to a national referendum where it affects
+the provisions enumerated in Article 97, other than to extend their protection.
+The same applies to an amendment of this Article or of Article 38, and to an
+amendment that extends the matters reserved to a cardinal Act under
+Article 43.
+
+(4) An amendment requiring a referendum is adopted only if it is approved by a
+majority of the valid votes and by at least one-third of all registered voters.
+
+(5) No amendment may be initiated or adopted during a state of exception
+declared under Article 88.
+
+(6) An adopted amendment is promulgated under Article 42, after the referendum
+where one is required.
+````

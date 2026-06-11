@@ -1,0 +1,120 @@
+# Drafting brief — Article 78: Citizens' initiative
+
+This brief serves a targeted draft or re-draft of one article. For batch
+work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
+
+---
+
+## Task
+
+Draft **Article 78: Citizens' initiative** of the proposed Hungarian constitution.
+
+This article belongs to Part XI — Elections and Direct Democracy. Current file status: **draft-v1**
+(write your output at this status or bump it by one; never regress it).
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/topics/hungarian-baseline.md` — Hungarian constitutional history
+10. The topic research files (first pass AND the pass-2 quantitative
+    complement where it exists):
+    - `research/topics/elections-and-referenda.md`
+    - `research/topics/elections-and-referenda-pass2.md`
+11. The drafted articles this article references (and, when re-drafting, the
+    article's own current file in `articles/`):
+    (none — this article references no others)
+
+### Primary source constitutions (per SKELETON.md)
+
+- AT, Article 41(2): Volksbegehren as agenda-setting mechanism
+- ES, Article 87(3): legislative initiative by citizens with limits
+
+### Hungarian baseline use
+
+Hungarian tradition partially informs this article. Take
+what is workable from the baseline; supplement with the
+primary source constitutions listed above.
+
+### Skeleton summary for this article
+
+> One hundred thousand registered voters may submit a legislative initiative to the National Assembly. The National Assembly shall consider the initiative on its merits within six months and reply with reasons.
+
+### Drafting instructions
+
+Draft the article in `articles/78-citizens-initiative.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 78
+title: Citizens' initiative
+part: XI — Elections and Direct Democracy
+primary_sources:
+  - country: AT
+    article: 41(2)
+    why: Volksbegehren as agenda-setting mechanism
+  - country: ES
+    article: 87(3)
+    why: legislative initiative by citizens with limits
+hungarian_baseline_used: partial
+durability: INITIAT 46% EUw, spreading +21; one peer removal (UA 2004), below the flip-flop bar (topic 09)
+references_articles: []
+referenced_by_articles: [42]
+status: draft-v1
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+Work inline in this session — read everything yourself rather than
+delegating; the scaffolding files are the context that keeps 102 articles
+consistent.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** and the SKELETON edges if
+   cross-references shifted from the plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+5. **Run** `scripts/check-cross-refs.py` and
+   `scripts/assemble-constitution.py`; both must pass.
+
+Commit a first draft with `feat(article-78): draft Citizens' initiative`; commit a
+revision with `fix(article-78): <short summary of the change>`.
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/78-citizens-initiative.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 78 complete: Citizens' initiative"

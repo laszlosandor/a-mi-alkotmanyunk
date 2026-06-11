@@ -1486,3 +1486,34 @@ decisions resolved, five conventions made explicit (full list in GLOSSARY
   computation, mirrored to 95(4) (D4). Register: STYLE-HU §2
   (sixteen-year-old readable). It is a companion, not part of the
   constitutional text; it does not bind interpretation.
+
+---
+
+## 2026-06-11 — Pre-adoption consolidation: 42a renumbered away
+
+- **Renumbering executed** (the "final consolidation" recorded 2026-06-10,
+  owner-instructed 2026-06-11): **42a → 43; old 43–100 → 44–101**; Preamble
+  and 1–42 unchanged; 102 units = Preamble + Articles 1–101, contiguous.
+  Mechanics: `scripts/renumber-42a.py` (kept in the repo as the record of
+  the mapping) over `articles/`, `translation/` (frontmatter, bodies,
+  headings, filenames), SKELETON yaml + summaries, CROSS-REFS tables and
+  coupling notes, GLOSSARY, `kozertheto-kiadas.md`, CONTRIBUTING,
+  translation/README. Prompts, SOURCES.md, `constitution.md`,
+  `alkotmany.md` regenerated. **Historical records keep the numbering of
+  their time** (DECISIONS, HANDOFF-archive, research/topics, research/
+  reviews, PLAN, pass-2 prompts) — only the dated CROSS-REFS note marks the
+  boundary. Two overlap defects in the first scripted pass (Hungarian
+  "42/A. cikk" and dash-range second endpoints double-shifted by the
+  sequential regex passes) were caught and corrected the same session;
+  verification: `check-cross-refs.py` clean (all 9 layers), plus a one-off
+  Hungarian prose↔frontmatter reference comparison — 0 mismatches — and a
+  1–101 filename-contiguity check.
+- **"Cardinal Act" now defined before first use** (the second consolidation
+  item): the catalogue article stays at its thematic home (43, after the
+  legislative process) rather than moving ahead of Article 38; the three
+  uses that precede the definition get a definitional pointer at first
+  mention — 38(?) "cardinal Act (Article 43)", 40 quorum carve-out, 41
+  inquiry rules — mirrored in Hungarian ("sarkalatos törvény (43. cikk)").
+  This is the standard organic-law drafting solution (ES Art. 81 practice);
+  edges added 38/40/41 → 43 in frontmatter, SKELETON, CROSS-REFS (40 leaves
+  the "fully self-contained" list).

@@ -1,0 +1,117 @@
+# Translation brief — Article 21: Principle of legality in criminal matters
+
+## Task
+
+Translate **Article 21 (Principle of legality in criminal matters)** into Hungarian, producing
+`translation/21-legality-in-criminal-matters.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 21")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v1)
+
+### Output
+
+`translation/21-legality-in-criminal-matters.md` — frontmatter copied from the original plus
+`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-21): translate Principle of legality in criminal matters`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a nemzet |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választópolgár |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 21
+title: Principle of legality in criminal matters
+part: II — Fundamental Rights and Freedoms
+primary_sources:
+  - country: DE
+    article: 103(2)
+    why: classic nulla poena sine lege
+  - country: ECHR
+    article: 7
+    why: convention-aligned wording
+hungarian_baseline_used: full
+durability: Mainstream; improves HU WOLAW/MIRANDA gaps; ECHR-aligned non-derogable floor (topic 02)
+references_articles: [24]
+referenced_by_articles: [24]
+status: draft-v1
+---
+
+## Article 21 — Principle of legality in criminal matters
+
+(1) No person may be punished except on the basis of a law that was in force at the
+time of the act and defined the act as an offence.
+
+(2) No penalty heavier than the one applicable at the time of the act may be
+imposed. Where the law in force after the act provides a lighter penalty, that law
+applies.
+
+(3) Every person charged with an offence is presumed innocent until proven guilty
+according to law.
+
+(4) The principle of legality in criminal matters may not be suspended or limited
+under Article 24, even during a state of exception.
+````

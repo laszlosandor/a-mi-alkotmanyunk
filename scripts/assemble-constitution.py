@@ -2,7 +2,7 @@
 """Assemble constitution.md (and, with --hu, alkotmany.md) from the articles.
 
 Reads every file in articles/ (or translation/ with --hu), orders them
-(Preamble, then Articles 1..42, 42a, 43..100), strips the YAML frontmatter,
+(Preamble, then Articles 1..101), strips the YAML frontmatter,
 demotes article headings one level, and inserts Part headings taken from
 each article's frontmatter (rendered in Hungarian for --hu).
 
@@ -68,7 +68,7 @@ PARTS_HU = {
 
 
 def sort_key(path: Path):
-    """Preamble (00) first, then numeric order with 42a after 42."""
+    """Preamble (00) first, then numeric order."""
     m = re.match(r"(\d+)([a-z]?)-", path.name)
     if not m:
         sys.exit(f"unparseable article filename: {path.name}")

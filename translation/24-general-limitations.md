@@ -14,8 +14,8 @@ primary_sources:
     why: non-derogable rights floor
 hungarian_baseline_used: partial
 durability: uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)
-references_articles: [7, 9, 13, 21, 87, 88]
-referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88]
+references_articles: [7, 9, 13, 21, 88, 89]
+referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 89]
 status: draft-v2
 translated_from: draft-v2
 translation_status: hu-v2
@@ -30,7 +30,7 @@ korlátozó törvény általánosan, nem pedig egyedi esetre szól.
 
 (2) Alapvető jog lényeges tartalma nem korlátozható.
 
-(3) A 87. cikk alapján kihirdetett különleges jogrend és a 88. cikk szerinti
+(3) A 88. cikk alapján kihirdetett különleges jogrend és a 89. cikk szerinti
 rendkívüli hatalomgyakorlás nem függesztheti fel és nem korlátozhatja:
 
 (a) az emberi méltóságot, a 7. cikk szerint;

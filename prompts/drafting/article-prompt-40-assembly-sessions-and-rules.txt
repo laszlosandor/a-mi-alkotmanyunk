@@ -30,7 +30,7 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/the-legislature-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/43-*.md` (Article 43)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -46,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The National Assembly meets in ordinary session as set out in its rules of procedure, and may be convened in extraordinary session; at the request of one-fifth of the members the Speaker convenes an extraordinary session within fifteen days. Its sittings are public; a sitting may be closed only in the cases set out in the rules of procedure, by a two-thirds majority of all the members. The rules of procedure are adopted by the National Assembly itself. Decisions are taken by a majority of votes cast, except where this Constitution or a cardinal Act requires a higher majority.
+> The National Assembly meets in ordinary session as set out in its rules of procedure, and may be convened in extraordinary session; at the request of one-fifth of the members the Speaker convenes an extraordinary session within fifteen days. Its sittings are public; a sitting may be closed only in the cases set out in the rules of procedure, by a two-thirds majority of all the members. The rules of procedure are adopted by the National Assembly itself. Decisions are taken by a majority of votes cast, except where this Constitution or a cardinal Act (Article 43) requires a higher majority.
 
 ### Drafting instructions
 
@@ -67,7 +67,7 @@ primary_sources:
     why: parallel articles on quorum, presiding, rules of procedure
 hungarian_baseline_used: full
 durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
-references_articles: []
+references_articles: [43]
 referenced_by_articles: []
 status: draft-v4
 ---

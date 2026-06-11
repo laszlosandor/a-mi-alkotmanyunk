@@ -256,8 +256,6 @@ def main():
                             f"{norm(tstat.group(1)) if tstat else None!r} not hu-vN/hu-final")
         if num == "Preamble":
             head = r"^## Preambulum"
-        elif num == "42a":
-            head = r"^## 42/A\. cikk — "
         else:
             head = rf"^## {num}\. cikk — "
         if not re.search(head, body, re.M):

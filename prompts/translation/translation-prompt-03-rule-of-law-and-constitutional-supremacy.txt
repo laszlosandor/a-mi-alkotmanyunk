@@ -95,7 +95,7 @@ primary_sources:
     why: the Constitution is the supreme law of the Republic
 hungarian_baseline_used: partial
 durability: Mainstream + durable (constitutional-supremacy/court cluster 76% EUw, zero peer removals); separation clause uncoded (topic 04)
-references_articles: [65, 67]
+references_articles: [66, 68]
 referenced_by_articles: [1]
 status: draft-v2
 ---
@@ -115,6 +115,6 @@ powers it confers on them.
 force.
 
 (5) Conformity with this Constitution is guaranteed by the Constitutional Court,
-which is established under Article 65 and exercises the powers set out in
-Article 67.
+which is established under Article 66 and exercises the powers set out in
+Article 68.
 ````

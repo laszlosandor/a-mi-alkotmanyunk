@@ -1,0 +1,129 @@
+# Translation brief — Article 76: Electoral administration and constituency delimitation
+
+## Task
+
+Translate **Article 76 (Electoral administration and constituency delimitation)** into Hungarian, producing
+`translation/76-electoral-administration.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 76")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v2)
+
+### Output
+
+`translation/76-electoral-administration.md` — frontmatter copied from the original plus
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-76): translate Electoral administration and constituency delimitation`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a nemzet |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választópolgár |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 76
+title: Electoral administration and constituency delimitation
+part: XI — Elections and Direct Democracy
+primary_sources:
+  - country: PT
+    article: 113
+    why: independent electoral commission
+  - country: PL
+    article: 100, 101
+    why: independent administration plus electoral disputes
+  - country: IE
+    article: Constituency Commission Act (statutory floor, constitutionalised)
+    why: independent boundary commission (PLAN §7 watchlist)
+  - country: NL
+    article: 53
+    why: independent constituency design within parliamentary control
+hungarian_baseline_used: partial
+durability: constitutional electoral commission Defensible minority (20% EUw vs a 72% leave-to-law majority; zero repeals where adopted, net +29) — deliberate PLAN-7 fix (topic 09)
+references_articles: [38]
+referenced_by_articles: [43, 75]
+status: draft-v2
+---
+
+## Article 76 — Electoral administration and constituency delimitation
+
+(1) Elections and referenda are administered by an independent National Election
+Commission. Its composition guarantees its independence from political
+authorities, as set out in a cardinal Act.
+
+(2) Constituency boundaries are drawn by an independent Boundary Commission
+established under the same cardinal Act.
+
+(3) Constituencies are drawn on the basis of equality of the population
+represented and of territorial coherence.
+
+(4) A cardinal Act regulating the electoral system under Article 38, including
+constituency boundaries, takes effect no earlier than one year after its
+promulgation. It may not be amended within the twelve months before a general
+election.
+
+(5) A law regulating local elections takes effect no earlier than one year after
+its promulgation. It may not be amended within the twelve months before a local
+election.
+````

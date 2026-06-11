@@ -16,26 +16,26 @@ hand.*
 | Source | Cited by (articles) | Count |
 |--------|---------------------|------:|
 | Germany (DE) | Preamble, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, … | 79 |
-| Spain (ES) | 1, 5, 100, 12, 18, 27, 31, 34, 38, 42, 42a, 44, … | 37 |
-| Portugal (PT) | 9, 100, 12, 16, 22, 25, 26, 28, 30, 31, 58, 62, … | 27 |
-| Italy (IT) | 19, 26, 27, 35, 36, 39, 41, 47, 48, 49, 50, 51, … | 24 |
-| Poland (PL) | Preamble, 2, 3, 4, 6, 100, 17, 29, 33, 36, 37, 40, … | 24 |
-| Finland (FI) | 5, 7, 8, 10, 11, 15, 30, 47, 93 | 9 |
-| Austria (AT) | 71, 77, 80, 82 | 4 |
-| Ireland (IE) | 47, 75, 76, 95 | 4 |
+| Spain (ES) | 1, 5, 100, 101, 12, 18, 27, 31, 34, 38, 42, 43, … | 37 |
+| Portugal (PT) | 9, 100, 101, 12, 16, 22, 25, 26, 28, 30, 31, 59, … | 27 |
+| Italy (IT) | 19, 26, 27, 35, 36, 39, 41, 48, 49, 50, 51, 52, … | 24 |
+| Poland (PL) | Preamble, 2, 3, 4, 6, 101, 17, 29, 33, 36, 37, 40, … | 24 |
+| Finland (FI) | 5, 7, 8, 10, 11, 15, 30, 48, 94 | 9 |
+| Austria (AT) | 72, 78, 81, 83 | 4 |
+| Ireland (IE) | 48, 76, 77, 96 | 4 |
 | European Convention on Human Rights (ECHR) | 20, 21, 24 | 3 |
-| Hungary (1949/1989 and 2011 baselines) (HU) | 42a, 65, 76 | 3 |
-| Netherlands (NL) | 13, 55, 75 | 3 |
-| Czech Republic (CZ) | Preamble, 87 | 2 |
+| Hungary (1949/1989 and 2011 baselines) (HU) | 43, 66, 77 | 3 |
+| Netherlands (NL) | 13, 56, 76 | 3 |
+| Czech Republic (CZ) | Preamble, 88 | 2 |
 | Estonia (EE) | Preamble, 1 | 2 |
 | EU Charter of Fundamental Rights (EU CFR) | 23, 24 | 2 |
 | France (FR) | 4, 32 | 2 |
-| Greece (GR) | 53, 73 | 2 |
-| Sweden (SE) | 14, 59 | 2 |
-| Switzerland (CH) | 76 | 1 |
-| EU General Data Protection Regulation (EU GDPR) | 84 | 1 |
-| Japan (JP) | 72 | 1 |
-| Romania (RO) | 82 | 1 |
+| Greece (GR) | 54, 74 | 2 |
+| Sweden (SE) | 14, 60 | 2 |
+| Switzerland (CH) | 77 | 1 |
+| EU General Data Protection Regulation (EU GDPR) | 85 | 1 |
+| Japan (JP) | 73 | 1 |
+| Romania (RO) | 83 | 1 |
 | Slovakia (SK) | 1 | 1 |
 
 ## Weighting methodology (summary)

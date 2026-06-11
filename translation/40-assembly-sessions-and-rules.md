@@ -11,7 +11,7 @@ primary_sources:
     why: parallel articles on quorum, presiding, rules of procedure
 hungarian_baseline_used: full
 durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
-references_articles: []
+references_articles: [43]
 referenced_by_articles: []
 status: draft-v4
 translated_from: draft-v4
@@ -35,4 +35,5 @@ tartható.
 jelen van.
 
 (5) Az Országgyűlés határozatait a leadott szavazatok többségével hozza,
-kivéve, ha az Alkotmány vagy sarkalatos törvény nagyobb többséget kíván meg.
+kivéve, ha az Alkotmány vagy sarkalatos törvény (43. cikk) nagyobb többséget
+kíván meg.

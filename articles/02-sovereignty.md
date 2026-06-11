@@ -11,7 +11,7 @@ primary_sources:
     why: supreme power vested in the Nation; exercised directly or through representatives
 hungarian_baseline_used: full
 durability: Mainstream; popular sovereignty coding gap — anti-appropriation limb uncoded (topic 01)
-references_articles: [76]
+references_articles: [77]
 referenced_by_articles: [1]
 status: draft-v1
 ---
@@ -21,7 +21,7 @@ status: draft-v1
 (1) Sovereignty belongs to the People.
 
 (2) The People exercise their sovereignty directly through referendum, as
-provided in Article 76, and indirectly through the representatives whom they
+provided in Article 77, and indirectly through the representatives whom they
 elect.
 
 (3) No body and no person may appropriate the exercise of sovereign authority.

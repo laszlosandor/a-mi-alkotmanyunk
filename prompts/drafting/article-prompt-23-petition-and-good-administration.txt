@@ -32,7 +32,7 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
     - `research/topics/ombudsman-and-oversight-bodies-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/83-*.md` (Article 83)
+    - `articles/84-*.md` (Article 84)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -68,7 +68,7 @@ primary_sources:
     why: modern right to good administration
 hungarian_baseline_used: partial
 durability: PETITION 79% EUw; good administration uncoded (EU CFR 41 register) (topics 02/14)
-references_articles: [83]
+references_articles: [84]
 referenced_by_articles: []
 status: draft-v1
 ---

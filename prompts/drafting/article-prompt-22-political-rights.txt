@@ -32,8 +32,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
     - `research/topics/elections-and-referenda-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/74-*.md` (Article 74)
-    - `articles/76-*.md` (Article 76)
+    - `articles/75-*.md` (Article 75)
+    - `articles/77-*.md` (Article 77)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -70,8 +70,8 @@ primary_sources:
     why: comprehensive treatment of political participation
 hungarian_baseline_used: full
 durability: VOTEMIN=1 73% EUw — the only >=66% candidate addition in pass-2, adopted; principles Mainstream (topic 09)
-references_articles: [74, 76]
-referenced_by_articles: [74]
+references_articles: [75, 77]
+referenced_by_articles: [75]
 status: draft-v1
 ---
 ```

@@ -97,7 +97,7 @@ primary_sources:
     why: supreme power vested in the Nation; exercised directly or through representatives
 hungarian_baseline: yes
 length: short
-cross_refs_out: [76]
+cross_refs_out: [77]
 cross_refs_in: [1]
 ```
 
@@ -120,7 +120,7 @@ primary_sources:
     why: "the Constitution is the supreme law of the Republic"
 hungarian_baseline: partial
 length: short
-cross_refs_out: [65, 67]
+cross_refs_out: [66, 68]
 cross_refs_in: [1]
 ```
 
@@ -337,7 +337,7 @@ primary_sources:
     why: explicit protection in the constitutional text
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [84]
+cross_refs_out: [85]
 cross_refs_in: [11]
 ```
 
@@ -530,7 +530,7 @@ primary_sources:
     why: convention-aligned wording for predictable interpretation
 hungarian_baseline: yes
 length: long
-cross_refs_out: [24, 59, 60]
+cross_refs_out: [24, 60, 61]
 cross_refs_in: [10]
 ```
 
@@ -579,8 +579,8 @@ primary_sources:
     why: comprehensive treatment of political participation
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [74, 76]
-cross_refs_in: [74]
+cross_refs_out: [75, 77]
+cross_refs_in: [75]
 ```
 
 Every Hungarian citizen of voting age has the right to vote and to stand for
@@ -604,7 +604,7 @@ primary_sources:
     why: modern right to good administration
 hungarian_baseline: partial
 length: short
-cross_refs_out: [83]
+cross_refs_out: [84]
 cross_refs_in: []
 ```
 
@@ -631,15 +631,15 @@ primary_sources:
     why: non-derogable rights floor
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [7, 9, 13, 21, 87, 88]
-cross_refs_in: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88]
+cross_refs_out: [7, 9, 13, 21, 88, 89]
+cross_refs_in: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 89]
 ```
 
 Fundamental rights may be limited only by law, in pursuit of a legitimate aim
 recognized by this Constitution, where the limitation is necessary and
 proportionate. A law limiting a fundamental right applies generally and not to
 a single case. The essential content of a fundamental right may not be
-restricted. Notwithstanding any state of exception declared under Article 87,
+restricted. Notwithstanding any state of exception declared under Article 88,
 the rights set out in Article 7 (human dignity), Article 9 (life and integrity,
 including the prohibition of torture), Article 13 (freedom of conscience and
 religion), and Article 21 (legality in criminal matters) may not be suspended
@@ -979,13 +979,13 @@ primary_sources:
     why: detailed electoral framework reserved to ordinary law
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [74]
-cross_refs_in: [37, "42a", 74, 75, 95, 100]
+cross_refs_out: [43, 75]
+cross_refs_in: [37, 43, 75, 76, 96, 101]
 ```
 
 Members of the National Assembly are elected for a term of four years by
 universal, equal, direct, and secret suffrage. The electoral system shall be
-proportional or mixed, set out in a cardinal Act. The participation of the
+proportional or mixed, set out in a cardinal Act (Article 43). The participation of the
 nationalities living in Hungary in the work of the National Assembly is
 guaranteed, as set out in the cardinal Act.
 
@@ -1030,7 +1030,7 @@ primary_sources:
     why: parallel articles on quorum, presiding, rules of procedure
 hungarian_baseline: yes
 length: medium
-cross_refs_out: []
+cross_refs_out: [43]
 cross_refs_in: []
 ```
 
@@ -1041,7 +1041,7 @@ fifteen days. Its
 sittings are public; a sitting may be closed only in the cases set out in the
 rules of procedure, by a two-thirds majority of all the members. The rules of
 procedure are adopted by the National Assembly itself. Decisions are taken by a
-majority of votes cast, except where this Constitution or a cardinal Act
+majority of votes cast, except where this Constitution or a cardinal Act (Article 43)
 requires a higher majority.
 
 ```yaml
@@ -1059,14 +1059,14 @@ primary_sources:
     why: inquiry committees mirror parliamentary composition
 hungarian_baseline: partial
 length: short
-cross_refs_out: []
-cross_refs_in: ["42a"]
+cross_refs_out: [43]
+cross_refs_in: [43]
 ```
 
 The National Assembly may establish standing and ad hoc committees, with seats
 reflecting the proportions of the political groups. It may
 appoint committees of inquiry, which have the right to demand information,
-documents, and testimony as set out in a cardinal Act. A committee of inquiry
+documents, and testimony as set out in a cardinal Act (Article 43). A committee of inquiry
 shall be established at the request of one-quarter of the members.
 
 ```yaml
@@ -1084,12 +1084,12 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline: yes
 length: long
-cross_refs_out: ["42a", 43, 44, 49, 65, 77]
-cross_refs_in: [49, 95]
+cross_refs_out: [43, 44, 45, 50, 66, 78]
+cross_refs_in: [50, 96]
 ```
 
 Legislation may be initiated by the Government, any member, a committee, or
-by citizens under the conditions set out in Article 77. Laws are adopted by
+by citizens under the conditions set out in Article 78. Laws are adopted by
 the National Assembly. The President of the Republic promulgates the law
 within fifteen days, or — once per law — returns it to the National Assembly
 with reasoned objections or refers it to the Constitutional Court. One-third
@@ -1100,7 +1100,7 @@ neither promulgates nor acts within the fifteen days, the Speaker signs and
 promulgates the law.
 
 ```yaml
-id: 42a
+id: 43
 slug: cardinal-acts
 title: Cardinal Acts
 part: V — The National Assembly
@@ -1117,25 +1117,25 @@ primary_sources:
     why: cardinal-Act concept retained per hungarian-baseline §6e, but narrowed to a closed list
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [38, 41, 68, 75, 80, 84, 85, 87, 88, 89, 90, 93]
-cross_refs_in: [42, 95]
+cross_refs_out: [38, 41, 69, 76, 81, 85, 86, 88, 89, 90, 91, 94]
+cross_refs_in: [38, 40, 41, 42, 96]
 ```
 
 A cardinal Act is a law adopted by a two-thirds majority of all members of
 the National Assembly. Cardinal Acts govern only the matters this Constitution
 reserves to them. Those matters are, exhaustively: the electoral system
 (Article 38); the rules of the National Assembly's committees of inquiry
-(Article 41); the procedure of the Constitutional Court (Article 68); the
-rules of the National Election Commission (Article 75); the public-debt
-exceptions for extraordinary circumstances (Article 80); the establishment of
-specialized commissioners (Article 84); the establishment of independent
-regulatory authorities (Article 85); the framework of states of exception
-(Articles 87 to 90); and the rules of European Union participation
-(Article 93). No other matter may be governed by a cardinal Act. No matter
+(Article 41); the procedure of the Constitutional Court (Article 69); the
+rules of the National Election Commission (Article 76); the public-debt
+exceptions for extraordinary circumstances (Article 81); the establishment of
+specialized commissioners (Article 85); the establishment of independent
+regulatory authorities (Article 86); the framework of states of exception
+(Articles 88 to 91); and the rules of European Union participation
+(Article 94). No other matter may be governed by a cardinal Act. No matter
 reserved to a cardinal Act may be regulated by ordinary law.
 
 ```yaml
-id: 43
+id: 44
 slug: state-budget
 title: Adoption of the state budget
 part: V — The National Assembly
@@ -1149,8 +1149,8 @@ primary_sources:
     why: clear procedure plus deadlines
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [79]
-cross_refs_in: [42, 79]
+cross_refs_out: [80]
+cross_refs_in: [42, 80]
 ```
 
 The National Assembly adopts the state budget annually on the proposal of
@@ -1159,7 +1159,7 @@ year, expenditures continue under the previous budget, scaled monthly, until
 a new budget is adopted.
 
 ```yaml
-id: 44
+id: 45
 slug: ratification-of-treaties
 title: Ratification of international treaties
 part: V — The National Assembly
@@ -1173,18 +1173,18 @@ primary_sources:
     why: treaty hierarchy and procedure clearly set out
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [91, 92, 93]
-cross_refs_in: [42, 49]
+cross_refs_out: [92, 93, 94]
+cross_refs_in: [42, 50]
 ```
 
 The President of the Republic represents Hungary in international relations
 and concludes international treaties. Treaties affecting fundamental rights,
 state finances, or matters reserved to legislation require ratification by
 the National Assembly. A treaty transferring competences to the European Union
-is subject to Article 93.
+is subject to Article 94.
 
 ```yaml
-id: 45
+id: 46
 slug: oversight-of-executive
 title: Oversight and accountability of the executive
 part: V — The National Assembly
@@ -1198,18 +1198,18 @@ primary_sources:
     why: well-organized accountability mechanisms
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [56, 57]
+cross_refs_out: [57, 58]
 cross_refs_in: []
 ```
 
 The Government is collectively responsible to the National Assembly. Members
 of the Government may be questioned by members of the National Assembly and
 must respond. Further oversight, including the vote of no confidence, is set
-out in Article 56; the Government exercises its powers under Article 57 subject
+out in Article 57; the Government exercises its powers under Article 58 subject
 to this accountability.
 
 ```yaml
-id: 46
+id: 47
 slug: dissolution
 title: Dissolution and end of term
 part: V — The National Assembly
@@ -1223,8 +1223,8 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline: partial
 length: short
-cross_refs_out: [49, 56]
-cross_refs_in: [49, 56]
+cross_refs_out: [50, 57]
+cross_refs_in: [50, 57]
 ```
 
 The term of the National Assembly ends with the convening of the new
@@ -1236,7 +1236,7 @@ National Assembly only in the cases set out in this Constitution.
 ## Part VI — The President of the Republic
 
 ```yaml
-id: 47
+id: 48
 slug: president-status-and-election
 title: Status and election of the President of the Republic
 part: VI — The President of the Republic
@@ -1256,8 +1256,8 @@ primary_sources:
     why: oath of office before parliament; status formulation
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [48, 49]
-cross_refs_in: [100]
+cross_refs_out: [49, 50]
+cross_refs_in: [101]
 ```
 
 The President of the Republic is the head of state, represents the unity of
@@ -1269,7 +1269,7 @@ office the President takes the oath of office before the National Assembly;
 the text of the oath is set out in law.
 
 ```yaml
-id: 48
+id: 49
 slug: president-term-and-replacement
 title: Term and replacement of the President
 part: VI — The President of the Republic
@@ -1284,7 +1284,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [47]
+cross_refs_in: [48]
 ```
 
 The President may be re-elected once. In case of vacancy or incapacity, the
@@ -1292,7 +1292,7 @@ Speaker of the National Assembly exercises the President's functions until a
 new President is elected or the incapacity ceases.
 
 ```yaml
-id: 49
+id: 50
 slug: president-powers
 title: Powers and duties of the President
 part: VI — The President of the Republic
@@ -1306,18 +1306,18 @@ primary_sources:
     why: representative function plus specific powers
 hungarian_baseline: yes
 length: long
-cross_refs_out: [42, 44, 46, 50, 87]
-cross_refs_in: [42, 46, 47]
+cross_refs_out: [42, 45, 47, 51, 88]
+cross_refs_in: [42, 47, 48]
 ```
 
-The President promulgates laws; concludes treaties (subject to Article 44);
+The President promulgates laws; concludes treaties (subject to Article 45);
 accredits and receives diplomatic representatives; awards state honours;
 exercises the power of pardon under conditions set by law; convenes the
 National Assembly in extraordinary session; and exercises further powers set
 out in this Constitution.
 
 ```yaml
-id: 50
+id: 51
 slug: countersignature-and-accountability
 title: Countersignature and accountability
 part: VI — The President of the Republic
@@ -1332,7 +1332,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [49]
+cross_refs_in: [50]
 ```
 
 Acts of the President require the countersignature of the Prime Minister or
@@ -1341,7 +1341,7 @@ Constitution. Countersigned acts engage the responsibility of the
 countersigning member of the Government.
 
 ```yaml
-id: 51
+id: 52
 slug: removal-and-incapacity
 title: Removal and incapacity of the President
 part: VI — The President of the Republic
@@ -1355,7 +1355,7 @@ primary_sources:
     why: criminal liability only for treason or against the Constitution
 hungarian_baseline: partial
 length: short
-cross_refs_out: [65, 67]
+cross_refs_out: [66, 68]
 cross_refs_in: []
 ```
 
@@ -1368,7 +1368,7 @@ grave violation of this Constitution or commission of a serious offence.
 ## Part VII — The Government
 
 ```yaml
-id: 52
+id: 53
 slug: government-status
 title: Status and composition of the Government
 part: VII — The Government
@@ -1382,7 +1382,7 @@ primary_sources:
     why: government as executive of policy and administration
 hungarian_baseline: yes
 length: short
-cross_refs_out: [54, 55]
+cross_refs_out: [55, 56]
 cross_refs_in: []
 ```
 
@@ -1390,7 +1390,7 @@ The Government conducts the executive functions of the State. The Government
 consists of the Prime Minister and Ministers.
 
 ```yaml
-id: 53
+id: 54
 slug: government-formation
 title: Formation of the Government
 part: VII — The Government
@@ -1407,7 +1407,7 @@ primary_sources:
     why: three-attempts-then-dissolution timing close to the synthesised 60-day window
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [54, 56]
+cross_refs_out: [55, 57]
 cross_refs_in: []
 ```
 
@@ -1420,7 +1420,7 @@ National Assembly is dissolved. The sixty-day duration synthesises the German
 state of exception.
 
 ```yaml
-id: 54
+id: 55
 slug: prime-minister
 title: The Prime Minister
 part: VII — The Government
@@ -1434,8 +1434,8 @@ primary_sources:
     why: directs and coordinates government activity
 hungarian_baseline: yes
 length: short
-cross_refs_out: [55]
-cross_refs_in: [52, 53]
+cross_refs_out: [56]
+cross_refs_in: [53, 54]
 ```
 
 The Prime Minister directs the work of the Government and bears political
@@ -1443,7 +1443,7 @@ responsibility for its policy. The Prime Minister appoints and dismisses
 Ministers and may propose changes in the structure of ministries.
 
 ```yaml
-id: 55
+id: 56
 slug: ministers
 title: Ministers and ministries
 part: VII — The Government
@@ -1458,7 +1458,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [52, 54]
+cross_refs_in: [53, 55]
 ```
 
 Ministers head ministries. Each Minister is responsible for the affairs of
@@ -1466,7 +1466,7 @@ their portfolio and accountable to the National Assembly. The structure of
 ministries is set out in law.
 
 ```yaml
-id: 56
+id: 57
 slug: constructive-no-confidence
 title: Constructive vote of no confidence
 part: VII — The Government
@@ -1483,8 +1483,8 @@ primary_sources:
     why: widely-spreading-and-durable adoption of the constructive mechanism
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [46]
-cross_refs_in: [45, 46, 53]
+cross_refs_out: [47]
+cross_refs_in: [46, 47, 54]
 ```
 
 The National Assembly may express no confidence in the Prime Minister only
@@ -1493,7 +1493,7 @@ election, the Prime Minister submits the resignation of the Government, and
 the successor takes office.
 
 ```yaml
-id: 57
+id: 58
 slug: government-powers
 title: Powers and duties of the Government
 part: VII — The Government
@@ -1507,16 +1507,16 @@ primary_sources:
     why: direction of domestic and foreign policy and administration
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [86, 87]
-cross_refs_in: [45]
+cross_refs_out: [87, 88]
+cross_refs_in: [46]
 ```
 
 The Government directs domestic and foreign policy, civil administration, and
-the armed forces (subject to Articles 86 and 87). It issues regulations
+the armed forces (subject to Articles 87 and 88). It issues regulations
 within the limits set by law.
 
 ```yaml
-id: 58
+id: 59
 slug: civil-service
 title: Civil service and public administration
 part: VII — The Government
@@ -1543,7 +1543,7 @@ political neutrality, as set out in law.
 ## Part VIII — The Judiciary
 
 ```yaml
-id: 59
+id: 60
 slug: judicial-power
 title: Judicial power and independence
 part: VIII — The Judiciary
@@ -1557,7 +1557,7 @@ primary_sources:
     why: judges subject only to the law; autonomous order
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [60, 61, 62]
+cross_refs_out: [61, 62, 63]
 cross_refs_in: [20]
 ```
 
@@ -1565,7 +1565,7 @@ Judicial power is exercised by independent courts established by law. Judges
 are independent and subject only to the Constitution and to the law.
 
 ```yaml
-id: 60
+id: 61
 slug: court-structure
 title: Courts and structure of the judiciary
 part: VIII — The Judiciary
@@ -1580,7 +1580,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [20, 59]
+cross_refs_in: [20, 60]
 ```
 
 The court system consists of the Curia as the supreme judicial body, regional
@@ -1588,7 +1588,7 @@ courts of appeal, and courts of first instance. Specialized courts may be
 established by law within this structure.
 
 ```yaml
-id: 61
+id: 62
 slug: status-of-judges
 title: Status of judges
 part: VIII — The Judiciary
@@ -1602,8 +1602,8 @@ primary_sources:
     why: detailed protections by self-governing body
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [62]
-cross_refs_in: [59, 63]
+cross_refs_out: [63]
+cross_refs_in: [60, 64]
 ```
 
 Judges are appointed for life, until the retirement age set by law. Judges
@@ -1612,7 +1612,7 @@ under the conditions and procedures set out in law. Judges may not hold
 political office or engage in political activity.
 
 ```yaml
-id: 62
+id: 63
 slug: administration-of-judiciary
 title: Administration of the judiciary
 part: VIII — The Judiciary
@@ -1627,7 +1627,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [59, 61, 63]
+cross_refs_in: [60, 62, 64]
 ```
 
 The administration of the judiciary is conducted by a National Council of
@@ -1639,7 +1639,7 @@ successor takes office; after a year's vacancy the election threshold falls
 to three-fifths of all members.
 
 ```yaml
-id: 63
+id: 64
 slug: public-prosecution
 title: The Public Prosecution Service
 part: VIII — The Judiciary
@@ -1653,7 +1653,7 @@ primary_sources:
     why: detailed autonomous prosecution
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [61, 62]
+cross_refs_out: [62, 63]
 cross_refs_in: []
 ```
 
@@ -1663,11 +1663,11 @@ out by law. The Prosecutor General is appointed for a non-renewable term of
 nine years on the nomination of the National Council of the Judiciary,
 subject to confirmation by the National Assembly. The Prosecutor General may
 be removed before the end of the term only on the grounds and by the
-procedure applicable to judges (Article 61); the Service exercises its
+procedure applicable to judges (Article 62); the Service exercises its
 functions subject only to the law.
 
 ```yaml
-id: 64
+id: 65
 slug: legal-profession
 title: The legal profession
 part: VIII — The Judiciary
@@ -1693,7 +1693,7 @@ on the basis of self-regulation under conditions set by law.
 ## Part IX — The Constitutional Court
 
 ```yaml
-id: 65
+id: 66
 slug: constitutional-court-status
 title: Status and composition of the Constitutional Court
 part: IX — The Constitutional Court
@@ -1710,15 +1710,15 @@ primary_sources:
     why: staggered renewal by thirds every three years
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [66, 67]
-cross_refs_in: [3, 42, 51, 100]
+cross_refs_out: [67, 68]
+cross_refs_in: [3, 42, 52, 101]
 ```
 
 The Constitutional Court is the body that interprets and protects this
 Constitution. It consists of fifteen justices.
 
 ```yaml
-id: 66
+id: 67
 slug: constitutional-court-election
 title: Election and term of justices
 part: IX — The Constitutional Court
@@ -1733,7 +1733,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [65, 100]
+cross_refs_in: [66, 101]
 ```
 
 Justices are elected by the National Assembly by a two-thirds majority, from
@@ -1744,7 +1744,7 @@ standing. A justice remains in office until the successor takes office; after
 a year's vacancy the election threshold falls to three-fifths of all members.
 
 ```yaml
-id: 67
+id: 68
 slug: constitutional-court-jurisdiction
 title: Jurisdiction of the Constitutional Court
 part: IX — The Constitutional Court
@@ -1758,8 +1758,8 @@ primary_sources:
     why: clear list of competences and standing
 hungarian_baseline: yes
 length: long
-cross_refs_out: [68, 69]
-cross_refs_in: [3, 51, 65]
+cross_refs_out: [69, 70]
+cross_refs_in: [3, 52, 66]
 ```
 
 The Constitutional Court rules on the conformity of laws and other legal
@@ -1769,7 +1769,7 @@ constitutionality of political parties; and on other matters expressly
 conferred upon it by this Constitution.
 
 ```yaml
-id: 68
+id: 69
 slug: constitutional-court-procedure
 title: Procedure and access to the Constitutional Court
 part: IX — The Constitutional Court
@@ -1784,7 +1784,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: ["42a", 67]
+cross_refs_in: [43, 68]
 ```
 
 Detailed rules of procedure are set out in a cardinal Act. Every person whose
@@ -1796,7 +1796,7 @@ Government, or the Commissioner for Fundamental Rights; the cardinal Act may
 widen but not narrow this standing.
 
 ```yaml
-id: 69
+id: 70
 slug: constitutional-court-decisions
 title: Effects of decisions of the Constitutional Court
 part: IX — The Constitutional Court
@@ -1811,7 +1811,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [67]
+cross_refs_in: [68]
 ```
 
 Decisions of the Constitutional Court are final and binding on all public
@@ -1825,7 +1825,7 @@ with the decision.
 ## Part X — Local Self-Government
 
 ```yaml
-id: 70
+id: 71
 slug: local-self-government-principle
 title: Principle of local self-government
 part: X — Local Self-Government
@@ -1839,7 +1839,7 @@ primary_sources:
     why: territorial self-government plus autonomy
 hungarian_baseline: yes
 length: short
-cross_refs_out: [71, 72]
+cross_refs_out: [72, 73]
 cross_refs_in: []
 ```
 
@@ -1849,7 +1849,7 @@ responsibilities are exercised, so far as practicable, by the level of
 government closest to the citizen at which they can be discharged effectively.
 
 ```yaml
-id: 71
+id: 72
 slug: local-authorities-and-organs
 title: Local authorities and their organs
 part: X — Local Self-Government
@@ -1864,7 +1864,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [70]
+cross_refs_in: [71]
 ```
 
 Hungary is divided into municipalities and counties. Each local community
@@ -1875,7 +1875,7 @@ The capital, Budapest, is a municipality that also performs the functions of
 a county; its division into districts is set out in law.
 
 ```yaml
-id: 72
+id: 73
 slug: local-powers
 title: Powers and competences of local government
 part: X — Local Self-Government
@@ -1889,8 +1889,8 @@ primary_sources:
     why: comprehensive local competences
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [73]
-cross_refs_in: [70, 100]
+cross_refs_out: [74]
+cross_refs_in: [71, 101]
 ```
 
 Local governments manage local public affairs within their territory,
@@ -1901,7 +1901,7 @@ law directed at a single named local community has no effect without that
 community's consent.
 
 ```yaml
-id: 73
+id: 74
 slug: local-finances-and-supervision
 title: Local finances and supervision
 part: X — Local Self-Government
@@ -1916,7 +1916,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [72]
+cross_refs_in: [73]
 ```
 
 Local governments dispose of their own revenues and receive transfers from
@@ -1929,7 +1929,7 @@ verification of legality.
 ## Part XI — Elections and Direct Democracy
 
 ```yaml
-id: 74
+id: 75
 slug: electoral-principles
 title: Electoral principles
 part: XI — Elections and Direct Democracy
@@ -1943,7 +1943,7 @@ primary_sources:
     why: parallel treatment of universality and secrecy
 hungarian_baseline: yes
 length: short
-cross_refs_out: [22, 38, 75]
+cross_refs_out: [22, 38, 76]
 cross_refs_in: [22, 38]
 ```
 
@@ -1951,7 +1951,7 @@ Elections in Hungary are universal, equal, direct, free, and secret. The
 right to vote and to stand for election is set out in Article 22 and in law.
 
 ```yaml
-id: 75
+id: 76
 slug: electoral-administration
 title: Electoral administration and constituency delimitation
 part: XI — Elections and Direct Democracy
@@ -1972,7 +1972,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [38]
-cross_refs_in: ["42a", 74]
+cross_refs_in: [43, 75]
 ```
 
 Elections and referenda are administered by an independent National Election
@@ -1987,7 +1987,7 @@ within twelve months before a general election. The same cycle lock applies
 to a law regulating local elections, relative to a local election.
 
 ```yaml
-id: 76
+id: 77
 slug: referendum
 title: Referendum
 part: XI — Elections and Direct Democracy
@@ -2007,7 +2007,7 @@ primary_sources:
     why: mature direct democracy as inspiration, scaled down
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [96]
+cross_refs_out: [97]
 cross_refs_in: [2, 22]
 ```
 
@@ -2015,14 +2015,14 @@ A referendum may be initiated by the National Assembly, by the Government,
 or by two hundred thousand registered voters. Referenda may not concern the
 state budget, taxes, ratified international treaties, or the personal status
 of officeholders; nor may a referendum limit a fundamental right or concern
-the subjects protected by Article 96. A referendum is valid if one answer is
+the subjects protected by Article 97. A referendum is valid if one answer is
 supported by a majority of the valid votes and by at least one-third of all
 registered voters. The decision of a valid referendum binds the National
 Assembly, for the period and under conditions set out in law, and may not be
 reversed within the same parliamentary term.
 
 ```yaml
-id: 77
+id: 78
 slug: citizens-initiative
 title: Citizens' initiative
 part: XI — Elections and Direct Democracy
@@ -2049,7 +2049,7 @@ initiative on its merits within six months and reply with reasons.
 ## Part XII — Public Finances
 
 ```yaml
-id: 78
+id: 79
 slug: public-finance-principles
 title: Principles of public finance
 part: XII — Public Finances
@@ -2063,7 +2063,7 @@ primary_sources:
     why: principles of taxation and budget
 hungarian_baseline: yes
 length: short
-cross_refs_out: [79, 80, 81, 82]
+cross_refs_out: [80, 81, 82, 83]
 cross_refs_in: []
 ```
 
@@ -2074,7 +2074,7 @@ or increases a public expenditure shall identify the resources to meet it, as
 verified under the procedure set out in law.
 
 ```yaml
-id: 79
+id: 80
 slug: state-budget-rules
 title: The state budget
 part: XII — Public Finances
@@ -2088,16 +2088,16 @@ primary_sources:
     why: clear annual budget cycle
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [43]
-cross_refs_in: [43, 78]
+cross_refs_out: [44]
+cross_refs_in: [44, 79]
 ```
 
 The Government prepares the draft state budget and the final accounts.
 Their adoption by the National Assembly follows the procedure set out in
-Article 43. Detailed rules are set out in law.
+Article 44. Detailed rules are set out in law.
 
 ```yaml
-id: 80
+id: 81
 slug: public-debt
 title: Public debt
 part: XII — Public Finances
@@ -2112,7 +2112,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: ["42a", 78, 100]
+cross_refs_in: [43, 79, 101]
 ```
 
 Public debt shall be maintained at a level consistent with sustainability
@@ -2121,7 +2121,7 @@ extraordinary circumstances are set out in a cardinal Act and require a
 qualified majority.
 
 ```yaml
-id: 81
+id: 82
 slug: national-bank
 title: The National Bank of Hungary
 part: XII — Public Finances
@@ -2136,7 +2136,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [78]
+cross_refs_in: [79]
 ```
 
 The National Bank of Hungary is the central bank of the State. It is
@@ -2145,7 +2145,7 @@ conformity with the obligations of Hungary under European Union law. The Bank
 may not finance public expenditure.
 
 ```yaml
-id: 82
+id: 83
 slug: state-audit-office
 title: The State Audit Office
 part: XII — Public Finances
@@ -2166,7 +2166,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [78]
+cross_refs_in: [79]
 ```
 
 The State Audit Office is the supreme financial and audit body of the
@@ -2180,7 +2180,7 @@ the election threshold falls to three-fifths of all members.
 ## Part XIII — Independent Oversight Bodies
 
 ```yaml
-id: 83
+id: 84
 slug: commissioner-for-fundamental-rights
 title: The Commissioner for Fundamental Rights
 part: XIII — Independent Oversight Bodies
@@ -2208,7 +2208,7 @@ Commissioner remains in office until the successor takes office; after a
 year's vacancy the election threshold falls to three-fifths of all members.
 
 ```yaml
-id: 84
+id: 85
 slug: specialized-commissioners
 title: Specialized commissioners
 part: XIII — Independent Oversight Bodies
@@ -2223,7 +2223,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [12, "42a"]
+cross_refs_in: [12, 43]
 ```
 
 Specialized commissioners may be established by cardinal Act to protect
@@ -2232,7 +2232,7 @@ of nationalities, and the protection of personal data. They are independent
 in the exercise of their mandates.
 
 ```yaml
-id: 85
+id: 86
 slug: independent-regulatory-authorities
 title: Independent regulatory authorities
 part: XIII — Independent Oversight Bodies
@@ -2247,7 +2247,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: ["42a"]
+cross_refs_in: [43]
 ```
 
 Independent regulatory authorities may be established by cardinal Act for
@@ -2262,7 +2262,7 @@ single political force can determine an authority's decisions.
 ## Part XIV — National Defence and Emergency Powers
 
 ```yaml
-id: 86
+id: 87
 slug: armed-forces-and-defence
 title: The armed forces and national defence
 part: XIV — National Defence and Emergency Powers
@@ -2276,8 +2276,8 @@ primary_sources:
     why: clear principles for national defence
 hungarian_baseline: yes
 length: short
-cross_refs_out: [87, 88]
-cross_refs_in: [57]
+cross_refs_out: [88, 89]
+cross_refs_in: [58]
 ```
 
 The armed forces serve the defence of Hungary, the protection of its
@@ -2285,7 +2285,7 @@ territory, sovereignty, and population, and the fulfilment of Hungary's
 international obligations. They are subject to civilian command.
 
 ```yaml
-id: 87
+id: 88
 slug: declaration-of-states-of-exception
 title: Declaration of states of exception
 part: XIV — National Defence and Emergency Powers
@@ -2299,8 +2299,8 @@ primary_sources:
     why: graduated parliamentary controls; Joint Committee design as fall-back; non-derogable rights floor
 hungarian_baseline: partial
 length: long
-cross_refs_out: [88, 89, 90]
-cross_refs_in: [24, "42a", 49, 57, 86, 88, 95, 100]
+cross_refs_out: [89, 90, 91]
+cross_refs_in: [24, 43, 50, 58, 87, 89, 96, 101]
 ```
 
 The National Assembly may declare a state of war, a state of emergency, or
@@ -2311,7 +2311,7 @@ President may declare a temporary state of exception, which lapses unless
 confirmed within fifteen days by the same two-thirds majority.
 
 ```yaml
-id: 88
+id: 89
 slug: powers-during-state-of-exception
 title: Powers during a state of exception
 part: XIV — National Defence and Emergency Powers
@@ -2325,19 +2325,19 @@ primary_sources:
     why: parliament continues in session; no dissolution
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [24, 87, 89]
-cross_refs_in: [24, "42a", 86, 87]
+cross_refs_out: [24, 88, 90]
+cross_refs_in: [24, 43, 87, 88]
 ```
 
 During a state of exception, the Government may, on the basis of the cardinal
-Act provided for in Article 87, take measures necessary to
+Act provided for in Article 88, take measures necessary to
 address the emergency, including measures limiting fundamental rights as
 permitted by Article 24. The non-derogable rights set out in Article 24 may
 not be suspended. The National Assembly may not be dissolved during a state
 of exception.
 
 ```yaml
-id: 89
+id: 90
 slug: limitations-and-oversight-during-state-of-exception
 title: Limitations and oversight during a state of exception
 part: XIV — National Defence and Emergency Powers
@@ -2352,7 +2352,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: ["42a", 87, 88]
+cross_refs_in: [43, 88, 89]
 ```
 
 The Constitutional Court continues to exercise its full jurisdiction during
@@ -2362,7 +2362,7 @@ Constitutional Court decides on the review of a declaration as a priority
 matter.
 
 ```yaml
-id: 90
+id: 91
 slug: termination-of-states-of-exception
 title: Termination of states of exception
 part: XIV — National Defence and Emergency Powers
@@ -2377,7 +2377,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: ["42a", 87]
+cross_refs_in: [43, 88]
 ```
 
 A state of exception terminates upon expiry of its term, upon decision of
@@ -2393,7 +2393,7 @@ continued by law.
 ## Part XV — International Relations and EU Membership
 
 ```yaml
-id: 91
+id: 92
 slug: international-law-domestic-order
 title: International law in the domestic legal order
 part: XV — International Relations and EU Membership
@@ -2407,15 +2407,15 @@ primary_sources:
     why: conformity with generally recognized rules
 hungarian_baseline: yes
 length: short
-cross_refs_out: [92]
-cross_refs_in: [44]
+cross_refs_out: [93]
+cross_refs_in: [45]
 ```
 
 The generally recognized rules of international law form part of the legal
 order of Hungary.
 
 ```yaml
-id: 92
+id: 93
 slug: international-treaties
 title: International treaties
 part: XV — International Relations and EU Membership
@@ -2430,7 +2430,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [44, 91]
+cross_refs_in: [45, 92]
 ```
 
 International treaties ratified by Hungary form part of its legal order and
@@ -2438,7 +2438,7 @@ have precedence over conflicting ordinary law, in accordance with their
 terms.
 
 ```yaml
-id: 93
+id: 94
 slug: european-union-membership
 title: Membership of the European Union
 part: XV — International Relations and EU Membership
@@ -2453,7 +2453,7 @@ primary_sources:
 hungarian_baseline: yes
 length: long
 cross_refs_out: []
-cross_refs_in: ["42a", 44]
+cross_refs_in: [43, 45]
 ```
 
 Hungary participates in the European Union for the purpose of the common
@@ -2464,7 +2464,7 @@ out in a cardinal Act. Transfer of further competences requires the consent
 of the National Assembly by a two-thirds majority.
 
 ```yaml
-id: 94
+id: 95
 slug: international-cooperation
 title: International cooperation
 part: XV — International Relations and EU Membership
@@ -2491,7 +2491,7 @@ of the environment.
 ## Part XVI — Amendment of the Constitution
 
 ```yaml
-id: 95
+id: 96
 slug: amendment-procedure
 title: Initiative and procedure for amendment
 part: XVI — Amendment of the Constitution
@@ -2508,7 +2508,7 @@ primary_sources:
     why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [38, 42, "42a", 87, 96]
+cross_refs_out: [38, 42, 43, 88, 97]
 cross_refs_in: []
 ```
 
@@ -2516,17 +2516,17 @@ This Constitution may be amended on the initiative of the President, the
 Government, or one-fifth of the members of the National Assembly. An
 amendment requires adoption by a two-thirds majority of all members of the
 National Assembly in two successive readings separated by at least sixty
-days. Where an amendment affects the provisions enumerated in Article 96
-(other than to extend their protection), or alters this Article 95, or alters
+days. Where an amendment affects the provisions enumerated in Article 97
+(other than to extend their protection), or alters this Article 96, or alters
 Article 38 (electoral system), or extends the matters reserved to a cardinal
-Act under Article 42a, it shall in addition be submitted to a national
+Act under Article 43, it shall in addition be submitted to a national
 referendum and is adopted only if approved by a majority of the valid votes
 and by at least one-third of all registered voters. No amendment may be
 initiated or adopted during a state of exception. An adopted amendment is
 promulgated under Article 42, after the referendum where one is required.
 
 ```yaml
-id: 96
+id: 97
 slug: material-limits-on-amendment
 title: Material limits on amendment
 part: XVI — Amendment of the Constitution
@@ -2541,7 +2541,7 @@ primary_sources:
 hungarian_baseline: no
 length: short
 cross_refs_out: []
-cross_refs_in: [76, 95]
+cross_refs_in: [77, 96]
 ```
 
 The provisions of this Constitution concerning human dignity, the rule of
@@ -2557,7 +2557,7 @@ subject enjoys under this Constitution.
 ## Part XVII — Final and Transitional Provisions
 
 ```yaml
-id: 97
+id: 98
 slug: entry-into-force-and-repeal
 title: Entry into force and repeal of the Fundamental Law of 2011
 part: XVII — Final and Transitional Provisions
@@ -2580,7 +2580,7 @@ and no later than one year after its promulgation. On that date the
 Fundamental Law of Hungary of 2011 and its amendments cease to have effect.
 
 ```yaml
-id: 98
+id: 99
 slug: continuity-of-legislation
 title: Continuity of legislation
 part: XVII — Final and Transitional Provisions
@@ -2602,7 +2602,7 @@ Laws and other legal acts in force on the date this Constitution enters
 into force remain in force to the extent that they are not contrary to it.
 
 ```yaml
-id: 99
+id: 100
 slug: continuity-of-institutions
 title: Continuity of institutions and officeholders
 part: XVII — Final and Transitional Provisions
@@ -2626,7 +2626,7 @@ this Constitution, whichever is sooner. The procedures of this Constitution
 apply to all elections and appointments occurring after its entry into force.
 
 ```yaml
-id: 100
+id: 101
 slug: transitional-measures
 title: Transitional measures
 part: XVII — Final and Transitional Provisions
@@ -2643,7 +2643,7 @@ primary_sources:
     why: institutional bridging plus deadlines
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [38, 47, 65, 66, 72, 80, 87]
+cross_refs_out: [38, 48, 66, 67, 73, 81, 88]
 cross_refs_in: []
 ```
 
@@ -2652,11 +2652,11 @@ existing on the day this Constitution enters into force are set out in a
 transitional constitutional Act adopted with the same majority required for
 the adoption of this Constitution. The transitional constitutional Act shall
 provide for the staggered first appointments to the Constitutional Court
-(Articles 65 and 66), the first election of the President under this
-Constitution (Article 47), the first general election of the National
+(Articles 66 and 67), the first election of the President under this
+Constitution (Article 48), the first general election of the National
 Assembly (Article 38), and the bridging of laws in force that are directed at
-a single named local community (Article 72). It shall also provide for the
+a single named local community (Article 73). It shall also provide for the
 review, for conformity with this Constitution, of the cardinal Acts in force
-on that day; the cardinal Acts that Articles 80 and 87 require are confirmed
+on that day; the cardinal Acts that Articles 81 and 88 require are confirmed
 or replaced before entry into force, and any Act not confirmed within the
 period it fixes ceases to have effect.

@@ -1,0 +1,130 @@
+# Drafting brief — Article 76: Electoral administration and constituency delimitation
+
+This brief serves a targeted draft or re-draft of one article. For batch
+work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
+
+---
+
+## Task
+
+Draft **Article 76: Electoral administration and constituency delimitation** of the proposed Hungarian constitution.
+
+This article belongs to Part XI — Elections and Direct Democracy. Current file status: **draft-v2**
+(write your output at this status or bump it by one; never regress it).
+
+### Required reading (in this exact order, before writing any prose)
+
+1. `CLAUDE.md` — project conventions
+2. `research/PLAN.md` — overall research plan
+3. `research/STYLE.md` — drafting style guide
+4. `research/SKELETON.md` — full article outline; locate this article and
+   confirm the summary and metadata are still current
+5. `research/GLOSSARY.md` — defined terms
+6. `research/DECISIONS.md` — prior decisions that constrain this article
+7. `research/CROSS-REFS.md` — what this article references and is referenced by
+8. `research/HANDOFF.md` — current project state
+9. `research/topics/hungarian-baseline.md` — Hungarian constitutional history
+10. The topic research files (first pass AND the pass-2 quantitative
+    complement where it exists):
+    - `research/topics/elections-and-referenda.md`
+    - `research/topics/elections-and-referenda-pass2.md`
+    - `research/topics/ombudsman-and-oversight-bodies.md`
+    - `research/topics/ombudsman-and-oversight-bodies-pass2.md`
+11. The drafted articles this article references (and, when re-drafting, the
+    article's own current file in `articles/`):
+    - `articles/38-*.md` (Article 38)
+
+### Primary source constitutions (per SKELETON.md)
+
+- PT, Article 113: independent electoral commission
+- PL, Article 100, 101: independent administration plus electoral disputes
+- IE, Article Constituency Commission Act (statutory floor, constitutionalised): independent boundary commission (PLAN §7 watchlist)
+- NL, Article 53: independent constituency design within parliamentary control
+
+### Hungarian baseline use
+
+Hungarian tradition partially informs this article. Take
+what is workable from the baseline; supplement with the
+primary source constitutions listed above.
+
+### Skeleton summary for this article
+
+> Elections and referenda are administered by an independent National Election Commission. The Commission's composition guarantees its independence from political authorities, as set out in a cardinal Act. The drawing of constituency boundaries is conducted by an independent Boundary Commission established under the same Act, on the basis of population and territorial-coherence criteria fixed by this Constitution. Any cardinal Act regulating the electoral system, including constituency boundaries, takes effect no earlier than one year after its promulgation; it may not be amended within twelve months before a general election. The same cycle lock applies to a law regulating local elections, relative to a local election.
+
+### Drafting instructions
+
+Draft the article in `articles/76-electoral-administration.md`. Begin the file with this YAML
+frontmatter (filled in by you):
+
+```yaml
+---
+article: 76
+title: Electoral administration and constituency delimitation
+part: XI — Elections and Direct Democracy
+primary_sources:
+  - country: PT
+    article: 113
+    why: independent electoral commission
+  - country: PL
+    article: 100, 101
+    why: independent administration plus electoral disputes
+  - country: IE
+    article: Constituency Commission Act (statutory floor, constitutionalised)
+    why: independent boundary commission (PLAN §7 watchlist)
+  - country: NL
+    article: 53
+    why: independent constituency design within parliamentary control
+hungarian_baseline_used: partial
+durability: constitutional electoral commission Defensible minority (20% EUw vs a 72% leave-to-law majority; zero repeals where adopted, net +29) — deliberate PLAN-7 fix (topic 09)
+references_articles: [38]
+referenced_by_articles: [43, 75]
+status: draft-v2
+---
+```
+
+Then the article text itself. Follow STYLE.md without exception. Use only
+defined terms from GLOSSARY.md (if you must introduce a new defined term,
+add it to GLOSSARY.md and document the choice in DECISIONS.md).
+
+Stay within the scope of the skeleton summary. If your drafting reveals that
+the summary is wrong or incomplete, do NOT silently expand the scope — flag
+the issue in HANDOFF.md and ask for a human decision before exceeding the
+summary.
+
+Work inline in this session — read everything yourself rather than
+delegating; the scaffolding files are the context that keeps 102 articles
+consistent.
+
+### Post-draft discipline (CRITICAL)
+
+After writing the article and before declaring completion:
+
+1. **Update `research/GLOSSARY.md`** if you introduced any new defined term.
+2. **Append to `research/DECISIONS.md`** any non-obvious drafting choice with
+   a one-sentence rationale.
+3. **Update `research/CROSS-REFS.md`** and the SKELETON edges if
+   cross-references shifted from the plan.
+4. **Update `research/HANDOFF.md`** with: what was just completed, what should
+   come next, and any concerns flagged for human attention.
+5. **Run** `scripts/check-cross-refs.py` and
+   `scripts/assemble-constitution.py`; both must pass.
+
+Commit a first draft with `feat(article-76): draft Electoral administration and constituency delimitation`; commit a
+revision with `fix(article-76): <short summary of the change>`.
+
+### Self-review pass
+
+Before declaring done, re-read the article and verify:
+- It does not contradict any existing article in `articles/`
+- It uses only terms in `GLOSSARY.md`
+- It does not invalidate Hungarian ordinary law that should reasonably survive
+- Tone and structure match the examples in `STYLE.md`
+- It is free of provisions on the "avoid contentious" list in `DECISIONS.md`
+
+---
+
+## Output
+
+- Primary output file: `articles/76-electoral-administration.md`
+- Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
+- Confirm completion by printing: "Article 76 complete: Electoral administration and constituency delimitation"

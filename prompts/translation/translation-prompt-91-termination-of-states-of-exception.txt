@@ -1,0 +1,118 @@
+# Translation brief — Article 91: Termination of states of exception
+
+## Task
+
+Translate **Article 91 (Termination of states of exception)** into Hungarian, producing
+`translation/91-termination-of-states-of-exception.md`.
+
+### Required reading (in this order)
+
+1. `research/STYLE-HU.md` — the translation style guide (binding)
+2. `research/GLOSSARY.md` — the Hungarian column is the binding terminology
+3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
+4. The article's entries in `research/DECISIONS.md` (search "Article 91")
+   — they explain wording choices the translation must not flatten
+5. The English original, embedded below (status: draft-v3)
+
+### Output
+
+`translation/91-termination-of-states-of-exception.md` — frontmatter copied from the original plus
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
+English structure exactly (same paragraphs, same items). Commit:
+`feat(translation-91): translate Termination of states of exception`.
+
+### Discipline
+
+- GLOSSARY Hungarian column is authoritative; to change a term, change the
+  GLOSSARY first in a separate commit.
+- Where the 1989 and 2011 texts diverge, PLAN §6b(3) decides (1989 for
+  politicised framings; 2011 for technical modernity).
+- Log any grammar-forced sentence split in the commit message.
+
+---
+
+## GLOSSARY terminology (English → Hungarian)
+
+| English | Hungarian |
+|---|---|
+| Hungary | Magyarország |
+| the State | az Állam |
+| the People | a nemzet |
+| this Constitution | ez az Alkotmány |
+| the Republic | a Köztársaság |
+| the Government | a Kormány |
+| the National Assembly | az Országgyűlés |
+| the President of the Republic | a Köztársasági Elnök |
+| the Prime Minister | a Miniszterelnök |
+| Minister | miniszter |
+| the Constitutional Court | az Alkotmánybíróság |
+| justice | alkotmánybíró |
+| the Curia | a Kúria |
+| the Public Prosecution Service | az Ügyészség |
+| the Prosecutor General | a Legfőbb Ügyész |
+| the National Bank of Hungary | a Magyar Nemzeti Bank |
+| the State Audit Office | az Állami Számvevőszék |
+| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the National Council of the Judiciary | az Országos Bírói Tanács |
+| the National Election Commission | a Nemzeti Választási Bizottság |
+| Hungarian citizen | magyar állampolgár |
+| person | személy |
+| fundamental right | alapvető jog |
+| cardinal Act | sarkalatos törvény |
+| ordinary law | törvény |
+| transitional constitutional Act | átmeneti alkotmányerejű törvény |
+| state of exception | különleges jogrend |
+| referendum | népszavazás |
+| legislative initiative | törvénykezdeményezés |
+| local self-government | helyi önkormányzat |
+| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| nationalities living in Hungary | a Magyarországon élő nemzetiségek |
+| municipality | település |
+| county | megye |
+| Boundary Commission | Választókerületi Bizottság |
+| registered voter | választópolgár |
+| political group | képviselőcsoport |
+| general election | általános választás |
+| national assets | nemzeti vagyon |
+| promulgation | kihirdetés |
+| proclamation | kihirdetési nyilatkozat |
+
+---
+
+## English original (translate this; do not edit it here)
+
+````markdown
+---
+article: 91
+title: Termination of states of exception
+part: XIV — National Defence and Emergency Powers
+primary_sources:
+  - country: ES
+    article: 116(2)-(4)
+    why: clear durations with renewal procedures
+  - country: PT
+    article: 19(5)
+    why: maximum duration and renewal limits
+hungarian_baseline_used: partial
+durability: no-dissolution rule 42% EUw bordering Mainstream (one genuine peer repeal); the electoral moratorium uncoded (PL model) (topic 10)
+references_articles: []
+referenced_by_articles: [43, 88]
+status: draft-v3
+---
+
+## Article 91 — Termination of states of exception
+
+(1) A state of exception terminates upon the expiry of its declared term, upon
+the decision of the National Assembly, or when the conditions justifying it
+cease.
+
+(2) A state of exception may be prolonged only by a new declaration, adopted in
+the same manner as the first.
+
+(3) No general election, local election, or referendum may be held during a
+state of exception or within ninety days after its termination. An electoral
+term that would expire in that period is extended until the election is held.
+
+(4) Measures taken during a state of exception cease to have effect on its
+termination, unless specifically continued by law.
+````

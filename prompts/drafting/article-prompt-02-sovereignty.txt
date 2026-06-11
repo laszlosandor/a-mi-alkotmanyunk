@@ -32,7 +32,7 @@ This article belongs to Part I — Foundational Provisions. Current file status:
     - `research/topics/structure-of-government-separation-of-powers-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/76-*.md` (Article 76)
+    - `articles/77-*.md` (Article 77)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -69,7 +69,7 @@ primary_sources:
     why: supreme power vested in the Nation; exercised directly or through representatives
 hungarian_baseline_used: full
 durability: Mainstream; popular sovereignty coding gap — anti-appropriation limb uncoded (topic 01)
-references_articles: [76]
+references_articles: [77]
 referenced_by_articles: [1]
 status: draft-v1
 ---

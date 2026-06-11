@@ -1,0 +1,39 @@
+---
+article: 51
+title: Countersignature and accountability
+part: VI — The President of the Republic
+primary_sources:
+  - country: DE
+    article: 58
+    why: countersignature rule with enumerated exceptions
+  - country: IT
+    article: 89
+    why: countersignature requirement with named exceptions
+hungarian_baseline_used: full
+durability: countersignature uncoded (zero codebook hits); first-pass governs (topics 04/06)
+references_articles: []
+referenced_by_articles: [50]
+status: draft-v1
+---
+
+## Article 51 — Countersignature and accountability
+
+(1) An act of the President of the Republic is valid only with the countersignature
+of the Prime Minister or of the responsible Minister.
+
+(2) Countersignature is not required for the President's own acts of constitutional
+guardianship, namely:
+
+(a) proposing or appointing the Prime Minister;
+
+(b) dissolving the National Assembly;
+
+(c) returning a law to the National Assembly, or referring it to the
+Constitutional Court;
+
+(d) convening the National Assembly in extraordinary session; and
+
+(e) addressing the National Assembly.
+
+(3) By countersigning, the Prime Minister or the responsible Minister assumes
+responsibility for the act before the National Assembly.

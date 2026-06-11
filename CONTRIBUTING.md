@@ -86,7 +86,7 @@ Ha teljesen új cikkelyt szeretnél javasolni:
 2. Kattints az **„Add file"** gombra (jobb oldal, a ceruza közelében)
 3. Válaszd: **„Create new file"**
 4. A fájlnév mezőbe írd be a fájl nevét a mappa megadásával együtt, pl.:
-   `articles/101-uj-cikkely-javaslat.md` (a tervezet 102 cikkelye már elkészült —
+   `articles/102-uj-cikkely-javaslat.md` (a tervezet preambuluma és 101 cikkelye már elkészült —
    új cikkely javaslata előtt nyiss Issue-t, hogy megbeszélhessük a helyét)
 5. Az alatta lévő nagy mezőbe írd a tartalmat (Markdown formátumban)
 

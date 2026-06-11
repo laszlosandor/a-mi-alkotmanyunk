@@ -98,8 +98,8 @@ primary_sources:
     why: non-derogable rights floor
 hungarian_baseline_used: partial
 durability: uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)
-references_articles: [7, 9, 13, 21, 87, 88]
-referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 88]
+references_articles: [7, 9, 13, 21, 88, 89]
+referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 89]
 status: draft-v2
 ---
 
@@ -112,8 +112,8 @@ limiting a fundamental right shall apply generally and not to a single case.
 
 (2) The essential content of a fundamental right may not be restricted.
 
-(3) No state of exception declared under Article 87, and no exercise of
-emergency powers under Article 88, may suspend or limit:
+(3) No state of exception declared under Article 88, and no exercise of
+emergency powers under Article 89, may suspend or limit:
 
 (a) human dignity, under Article 7;
 
