@@ -132,7 +132,7 @@ it. Laws and other legal acts inconsistent with this Constitution have no force.
 ```yaml
 id: 4
 slug: national-symbols-and-capital
-title: National symbols, capital, and official holidays
+title: National symbols, capital, and national holidays
 part: I — Foundational Provisions
 topics: [preamble-and-state-identity, misc-provisions]
 primary_sources:

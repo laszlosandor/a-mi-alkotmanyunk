@@ -1,4 +1,4 @@
-# Drafting brief — Article 4: National symbols, capital, and official holidays
+# Drafting brief — Article 4: National symbols, capital, and national holidays
 
 This brief serves a targeted draft or re-draft of one article. For batch
 work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
@@ -7,9 +7,9 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 ## Task
 
-Draft **Article 4: National symbols, capital, and official holidays** of the proposed Hungarian constitution.
+Draft **Article 4: National symbols, capital, and national holidays** of the proposed Hungarian constitution.
 
-This article belongs to Part I — Foundational Provisions. Current file status: **draft-v1**
+This article belongs to Part I — Foundational Provisions. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -59,7 +59,7 @@ frontmatter (filled in by you):
 ```yaml
 ---
 article: 4
-title: National symbols, capital, and official holidays
+title: National symbols, capital, and national holidays
 part: I — Foundational Provisions
 primary_sources:
   - country: FR
@@ -75,7 +75,7 @@ hungarian_baseline_used: full
 durability: state symbols the most within-system-durable pattern (never repealed in a living system); holidays uncoded (topic 16)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 
@@ -106,7 +106,7 @@ After writing the article and before declaring completion:
 5. **Run** `scripts/check-cross-refs.py` and
    `scripts/assemble-constitution.py`; both must pass.
 
-Commit a first draft with `feat(article-4): draft National symbols, capital, and official holidays`; commit a
+Commit a first draft with `feat(article-4): draft National symbols, capital, and national holidays`; commit a
 revision with `fix(article-4): <short summary of the change>`.
 
 ### Self-review pass
@@ -124,4 +124,4 @@ Before declaring done, re-read the article and verify:
 
 - Primary output file: `articles/04-national-symbols-and-capital.md`
 - Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
-- Confirm completion by printing: "Article 4 complete: National symbols, capital, and official holidays"
+- Confirm completion by printing: "Article 4 complete: National symbols, capital, and national holidays"
