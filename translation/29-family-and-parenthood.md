@@ -24,6 +24,6 @@ translation_status: hu-v1
 
 (2) Védelemben részesül a szülők joga és kötelessége, hogy gyermekeiket
 neveljék és róluk gondoskodjanak. E kérdésekben a gyermeknek a 30. cikk
-szerinti mindenek felett álló érdeke az elsődleges szempont.
+szerinti mindenek felett álló érdeke elsődleges szempont.
 
 (3) A házasság és a családi kapcsolatok formáit törvény határozza meg.
