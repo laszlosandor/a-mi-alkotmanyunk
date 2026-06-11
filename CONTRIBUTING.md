@@ -193,7 +193,7 @@ Az Issue egy nyilvános vitaszál. Akkor nyiss Issue-t, ha:
 
 ### Hivatkozások
 
-- Minden új vagy módosított cikkely esetén jelöld meg a forrást a fájl elején lévő `inspired_by` blokkban
+- Minden új vagy módosított cikkely esetén jelöld meg a forrást a fájl elején lévő `primary_sources` blokkban
 - Ha egy külföldi alkotmányból veszel át gondolatot, add meg az ország nevét és az alkotmány évszámát
 
 ### Mit előnyben részesítünk
