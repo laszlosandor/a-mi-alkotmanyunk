@@ -20,10 +20,10 @@ translation_status: hu-v1
 
 ## 2. cikk — A szuverenitás és a közhatalom forrása
 
-(1) A szuverenitás a Népé.
+(1) A szuverenitás a nemzeté.
 
-(2) A Nép a szuverenitását közvetlenül, a 76. cikk szerinti népszavazás útján,
-valamint közvetve, választott képviselői útján gyakorolja.
+(2) A nemzet a szuverenitását közvetlenül, a 76. cikk szerinti népszavazás
+útján, valamint közvetve, választott képviselői útján gyakorolja.
 
 (3) A szuverén hatalom gyakorlását egyetlen szerv vagy személy sem
 sajátíthatja ki.
