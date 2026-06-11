@@ -8,16 +8,18 @@ at the end of every session. Dated history lives in
 
 ## 📌 PINNED — next steps
 
-1. **Hungarian translation phase IN PROGRESS** (PLAN §6) on the
-   `translation` branch. Done 2026-06-10: GLOSSARY Hungarian column settled
-   (RUNNER step 1; one correction — választópolgár); **Parts I–III
-   translated (Articles 1–32, waves 1–6)**, one commit per article;
-   `check-cross-refs.py` layer 9 (translation mirror) added and clean;
-   consistency log `research/reviews/translation-consistency-2026-06-10.md`
-   is **binding for later waves** (15 carried-forward choices). **Next:
-   Part IV (33–36), then V–XVII in drafting order; Preamble last.** Then:
-   `assemble-constitution.py --hu`; bilingual review wave; civic-edition
-   companion alongside.
+1. **Hungarian translation hu-v1 COMPLETE** (PLAN §6) on the `translation`
+   branch (2026-06-10/11): all **102 units translated** (waves 1–22, one
+   commit per article; Preamble last per RUNNER). GLOSSARY Hungarian column
+   settled first (one correction — választópolgár); `check-cross-refs.py`
+   layer 9 (translation mirror) guards the corpus — clean at 102/102;
+   `alkotmany.md` assembled via the new `assemble-constitution.py --hu`.
+   The consistency log (24 binding rendering choices) is
+   `research/reviews/translation-consistency-2026-06-10.md`. **Next: the
+   bilingual review wave (RUNNER step 4) — does every Hungarian paragraph
+   carry exactly the English normative content? → hu-v2.** Then the
+   civic-edition companion (Hungarian-first), and merge `translation` →
+   `main`.
 2. **Final consolidation (once, immediately before adoption):** renumber 42a
    away; define "cardinal Act" before first use; re-run
    `scripts/check-cross-refs.py`, `scripts/assemble-constitution.py`,
@@ -37,11 +39,15 @@ flags → 19 triage decisions → the CS-9 micro-round incl. separation of
 powers entering the Article 96 core). Statuses run draft-v1…v4; every
 choice is in DECISIONS; `constitution.md` is generated, never hand-edited.
 
-**Hungarian translation (2026-06-10):** Parts I–III done (32/102 units,
-`translation/01…32`, all `hu-v1`). Terminology authority: settled GLOSSARY +
-the dated consistency log in `research/reviews/`. The checker's layer 9
-guards the mirror (file-for-file, `translated_from` staleness, paragraph
-markers). English text stayed frozen — no English-side defects found so far.
+**Hungarian translation (2026-06-10/11):** hu-v1 complete — all 102 units
+in `translation/`, master document `alkotmany.md` generated, never
+hand-edited. Terminology authority: settled GLOSSARY + the dated
+consistency log in `research/reviews/` (24 binding choices). The checker's
+layer 9 guards the mirror (file-for-file, `translated_from` staleness,
+paragraph markers); it caught one phantom-marker line-wrap during the run.
+English text stayed frozen — no English-side defects found (one cosmetic
+note logged: Article 4 title "official holidays" vs body "national
+holidays").
 
 **Verification state:** mechanical cross-references clean at every layer;
 the ~10 load-bearing pass-2 statistics re-derived by

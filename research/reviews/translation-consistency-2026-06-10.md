@@ -13,11 +13,29 @@ STYLE-HU §7 after each wave; one dated file per session, extended per wave.
 | 4 | 19–24 | II — Fundamental Rights and Freedoms |
 | 5 | 25–28 | III — Social, Economic, and Cultural Rights |
 | 6 | 29–32 | III — Social, Economic, and Cultural Rights |
+| 7 | 33–36 | IV — Duties and Citizenship |
+| 8 | 37–41 | V — The National Assembly |
+| 9 | 42, 42a, 43–46 | V — The National Assembly |
+| 10 | 47–51 | VI — The President of the Republic |
+| 11 | 52–58 | VII — The Government |
+| 12 | 59–64 | VIII — The Judiciary |
+| 13 | 65–69 | IX — The Constitutional Court |
+| 14 | 70–73 | X — Local Self-Government |
+| 15 | 74–77 | XI — Elections and Direct Democracy |
+| 16 | 78–82 | XII — Public Finances |
+| 17 | 83–85 | XIII — Independent Oversight Bodies |
+| 18 | 86–90 | XIV — National Defence and Emergency Powers |
+| 19 | 91–94 | XV — International Relations and EU Membership |
+| 20 | 95–96 | XVI — Amendment of the Constitution |
+| 21 | 97–100 | XVII — Final and Transitional Provisions |
+| 22 | Preamble | (last, per RUNNER) |
 
-Mechanical state after wave 6: `scripts/check-cross-refs.py` clean — 102
-units, 32 translated (Parts I–III complete), layers 1–9 (incl. the new
-translation layer: mirror, staleness, schema, heading, paragraph markers)
-all consistent.
+Final mechanical state (2026-06-11): `scripts/check-cross-refs.py` clean —
+**102 units, 102 translated**, layers 1–9 (incl. the translation layer:
+mirror, staleness, schema, heading, paragraph markers) all consistent.
+`alkotmany.md` assembled by `scripts/assemble-constitution.py --hu`.
+Layer 9 caught one real defect during the run (a line-wrap in 42(5) that
+created a phantom paragraph marker) — fixed before commit.
 
 ## Terminology checks run (grep over `translation/*.md`)
 
@@ -50,7 +68,11 @@ all consistent.
    eléréséhez szükséges és azzal arányos" — the 1989 8. § register,
    "szükségességi-arányossági teszt") and attributive "necessary for"
    (30(1) "a jólétéhez szükséges gondoskodáshoz és védelemhez" — the
-   1989 67. §/2011 XVI anchor phrase). Nothing else.
+   1989 67. §/2011 XVI anchor phrase). Waves 7–21 added two more attributive
+   uses of the same kind: 73(2) "az ellátásához szükséges forrásokat" and
+   88(1) "a veszély elhárításához szükséges intézkedéseket" (where
+   "szükséges…arányos" is the substantive emergency-proportionality pair).
+   Nothing else.
 2. **"this Constitution" inflection** per the settled GLOSSARY convention:
    "Ez az Alkotmány" in subject position (3(1)); plain "az Alkotmány"
    (capital A) in oblique cases (1(3), 3(3)–(5), 16(2), 24(1), 24(4)).
@@ -107,6 +129,46 @@ all consistent.
     környezetben kárt okoz, viseli a helyreállítás költségét" (adapted
     2011 XXI(2); 32(3)); "Mindenkinek joga van az egészséges környezethez"
     (1989 18. § = 2011 XXI(1); 32(2)).
+
+## Deliberate choices, waves 7–22 (institutional parts; binding)
+
+16. **"42/A. cikk"** is the Hungarian rendering of "Article 42a" — the
+    statutory convention for inserted articles; the filename stays `42a-`.
+17. **States of exception keep the established names** (87(1)): state of
+    war → "hadiállapot", state of emergency → "szükségállapot", state of
+    natural disaster → "veszélyhelyzet" (the 2011 triad, which the draft's
+    three-tier structure matches; "veszélyhelyzet" is the lay-readable
+    disaster tier).
+18. **1989/2011 institutional anchors used verbatim**: "tetten érik"
+    (39(2), flagrante delicto, 1989 20. §); "házszabály" (40, 45);
+    "alakuló ülés" (46(1)); "az egyéni kegyelmezés jogát" (49(1)(f) =
+    1989 30. § (1) k); "ellenjegyzés" (50); "konstruktív bizalmatlansági
+    indítvány" (56 title; 1989 39/A. § mechanics); "zárszámadás" (79);
+    "ítélőtábla" (60(1)); "vizsgálóbizottság" (41); "interpelláció" (45(2));
+    "alkotmányjogi panasz" (68); "különvélemény"/"párhuzamos indokolás"
+    (69(3), AB-statute terms); "soron kívül" (42(4), 89(4): priority
+    matter); "hatályát veszti" (69(2), 90(4), 97(2), 100(3): ceases to
+    have effect); "teherbíró képesség szerint" (36(2), 78(2) = 2011 XXX);
+    "népi kezdeményezés" (77 title, the 1989 term).
+19. **47(1) "the unity of the nation" → "a nemzet egységét"** — here the
+    English itself says *nation* (not *the People*), and "kifejezi a nemzet
+    egységét" is the unbroken 1989/2011 head-of-state formula; the
+    civic-subject rule (GLOSSARY: a Nép) is not in play.
+20. **"megbízatás" carries mandate/term-of-office uniformly** (members 37,
+    39; President 48; Prosecutor General 63(4); justices 66; Commissioner
+    83(2)); "tisztség" is the *office* itself (vacancy: 48(2), 53(1)).
+21. **Coined institutions stay GLOSSARY-coined**: Választókerületi
+    Bizottság (75(2)); átmeneti alkotmányerejű törvény (100); kihirdetési
+    nyilatkozat (97(1)).
+22. **Body-text headings translate the office, not the person**: "Az
+    Országgyűlés Elnöke" only as the defined office (40(1), 42(5), 48(2),
+    87(4)); the presiding-officer sense never paraphrased.
+23. **Numbers written out as in the English**: százkilencvenkilenc (37(2)),
+    kétszázezer/százezer választópolgár (76, 77), öthatod (39(3)),
+    háromötöd (62(2), 66(6), 82(5), 83(5)), kilenc év (63(4), 82(3)).
+24. **Preamble**: civic enacting subject "Mi, Magyarország polgárai";
+    closing performative "elfogadjuk ezt az Alkotmányt"; participial
+    clause chain mirrors the English semicolon structure one-for-one.
 
 ## English-side flags (translation does NOT edit `articles/`)
 
