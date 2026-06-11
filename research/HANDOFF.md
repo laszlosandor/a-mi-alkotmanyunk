@@ -8,63 +8,72 @@ at the end of every session. Dated history lives in
 
 ## 📌 PINNED — next steps
 
-1. **Hungarian translation phase COMPLETE at hu-v2** (PLAN §6; merged to
-   `main` via PR #21, 2026-06-11). All 102 units translated (waves 1–22),
-   bilingual-reviewed pair by pair (5 exactness fixes —
-   `research/reviews/bilingual-review-2026-06-11.md`), and the
-   **civic-edition companion delivered** (`kozertheto-kiadas.md`, the
-   persona-D commission). Owner terminology round applied: "the People" =
-   "a nemzet" (supersedes "a Nép"); Article 4 says "national holidays" in
-   both languages. Terminology authority: GLOSSARY + the two dated review
-   files. Tooling: checker layer 9 (translation mirror),
-   `assemble-constitution.py --hu` → `alkotmany.md`.
-2. **Possible next for the translation layer:** hu-final pass with a native
-   legal proofreader; re-run adversarial T-10 if translation-driven changes
-   accumulate (none so far beyond the logged fixes).
-3. **Final consolidation (once, immediately before adoption):** renumber 42a
-   away; define "cardinal Act" before first use; re-run
-   `scripts/check-cross-refs.py`, `scripts/assemble-constitution.py` (both
-   modes), `scripts/generate-article-prompts.py`; sync `translation/` and
-   `kozertheto-kiadas.md` to the renumbering.
-4. **Before going public:** run `scripts/strip-history.sh` (restricted data
-   in early git history — destructive, force-pushes; read the script first).
+1. **Website build is the CURRENT phase.** `site/ARCHITECTURE.md`
+   (revised 2026-06-11) and `site/DESIGN-SYSTEM.md` (new, the visual
+   authority) are ready. Next concrete steps, in order
+   (ARCHITECTURE §12): confirm the domain (`amialkotmanyunk.hu` is the
+   working candidate; ten alternatives in the owner's private
+   worksheet), create the Cloudflare Pages project, scaffold Astro 5
+   under `site/`, build the Tekercs reader → article page + rail →
+   landing. Re-run the modern-web-guidance searches at implementation
+   time; consult DESIGN-SYSTEM before writing any CSS.
+2. **hu-final pass with a native legal proofreader** — unblocked (the
+   consolidation it waited for is done); the owner schedules it. After
+   it: re-run adversarial T-10 if translation-driven changes
+   accumulated.
+3. **Qubit launch post** — a full Hungarian draft sits in the owner's
+   private worksheet (numbers to refresh at publication). Publication
+   order: site live → repo public → post.
 
-(PR #20 merged 2026-06-10, PR #21 merged 2026-06-11; pins retired.)
+## Status (2026-06-11)
 
-## Status (2026-06-10)
+**Pre-adoption consolidation EXECUTED.** 42a → 43; old 43–100 → 44–101;
+102 units = Preamble + Articles 1–101, contiguous; "cardinal Act" now
+carries definitional pointers at its three pre-definition uses
+(38, 40, 41 → 43). Both language layers, all scaffolding, prompts,
+SOURCES, and both master documents migrated/regenerated;
+`check-cross-refs.py` clean (9 layers); a one-off HU prose↔frontmatter
+sweep returned 0 mismatches. Mapping recorded in
+`scripts/renumber-42a.py` + DECISIONS 2026-06-11. Historical research
+files keep their period numbering by design.
 
-**The English draft is complete and stable.** All 102 units (Preamble +
-Articles 1–100 + 42a) drafted in Batches 1–6; consistency-checked per wave;
-mechanically audited (`scripts/check-cross-refs.py` — clean); adversarially
-reviewed by seven personas; revised through three decision rounds (33 batch
-flags → 19 triage decisions → the CS-9 micro-round incl. separation of
-powers entering the Article 96 core). Statuses run draft-v1…v4; every
-choice is in DECISIONS; `constitution.md` is generated, never hand-edited.
+**Git history STRIPPED 2026-06-11** (`strip-history.sh` — restricted
+CSVs/PDFs removed from all history; every commit hash changed; the
+pre-strip bundle lives outside the repo). Old hashes quoted in dated
+notes refer to pre-strip history. Remote `translation` branch deleted
+(merged in PR #21). The repo is ready to go public once the site is up;
+for absolute certainty about cached objects on GitHub, recreating the
+repository fresh (or a GitHub Support GC request) remains an option.
 
-**Hungarian translation (2026-06-10/11):** complete at **hu-v2** — all 102
-units in `translation/`, bilingual-reviewed pair by pair; master document
-`alkotmany.md` and companion `kozertheto-kiadas.md` generated/delivered.
-Terminology authority: GLOSSARY (incl. the 2026-06-11 owner round:
-a nemzet; nemzeti ünnepek) + the consistency log (24 binding choices) +
-the bilingual-review log (5 fixes). The checker's layer 9 guards the
-mirror. The English text moved once, owner-instructed (Article 4 title →
-"national holidays", draft-v2); otherwise frozen, no defects found.
+**Register verification (owner round):** pre-1989 socialist
+constitutional language confirmed absent from both layers (marker
+sweep; DECISIONS 2026-06-11); it is a negative filter only. The
+sovereignty formula's 1789-Declaration lineage ("la Nation" →
+"a nemzeté") is recorded in DECISIONS.
 
-**Verification state:** mechanical cross-references clean at every layer;
-the ~10 load-bearing pass-2 statistics re-derived by
-`scripts/verify-pass2-claims.py` (see `research/reviews/`); adversarial
-verification of the revision rounds in
-`research/reviews/adversarial-verification-2026-06-10.md`.
+**Public-facing layer refreshed (2026-06-11):** README rewritten
+(literary register, "a mi alkotmányunk" branding, MI/mi wordmark
+concept); Hungarian GitHub Issue Forms added
+(`.github/ISSUE_TEMPLATE/` — javaslat/eszrevetel/hiba, blank issues
+off); STYLE-HU gained §8 (plain-language minimums from
+kozerthetofogalmazas.hu — binding for all companion/site copy);
+CONTRIBUTING field-name fix (`primary_sources`).
+
+**The English draft and the Hungarian layer remain complete and
+stable** (draft-v1…v4 / hu-v2; the consolidation was mechanical plus
+the three logged pointer insertions). Verification state as of
+2026-06-10 otherwise unchanged.
 
 ## Standing briefs
 
 - **Transitional constitutional Act checklist (six items)** — DECISIONS
-  2026-06-10 (single-community bridge; first NCJ composition; office-clock
-  staggering; continuity-over-renewal record; fiscal-rule and
-  states-of-exception cardinal Acts in force at entry).
-- **Adversarial round 2 queue** — T-10 (Speaker dual-hat in 87(4) when
-  acting as President); re-test after translation-driven changes, if any.
-- **Known deliberate minorities** — indirect presidential election (47),
-  constitutional electoral commission (75), eternity clause (96), cardinal
-  closed list (42a): logged in DECISIONS 2026-06-08; do not re-litigate
-  without new evidence.
+  2026-06-10 (single-community bridge; first NCJ composition;
+  office-clock staggering; continuity-over-renewal record; fiscal-rule
+  and states-of-exception cardinal Acts in force at entry).
+- **Adversarial round 2 queue** — T-10 (Speaker dual-hat in 88(4) when
+  acting as President); re-test after the hu-final pass if it changes
+  text.
+- **Known deliberate minorities** — indirect presidential election
+  (48), constitutional electoral commission (76), eternity clause
+  (97), cardinal closed list (43): logged in DECISIONS 2026-06-08
+  under the period numbering; do not re-litigate without new evidence.

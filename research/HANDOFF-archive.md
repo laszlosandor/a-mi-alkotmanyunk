@@ -1163,3 +1163,50 @@ convergent clusters (see the section above). Next actions, in order:
 If revising the structure further: edit `research/SKELETON.md`, then re-run
 `python scripts/generate-article-prompts.py` to regenerate the per-article
 prompts.
+
+---
+
+## 2026-06-11 — Consolidation, register verification, public-layer refresh, history strip
+
+**Owner session (regroup + execute).** The pre-adoption consolidation was
+executed: 42a → 43, old 43–100 → 44–101 (`scripts/renumber-42a.py`; two
+sequential-regex overlap defects — HU "42/A. cikk" and dash-range second
+endpoints double-shifting — caught and corrected in-session); "cardinal
+Act" received definitional pointers at its three pre-definition uses
+(38, 40, 41 → 43, EN+HU, edges synced). Checker clean on all nine layers;
+a one-off Hungarian prose↔frontmatter sweep returned zero mismatches.
+
+**Register question settled and verified** (the owner corrected an
+ambiguous session memory): pre-1989 socialist constitutional language is
+a negative filter only — never a source. Marker sweeps clean in both
+languages; the sovereignty formula's lineage (1789 Declaration Art. 3,
+"la Nation" → "a nemzeté") recorded in DECISIONS with the Élysée
+translation as witness.
+
+**Public-facing layer:** README rewritten in a literary register under
+the "a mi alkotmányunk" branding (MI/mi double reading); Hungarian Issue
+Forms added (javaslat/eszrevetel/hiba + config, blank issues off);
+CONTRIBUTING's stale `inspired_by` → `primary_sources`; STYLE-HU §8
+added (kozerthetofogalmazas.hu sentence/word minimums — binding for
+companion and site copy).
+
+**Website phase opened:** `site/ARCHITECTURE.md` revised end to end
+(Tekercs scroll-focus reader chosen over accordion/carousel — find-in-page
+is sovereign; metadata rail from frontmatter; bilingual-drift CI guard;
+normie-first participation; content-layer glob loaders instead of
+symlinks) and `site/DESIGN-SYSTEM.md` established (paper/ink/deep-green
+tokens with the political-colour rationale, Literata+Inter, motion
+tokens with mandatory reduced-motion, component table, voice rules).
+Modern-web-guidance plugin consulted for scroll-driven animations,
+intrinsic-size transitions, and until-found hiding.
+
+**Owner worksheets delivered outside the repo** (`private/`, gitignored):
+ten domain candidates around `amialkotmanyunk.hu`, and a full Qubit
+launch-post draft (hook: the method's novelty; Shirky's TED "git for
+laws" lineage; "nézd meg, mit írt nekünk a gép — írd meg jobban").
+
+**History strip executed** at session end (`strip-history.sh` after a
+`git bundle` backup): restricted CSVs/PDFs out of all history, origin
+re-added, force-pushed; merged `translation` branch deleted locally and
+on the remote. All commit hashes changed; dated notes that quote old
+hashes describe pre-strip history.
