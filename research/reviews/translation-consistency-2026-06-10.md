@@ -150,10 +150,10 @@ created a phantom paragraph marker) — fixed before commit.
     matter); "hatályát veszti" (69(2), 90(4), 97(2), 100(3): ceases to
     have effect); "teherbíró képesség szerint" (36(2), 78(2) = 2011 XXX);
     "népi kezdeményezés" (77 title, the 1989 term).
-19. **47(1) "the unity of the nation" → "a nemzet egységét"** — here the
-    English itself says *nation* (not *the People*), and "kifejezi a nemzet
-    egységét" is the unbroken 1989/2011 head-of-state formula; the
-    civic-subject rule (GLOSSARY: a Nép) is not in play.
+19. **47(1) "the unity of the nation" → "a nemzet egységét"** — the
+    unbroken 1989/2011 head-of-state formula. *(2026-06-11 owner round:
+    "the People" itself now renders "a nemzet" everywhere — see the
+    Corrections section — so this formula is the rule, not an exception.)*
 20. **"megbízatás" carries mandate/term-of-office uniformly** (members 37,
     39; President 48; Prosecutor General 63(4); justices 66; Commissioner
     83(2)); "tisztség" is the *office* itself (vacancy: 48(2), 53(1)).
@@ -170,8 +170,22 @@ created a phantom paragraph marker) — fixed before commit.
     closing performative "elfogadjuk ezt az Alkotmányt"; participial
     clause chain mirrors the English semicolon structure one-for-one.
 
+## Corrections (2026-06-11 owner round — binding, supersede the above)
+
+- **"the People" = "a nemzet"**, not "a Nép" (DECISIONS 2026-06-11: the
+  capital-N "Nép" carries a state-socialist echo; civic sense secured by
+  the GLOSSARY definition and the Preamble). Applied in 2(1)-(2) and
+  37(1); the "GLOSSARY terms" line and the waves-1–4 settled-decisions
+  bullet above read accordingly.
+- **Article 4 title fixed in the English too** ("official holidays" →
+  "national holidays", the flagged cosmetic mismatch; owner-instructed
+  frozen-text exception). Hungarian title: "a nemzeti ünnepek" —
+  "nemzeti ünnep" (the three commemorative holidays) stays distinct from
+  "munkaszüneti nap" (ordinary bank holiday), which remains in ordinary
+  law under 4(5).
+
 ## English-side flags (translation does NOT edit `articles/`)
 
-- None so far. (Article 4's title says "official holidays" while the body
-  declares "national holidays" — rendered "hivatalos ünnepek" /
-  "nemzeti ünnepek" respectively; cosmetic, no normative content.)
+- The Article 4 title mismatch ("official holidays" vs the body's
+  "national holidays") was flagged here on 2026-06-10 and resolved by the
+  owner round above. No other English-side defects found.

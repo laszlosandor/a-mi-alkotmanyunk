@@ -1435,3 +1435,31 @@ decisions resolved, five conventions made explicit (full list in GLOSSARY
   törvény, a Köztársaság, önkényes megfosztás vocabulary (1989 register);
   Választókerületi Bizottság and kihirdetési nyilatkozat stand as coined
   terms for genuinely novel institutions (STYLE-HU §6).
+
+---
+
+## 2026-06-11 — Owner terminology round (supersedes two 2026-06-10 calls)
+
+- **"the People" renders as "a nemzet", not "a Nép."** The capitalised
+  defined term "a Nép" evokes the state-socialist register (Népköztársaság,
+  néphatalom, "a nép nevében"); contemporary Hungarian constitutional usage
+  prefers "nemzet" even where English is comfortable with "the people". The
+  civic (non-ethno-cultural) sense the 2026-06-10 settlement worried about
+  is fixed by the GLOSSARY English definition ("the Hungarian citizens
+  collectively"), the Preamble (nationalities as constituent parts; the
+  country the home of all who live in it), and PLAN §4a. English text
+  unchanged ("the People" stays). Affected: GLOSSARY row + conventions,
+  STYLE-HU §4, translation 2(1)-(2) ("A szuverenitás a nemzeté"), 37(1)
+  ("a nemzet legfőbb képviseleti szerve"). The 47(1) "kifejezi a nemzet
+  egységét" formula is now the rule, not an exception. Statutory nép-
+  compounds (népszavazás, népi kezdeményezés) unaffected.
+- **Article 4 title: "official holidays" → "national holidays"** (English
+  edited too — the one frozen-text exception this phase, owner-instructed).
+  "National holidays" is the natural English and matches the body; in
+  Hungarian the title becomes "a nemzeti ünnepek", preserving the
+  distinction between "nemzeti ünnep" (the three commemorative state
+  holidays the article names) and "munkaszüneti nap" (an ordinary
+  bank/work-rest holiday), which remains ordinary-law territory under
+  4(5)'s "further rules" clause. Article 4 → draft-v2; SKELETON title
+  synced; prompts regenerated; translation 04 re-synced
+  (translated_from: draft-v2).

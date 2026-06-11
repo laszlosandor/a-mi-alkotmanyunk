@@ -13,7 +13,7 @@ are listed under "Hungarian rendering conventions" below.
 |------|-------------------|-----------------|------------|
 | Hungary | The sovereign State whose constitution is set out in this document. | Magyarország | passim |
 | the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az Állam | passim |
-| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a Nép | 2, 37 |
+| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a nemzet | 2, 37 |
 | this Constitution | The present document, in force from the date of its entry into force. | ez az Alkotmány | passim |
 | the Republic | Hungary as a parliamentary republic; equivalent to "Hungary" but emphasizing its form. | a Köztársaság | 1, 47 |
 | the Government | The cabinet of ministers led by the Prime Minister; the executive branch in its collective capacity. | a Kormány | passim |
@@ -69,10 +69,20 @@ are listed under "Hungarian rendering conventions" below.
 
 ## Hungarian rendering conventions (settled 2026-06-10)
 
-- **"the People" = "a Nép"** (not "a nemzet"). Settled: "a nemzet" carries
-  ethno-cultural connotations; the constituent subject is civic (PLAN §4a).
-  Capitalised as a defined term; the 1989 text's lowercase "nép" register
-  ("minden hatalom a népé") remains the stylistic model.
+- **"the People" = "a nemzet"** (lowercase; owner decision 2026-06-11,
+  superseding the 2026-06-10 "a Nép" settlement). The capitalised defined
+  term "a Nép" evokes the state-socialist register (Népköztársaság,
+  néphatalom, "a nép nevében"), which contemporary Hungarian constitutional
+  usage avoids; both reference texts use lowercase "nép" only inside the
+  sovereignty formula, and current usage prefers "nemzet" even where
+  English is comfortable with "the people". The **civic, not
+  ethno-cultural, sense is fixed by the English definition** ("the
+  Hungarian citizens collectively"), by the Preamble (the nationalities are
+  constituent parts of the political community; the country is the home of
+  all who live in it), and by PLAN §4a — "a nemzet" in this Constitution
+  is the political nation. Aligns with the 47(1) "kifejezi a nemzet
+  egységét" formula. Statutory nép- compounds (népszavazás,
+  népi kezdeményezés, népképviselet) are unaffected.
 - **"justice" = "alkotmánybíró"; "judge" = "bíró".** Settled: Hungarian has
   an established one-word term for Constitutional Court members, so the
   English judge/justice distinction maps cleanly.
