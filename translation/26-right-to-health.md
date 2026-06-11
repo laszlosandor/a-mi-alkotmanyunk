@@ -23,7 +23,7 @@ translation_status: hu-v1
 (1) Mindenkinek joga van egészsége védelméhez.
 
 (2) Az Állam megszervezi a mindenki számára hozzáférhető egészségügyi
-ellátást.
+ellátórendszert.
 
 (3) Az Állam előmozdítja a közegészségügyet, az egészséges életfeltételeket
 és a biztonságos környezetet.
