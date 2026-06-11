@@ -1517,3 +1517,32 @@ decisions resolved, five conventions made explicit (full list in GLOSSARY
   This is the standard organic-law drafting solution (ES Art. 81 practice);
   edges added 38/40/41 → 43 in frontmatter, SKELETON, CROSS-REFS (40 leaves
   the "fully self-contained" list).
+
+---
+
+## 2026-06-11 — Register verification: no pre-1989 echo; sovereignty lineage
+
+- **Verified (owner-prompted)**: pre-1989 constitutional language (Act XX
+  of 1949 in its Stalinist form) is a **negative filter only** — an echo to
+  avoid, never a source. It drove neither the English draft nor the
+  translation. Marker sweep clean across `translation/`, `alkotmany.md`,
+  `kozertheto-kiadas.md`, README, CONTRIBUTING (dolgozó nép,
+  munkásosztály, népköztársaság, néphatalom, "a nép nevében", szocialist-,
+  kizsákmányol-, társadalmi tulajdon, tervgazd-) and across `articles/` +
+  `constitution.md` (working people, people's republic, toiling,
+  proletari-). `research/topics/hungarian-baseline.md` §5 already treats
+  the 1949 text as the abuse record and the 1989 democratic rewrite as the
+  usable register — the 1989–2011 text remains the reference register
+  (GLOSSARY verified against it), useful but not lodestar.
+- **Sovereignty-formula lineage recorded**: 2(1) "Sovereignty belongs to
+  the People." / "A szuverenitás a nemzeté." descends from Article 3 of
+  the 1789 Declaration of the Rights of Man and of the Citizen — "Le
+  principe de toute Souveraineté réside essentiellement dans la Nation";
+  the Élysée's own English rendering is "The principle of any Sovereignty
+  lies primarily in the Nation"
+  (https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen)
+  — carried into the draft via DE 20(2) and PL 4 (the listed primary
+  sources; PL 4 likewise vests power in "the Nation"). The pedigree is
+  French-revolutionary, not socialist; the Hungarian "a nemzet" rendering
+  matches the Declaration's "la Nation" and reinforces the 2026-06-11
+  GLOSSARY settlement.
