@@ -1546,3 +1546,28 @@ decisions resolved, five conventions made explicit (full list in GLOSSARY
   French-revolutionary, not socialist; the Hungarian "a nemzet" rendering
   matches the Declaration's "la Nation" and reinforces the 2026-06-11
   GLOSSARY settlement.
+
+---
+
+## 2026-07-02 — Archaeogenetics stays in the apparatus, not the preamble
+
+- **Decision**: the nine Carpathian-Basin paleogenomics papers that arrived
+  in `research/hungen/` (Szécsényi-Nagy, Gyuris, Gnecchi-Ruscone/Krause,
+  Reich, Tian–Koncz–Veeramah–Geary; 2022–2026, *Cell*/*Nature*/*Science*/
+  *PNAS*/*Nat. Commun.*) do **not** change the Preamble and add **no**
+  genetic or ethnic origin claim to the binding text in either language.
+  They inform only the public `/modszertan` page and the Qubit post.
+- **Why**: the literature shows the Basin as a crossroads of layered
+  admixture with **no single "pure" origin**, and shows culture and
+  ancestry coming apart (Wang et al. 2024: one culture, two distinct gene
+  pools). That *vindicates* the existing civic referent already in the
+  Preamble ("home of all who live in it"; statehood + language + culture),
+  exactly as `PLAN.md` §4a required. It does not license a positive genetic
+  claim — and §4a's verifiability rule would bar one anyway, since the
+  post-900 CE Conquest-era admixture record (the most politically loaded
+  period) is the thinnest and most contested.
+- **Record**: full catalogue and synthesis in
+  `research/topics/preamble-archaeogenetics.md`. The PDFs are gitignored
+  (copyright); the note cites them bibliographically only.
+- **No re-litigation** of the Preamble's civic framing without new,
+  Conquest-era-specific, peer-reviewed evidence that meets §4a.

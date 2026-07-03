@@ -10,13 +10,18 @@ at the end of every session. Dated history lives in
 
 1. **Website build is the CURRENT phase.** `site/ARCHITECTURE.md`
    (revised 2026-06-11) and `site/DESIGN-SYSTEM.md` (new, the visual
-   authority) are ready. Next concrete steps, in order
-   (ARCHITECTURE §12): confirm the domain (`amialkotmanyunk.hu` is the
-   working candidate; ten alternatives in the owner's private
-   worksheet), create the Cloudflare Pages project, scaffold Astro 5
-   under `site/`, build the Tekercs reader → article page + rail →
-   landing. Re-run the modern-web-guidance searches at implementation
-   time; consult DESIGN-SYSTEM before writing any CSS.
+   authority) are ready. **Two reading-model prototypes now exist as
+   claude.ai Artifacts (2026-07-02), same design system, for an A/B
+   pick before scaffolding:** "Tekercs" (scroll-focus, kinetic) and
+   "Kódex" (static full-contrast + persistent index spine, inline
+   colophon). **NEXT: owner picks the reading model**, then, per
+   ARCHITECTURE §12: confirm the domain (`amialkotmanyunk.hu` working
+   candidate), create the Cloudflare Pages project, scaffold Astro 5
+   under `site/`, build reader → article page + rail → landing. Re-run
+   modern-web-guidance at implementation time; consult DESIGN-SYSTEM
+   before any CSS. (Safari MCP + the Design plugin were NOT connected
+   in the 2026-07-02 session — wire them up for in-Safari QA and
+   `/design-critique`.)
 2. **hu-final pass with a native legal proofreader** — unblocked (the
    consolidation it waited for is done); the owner schedules it. After
    it: re-run adversarial T-10 if translation-driven changes
@@ -24,6 +29,21 @@ at the end of every session. Dated history lives in
 3. **Qubit launch post** — a full Hungarian draft sits in the owner's
    private worksheet (numbers to refresh at publication). Publication
    order: site live → repo public → post.
+
+## Status (2026-07-02)
+
+**Resumed after the June 12 outage.** Confirmed the 2026-06-11
+consolidation + history strip are complete (not re-run). This session:
+(1) two reader prototypes shipped as Artifacts for the A/B pick above;
+(2) **archaeogenetics decision** — the nine `research/hungen/` papers
+stay in the apparatus (`/modszertan`, Qubit), add no origin claim to the
+binding text; catalogue in `research/topics/preamble-archaeogenetics.md`,
+logged in DECISIONS 2026-07-02, fulfilling PLAN §4a; (3) `research/hungen/`
+added to `.gitignore` (copyrighted PDFs — **commit before going public**);
+(4) README lightly lifted (owner chose plain-over-literary); (5) the
+"socialist echo" memory was already correct (negative filter only) — no
+change. Owner steer captured via interview: reading model = compare both;
+README = keep plain; origins = methodology note only.
 
 ## Status (2026-06-11)
 
