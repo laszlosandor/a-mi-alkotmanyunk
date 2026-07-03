@@ -13,7 +13,7 @@ primary_sources:
     article: 159
     why: staggered renewal by thirds every three years
 hungarian_baseline_used: full
-durability: constitutional court anchor-grade: 76% EUw, zero peer within-system removals ever (topic 07)
+durability: "constitutional court anchor-grade: 76% EUw, zero peer within-system removals ever (topic 07)"
 references_articles: [67, 68]
 referenced_by_articles: [3, 42, 52, 101]
 status: draft-v1

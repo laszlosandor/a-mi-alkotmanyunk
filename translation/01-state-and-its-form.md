@@ -11,7 +11,7 @@ primary_sources:
     why: parliamentary monarchy adapted as parliamentary republic
   - country: EE
     article: 1
-    why: short and clear: independent and sovereign democratic republic
+    why: "short and clear: independent and sovereign democratic republic"
   - country: SK
     article: 1
     why: explicit ideological and religious neutrality clause (PLAN §7 watchlist)
