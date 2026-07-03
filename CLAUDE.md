@@ -34,10 +34,13 @@ scaffolding first; do not improvise.
   lower. `scripts/renumber-42a.py` holds the mapping.
 - **Hungarian translation:** complete at hu-v2, bilingual-reviewed; an
   hu-final native-proofreader pass is pending (owner schedules).
-- **Public website:** the CURRENT phase. `site/ARCHITECTURE.md`
-  (engineering) and `site/DESIGN-SYSTEM.md` (visual authority) govern;
-  read both before site work, and run the `modern-web-guidance` skill
-  before writing any HTML/CSS.
+- **Public website:** the CURRENT phase. **Astro 5 scaffold landed
+  2026-07-02** (`site/`, builds green, 103 pages, "Kódex" reader);
+  `site/README.md` explains it. `site/ARCHITECTURE.md` (engineering) and
+  `site/DESIGN-SYSTEM.md` (visual authority) govern; read both plus
+  `site/README.md` before site work, and run the `modern-web-guidance`
+  skill before writing any HTML/CSS. Remaining: fonts, the
+  `/kozerthetoen` `/modszertan` `/reszvetel` `/en` pages, deploy.
 - **Git history:** stripped 2026-06-11 (`strip-history.sh` executed;
   all commit hashes changed). Old hashes in dated notes refer to
   pre-strip history.
@@ -97,9 +100,12 @@ scripts/
   renumber-42a.py                  One-off 2026-06-11 consolidation (kept as the mapping record)
   strip-history.sh                 Pre-public git history strip (executed 2026-06-11)
 
-site/                              Public website (Astro on Cloudflare Pages)
-  ARCHITECTURE.md                  Engineering design (stack, Tekercs reader, participation)
+site/                              Public website — Astro 5 scaffold, builds green (103 pages)
+  ARCHITECTURE.md                  Engineering design (stack, reader, participation)
   DESIGN-SYSTEM.md                 Visual authority (tokens, type, motion, voice)
+  README.md                        How the scaffold works; deliberate deviations
+  src/                             content.config.ts (glob over ../articles + ../translation),
+                                   Kódex reader components, pages, token CSS
 
 .github/ISSUE_TEMPLATE/            Hungarian issue forms (javaslat/eszrevetel/hiba)
 private/                           Owner worksheets (gitignored; not for repo or site)
@@ -128,6 +134,12 @@ status: draft-v1                   # draft-v1 → draft-v2 → final
 The body that follows is the constitutional text only — no commentary, no
 inline citations. Commentary belongs in `research/topics/*.md` or in the
 DECISIONS log.
+
+**Frontmatter YAML caveat:** any scalar value containing `": "`
+(colon-space) — common in `why`/`durability` prose — **must be quoted**.
+The repo's Python scripts parse frontmatter by regex and tolerate it, but
+the site's stricter `js-yaml` (Astro) rejects unquoted `key: a: b` and the
+build fails. Quote such values (e.g. `why: "short and clear: independent…"`).
 
 Hungarian translations in `translation/` mirror filename and frontmatter,
 with the Hungarian column of GLOSSARY.md driving terminology.
