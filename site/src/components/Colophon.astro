@@ -1,0 +1,28 @@
+---
+import type { Unit } from '../lib/constitution';
+interface Props { unit: Unit }
+const { unit } = Astro.props;
+---
+<div class="colophon">
+  {unit.sources.length > 0 && (
+    <span class="grp">
+      <span class="k">Források</span>
+      {unit.sources.map((s, i) => (
+        <Fragment>
+          {i > 0 && <span class="dot">·</span>}
+          <span><span class="cc">{String(s.country).toLowerCase()}</span>{s.article != null ? ` ${s.article}` : ''}</span>
+        </Fragment>
+      ))}
+    </span>
+  )}
+  {unit.refsOut.length > 0 && (
+    <span class="grp">
+      <span class="k">Kapcs.</span>
+      {unit.refsOut.map((r) => <a class="ref" href={`/alkotmany#cikk-${r}`}>→ {r}</a>)}
+    </span>
+  )}
+  <span class="status">
+    <span>{unit.statusHu ?? ''}{unit.statusEn ? ` · ${unit.statusEn}` : ''}</span>
+    <button class="lang" type="button" aria-pressed="false">EN</button>
+  </span>
+</div>

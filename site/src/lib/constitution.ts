@@ -1,0 +1,79 @@
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { parsePart } from './parts';
+
+export interface SourceRef {
+  country: string;
+  article?: string | number;
+  why?: string;
+}
+
+export interface Unit {
+  slug: string;
+  isPreamble: boolean;
+  n: number | null;
+  numLabel: string;
+  titleHu: string;
+  titleEn: string;
+  roman: string;
+  partHu: string;
+  partEn: string;
+  sources: SourceRef[];
+  refsOut: number[];
+  refsIn: number[];
+  statusEn: string;
+  statusHu?: string;
+  baseline?: boolean | string;
+  en: CollectionEntry<'en'>;
+  hu?: CollectionEntry<'hu'>;
+}
+
+/** First Markdown heading text of a raw body, or null. */
+function firstHeading(body?: string): string | null {
+  if (!body) return null;
+  const m = body.match(/^\s{0,3}#{1,6}\s+(.+?)\s*$/m);
+  return m ? m[1].trim() : null;
+}
+
+/** The Hungarian title lives in the body heading ("1. cikk — Az Állam…"); take the part after the dash. */
+function huTitle(entry: CollectionEntry<'hu'> | undefined, fallback: string): string {
+  const head = firstHeading(entry?.body);
+  if (!head) return fallback;
+  const parts = head.split('—');
+  return (parts.length > 1 ? parts.slice(1).join('—') : parts[0]).trim();
+}
+
+/** Load both language layers, merge by filename, and return units ordered Preamble → 1 … 101. */
+export async function getUnits(): Promise<Unit[]> {
+  const [en, hu] = await Promise.all([getCollection('en'), getCollection('hu')]);
+  const huById = new Map(hu.map((e) => [e.id, e]));
+
+  const units: Unit[] = en.map((e) => {
+    const h = huById.get(e.id);
+    const a = e.data.article;
+    const isPreamble = String(a).toLowerCase() === 'preamble';
+    const n = isPreamble ? null : Number(a);
+    const p = parsePart(e.data.part);
+    return {
+      slug: e.id,
+      isPreamble,
+      n,
+      numLabel: isPreamble ? '' : String(n),
+      titleEn: e.data.title,
+      titleHu: isPreamble ? 'Preambulum' : huTitle(h, e.data.title),
+      roman: p.roman,
+      partHu: p.hu,
+      partEn: p.en,
+      sources: e.data.primary_sources ?? [],
+      refsOut: e.data.references_articles ?? [],
+      refsIn: e.data.referenced_by_articles ?? [],
+      statusEn: e.data.status,
+      statusHu: h?.data.translation_status,
+      baseline: e.data.hungarian_baseline_used,
+      en: e,
+      hu: h,
+    };
+  });
+
+  units.sort((x, y) => (x.n ?? -1) - (y.n ?? -1));
+  return units;
+}

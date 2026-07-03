@@ -1,0 +1,37 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { getUnits } from '../lib/constitution';
+
+const units = await getUnits();
+const preamble = units.find((u) => u.isPreamble)!;
+const { Content: Preamble } = await render(preamble.hu ?? preamble.en);
+const articleCount = units.filter((u) => !u.isPreamble).length;
+---
+<Base title="A Mi Alkotmányunk — közösségi alkotmánytervezet">
+  <main id="szoveg" class="reader">
+    <div class="reader-inner">
+      <section class="hero">
+        <p class="eyebrow">Preambulum</p>
+        <div class="preamble-hero" lang="hu"><Preamble /></div>
+      </section>
+
+      <section class="method">
+        <h2>Mi ez?</h2>
+        <p>
+          Egy teljes alkotmánytervezet — preambulum és {articleCount} cikk, magyarul és angolul.
+          Nem csodaszer, és nem holnap lép hatályba. Arra való, hogy legyen végre egy gondos,
+          pártoktól független szövegjavaslat, amelyen közösen lehet dolgozni.
+        </p>
+        <p>
+          Minden cikknél látszik, honnan vettük és miért. A kutatást, a szövegezést és a fordítást
+          mesterséges intelligencia végezte, emberi irányítással; minden döntés visszakereshető.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="/alkotmany">Olvasd el a teljes szöveget</a>
+          <a class="btn" href="https://github.com/laszlosandor/hungarian-constitution">A projekt GitHubon</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</Base>

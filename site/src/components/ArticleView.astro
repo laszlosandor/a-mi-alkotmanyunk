@@ -1,0 +1,35 @@
+---
+import { render } from 'astro:content';
+import type { Unit } from '../lib/constitution';
+import Colophon from './Colophon.astro';
+
+interface Props { unit: Unit }
+const { unit } = Astro.props;
+
+const huEntry = unit.hu ?? unit.en;
+const { Content: HuContent } = await render(huEntry);
+const { Content: EnContent } = await render(unit.en);
+
+const anchor = unit.isPreamble ? 'preambulum' : `cikk-${unit.n}`;
+---
+
+{unit.isPreamble ? (
+  <section class="preamble" id={anchor} data-showing="hu" aria-label="Preambulum">
+    <p class="eyebrow">Preambulum</p>
+    <div class="preamble-hero hu-body" lang="hu"><HuContent /></div>
+    <div class="preamble-hero en-body" lang="en"><EnContent /></div>
+    <Colophon unit={unit} />
+  </section>
+) : (
+  <article class="doc-article" id={anchor} data-showing="hu">
+    <div class="grid">
+      <div class="figure" aria-hidden="true">{unit.numLabel}</div>
+      <div class="col2">
+        <h2><span class="anum">{unit.numLabel}. cikk</span> — {unit.titleHu}</h2>
+        <div class="doc-body hu-body" lang="hu"><HuContent /></div>
+        <div class="doc-body en-body" lang="en"><EnContent /></div>
+        <Colophon unit={unit} />
+      </div>
+    </div>
+  </article>
+)}

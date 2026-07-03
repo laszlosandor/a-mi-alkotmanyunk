@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import Spine from '../components/Spine.astro';
+import ArticleView from '../components/ArticleView.astro';
+import { getUnits } from '../lib/constitution';
+
+const units = await getUnits();
+---
+<Base title="A teljes szöveg — A Mi Alkotmányunk" showTocToggle={true}>
+  <div class="layout">
+    <Spine units={units} />
+    <main id="szoveg" class="reader">
+      <div class="reader-inner">
+        {units.map((u, i) => {
+          const prev = units[i - 1];
+          const newPart = !!u.roman && (!prev || prev.roman !== u.roman);
+          return (
+            <Fragment>
+              {newPart && (
+                <div class="part">
+                  <span class="roman">{u.roman}</span>
+                  <span class="name">{u.partHu}</span>
+                </div>
+              )}
+              <ArticleView unit={u} />
+            </Fragment>
+          );
+        })}
+      </div>
+    </main>
+  </div>
+</Base>

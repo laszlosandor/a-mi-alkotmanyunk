@@ -8,20 +8,19 @@ at the end of every session. Dated history lives in
 
 ## 📌 PINNED — next steps
 
-1. **Website build is the CURRENT phase.** `site/ARCHITECTURE.md`
-   (revised 2026-06-11) and `site/DESIGN-SYSTEM.md` (new, the visual
-   authority) are ready. **Two reading-model prototypes now exist as
-   claude.ai Artifacts (2026-07-02), same design system, for an A/B
-   pick before scaffolding:** "Tekercs" (scroll-focus, kinetic) and
-   "Kódex" (static full-contrast + persistent index spine, inline
-   colophon). **NEXT: owner picks the reading model**, then, per
-   ARCHITECTURE §12: confirm the domain (`amialkotmanyunk.hu` working
-   candidate), create the Cloudflare Pages project, scaffold Astro 5
-   under `site/`, build reader → article page + rail → landing. Re-run
-   modern-web-guidance at implementation time; consult DESIGN-SYSTEM
-   before any CSS. (Safari MCP + the Design plugin were NOT connected
-   in the 2026-07-02 session — wire them up for in-Safari QA and
-   `/design-critique`.)
+1. **Website build is the CURRENT phase — scaffold LANDED.** The owner
+   chose the **"Kódex"** static reader (over the kinetic "Tekercs",
+   which read poorly on iOS). An **Astro 5 scaffold builds green under
+   `site/` (103 pages, 2026-07-02)**: content layer over `../articles`
+   + `../translation`, Kódex reader (index spine + colophon), landing,
+   and per-article pages. `site/README.md` documents it; deviations
+   (vanilla token CSS instead of Tailwind; self-host fonts later) are
+   logged in `site/ARCHITECTURE.md`. **NEXT** (ARCHITECTURE §11/§12):
+   self-host Literata/Inter, build the remaining pages (`/kozerthetoen`,
+   `/modszertan`, `/reszvetel`, the `/en` mirror), Pagefind, the CI sync
+   guard, then Cloudflare Pages + domain (`amialkotmanyunk.hu`). A
+   JS-driven **"Tekercs II"** scroll prototype is kept on the side for
+   possible later use.
 2. **hu-final pass with a native legal proofreader** — unblocked (the
    consolidation it waited for is done); the owner schedules it. After
    it: re-run adversarial T-10 if translation-driven changes
@@ -44,6 +43,20 @@ added to `.gitignore` (copyrighted PDFs — **commit before going public**);
 "socialist echo" memory was already correct (negative filter only) — no
 change. Owner steer captured via interview: reading model = compare both;
 README = keep plain; origins = methodology note only.
+
+**Later same day (after owner picked Kódex):** built the Astro scaffold
+(above); refreshed the private Qubit draft (accurate numbers 22
+sources / 234 citations / 50 weighted, plus the archaeogenetics beat);
+committed the changeset. **Frontmatter YAML fix:** 6 lines across
+`articles/` + `translation/` (01, 24, 66) had unquoted scalars with an
+embedded `": "` that the repo's regex tolerated but Astro's `js-yaml`
+rejects — now quoted; `check-cross-refs.py` still clean. **Tooling
+found but not active here:** the Safari MCP is configured in
+`~/.claude.json` only for the `scicongress` project and `$HOME`, not
+this repo (hence absent this session — add it to this project to use
+in-Safari QA). The `/design-system` `/design-critique` `/design-handoff`
+plugin is **not** installed in any registered marketplace; only
+`frontend-design` exists (used).
 
 ## Status (2026-06-11)
 

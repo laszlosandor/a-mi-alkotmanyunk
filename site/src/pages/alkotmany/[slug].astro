@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleView from '../../components/ArticleView.astro';
+import { getUnits } from '../../lib/constitution';
+
+export async function getStaticPaths() {
+  const units = await getUnits();
+  return units
+    .filter((u) => !u.isPreamble)
+    .map((u) => ({ params: { slug: u.slug }, props: { slug: u.slug } }));
+}
+
+const { slug } = Astro.props as { slug: string };
+const units = await getUnits();
+const idx = units.findIndex((u) => u.slug === slug);
+const unit = units[idx];
+const prev = units[idx - 1];
+const next = units[idx + 1];
+---
+<Base title={`${unit.numLabel}. cikk — ${unit.titleHu} · A Mi Alkotmányunk`}>
+  <main id="szoveg" class="reader single">
+    <div class="reader-inner">
+      <nav class="crumbs"><a href="/alkotmany">← A teljes szöveg</a></nav>
+      <div class="part">
+        <span class="roman">{unit.roman}</span>
+        <span class="name">{unit.partHu}</span>
+      </div>
+      <ArticleView unit={unit} />
+      <nav class="pager">
+        {prev ? (
+          <a href={prev.isPreamble ? '/alkotmany#preambulum' : `/alkotmany/${prev.slug}`}>
+            ← {prev.isPreamble ? 'Preambulum' : `${prev.numLabel}. cikk`}
+          </a>
+        ) : <span />}
+        {next && (
+          <a href={`/alkotmany/${next.slug}`}>{next.numLabel}. cikk →</a>
+        )}
+      </nav>
+    </div>
+  </main>
+</Base>

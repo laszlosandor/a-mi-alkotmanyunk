@@ -1,0 +1,140 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  showTocToggle?: boolean;
+}
+const {
+  title,
+  description = 'Közösségi alkotmánytervezet — nyilvános, javítható, a tiéd is.',
+  showTocToggle = false,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <a class="skip" href="#szoveg">Ugrás a szöveghez</a>
+    <header class="topbar">
+      <a class="wordmark" href="/">a <span class="mi">mi</span> alkotmányunk</a>
+      <div class="actions">
+        {showTocToggle && (
+          <button class="btn toc-toggle" id="toc-toggle" type="button" aria-expanded="false" aria-controls="spine">Tartalom</button>
+        )}
+        <button class="btn" id="global-en" type="button" aria-pressed="false">Mind angolul</button>
+      </div>
+    </header>
+
+    <slot />
+
+    <footer class="foot">
+      <span>
+        A szöveg <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu">CC BY-SA 4.0</a> ·
+        a kód MIT · a forrásidézetek CC BY-NC 3.0
+      </span>
+      <span>
+        A kutatást, a szövegezést és a fordítást mesterséges intelligencia végezte (Claude Code),
+        emberi irányítással. Ez egy tervezet — olvasd el, tedd jobbá.
+      </span>
+    </footer>
+
+    <script>
+      const showings = Array.from(document.querySelectorAll<HTMLElement>('[data-showing]'));
+      const globalBtn = document.getElementById('global-en');
+
+      function setLang(scope: HTMLElement, lang: string) {
+        scope.setAttribute('data-showing', lang);
+        const b = scope.querySelector<HTMLButtonElement>('.lang');
+        if (b) {
+          b.textContent = lang === 'hu' ? 'EN' : 'HU';
+          b.setAttribute('aria-pressed', String(lang === 'en'));
+        }
+      }
+
+      showings.forEach((scope) => {
+        const b = scope.querySelector<HTMLButtonElement>('.lang');
+        if (b) {
+          b.addEventListener('click', () =>
+            setLang(scope, scope.getAttribute('data-showing') === 'hu' ? 'en' : 'hu')
+          );
+        }
+      });
+
+      if (globalBtn) {
+        if (showings.length === 0) {
+          globalBtn.hidden = true;
+        } else {
+          let allEn = false;
+          globalBtn.addEventListener('click', () => {
+            allEn = !allEn;
+            showings.forEach((s) => setLang(s, allEn ? 'en' : 'hu'));
+            globalBtn.textContent = allEn ? 'Mind magyarul' : 'Mind angolul';
+            globalBtn.setAttribute('aria-pressed', String(allEn));
+          });
+        }
+      }
+
+      const spine = document.getElementById('spine');
+      const tocToggle = document.getElementById('toc-toggle');
+      if (spine && tocToggle) {
+        const wide = window.matchMedia('(min-width: 74rem)');
+        const sync = () => {
+          spine.hidden = !wide.matches;
+          tocToggle.setAttribute('aria-expanded', 'false');
+        };
+        sync();
+        wide.addEventListener('change', sync);
+        tocToggle.addEventListener('click', () => {
+          const willOpen = spine.hidden;
+          spine.hidden = !willOpen;
+          tocToggle.setAttribute('aria-expanded', String(willOpen));
+        });
+        spine.addEventListener('click', (e) => {
+          const target = e.target as HTMLElement;
+          if (target.closest('a') && !wide.matches) {
+            spine.hidden = true;
+            tocToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      if (spine) {
+        const links: Record<string, HTMLElement> = {};
+        spine.querySelectorAll('a').forEach((a) => {
+          const href = a.getAttribute('href') || '';
+          links[href.slice(1)] = a;
+        });
+        let current: HTMLElement | null = null;
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                if (current) current.classList.remove('current');
+                const link = links[entry.target.id];
+                if (link) {
+                  link.classList.add('current');
+                  current = link;
+                }
+              }
+            });
+          },
+          { rootMargin: '-20% 0px -70% 0px', threshold: 0 }
+        );
+        document.querySelectorAll('[id^="cikk-"], #preambulum').forEach((s) => io.observe(s));
+      }
+    </script>
+  </body>
+</html>

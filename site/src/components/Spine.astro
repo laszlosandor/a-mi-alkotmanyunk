@@ -1,0 +1,20 @@
+---
+import type { Unit } from '../lib/constitution';
+interface Props { units: Unit[] }
+const { units } = Astro.props;
+---
+<nav class="spine" id="spine" aria-label="Tartalom">
+  {units.map((u, i) => {
+    const prev = units[i - 1];
+    const newPart = !!u.roman && (!prev || prev.roman !== u.roman);
+    return (
+      <Fragment>
+        {newPart && <div class="part-label">{u.roman}. rész — {u.partHu}</div>}
+        <a href={u.isPreamble ? '#preambulum' : `#cikk-${u.n}`}>
+          <span class="lead">{u.isPreamble ? '—' : `${u.n}.`}</span>
+          <span>{u.titleHu}</span>
+        </a>
+      </Fragment>
+    );
+  })}
+</nav>

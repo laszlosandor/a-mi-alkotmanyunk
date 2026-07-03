@@ -37,7 +37,8 @@ in-repo engineering design for the public-facing website. Revised
 | Analytics | Cloudflare Web Analytics (cookieless) | confirmed |
 | Generator | Astro 5, no runtime framework; islands only where needed | confirmed |
 | Styling | Tailwind CSS v4 + design tokens from `DESIGN-SYSTEM.md` | confirmed |
-| Reading experience | **"Tekercs"** scroll-focus reader (§4) | new 2026-06-11 |
+| Reading experience | **"Kódex"** static reader (spine + colophon) — chose over kinetic "Tekercs" after mobile/iOS testing (§4) | decided 2026-07-02 |
+| Styling | vanilla token CSS (Tailwind dropped — bespoke typographic site) | changed 2026-07-02 |
 | Apparatus | per-article **metadata rail** from frontmatter (§5) | new 2026-06-11 |
 | Participation | Hungarian GitHub **Issue Forms** first, web-edit PR second (§7) | new 2026-06-11 |
 | Bilingual drift | CI guard on `translated_from` + checker layer 9 (§6) | new 2026-06-11 |
@@ -210,7 +211,10 @@ The site hosts no comment system and no accounts.
 - [x] Git history stripped of restricted data (`strip-history.sh`).
 - [ ] Domain confirmed (`amialkotmanyunk.hu` candidate) + DNS.
 - [ ] Cloudflare Pages project bound to the repo.
-- [ ] Astro scaffold under `site/` (next session: §12).
+- [x] Astro scaffold under `site/` — Kódex reader, content layer over
+  `../articles` + `../translation`, **103 pages, builds green**
+  (2026-07-02). Next: self-hosted fonts, `/kozerthetoen` `/modszertan`
+  `/reszvetel` + `/en` mirror, Pagefind, CI sync guard, Cloudflare Pages.
 - [ ] Native-speaker pass over site copy (after hu-final proofread).
 - [ ] OG card + favicon per DESIGN-SYSTEM.
 - [ ] Lighthouse 100×4 verified on the preview deploy.
