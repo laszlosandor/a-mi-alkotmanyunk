@@ -31,6 +31,8 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/literata-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/literata-var-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f5" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161813" />
