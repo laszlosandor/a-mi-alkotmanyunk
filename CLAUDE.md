@@ -269,6 +269,9 @@ Already in `.gitignore`:
   Religious Distance (research use only).
 - `research/nature/*.pdf` — April 2026 Nature preprints (not for public
   hosting).
+- `research/hungen/` — copyrighted Cell/Nature/Science/PNAS paleogenomics
+  PDFs (2026-07-02). Cite bibliographically only; see
+  `research/topics/preamble-archaeogenetics.md`.
 - `data/characteristics/ccpcnc_v5.csv` and `data/chronology/ccpcce_v6.csv`
   — CCP files (gitignored/untracked; available from
   comparativeconstitutionsproject.org under CC BY-NC 3.0; the local
