@@ -16,8 +16,14 @@ const idx = units.findIndex((u) => u.slug === slug);
 const unit = units[idx];
 const prev = units[idx - 1];
 const next = units[idx + 1];
+
+const slugByN: Record<number, string> = {};
+for (const u of units) if (u.n != null) slugByN[u.n] = u.slug;
 ---
-<Base title={`${unit.numLabel}. cikk — ${unit.titleHu} · A Mi Alkotmányunk`}>
+<Base
+  title={`${unit.numLabel}. cikk — ${unit.titleHu} · A Mi Alkotmányunk`}
+  description={`${unit.numLabel}. cikk — ${unit.titleHu}. A közösségi alkotmánytervezet szövege, forrásokkal.`}
+>
   <main id="szoveg" class="reader single">
     <div class="reader-inner">
       <nav class="crumbs"><a href="/alkotmany">← A teljes szöveg</a></nav>
@@ -25,7 +31,7 @@ const next = units[idx + 1];
         <span class="roman">{unit.roman}</span>
         <span class="name">{unit.partHu}</span>
       </div>
-      <ArticleView unit={unit} />
+      <ArticleView unit={unit} mode="single" slugByN={slugByN} />
       <nav class="pager">
         {prev ? (
           <a href={prev.isPreamble ? '/alkotmany#preambulum' : `/alkotmany/${prev.slug}`}>

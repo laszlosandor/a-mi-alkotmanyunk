@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { getUnits } from '../lib/constitution';
+import { REPO_URL } from '../lib/site';
 
 const units = await getUnits();
 const preamble = units.find((u) => u.isPreamble)!;
@@ -29,7 +30,7 @@ const articleCount = units.filter((u) => !u.isPreamble).length;
         </p>
         <div class="cta">
           <a class="btn primary" href="/alkotmany">Olvasd el a teljes szöveget</a>
-          <a class="btn" href="https://github.com/laszlosandor/hungarian-constitution">A projekt GitHubon</a>
+          <a class="btn" href={REPO_URL}>A projekt GitHubon</a>
         </div>
       </section>
     </div>

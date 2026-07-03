@@ -5,6 +5,9 @@ import ArticleView from '../components/ArticleView.astro';
 import { getUnits } from '../lib/constitution';
 
 const units = await getUnits();
+// Preamble + the first two articles render eagerly (they can reach the
+// initial viewport); everything below defers layout until scrolled near.
+const EAGER = 3;
 ---
 <Base title="A teljes szöveg — A Mi Alkotmányunk" showTocToggle={true}>
   <div class="layout">
@@ -22,7 +25,7 @@ const units = await getUnits();
                   <span class="name">{u.partHu}</span>
                 </div>
               )}
-              <ArticleView unit={u} />
+              <ArticleView unit={u} defer={i >= EAGER} />
             </Fragment>
           );
         })}

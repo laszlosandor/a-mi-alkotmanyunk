@@ -34,9 +34,17 @@
   --space-7: 6.5rem;
   --radius: 4px;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --dur-fast: 150ms; --dur-med: 300ms;
+  --dur-fast: 150ms; --dur-med: 300ms; --dur-slow: 600ms;
 
   interpolate-size: allow-keywords;
+}
+
+/* Cross-document view transitions: a slow, ceremonial fade between pages
+   (DESIGN-SYSTEM §5). Decorative — unsupported browsers navigate instantly. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation-duration: var(--dur-slow); }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -107,7 +115,17 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
     border-bottom: 0; border-inline-end: 1px solid var(--rule);
   }
 }
-.spine[hidden] { display: none; }
+/* Mobile: the spine is a drawer, closed by default *when JS is available*
+   (the toggle needs JS). Hiding via CSS + the .js root class keeps the first
+   paint stable — no layout shift — while no-JS readers simply get the full
+   index inline above the text. */
+@media (max-width: 73.999rem) {
+  html.js .spine:not(.open) { display: none; }
+}
+/* JS-only controls stay out of the way for no-JS readers. */
+html:not(.js) .toc-toggle,
+html:not(.js) #global-en,
+html:not(.js) .colophon .lang { display: none; }
 .spine .part-label {
   text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.7rem;
   color: var(--ink-muted); opacity: 0.75; margin: var(--space-4) 0 var(--space-2);
@@ -133,9 +151,9 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 .preamble, .hero { padding: var(--space-6) 0 var(--space-5); max-inline-size: var(--measure); margin-inline: auto; }
 .eyebrow { font-family: var(--font-sans); font-size: var(--step--1); text-transform: uppercase;
   letter-spacing: 0.14em; color: var(--ink-muted); margin: 0 0 var(--space-4); }
-.preamble-hero :global(p), .preamble :global(p) { font-size: var(--step-1); line-height: 1.45; margin: 0 0 var(--space-3); }
-.preamble-hero :global(p:first-of-type) { font-size: var(--step-3); line-height: var(--leading-tight); font-weight: 600; text-wrap: balance; }
-.preamble-hero :global(p:last-of-type) { font-weight: 600; margin-top: var(--space-4); }
+.preamble-hero p, .preamble p { font-size: var(--step-1); line-height: 1.45; margin: 0 0 var(--space-3); }
+.preamble-hero p:first-of-type { font-size: var(--step-3); line-height: var(--leading-tight); font-weight: 600; text-wrap: balance; }
+.preamble-hero p:last-of-type { font-weight: 600; margin-top: var(--space-4); }
 
 /* Part divider */
 .part { text-align: center; margin: var(--space-7) auto var(--space-6); max-inline-size: var(--measure); }
@@ -160,9 +178,22 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 .doc-article h2 { font-family: var(--font-serif); font-weight: 600; font-size: var(--step-1);
   line-height: var(--leading-tight); margin: 0 0 var(--space-4); text-wrap: balance; }
 
-/* rendered clause paragraphs (from Markdown) */
-.doc-body :global(p) { margin: 0 0 var(--space-3); padding-inline-start: 2.4em; text-indent: -2.4em; }
-.doc-body :global(p:first-child) { margin-top: 0; }
+/* rendered clause paragraphs (from Markdown): the "(1)"/"(a)" markers hang
+   into the margin so clause starts stay scannable */
+.doc-body p { margin: 0 0 var(--space-3); padding-inline-start: 2.4em; text-indent: -2.4em; }
+.doc-body p:first-child { margin-top: 0; }
+
+/* Hungarian long-form hyphenation (DESIGN-SYSTEM §3); relies on the correct
+   lang= attribute, which the language toggle swaps with the text */
+.doc-body, .preamble-hero, .preamble, .method, .prose {
+  -webkit-hyphens: auto; hyphens: auto;
+  hyphenate-limit-chars: 6 3 2;
+}
+
+/* Long-document hygiene (ARCHITECTURE §4): defer layout/paint for articles
+   far below the fold. Estimated height ~40rem; `auto` remembers the real
+   size once rendered. Content stays findable and in the a11y tree. */
+.cv-auto { content-visibility: auto; contain-intrinsic-size: auto none auto 40rem; }
 
 .colophon {
   margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--rule);
@@ -175,6 +206,12 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 .colophon .dot { opacity: 0.4; }
 .colophon a.ref { color: var(--ink-muted); text-decoration: none; border-bottom: 1px solid var(--rule); }
 .colophon a.ref:hover { color: var(--accent); border-color: var(--accent); }
+.colophon a.src { color: var(--ink-muted); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.colophon a.src:hover { color: var(--accent); border-color: var(--accent); }
+.colophon a.src:hover .cc { color: var(--accent); }
+
+/* the "suggest a change" action under a single article's colophon */
+.suggest { margin-top: var(--space-4); }
 .colophon .status { margin-inline-start: auto; font-variant-numeric: tabular-nums; display: inline-flex; gap: 0.5em; align-items: baseline; }
 .colophon .lang { background: transparent; border: 1px solid var(--rule); border-radius: var(--radius);
   color: var(--ink-muted); font-family: var(--font-sans); font-size: var(--step--1); cursor: pointer; padding: 0.05em 0.5em; }

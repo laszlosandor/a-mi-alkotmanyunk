@@ -1,28 +1,58 @@
 ---
 import type { Unit } from '../lib/constitution';
-interface Props { unit: Unit }
-const { unit } = Astro.props;
+import { SOURCE_URLS, javaslatUrl } from '../lib/site';
+
+interface Props {
+  unit: Unit;
+  /** 'reader' = inside the one-page Kódex (refs are same-page anchors);
+   *  'single' = a standalone article page (refs go to sibling pages,
+   *  and the pre-filled suggestion form gets its button). */
+  mode?: 'reader' | 'single';
+  /** Article number → slug, for single-page ref links. */
+  slugByN?: Record<number, string>;
+}
+const { unit, mode = 'reader', slugByN = {} } = Astro.props;
+
+const refHref = (n: number) =>
+  mode === 'single' && slugByN[n] ? `/alkotmany/${slugByN[n]}` : mode === 'single' ? `/alkotmany#cikk-${n}` : `#cikk-${n}`;
 ---
 <div class="colophon">
   {unit.sources.length > 0 && (
     <span class="grp">
       <span class="k">Források</span>
-      {unit.sources.map((s, i) => (
-        <Fragment>
-          {i > 0 && <span class="dot">·</span>}
-          <span><span class="cc">{String(s.country).toLowerCase()}</span>{s.article != null ? ` ${s.article}` : ''}</span>
-        </Fragment>
-      ))}
+      {unit.sources.map((s, i) => {
+        const code = String(s.country);
+        const url = SOURCE_URLS[code];
+        const label = code.toLowerCase();
+        const art = s.article != null ? ` ${s.article}` : '';
+        return (
+          <Fragment>
+            {i > 0 && <span class="dot">·</span>}
+            {url ? (
+              <a class="src" href={url} title={s.why}><span class="cc">{label}</span>{art}</a>
+            ) : (
+              <span title={s.why}><span class="cc">{label}</span>{art}</span>
+            )}
+          </Fragment>
+        );
+      })}
     </span>
   )}
   {unit.refsOut.length > 0 && (
     <span class="grp">
       <span class="k">Kapcs.</span>
-      {unit.refsOut.map((r) => <a class="ref" href={`/alkotmany#cikk-${r}`}>→ {r}</a>)}
+      {unit.refsOut.map((r) => <a class="ref" href={refHref(r)}>→ {r}</a>)}
     </span>
   )}
   <span class="status">
     <span>{unit.statusHu ?? ''}{unit.statusEn ? ` · ${unit.statusEn}` : ''}</span>
-    <button class="lang" type="button" aria-pressed="false">EN</button>
+    <button class="lang" type="button" aria-pressed="false" aria-label="Angol változat">EN</button>
   </span>
 </div>
+{mode === 'single' && !unit.isPreamble && (
+  <p class="suggest">
+    <a class="btn primary" href={javaslatUrl(unit.numLabel, unit.titleHu)}>
+      Javaslat ehhez a cikkhez
+    </a>
+  </p>
+)}
