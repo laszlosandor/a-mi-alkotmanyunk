@@ -2,11 +2,11 @@
 
 *Közösségi alkotmánytervezet — nyilvános, javítható, a tiéd is.*
 
-Az alkotmány közös szöveg: akkor ér valamit, ha az ország magáénak
-tudja. Ezt a tervezetet ezért nem zárt bizottság írta, és nem egy
-éjszaka alatt készült. Nyilvánosan készül, minden döntése
-visszakereshető, és bárki beleírhat — ehhez nem kell se jogásznak,
-se programozónak lenni.
+Az alkotmány közös szöveg. Akkor ér valamit, ha sokan érzik a
+sajátjuknak. Ezt a tervezetet ezért nem zárt bizottság írta, és nem
+egy éjszaka alatt: nyilvánosan készül, minden döntése visszakereshető,
+és bárki beleírhat — ehhez nem kell se jogásznak, se programozónak
+lenni.
 
 ---
 
@@ -17,8 +17,8 @@ angolul. Nem csodaszer, és nem holnap lép hatályba. Arra való, hogy
 legyen végre egy gondos, érvelő, pártoktól független szövegjavaslat,
 amelyen el lehet kezdeni közösen dolgozni.
 
-Amit ígérünk, szerény: minden cikknél látszik, honnan vettük, miért,
-és mi szól ellene. Amit nem ígérünk: hogy nekünk van igazunk.
+Amit ígérünk, az szerény: minden cikknél látszik, honnan vettük, miért
+— és mi szól ellene. Amit nem ígérünk: hogy nekünk van igazunk.
 
 ## Hogyan készült?
 
