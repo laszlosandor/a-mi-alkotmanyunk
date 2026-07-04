@@ -8,6 +8,11 @@ import remarkHuTypography from './src/lib/remark-hu-typography.mjs';
 // via the content-layer glob loader (see src/content.config.ts) — no copy step.
 export default defineConfig({
   site: 'https://amialkotmanyunk.hu',
+  build: {
+    // one small global stylesheet → inline it and save the render-blocking
+    // round trip (the fonts are preloaded; text paints in the fallback)
+    inlineStylesheets: 'always',
+  },
   markdown: {
     // Article bodies begin with a `## N. cikk — Title` heading that we render
     // ourselves from the parsed title; strip it from the body so it doesn't double.

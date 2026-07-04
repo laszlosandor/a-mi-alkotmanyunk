@@ -83,12 +83,34 @@ that directory (or the old HTML keeps being served, even across restarts).
   decision pending on Hungarian slugs before launch — changing URLs
   after sharing is worse than either option.
 
+## Deploying (Cloudflare Pages)
+
+Create the Pages project bound to the repo with:
+
+| Setting | Value |
+|---|---|
+| Root directory | `site` |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Node version | 22 (env var `NODE_VERSION=22`) |
+
+`public/_headers` ships the cache + security headers. After the first
+deploy: bind `amialkotmanyunk.hu`, enable Cloudflare Web Analytics in
+the dashboard (cookieless — no code change), and re-run Lighthouse on
+the deployed URL. Local-throttled baseline (2026-07-04): landing
+92/100/100/100, article 92/100/100/100, full reader 89/100/100/100,
+search 96/100/100/100 — CLS 0 and TBT 0 ms everywhere; the perf gap is
+the simulated-4G font fetch, expected to close on the CDN.
+
 ## Notes for contributors
 
 - The site is read-only over the constitution text; edits happen to the
   Markdown in `../articles` and `../translation`. A YAML caveat: any
   frontmatter scalar containing `": "` (colon-space) must be quoted, or
-  Astro's stricter `js-yaml` parser will reject it.
-- Not yet built (next): Pagefind search, the CI sync guard, the
-  typographic OG card, Cloudflare Pages deploy + domain, a
-  native-speaker pass over the site copy.
+  Astro's stricter `js-yaml` parser will reject it (the CI site-build
+  job catches this on every PR).
+- Article URLs use the Hungarian slugs from `src/lib/slugs-hu.json` —
+  regenerate additions with `python3 ../scripts/generate-hu-slugs.py`;
+  existing entries are never overwritten (URL stability).
+- Still open: Cloudflare Pages project + domain, Lighthouse on the
+  deployed preview, a native-speaker pass over the site copy.

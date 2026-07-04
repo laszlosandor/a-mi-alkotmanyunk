@@ -8,23 +8,24 @@ at the end of every session. Dated history lives in
 
 ## 📌 PINNED — next steps
 
-1. **Website build is the CURRENT phase — pages COMPLETE (2026-07-03,
-   108 pages, builds green).** All ARCHITECTURE §11 page work is done:
-   self-hosted Literata/Inter (Hungarian set verified programmatically),
-   `/kozerthetoen`, `/modszertan`, `/reszvetel`, the `/en` mirror
-   (`/en/` + `/en/constitution`), plus a Safari-MCP QA round that fixed
-   real bugs (dead `:global` CSS, mobile spine CLS, wrong repo URL) and
-   landed the a11y/perf layer (aria-current scroll-spy, view
-   transitions, content-visibility, hyphenation, NBSP legal-typography
-   joins, colophon source links to Constitute, pre-filled Javaslat
-   buttons). **REMAINING to launch** (ARCHITECTURE §11): Pagefind, the
-   CI sync guard, the typographic OG card, Cloudflare Pages + domain
-   (`amialkotmanyunk.hu`), Lighthouse verification on the preview
-   deploy, native-speaker pass over site copy. **Owner decision
-   pending:** Hungarian vs. English slugs for `/alkotmany/[slug]`
-   (currently English, from filenames) — decide before any URL is
-   shared. A JS-driven **"Tekercs II"** scroll prototype is kept on
-   the side for possible later use.
+1. **Website: feature-complete for launch (2026-07-04, 109 pages).**
+   Everything except the deploy itself is done: Kódex reader, fonts,
+   all pages incl. `/kereses` (Pagefind, Hungarian UI, on-device),
+   **Hungarian slugs** via the stable checked-in crosswalk
+   (`site/src/lib/slugs-hu.json`, generator never overwrites), the
+   **tricolor "mi"** (owner decision; DESIGN-SYSTEM amended — gradient
+   stops calibrated to Literata's inline box), OG card + favicon +
+   touch icon, CI sync-guard workflow (checker + site build +
+   needs-sync labeling, fork-safe), `_headers`, and Lighthouse local
+   baseline a11y/BP/SEO **100 everywhere**, perf 89–96 (CLS 0, TBT 0;
+   gap = throttled font fetch). Repo renamed
+   `uj-magyar-alkotmany → a-mi-alkotmanyunk` (GitHub redirects).
+   **REMAINING:** owner registers `amialkotmanyunk.hu` + creates the
+   Cloudflare Pages project (settings table in `site/README.md`),
+   Lighthouse re-run on the deployed preview, native-speaker pass over
+   site copy, push the branch to the renamed remote. A JS-driven
+   **"Tekercs II"** scroll prototype is kept on the side for possible
+   later use.
 2. **hu-final pass with a native legal proofreader** — unblocked (the
    consolidation it waited for is done); the owner schedules it. After
    it: re-run adversarial T-10 if translation-driven changes

@@ -15,9 +15,10 @@ interface Props {
 }
 const { unit, mode = 'reader', slugByN = {}, primary = 'hu' } = Astro.props;
 
+/* toggleLabel must contain the visible "EN"/"HU" (WCAG 2.5.3 Label in Name) */
 const t = primary === 'hu'
-  ? { sources: 'Források', refs: 'Kapcs.', toggle: 'EN', toggleLabel: 'Angol változat' }
-  : { sources: 'Sources', refs: 'See', toggle: 'HU', toggleLabel: 'Hungarian version' };
+  ? { sources: 'Források', refs: 'Kapcs.', toggle: 'EN', toggleLabel: 'EN — angol változat' }
+  : { sources: 'Sources', refs: 'See', toggle: 'HU', toggleLabel: 'HU — Hungarian version' };
 
 const refHref = (n: number) =>
   mode === 'single' && slugByN[n] ? `/alkotmany/${slugByN[n]}` : mode === 'single' ? `/alkotmany#cikk-${n}` : `#cikk-${n}`;

@@ -213,11 +213,15 @@ The site hosts no comment system and no accounts.
 - [ ] Cloudflare Pages project bound to the repo.
 - [x] Astro scaffold under `site/` — Kódex reader, content layer over
   `../articles` + `../translation`, **103 pages, builds green**
-  (2026-07-02). Next: self-hosted fonts, `/kozerthetoen` `/modszertan`
-  `/reszvetel` + `/en` mirror, Pagefind, CI sync guard, Cloudflare Pages.
+  (2026-07-02).
+- [x] Self-hosted fonts (HU set verified), all pages (`/kozerthetoen`
+  `/modszertan` `/reszvetel` `/kereses`, `/en` mirror), Hungarian
+  slugs via checked-in crosswalk, Pagefind, CI sync guard, tricolor
+  "mi" + OG card + touch icon, `_headers` (2026-07-03/04).
 - [ ] Native-speaker pass over site copy (after hu-final proofread).
-- [ ] OG card + favicon per DESIGN-SYSTEM.
-- [ ] Lighthouse 100×4 verified on the preview deploy.
+- [x] OG card + favicon per DESIGN-SYSTEM (tricolor sheen, 2026-07-04).
+- [ ] Lighthouse on the deployed preview (local-throttled baseline:
+  a11y/BP/SEO 100 everywhere, perf 89–96 with CLS 0 — see site/README).
 
 ## 12. Next concrete steps
 

@@ -34,17 +34,20 @@ scaffolding first; do not improvise.
   lower. `scripts/renumber-42a.py` holds the mapping.
 - **Hungarian translation:** complete at hu-v2, bilingual-reviewed; an
   hu-final native-proofreader pass is pending (owner schedules).
-- **Public website:** the CURRENT phase. **All pages built 2026-07-03**
-  (`site/`, builds green, 108 pages): Kódex reader, self-hosted fonts
-  (HU glyphs verified), `/kozerthetoen` `/modszertan` `/reszvetel`,
-  `/en` mirror, QA'd in Safari (a11y + view transitions +
-  content-visibility). `site/ARCHITECTURE.md` (engineering) and
+- **Public website: feature-complete (2026-07-04, 109 pages).** Kódex
+  reader, self-hosted fonts (HU glyphs verified), all pages incl.
+  `/kereses` (Pagefind), `/en` mirror, **Hungarian slugs** (stable
+  crosswalk `site/src/lib/slugs-hu.json`; regenerate via
+  `scripts/generate-hu-slugs.py`, never overwrites), tricolor "mi"
+  brand mark, OG card, CI sync guard, `_headers`. Lighthouse local:
+  a11y/BP/SEO 100 everywhere, perf 89–96 (CLS 0). Repo renamed to
+  `a-mi-alkotmanyunk`. `site/ARCHITECTURE.md` (engineering) and
   `site/DESIGN-SYSTEM.md` (visual authority) govern; read both plus
   `site/README.md` before site work, and run the `modern-web-guidance`
-  skill before writing any HTML/CSS. Remaining: Pagefind, CI sync
-  guard, OG card, Cloudflare Pages deploy; owner decides HU-vs-EN
-  slugs pre-launch. Pipeline caveat: `site/.astro/` caches rendered
-  Markdown — delete it after remark-plugin edits.
+  skill before writing any HTML/CSS. Remaining: Cloudflare Pages +
+  domain (settings in site/README), Lighthouse on the deploy,
+  native-speaker site-copy pass. Pipeline caveat: `site/.astro/`
+  caches rendered Markdown — delete it after remark-plugin edits.
 - **Git history:** stripped 2026-06-11 (`strip-history.sh` executed;
   all commit hashes changed). Old hashes in dated notes refer to
   pre-strip history.

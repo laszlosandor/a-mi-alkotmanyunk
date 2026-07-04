@@ -130,11 +130,12 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
         if (b) {
           const target = lang === 'hu' ? 'en' : 'hu';
           b.textContent = target.toUpperCase();
+          // accessible name must contain the visible label (WCAG 2.5.3)
           b.setAttribute(
             'aria-label',
             pageLang === 'hu'
-              ? (target === 'en' ? 'Angol változat' : 'Magyar változat')
-              : (target === 'en' ? 'English version' : 'Hungarian version')
+              ? (target === 'en' ? 'EN — angol változat' : 'HU — magyar változat')
+              : (target === 'en' ? 'EN — English version' : 'HU — Hungarian version')
           );
         }
       }
