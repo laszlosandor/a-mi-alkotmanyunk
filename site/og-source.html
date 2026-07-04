@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>OG card source — not shipped; copy into public/ temporarily to rasterize via the dev server</title>
+<style>
+  @font-face {
+    font-family: "Literata";
+    font-style: normal;
+    font-weight: 200 900;
+    src: url('/fonts/literata-var-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F;
+  }
+  @font-face {
+    font-family: "Literata";
+    font-style: normal;
+    font-weight: 200 900;
+    src: url('/fonts/literata-var-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+1E00-1E9F;
+  }
+  @font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 100 900;
+    src: url('/fonts/inter-var-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF;
+  }
+  @font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 100 900;
+    src: url('/fonts/inter-var-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA;
+  }
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: #faf9f5;
+    display: grid; place-content: center; justify-items: center;
+    row-gap: 34px;
+    font-family: "Literata", Georgia, serif;
+  }
+  .mark {
+    font-size: 110px; font-weight: 600; letter-spacing: -0.01em;
+    color: #1d2419; line-height: 1;
+  }
+  .mark .mi {
+    /* stops calibrated to Literata's inline box — keep in sync with
+       global.css .wordmark .mi */
+    background-image: linear-gradient(to bottom,
+      #b32c3b 0% 50%, #ece9dd 54% 56%, #2f5233 60% 100%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .sub {
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 30px; color: #5a6153; letter-spacing: 0.01em;
+  }
+  .rule { width: 88px; border-top: 1.5px solid #dcd9cd; }
+</style>
+</head>
+<body>
+  <div class="mark">a <span class="mi">mi</span> alkotmányunk</div>
+  <div class="rule"></div>
+  <div class="sub">közösségi alkotmánytervezet — olvasd el, tedd jobbá</div>
+</body>
+</html>

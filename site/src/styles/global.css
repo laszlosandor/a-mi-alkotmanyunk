@@ -67,6 +67,11 @@
   --accent-ink:   #f5f7f2;
   --alert:        #7a3a1a;
 
+  /* the tricolor sheen — ONLY for the "mi" mark (DESIGN-SYSTEM §1) */
+  --tri-red:      #b32c3b;
+  --tri-white:    #ece9dd;  /* pearl, not paper-white: the glint must survive on paper */
+  --tri-green:    var(--accent);
+
   --font-serif: "Literata", "Source Serif 4", Charter, "Iowan Old Style", "Palatino Linotype", Palatino, Cambria, Georgia, serif;
   --font-sans:  "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
@@ -103,6 +108,7 @@
   :root {
     --paper:#161813; --paper-raised:#1d2019; --ink:#e8e6dd; --ink-muted:#9aa191;
     --rule:#32362c; --accent:#8fbf94; --accent-ink:#10130e;
+    --tri-red:#d8515e; --tri-white:#f0efe6;
   }
 }
 
@@ -139,7 +145,20 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
   border-bottom: 1px solid var(--rule);
 }
 .wordmark { font-family: var(--font-serif); font-size: var(--step-1); font-weight: 600; letter-spacing: -0.01em; text-decoration: none; color: var(--ink); }
+/* the "mi": a soft vertical wash of the flag — red into a narrow paper
+   glint into the brand green (the sole sanctioned tricolor appearance) */
 .wordmark .mi { color: var(--accent); }
+@supports (-webkit-background-clip: text) or (background-clip: text) {
+  .wordmark .mi {
+    /* stops calibrated to Literata's inline box (ascent+descent ≈ 1.48em):
+       lowercase bodies sit at ~39–74% of it, so the visible result is
+       red upper half → pearl waist glint → green base, red i-dot */
+    background-image: linear-gradient(to bottom,
+      var(--tri-red) 0% 50%, var(--tri-white) 54% 56%, var(--tri-green) 60% 100%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
 .topbar .actions { display: flex; gap: var(--space-2); align-items: baseline; }
 .btn {
   font-family: var(--font-sans); font-size: var(--step--1); color: var(--ink-muted);

@@ -24,10 +24,20 @@ fall out of this:
    smaller, lighter, and later than the text itself.
 
 **Wordmark concept:** the lowercase phrase **a mi alkotmányunk** set in
-the text serif, with **mi** in the accent colour. Read it twice: *our*
-constitution / *MI* (= AI in Hungarian) constitution. The pun is there
-for those who see it and invisible to those who don't — which is the
-right volume for it. No coat of arms, no tricolor band.
+the text serif, with **mi** carrying the brand treatment. Read it twice:
+*our* constitution / *MI* (= AI in Hungarian) constitution. The pun is
+there for those who see it and invisible to those who don't — which is
+the right volume for it. No coat of arms, no tricolor band.
+
+**The tricolor sheen (owner decision, 2026-07-03).** Green alone did not
+conjure the Hungarian identity, so the **mi** letters — and only they —
+carry a soft vertical wash of the flag: muted red into a narrow paper-
+white glint into the brand green. Soft transitions, never three hard
+bands; the green end is `--accent` itself, so the treatment resolves
+into the existing accent system. This is the single sanctioned tricolor
+appearance (wordmark, favicon, touch icon, OG card). Everywhere else
+the "no tricolor decoration" rule stands. Fallback (no
+`background-clip: text`): plain `--accent`, as before.
 
 ## 2. Colour
 
@@ -52,6 +62,13 @@ text.
   --accent-ink:   #f5f7f2;  /* text on accent */
   --alert:        #7a3a1a;  /* umber; warnings only, rare */
 
+  /* the tricolor sheen — ONLY for the "mi" mark (see §1) */
+  --tri-red:      #b32c3b;  /* flag red, slightly muted */
+  --tri-white:    #ece9dd;  /* pearl glint (paper-white vanishes on paper) */
+  --tri-green:    var(--accent);
+  /* gradient stops 0–50 / 54–56 / 60–100, calibrated to Literata's
+     inline box: the lowercase bodies sit at ~39–74% of it */
+
   /* focus band (Tekercs) */
   --unfocused-opacity: 0.38;
 }
@@ -65,6 +82,8 @@ text.
     --rule:         #32362c;
     --accent:       #8fbf94;  /* lifted green for dark contrast */
     --accent-ink:   #10130e;
+    --tri-red:      #d8515e;  /* lifted flag red */
+    --tri-white:    #f0efe6;  /* softened glint (pure white glares) */
   }
 }
 ```
@@ -192,7 +211,8 @@ draft ("ez egy tervezet — tedd jobbá").
 
 - **Do** let the text breathe; when in doubt, remove the element.
 - **Do** keep every apparatus element findable (until-found, anchors).
-- **Don't** use the tricolor as decoration, ever.
+- **Don't** use the tricolor as decoration — the sole exception is the
+  sanctioned "mi" sheen (§1); no bands, borders, or backgrounds, ever.
 - **Don't** animate anything the reader didn't cause (scroll counts as
   cause; arrival on the page does not).
 - **Don't** introduce a second accent, a fill-style button, or a card
