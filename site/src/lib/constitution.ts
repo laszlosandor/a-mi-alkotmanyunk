@@ -1,5 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { parsePart } from './parts';
+import huSlugs from './slugs-hu.json';
 
 export interface SourceRef {
   country: string;
@@ -8,7 +9,10 @@ export interface SourceRef {
 }
 
 export interface Unit {
+  /** Hungarian URL slug (from the checked-in crosswalk, slugs-hu.json);
+   *  the collection id (English filename) stays available as `fileId`. */
   slug: string;
+  fileId: string;
   isPreamble: boolean;
   n: number | null;
   numLabel: string;
@@ -53,8 +57,15 @@ export async function getUnits(): Promise<Unit[]> {
     const isPreamble = String(a).toLowerCase() === 'preamble';
     const n = isPreamble ? null : Number(a);
     const p = parsePart(e.data.part);
+    const huSlug = (huSlugs as Record<string, string>)[e.id];
+    if (!isPreamble && !huSlug) {
+      throw new Error(
+        `No Hungarian slug for "${e.id}" — run scripts/generate-hu-slugs.py and commit slugs-hu.json`
+      );
+    }
     return {
-      slug: e.id,
+      slug: isPreamble ? e.id : huSlug,
+      fileId: e.id,
       isPreamble,
       n,
       numLabel: isPreamble ? '' : String(n),
