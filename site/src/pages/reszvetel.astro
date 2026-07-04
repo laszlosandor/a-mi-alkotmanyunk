@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import { REPO_URL } from '../lib/site';
+
+const forms = [
+  {
+    href: `${REPO_URL}/issues/new?template=javaslat.yml`,
+    title: 'Szövegjavaslat egy cikkhez',
+    desc: 'Változtatnál egy mondaton? Írd le, mi áll ott most, mi állna helyette, és miért. A megfogalmazáson tudunk együtt dolgozni — a gondolat a fontos.',
+  },
+  {
+    href: `${REPO_URL}/issues/new?template=eszrevetel.yml`,
+    title: 'Általános észrevétel',
+    desc: 'Hiányzik valami? Aránytalan valami? Minden, ami nem egy konkrét szövegjavaslat, ide fér be.',
+  },
+  {
+    href: `${REPO_URL}/issues/new?template=hiba.yml`,
+    title: 'Hiba a két nyelvi változat között',
+    desc: 'A magyar és az angol szövegnek mondatról mondatra egyeznie kell. Ha eltérést látsz, jelezd.',
+  },
+];
+---
+<Base
+  title="Részvétel — A Mi Alkotmányunk"
+  description="Ez egy tervezet: olvasd el, tedd jobbá. Javaslat, észrevétel vagy hibajelzés — böngészőből, programozói tudás nélkül."
+>
+  <main id="szoveg" class="reader">
+    <div class="reader-inner">
+      <header class="page-head">
+        <p class="eyebrow">Részvétel</p>
+        <h1>Szólj bele</h1>
+      </header>
+
+      <div class="prose" lang="hu">
+        <p>
+          Ez a szöveg attól lesz jobb, hogy elolvasod, és megmondod, hol téved.
+          Nem kell hozzá jogi végzettség, sem programozói tudás — egy ingyenes
+          GitHub-fiók elég. A GitHub egy nyílt műhelyplatform: ott él a tervezet
+          minden fájlja, és ott gyűlik minden javaslat, nyilvánosan.
+        </p>
+
+        <h2>A legegyszerűbb út: űrlap</h2>
+        <p>Három űrlapunk van. Magyarul kérdeznek, magyarul válaszolhatsz.</p>
+
+        {forms.map((f) => (
+          <p class="form-item">
+            <a class="btn primary" href={f.href}>{f.title}</a><br />
+            {f.desc}
+          </p>
+        ))}
+
+        <p>
+          Ha még nincs GitHub-fiókod, a
+          <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}> lépésről lépésre
+          útmutató</a> első fejezete öt percben végigvezet a regisztráción.
+        </p>
+
+        <h2>Ha otthonosan mozogsz: szerkeszd közvetlenül</h2>
+        <p>
+          Minden cikk egy-egy Markdown-fájl. A GitHub webes szerkesztőjében
+          megnyitod, átírod, és a rendszer magától elkészíti a javaslatot
+          (pull requestet) — a részleteket az
+          <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>útmutató</a> írja le.
+          A magyar szöveg a <code>translation/</code>, az angol munkapéldány az
+          <code>articles/</code> mappában él.
+        </p>
+
+        <h2>Házirend</h2>
+        <ul>
+          <li>Egy javaslat — egy téma. Így tudunk érdemben válaszolni.</li>
+          <li>A tervezet nem pártpolitikai fórum: az érv számít, nem a tábor.</li>
+          <li>Minden beérkező javaslatot elolvasunk. Nem mindet fogadjuk el —
+            de a döntés indoklása nyilvános döntésnaplóba kerül.</li>
+          <li>Írj úgy, hogy egy gondolkodó tizenhat éves is értse. Mi is erre
+            törekszünk.</li>
+        </ul>
+      </div>
+
+      <div class="cta page-cta">
+        <a class="btn" href="/alkotmany">Előbb elolvasnám</a>
+        <a class="btn" href="/kozerthetoen">Közérthető kiadás</a>
+      </div>
+    </div>
+  </main>
+</Base>

@@ -1,0 +1,48 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { getUnits } from '../../lib/constitution';
+import { REPO_URL } from '../../lib/site';
+
+const units = await getUnits();
+const preamble = units.find((u) => u.isPreamble)!;
+const { Content: Preamble } = await render(preamble.en);
+const articleCount = units.filter((u) => !u.isPreamble).length;
+---
+<Base
+  title="Our Constitution — a crowdsourced draft for Hungary"
+  description="A complete draft constitution for Hungary — preamble and 101 articles, in Hungarian and English, with every borrowing sourced."
+  lang="en"
+  altPath="/"
+>
+  <main id="szoveg" class="reader">
+    <div class="reader-inner">
+      <section class="hero">
+        <p class="eyebrow">Preamble</p>
+        <div class="preamble-hero" lang="en"><Preamble /></div>
+      </section>
+
+      <section class="method" lang="en">
+        <h2>What is this?</h2>
+        <p>
+          A complete draft constitution for Hungary — a preamble and {articleCount} articles,
+          in Hungarian and English. It is not a miracle cure, and it will not enter into force
+          tomorrow. It exists so that there is finally a careful, party-independent text
+          proposal that people can work on together.
+        </p>
+        <p>
+          Every article shows where it borrows from and why. The research, drafting and
+          translation were done by an AI (Claude Code) under human direction; every
+          non-obvious decision is logged publicly. The Hungarian text is the public,
+          equal-standing layer; this English text is the drafting master and the bridge
+          to the comparative sources.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="/en/constitution">Read the full text</a>
+          <a class="btn" href="/">Magyarul</a>
+          <a class="btn" href={REPO_URL}>The project on GitHub</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</Base>

@@ -9,7 +9,7 @@ const preamble = units.find((u) => u.isPreamble)!;
 const { Content: Preamble } = await render(preamble.hu ?? preamble.en);
 const articleCount = units.filter((u) => !u.isPreamble).length;
 ---
-<Base title="A Mi Alkotmányunk — közösségi alkotmánytervezet">
+<Base title="A Mi Alkotmányunk — közösségi alkotmánytervezet" altPath="/en/">
   <main id="szoveg" class="reader">
     <div class="reader-inner">
       <section class="hero">
@@ -30,6 +30,9 @@ const articleCount = units.filter((u) => !u.isPreamble).length;
         </p>
         <div class="cta">
           <a class="btn primary" href="/alkotmany">Olvasd el a teljes szöveget</a>
+          <a class="btn" href="/kozerthetoen">Közérthetően</a>
+          <a class="btn" href="/modszertan">Módszertan</a>
+          <a class="btn" href="/reszvetel">Szólj bele</a>
           <a class="btn" href={REPO_URL}>A projekt GitHubon</a>
         </div>
       </section>

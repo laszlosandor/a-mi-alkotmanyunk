@@ -56,8 +56,14 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
             {lang === 'hu' ? 'Tartalom' : 'Contents'}
           </button>
         )}
-        <button class="btn" id="global-en" type="button" data-label-en="Mind angolul" data-label-hu="Mind magyarul">
-          {lang === 'hu' ? 'Mind angolul' : 'Mind magyarul'}
+        <button
+          class="btn"
+          id="global-en"
+          type="button"
+          data-label-en={lang === 'hu' ? 'Mind angolul' : 'All in English'}
+          data-label-hu={lang === 'hu' ? 'Mind magyarul' : 'All in Hungarian'}
+        >
+          {lang === 'hu' ? 'Mind angolul' : 'All in Hungarian'}
         </button>
       </div>
     </header>
@@ -65,27 +71,61 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
     <slot />
 
     <footer class="foot">
-      <span>
-        A szöveg <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu">CC BY-SA 4.0</a> ·
-        a kód MIT · a forrásidézetek CC BY-NC 3.0 ·
-        <a href={REPO_URL}>a teljes műhely a GitHubon</a>
-      </span>
-      <span>
-        A kutatást, a szövegezést és a fordítást mesterséges intelligencia végezte (Claude Code),
-        emberi irányítással. Ez egy tervezet — olvasd el, tedd jobbá.
-      </span>
+      {lang === 'hu' ? (
+        <Fragment>
+          <nav class="foot-nav" aria-label="Oldalak">
+            <a href="/alkotmany">A teljes szöveg</a> ·
+            <a href="/kozerthetoen">Közérthetően</a> ·
+            <a href="/modszertan">Módszertan</a> ·
+            <a href="/reszvetel">Részvétel</a> ·
+            <a href="/en/">In English</a>
+          </nav>
+          <span>
+            A szöveg <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu">CC BY-SA 4.0</a> ·
+            a kód MIT · a forrásidézetek CC BY-NC 3.0 ·
+            <a href={REPO_URL}>a teljes műhely a GitHubon</a>
+          </span>
+          <span>
+            A kutatást, a szövegezést és a fordítást mesterséges intelligencia végezte (Claude Code),
+            emberi irányítással. Ez egy tervezet — olvasd el, tedd jobbá.
+          </span>
+        </Fragment>
+      ) : (
+        <Fragment>
+          <nav class="foot-nav" aria-label="Pages">
+            <a href="/en/constitution">The full text</a> ·
+            <a href="/">Magyarul</a>
+          </nav>
+          <span>
+            Text <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ·
+            code MIT · source quotations CC BY-NC 3.0 ·
+            <a href={REPO_URL}>the whole workshop on GitHub</a>
+          </span>
+          <span>
+            Research, drafting and translation by an AI (Claude Code) under human direction.
+            This is a draft — read it, make it better.
+          </span>
+        </Fragment>
+      )}
     </footer>
 
     <script>
       const showings = Array.from(document.querySelectorAll<HTMLElement>('[data-showing]'));
       const globalBtn = document.getElementById('global-en') as HTMLButtonElement | null;
 
+      const pageLang = document.documentElement.lang;
       function setLang(scope: HTMLElement, lang: string) {
         scope.setAttribute('data-showing', lang);
         const b = scope.querySelector<HTMLButtonElement>('.lang');
         if (b) {
-          b.textContent = lang === 'hu' ? 'EN' : 'HU';
-          b.setAttribute('aria-pressed', String(lang === 'en'));
+          const target = lang === 'hu' ? 'en' : 'hu';
+          b.textContent = target.toUpperCase();
+          b.setAttribute(
+            'aria-label',
+            pageLang === 'hu'
+              ? (target === 'en' ? 'Angol változat' : 'Magyar változat')
+              : (target === 'en' ? 'English version' : 'Hungarian version')
+          );
         }
       }
 
@@ -102,8 +142,7 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
         if (showings.length === 0) {
           globalBtn.hidden = true;
         } else {
-          const startEn = globalBtn.textContent!.trim() === globalBtn.dataset.labelHu;
-          let allEn = startEn;
+          let allEn = showings.every((s) => s.getAttribute('data-showing') === 'en');
           globalBtn.addEventListener('click', () => {
             allEn = !allEn;
             showings.forEach((s) => setLang(s, allEn ? 'en' : 'hu'));

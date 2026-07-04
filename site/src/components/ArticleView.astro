@@ -10,32 +10,37 @@ interface Props {
   defer?: boolean;
   mode?: 'reader' | 'single';
   slugByN?: Record<number, string>;
+  /** Which language layer shows first; the other stays one toggle away. */
+  primary?: 'hu' | 'en';
 }
-const { unit, defer = false, mode = 'reader', slugByN } = Astro.props;
+const { unit, defer = false, mode = 'reader', slugByN, primary = 'hu' } = Astro.props;
 
 const huEntry = unit.hu ?? unit.en;
 const { Content: HuContent } = await render(huEntry);
 const { Content: EnContent } = await render(unit.en);
 
 const anchor = unit.isPreamble ? 'preambulum' : `cikk-${unit.n}`;
+const heading = primary === 'hu'
+  ? `${unit.numLabel}. cikk — ${unit.titleHu}`
+  : `Article ${unit.numLabel} — ${unit.titleEn}`;
 ---
 
 {unit.isPreamble ? (
-  <section class="preamble" id={anchor} data-showing="hu" aria-label="Preambulum">
-    <p class="eyebrow">Preambulum</p>
+  <section class="preamble" id={anchor} data-showing={primary} aria-label={primary === 'hu' ? 'Preambulum' : 'Preamble'}>
+    <p class="eyebrow">{primary === 'hu' ? 'Preambulum' : 'Preamble'}</p>
     <div class="preamble-hero hu-body" lang="hu"><HuContent /></div>
     <div class="preamble-hero en-body" lang="en"><EnContent /></div>
-    <Colophon unit={unit} mode={mode} slugByN={slugByN} />
+    <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
   </section>
 ) : (
-  <article class:list={['doc-article', { 'cv-auto': defer }]} id={anchor} data-showing="hu">
+  <article class:list={['doc-article', { 'cv-auto': defer }]} id={anchor} data-showing={primary}>
     <div class="grid">
       <div class="figure" aria-hidden="true">{unit.numLabel}</div>
       <div class="col2">
-        <h2><span class="anum">{unit.numLabel}. cikk</span> — {unit.titleHu}</h2>
+        <h2>{heading}</h2>
         <div class="doc-body hu-body" lang="hu"><HuContent /></div>
         <div class="doc-body en-body" lang="en"><EnContent /></div>
-        <Colophon unit={unit} mode={mode} slugByN={slugByN} />
+        <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
       </div>
     </div>
   </article>

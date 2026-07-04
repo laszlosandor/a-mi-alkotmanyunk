@@ -1,0 +1,100 @@
+---
+import Base from '../layouts/Base.astro';
+import { REPO_URL } from '../lib/site';
+---
+<Base
+  title="Módszertan — A Mi Alkotmányunk"
+  description="Honnan jön ez a szöveg? Súlyozott európai minták, nyílt adatok, döntésnapló. Minden állítás visszakereshető."
+>
+  <main id="szoveg" class="reader">
+    <div class="reader-inner">
+      <header class="page-head">
+        <p class="eyebrow">Módszertan</p>
+        <h1>Honnan jön ez a szöveg?</h1>
+      </header>
+
+      <div class="prose" lang="hu">
+        <p>
+          Ez a tervezet nem a semmiből indult, és nem is egy párt programjából.
+          Kiindulópontja a magyar alkotmányos hagyomány működő rétege — mindenekelőtt
+          az 1989–90-ben létrehozott demokratikus rend —, mércéje pedig az, ahogyan
+          a hozzánk hasonló, stabil európai demokráciák írják a saját alkotmányukat.
+        </p>
+
+        <h2>Kiktől tanultunk?</h2>
+        <p>
+          Minden szóba jöhető ország kapott egy súlyt. A súly hat tényezőből áll össze:
+          a demokrácia minősége (28%), a Magyarországgal való társadalmi
+          kapcsolatsűrűség (20%), a kulturális közelség (18%), a gazdasági fejlettség
+          (15%), a vallási közelség (12%) és az alkotmány frissessége (7%).
+          Az EU-tagok súlya teljes; a nem EU-tag demokráciáké 0,65-szörös,
+          mert az uniós jogrenddel való összeférhetőség e projekt kemény feltétele.
+          Így a rangsor élét végig uniós tagállamok foglalják el — Magyarországot
+          magát értelemszerűen nem rangsoroltuk.
+        </p>
+        <p>
+          A kész szövegben 22 forrás 234 hivatkozása oszlik el a cikkek között.
+          A leggyakrabban idézett minták: a német Grundgesetz (79 hivatkozás),
+          a spanyol (37), a portugál (27), az olasz és a lengyel alkotmány (24–24).
+          Minden cikk alatt ott áll, honnan merít — és egy kattintással megnyílik
+          a forrás.
+        </p>
+
+        <h2>Milyen adatokra épül?</h2>
+        <p>
+          A szövegek a <a href="https://www.constituteproject.org">Constitute
+          Project</a> adatbázisából származnak (CC BY-NC 3.0). Azt, hogy egy
+          megoldás mennyire elterjedt és mennyire tartós, a
+          <a href="https://comparativeconstitutionsproject.org">Comparative
+          Constitutions Project</a> adataiból számoltuk (Characteristics v5,
+          Chronology v6; CC BY-NC 3.0). A tartósság itt nem szólam: kerültük az
+          olyan rendelkezéstípusokat, amelyeket több országban is beírtak, majd
+          néhány év múlva kivettek az alkotmányból.
+        </p>
+
+        <h2>Hogyan készült?</h2>
+        <p>
+          Két kutatási kör (36 témadosszié), majd cikkenkénti szövegezés hat
+          hullámban. Minden hullám után egyeztetési menet: fogalomhasználat,
+          kereszthivatkozások, stílus. A teljes tervezetet hét szerep szerint
+          támadtuk meg: alkotmányjogász, hatalomkoncentrációra törő kormány,
+          ellenzéki vezető, hétköznapi állampolgár, a Velencei Bizottság
+          szemüvege, közgazdász, történész. Ami nem állta ki, azt átírtuk.
+          A magyar és az angol réteg mondatról mondatra egyeztetve készült.
+        </p>
+        <p>
+          Minden nem magától értetődő döntés nyilvános döntésnaplóba került:
+          mit választottunk, mi helyett, és miért. A napló, a súlyozási mátrix
+          és az összes témadosszié a <a href={REPO_URL}>projekt tárhelyén</a>
+          olvasható.
+        </p>
+
+        <h2>És a nemzet eredete?</h2>
+        <p>
+          A preambulum nem tesz származástani állítást, és ez szándékos.
+          Az alkotmányozó alany itt polgári közösség: mindenki, aki az országot
+          otthonának mondja. A magyar őstörténet régészeti-genetikai
+          szakirodalmát megvizsgáltuk, és a módszertani apparátusban tartjuk
+          számon — egy alkotmány méltóságához nem tartozik hozzá, hogy
+          laboreredményekre hivatkozzon.
+        </p>
+
+        <h2>Ki írta?</h2>
+        <p>
+          A kutatást, a szövegezést és a fordítást mesterséges intelligencia
+          végezte (Claude Code), emberi irányítással és jóváhagyással.
+          Ez nem titok, hanem a módszer része: így lett átlátható, gyors és
+          pártoktól független. És mert egy gép is tévedhet — meg az ember is —,
+          a teljes műhely nyilvános. Ha hibát találsz, <a href="/reszvetel">van
+          hová szólnod</a>.
+        </p>
+      </div>
+
+      <div class="cta page-cta">
+        <a class="btn primary" href="/alkotmany">A teljes szöveg</a>
+        <a class="btn" href={`${REPO_URL}/blob/main/research/DECISIONS.md`}>A döntésnapló</a>
+        <a class="btn" href={`${REPO_URL}/blob/main/SOURCES.md`}>A források listája</a>
+      </div>
+    </div>
+  </main>
+</Base>

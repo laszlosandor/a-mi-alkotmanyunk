@@ -1,0 +1,39 @@
+---
+import Base from '../../layouts/Base.astro';
+import Spine from '../../components/Spine.astro';
+import ArticleView from '../../components/ArticleView.astro';
+import { getUnits } from '../../lib/constitution';
+
+const units = await getUnits();
+const EAGER = 3;
+---
+<Base
+  title="The full text — Our Constitution"
+  description="The complete draft constitution for Hungary in English: preamble and 101 articles, with sources under every article."
+  lang="en"
+  altPath="/alkotmany"
+  showTocToggle={true}
+>
+  <div class="layout">
+    <Spine units={units} primary="en" />
+    <main id="szoveg" class="reader">
+      <div class="reader-inner">
+        {units.map((u, i) => {
+          const prev = units[i - 1];
+          const newPart = !!u.roman && (!prev || prev.roman !== u.roman);
+          return (
+            <Fragment>
+              {newPart && (
+                <div class="part">
+                  <span class="roman">{u.roman}</span>
+                  <span class="name">{u.partEn}</span>
+                </div>
+              )}
+              <ArticleView unit={u} defer={i >= EAGER} primary="en" />
+            </Fragment>
+          );
+        })}
+      </div>
+    </main>
+  </div>
+</Base>

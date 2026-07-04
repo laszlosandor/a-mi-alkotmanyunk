@@ -10,8 +10,14 @@ interface Props {
   mode?: 'reader' | 'single';
   /** Article number → slug, for single-page ref links. */
   slugByN?: Record<number, string>;
+  /** Which language layer is showing first (drives labels + toggle). */
+  primary?: 'hu' | 'en';
 }
-const { unit, mode = 'reader', slugByN = {} } = Astro.props;
+const { unit, mode = 'reader', slugByN = {}, primary = 'hu' } = Astro.props;
+
+const t = primary === 'hu'
+  ? { sources: 'Források', refs: 'Kapcs.', toggle: 'EN', toggleLabel: 'Angol változat' }
+  : { sources: 'Sources', refs: 'See', toggle: 'HU', toggleLabel: 'Hungarian version' };
 
 const refHref = (n: number) =>
   mode === 'single' && slugByN[n] ? `/alkotmany/${slugByN[n]}` : mode === 'single' ? `/alkotmany#cikk-${n}` : `#cikk-${n}`;
@@ -19,7 +25,7 @@ const refHref = (n: number) =>
 <div class="colophon">
   {unit.sources.length > 0 && (
     <span class="grp">
-      <span class="k">Források</span>
+      <span class="k">{t.sources}</span>
       {unit.sources.map((s, i) => {
         const code = String(s.country);
         const url = SOURCE_URLS[code];
@@ -40,13 +46,13 @@ const refHref = (n: number) =>
   )}
   {unit.refsOut.length > 0 && (
     <span class="grp">
-      <span class="k">Kapcs.</span>
+      <span class="k">{t.refs}</span>
       {unit.refsOut.map((r) => <a class="ref" href={refHref(r)}>→ {r}</a>)}
     </span>
   )}
   <span class="status">
     <span>{unit.statusHu ?? ''}{unit.statusEn ? ` · ${unit.statusEn}` : ''}</span>
-    <button class="lang" type="button" aria-pressed="false" aria-label="Angol változat">EN</button>
+    <button class="lang" type="button" aria-label={t.toggleLabel}>{t.toggle}</button>
   </span>
 </div>
 {mode === 'single' && !unit.isPreamble && (
