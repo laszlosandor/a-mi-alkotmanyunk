@@ -277,6 +277,34 @@ html:not(.js) .colophon .lang { display: none; }
 .pager a { color: var(--ink-muted); text-decoration: none; }
 .pager a:hover { color: var(--accent); }
 
+/* ---------- document pages (kozerthetoen, modszertan, reszvetel) ---------- */
+.page-head { max-inline-size: var(--measure); margin: var(--space-6) auto 0; }
+.page-head h1 { font-size: var(--step-3); line-height: var(--leading-tight); font-weight: 600;
+  margin: 0 0 var(--space-4); text-wrap: balance; }
+.page-cta { max-inline-size: var(--measure); margin: var(--space-6) auto 0; }
+
+.prose { max-inline-size: var(--measure); margin-inline: auto; }
+.prose h2 { font-size: var(--step-1); font-weight: 600; line-height: var(--leading-tight);
+  margin: var(--space-6) 0 var(--space-3); text-wrap: balance; }
+.prose h3 { font-size: var(--step-0); font-weight: 600; margin: var(--space-5) 0 var(--space-3); }
+.prose p, .prose li { margin: 0 0 var(--space-3); }
+.prose ul, .prose ol { padding-inline-start: 1.4em; margin: 0 0 var(--space-4); }
+.prose li { margin-bottom: var(--space-2); }
+.prose hr { border: 0; border-top: 1px solid var(--rule); margin: var(--space-6) auto; }
+.prose code { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.85em; background: var(--paper-raised); padding: 0.1em 0.35em; border-radius: var(--radius); }
+.prose blockquote { margin: 0 0 var(--space-4); padding-inline-start: var(--space-4);
+  border-inline-start: 2px solid var(--rule); color: var(--ink-muted); }
+
+/* tables: quiet, hairline-only (KeyNumbers spec — never infographic styling) */
+.prose table { border-collapse: collapse; inline-size: 100%; margin: var(--space-4) 0 var(--space-5);
+  font-variant-numeric: tabular-nums; }
+.prose th { font-family: var(--font-sans); font-size: var(--step--1); text-transform: uppercase;
+  letter-spacing: 0.1em; color: var(--ink-muted); font-weight: 500; text-align: start; }
+.prose th, .prose td { padding: var(--space-2) var(--space-3) var(--space-2) 0;
+  border-bottom: 1px solid var(--rule); vertical-align: baseline; }
+.prose td:first-child { white-space: nowrap; font-weight: 600; }
+
 /* landing method block */
 .method { max-inline-size: var(--measure); margin: var(--space-7) auto 0; }
 .method h2 { font-size: var(--step-2); margin: 0 0 var(--space-3); }

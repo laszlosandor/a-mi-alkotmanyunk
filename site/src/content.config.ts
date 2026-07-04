@@ -37,4 +37,11 @@ const hu = defineCollection({
   }),
 });
 
-export const collections = { en, hu };
+// Companion documents from the repo root, rendered as standalone pages
+// (kozertheto-kiadas.md has no frontmatter; keep the schema open).
+const docs = defineCollection({
+  loader: glob({ pattern: 'kozertheto-kiadas.md', base: '..' }),
+  schema: z.object({}).passthrough(),
+});
+
+export const collections = { en, hu, docs };
