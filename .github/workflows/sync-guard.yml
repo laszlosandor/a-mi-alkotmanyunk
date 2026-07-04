@@ -1,0 +1,99 @@
+# Bilingual sync guard (site/ARCHITECTURE.md §6) + build health.
+#
+# - consistency: scripts/check-cross-refs.py (stdlib-only) over the two
+#   language layers and the scaffolding, on every PR and push to main.
+# - site-build: the Astro site must build green (this is also what catches
+#   the frontmatter YAML pitfalls the repo's regex parsing tolerates).
+# - needs-sync: PRs that touch only one language layer of an article get
+#   the needs-sync label and one Hungarian comment. Runs on
+#   pull_request_target so it can label fork PRs — it never checks out or
+#   executes PR code (the file list comes from the API).
+
+name: sync-guard
+
+on:
+  pull_request:
+  pull_request_target:
+  push:
+    branches: [main]
+
+jobs:
+  consistency:
+    if: github.event_name != 'pull_request_target'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cross-reference and translation-mirror checks
+        run: python scripts/check-cross-refs.py
+
+  site-build:
+    if: github.event_name != 'pull_request_target'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+        working-directory: site
+      - run: npm run build
+        working-directory: site
+
+  needs-sync:
+    if: github.event_name == 'pull_request_target'
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Detect one-layer article changes and label
+        run: |
+          files=$(gh api "repos/$REPO/pulls/$PR/files" --paginate --jq '.[].filename')
+
+          # article numbers touched per layer (the NN- filename prefix)
+          en=$(echo "$files" | grep -oE '^articles/[0-9]+' | grep -oE '[0-9]+' | sort -u)
+          hu=$(echo "$files" | grep -oE '^translation/[0-9]+' | grep -oE '[0-9]+' | sort -u)
+
+          only=$(comm -3 <(echo "$en") <(echo "$hu") | tr -d '\t' | sort -u | grep . || true)
+          if [ -z "$only" ]; then
+            echo "No one-layer article changes."
+            exit 0
+          fi
+
+          echo "One-layer changes for article(s): $only"
+          gh label create needs-sync \
+            --color D93F0B \
+            --description "Csak az egyik nyelvi réteg változott" \
+            --repo "$REPO" 2>/dev/null || true
+          gh pr edit "$PR" --repo "$REPO" --add-label needs-sync
+
+          marker='<!-- sync-guard:needs-sync -->'
+          if gh pr view "$PR" --repo "$REPO" --json comments \
+               --jq '.comments[].body' | grep -qF "$marker"; then
+            echo "Comment already present."
+            exit 0
+          fi
+
+          nums=$(echo "$only" | tr '\n' ' ')
+          {
+            echo "$marker"
+            echo "Köszönjük a javaslatot! 🙏"
+            echo ""
+            echo "Úgy látjuk, hogy ez a módosítás csak az egyik nyelvi változatot érinti"
+            echo "(cikk: $nums). A magyar és az angol szövegnek mondatról mondatra"
+            echo "egyeznie kell, ezért a másik réteg fájlját is frissíteni kell"
+            echo '(`articles/` ↔ `translation/`), vagy jelezd a leírásban, hogy'
+            echo "melyik változat a szándékod szerinti — a másikat mi igazítjuk."
+            echo ""
+            echo "Részletek: [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md)."
+          } > /tmp/needs-sync-body.md
+          gh pr comment "$PR" --repo "$REPO" --body-file /tmp/needs-sync-body.md
