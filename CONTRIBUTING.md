@@ -38,11 +38,11 @@ Ha még nincs GitHub-fiókod:
 A „fork" egy saját másolat a projektből, amelyen szabadon dolgozhatsz anélkül, hogy az eredeti dokumentumot megváltoztatnád.
 
 1. Győződj meg róla, hogy be vagy jelentkezve a GitHubon
-2. Nyisd meg a projekt főoldalát: **github.com/laszlosandor/uj-magyar-alkotmany**
+2. Nyisd meg a projekt főoldalát: **github.com/laszlosandor/a-mi-alkotmanyunk**
 3. Keresd meg a **„Fork"** gombot — a jobb felső sarokban található, egy elágazó nyíl ikon mellett
 4. Kattints rá. Megjelenik egy „Create a new fork" oldal
 5. Hagyd az alapértelmezett beállításokat, és kattints a **„Create fork"** gombra
-6. Néhány másodperc múlva a saját fiókodban megjelenik a másolat: `github.com/TE-FELHASZNALONEVED/uj-magyar-alkotmany`
+6. Néhány másodperc múlva a saját fiókodban megjelenik a másolat: `github.com/TE-FELHASZNALONEVED/a-mi-alkotmanyunk`
 
 **Kész! Ez most a te saját másolatod.** Bátran szerkesztheted — az eredetit nem fogja érinteni.
 
@@ -59,7 +59,7 @@ A fájlnevek angolul, a cikkely számával kezdődnek: pl. `articles/32-environm
 
 ### A szerkesztés lépései
 
-1. A saját forkolásodban (`github.com/TE-FELHASZNALONEVED/uj-magyar-alkotmany`) kattints a kívánt mappára (pl. `articles/`)
+1. A saját forkolásodban (`github.com/TE-FELHASZNALONEVED/a-mi-alkotmanyunk`) kattints a kívánt mappára (pl. `articles/`)
 2. Kattints a szerkeszteni kívánt fájl nevére
 3. A fájl megjelenik. Keresd a **ceruza ikont (✏️)** a jobb oldalon, a fájl tartalma felett — ez a „Edit this file" gomb
 4. Kattintás után egy szövegszerkesztő nyílik meg
@@ -122,7 +122,7 @@ A meglévő fájlok formátuma a minta — másold egy hasonló cikkely fejléc�
 
 A pull request (PR) a hivatalos módja annak, hogy a saját módosításaidat beküld a fő projektbe.
 
-1. Menj a saját forkolásod főoldalára: `github.com/TE-FELHASZNALONEVED/uj-magyar-alkotmany`
+1. Menj a saját forkolásod főoldalára: `github.com/TE-FELHASZNALONEVED/a-mi-alkotmanyunk`
 2. A lap tetején megjelenik egy **sárga vagy zöld sáv**, ami azt mondja:
    `"This branch is X commit(s) ahead of sandorl:main"`
 3. Mellette van a **„Contribute"** gomb — kattints rá
@@ -175,7 +175,7 @@ Az Issue egy nyilvános vitaszál. Akkor nyiss Issue-t, ha:
 
 ### Hogyan nyiss Issue-t:
 
-1. Nyisd meg: **github.com/laszlosandor/uj-magyar-alkotmany/issues**
+1. Nyisd meg: **github.com/laszlosandor/a-mi-alkotmanyunk/issues**
 2. Kattints a zöld **„New issue"** gombra
 3. Adj egy rövid, leíró címet
 4. Írj egy részletesebb magyarázatot

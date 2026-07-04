@@ -54,7 +54,7 @@ Dry run only. To execute:
   1. Make a backup:   git bundle create ../uma-pre-strip.bundle --all
   2. Run:             scripts/strip-history.sh --run
   3. Re-add origin (filter-repo removes it) and force-push:
-                      git remote add origin git@github.com:laszlosandor/uj-magyar-alkotmany.git
+                      git remote add origin git@github.com:laszlosandor/a-mi-alkotmanyunk.git
                       git push --force --all origin && git push --force --tags origin
   4. Tell every collaborator to re-clone; close/reopen any PRs.
   5. Verify:          git log --all --oneline -- research/weighing/country_SCI.csv   # must be empty

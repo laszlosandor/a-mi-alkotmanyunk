@@ -1,6 +1,6 @@
 // Site-wide constants. One place for the repo coordinates so the landing CTA,
 // the footer, the edit links and the issue-form deep links can never drift.
-export const REPO = 'laszlosandor/uj-magyar-alkotmany';
+export const REPO = 'laszlosandor/a-mi-alkotmanyunk';
 export const REPO_URL = `https://github.com/${REPO}`;
 
 /** Pre-filled "Szövegjavaslat egy cikkhez" issue form (ARCHITECTURE §7). */

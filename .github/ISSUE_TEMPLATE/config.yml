@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: "Hogyan működik a közreműködés?"
-    url: "https://github.com/laszlosandor/uj-magyar-alkotmany/blob/main/CONTRIBUTING.md"
+    url: "https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/CONTRIBUTING.md"
     about: "Lépésről lépésre útmutató — böngészőből, programozói tudás nélkül."
   - name: "A teljes magyar szöveg"
-    url: "https://github.com/laszlosandor/uj-magyar-alkotmany/blob/main/alkotmany.md"
+    url: "https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/alkotmany.md"
     about: "Az alkotmánytervezet egyben, olvasásra."
