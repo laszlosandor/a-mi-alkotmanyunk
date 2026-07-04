@@ -34,13 +34,17 @@ scaffolding first; do not improvise.
   lower. `scripts/renumber-42a.py` holds the mapping.
 - **Hungarian translation:** complete at hu-v2, bilingual-reviewed; an
   hu-final native-proofreader pass is pending (owner schedules).
-- **Public website:** the CURRENT phase. **Astro 5 scaffold landed
-  2026-07-02** (`site/`, builds green, 103 pages, "Kódex" reader);
-  `site/README.md` explains it. `site/ARCHITECTURE.md` (engineering) and
+- **Public website:** the CURRENT phase. **All pages built 2026-07-03**
+  (`site/`, builds green, 108 pages): Kódex reader, self-hosted fonts
+  (HU glyphs verified), `/kozerthetoen` `/modszertan` `/reszvetel`,
+  `/en` mirror, QA'd in Safari (a11y + view transitions +
+  content-visibility). `site/ARCHITECTURE.md` (engineering) and
   `site/DESIGN-SYSTEM.md` (visual authority) govern; read both plus
   `site/README.md` before site work, and run the `modern-web-guidance`
-  skill before writing any HTML/CSS. Remaining: fonts, the
-  `/kozerthetoen` `/modszertan` `/reszvetel` `/en` pages, deploy.
+  skill before writing any HTML/CSS. Remaining: Pagefind, CI sync
+  guard, OG card, Cloudflare Pages deploy; owner decides HU-vs-EN
+  slugs pre-launch. Pipeline caveat: `site/.astro/` caches rendered
+  Markdown — delete it after remark-plugin edits.
 - **Git history:** stripped 2026-06-11 (`strip-history.sh` executed;
   all commit hashes changed). Old hashes in dated notes refer to
   pre-strip history.

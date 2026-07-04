@@ -8,19 +8,23 @@ at the end of every session. Dated history lives in
 
 ## 📌 PINNED — next steps
 
-1. **Website build is the CURRENT phase — scaffold LANDED.** The owner
-   chose the **"Kódex"** static reader (over the kinetic "Tekercs",
-   which read poorly on iOS). An **Astro 5 scaffold builds green under
-   `site/` (103 pages, 2026-07-02)**: content layer over `../articles`
-   + `../translation`, Kódex reader (index spine + colophon), landing,
-   and per-article pages. `site/README.md` documents it; deviations
-   (vanilla token CSS instead of Tailwind; self-host fonts later) are
-   logged in `site/ARCHITECTURE.md`. **NEXT** (ARCHITECTURE §11/§12):
-   self-host Literata/Inter, build the remaining pages (`/kozerthetoen`,
-   `/modszertan`, `/reszvetel`, the `/en` mirror), Pagefind, the CI sync
-   guard, then Cloudflare Pages + domain (`amialkotmanyunk.hu`). A
-   JS-driven **"Tekercs II"** scroll prototype is kept on the side for
-   possible later use.
+1. **Website build is the CURRENT phase — pages COMPLETE (2026-07-03,
+   108 pages, builds green).** All ARCHITECTURE §11 page work is done:
+   self-hosted Literata/Inter (Hungarian set verified programmatically),
+   `/kozerthetoen`, `/modszertan`, `/reszvetel`, the `/en` mirror
+   (`/en/` + `/en/constitution`), plus a Safari-MCP QA round that fixed
+   real bugs (dead `:global` CSS, mobile spine CLS, wrong repo URL) and
+   landed the a11y/perf layer (aria-current scroll-spy, view
+   transitions, content-visibility, hyphenation, NBSP legal-typography
+   joins, colophon source links to Constitute, pre-filled Javaslat
+   buttons). **REMAINING to launch** (ARCHITECTURE §11): Pagefind, the
+   CI sync guard, the typographic OG card, Cloudflare Pages + domain
+   (`amialkotmanyunk.hu`), Lighthouse verification on the preview
+   deploy, native-speaker pass over site copy. **Owner decision
+   pending:** Hungarian vs. English slugs for `/alkotmany/[slug]`
+   (currently English, from filenames) — decide before any URL is
+   shared. A JS-driven **"Tekercs II"** scroll prototype is kept on
+   the side for possible later use.
 2. **hu-final pass with a native legal proofreader** — unblocked (the
    consolidation it waited for is done); the owner schedules it. After
    it: re-run adversarial T-10 if translation-driven changes
@@ -28,6 +32,38 @@ at the end of every session. Dated history lives in
 3. **Qubit launch post** — a full Hungarian draft sits in the owner's
    private worksheet (numbers to refresh at publication). Publication
    order: site live → repo public → post.
+
+## Status (2026-07-03)
+
+**Site page work completed** (resumed after a session crash; nothing was
+lost — the scaffold commit had landed). In-Safari QA via the newly added
+Safari MCP (Safari Technology Preview) found and fixed: `:global()`
+selectors dead in a plain stylesheet (hero sizes + hanging clause
+indents never applied), a ~4300 px first-paint layout shift from the
+JS-hidden mobile spine (now CSS-first via an inline `html.js` class),
+and a wrong GitHub URL on the landing CTA (repo coordinates centralised
+in `src/lib/site.ts`). Then: self-hosted variable fonts (latin +
+latin-ext slices; ő ű Ő Ű presence verified with fontTools per
+ARCHITECTURE §8; ~400 KB total — §9 budget deviation logged in
+site/README), `/kozerthetoen` (renders `kozertheto-kiadas.md` in place),
+`/modszertan` (weights, CCP/Constitute attribution, adversarial process,
+archaeogenetics note, AI honesty; 22/234 numbers re-verified against
+SOURCES.md), `/reszvetel` (three issue forms deep-linked, web-edit
+second, house rules), `/en/` + `/en/constitution` (EN-primary reader,
+localized chrome, hreflang both ways). Apparatus upgrades: colophon
+country codes link to HTTP-verified Constitute pages (HU deliberately
+unlinked — the cited baseline is 1949/1989, not the 2011 law), ref chips
+on single pages go to sibling pages, single pages carry the pre-filled
+"Javaslat ehhez a cikkhez" button. Cutting-edge layer, all verified in
+STP: cross-document view transitions (600 ms fade, reduced-motion
+gated), `content-visibility: auto` on below-fold reader units (anchor
+jumps verified), Hungarian hyphenation, `remark-hu-typography` NBSP
+joins ("37. cikk" never breaks), `aria-current="location"` scroll-spy,
+theme-color pair, canonical + og:url/locale, apple-touch-icon.
+**Gotcha recorded:** the content layer caches rendered entries in
+`site/.astro/` by content digest — remark-plugin edits need that
+directory deleted. Dark mode verified by token injection (AppleScript
+appearance control was blocked). Build green: 108 pages.
 
 ## Status (2026-07-02)
 

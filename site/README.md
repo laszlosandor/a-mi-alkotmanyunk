@@ -30,32 +30,58 @@ Node ≥ 18.17 (developed on Node 26).
 
 ```
 src/
-  content.config.ts             two collections (en, hu) via glob over ../articles, ../translation
+  content.config.ts             three collections: en, hu (glob over ../articles,
+                                ../translation) + docs (../kozertheto-kiadas.md)
   lib/
     constitution.ts             load + merge both layers by filename, order Preamble → 1…101
     parts.ts                    Roman-numeral → Hungarian Part names (from alkotmany.md)
+    site.ts                     repo URL, issue-form deep links, verified source URLs
     remark-strip-first-heading.mjs   drops the in-body "## N. cikk — Title" (rendered separately)
-  layouts/Base.astro            shell, topbar, footer, client script (lang toggle, spine scroll-spy)
+    remark-hu-typography.mjs    NBSP joins: "37. cikk" never breaks at a line end
+  layouts/Base.astro            shell, topbar, localized footer, client script
+                                (lang toggle, spine drawer, scroll-spy + aria-current)
   components/
-    Spine.astro                 the index rail
-    ArticleView.astro           one unit (Preamble or article), HU primary + EN toggle
-    Colophon.astro              sources · cross-refs · status
+    Spine.astro                 the index rail (HU or EN labels via `primary`)
+    ArticleView.astro           one unit; `primary` picks the first layer, the other
+                                stays one toggle away; `defer` = content-visibility
+    Colophon.astro              sources (linked to Constitute) · cross-refs · status;
+                                single pages add the pre-filled "Javaslat" button
   pages/
     index.astro                 landing: Preamble hero + method + CTA
     alkotmany.astro             the full Kódex reader (spine + all units)
     alkotmany/[slug].astro      one article per page (canonical deep link)
-  styles/global.css             design tokens (from DESIGN-SYSTEM.md) + Kódex styles
-public/favicon.svg              the "mi" mark
+    kozerthetoen.astro          the plain-language companion, rendered in place
+    modszertan.astro            the method: weights, data, process, honesty
+    reszvetel.astro             participation: issue forms first, web-edit second
+    en/index.astro              English landing
+    en/constitution.astro       English Kódex reader (EN primary, HU toggle)
+  styles/global.css             @font-face + design tokens (from DESIGN-SYSTEM.md) + Kódex styles
+public/
+  favicon.svg                   the "mi" mark
+  apple-touch-icon.png          180×180 raster of the mark
+  fonts/                        Literata + Inter variable woff2 (latin, latin-ext) + OFL licenses
 ```
+
+**Pipeline caveat:** the content layer caches rendered entries in
+`site/.astro/` keyed on *content*; after editing a remark plugin, delete
+that directory (or the old HTML keeps being served, even across restarts).
 
 ## Deliberate deviations from `site/ARCHITECTURE.md`
 
 - **No Tailwind.** A bespoke typographic document gains little from
   utility classes; hand-authored token CSS keeps the only dependency
   `astro`. Revisit if utility velocity is wanted later.
-- **Fonts.** Production should self-host Literata + Inter (drop into
-  `public/fonts/`, add `@font-face` to `global.css`). Until then a strong
-  system serif/sans stack renders well on macOS/iOS.
+- **Font budget.** §9 caps a page at ~200 KB excluding text; the six
+  variable woff2 slices total ~400 KB on a cold cache. Accepted: full
+  Hungarian coverage (ő ű Ő Ű verified programmatically in the files)
+  and true optical sizing outweigh the bytes, `font-display: swap` +
+  `font-size-adjust: from-font` keep text visible and stable while they
+  load, and the files cache once for all 108 pages. Revisit with
+  fonttools instancing (wght subrange) if it ever matters.
+- **English slugs on Hungarian URLs.** `/alkotmany/[slug]` slugs come
+  from the repo filenames (`48-president-status-and-election`). Owner
+  decision pending on Hungarian slugs before launch — changing URLs
+  after sharing is worse than either option.
 
 ## Notes for contributors
 
@@ -63,5 +89,6 @@ public/favicon.svg              the "mi" mark
   Markdown in `../articles` and `../translation`. A YAML caveat: any
   frontmatter scalar containing `": "` (colon-space) must be quoted, or
   Astro's stricter `js-yaml` parser will reject it.
-- Not yet built (next): `/kozerthetoen`, `/modszertan`, `/reszvetel`,
-  the `/en` mirror, self-hosted fonts, Pagefind search, the CI sync guard.
+- Not yet built (next): Pagefind search, the CI sync guard, the
+  typographic OG card, Cloudflare Pages deploy + domain, a
+  native-speaker pass over the site copy.
