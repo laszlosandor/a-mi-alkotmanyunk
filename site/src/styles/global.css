@@ -290,6 +290,20 @@ html:not(.js) .colophon .lang { display: none; }
 /* participation page: a form entry = button + one explaining line */
 .form-item { margin-bottom: var(--space-4); }
 .form-item .btn { margin-bottom: var(--space-2); }
+
+/* Pagefind UI, themed to the tokens (quiet: hairlines, no fills) */
+.search-box { max-inline-size: var(--measure); margin: var(--space-5) auto 0;
+  --pagefind-ui-scale: 0.9;
+  --pagefind-ui-primary: var(--accent);
+  --pagefind-ui-text: var(--ink);
+  --pagefind-ui-background: var(--paper);
+  --pagefind-ui-border: var(--rule);
+  --pagefind-ui-tag: var(--paper-raised);
+  --pagefind-ui-border-width: 1px;
+  --pagefind-ui-border-radius: var(--radius);
+  --pagefind-ui-font: var(--font-sans);
+}
+.search-box mark { background: transparent; color: var(--accent); font-weight: 600; }
 .colophon .status { margin-inline-start: auto; font-variant-numeric: tabular-nums; display: inline-flex; gap: 0.5em; align-items: baseline; }
 .colophon .lang { background: transparent; border: 1px solid var(--rule); border-radius: var(--radius);
   color: var(--ink-muted); font-family: var(--font-sans); font-size: var(--step--1); cursor: pointer; padding: 0.05em 0.5em; }

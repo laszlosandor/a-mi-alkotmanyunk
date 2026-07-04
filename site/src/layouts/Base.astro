@@ -59,6 +59,7 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
     <header class="topbar">
       <a class="wordmark" href={lang === 'hu' ? '/' : '/en/'}>a <span class="mi">mi</span> alkotmányunk</a>
       <div class="actions">
+        {lang === 'hu' && <a class="btn" href="/kereses">Keresés</a>}
         {showTocToggle && (
           <button class="btn toc-toggle" id="toc-toggle" type="button" aria-expanded="false" aria-controls="spine">
             {lang === 'hu' ? 'Tartalom' : 'Contents'}
@@ -86,6 +87,7 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
             <a href="/kozerthetoen">Közérthetően</a> ·
             <a href="/modszertan">Módszertan</a> ·
             <a href="/reszvetel">Részvétel</a> ·
+            <a href="/kereses">Keresés</a> ·
             <a href="/en/">In English</a>
           </nav>
           <span>

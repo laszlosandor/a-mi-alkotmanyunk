@@ -29,18 +29,22 @@ const heading = primary === 'hu'
   <section class="preamble" id={anchor} data-showing={primary} aria-label={primary === 'hu' ? 'Preambulum' : 'Preamble'}>
     <p class="eyebrow">{primary === 'hu' ? 'Preambulum' : 'Preamble'}</p>
     <div class="preamble-hero hu-body" lang="hu"><HuContent /></div>
-    <div class="preamble-hero en-body" lang="en"><EnContent /></div>
-    <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
+    <div class="preamble-hero en-body" lang="en" data-pagefind-ignore="all"><EnContent /></div>
+    <div data-pagefind-ignore="all">
+      <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
+    </div>
   </section>
 ) : (
   <article class:list={['doc-article', { 'cv-auto': defer }]} id={anchor} data-showing={primary}>
     <div class="grid">
-      <div class="figure" aria-hidden="true">{unit.numLabel}</div>
+      <div class="figure" aria-hidden="true" data-pagefind-ignore="all">{unit.numLabel}</div>
       <div class="col2">
         <h2>{heading}</h2>
         <div class="doc-body hu-body" lang="hu"><HuContent /></div>
-        <div class="doc-body en-body" lang="en"><EnContent /></div>
-        <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
+        <div class="doc-body en-body" lang="en" data-pagefind-ignore="all"><EnContent /></div>
+        <div data-pagefind-ignore="all">
+          <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
+        </div>
       </div>
     </div>
   </article>

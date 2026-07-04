@@ -31,7 +31,12 @@ for (const u of units) if (u.n != null) slugByN[u.n] = u.slug;
         <span class="roman">{unit.roman}</span>
         <span class="name">{unit.partHu}</span>
       </div>
-      <ArticleView unit={unit} mode="single" slugByN={slugByN} />
+      <div
+        data-pagefind-body
+        data-pagefind-meta={`title:${unit.numLabel}. cikk — ${unit.titleHu}`}
+      >
+        <ArticleView unit={unit} mode="single" slugByN={slugByN} />
+      </div>
       <nav class="pager">
         {prev ? (
           <a href={prev.isPreamble ? '/alkotmany#preambulum' : `/alkotmany/${prev.slug}`}>

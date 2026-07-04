@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base
+  title="Keresés — A Mi Alkotmányunk"
+  description="Teljes szövegű keresés az alkotmánytervezetben és a kísérő oldalakon — a böngésződben fut, adat nem megy sehová."
+>
+  <main id="szoveg" class="reader">
+    <div class="reader-inner">
+      <header class="page-head">
+        <p class="eyebrow">Keresés</p>
+        <h1>Mit keresel?</h1>
+      </header>
+
+      <div class="prose" lang="hu">
+        <p>
+          A keresés a saját böngésződben fut (Pagefind); a beírt szöveg nem
+          hagyja el a gépedet. A cikkek magyar szövegében és a kísérő
+          oldalakon keres.
+        </p>
+      </div>
+
+      <div id="kereses" class="search-box"></div>
+      <div id="search-fallback" class="prose" lang="hu" hidden>
+        <p>
+          A keresőindex itt most nem érhető el (fejlesztői nézetben nem
+          épül meg). A teljes szövegen a böngésző saját keresője
+          (⌘F / Ctrl+F) is végigmegy: <a href="/alkotmany">a teljes szöveg
+          egy oldalon</a>.
+        </p>
+      </div>
+
+      <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+      <script is:inline src="/pagefind/pagefind-ui.js" onerror="document.getElementById('search-fallback').hidden = false"></script>
+      <script is:inline>
+        (() => {
+          if (!window.PagefindUI) {
+            document.getElementById('search-fallback').hidden = false;
+            return;
+          }
+          try {
+            new PagefindUI({
+              element: '#kereses',
+              showSubResults: true,
+              showImages: false,
+              translations: {
+                placeholder: 'Keresés a tervezetben…',
+                clear_search: 'Törlés',
+                load_more: 'További találatok',
+                search_label: 'Keresés az oldalon',
+                filters_label: 'Szűrők',
+                zero_results: 'Nincs találat erre: [SEARCH_TERM]',
+                many_results: '[COUNT] találat erre: [SEARCH_TERM]',
+                one_result: '[COUNT] találat erre: [SEARCH_TERM]',
+                alt_search: 'Nincs találat erre: [SEARCH_TERM]. Ehelyett ezt mutatjuk: [DIFFERENT_TERM]',
+                search_suggestion: 'Nincs találat erre: [SEARCH_TERM]. Próbáld például: [DIFFERENT_TERM]',
+                searching: 'Keresés: [SEARCH_TERM]…',
+              },
+            });
+          } catch (e) {
+            document.getElementById('search-fallback').hidden = false;
+          }
+        })();
+      </script>
+    </div>
+  </main>
+</Base>
