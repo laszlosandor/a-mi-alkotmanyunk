@@ -229,7 +229,9 @@ html:not(.js) .colophon .lang { display: none; }
 .preamble-hero p:first-of-type { font-size: var(--step-3); line-height: var(--leading-tight); font-weight: 600; text-wrap: balance;
   /* display size: a hyphenated "Magyaror-szág" has no dignity — wrap whole words */
   -webkit-hyphens: manual; hyphens: manual; }
-.preamble-hero p:last-of-type { font-weight: 600; margin-top: var(--space-4); }
+.preamble-hero p:last-of-type { font-weight: 600; margin-top: var(--space-4);
+  /* the ceremonial closing line must not break "Alkot-mányt" */
+  -webkit-hyphens: manual; hyphens: manual; }
 /* landing: the quiet way onward after the Preamble (into the full text) */
 .hero-continue { margin-top: var(--space-5); font-family: var(--font-sans); }
 
