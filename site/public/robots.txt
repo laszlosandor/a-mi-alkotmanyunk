@@ -1,0 +1,6 @@
+# a mi alkotmányunk — every page is public; nothing to disallow.
+# Cloudflare AI Crawl Control prepends its Content Signals block at the edge.
+User-agent: *
+Allow: /
+
+Sitemap: https://amialkotmanyunk.hu/sitemap.xml

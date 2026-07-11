@@ -1,5 +1,10 @@
 # Cloudflare Pages headers (public/_headers ships verbatim into dist/).
 
+# Agent discovery (RFC 8288): machine-readable pointers on the homepage.
+# No api-catalog/service-doc relations — the site has no API.
+/
+  Link: </modszertan/>; rel="describedby"; type="text/html", </kereses/>; rel="search"; type="text/html"
+
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 

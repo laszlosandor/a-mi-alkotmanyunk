@@ -102,6 +102,40 @@ the deployed URL. Local-throttled baseline (2026-07-04): landing
 search 96/100/100/100 — CLS 0 and TBT 0 ms everywhere; the perf gap is
 the simulated-4G font fetch, expected to close on the CDN.
 
+### Agent readiness (Cloudflare / isitagentready.com checklist)
+
+Repo side — shipped 2026-07-10:
+
+- **`/sitemap.xml`** — written at build time by `src/lib/sitemap.mjs`
+  from the routes the build actually produced (drift is impossible by
+  construction); canonical trailing-slash URLs; referenced from
+  `public/robots.txt`.
+- **`/robots.txt`** — allows everything and names the sitemap.
+  Cloudflare AI Crawl Control prepends its Content Signals block to
+  this file at the edge; the origin file (with the `Sitemap:` line)
+  is served beneath it.
+- **RFC 8288 `Link` headers on `/`** (in `public/_headers`):
+  `rel="describedby"` → `/modszertan/`, `rel="search"` → `/kereses/`.
+  Deliberately no `api-catalog`/`service-desc`/`service-doc` — the
+  site has no API to advertise.
+- **`404.astro`** — without a 404 page, Pages runs in SPA-fallback
+  mode and serves the homepage with HTTP 200 for *every* missing path
+  (this is why the checker reported "sitemap.xml not found" while the
+  URL returned 200). A real 404 page switches that off so status codes
+  are trustworthy.
+
+Dashboard/DNS side — owner, in Cloudflare (not possible from the repo):
+
+- **Markdown for Agents** (`Accept: text/markdown` negotiation): zone →
+  **AI Crawl Control** → enable. Requires a **Pro or Business plan**;
+  on Free the checker item stays unmet.
+- **DNS-AID** (draft-mozleywilliams-dnsop-dnsaid): publish an HTTPS
+  (SVCB, RFC 9460) record for the discovery entrypoint, e.g.
+  `_index._agents.amialkotmanyunk.hu` in ServiceMode with `alpn="h2"`
+  targeting the site host, and enable **DNSSEC** (DNS → Settings →
+  DNSSEC, then add the DS record at the registrar). `_a2a._agents` is
+  deliberately not published — the site has no agent-to-agent endpoint.
+
 ## Notes for contributors
 
 - The site is read-only over the constitution text; edits happen to the
@@ -112,5 +146,6 @@ the simulated-4G font fetch, expected to close on the CDN.
 - Article URLs use the Hungarian slugs from `src/lib/slugs-hu.json` —
   regenerate additions with `python3 ../scripts/generate-hu-slugs.py`;
   existing entries are never overwritten (URL stability).
-- Still open: Cloudflare Pages project + domain, Lighthouse on the
-  deployed preview, a native-speaker pass over the site copy.
+- Still open: Lighthouse on the deployed site, a native-speaker pass
+  over the site copy, and the dashboard half of agent readiness
+  (Markdown for Agents, DNS-AID — see “Deploying” above).
