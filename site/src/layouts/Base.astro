@@ -196,6 +196,36 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
         });
       }
 
+      // Keyboard paging: ←/→ step between articles in the full reader,
+      // or follow the pager on single pages. Never intercepts typing,
+      // modifier chords, or pages with nothing to page through.
+      const pagerPrev = document.querySelector<HTMLAnchorElement>('.pager a[rel="prev"]');
+      const pagerNext = document.querySelector<HTMLAnchorElement>('.pager a[rel="next"]');
+      const unitEls = Array.from(document.querySelectorAll<HTMLElement>('[id^="cikk-"], #preambulum'));
+      if (pagerPrev || pagerNext || unitEls.length > 1) {
+        const topPad = 64; // matches html { scroll-padding-top: 4rem }
+        document.addEventListener('keydown', (e) => {
+          if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+          if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.defaultPrevented) return;
+          const t = e.target as HTMLElement | null;
+          if (t && t.closest('input, textarea, select, [contenteditable]')) return;
+          const fwd = e.key === 'ArrowRight';
+          if (pagerPrev || pagerNext) {
+            const link = fwd ? pagerNext : pagerPrev;
+            if (link) { e.preventDefault(); link.click(); }
+          } else {
+            const target = fwd
+              ? unitEls.find((el) => el.getBoundingClientRect().top > topPad + 2)
+              : [...unitEls].reverse().find((el) => el.getBoundingClientRect().top < topPad - 2);
+            if (target) {
+              e.preventDefault();
+              target.scrollIntoView();
+              history.replaceState(null, '', '#' + target.id);
+            }
+          }
+        });
+      }
+
       // Scroll-spy: highlight the article in the focus band, for eyes
       // (.current) and assistive tech (aria-current) alike.
       if (spine) {

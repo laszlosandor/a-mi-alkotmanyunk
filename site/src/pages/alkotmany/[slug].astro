@@ -40,12 +40,12 @@ for (const u of units) if (u.n != null) slugByN[u.n] = u.slug;
       </div>
       <nav class="pager">
         {prev ? (
-          <a href={prev.isPreamble ? '/alkotmany#preambulum' : `/alkotmany/${prev.slug}`}>
+          <a rel="prev" href={prev.isPreamble ? '/alkotmany#preambulum' : `/alkotmany/${prev.slug}`}>
             ← {prev.isPreamble ? 'Preambulum' : `${prev.numLabel}. cikk`}
           </a>
         ) : <span />}
         {next && (
-          <a href={`/alkotmany/${next.slug}`}>{next.numLabel}. cikk →</a>
+          <a rel="next" href={`/alkotmany/${next.slug}`}>{next.numLabel}. cikk →</a>
         )}
       </nav>
     </div>

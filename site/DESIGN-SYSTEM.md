@@ -129,6 +129,10 @@ Conventions:
   part of the legal text and must be selectable/findable.
 - The rail uses Inter at `--step--1`, `--ink-muted`, letter-spaced
   small caps **only** for the country codes (DE, PL).
+- `font-size-adjust: from-font` normalises fallback metrics for the
+  long-form text only. The sans UI chrome (buttons, spine, colophon,
+  footer, pager) opts out (`none`): form controls never inherit it, so
+  a link beside a button would otherwise render at a different size.
 - Hungarian typographic details: „lower-upper” quotes, true em-dash
   with spaces for clause breaks, non-breaking space before the
   `%`-style postfixes where law requires; hyphenation on
@@ -170,6 +174,8 @@ Conventions:
   `block-size` to `auto` over `--dur-med`; content inside uses
   `hidden="until-found"`.
 - **Page navigation**: cross-document view transitions, fade-only.
+- **Keyboard**: ←/→ page between articles in the reader (and along the
+  pager on single pages); never intercepts typing or modifier chords.
 - **`prefers-reduced-motion: reduce`**: scroll-linked animation off and
   every duration to `1ms`. Mandatory in every component. The page must
   be fully legible with all motion removed.
@@ -183,9 +189,9 @@ Conventions:
 | **RefChip** | `→ 43` quiet pill, `--ink-muted` outline, hover = accent underline; links to `#cikk-43` |
 | **StatusBadge** | outline chip: `hu-v2 · draft-v4`; turns `--alert` outline only when stale |
 | **PartDivider** | Roman numeral + title + hairline; TOC landmark |
-| **TocRail** | sticky right-edge list on the Tekercs page; current article highlighted via the same view-timelines; collapses to a progress hairline on mobile |
+| **TocRail** | sticky right-edge list on the Tekercs page; current article highlighted via the same view-timelines; collapses to a progress hairline on mobile; the spine column grows fluidly with the viewport (clamp 15–19rem) — long Hungarian titles stay unhyphenated and wrap `pretty`, never a lone article on its own line |
 | **JavaslatButton** | primary action on article pages: accent outline (not fill), opens the pre-filled Issue Form |
-| **PreambleHero** | landing: the Preamble set at `--step-4`/`--leading-tight`, no card, no image; ends in a quiet continue link into the full text (`Olvass tovább: 1. cikk →`), and the method block below it opens with a hairline — the reader must see where the constitutional text ends and the site's own voice begins |
+| **PreambleHero** | landing: the Preamble set at `--step-4`/`--leading-tight`, no card, no image; ends in a quiet continue link into the full text (`Olvass tovább: 1. cikk →`) in pager grammar — muted sans, arrow, set to the inline-end side, never a boxed button; the method block below it opens with a hairline — the reader must see where the constitutional text ends and the site's own voice begins |
 | **KeyNumbers** | the kozertheto table (199 képviselő, 2/3, 100 000 …) as a quiet definition list, never infographic styling |
 | **Footer** | honesty line first (the *first public draft* is Claude Code's, the text evolves with proposals, changes are public on GitHub), then the licence line written as a plain sentence — what the reader may do, with the licence names as links; no social icons |
 
