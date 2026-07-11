@@ -8,22 +8,21 @@ at the end of every session. Dated history lives in
 
 ## 📌 PINNED — next steps
 
-1. **Website: feature-complete for launch (2026-07-04, 109 pages).**
-   Everything except the deploy itself is done: Kódex reader, fonts,
-   all pages incl. `/kereses` (Pagefind, Hungarian UI, on-device),
-   **Hungarian slugs** via the stable checked-in crosswalk
-   (`site/src/lib/slugs-hu.json`, generator never overwrites), the
-   **tricolor "mi"** (owner decision; DESIGN-SYSTEM amended — gradient
-   stops calibrated to Literata's inline box), OG card + favicon +
-   touch icon, CI sync-guard workflow (checker + site build +
-   needs-sync labeling, fork-safe), `_headers`, and Lighthouse local
-   baseline a11y/BP/SEO **100 everywhere**, perf 89–96 (CLS 0, TBT 0;
-   gap = throttled font fetch). Repo renamed
-   `uj-magyar-alkotmany → a-mi-alkotmanyunk` (GitHub redirects).
-   **REMAINING:** owner registers `amialkotmanyunk.hu` + creates the
-   Cloudflare Pages project (settings table in `site/README.md`),
-   Lighthouse re-run on the deployed preview, native-speaker pass over
-   site copy, push the branch to the renamed remote. A JS-driven
+1. **Website: LIVE at https://amialkotmanyunk.hu/ (Cloudflare Pages,
+   deployed by owner; verified 2026-07-10, 110 pages).** Everything
+   from the 2026-07-04 feature-complete list shipped, plus the
+   2026-07-10 rounds: **agent readiness** (build-generated
+   `/sitemap.xml` + `robots.txt`, RFC 8288 `Link` headers on `/`, real
+   404 page — Pages had been soft-200ing every missing URL) and the
+   **owner-feedback UX/copy round** (landing "Olvass tovább: 1. cikk →"
+   continuation, header language control navigates to the mirror on
+   non-unit pages, "Mi ez?" hairline, plain-words footer + licence
+   line, /kereses trimmed, EN↔HU sync guidance, "műhely" removed).
+   Live CWV (mobile, Slow-4G, 4× CPU): landing LCP 768 ms, reader
+   800 ms, CLS 0. **REMAINING:** dashboard half of agent readiness
+   (Markdown for Agents needs Pro/Business; DNS-AID records + DNSSEC —
+   both documented in site/README §Deploying), Lighthouse re-run on
+   the deployed site, native-speaker pass over site copy. A JS-driven
    **"Tekercs II"** scroll prototype is kept on the side for possible
    later use.
 2. **hu-final pass with a native legal proofreader** — unblocked (the
@@ -33,6 +32,42 @@ at the end of every session. Dated history lives in
 3. **Qubit launch post** — a full Hungarian draft sits in the owner's
    private worksheet (numbers to refresh at publication). Publication
    order: site live → repo public → post.
+
+## Status (2026-07-10)
+
+**Site is LIVE at https://amialkotmanyunk.hu/** (owner bound the domain
+and created the Pages project; Cloudflare Web Analytics beacon active,
+zone-level bot-challenge JS injected, robots.txt fronted by Cloudflare's
+managed Content Signals block). Two commits this session:
+
+1. **Agent readiness (`b783cb1`)** — Cloudflare's four asks triaged: two
+   were repo work, shipped: `/sitemap.xml` generated at build time from
+   the built routes (`site/src/lib/sitemap.mjs` — drift impossible),
+   referenced from a new `public/robots.txt`; RFC 8288 `Link` headers on
+   `/` (`describedby` → /modszertan/, `search` → /kereses/; deliberately
+   no api-catalog — there is no API). Discovered en route: with no 404
+   page, Pages SPA-fallback served the homepage HTTP 200 for every
+   missing URL (why the checker said "sitemap.xml not found" despite a
+   200) — `404.astro` added. The other two asks are dashboard/DNS-side,
+   documented in site/README §Deploying: Markdown for Agents (AI Crawl
+   Control toggle, Pro/Business plan) and DNS-AID (HTTPS/SVCB record +
+   DNSSEC).
+2. **Owner feedback round (`8486549`)** — live QA in Chrome + Safari
+   (desktop and 390 px mobile) showed the shipped JS working everywhere
+   ("Mind angolul" toggles, TOC drawer opens, all 102 units in DOM);
+   the reported dead spots were landing design gaps, fixed at the
+   design level: header language control now a real link to the mirror
+   on non-unit pages (new `langUnits` Base prop; also works no-JS);
+   Preamble hero ends in a continue link; "Mi ez?" opens with a
+   hairline (DESIGN-SYSTEM §6 amended); footer rewritten (honesty line:
+   first public draft by Claude Code, text evolves with proposals,
+   changes public on GitHub; licence line as a plain sentence);
+   /kereses trimmed to the box; "Két nyelv, egy szöveg" sync guidance
+   on /reszvetel + CONTRIBUTING (needs-sync CI label named); "műhely"
+   phrasing removed site-wide; display line no longer hyphenates
+   "Magyaror-szág". Live CWV traces (mobile Slow-4G, 4× CPU): landing
+   LCP 768 ms, full reader 800 ms, CLS 0.00, third-party cost 12 ms —
+   no optimization needed.
 
 ## Status (2026-07-03)
 
