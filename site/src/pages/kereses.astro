@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 ---
 <Base
   title="Keresés — A Mi Alkotmányunk"
-  description="Teljes szövegű keresés az alkotmánytervezetben és a kísérő oldalakon — a böngésződben fut, adat nem megy sehová."
+  description="Teljes szövegű keresés az alkotmánytervezetben és a kísérő oldalakon."
 >
   <main id="szoveg" class="reader">
     <div class="reader-inner">
@@ -12,20 +12,11 @@ import Base from '../layouts/Base.astro';
         <h1>Mit keresel?</h1>
       </header>
 
-      <div class="prose" lang="hu">
-        <p>
-          A keresés a saját böngésződben fut (Pagefind); a beírt szöveg nem
-          hagyja el a gépedet. A cikkek magyar szövegében és a kísérő
-          oldalakon keres.
-        </p>
-      </div>
-
       <div id="kereses" class="search-box"></div>
       <div id="search-fallback" class="prose" lang="hu" hidden>
         <p>
-          A keresőindex itt most nem érhető el (fejlesztői nézetben nem
-          épül meg). A teljes szövegen a böngésző saját keresője
-          (⌘F / Ctrl+F) is végigmegy: <a href="/alkotmany">a teljes szöveg
+          A kereső itt most nem érhető el. A böngésző saját keresője
+          (⌘F / Ctrl+F) is végigmegy <a href="/alkotmany">a teljes szövegen
           egy oldalon</a>.
         </p>
       </div>

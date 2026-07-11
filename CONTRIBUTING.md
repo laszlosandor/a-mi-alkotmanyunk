@@ -57,6 +57,13 @@ A „fork" egy saját másolat a projektből, amelyen szabadon dolgozhatsz anél
 
 A fájlnevek angolul, a cikkely számával kezdődnek: pl. `articles/32-environment.md` a 32. cikkely (környezetvédelem). A magyar fordítások ugyanezzel a fájlnévvel a `translation/` mappában készülnek.
 
+> **A két nyelv együtt mozog.** A magyar és az angol változatnak mondatról
+> mondatra egyeznie kell. Ha egy cikkely szövegén változtatsz, a legtöbbet
+> azzal segítesz, ha ugyanazt a változtatást a másik mappában lévő párján is
+> elvégzed. Ha ez nem megy, semmi gond: írd bele a javaslatba, hogy csak az
+> egyik nyelven készült el, és a karbantartók átvezetik. Egy automatikus
+> ellenőrzés (`needs-sync` címke) is jelzi, ha a két nyelv eltért egymástól.
+
 ### A szerkesztés lépései
 
 1. A saját forkolásodban (`github.com/TE-FELHASZNALONEVED/a-mi-alkotmanyunk`) kattints a kívánt mappára (pl. `articles/`)

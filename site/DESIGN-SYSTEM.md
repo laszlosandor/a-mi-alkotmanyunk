@@ -185,9 +185,9 @@ Conventions:
 | **PartDivider** | Roman numeral + title + hairline; TOC landmark |
 | **TocRail** | sticky right-edge list on the Tekercs page; current article highlighted via the same view-timelines; collapses to a progress hairline on mobile |
 | **JavaslatButton** | primary action on article pages: accent outline (not fill), opens the pre-filled Issue Form |
-| **PreambleHero** | landing: the Preamble set at `--step-4`/`--leading-tight`, no card, no image |
+| **PreambleHero** | landing: the Preamble set at `--step-4`/`--leading-tight`, no card, no image; ends in a quiet continue link into the full text (`Olvass tovább: 1. cikk →`), and the method block below it opens with a hairline — the reader must see where the constitutional text ends and the site's own voice begins |
 | **KeyNumbers** | the kozertheto table (199 képviselő, 2/3, 100 000 …) as a quiet definition list, never infographic styling |
-| **Footer** | licence, repo link, "vibe-coded with Claude Code" honesty line, no social icons |
+| **Footer** | honesty line first (the *first public draft* is Claude Code's, the text evolves with proposals, changes are public on GitHub), then the licence line written as a plain sentence — what the reader may do, with the licence names as links; no social icons |
 
 ## 7. Voice and tone (site copy, not the constitutional text)
 

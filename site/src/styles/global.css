@@ -226,8 +226,12 @@ html:not(.js) .colophon .lang { display: none; }
 .eyebrow { font-family: var(--font-sans); font-size: var(--step--1); text-transform: uppercase;
   letter-spacing: 0.14em; color: var(--ink-muted); margin: 0 0 var(--space-4); }
 .preamble-hero p, .preamble p { font-size: var(--step-1); line-height: 1.45; margin: 0 0 var(--space-3); }
-.preamble-hero p:first-of-type { font-size: var(--step-3); line-height: var(--leading-tight); font-weight: 600; text-wrap: balance; }
+.preamble-hero p:first-of-type { font-size: var(--step-3); line-height: var(--leading-tight); font-weight: 600; text-wrap: balance;
+  /* display size: a hyphenated "Magyaror-szág" has no dignity — wrap whole words */
+  -webkit-hyphens: manual; hyphens: manual; }
 .preamble-hero p:last-of-type { font-weight: 600; margin-top: var(--space-4); }
+/* landing: the quiet way onward after the Preamble (into the full text) */
+.hero-continue { margin-top: var(--space-5); font-family: var(--font-sans); }
 
 /* Part divider */
 .part { text-align: center; margin: var(--space-7) auto var(--space-6); max-inline-size: var(--measure); }
@@ -344,8 +348,10 @@ html:not(.js) .colophon .lang { display: none; }
   border-bottom: 1px solid var(--rule); vertical-align: baseline; }
 .prose td:first-child { white-space: nowrap; font-weight: 600; }
 
-/* landing method block */
-.method { max-inline-size: var(--measure); margin: var(--space-7) auto 0; }
+/* landing method block: the meta-text opens with a hairline, so the reader
+   sees where the constitutional text ends and the site's own voice begins */
+.method { max-inline-size: var(--measure); margin: var(--space-7) auto 0;
+  border-top: 1px solid var(--rule); padding-top: var(--space-5); }
 .method h2 { font-size: var(--step-2); margin: 0 0 var(--space-3); }
 .method p { margin: 0 0 var(--space-4); }
 .cta { display: flex; flex-wrap: wrap; gap: var(--space-3); }

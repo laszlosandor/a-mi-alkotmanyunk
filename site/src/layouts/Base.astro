@@ -9,6 +9,8 @@ interface Props {
   lang?: 'hu' | 'en';
   /** Path of this page's counterpart in the other language, for hreflang. */
   altPath?: string;
+  /** Page renders bilingual units the global toggle can flip. */
+  langUnits?: boolean;
 }
 const {
   title,
@@ -16,6 +18,7 @@ const {
   showTocToggle = false,
   lang = 'hu',
   altPath,
+  langUnits = false,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -65,15 +68,19 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
             {lang === 'hu' ? 'Tartalom' : 'Contents'}
           </button>
         )}
-        <button
-          class="btn"
-          id="global-en"
-          type="button"
-          data-label-en={lang === 'hu' ? 'Mind angolul' : 'All in English'}
-          data-label-hu={lang === 'hu' ? 'Mind magyarul' : 'All in Hungarian'}
-        >
-          {lang === 'hu' ? 'Mind angolul' : 'All in Hungarian'}
-        </button>
+        {langUnits ? (
+          <button
+            class="btn"
+            id="global-en"
+            type="button"
+            data-label-en={lang === 'hu' ? 'Mind angolul' : 'All in English'}
+            data-label-hu={lang === 'hu' ? 'Mind magyarul' : 'All in Hungarian'}
+          >
+            {lang === 'hu' ? 'Mind angolul' : 'All in Hungarian'}
+          </button>
+        ) : (
+          altPath && <a class="btn" href={altPath}>{lang === 'hu' ? 'In English' : 'Magyarul'}</a>
+        )}
       </div>
     </header>
 
@@ -91,13 +98,18 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
             <a href="/en/">In English</a>
           </nav>
           <span>
-            A szöveg <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu">CC BY-SA 4.0</a> ·
-            a kód MIT · a forrásidézetek CC BY-NC 3.0 ·
-            <a href={REPO_URL}>a teljes műhely a GitHubon</a>
+            Az első nyilvános tervezetet mesterséges intelligencia (Claude Code) kutatta,
+            írta és fordította — emberi irányítással. A szöveg azóta a beérkező javaslatokkal
+            együtt alakul: minden változás, vita és javaslat nyilvános
+            <a href={REPO_URL}>a GitHubon</a>. Ez egy tervezet — olvasd el, tedd jobbá.
           </span>
           <span>
-            A kutatást, a szövegezést és a fordítást mesterséges intelligencia végezte (Claude Code),
-            emberi irányítással. Ez egy tervezet — olvasd el, tedd jobbá.
+            Szabadon másolható és továbbfejleszthető: a szövegre a
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu">CC BY-SA 4.0</a>,
+            a honlap kódjára az <a href="https://opensource.org/license/mit">MIT</a>,
+            az idézett külföldi alkotmányokra a
+            <a href="https://creativecommons.org/licenses/by-nc/3.0/deed.hu">CC BY-NC 3.0</a>
+            licenc vonatkozik.
           </span>
         </Fragment>
       ) : (
@@ -107,13 +119,17 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
             <a href="/">Magyarul</a>
           </nav>
           <span>
-            Text <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ·
-            code MIT · source quotations CC BY-NC 3.0 ·
-            <a href={REPO_URL}>the whole workshop on GitHub</a>
+            The first public draft was researched, written and translated by an AI
+            (Claude Code) under human direction. The text keeps evolving with the
+            proposals it receives: every change, debate and suggestion is public
+            <a href={REPO_URL}>on GitHub</a>. This is a draft — read it, make it better.
           </span>
           <span>
-            Research, drafting and translation by an AI (Claude Code) under human direction.
-            This is a draft — read it, make it better.
+            Free to copy and build on: the text under
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>,
+            the site code under <a href="https://opensource.org/license/mit">MIT</a>,
+            the quoted foreign constitutions under
+            <a href="https://creativecommons.org/licenses/by-nc/3.0/">CC BY-NC 3.0</a>.
           </span>
         </Fragment>
       )}
