@@ -69,6 +69,23 @@ managed Content Signals block). Two commits this session:
    LCP 768 ms, full reader 800 ms, CLS 0.00, third-party cost 12 ms —
    no optimization needed.
 
+**Later same day (owner remote round, `4bf1899`):** three design notes
+acted on. (1) "Keresés" sized differently from its sibling buttons —
+reproduced in Chrome and root-caused as TWO stacked `<a>`-vs-`<button>`
+inheritance asymmetries: `font-size-adjust: from-font` inherits into
+links but never into form buttons (sans UI chrome now opts out), and
+`.btn` had no `line-height` (links inherited the body's 1.6, buttons
+kept UA `normal`); both controls now measure identically. (2) Spine
+column widens fluidly (clamp 15→19rem with viewport) and spine links
+wrap `text-wrap: pretty` — long Hungarian titles stay unhyphenated
+without one-word lines. (3) The landing continue control restyled to
+pager grammar (muted sans, inline-end, no box) and **←/→ keyboard
+paging** added: full reader steps between units (scrollIntoView +
+replaceState), single pages follow the pager (`rel=prev/next`); typing,
+modifiers, and inputs never intercepted. DESIGN-SYSTEM §3/§5/§6
+amended. Verified in Chrome preview (keys step preambulum→1→2→back;
+slug page → next page).
+
 ## Status (2026-07-03)
 
 **Site page work completed** (resumed after a session crash; nothing was
