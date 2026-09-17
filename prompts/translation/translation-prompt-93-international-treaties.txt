@@ -12,12 +12,12 @@ Translate **Article 93 (International treaties)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 93")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/93-international-treaties.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-93): translate International treaties`.
 
@@ -57,6 +57,7 @@ English structure exactly (same paragraphs, same items). Commit:
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
 | person | személy |
+| conscientious objection | jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadása |
 | fundamental right | alapvető jog |
 | cardinal Act | sarkalatos törvény |
 | ordinary law | törvény |
@@ -95,15 +96,14 @@ primary_sources:
     why: hierarchy of ratified treaties above ordinary law
 hungarian_baseline_used: full
 durability: TREAT 100% EUw; treaty-over-statute 37% literal but the modal specified rank (44% code not-specified) (topic 12)
-references_articles: []
+references_articles: [94]
 referenced_by_articles: [45, 92]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 93 — International treaties
 
 (1) International treaties ratified by Hungary form part of its legal order.
 
-(2) In accordance with their terms, ratified treaties have precedence over
-conflicting ordinary law.
+(2) In accordance with their terms, ratified treaties have precedence over conflicting laws, including cardinal Acts, and subordinate legal rules. The effect of European Union law is governed by Article 94.
 ````

@@ -12,12 +12,12 @@ Translate **Article 13 (Freedom of conscience, religion, and belief)** into Hung
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 13")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/13-freedom-of-conscience-and-religion.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-13): translate Freedom of conscience, religion, and belief`.
 
@@ -57,6 +57,7 @@ English structure exactly (same paragraphs, same items). Commit:
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
 | person | személy |
+| conscientious objection | jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadása |
 | fundamental right | alapvető jog |
 | cardinal Act | sarkalatos törvény |
 | ordinary law | törvény |
@@ -97,7 +98,7 @@ hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
 references_articles: [24]
 referenced_by_articles: [24]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 13 — Freedom of conscience, religion, and belief
@@ -117,5 +118,5 @@ law.
 
 (5) The freedom to manifest a religion or belief may be limited only as provided in
 Article 24. The freedom of thought, conscience, religion, and belief itself may not
-be suspended, even during a state of exception.
+be suspended or limited, even during a state of exception.
 ````

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 96: Initiative and procedure for amendment** of the proposed Hungarian constitution.
 
-This article belongs to Part XVI — Amendment of the Constitution. Current file status: **draft-v2**
+This article belongs to Part XVI — Amendment of the Constitution. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -50,7 +50,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> This Constitution may be amended on the initiative of the President, the Government, or one-fifth of the members of the National Assembly. An amendment requires adoption by a two-thirds majority of all members of the National Assembly in two successive readings separated by at least sixty days. Where an amendment affects the provisions enumerated in Article 97 (other than to extend their protection), or alters this Article 96, or alters Article 38 (electoral system), or extends the matters reserved to a cardinal Act under Article 43, it shall in addition be submitted to a national referendum and is adopted only if approved by a majority of the valid votes and by at least one-third of all registered voters. No amendment may be initiated or adopted during a state of exception. An adopted amendment is promulgated under Article 42, after the referendum where one is required.
+> This Constitution may be amended on the initiative of the President, the Government, or one-fifth of the members of the National Assembly. An amendment requires adoption by a two-thirds majority of all members of the National Assembly in two successive readings separated by at least sixty days. Where an amendment affects the provisions enumerated in Article 97 (other than to extend their protection), or alters this Article 96, or alters Article 38 (electoral system), or extends the matters reserved to a cardinal Act under Article 43, it shall in addition be submitted to a national referendum and is adopted only if approved by a majority of the valid votes and by at least one-third of all registered voters. No amendment may be initiated or adopted during a state of exception. An adopted amendment is transmitted and promulgated under Article 42. The transmission period begins after the second reading, or, where a referendum is required, publication of the final approving referendum result. The President cannot return an amendment. Article 42's referral rights, filing periods, promulgation deadlines and Speaker backstop apply; review concerns constitutional amendment procedure and Article 97. A defective amendment cannot be promulgated; any corrected proposal repeats Article 96, including a required referendum.
 
 ### Drafting instructions
 
@@ -75,8 +75,8 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
 references_articles: [38, 42, 43, 88, 97]
-referenced_by_articles: []
-status: draft-v2
+referenced_by_articles: [69]
+status: draft-v3
 ---
 ```
 

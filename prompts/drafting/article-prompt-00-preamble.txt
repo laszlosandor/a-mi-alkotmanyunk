@@ -37,6 +37,7 @@ This article belongs to Part Preamble. Current file status: **draft-v2**
 - DE, Article Preamble: dignified civic register; brief; non-essentialist
 - PL, Article Preamble: balances national history with civic universalism
 - EE, Article Preamble: short, lyrical, oriented to future generations
+- CZ, Article Preamble: civic enacting subject ("we, the citizens"); European anchoring
 
 ### Hungarian baseline use
 
@@ -68,6 +69,9 @@ primary_sources:
   - country: EE
     article: Preamble
     why: short, lyrical, oriented to future generations
+  - country: CZ
+    article: Preamble
+    why: civic enacting subject ("we, the citizens"); European anchoring
 hungarian_baseline_used: partial
 durability: Mainstream/Defensible identity choices; high-churn elements (GOD, FIGURES, PREVCOND) deliberately omitted (pass-2 topic 01)
 references_articles: []

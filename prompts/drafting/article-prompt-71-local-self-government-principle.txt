@@ -37,6 +37,7 @@ This article belongs to Part X — Local Self-Government. Current file status: *
 
 - DE, Article 28(2): municipal self-government as constitutional guarantee
 - ES, Article 137, 140: territorial self-government plus autonomy
+- IT, Article 118: subsidiarity as the principle of competence assignment
 
 ### Hungarian baseline use
 
@@ -66,6 +67,9 @@ primary_sources:
   - country: ES
     article: 137, 140
     why: territorial self-government plus autonomy
+  - country: IT
+    article: 118
+    why: subsidiarity as the principle of competence assignment
 hungarian_baseline_used: full
 durability: local-tier recognition 100% EUw with zero peer removals ever (topic 08)
 references_articles: [72, 73]

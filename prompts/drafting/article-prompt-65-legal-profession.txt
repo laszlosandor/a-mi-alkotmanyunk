@@ -36,8 +36,8 @@ This article belongs to Part VIII — The Judiciary. Current file status: **draf
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 12 (in conjunction with case law): independent profession constitutionally protected
-- PT, Article 208: lawyers as independent collaborators with the administration of justice
+- DE, Article 12(1): occupational freedom; no unidentified case-law holding is claimed
+- PT, Article 208: lawyers role in the administration of justice and essential professional immunities
 
 ### Hungarian baseline use
 
@@ -61,11 +61,11 @@ title: The legal profession
 part: VIII — The Judiciary
 primary_sources:
   - country: DE
-    article: 12 (in conjunction with case law)
-    why: independent profession constitutionally protected
+    article: 12(1)
+    why: occupational freedom; no unidentified case-law holding is claimed
   - country: PT
     article: 208
-    why: lawyers as independent collaborators with the administration of justice
+    why: lawyers role in the administration of justice and essential professional immunities
 hungarian_baseline_used: partial
 durability: uncoded — CCP has no variable for the legal profession (topics 07/16)
 references_articles: []

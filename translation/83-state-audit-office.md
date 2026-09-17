@@ -19,9 +19,9 @@ hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
 references_articles: []
 referenced_by_articles: [79]
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v2
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v3
 ---
 
 ## 83. cikk — Az Állami Számvevőszék
@@ -39,6 +39,17 @@ szól, és nem újítható meg.
 (4) Az Állami Számvevőszék elnökét és számvevőit feladataik ellátásában a
 bírákéval azonos függetlenség illeti meg.
 
-(5) Az elnök utódja hivatalba lépéséig hivatalban marad. Ha a tisztség egy
-éve betöltetlen, az Országgyűlés az elnököt az összes képviselő
-háromötödének szavazatával választja meg.
+(5) Az elnök megbízatási ideje lejárta után utódja hivatalba lépéséig
+hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. A megbízatási idő lejártától vagy a tisztség korábbi megüresedésétől számított
+egy év elteltével a megválasztáshoz az összes országgyűlési képviselő
+háromötödének szavazata szükséges. A tisztségviselő további hivatalban maradása
+nem halasztja el ezt az időpontot. A csökkentett szavazati küszöb az utód
+hivatalba lépéséig alkalmazandó.
+
+(6) A törvény biztosítja, hogy a jelölés a megbízatási idő lejárta előtti
+választáshoz kellő időben, korábbi megüresedés esetén harminc napon belül
+megtörténjen. Az Országgyűlés a jelöléstől számított harminc napon belül
+szavaz. Minden eredménytelen szavazás után újabb harminc napon belül ismét
+szavaz. A szükséges többség tovább nem csökkenthető. A törvény
+távollét vagy megüresedés esetére biztosítja a feladatok folyamatos ellátását,
+a függetlenség csorbítása és a választási szabályok megváltoztatása nélkül.

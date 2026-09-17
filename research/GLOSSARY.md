@@ -33,6 +33,7 @@ are listed under "Hungarian rendering conventions" below.
 | the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 76 |
 | Hungarian citizen | A natural person holding Hungarian citizenship. | magyar állampolgár | passim |
 | person | A natural person, including citizens, foreigners, and stateless persons present in Hungary, except where context restricts the term. | személy | passim |
+| conscientious objection | Refusal to perform a legal obligation on grounds of conscience, recognized under the conditions set by law; the English text does not confine it to military service. | jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadása | 13 |
 | fundamental right | A right set out in Part II of this Constitution. | alapvető jog | passim |
 | cardinal Act | A law adopted by a two-thirds majority of all members of the National Assembly, governing only the matters exhaustively listed in Article 43. | sarkalatos törvény | passim |
 | ordinary law | A law adopted by simple majority. | törvény | passim |
@@ -48,7 +49,7 @@ are listed under "Hungarian rendering conventions" below.
 | Boundary Commission | The independent body responsible for the drawing of constituency boundaries. | Választókerületi Bizottság | 76 |
 | registered voter | A Hungarian citizen entered in the electoral register under law. | választópolgár | 77, 78 |
 | political group | A group of members of the National Assembly formed under its rules of procedure. | képviselőcsoport | 41 |
-| general election | The election of all the members of the National Assembly under Article 38. | általános választás | 47, 54, 76, 91 |
+| general election | The election of all the members of the National Assembly under Article 38. | általános választás | 38, 40, 47, 54, 91 |
 | national assets | The property of the State and of local governments, as defined by law. | nemzeti vagyon | 83 |
 | promulgation | The official signing and publication of an adopted law or amendment, under Article 42. | kihirdetés | 42, 76, 98 |
 | proclamation | The instrument by which the adoption of this Constitution is declared, setting its entry into force (Article 98). | kihirdetési nyilatkozat | 98 |

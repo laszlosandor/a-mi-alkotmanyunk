@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 83: The State Audit Office** of the proposed Hungarian constitution.
 
-This article belongs to Part XII — Public Finances. Current file status: **draft-v3**
+This article belongs to Part XII — Public Finances. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -38,7 +38,7 @@ This article belongs to Part XII — Public Finances. Current file status: **dra
 
 - AT, Article 122: Rechnungshof — parliamentary election of a non-renewable presidency
 - RO, Article 140: nine-year non-renewable terms with judge-equivalent independence
-- DE, Article 114: independent audit of federal finances
+- DE, Article 114: independent audit of federal finances; members enjoy judicial independence
 - PL, Article 202-207: Supreme Audit Office with clear mandate
 
 ### Hungarian baseline use
@@ -50,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The State Audit Office is the supreme financial and audit body of the National Assembly. Its president is elected by a two-thirds majority of the members of the National Assembly for a non-renewable term of nine years, and remains in office until the successor takes office; after a year's vacancy the election threshold falls to three-fifths of all members.
+> The State Audit Office is the supreme financial and audit body of the National Assembly. Its president is elected by a two-thirds majority of the members of the National Assembly for a non-renewable term of nine years. After term expiry, the president continues until the successor takes office unless the president resigns or is lawfully removed. The three-fifths threshold applies one year after term expiry or an earlier vacancy, regardless of continued service, until a successor takes office. Law provides timely nominations and independent continuity during absence or vacancy; the Assembly votes within thirty days of nomination and every thirty days after an unsuccessful vote. There is no further threshold reduction.
 
 ### Drafting instructions
 
@@ -71,7 +71,7 @@ primary_sources:
     why: nine-year non-renewable terms with judge-equivalent independence
   - country: DE
     article: 114
-    why: independent audit of federal finances
+    why: independent audit of federal finances; members enjoy judicial independence
   - country: PL
     article: 202-207
     why: Supreme Audit Office with clear mandate
@@ -79,7 +79,7 @@ hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
 references_articles: []
 referenced_by_articles: [79]
-status: draft-v3
+status: draft-v4
 ---
 ```
 

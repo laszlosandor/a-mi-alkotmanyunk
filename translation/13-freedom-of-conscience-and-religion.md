@@ -13,9 +13,9 @@ hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
 references_articles: [24]
 referenced_by_articles: [24]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 13. cikk — A lelkiismeret, a vallás és a meggyőződés szabadsága
@@ -32,9 +32,9 @@ kinyilvánítani.
 hivatalos meggyőződést nem létesít. A vallási közösségek az Államtól
 elválasztva, egyenlő jogokkal és a törvény keretei között szabadon működnek.
 
-(4) A lelkiismereti szolgálatmegtagadás joga törvényben meghatározott
-feltételek szerint elismert.
+(4) A jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadásához való jog törvényben meghatározott feltételek szerint elismert.
 
 (5) A vallás vagy a meggyőződés kinyilvánításának szabadsága kizárólag a
 24. cikk szerint korlátozható. Maga a gondolat, a lelkiismeret, a vallás és a
-meggyőződés szabadsága még különleges jogrend idején sem függeszthető fel.
+meggyőződés szabadsága még különleges jogrend idején sem függeszthető fel és
+nem korlátozható.

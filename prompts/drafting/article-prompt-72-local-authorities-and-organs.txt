@@ -36,6 +36,7 @@ This article belongs to Part X — Local Self-Government. Current file status: *
 
 - PL, Article 164-165: tiered local government with elected councils
 - PT, Article 235-243: detailed but flexible local structure
+- AT, Article 108: capital with combined municipal and county-tier functions (Vienna model)
 
 ### Hungarian baseline use
 
@@ -65,6 +66,9 @@ primary_sources:
   - country: PT
     article: 235-243
     why: detailed but flexible local structure
+  - country: AT
+    article: 108
+    why: capital with combined municipal and county-tier functions (Vienna model)
 hungarian_baseline_used: full
 durability: two-tier naming 53% EUw, durable where adopted (HU moves 0->1); Budapest status uncoded (topic 08)
 references_articles: []

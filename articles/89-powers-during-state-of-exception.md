@@ -13,7 +13,7 @@ hungarian_baseline_used: partial
 durability: EMRIGHTS 69% EUw; removes HU's EMOTHER_3 (0% EU) and EMOTHER_4 (contracting) residues (topic 10)
 references_articles: [24, 88, 90]
 referenced_by_articles: [24, 43, 87, 88]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 89 — Powers during a state of exception
@@ -23,7 +23,8 @@ cardinal Act provided for in Article 88, take the measures necessary to address
 the emergency. Each measure shall be proportionate to the danger it addresses.
 
 (2) A measure may limit fundamental rights only as permitted by Article 24. The
-non-derogable rights set out in Article 24(3) may not be suspended or limited.
+rights protected by Article 24(3) may not be suspended, and their ordinary
+constitutional safeguards may not be relaxed.
 
 (3) The National Assembly continues to sit during a state of exception. It may
 not be dissolved.

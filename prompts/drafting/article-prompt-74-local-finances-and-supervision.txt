@@ -38,6 +38,7 @@ This article belongs to Part X — Local Self-Government. Current file status: *
 
 - PL, Article 167-168: adequate revenues and equalization
 - PT, Article 238-242: local resources plus state supervision limited to legality
+- GR, Article 102: supervision consists exclusively in review of legality and may not impede initiative
 
 ### Hungarian baseline use
 
@@ -66,6 +67,9 @@ primary_sources:
   - country: PT
     article: 238-242
     why: local resources plus state supervision limited to legality
+  - country: GR
+    article: 102
+    why: supervision consists exclusively in review of legality and may not impede initiative
 hungarian_baseline_used: partial
 durability: connectivity rule and legality-only supervision uncoded — first-pass's highest-yield abuse-resistance clauses (topic 08)
 references_articles: []

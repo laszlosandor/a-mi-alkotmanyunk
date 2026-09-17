@@ -35,7 +35,8 @@ This article belongs to Part XII — Public Finances. Current file status: **dra
 ### Primary source constitutions (per SKELETON.md)
 
 - DE, Article 115: structural-deficit rule with countercyclical exceptions
-- AT, Article fiscal pact compatibility: EU-compatible fiscal discipline
+- AT, Article 13(2): constitutional commitment to sustainable balanced budgets; no unspecified fiscal-pact instrument is relied on
+- IT, Article 81: recourse to exceptional borrowing only by an absolute majority of members
 
 ### Hungarian baseline use
 
@@ -62,8 +63,11 @@ primary_sources:
     article: 115
     why: structural-deficit rule with countercyclical exceptions
   - country: AT
-    article: fiscal pact compatibility
-    why: EU-compatible fiscal discipline
+    article: 13(2)
+    why: constitutional commitment to sustainable balanced budgets; no unspecified fiscal-pact instrument is relied on
+  - country: IT
+    article: 81
+    why: recourse to exceptional borrowing only by an absolute majority of members
 hungarian_baseline_used: partial
 durability: CCP fiscally blind — no debt-rule variable exists; the flow-model choice rests on first-pass 3.3 (topic 13)
 references_articles: []

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 48: Status and election of the President of the Republic** of the proposed Hungarian constitution.
 
-This article belongs to Part VI — The President of the Republic. Current file status: **draft-v2**
+This article belongs to Part VI — The President of the Republic. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -40,7 +40,7 @@ This article belongs to Part VI — The President of the Republic. Current file 
 - DE, Article 54: indirect election; ceremonial role; fixed term
 - IT, Article 83-85: indirect election; representation function
 - IE, Article 12: ceremonial presidency with codified reserve powers (top-ranked peer)
-- FI, Article 54: oath of office before parliament; status formulation
+- FI, Article 56: solemn affirmation before Parliament; the alternative oath venue and deadlines are Hungarian adaptations
 
 ### Hungarian baseline use
 
@@ -51,7 +51,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The President of the Republic is the head of state, represents the unity of the nation, and stands guardian for this Constitution. The President is elected by the National Assembly for a term of five years, by a majority of two-thirds of all the members; from the third ballot a majority of all the members suffices. Before assuming office the President takes the oath of office before the National Assembly; the text of the oath is set out in law.
+> The indirectly elected President represents civic unity and guards the Constitution. Five-year term; two-thirds of all MPs in the first two ballots, then a majority of all, repeated within seven days. Begin the election 60–30 days before expiry; first vacancy ballot within fifteen days. The President-elect takes the oath before Parliament before normal succession or within seven days after a vacancy/delayed election. A withheld ceremony cannot nullify an election: the Constitutional Court provides an opportunity to receive the oath within seven additional days. Taking office cannot precede the oath. Failure to use an available oath opportunity voids the election; a new first ballot follows within fifteen days. Article 49 governs expiry and replacement.
 
 ### Drafting instructions
 
@@ -74,13 +74,13 @@ primary_sources:
     article: 12
     why: ceremonial presidency with codified reserve powers (top-ranked peer)
   - country: FI
-    article: 54
-    why: oath of office before parliament; status formulation
+    article: 56
+    why: solemn affirmation before Parliament; the alternative oath venue and deadlines are Hungarian adaptations
 hungarian_baseline_used: full
 durability: indirect election Defensible minority (35% EUw among EU republics, trend-bucking, deliberate); 5-yr term ~75%; oath 93% EUw (topics 04/06)
 references_articles: [49, 50]
-referenced_by_articles: [101]
-status: draft-v2
+referenced_by_articles: [49, 101]
+status: draft-v3
 ---
 ```
 

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 13: Freedom of conscience, religion, and belief** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v1**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -45,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Every person has the right to freedom of thought, conscience, religion, and belief, including the right to change conviction and to manifest it in worship, teaching, practice, and observance. The State is neutral in matters of religion and belief and does not establish any of them. Religious communities operate freely under law. The right of conscientious objection is recognized under conditions set by law.
+> Every person enjoys freedom of thought, conscience, religion and belief, including adopting or changing a conviction, and manifesting it alone or with others. The State is neutral; religious communities have equal rights and are separate from it. Conscientious objection is recognized under conditions set by law, without the English guarantee being confined to military service. Manifestation may be limited only under Article 24; inner freedom may neither be suspended nor limited, even in an emergency.
 
 ### Drafting instructions
 
@@ -68,7 +68,7 @@ hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
 references_articles: [24]
 referenced_by_articles: [24]
-status: draft-v1
+status: draft-v2
 ---
 ```
 

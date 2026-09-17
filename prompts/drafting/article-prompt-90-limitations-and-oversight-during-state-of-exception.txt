@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 90: Limitations and oversight during a state of exception** of the proposed Hungarian constitution.
 
-This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v2**
+This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -39,7 +39,7 @@ This article belongs to Part XIV — National Defence and Emergency Powers. Curr
 ### Primary source constitutions (per SKELETON.md)
 
 - DE, Article 115g: Constitutional Court continues to function
-- PT, Article 19: limits on duration and content of a state of exception
+- PT, Article 19: limits on exceptional powers and preservation of courts; automatic five-day review is a Hungarian adaptation
 
 ### Hungarian baseline use
 
@@ -49,7 +49,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The Constitutional Court continues to exercise its full jurisdiction during a state of exception. Measures taken during a state of exception are subject to judicial review on their conformity with this Constitution. The Constitutional Court decides on the review of a declaration as a priority matter.
+> The Constitutional Court and ordinary courts retain their full functions. Emergency measures remain judicially reviewable, with interim protection. The Constitutional Court automatically reviews each declaration, renewal and confirmation within five days of publication for grounds, necessity, territory, duration and procedure. One-fifth of Assembly members, the Commissioner or the National Election Commission may request fresh review on changed circumstances; the Court decides within five days and may suspend the declaration or effects.
 
 ### Drafting instructions
 
@@ -67,12 +67,12 @@ primary_sources:
     why: Constitutional Court continues to function
   - country: PT
     article: 19
-    why: limits on duration and content of a state of exception
+    why: limits on exceptional powers and preservation of courts; automatic five-day review is a Hungarian adaptation
 hungarian_baseline_used: partial
 durability: judicial review during emergency uncoded — deliberately ahead of the pool (topic 10)
 references_articles: []
 referenced_by_articles: [43, 88, 89]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

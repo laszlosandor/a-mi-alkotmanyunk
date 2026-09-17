@@ -8,25 +8,32 @@ primary_sources:
     why: Constitutional Court continues to function
   - country: PT
     article: 19
-    why: limits on duration and content of a state of exception; courts retain full powers
+    why: limits on exceptional powers and preservation of courts; automatic five-day review is a Hungarian adaptation
 hungarian_baseline_used: partial
 durability: judicial review during emergency uncoded — deliberately ahead of the pool (topic 10)
 references_articles: []
 referenced_by_articles: [43, 88, 89]
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
-## 90. cikk — Korlátok és ellenőrzés különleges jogrend idején
+## 90. cikk — A különleges jogrend korlátai és ellenőrzése
 
-(1) Az Alkotmánybíróság különleges jogrend idején is teljes hatáskörét
-gyakorolja.
+(1) Az Alkotmánybíróság különleges jogrend idején is teljes hatáskörében jár el.
 
 (2) A bíróságok különleges jogrend idején is működnek.
 
-(3) A különleges jogrend idején hozott intézkedések az Alkotmánnyal való
-összhangjuk tekintetében bírósági felülvizsgálat alá tartoznak.
+(3) A különleges jogrend idején hozott intézkedések Alkotmánnyal való
+összhangját bíróság vizsgálhatja felül. A bíróság ideiglenes jogvédelmet nyújthat.
 
-(4) Az Alkotmánybíróság a különleges jogrend kihirdetésének
-felülvizsgálatáról soron kívül dönt.
+(4) Az Alkotmánybíróság a különleges jogrend kihirdetését annak közzétételétől
+számított öt napon belül felülvizsgálja. Vizsgálja annak indokait,
+szükségességét, területi hatályát, időtartamát és az alkotmányos eljárás
+betartását. Ugyanez a felülvizsgálat vonatkozik a meghosszabbításra és az
+országgyűlési megerősítésre.
+
+(5) Az országgyűlési képviselők egyötöde, az Alapvető Jogok Biztosa vagy a
+Nemzeti Választási Bizottság a körülmények változásakor újabb felülvizsgálatot
+kezdeményezhet. Az Alkotmánybíróság öt napon belül dönt. A döntésig a
+kihirdetést vagy annak joghatásait felfüggesztheti.

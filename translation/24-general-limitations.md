@@ -11,14 +11,17 @@ primary_sources:
     why: necessity and proportionality test in modern form
   - country: ECHR
     article: 15(2)
-    why: non-derogable rights floor
+    why: non-derogation principle; the draft adopts a broader protected list
+  - country: ICCPR
+    article: 4(2), 18
+    why: ordinary manifestation limits coexist with non-derogation in emergencies
 hungarian_baseline_used: partial
 durability: "uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)"
 references_articles: [7, 9, 13, 21, 88, 89]
 referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 89]
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 24. cikk — Az alapvető jogok és korlátozásuk általános szabályai
@@ -30,18 +33,19 @@ korlátozó törvény általánosan, nem pedig egyedi esetre szól.
 
 (2) Alapvető jog lényeges tartalma nem korlátozható.
 
-(3) A 88. cikk alapján kihirdetett különleges jogrend és a 89. cikk szerinti
-rendkívüli hatalomgyakorlás nem függesztheti fel és nem korlátozhatja:
+(3) A 88. cikk szerinti kihirdetés és a 89. cikk szerinti rendkívüli
+hatalomgyakorlás nem függesztheti fel az alábbi jogokat. Nem enyhítheti a
+különleges jogrenden kívül érvényesülő alkotmányos garanciáikat sem:
 
-(a) az emberi méltóságot, a 7. cikk szerint;
+(a) az emberi méltóság, a 7. cikk szerint;
 
-(b) az élethez, valamint a testi és szellemi sérthetetlenséghez való jogot,
-ideértve a kínzás tilalmát, a 9. cikk szerint;
+(b) az élethez, valamint a testi és szellemi sérthetetlenséghez való jog, és
+a 9. cikkben foglalt tilalmak;
 
-(c) a lelkiismeret, a vallás és a meggyőződés szabadságát, a 13. cikk
-szerint; és
+(c) a gondolat, a lelkiismeret, a vallás és a meggyőződés szabadsága, a
+13. cikk szerint; és
 
-(d) a büntetőjogi törvényesség elvét, a 21. cikk szerint.
+(d) a büntetőjogi törvényesség elve, a 21. cikk szerint.
 
 (4) Az Alkotmányban foglalt egyes jogok kizárólag a magyar állampolgárokat
 illetik meg. Az ilyen jog az Európai Unió más tagállamainak állampolgáraira

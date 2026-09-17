@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: none
 durability: UNAMEND=1 a 37% EUw minority but the single most-added entrenchment device (net +18, zero EU within-system repeals) (topic 11)
 references_articles: []
-referenced_by_articles: [77, 96]
+referenced_by_articles: [69, 77, 96]
 status: draft-v3
 translated_from: draft-v3
 translation_status: hu-v2

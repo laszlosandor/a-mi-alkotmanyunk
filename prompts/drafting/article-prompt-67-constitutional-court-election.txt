@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 67: Election and term of justices** of the proposed Hungarian constitution.
 
-This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v2**
+This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -34,7 +34,7 @@ This article belongs to Part IX — The Constitutional Court. Current file statu
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 94: split election between two chambers (adapted for unicameral)
+- DE, Article 93(2) (post-2024 Basic Law): split election adapted to a unicameral system; the draft nomination gate and fallback are separate choices
 - ES, Article 159: qualified majority requirement
 
 ### Hungarian baseline use
@@ -45,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Justices are elected by the National Assembly by a two-thirds majority, from candidates put forward by a nominating body in which judges elected by their peers form the majority, for a non-renewable term of nine years. One-third of the Court is renewed every three years. Justices must be jurists of high standing. A justice remains in office until the successor takes office; after a year's vacancy the election threshold falls to three-fifths of all members.
+> Justices are elected by the National Assembly by a two-thirds majority, from candidates put forward by a nominating body in which judges elected by their peers form the majority, for a non-renewable term of nine years. One-third of the Court is renewed every three years. Justices must be jurists of high standing. The regular nine-year term attaches to the seat, with replacements serving only the unexpired portion; neither delay nor continued service moves the three-year renewal dates. After term expiry, a justice continues until the successor takes office unless the justice resigns or is lawfully removed. The three-fifths threshold applies one year after term expiry or an earlier vacancy, regardless of continued service, until a successor takes office. Nominations precede term expiry or follow an earlier vacancy within thirty days; votes follow within thirty days and recur after unsuccessful votes. There is no further threshold reduction.
 
 ### Drafting instructions
 
@@ -59,8 +59,8 @@ title: Election and term of justices
 part: IX — The Constitutional Court
 primary_sources:
   - country: DE
-    article: 94
-    why: split election between two chambers (adapted for unicameral)
+    article: 93(2) (post-2024 Basic Law)
+    why: split election adapted to a unicameral system; the draft nomination gate and fallback are separate choices
   - country: ES
     article: 159
     why: qualified majority requirement
@@ -68,7 +68,7 @@ hungarian_baseline_used: partial
 durability: 9-year term is the EU norm (43% EUw; the 12-year shell was a 2011 HU innovation at 5%); the 2/3, staggering, and gate are uncoded load-bearing safeguards (topic 07)
 references_articles: []
 referenced_by_articles: [66, 101]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

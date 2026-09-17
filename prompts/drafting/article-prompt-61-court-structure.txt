@@ -36,6 +36,7 @@ This article belongs to Part VIII — The Judiciary. Current file status: **draf
 
 - DE, Article 95-96: structured court hierarchy with named highest courts
 - ES, Article 117, 123: organization plus highest tribunal
+- IT, Article 102: prohibition of extraordinary courts; specialized courts only within the ordinary structure
 
 ### Hungarian baseline use
 
@@ -65,6 +66,9 @@ primary_sources:
   - country: ES
     article: 117, 123
     why: organization plus highest tribunal
+  - country: IT
+    article: 102
+    why: prohibition of extraordinary courts; specialized courts only within the ordinary structure
 hungarian_baseline_used: full
 durability: structured hierarchy Mainstream; extraordinary-courts ban classic and durable (topic 07)
 references_articles: []

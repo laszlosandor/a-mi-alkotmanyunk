@@ -12,12 +12,12 @@ Translate **Article 38 (Election and term of the National Assembly)** into Hunga
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 38")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/38-assembly-election-and-term.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-38): translate Election and term of the National Assembly`.
 
@@ -57,6 +57,7 @@ English structure exactly (same paragraphs, same items). Commit:
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
 | person | személy |
+| conscientious objection | jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadása |
 | fundamental right | alapvető jog |
 | cardinal Act | sarkalatos törvény |
 | ordinary law | törvény |
@@ -92,12 +93,12 @@ primary_sources:
     why: universal suffrage; fixed term
   - country: ES
     article: 68
-    why: detailed electoral framework reserved to ordinary law
+    why: constitutional electoral requirements with statutory detail; the Hungarian cardinal-Act reservation is an adaptation
 hungarian_baseline_used: full
 durability: 4-year term 69% EUw post-1990 convergence point; PR floor Defensible minority, deliberate (topics 05/09)
-references_articles: [43, 75]
+references_articles: [40, 43, 75, 91]
 referenced_by_articles: [37, 43, 75, 76, 96, 101]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 38 — Election and term of the National Assembly
@@ -110,4 +111,10 @@ The detailed rules of election are set out in a cardinal Act (Article 43).
 
 (3) The participation of the nationalities living in Hungary in the work of the
 National Assembly is guaranteed, as set out in the cardinal Act.
+
+(4) The four-year period runs from the first sitting under Article 40. The
+regular general election takes place in the sixty days before its fourth
+anniversary. The National Election Commission sets and publishes the polling
+date at least ninety days in advance. A postponement is permitted only under
+Article 91.
 ````

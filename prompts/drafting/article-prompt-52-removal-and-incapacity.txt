@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 52: Removal and incapacity of the President** of the proposed Hungarian constitution.
 
-This article belongs to Part VI — The President of the Republic. Current file status: **draft-v1**
+This article belongs to Part VI — The President of the Republic. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part VI — The President of the Republic. Current file 
     - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/66-*.md` (Article 66)
+    - `articles/49-*.md` (Article 49)
     - `articles/68-*.md` (Article 68)
 
 ### Primary source constitutions (per SKELETON.md)
@@ -48,7 +48,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The President may be removed only by decision of the Constitutional Court on the initiative of two-thirds of the members of the National Assembly, for grave violation of this Constitution or commission of a serious offence.
+> Removal requires the Constitutional Court's decision, initiated by two-thirds of all MPs for grave constitutional violation or serious crime; the Court may suspend office pending proceedings. The Court determines incapacity and recovery on request of the President, Government, Speaker or one-fifth of all MPs within five days, hearing the President where possible and using independent medical evidence when relevant. Interim replacement follows Article 49. Political disagreement is not incapacity. Continuing incapacity is reviewed every thirty days and on the President's request; permanence creates a vacancy.
 
 ### Drafting instructions
 
@@ -69,9 +69,9 @@ primary_sources:
     why: criminal liability only for treason or against the Constitution
 hungarian_baseline_used: partial
 durability: CC-tried removal matches the durable EU-republic model cell-for-cell (zero peer removals, net +10) (topic 06)
-references_articles: [66, 68]
-referenced_by_articles: []
-status: draft-v1
+references_articles: [49, 68]
+referenced_by_articles: [49]
+status: draft-v2
 ---
 ```
 

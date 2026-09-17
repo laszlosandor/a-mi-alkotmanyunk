@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 51: Countersignature and accountability** of the proposed Hungarian constitution.
 
-This article belongs to Part VI — The President of the Republic. Current file status: **draft-v1**
+This article belongs to Part VI — The President of the Republic. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Acts of the President require the countersignature of the Prime Minister or the responsible Minister, except for acts expressly enumerated in this Constitution. Countersigned acts engage the responsibility of the countersigning member of the Government.
+> Presidential acts require the Prime Minister's or responsible Minister's countersignature, except proposing a Prime Minister, dissolution, signing and promulgating laws or constitutional amendments, returning laws or referring laws or amendments to the Constitutional Court, extraordinary sessions, and addresses to the National Assembly. Countersigning ministers answer for the act to the National Assembly. The President does not appoint the Prime Minister.
 
 ### Drafting instructions
 
@@ -71,7 +71,7 @@ hungarian_baseline_used: full
 durability: countersignature uncoded (zero codebook hits); first-pass governs (topics 04/06)
 references_articles: []
 referenced_by_articles: [50]
-status: draft-v1
+status: draft-v2
 ---
 ```
 

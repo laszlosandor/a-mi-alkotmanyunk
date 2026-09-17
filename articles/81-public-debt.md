@@ -7,8 +7,8 @@ primary_sources:
     article: 115
     why: structural-deficit rule with countercyclical exceptions
   - country: AT
-    article: fiscal pact compatibility
-    why: EU-compatible fiscal discipline
+    article: "13(2)"
+    why: "constitutional commitment to sustainable balanced budgets; no unspecified fiscal-pact instrument is relied on"
   - country: IT
     article: 81
     why: recourse to exceptional borrowing only by an absolute majority of members

@@ -13,7 +13,7 @@ hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
 references_articles: [24]
 referenced_by_articles: [24]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 13 — Freedom of conscience, religion, and belief
@@ -33,4 +33,4 @@ law.
 
 (5) The freedom to manifest a religion or belief may be limited only as provided in
 Article 24. The freedom of thought, conscience, religion, and belief itself may not
-be suspended, even during a state of exception.
+be suspended or limited, even during a state of exception.

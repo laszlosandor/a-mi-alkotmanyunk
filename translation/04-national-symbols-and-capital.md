@@ -4,8 +4,8 @@ title: National symbols, capital, and national holidays
 part: I — Foundational Provisions
 primary_sources:
   - country: FR
-    article: 2
-    why: consolidated single-article model for symbols, capital, and motto
+    article: "2"
+    why: "symbols, language and motto; the capital is supplied by the other cited models"
   - country: DE
     article: 22
     why: short, factual treatment of capital and flag

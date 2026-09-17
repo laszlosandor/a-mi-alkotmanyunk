@@ -5,15 +5,15 @@ part: V — The National Assembly
 primary_sources:
   - country: DE
     article: 68
-    why: dissolution only on failed confidence vote
+    why: conditional dissolution after a failed confidence vote; formation failure is a separate route under German Article 63
   - country: ES
     article: 115
     why: dissolution power balanced with cooling-off
 hungarian_baseline_used: partial
 durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
-references_articles: [50, 57]
-referenced_by_articles: [50, 57]
-status: draft-v1
+references_articles: [50, 57, 91]
+referenced_by_articles: [50, 54, 57]
+status: draft-v2
 ---
 
 ## Article 47 — Dissolution and end of term
@@ -25,5 +25,12 @@ the next general election holds its first sitting.
 cases set out in this Constitution. This power is among the duties set out in
 Article 50.
 
-(3) The National Assembly may not be dissolved during a state of exception, nor
-while a vote of no confidence under Article 57 is pending.
+(3) The National Assembly may not be dissolved during a state of exception.
+A pending motion of no confidence also bars dissolution for the period
+specified in Article 57.
+
+(4) Within five days of dissolution, the National Election Commission sets and
+publishes the date of the general election. Polling takes place between
+forty-five and sixty days after dissolution, subject to Article 91.
+Dissolution may not extend an electoral timetable already fixed under that
+Article.

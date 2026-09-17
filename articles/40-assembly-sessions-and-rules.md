@@ -12,8 +12,8 @@ primary_sources:
 hungarian_baseline_used: full
 durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
 references_articles: [43]
-referenced_by_articles: []
-status: draft-v4
+referenced_by_articles: [38, 49]
+status: draft-v5
 ---
 
 ## Article 40 — Sessions, quorum, and rules of procedure
@@ -36,3 +36,13 @@ members is present.
 (5) The National Assembly takes its decisions by a majority of the votes cast,
 unless this Constitution or a cardinal Act (Article 43) requires a higher
 majority.
+
+(6) The President of the Republic convenes the first sitting within thirty days
+after a general election. If no earlier sitting is convened, the Assembly meets
+by right on the thirtieth day after polling. The oldest member present presides
+until the Assembly elects its Speaker.
+
+(7) The Assembly elects its Speaker and Deputy Speakers from among its members.
+Its rules designate in advance the order in which Deputy Speakers replace a
+Speaker who cannot perform the office. This replacement also applies when the
+Speaker fails to perform a duty by a constitutional deadline.

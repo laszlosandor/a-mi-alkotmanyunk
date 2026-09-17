@@ -12,12 +12,12 @@ Translate **Article 96 (Initiative and procedure for amendment)** into Hungarian
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 96")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/96-amendment-procedure.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-96): translate Initiative and procedure for amendment`.
 
@@ -57,6 +57,7 @@ English structure exactly (same paragraphs, same items). Commit:
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
 | person | személy |
+| conscientious objection | jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadása |
 | fundamental right | alapvető jog |
 | cardinal Act | sarkalatos törvény |
 | ordinary law | törvény |
@@ -99,8 +100,8 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
 references_articles: [38, 42, 43, 88, 97]
-referenced_by_articles: []
-status: draft-v2
+referenced_by_articles: [69]
+status: draft-v3
 ---
 
 ## Article 96 — Initiative and procedure for amendment
@@ -125,6 +126,17 @@ majority of the valid votes and by at least one-third of all registered voters.
 (5) No amendment may be initiated or adopted during a state of exception
 declared under Article 88.
 
-(6) An adopted amendment is promulgated under Article 42, after the referendum
-where one is required.
+(6) An adopted amendment is transmitted and promulgated under Article 42.
+Where a referendum is required, the transmission period starts upon publication
+of the final referendum result establishing approval under paragraph (4).
+Otherwise it starts upon adoption in the second reading.
+
+(7) The President may not return an amendment to the National Assembly.
+The referral rights, filing periods, promulgation deadlines
+and Speaker's duty under Article 42 apply. Review concerns compliance with the
+constitutional procedure for amendment and with Article 97.
+
+(8) An amendment found to breach those requirements may not be promulgated.
+Any corrected proposal shall repeat the procedure in this Article, including
+the referendum where required.
 ````

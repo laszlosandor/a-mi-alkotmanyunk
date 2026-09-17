@@ -3,12 +3,9 @@ article: 86
 title: Independent regulatory authorities
 part: XIII — Independent Oversight Bodies
 primary_sources:
-  - country: ES
-    article: 103, 149
-    why: independent authorities under law
-  - country: IT
-    article: various, as developed in practice
-    why: jurisprudential basis for independent agencies
+  - country: PT
+    article: "39"
+    why: "independent media-regulation model; extension to other regulatory fields and the draft composition rule are adaptations"
 hungarian_baseline_used: partial
 durability: MEDCOM 16% EUw below-bar but durable where adopted; kept permissive with an anti-capture composition rule, deliberate (topics 14/16)
 references_articles: []

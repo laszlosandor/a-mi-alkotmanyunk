@@ -57,6 +57,7 @@ English structure exactly (same paragraphs, same items). Commit:
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
 | person | személy |
+| conscientious objection | jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadása |
 | fundamental right | alapvető jog |
 | cardinal Act | sarkalatos törvény |
 | ordinary law | törvény |
@@ -97,8 +98,9 @@ primary_sources:
     article: 47
     why: cleanest referendum model in the peer pool
   - country: CH
-    article: various
-    why: mature direct democracy as inspiration, scaled down
+    article: "140–141"
+    why: "mandatory and optional referendum mechanisms as comparative background; Hungarian triggers and quorum are separate choices"
+    url: https://www.fedlex.admin.ch/eli/cc/1999/404/en
 hungarian_baseline_used: full
 durability: REFEREN 85% EUw durable; quorum and exclusions uncoded (topic 09)
 references_articles: [97]

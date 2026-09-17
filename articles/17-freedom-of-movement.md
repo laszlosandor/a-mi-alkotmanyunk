@@ -5,15 +5,18 @@ part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
     article: 11
-    why: movement, residence, and entry/exit
+    why: internal movement and residence; extension beyond German citizens is a drafting choice
   - country: PL
     article: 52
     why: freedom of movement plus right to leave and return
+  - country: ECHR
+    article: Protocol 4 Articles 2, 3(2)
+    why: everyone may leave; citizens may not be deprived of entry
 hungarian_baseline_used: full
-durability: Mainstream durable; no-extradition limit 61% EUw distinctively EU (topic 02)
+durability: Mainstream movement and residence framework (topic 02); exit and entry safeguards follow ECHR Protocol 4
 references_articles: [24]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 17 — Freedom of movement and residence
@@ -21,6 +24,10 @@ status: draft-v1
 (1) Every person lawfully present in Hungary has the right to move freely and to
 choose their place of residence.
 
-(2) Every Hungarian citizen has the right to leave Hungary and to return to it.
+(2) Every person has the right to leave Hungary.
 
-(3) This right may be limited only as provided in Article 24.
+(3) Every Hungarian citizen has the right to enter and return to Hungary.
+No citizen may be deprived of this right.
+
+(4) The rights in paragraphs (1) and (2) may be limited only as provided in
+Article 24.

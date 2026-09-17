@@ -4,15 +4,16 @@ title: Jurisdiction of the Constitutional Court
 part: IX — The Constitutional Court
 primary_sources:
   - country: DE
-    article: 93
-    why: comprehensive enumerated jurisdiction
+    article: "94(1)–(3) (post-2024 Basic Law)"
+    why: "enumerated jurisdiction and statutory additions"
+    url: https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html
   - country: ES
     article: 161-162
     why: clear list of competences and standing
 hungarian_baseline_used: full
 durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
 references_articles: [69, 70]
-referenced_by_articles: [3, 52, 66]
+referenced_by_articles: [3, 42, 52, 66]
 status: draft-v1
 translated_from: draft-v1
 translation_status: hu-v2

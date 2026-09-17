@@ -3,16 +3,13 @@ article: 99
 title: Continuity of legislation
 part: XVII — Final and Transitional Provisions
 primary_sources:
-  - country: ES
-    article: Transitional Provision 1
-    why: preservation of laws not contrary to new constitution
   - country: PT
-    article: Article 290
-    why: continuity subject to constitutional conformity
+    article: "290(2) (2005 revision)"
+    why: "continuity of prior legislation subject to constitutional conformity"
 hungarian_baseline_used: full
 durability: continuity-of-law near-universal in function; uncoded (topic 15)
 references_articles: []
-referenced_by_articles: []
+referenced_by_articles: [69]
 status: draft-v1
 translated_from: draft-v1
 translation_status: hu-v2

@@ -1571,3 +1571,230 @@ decisions resolved, five conventions made explicit (full list in GLOSSARY
   (copyright); the note cites them bibliographically only.
 - **No re-litigation** of the Preamble's civic framing without new,
   Conquest-era-specific, peer-reviewed evidence that meets §4a.
+
+---
+
+## 2026-09-15 — Media discussion release: appointment clocks (E1)
+
+The owner approved execution of the September audit plan. This batch repairs
+the June holdover/deadlock decision in current Articles 63, 67, 83 and 84.
+It preserves parliamentary election, the initial two-thirds majority, the
+one-year interval, and the three-fifths fallback. Existing first- and
+second-pass judiciary/oversight research remains the evidentiary basis;
+these precise mechanisms are design choices, not CCP-coded findings.
+
+- The year runs from normal term expiry or an earlier actual vacancy.
+  Continued service by the incumbent cannot prevent or restart the clock.
+  The lower threshold continues until a successor takes office.
+- Holdover follows expiry; it does not keep a person in office after
+  resignation or lawful removal. The law must provide independent continuity
+  for the Audit Office and Commissioner during absence/vacancy, without
+  evading the parliamentary election rule.
+- Nominations must allow election before expiry; after an earlier vacancy,
+  nominations are due within thirty days. Parliament votes within thirty
+  days of nomination and repeats unsuccessful votes within thirty days.
+  The threshold cannot fall below three-fifths. This adds deadlines without
+  pretending that deadlines or a smaller supermajority guarantee agreement.
+- NCJ terms are fixed in advance by law and cannot be extended after
+  election; continued service is distinct from extending the original term.
+- The Constitutional Court's regular nine-year terms attach to seats. A
+  replacement serves the unexpired portion and cannot be re-elected. Delayed
+  elections do not shift the one-third renewal dates. The initial staggered
+  terms remain to be set under Article 101, consistently with Article 100.
+
+Tradeoffs: a partial-term appointee can serve less than nine years; keeping
+the non-renewability rule avoids dependence on the next appointing majority.
+Repeated votes make delay visible but cannot force a qualified candidate to
+accept office. The independent nomination gate remains intact. Detailed
+nomination remedies, quorum/absence rules and transitional seat schedules
+belong in the implementation matrix; no power for the executive to appoint
+temporary constitutional justices is introduced.
+
+English and Hungarian were revised together (HU status hu-v3, not hu-final).
+The machine consistency checks and the recorded model comparison do not
+constitute an independent Hungarian legal or native-speaker sign-off.
+
+
+## 2026-09-15 — Media discussion release: promulgation (E2)
+
+Implements the owner-approved audit repair, preserving ordinary/cardinal
+adoption majorities, the one-third referral right and the selective amendment
+referendum. Articles 42/51/96 now distinguish adopted-text publication from
+completed promulgation and give every stage an actor and clock: five-day public
+transmission and minority interval; initial fifteen-day presidential stage;
+thirty-day review duty; five-day post-readoption/clearance promulgation and
+Speaker backstop. No deemed approval follows a missed Court deadline.
+Pending review cannot be evaded by return; a returned text still needs readoption.
+A President cannot add a political veto after referendum approval of an amendment.
+Amendment review concerns constitutional procedure and Article 97, with the whole
+amendment process repeated after correction. Promulgation is exempt from
+ministerial countersignature. The President proposes, but does not appoint, the PM.
+Article 42 cites jurisdiction (68) rather than Court composition (66).
+Exact scenarios, bilingual comparison and remaining implementation interfaces:
+`reviews/promulgation-scenarios-2026-09-15.md`. These are reasoned drafting
+choices and model-assisted review, not native legal certification.
+
+## 2026-09-15 — Media discussion release: emergency elections and continuity (E3/E6)
+
+Article 88 now makes inadequacy of ordinary powers, territorial necessity and
+proportionate duration express. The Hungarian veszélyhelyzet label is confined
+to the English natural-event category; no neighbouring war is imported by that
+label. A predesignated Deputy Speaker supplies certification when the Speaker
+acts as President. The ministerial countersignature requirement is retained.
+A substantially identical temporary declaration cannot be repeated or prolonged
+without parliamentary confirmation. No Joint Committee or blanket maximum
+length for a parliamentary emergency has been introduced.
+
+Articles 90–91 replace the indiscriminate automatic election freeze with a
+separate reasoned two-thirds postponement decision. Necessity, feasible voting
+adaptations and territory must be assessed. A confirmed and necessary postponement
+retains the chosen ninety-day preparation buffer; a new latest date of day 120
+prevents indefinite drift. Unconfirmed temporary declarations do not start that
+buffer. The Election Commission can defer unsafe polling for fifteen days with
+reasons; repeat deferrals on the same grounds are barred. Automatic five-day Court
+review covers declarations and postponements, with interim protection. An
+annulled postponement receives a Court-ordered adequate timetable within sixty
+days, not a fresh automatic ninety-day freeze. The date/standing/clock details
+are explicit Hungarian design adaptations. They remain open to specialist
+criticism, especially where Parliament or courts physically cannot operate.
+
+The original Polish Article 228(7) already permits local elections outside the
+emergency area; the former Hungarian draft omitted that qualification. Targeted
+verification used Poland's Constitutional Tribunal publication and Venice
+Commission CDL-AD(2026)009, paragraphs 5–7 and notes 6/12, on necessary,
+proportionate, reviewable postponement and arrangements for voting during crises.
+Those sources do not prescribe this draft's numerical timetable.
+
+Article 100 implements the June recorded choice: successor designation does
+not end an incumbent's term early, nor does restructuring alone end a protected
+term. Resignation, death and removal under constitutional safeguards remain
+possible. Ordinary constitutional holdover/replacement rules apply after expiry.
+The irrelevant Portuguese 295–296 attribution is replaced with Polish 238(1);
+Spanish continuity is pinpointed to Transitional Provision 8. The transition Act
+must arrange gradual renewal without contradicting these guarantees.
+
+## 2026-09-16 — Media discussion release: rights, access and hierarchy (E4/E5/E8/E9)
+
+**Review scope.** The owner authorized the September repair programme for a
+media discussion release. These changes correct identified failures and
+reconcile the initial English baseline with Hungarian. They do not certify
+adoption readiness or replace the pending native legal/prose review. See
+`reviews/rights-scenarios-2026-09-15.md` and the final repair review.
+
+**Rights (9, 13, 17, 18, 24, 89).** Separate absolute prohibitions from ordinary
+limitations and emergency non-derogation. Arbitrary killing, torture,
+inhuman/degrading treatment and capital punishment remain prohibited; ordinary
+integrity limitations face Article 24. Inner belief is absolute; manifestation
+faces the ordinary test even in emergencies. The protected list remains a
+project choice, broader than a literal ECHR minimum. Universal exit covers
+people without lawful residence; citizens cannot be deprived of entry/return.
+The stronger existing Hungarian immediate-compensation commitment is now
+explicit in English. This supersedes the earlier `prompt` timing decision.
+
+**Hungarian fidelity (13, 20, 27, 28).** A reasoned judgment expressly contains
+reasons; unfair dismissal includes procedural unfairness; disability and
+parenthood are not narrowed to incapacity for work and becoming a parent.
+Article 13(4)'s Hungarian wording now matches the general English
+conscientious-objection clause, with conditions set by law; it is not confined
+to military service. The glossary records this scope. This is no unconditional
+right to disregard any law or another person's rights.
+
+**Constitutional remedies (69).** Guarantee complaints against direct legal
+injury without an individual decision as well as final court/administrative
+decisions, after available and effective ordinary remedies. Guarantee judicial
+referral and interim protection; preserve ordinary courts' Article 99 and EU
+powers. Existing abstract-review applicants can challenge amendments under
+96/97, including after promulgation. There is no general actio popularis,
+new merits limit on ordinary amendment choices, or restoration of the rejected
+constitutional-identity reservation. The cardinal Act can add access, not
+remove this floor. German Basic Law 93(5), 94(1)(4a), 100(1) and Spanish 162–163
+supply distinct comparative mechanisms; the combined design is an adaptation.
+
+**Electoral law (76).** Replace the backward-looking amendment ban with a
+prospective application rule: elections within a year use previous rules,
+including an unforeseen early election. Only the Constitutional Court can
+permit earlier application strictly necessary to repair an established
+constitutional violation, by public reasoned decision preserving free/fair
+voting. This closes the accidental unconstitutionality of legislation when an
+early election is later called, without giving government an urgency waiver.
+
+**Central bank (82).** Replace the overbroad ban on financing any public
+expenditure with the EU monetary-financing rule and its exceptions. Lawful
+realized-profit distributions remain subject to financial independence.
+[TFEU 123/130](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E/TXT)
+and the [ECB's financial-independence and profit-distribution guidance](https://www.ecb.europa.eu/press/other-publications/convergence/html/ecb.cr202506~8941e288b6.en.html)
+are the targeted checks. The clause neither compels distribution nor permits
+advances of expected profits or depletion contrary to EU safeguards.
+
+**Hierarchy and civic subject (93, 2).** Treaties prevail over ordinary and
+cardinal statutes and subordinate rules, with EU effects expressly governed
+by Article 94. The civic definition already binding in GLOSSARY now appears in Article
+2 itself. No citizenship/franchise expansion or ethno-cultural criterion is
+introduced. The retained Article 38 electoral-model breadth, Article 39
+immunity threshold and Article 94 withdrawal question need visible discussion,
+not silent reversal during defect repair.
+
+**Source corrections.** The baseline provenance register remains a dated
+inventory. Live source metadata corrects German post-2024 numbering, Irish
+statutory constituency review, transitional pinpoints and overstated source
+rationales. Article 29 no longer claims that no EU constitution defines
+marriage; Polish Article 18 does. Article 76 no longer treats the CCP `neither`
+code as proof of delegation to ordinary law. Generic unsupported citations
+are replaced by precise mechanisms already in the dossier or removed from
+live attribution; historical research remains identifiable. Specific links
+are carried with entries where a generic constitution link would mislead.
+
+## 2026-09-16 — Institutional lifecycle completion (E7)
+
+The approved defect repair supplies executable appointment, vacancy and
+parliamentary clocks without changing the indirect presidency, proportional-or-
+mixed electoral wording or confidence majorities. Articles 38/40 establish the
+regular polling window, advance NEC scheduling, first sitting within thirty
+days and automatic sitting on day thirty. Article 47 gives dissolution a
+45–60-day election window, subject to the more specific Article 91 timetable.
+Deputy Speakers replace an unavailable or deadline-defaulting Speaker.
+
+Articles 48/49/52 separate election, oath, taking office, expiry, vacancy and
+incapacity. A delayed successor does not extend a presidential fixed term;
+the Speaker acts, with parliamentary duties separately performed by a deputy.
+Court-determined incapacity has a five-day decision, independent medical
+input when relevant, interim replacement and thirty-day review. Permanent
+incapacity vacates the office; political disagreement is not incapacity.
+The oath fallback prevents a Speaker withholding the ceremony from nullifying
+an otherwise valid election: the Constitutional Court receives the oath within
+seven additional days. The Finnish oath precedent is Section 56, not 54;
+the alternative venue and numerical deadlines are this draft's adaptations.
+
+Article 54 supplies seven-day nomination/vote deadlines, minority nominations
+after failure/default, three scheduled voting opportunities and a sixty-day
+outer period (pre-existing law may shorten it to no less than forty-five).
+Missed nominations, absent quorum and withheld votes cannot restart the clock.
+During an emergency, only actual inability to meet pauses formation; the
+separate ban on dissolution lasts throughout the emergency. Article 57 supplies
+immediate constructive replacement, caretaker status on refused confidence,
+fourteen days to find a successor, then a seven-day discretionary dissolution
+window. Successive motions cannot renew the dissolution bar indefinitely.
+
+The timetable details are uncoded choices, not CCP-derived causal findings.
+Source files remain historical records. See the lifecycle scenario review for
+interactions and remaining adoption-law work; no native legal sign-off is implied.
+
+## 2026-09-17 — Final lifecycle review corrections
+
+The adversarial lifecycle check found three residual timing defects in the
+intended rules. Article 57(4) now prevents repeated refusals of confidence during one
+formation period from resetting its clock or reopening the short discretionary
+dissolution window. A later positive confidence vote does not itself elect a
+Prime Minister under Article 54; caretaker duties continue until that election.
+
+Article 48(7)'s alternative oath venue must itself provide a genuine opportunity.
+The Court has an express duty to receive the oath within seven days; an election
+is not voided because either receiving institution denied the opportunity.
+Taking office is explicitly no earlier than the oath, including a President
+elected before the preceding term expires but sworn in afterwards. The acting
+presidency bridges that interval; no presidential fixed term is extended.
+
+The Article 54(4) dissolution duty also ceases if a Prime Minister is elected
+before dissolution during its five-day execution window. This matches the
+existing exception after an emergency bar ends and the SKELETON summary; the
+President has no discretion to disregard a newly elected parliamentary majority.

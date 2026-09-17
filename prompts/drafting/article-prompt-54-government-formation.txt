@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 54: Formation of the Government** of the proposed Hungarian constitution.
 
-This article belongs to Part VII — The Government. Current file status: **draft-v3**
+This article belongs to Part VII — The Government. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,6 +30,7 @@ This article belongs to Part VII — The Government. Current file status: **draf
     - `research/topics/the-executive-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
+    - `articles/47-*.md` (Article 47)
     - `articles/55-*.md` (Article 55)
     - `articles/57-*.md` (Article 57)
 
@@ -48,7 +49,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> After parliamentary elections, the President proposes a candidate for Prime Minister to the National Assembly. The candidate is elected on the absolute majority of members. Failing election on three attempts within sixty days, the National Assembly is dissolved. The sixty-day duration synthesises the German 14-day stages and the Spanish two-month outer envelope, and may be shortened (only) by law. The period and the duty to dissolve are suspended during a state of exception.
+> Formation begins at the first sitting, another prime-ministerial vacancy or refused confidence under Article 57. Nomination and voting have seven-day limits. After failure or presidential default, one-fifth of all MPs may nominate. Provide at least three voting opportunities by days 14/28/42 with 48 hours' notice. Election requires a majority of all MPs and immediately confers office. The outer period is sixty days; pre-existing law may shorten it no further than forty-five. Nomination/vote failures do not restart the clock. During emergencies only actual inability to meet pauses formation; dissolution stays barred throughout. Dissolve within five days of a matured deadline/bar ending unless a PM has been elected. Caretaker administration and ministers continue until successors; law predesignates an acting caretaker PM.
 
 ### Drafting instructions
 
@@ -72,9 +73,9 @@ primary_sources:
     why: three-attempts-then-dissolution timing close to the synthesised 60-day window
 hungarian_baseline_used: full
 durability: multi-body investiture 88% EUw; formation window and caretaker clause uncoded (topic 06)
-references_articles: [55, 57]
-referenced_by_articles: []
-status: draft-v3
+references_articles: [47, 55, 57]
+referenced_by_articles: [57]
+status: draft-v4
 ---
 ```
 

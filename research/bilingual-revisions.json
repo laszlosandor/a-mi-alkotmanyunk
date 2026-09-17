@@ -1,0 +1,2847 @@
+{
+  "schema_version": 1,
+  "purpose": "Exact paired source revisions; hashes are mechanical evidence, not proof of semantic equivalence or native review.",
+  "baseline_commit": "5f3e77dd4a5153dcdc32720d9dc2acf7b690243b",
+  "units": {
+    "Preamble": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/00-preamble.md",
+            "source_sha256": "7a5fd01d9f981d440591fcf893ddf982cbdbf73cd3d7037e699755d33d7a5780",
+            "body_sha256": "2baeab17addbb7da3d6f4596a8d2be0c1b36b33f8674b61ec54adec80e4c34e4"
+          },
+          "hu": {
+            "path": "translation/00-preamble.md",
+            "source_sha256": "28380fdf312f3c9a14e2e33f7afc2b47ac77cfe0f95e25e38d12258498bbdbb1",
+            "body_sha256": "631c35dcbc1985576f2356ab68ea38ed483369f40ff6c78fee937243a62a1db0"
+          }
+        }
+      ]
+    },
+    "1": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/01-state-and-its-form.md",
+            "source_sha256": "695c1c8892b80f48f3bd779f2bf35e6ee4b2c9b00616872583165723077c50c9",
+            "body_sha256": "8e3a928821e47b22da10bb856ebf3ef709ff247c6ac0070ab90fb6f3532ab03a"
+          },
+          "hu": {
+            "path": "translation/01-state-and-its-form.md",
+            "source_sha256": "0eddf4c4dcaf6277262f2ac66a1e93fb9ea7dae25bac9a71137a41d1915fbbcc",
+            "body_sha256": "11676f6ca4e0d8bb901f194fd3560bcf728c6a3d4323b084ce88dc2c75a06be1"
+          }
+        }
+      ]
+    },
+    "2": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/02-sovereignty.md",
+            "source_sha256": "54a0776002ff1688c5bedde92b0e4f289c71e1550af92fd333289a7b2038ba3f",
+            "body_sha256": "88b7fff923e88b9f169b006663b5ef57a2de2719b90aabae5a9a9fe0c057a854"
+          },
+          "hu": {
+            "path": "translation/02-sovereignty.md",
+            "source_sha256": "168469354a186e3b017132721018469e8c2b545467500a09bf2b03ace3335cc8",
+            "body_sha256": "03792910eb2bd0caef13b06fac8e6e10261501ed014b0528ec9eab9412d33979"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/02-sovereignty.md",
+            "source_sha256": "c61c3732fc40ff2ee2b0ef49a812529f2b1d04d6919ef68a91ee620f7d61667f",
+            "body_sha256": "c8b8896c200d1a4dd53c3c0f5fd56164fac57a9b2b7c31f71273c5fe8d5bbb9d"
+          },
+          "hu": {
+            "path": "translation/02-sovereignty.md",
+            "source_sha256": "85b5f852b883dc2714cd2bf375944b8930b2995241df38bd09c99d1816f5e6b6",
+            "body_sha256": "9abaaf2c697464ea5c648bf341e3ae47f9d7c999d6c691b8df0c1532d94b0b47"
+          }
+        }
+      ]
+    },
+    "3": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "832298646e8f5c534eaf253b8a0abd09562932f3011ced783b1f70b203efb803",
+            "body_sha256": "eb75692651a126aa05d460c4000e74cea321c1a5ea4a2b853cb81197d5cdcff0"
+          },
+          "hu": {
+            "path": "translation/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "20736a8ea045b3017f75257eb8ec686c7f79c490e13b5ab4c04b37b368ed9431",
+            "body_sha256": "88cd5a6e685da71b1fa584c1cadd360463e91e94571fd7ce36f351e825a914ec"
+          }
+        }
+      ]
+    },
+    "4": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/04-national-symbols-and-capital.md",
+            "source_sha256": "d4055fa4e5e51f11d77d611179f3c4a763f9831e98a3e1d9a55e4a95d3df8bdb",
+            "body_sha256": "dcb180484a2b851ab7d7fda20b172032c39c21f7c607cdb957a8d1aa4770813a"
+          },
+          "hu": {
+            "path": "translation/04-national-symbols-and-capital.md",
+            "source_sha256": "1bad2efb79da89453cfb8cbd1f700f23d909243d3a22975f4f292196c1514585",
+            "body_sha256": "8bbe183b5f5c9a5506f4e922d4887e6cd55b5d31b4214a05f728753c410bfe58"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/04-national-symbols-and-capital.md",
+            "source_sha256": "b6ccf7bfa5ee1a22799491d4598e9661dd97628b3ba470e0224b72762e7172b8",
+            "body_sha256": "dcb180484a2b851ab7d7fda20b172032c39c21f7c607cdb957a8d1aa4770813a"
+          },
+          "hu": {
+            "path": "translation/04-national-symbols-and-capital.md",
+            "source_sha256": "eb428ead5ea774acdc21bbb3e388c286502da4786151a453db09dd6243448304",
+            "body_sha256": "8bbe183b5f5c9a5506f4e922d4887e6cd55b5d31b4214a05f728753c410bfe58"
+          }
+        }
+      ]
+    },
+    "5": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/05-official-language.md",
+            "source_sha256": "ff5618fd3ff3e9d1d7ec25e3b65db18981e9a89e72296d8b93e0906cacbfc5d0",
+            "body_sha256": "56cf9cb83e894f7dabf483ea6cfe2ed3a540587e08f52e5d0c3ea2c6afcaaa28"
+          },
+          "hu": {
+            "path": "translation/05-official-language.md",
+            "source_sha256": "f9bd2bce0dd103587b1668839ea59dd2e431dc661e03a9eb4321e5ae9b63d62c",
+            "body_sha256": "05c3b8e1269b808ad200ba547c667e38bc3ab93df18ff42054293f0d76685d9b"
+          }
+        }
+      ]
+    },
+    "6": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/06-citizenship-principles.md",
+            "source_sha256": "e31f3e365d40ac9ca5c4c87123d2b8dbc5b91f8f94b52ad194dcf8d73e049388",
+            "body_sha256": "7139b2d65dd8e9e199b729ba5d4e90a0504e67412d103da90fb9d6fa1f02bd2b"
+          },
+          "hu": {
+            "path": "translation/06-citizenship-principles.md",
+            "source_sha256": "d3c82969f27ec946dd1e792eef161161a942174e57a235419d009f7d6de40dd6",
+            "body_sha256": "e390a48c8133e481542588bca25f0c5bc0c48b6d07d1bb3952ce384959da611c"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/06-citizenship-principles.md",
+            "source_sha256": "c9b5bb326f1959f09b00da9877b07eb6321cfc7d8d47f5bd27075d9c2a9e6ae4",
+            "body_sha256": "7139b2d65dd8e9e199b729ba5d4e90a0504e67412d103da90fb9d6fa1f02bd2b"
+          },
+          "hu": {
+            "path": "translation/06-citizenship-principles.md",
+            "source_sha256": "bf72151c1b325455f70746fccf40f175fd5da1392b23ce5fea282a15b9482ead",
+            "body_sha256": "e390a48c8133e481542588bca25f0c5bc0c48b6d07d1bb3952ce384959da611c"
+          }
+        }
+      ]
+    },
+    "7": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/07-human-dignity.md",
+            "source_sha256": "8c4f79a4aa0f84bcfcac3cbb1b87c86ec48a860804bfaa9b4fce3a87f69d8a56",
+            "body_sha256": "b0e47b57c09a204b7fcd9682c9562e36eedfb11024739a7104a320ef8e430dce"
+          },
+          "hu": {
+            "path": "translation/07-human-dignity.md",
+            "source_sha256": "645e5bf193995552cbd648a206f0ef4ea0732a0c9abee9250619612a19480a70",
+            "body_sha256": "decd21f41e20b3183b6fc628ba87f1fcf3ca3fad88eb748db9e2c6dcc1d349e9"
+          }
+        }
+      ]
+    },
+    "8": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/08-equality-and-non-discrimination.md",
+            "source_sha256": "a8bf6ab04cbc8cf6040ab86dfb46f48fd15b4be4a8df31cb55c838fcabeb6872",
+            "body_sha256": "3f30a97ce3236335904c91eb9605ff33cb45f501be2b54640641c913a4ae6069"
+          },
+          "hu": {
+            "path": "translation/08-equality-and-non-discrimination.md",
+            "source_sha256": "feeb1fa61881ebf076a3d2c1580eb7a30a8f9698c003df40c497732d9aab2959",
+            "body_sha256": "7a55739912ca850305121916d52e0b4d630133354d9003cd4fef473ab1f5d955"
+          }
+        }
+      ]
+    },
+    "9": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/09-right-to-life.md",
+            "source_sha256": "5b97e7a15cd1de60adf848b3c7f5d1fcacddd50e8e736e5054c382142801b2e1",
+            "body_sha256": "c54a757e495a401be3ee9726a7939105cab989c0d74dcbeb26dcbd648d02f8f8"
+          },
+          "hu": {
+            "path": "translation/09-right-to-life.md",
+            "source_sha256": "611a56066c1db4f881f68b11d2ad760d31d04d7284510e6668bd2d6967ff862b",
+            "body_sha256": "4c73ab1bcb49275592e2fef6589f1773aea03c9eff87150285917df4dbb1c187"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/09-right-to-life.md",
+            "source_sha256": "e50a2c055d9592cb252f7fa0fb469b31b99c0c9d78af0f450efaef8bf8fbdf1b",
+            "body_sha256": "5160ffa4ba896c15b35d5781015c662db2246f1a5c91d1228543e9842a03c183"
+          },
+          "hu": {
+            "path": "translation/09-right-to-life.md",
+            "source_sha256": "474c04869a9d90fffb7a9f058229ad8df6746d5621aaabe2fe38b5fadb176e6c",
+            "body_sha256": "6f272b152e85d6d5f3ac691847ca6de20f8c095eddfda315867cd2bfaa23252e"
+          }
+        }
+      ]
+    },
+    "10": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/10-personal-liberty.md",
+            "source_sha256": "39eb5f5da413aacd68b5003447fbb79d4b43b8f84137227915ec6d387c777184",
+            "body_sha256": "c9efd907676f40e62de2e3d11bcc8c117dc55998545dff665fec7f9ed9668668"
+          },
+          "hu": {
+            "path": "translation/10-personal-liberty.md",
+            "source_sha256": "5026d2a549671bf6b83d3344d093dcf043b7fb68edcf44e6b7395ffdfe17c382",
+            "body_sha256": "39b6e1c8012f5408ee16678e0874a0d865d290ec001c5b020f49d36dc7d0ed29"
+          }
+        }
+      ]
+    },
+    "11": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/11-privacy-and-correspondence.md",
+            "source_sha256": "48b5ee6865e5c71992dfa691b7bda81f3e10044212144edeaf204cc810b97611",
+            "body_sha256": "85e531a6868510585ada179acee1cd0c3d4d0b7a59ded3c865ecad133e2605bf"
+          },
+          "hu": {
+            "path": "translation/11-privacy-and-correspondence.md",
+            "source_sha256": "78a36b13cb559882b4247128a91238871106f84b2eda1dab3765bd99ac35df33",
+            "body_sha256": "620e7b5e0023a37a48cd79dfca2cdc938cfc82a777b90ea4b88377bd68ca3876"
+          }
+        }
+      ]
+    },
+    "12": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/12-data-protection.md",
+            "source_sha256": "a5ef0cb79300198115b09828b87bf1725b73b82caaa2c229868495fdf9c949a5",
+            "body_sha256": "5bbf7450a19b53e29bf6077ec23e4d3b6c58e9ad8892133a77f43ec9e011d637"
+          },
+          "hu": {
+            "path": "translation/12-data-protection.md",
+            "source_sha256": "dae6ae01f175456fd18166d63fa84fc91e284ebdfb2d5f6c8051d055a7e7a60e",
+            "body_sha256": "0f884b25790c682335ea0bfd07c8b7b216ad22aa0e953e189d18ab67574d45b1"
+          }
+        }
+      ]
+    },
+    "13": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "f4b5fd7e0fadd8cace602b44119c2c693547a1142788ad83012d337a281a7efa",
+            "body_sha256": "f94f26a9d0b0052fe1ae54c48d2b9eeacfe03a3369779b3783252cc664a92c5b"
+          },
+          "hu": {
+            "path": "translation/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "4c01bb7dad933150dc5614f337117ae6e864cb70431851916153da3f037a49a5",
+            "body_sha256": "3fc1d5471c735c453b0820b653e05214e16ade460abb0a41162d8b3d155dffdd"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "6d351b247ca466a99df246638e824e88f8f526433c7e5aba6ea6babc0b618821",
+            "body_sha256": "23ddd0c6a5e8a5bbc95bc52c137dfc9d4f2a05138181b8ce77e300106b54e2f9"
+          },
+          "hu": {
+            "path": "translation/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "802f6d9e745a3399dad6c3e28f314bd8a04e23c999f1fcff320fe3b3b8767b81",
+            "body_sha256": "6bcfb85dc68cb4863baff9eba21837febd4dc5a93dc1f3768b134be378f25e96"
+          }
+        }
+      ]
+    },
+    "14": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/14-freedom-of-expression-and-media.md",
+            "source_sha256": "9ca6042f3019a41fa49aabc2b70d60f7ac880581745890d840ad82a3dcba4edd",
+            "body_sha256": "3c39feb12e5beffd9c9c9a66e608b4199add415e21973d089c072b0a5dafd0af"
+          },
+          "hu": {
+            "path": "translation/14-freedom-of-expression-and-media.md",
+            "source_sha256": "5495cfb81498fed551956da8a3b5295551f80756d670dd61985d7958e973205f",
+            "body_sha256": "2bd54b8131af7b2470de38453af65f2108a72613b749ef312250b8255af45479"
+          }
+        }
+      ]
+    },
+    "15": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/15-freedom-of-assembly.md",
+            "source_sha256": "d17907bff0b32b54d4eef18091288e23ec9d77e32b0e00e069d9686326a520a9",
+            "body_sha256": "6effc198cc790f22d630c79f6d531096a873774855948bff79b41e6b7c464f5e"
+          },
+          "hu": {
+            "path": "translation/15-freedom-of-assembly.md",
+            "source_sha256": "597bb467bd8caf9e5eff45a06bdd052cbcd8362f5a0d16a0b3c4727f0cb31a4e",
+            "body_sha256": "e4919b5224100cf119307d8ca2f2782bccb932e5b85f5b45e6733de68bd2107f"
+          }
+        }
+      ]
+    },
+    "16": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/16-freedom-of-association.md",
+            "source_sha256": "0dbbd7493696654c9b5789102cb21e3ae6e865b56198af95f8d13d72952ef6a8",
+            "body_sha256": "0bbfd5fd95b076ba4120855de717300bc44ef79acc79ee43fe0203a12527a2d9"
+          },
+          "hu": {
+            "path": "translation/16-freedom-of-association.md",
+            "source_sha256": "ef386232696fc6157f284822829c73c2dce270df47982edf565718dee23c5011",
+            "body_sha256": "9af2f202d6520a532530d323040694dd89275854b0adecc0bf2d0aa84b7eaee1"
+          }
+        }
+      ]
+    },
+    "17": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/17-freedom-of-movement.md",
+            "source_sha256": "2d21f659f3b70e2b04fdd91c9830183e688e7393730c37563216ee67851e61be",
+            "body_sha256": "5fcbf936d56040472ba26f376db017927958fc05eae1be380c7456c284fbe867"
+          },
+          "hu": {
+            "path": "translation/17-freedom-of-movement.md",
+            "source_sha256": "30042409c4259cb07a90d2a6cf56aae3f66588c9ea68ce8cc093a09b9a47356e",
+            "body_sha256": "89ab8135507c5b7fd734981b286e5d5363227bc9dbb56afa5720d50034801127"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/17-freedom-of-movement.md",
+            "source_sha256": "afe4009c71c4e7dbc369c3d92de243fc7d4f5084df24633b695e7c720e3aa639",
+            "body_sha256": "ac45f96184131688d3330a26281ee4c63908f0f24d0d2ef27cda1c4bea4973ce"
+          },
+          "hu": {
+            "path": "translation/17-freedom-of-movement.md",
+            "source_sha256": "3bbbef083eada4908e8cdbc2b003cceeaf03284044a66082509a8f10f84dff4d",
+            "body_sha256": "e72346c0191fddeca73b6bc655ab5b01302856f0bceea4ed1545cfacd573b069"
+          }
+        }
+      ]
+    },
+    "18": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/18-right-to-property.md",
+            "source_sha256": "426967b084421e0187bfa2b58aa6f1f8f186f08d1ada66c60f83a9d3bd4a5b62",
+            "body_sha256": "c66162eabed08a9940eb5a00e83208525ec65dd870262a1d5e05d6501cdf2ceb"
+          },
+          "hu": {
+            "path": "translation/18-right-to-property.md",
+            "source_sha256": "7febe7c2dbb4a3a610b063216acdc4764d6ba71856ed77b63623914238e7927e",
+            "body_sha256": "a9f888437b51aa4dc62f62e989f08aaf9fa237e22109129cf9597e20dd5e2ead"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/18-right-to-property.md",
+            "source_sha256": "1bdd8fbee85be32a6dde407fadeb9b74cef5509e2ee8a9ef55329173dd5d6219",
+            "body_sha256": "f286f7b3bbc094d457ec5404701ffe9944186af0afb99fd991335ec9cd92f082"
+          },
+          "hu": {
+            "path": "translation/18-right-to-property.md",
+            "source_sha256": "4fe19c6b993ec91196e6cab807cad7b2da9873dfcf79cd09b7e39818ada740c7",
+            "body_sha256": "a9f888437b51aa4dc62f62e989f08aaf9fa237e22109129cf9597e20dd5e2ead"
+          }
+        }
+      ]
+    },
+    "19": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "845bb67ab271422955f9c5da913badae1bf22f67ee8592c8de2ec486c6e545fa",
+            "body_sha256": "57c8be2e415b7f1c09a05900e81e2a64176245ce65eecbd2313dc793d03199c2"
+          },
+          "hu": {
+            "path": "translation/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "34e001f63f4637e18e154e23a115d2672127954f03fae318805ccf7a3ebca329",
+            "body_sha256": "abc719a43bb074d01699595bc24fa3a65475f6d172e152a27098856d2985b18b"
+          }
+        }
+      ]
+    },
+    "20": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/20-fair-trial.md",
+            "source_sha256": "420b044bea86353cc4c3db82af2603eb6f05b93b9bd09584f674450406288d57",
+            "body_sha256": "30d222ec5a2c2e3228ba716afaf5a59b8ddc4ff77611bd15ec3ffb476630980a"
+          },
+          "hu": {
+            "path": "translation/20-fair-trial.md",
+            "source_sha256": "5b5cb4ff932ffa37a1e38ddf4ab626513f3411884833e4d776410e02cbd93b95",
+            "body_sha256": "f686ffcfb586206f6601efd3d23f3a709c5045b3fe65224c6cb696f2f6c3e937"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/20-fair-trial.md",
+            "source_sha256": "420b044bea86353cc4c3db82af2603eb6f05b93b9bd09584f674450406288d57",
+            "body_sha256": "30d222ec5a2c2e3228ba716afaf5a59b8ddc4ff77611bd15ec3ffb476630980a"
+          },
+          "hu": {
+            "path": "translation/20-fair-trial.md",
+            "source_sha256": "3e83702ad72b5b576683bed5eddb529e28182ec01d42094f083c9349cb1cd402",
+            "body_sha256": "3a7e829d1b9f322e3d2b0a284091fead526504b325eb33c2d699a95d92b11c15"
+          }
+        }
+      ]
+    },
+    "21": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/21-legality-in-criminal-matters.md",
+            "source_sha256": "9efe8a6a4d9818c10c4ccce1fcb2e34c227341b68f93585e8392800f361b8d2f",
+            "body_sha256": "9c03a257558b3befb6b17b3e9dba9d939d764bd2774115eab82b8091106c9ccc"
+          },
+          "hu": {
+            "path": "translation/21-legality-in-criminal-matters.md",
+            "source_sha256": "e35b31abeefcb897efff6a4c245234d1a03df3767fdea7bb4890849274fb7cee",
+            "body_sha256": "bb2a4299a9dbfecc1a7e2781355811f8d14470f735af9022d31acc7d006a9a4a"
+          }
+        }
+      ]
+    },
+    "22": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/22-political-rights.md",
+            "source_sha256": "5d1fc13bc573c35b8595415ef0912e97bb27c3aeded29a707fdede4c5b176b1c",
+            "body_sha256": "562b25236ab6ed4862dfbbbb1c7f19fa04b6e6947870304ed3aba723dc228c7e"
+          },
+          "hu": {
+            "path": "translation/22-political-rights.md",
+            "source_sha256": "89f1cba42ebdd53694a506aa91d85b7d25df5e7a9e075033f9fc48b7277e9692",
+            "body_sha256": "d9a25297bd850e5f3d0ae8278d10214179306bc4b8f84dafd4effbe6acfe455d"
+          }
+        }
+      ]
+    },
+    "23": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/23-petition-and-good-administration.md",
+            "source_sha256": "634220eeebb61026bdeee5f4471dcf849eaa44b044d2ae052f550fdfb23cae92",
+            "body_sha256": "b6bb06cf2af723a669beb18bfb78203f80513530bfd97f57fedb456603108c50"
+          },
+          "hu": {
+            "path": "translation/23-petition-and-good-administration.md",
+            "source_sha256": "1d6511184606567d4bfb848c35e597e85f2a76673d22b3f5ca027a88bf09bea6",
+            "body_sha256": "4cb5e455fdb1fcf5f6ed2472818a92035808dd1bfeac8f51a95c4b74934d87f2"
+          }
+        }
+      ]
+    },
+    "24": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/24-general-limitations.md",
+            "source_sha256": "065198d2e18e1a480f49f300b0ce06ac793e3653ac442df32ef012a7e7546b25",
+            "body_sha256": "6d7fb885ecdd6b44f5f4f060795f7bd4be8c889027f0298fbc5f435a77513e27"
+          },
+          "hu": {
+            "path": "translation/24-general-limitations.md",
+            "source_sha256": "1b7845592fcffe6217ec8035adc963686654bab08fb607d89c05b12cfed2a32f",
+            "body_sha256": "5331b6a9013d9c5052c19646b907338061f01e7be4e62379ef49bb95305fcf59"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/24-general-limitations.md",
+            "source_sha256": "c127aac00bd7f287ed5f630728fe8b5d12e18ab3e350638e39f9791f47c99469",
+            "body_sha256": "764dd9813e1414ca675a65e54386562b6e31064cda0a6e3e74a01346b7c2d68e"
+          },
+          "hu": {
+            "path": "translation/24-general-limitations.md",
+            "source_sha256": "76988d0ba3fc7b913ee76ab4bc22c6109556f8ae0b37e458fe2a74d2635de4bd",
+            "body_sha256": "796b77d95167df29e20fdcda0cf254c338b37980c409ccad5073624e2decb0e8"
+          }
+        }
+      ]
+    },
+    "25": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/25-right-to-education.md",
+            "source_sha256": "5617dd217434db61e05a0f9e0735220b05b1d93bcbd36da3adba246e047fc1c0",
+            "body_sha256": "0d72e1f3cf7e48d6c10a5c67742c7ee27add4619726077774034b11c1d79be32"
+          },
+          "hu": {
+            "path": "translation/25-right-to-education.md",
+            "source_sha256": "e55863d12df613667d76f051fe4d5eb3ff4913b25cfb47ecd9647885db209a4d",
+            "body_sha256": "91b0e360190647335013889827462e1bee061f4f83addf28c4cc625aaae0b687"
+          }
+        }
+      ]
+    },
+    "26": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/26-right-to-health.md",
+            "source_sha256": "4328853b47c30e9523ab6126e99e1f40c66e9924dea7faa2a41aa9cdd44a97a6",
+            "body_sha256": "1eaaf41674fc23760a668d8a405464851220740fd760576c3ae4a4e419cceaa6"
+          },
+          "hu": {
+            "path": "translation/26-right-to-health.md",
+            "source_sha256": "815c945d0510c17d184dbb4c2cbaf2274120416bce09c5cf2f4a776df1fddeec",
+            "body_sha256": "570c1264d008372c073a21fccdc0065bb65d4233dce7f93d4abb2bb5de7ff855"
+          }
+        }
+      ]
+    },
+    "27": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/27-right-to-work.md",
+            "source_sha256": "9b782a6c6aa3c4a55231d31478a6fba0f22aad187aebc404e533ad37a0c5f2dd",
+            "body_sha256": "73b13e5ddf17e2ff0a85a0b2462ffb134ae50cd694578d0bdac8e0eebc1fe0f9"
+          },
+          "hu": {
+            "path": "translation/27-right-to-work.md",
+            "source_sha256": "d13a420d9c59f0223517aba3c721b609600e26dd5c7b4e193c24d58af3d1ac9d",
+            "body_sha256": "3bdf8c83c92a4a638c9fa6b985e6627ae98ad3df5662f60172cb575574f9d8be"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/27-right-to-work.md",
+            "source_sha256": "9b782a6c6aa3c4a55231d31478a6fba0f22aad187aebc404e533ad37a0c5f2dd",
+            "body_sha256": "73b13e5ddf17e2ff0a85a0b2462ffb134ae50cd694578d0bdac8e0eebc1fe0f9"
+          },
+          "hu": {
+            "path": "translation/27-right-to-work.md",
+            "source_sha256": "6165cd1b06751aeabfc744e5336a0ad56394fce524abc40b8290d207b3ecdb45",
+            "body_sha256": "1eaf9fa41abe454aa6602167147a8e5f150151fa0c889b011804ced83444551f"
+          }
+        }
+      ]
+    },
+    "28": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/28-right-to-social-security.md",
+            "source_sha256": "80cbf532c8937f18ec90258f7f2d2341d56d4afa82542ab7376924ad70499fa4",
+            "body_sha256": "769f105704700a835bd7908c586329d015fc5907f3275c97c99f7c444d66ea53"
+          },
+          "hu": {
+            "path": "translation/28-right-to-social-security.md",
+            "source_sha256": "36cfd1c1bf8f3b1e2c9c12908734805a740690e61405c061db52df19b365a1f8",
+            "body_sha256": "9006b0e2f95f00cc24aed90f530876066266c5b71929993f8eb67d1e50c0be5f"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/28-right-to-social-security.md",
+            "source_sha256": "80cbf532c8937f18ec90258f7f2d2341d56d4afa82542ab7376924ad70499fa4",
+            "body_sha256": "769f105704700a835bd7908c586329d015fc5907f3275c97c99f7c444d66ea53"
+          },
+          "hu": {
+            "path": "translation/28-right-to-social-security.md",
+            "source_sha256": "6b88dcb889ade02b073d34838985a8928513e005280112bf435831278d6a80f5",
+            "body_sha256": "14f7bd2328a8217aa0885cf05331f210a251f17a7e66cc9badbd991eb132de0c"
+          }
+        }
+      ]
+    },
+    "29": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/29-family-and-parenthood.md",
+            "source_sha256": "b93103e7ca290b08cce88a27a85571ca896d44f12814f2511e82f7143d094af8",
+            "body_sha256": "6aa4df126628c0fee9e5761530537e4ce0af34be3425e5bb5e2e8a2173f99b40"
+          },
+          "hu": {
+            "path": "translation/29-family-and-parenthood.md",
+            "source_sha256": "fe16a33038c994ca9388234a8afd01dd835dbd55481666c96ceb1d612b053074",
+            "body_sha256": "9902f4c50d817a57379b5d77885635d4f9c509411a97b417e5ad035279666e10"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/29-family-and-parenthood.md",
+            "source_sha256": "9130d9dca2f2f5b7f061406c9debe1d7ba07bd49230fbdba0ae2b6879276b408",
+            "body_sha256": "6aa4df126628c0fee9e5761530537e4ce0af34be3425e5bb5e2e8a2173f99b40"
+          },
+          "hu": {
+            "path": "translation/29-family-and-parenthood.md",
+            "source_sha256": "cb9d0e3ce3e1e3e2100f077cea9587be681a8e9db81a288ecfcde53cd5139501",
+            "body_sha256": "9902f4c50d817a57379b5d77885635d4f9c509411a97b417e5ad035279666e10"
+          }
+        }
+      ]
+    },
+    "30": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/30-rights-of-the-child.md",
+            "source_sha256": "00bb40728907b4512341f9552e888fb8fe3cec317c8073fe1cdf2ccb6ea768e1",
+            "body_sha256": "6244dde8173c38ee39cdc28d7af00455de278f7c04d17bd7df5f01dab7739650"
+          },
+          "hu": {
+            "path": "translation/30-rights-of-the-child.md",
+            "source_sha256": "86d68f3d0003016ac30c63d6f76f2d0f2a4d9fbca4701d47d49355742efdd824",
+            "body_sha256": "dfb7762d20ba04d5387b533f6e1903a9a081904213ba43a3392afce9fe8b9b3b"
+          }
+        }
+      ]
+    },
+    "31": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "38cf391fbea398b5003179bf5ba4d8d1cd92d3a38993ed14fcbb6a0dd6fbd08e",
+            "body_sha256": "e658b72175f75985cce042c22cdead81ef7fe1205010a0e6b33ec3207d108cc8"
+          },
+          "hu": {
+            "path": "translation/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "bad42bb574679c07c6c3bbb4b2d20c6a0f81f960dd3e228b0e714ed8c9945f35",
+            "body_sha256": "8fea644bff82d77b3a151aa43d448e6a5d5a05bd6683b4fbac59a5f6ee9500ac"
+          }
+        }
+      ]
+    },
+    "32": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/32-environment.md",
+            "source_sha256": "e59e61c23b777d6a69e89abcb7a129fc9a5cc7b0a15d42c53c4a9a9b70d8235f",
+            "body_sha256": "dbed4f8baca1656e6851276ce284ece9a0aa0d13e39141ee6736f0f6c84ab2e8"
+          },
+          "hu": {
+            "path": "translation/32-environment.md",
+            "source_sha256": "247979892e1c20d4a57cfe59b520b46dda50e2ad256810455f9d10400e06b0cc",
+            "body_sha256": "04834015e3c0f4f32c5d848c0fbd7f0aadacb5f59615883345f5b08162191910"
+          }
+        }
+      ]
+    },
+    "33": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/33-acquisition-and-loss-of-citizenship.md",
+            "source_sha256": "8d0ed62e49eea19a0b88d6abafd844519f23a43eac30f1bbf98775ddbf160ca3",
+            "body_sha256": "346948f9356ba193ba7ad55a11a37cbfd7f86dd6545dafcb5c30a89bf2e245a1"
+          },
+          "hu": {
+            "path": "translation/33-acquisition-and-loss-of-citizenship.md",
+            "source_sha256": "3d2627df8caa40dd46f468a23503379a971173f4b37201167f9d525ae455210a",
+            "body_sha256": "e1425f79759bd9f91fb4868a7996101983d7d17b6bd7bdfd23cffd7bb915e0a6"
+          }
+        }
+      ]
+    },
+    "34": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/34-foreigners-and-stateless-persons.md",
+            "source_sha256": "5c5ed9ebee683db2858281d439bb7b0efcac46cb403cd27c2673d32c6f543218",
+            "body_sha256": "4dcdefb1cd485dd294f92faf91be3ba17bff8ca4c8b878b7a0b5ad91a33c8f9c"
+          },
+          "hu": {
+            "path": "translation/34-foreigners-and-stateless-persons.md",
+            "source_sha256": "2538583ebad8d4d1e8114e457963e4c165564b97897d37eaf67e7ef365938a79",
+            "body_sha256": "7c76ceff88e3a21799c71b8c0cb4a15c8c2234bc2e232afe72e5c8eb3e8ef881"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/34-foreigners-and-stateless-persons.md",
+            "source_sha256": "42924e6ac3d2461db0610e69be1538e7be7f2b0668221dd6ab9be9e46e2fcb86",
+            "body_sha256": "4dcdefb1cd485dd294f92faf91be3ba17bff8ca4c8b878b7a0b5ad91a33c8f9c"
+          },
+          "hu": {
+            "path": "translation/34-foreigners-and-stateless-persons.md",
+            "source_sha256": "a44340f3eb38f950f788576066183fc6c66e8869f47dfd915cf2eba9158c8560",
+            "body_sha256": "7c76ceff88e3a21799c71b8c0cb4a15c8c2234bc2e232afe72e5c8eb3e8ef881"
+          }
+        }
+      ]
+    },
+    "35": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/35-right-of-asylum.md",
+            "source_sha256": "5c0cf729df22c58cd35bd778290b613019275236aa702e84787d77b5dc8a6330",
+            "body_sha256": "6e3100f9450a2ab191006ac746d4a1ff27b60bff23c94dff1a92b8cb5b0dafc5"
+          },
+          "hu": {
+            "path": "translation/35-right-of-asylum.md",
+            "source_sha256": "0ae2357080e11fc007af9af3a0acbc65c0c9c9274d96d4c02d0e4e5811dad716",
+            "body_sha256": "490f359cc574289ba9bf237f37f966819b3ed65c7ad79846b14b54e1b21acf80"
+          }
+        }
+      ]
+    },
+    "36": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/36-civic-duties.md",
+            "source_sha256": "44484d453aae400c0c8ce0cb8d3629d3586baa2867ff2f6a1a7e611faf5ccb0c",
+            "body_sha256": "1ed3b63f141e6210f02ab242313e3e0693c56a8e9d9278441aea8c33c7c618ae"
+          },
+          "hu": {
+            "path": "translation/36-civic-duties.md",
+            "source_sha256": "5228e0b3a7c4d74fc303714e52d3d5a31268dd218a0d62d5db3cd42eca4197de",
+            "body_sha256": "9bf22faa3d1f8b7c79b97e2a49c15ce053b1a8a37eda970bcd9ccf6f09217ad5"
+          }
+        }
+      ]
+    },
+    "37": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/37-assembly-status-and-composition.md",
+            "source_sha256": "5925ebcfa9522bbac5ef897a77fb52ee658f90bcf0d3bd8a0a590c0087f43c65",
+            "body_sha256": "1a7d05dcecec36ec48f45d8df10279c0acbdc00a524681fa38ca32a2d474390d"
+          },
+          "hu": {
+            "path": "translation/37-assembly-status-and-composition.md",
+            "source_sha256": "dfe69f97fe53c8aba2301aa128853f052137e617d4ee5bee97515f2fdb6fed68",
+            "body_sha256": "323f0373f26e94289664836de51d741ffaf42d8aa81e01f688b3af5749ad53d6"
+          }
+        }
+      ]
+    },
+    "38": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/38-assembly-election-and-term.md",
+            "source_sha256": "82c9d803372a59a226b51e15e3f9d03e8a2da370dec2c9fca5113049c578f869",
+            "body_sha256": "97e57ad5d69852f021331106133b03840565723c60043202d017076ef8f8da7d"
+          },
+          "hu": {
+            "path": "translation/38-assembly-election-and-term.md",
+            "source_sha256": "b9207f1ab3e5f79b5cbd6805bba3a3a2fdcbd31423eacabdb21061933848d70f",
+            "body_sha256": "d28af8b6f120bb16b7830210f9ae83557fd47277402d3be514a4205c4efc10f2"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/38-assembly-election-and-term.md",
+            "source_sha256": "22f5aca077ef14335d58c733468567250fa96cee6eb9b86bdc268c766a670512",
+            "body_sha256": "e4c61a5ab300658a0f45d751ce1c046be41a4cb0fce3efd8b1fab181eae1d68c"
+          },
+          "hu": {
+            "path": "translation/38-assembly-election-and-term.md",
+            "source_sha256": "2b623bf94b9d96962df860fb45816fcd188e310c839278c67e53169c579634d3",
+            "body_sha256": "b77966eba3475b1d757291fd4304aef62eedd8e97fbc4887626c1b1f5dcc1aed"
+          }
+        }
+      ]
+    },
+    "39": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/39-status-of-members.md",
+            "source_sha256": "8a99fb5e8c3ef048c5be31ad70f7b39269660ee920d573055ad8740639526e87",
+            "body_sha256": "b7aa0ffe109635cb5342e823eb78bd4779cadd02c384718f0a4e3a453e0fea91"
+          },
+          "hu": {
+            "path": "translation/39-status-of-members.md",
+            "source_sha256": "868778fbd244e38f61900d03ce2851578fead7acc85288166a0781652f7e7022",
+            "body_sha256": "b4a7b7d6490486773f3a93cbafe2827479cfb57841acea2090a58d6547b14a74"
+          }
+        }
+      ]
+    },
+    "40": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/40-assembly-sessions-and-rules.md",
+            "source_sha256": "d79e15ab4d796e1beb3f867e6602f82d34eb33f46881af8adf2c76eee31c20ae",
+            "body_sha256": "4d7bbe1ced9bf7e61e7b10d19f60f39a91a0a01886578d3e8b2022e812b9edc7"
+          },
+          "hu": {
+            "path": "translation/40-assembly-sessions-and-rules.md",
+            "source_sha256": "d61e146ab9881d15dbc1a7931b0d0ae5d97a418701449b16c316f5c5ddee790c",
+            "body_sha256": "43800c2a4fceac3d60f73a3bbf8b6799abd69320f78888d9b28bd2858648cd5c"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/40-assembly-sessions-and-rules.md",
+            "source_sha256": "5e74bbbc0d78ccb6a99cfa14ff16156ed6a74cab670b0767d4ff58632e2513bf",
+            "body_sha256": "37b0ae001334318822028fcf1d30c2ac42f82977555a4961aeb82221bdd3a2bc"
+          },
+          "hu": {
+            "path": "translation/40-assembly-sessions-and-rules.md",
+            "source_sha256": "985d4534a3508c72cfaa213b9c30a92ccdf8002a3eb36521884c6b7c3ea93d29",
+            "body_sha256": "e5dd15ad6b55547536fa5ec0d312616be528d6ef7e6bd7c25896c05223b35ddc"
+          }
+        }
+      ]
+    },
+    "41": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/41-committees-and-inquiry.md",
+            "source_sha256": "bc7b33e9159b6401ce4930085770d667de181205af36146c73b625e3156c8b13",
+            "body_sha256": "40d184254b3d409d380b7a9cbf25c09fb1961bece246c46c78c8e5626f23d72a"
+          },
+          "hu": {
+            "path": "translation/41-committees-and-inquiry.md",
+            "source_sha256": "b571207ded34b442ac731c7ff419b3292f431215a9d36d86e473ad174772121a",
+            "body_sha256": "d30c95b25b507d3b9729a5fbf0cf04a1bdf2f7f4bd72112638bfb02f1cd37879"
+          }
+        }
+      ]
+    },
+    "42": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "aa3b71438534a4256d88c4f0437090fb5994e1e384be0a0f35ccf25762894f7f",
+            "body_sha256": "bd413fed15067a1a430f908558707d832bd7246a1b19310290cf657fb327978e"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "60526f2066f844c987e2963b6bdf32d6ba8b287996bd46debfb7c150066df8dc",
+            "body_sha256": "a28b9348ea9aac4cd0797f457067f7e4f438d2c31f7e118f0124866f7a0872e0"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "109360510d9362e61320eed3ab4539dd6c57bc16c8bbf4d3f5355ede64d5399a",
+            "body_sha256": "6eda6ab7f809169477133746f70c8b9f2e444602a502433a5b6251ce290eba5c"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "69c65168c10fccdc2a4f1989953b55da840fd827b4b1d72dd07d22659db76b02",
+            "body_sha256": "52c5217d15ab1869449e7b1e8b5f055f877234f0ce6c63f3a29facfd0aa97356"
+          }
+        }
+      ]
+    },
+    "43": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/43-cardinal-acts.md",
+            "source_sha256": "e62390a74f8b5bbefaf3547de701f23003960fb95049e7853fa217e8f1f2a3e1",
+            "body_sha256": "4912d280cad73cc0c5d13eea4d2f971de875675d674f7df4e0109bfd0eeebd21"
+          },
+          "hu": {
+            "path": "translation/43-cardinal-acts.md",
+            "source_sha256": "8ddc49b310ec328fdba21bf5c2a456cc83153589b035801e6379c4b931d5edf8",
+            "body_sha256": "0d8e6a6bc22bb19d885b848a8dcd68a1bad093b737c1691c0761afc871fe7eae"
+          }
+        }
+      ]
+    },
+    "44": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/44-state-budget.md",
+            "source_sha256": "df101c87cfb2b4beec3a42181d7f0c6384376f2ef68590e03a5ce0c7c54a3bf0",
+            "body_sha256": "f0507ddff65ecc4d1a123f978211aca8c418bd81b611f98cd5f2e319801290e9"
+          },
+          "hu": {
+            "path": "translation/44-state-budget.md",
+            "source_sha256": "a483883cadcc60df11c91d7700964c262fabf3af40de3d3065bfe373df126a99",
+            "body_sha256": "9b77e3a4ca50a25a881112e50caaff779dd24ca293f045e40746c2e38ab1d660"
+          }
+        }
+      ]
+    },
+    "45": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/45-ratification-of-treaties.md",
+            "source_sha256": "954a930ecb7862fd7ea3d6131ba8b98994866e688c49b301c611e63bc04ba71c",
+            "body_sha256": "fdf6f0953d91a719686bceb6611855e8a26cb37521882f7ff2441825d4ec3e4b"
+          },
+          "hu": {
+            "path": "translation/45-ratification-of-treaties.md",
+            "source_sha256": "e8906d71da410b480302c6126bbb5235446ce74dadccd2abc91bdabd5600159e",
+            "body_sha256": "5243b9e56d8e28330625bf815abea1ab503d5f684dc187e1c4c8c038139e7cd7"
+          }
+        }
+      ]
+    },
+    "46": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/46-oversight-of-executive.md",
+            "source_sha256": "f9dc1ce5141ace8841c4d960f9c2396cabf0c5a69076c01a5d4d70c760ff7840",
+            "body_sha256": "a344cc8ae6f3ec4865530301647f13e9bc95e5d908f361f362de2e6dccda25ac"
+          },
+          "hu": {
+            "path": "translation/46-oversight-of-executive.md",
+            "source_sha256": "b64f3378012c1348677403acef2c359239f9aedb122463cf7942559d41137438",
+            "body_sha256": "83d9b6a26514ceb6fe404ea2e788025c7e3f12f9334e5937a53e8196c6bb0c9a"
+          }
+        }
+      ]
+    },
+    "47": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/47-dissolution.md",
+            "source_sha256": "30c85eae8e7089b5fb052f28ce2cb4d8b84a09c31f59934905ac38c638328ce1",
+            "body_sha256": "4da53504e11cdb592bd338c72458ad37ce597f2e1fc0f376423ceed983586463"
+          },
+          "hu": {
+            "path": "translation/47-dissolution.md",
+            "source_sha256": "c938d5d17270c81d4e675e3fa099052e8b4b51927e4ada9b486ad4e89b818294",
+            "body_sha256": "674f8cbe8642b42b631de918834c9b6c26127f4c970880b7db64abf244cd6047"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/47-dissolution.md",
+            "source_sha256": "3b0b338667a9be95badff4a70a1b183e2018b6914d5756272598fe28747c6dc4",
+            "body_sha256": "fd7a45f1e377bc3ee38a4a40ab535ef8549c5c78fa99fbb15a416884202f194d"
+          },
+          "hu": {
+            "path": "translation/47-dissolution.md",
+            "source_sha256": "e1406bdf4240d5c38dfa11f4ad7de6ce13e3f5df73d689993e40f37266c07841",
+            "body_sha256": "8f158c00bfb3f989c5d8dfc1731ce866234de6e1c9d5759ed0ca833458fc0c29"
+          }
+        }
+      ]
+    },
+    "48": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/48-president-status-and-election.md",
+            "source_sha256": "726240aa3a5e066cbc01be13dff913b8b1ddd91500bc86659c71f7ca922f7a60",
+            "body_sha256": "afd82b5a86f915556a89c791616d9b33b4a074724e223aa5f99ffeeb6af7b4c5"
+          },
+          "hu": {
+            "path": "translation/48-president-status-and-election.md",
+            "source_sha256": "e79b797ad7bc603f63a691fd0e3c97ae6afa64d3c1936b12cbe7ba8553d3e1a8",
+            "body_sha256": "595adc13dfee2cfe513cf8b0a89bdfe47faea91b59b80a208807a38a2998a7a3"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/48-president-status-and-election.md",
+            "source_sha256": "dfadbf45ab76c8e193b4189b05c0e7edce5d0e0bb0b12685a5858f451e49fdf0",
+            "body_sha256": "cfe0fec4a646803401b723876b5dd0426358af4891f2fd9bfdd2a21c2146b346"
+          },
+          "hu": {
+            "path": "translation/48-president-status-and-election.md",
+            "source_sha256": "a8347a367e52043730bd6d2f97d8de0227e8e82eb61967ec4858425d0c17c910",
+            "body_sha256": "103f05fe0490efc42d8a6491da1ed0fccb978d4b65a6a144c1b6dfe05358150b"
+          }
+        }
+      ]
+    },
+    "49": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/49-president-term-and-replacement.md",
+            "source_sha256": "8adb3060e4085e766b1db02f20df510f488a171d1b69906089f62008101a84ec",
+            "body_sha256": "98a99b654e694a21be865aeba1bf478355f90f408bc36649914b0e8804bc5ca3"
+          },
+          "hu": {
+            "path": "translation/49-president-term-and-replacement.md",
+            "source_sha256": "81d54199b7a6bf988aec9e8551ffb9d27e97d5a5f3c56db1cf49b40a6bb669b4",
+            "body_sha256": "ddd7cda5534b9987f584ebf9e2d640437bec42abb62be75c3276659cc04ecd9c"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/49-president-term-and-replacement.md",
+            "source_sha256": "8f9c585839b4931c1203f5287990dd6feef282e547e6afa7b3c807815f8bd7c5",
+            "body_sha256": "a2dfb1373333fc665a9e38e08ecad8a044f605c8edaa6b79012d4699f31ace34"
+          },
+          "hu": {
+            "path": "translation/49-president-term-and-replacement.md",
+            "source_sha256": "91292ae8d44269e2e6f31b6f1474f3783a5f9bfed33ace38ba9dc9e05fd96507",
+            "body_sha256": "ce11e7ca15b14f790a10b1aa5e999dd427de59c4496b5d284cd73531ba3e4e7b"
+          }
+        }
+      ]
+    },
+    "50": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/50-president-powers.md",
+            "source_sha256": "0d51842a2bd420006df4795405a075db5b5ce2d0c7f8adea8d1b86a925693569",
+            "body_sha256": "0a44f36adbf408dc675f885be12a4158c1ee275bf1bbbb81aef480bf29015309"
+          },
+          "hu": {
+            "path": "translation/50-president-powers.md",
+            "source_sha256": "58068ce9122371d8ad4a610389e0472e1ad0cb8f2890dbefa2b7724126b7726d",
+            "body_sha256": "8931d0df64b7c1f9aa40fe2ede8be7c44c7aae0bbafc6fcbadabab5744879cd5"
+          }
+        }
+      ]
+    },
+    "51": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/51-countersignature-and-accountability.md",
+            "source_sha256": "2a3f6d55194bcf30923755c258fb197fadccfb5068150fee56ec71def593c901",
+            "body_sha256": "415aa54889789fae991089181920534a53f6fb145ec230c8f7a0c4ebb8ad8e7e"
+          },
+          "hu": {
+            "path": "translation/51-countersignature-and-accountability.md",
+            "source_sha256": "96ed48a249e48da65c1a54f4247f6df19de9f354deb785391b7baab645baac67",
+            "body_sha256": "37aaa02e0e13de2c21b0a644a01d7f6eca0ceccba5cbe00963d51dd5a73fa89e"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/51-countersignature-and-accountability.md",
+            "source_sha256": "8d5bd90f478762fc9c9d0d2fabe4f2eb8cf1139458cabc7f5160cf0cecaf8031",
+            "body_sha256": "bb50f9bb641372d10b6ce3295394d486ccd754fa616d7b6203966aeb3997e1ac"
+          },
+          "hu": {
+            "path": "translation/51-countersignature-and-accountability.md",
+            "source_sha256": "9e5c706dd3271a47b9938ce2ae393354993b0ed8c86814670ceb7f84800f8483",
+            "body_sha256": "712f7dffa5c13165a1e2711573d454910f618d8700e1d4cc25c286a66b0320a3"
+          }
+        }
+      ]
+    },
+    "52": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/52-removal-and-incapacity.md",
+            "source_sha256": "0ecc2e7f5ce45697c7837547a03cbb7d2ed5f7ec0173a37d797d6a0d30fb207b",
+            "body_sha256": "93074ef76ea9d247645c87615fb66232a7d6c538b63010a902ef48fa8c82ce18"
+          },
+          "hu": {
+            "path": "translation/52-removal-and-incapacity.md",
+            "source_sha256": "d60a7dfe0d618455ee8067c1c7016a04f09bcbefebd124845997e68d4567a151",
+            "body_sha256": "bda6f53bb296c8406761360afb17bebecde86f540806e1fb7a04ec89e80cd7a0"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/52-removal-and-incapacity.md",
+            "source_sha256": "2e0c535bb382deea831b2cd14807a350175868d20718c5094d19cd5aad479970",
+            "body_sha256": "74348fd63fe3e4be12556e37f31566c1f22d7ecf5c2a8b16820c9c9b48cb9773"
+          },
+          "hu": {
+            "path": "translation/52-removal-and-incapacity.md",
+            "source_sha256": "ed042b88a6df1a2a2cbb622633e497a84ac95a0abeeafdece8cdd053b3c21355",
+            "body_sha256": "ea25f0fd42b8d3eef6e92bf71c3815af9fd0fe9a333225776e965d391caaf885"
+          }
+        }
+      ]
+    },
+    "53": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/53-government-status.md",
+            "source_sha256": "006fe21bec4a65944435a410c4aaf055e1ab12e0fb371b1ca2437062ebd62b71",
+            "body_sha256": "8d42ad3663e79b89317aec13ac34a207af2ac3313e63c678f0818ee56a741bcd"
+          },
+          "hu": {
+            "path": "translation/53-government-status.md",
+            "source_sha256": "710ed25124460a1af4e444a9393ddea9ecb4171d03d2a98482a5cb42173dd1f3",
+            "body_sha256": "c237b20bec4c5753ccc3c07e584ff0e5f904af2a33411adbedac5bb05b5ae7aa"
+          }
+        }
+      ]
+    },
+    "54": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/54-government-formation.md",
+            "source_sha256": "23b9094e563c069933e1ccc50c5bb59327d3661ff8e6c127fb01d965713f8383",
+            "body_sha256": "cf0a2e7613068aaf134701d1e2cf2cdfb88e7042d900fa42dd2de2c564b97792"
+          },
+          "hu": {
+            "path": "translation/54-government-formation.md",
+            "source_sha256": "326cb2397ec81ecaec9aeb0f1a43f7f2fe56c54c5560300eaff6f531ca1f596d",
+            "body_sha256": "5f81ddabde52a227b11e9880f543dcbac07045d7aa60fabc4852672c6eff9abf"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/54-government-formation.md",
+            "source_sha256": "ddd2252d646646fa470dab70f6ef5fe513a4c72df2337ff782285fb24054f54b",
+            "body_sha256": "92ed307a60f708f686ccee9ce360f0331da5771a97a6c9ca4405abb1877acf46"
+          },
+          "hu": {
+            "path": "translation/54-government-formation.md",
+            "source_sha256": "54208300aa6f41b72d746aac77d93d1165237d08d3d557195ad513de875cbde2",
+            "body_sha256": "cc396057101be4f630eef3080b5129a4eb9712250ec63d27871c2a670f3902a0"
+          }
+        }
+      ]
+    },
+    "55": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/55-prime-minister.md",
+            "source_sha256": "270bd0e612431059ede148ea6a7c45c00bda4ff93bd1de548434e72a243e149c",
+            "body_sha256": "e14220caf7a5eb5dde821ebef432e428ca1d974906bb45987645de20b7172466"
+          },
+          "hu": {
+            "path": "translation/55-prime-minister.md",
+            "source_sha256": "76383e0299b7e22c35da04db2aade452c60f02a3913086c7469b6f04ba8ece70",
+            "body_sha256": "4f2444cc1e698dfc6a9748866c746668d4b8c17926b3ca46fc3fa219df2a3f4e"
+          }
+        }
+      ]
+    },
+    "56": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/56-ministers.md",
+            "source_sha256": "c1d494a263fe61373ade504318f9ad831f5cb09762f35ee1e599b58b9110a5f0",
+            "body_sha256": "d9ce56b09df26e8b5d224025ec258b4766abf816c222d7f56de8c76e3c08d905"
+          },
+          "hu": {
+            "path": "translation/56-ministers.md",
+            "source_sha256": "cf4d5819982c13c6ef59ddd257bc989630f7b71230810df875f9bfb58b095167",
+            "body_sha256": "d1368d43f64eafac45cd8127ac5ef1b8503fe116ad2db8844f84f79fbbfa6d35"
+          }
+        }
+      ]
+    },
+    "57": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/57-constructive-no-confidence.md",
+            "source_sha256": "f8c01e1576ec081238e19138f48509bf42170e4be21ec4096e22c997048b97e0",
+            "body_sha256": "7c4fc0b9870279ab9830317c00fb35d1532e3ec21b9cf0d483925c0996b978f9"
+          },
+          "hu": {
+            "path": "translation/57-constructive-no-confidence.md",
+            "source_sha256": "88c328eb0651e24f5a9ed6f4ca8e6da929dfab34a8a7bcf02d834838f5bedd86",
+            "body_sha256": "ae596b2108506fbdc2274c017e0cc994b254f6e7fc002a97607fb00acd0f1264"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/57-constructive-no-confidence.md",
+            "source_sha256": "badd3623c35fc06ed1972b1b6c8cd440ce1445ebf663da5883e6f584f1b54e7b",
+            "body_sha256": "dd0f09831ac43e891eac201609f33f9b4b1ba9c4f253f1cc0efa6abd6ec4dcdf"
+          },
+          "hu": {
+            "path": "translation/57-constructive-no-confidence.md",
+            "source_sha256": "82c0bd977e3628bbb6379bd01c7ab734e16f8cb449a6034372e32576ce1f71e9",
+            "body_sha256": "1775946fab1d0976aecafd44a767d94ba99bed5889ee851906aef7694217e1ff"
+          }
+        }
+      ]
+    },
+    "58": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/58-government-powers.md",
+            "source_sha256": "8b0b2303ab4be435ac17e0dba2b7e3bf6c6d30d36e01bece5d454366eae5d7a1",
+            "body_sha256": "63a22f1aad6fe7ec4365e4281989a7cb002fcddc0ff3aa778e88b7d60180791c"
+          },
+          "hu": {
+            "path": "translation/58-government-powers.md",
+            "source_sha256": "acb97841bcf9b71dc0af19898aa08ab3fb4c9ba87a4ca00f43aa095f695ffad5",
+            "body_sha256": "6bda9a48a59516c69d0548bddfd71db9028677822e84959c62ae4f545c53a2ab"
+          }
+        }
+      ]
+    },
+    "59": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/59-civil-service.md",
+            "source_sha256": "707ac29eeef35a0a51b89849beaac4cc09448b8d768c3ea4e57931de64cf4aa4",
+            "body_sha256": "d92a09145efe87db66bcb4629e1a41f1765f04de906748339e82bb8d3b2f4304"
+          },
+          "hu": {
+            "path": "translation/59-civil-service.md",
+            "source_sha256": "a0ecb985ee24a893c98e13d9e998cef3c1e7b8432157ccc12dafc51565f999fe",
+            "body_sha256": "191e24643b4001e15fcf5768e4924f2e00eeb68f73aaf2d0c5288875198a1575"
+          }
+        }
+      ]
+    },
+    "60": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/60-judicial-power.md",
+            "source_sha256": "5a86cbb3b4273ef152db7527f37a0edbdf46eb09530aa89bce848b68a2d3122a",
+            "body_sha256": "7a735edce41ad3a20e8860e76fac4ef256eb67db41b6aff1579f89539eea77e0"
+          },
+          "hu": {
+            "path": "translation/60-judicial-power.md",
+            "source_sha256": "f112bfc864565b8aba11607fd4eda470eab0f44a14b8d6252fb87dd416fcffbd",
+            "body_sha256": "ddbae6bb93536cfb4c9f03187beb7677e16d114122f5ee881472292b4567e1a5"
+          }
+        }
+      ]
+    },
+    "61": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/61-court-structure.md",
+            "source_sha256": "7ee6f500bd2be2c363962939ccc56523f16e9a9e948856f623e9bbb35acd9bdc",
+            "body_sha256": "f1e368f85d0852e82cba2eeb47ff296b7419997f85ba4ed927db75bc72dc9e1a"
+          },
+          "hu": {
+            "path": "translation/61-court-structure.md",
+            "source_sha256": "61158ec3626ffc4f2785afe2ed486cba1abcfcd9a901997c3c4f774c804cd7a5",
+            "body_sha256": "54effbe64b31726adddbc9eb861cd2dbcf0a93d85ec9b118b2d8ceabff78eb9f"
+          }
+        }
+      ]
+    },
+    "62": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/62-status-of-judges.md",
+            "source_sha256": "de585bba68896e50d6a4539628d63775384d31c5b719d237ba7615e402928cdc",
+            "body_sha256": "09f8319761b33b8f854f8a6858febea55f60ee5d3f5a11b81d5cdf93594f8fb9"
+          },
+          "hu": {
+            "path": "translation/62-status-of-judges.md",
+            "source_sha256": "39cd0d85c7cadb1fbd13b83bac3b2976e2af5bfbe8148b2950318cd10288823f",
+            "body_sha256": "19484ed64e263f620deea4fc361995ef10f7530713e0a9589df6abb96407a154"
+          }
+        }
+      ]
+    },
+    "63": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/63-administration-of-judiciary.md",
+            "source_sha256": "44e141ec89386491374cc3ef27e3430bf89bc15f259bd81b02892c948b4a317b",
+            "body_sha256": "bb66ba5f87a2f2f10da1fef42f2fb9ad257f20e24e1d91273bbdf97bf9fe5839"
+          },
+          "hu": {
+            "path": "translation/63-administration-of-judiciary.md",
+            "source_sha256": "3ebe3b4e8fbdb1d8e3da1ceee50ab8dc415a010eb59f9256b8f43735f7181587",
+            "body_sha256": "1459b16fe6facd673ad669cafd0c28e4f08cff2c9c78ec6a9717a75311f38402"
+          }
+        },
+        {
+          "recorded_at": "2026-09-15T09:40:11+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual revision review",
+          "note": "Compared actors, expiry/vacancy triggers, one-year fallback, voting denominators, nomination and voting periods, non-renewability and seat schedules; appointment-scenarios-2026-09-15.md. Independent native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/63-administration-of-judiciary.md",
+            "source_sha256": "0d8d7ca357f4bece4c27c1d9deba5a1fff9687e31e16b90fae4d45744064dfc7",
+            "body_sha256": "e96f862b055875d456e543d73d2638124e13dc12ddf495d54db3c6ad58fa42de"
+          },
+          "hu": {
+            "path": "translation/63-administration-of-judiciary.md",
+            "source_sha256": "f85bd99dad8de05d2fc28134801d9039c51fafdc2628138096fb74e1aad27632",
+            "body_sha256": "f9f0a1c6d578cf5c996574c6304d3b5618dbb0c5cc44fe6bfb9085804df24a08"
+          }
+        }
+      ]
+    },
+    "64": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/64-public-prosecution.md",
+            "source_sha256": "9f1f8a91307b55a42df0fc026fc29fc93caf0d28c2da3a9b162cedfbd9645bab",
+            "body_sha256": "f21507be7aaf1b7bdb4c9af98226f9de2e41e3c155fcc770a0dec3b37933c7c5"
+          },
+          "hu": {
+            "path": "translation/64-public-prosecution.md",
+            "source_sha256": "760ec8839ec990dc73e8051477c3035d6e3e79d2bf4d3b646d170b01ec5abcb7",
+            "body_sha256": "ba9ef8b012f14a6157096e47745578fb6f1bd16ca1e96ba1ecffe9135bf08f66"
+          }
+        }
+      ]
+    },
+    "65": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/65-legal-profession.md",
+            "source_sha256": "81a586ac54d841a841d292cea86705c1bda5325988d7f6a26b88d21c8e2f1125",
+            "body_sha256": "7b2035e9a27cceebf08a5a4c2a90d071a50f4a557faca5132045a46e51ef849f"
+          },
+          "hu": {
+            "path": "translation/65-legal-profession.md",
+            "source_sha256": "3d94e47ee3d164fca0482dc927360876bfa5ec07d70e6251d1e1c90831c4a222",
+            "body_sha256": "d3dc96203b034ee15402c1d7538570342e71b72542d5d4dd3e5b1d55763806fa"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/65-legal-profession.md",
+            "source_sha256": "8e03602e3ca1854616b15065ca68c328ae318e29b76df0beb19a6c9954b762aa",
+            "body_sha256": "7b2035e9a27cceebf08a5a4c2a90d071a50f4a557faca5132045a46e51ef849f"
+          },
+          "hu": {
+            "path": "translation/65-legal-profession.md",
+            "source_sha256": "eee5c7a4a8211edf9403807dc8386919a883b63ecb3da3889fb99c3a84966746",
+            "body_sha256": "d3dc96203b034ee15402c1d7538570342e71b72542d5d4dd3e5b1d55763806fa"
+          }
+        }
+      ]
+    },
+    "66": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/66-constitutional-court-status.md",
+            "source_sha256": "7778f278fd92a1fd835cf98951fb09c9be46764ef81668e48fd1f7f5a98f329d",
+            "body_sha256": "540841448e2290725b69d960397daa57251201aa10f38c52076ce66ad209ead3"
+          },
+          "hu": {
+            "path": "translation/66-constitutional-court-status.md",
+            "source_sha256": "94eaf22fcc8c5f118ae8315a18d100d41e92336f0407da3b8b111d9cbf6528bd",
+            "body_sha256": "f49b6b32b5e15e1c10abd49b95ae487edfe1d8b11a77c99fcbeb983b12428435"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/66-constitutional-court-status.md",
+            "source_sha256": "80b57d8e54b84cc530bbd3b2f589085aedff7b1f4d31fae312759b660b5cb5ae",
+            "body_sha256": "540841448e2290725b69d960397daa57251201aa10f38c52076ce66ad209ead3"
+          },
+          "hu": {
+            "path": "translation/66-constitutional-court-status.md",
+            "source_sha256": "cece16048412aa5e9ede6c78489834b4ed6be99068518035920ffa82edd44a70",
+            "body_sha256": "f49b6b32b5e15e1c10abd49b95ae487edfe1d8b11a77c99fcbeb983b12428435"
+          }
+        }
+      ]
+    },
+    "67": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/67-constitutional-court-election.md",
+            "source_sha256": "b1ae40bf8a858ded144660624dd14b52f88d44e9837bdca2c5bc41af30805c0c",
+            "body_sha256": "bb47208d9474d7cc8329124ddb7f40ff3fd6d85f1c036a0838f0988d2f84b552"
+          },
+          "hu": {
+            "path": "translation/67-constitutional-court-election.md",
+            "source_sha256": "7818aaaf981ad2a2862e65d5f665611a5959c5abe25635dcdd146dff847b0ab7",
+            "body_sha256": "41c7bacf3a2ddeb2bf4bc5c19e00184a8aed363af20bdc99012691632ad5d08c"
+          }
+        },
+        {
+          "recorded_at": "2026-09-15T09:40:11+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual revision review",
+          "note": "Compared actors, expiry/vacancy triggers, one-year fallback, voting denominators, nomination and voting periods, non-renewability and seat schedules; appointment-scenarios-2026-09-15.md. Independent native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/67-constitutional-court-election.md",
+            "source_sha256": "4b131c3f5d74897edfa75cd31099fd8aa4be30ee83b20f665a707a57d5084e20",
+            "body_sha256": "f14c137d37261675c4e2a15b93e192911a92eb328d10dfb5bca7bf089f777dc0"
+          },
+          "hu": {
+            "path": "translation/67-constitutional-court-election.md",
+            "source_sha256": "34a9b7dd8c5d5f2f99d2501b6dfbd54d95e753713d7f1da313f1df01c9f029a3",
+            "body_sha256": "9d0eab1c95793515d0b76ba45ddc6437e309b8ca9a4ee77d684aea91c3b12dc6"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/67-constitutional-court-election.md",
+            "source_sha256": "eaec5a3c4d243a0964ffcb9fc84dfb378acfa0a780599996bcec12b3afd01e23",
+            "body_sha256": "f14c137d37261675c4e2a15b93e192911a92eb328d10dfb5bca7bf089f777dc0"
+          },
+          "hu": {
+            "path": "translation/67-constitutional-court-election.md",
+            "source_sha256": "eb280fd7d4423af26603d9870e537131cac4a47afa5048825ccd55f96130690b",
+            "body_sha256": "9d0eab1c95793515d0b76ba45ddc6437e309b8ca9a4ee77d684aea91c3b12dc6"
+          }
+        }
+      ]
+    },
+    "68": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "9e6daa9dde9dcfa29d69378481ae207e1761c25157a7b418dbb401c72e2afdf2",
+            "body_sha256": "dbfeff74847fa3c10ed4b2d0e50ff9751fe7a07af48699586b2e647158b3d1b3"
+          },
+          "hu": {
+            "path": "translation/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "2a03a41714c8c9f9ba0566c2850e76a288d4488fb81a2fb1b1c0dd9e135234f2",
+            "body_sha256": "973d1482b19faaeb29ecc4cd02aeabcb6899f5e773400b52de13eea2b69ffb37"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "b2f5eae13c625f567c73f444afbdaf55eefe1b791d7ba831cee902798241c23e",
+            "body_sha256": "dbfeff74847fa3c10ed4b2d0e50ff9751fe7a07af48699586b2e647158b3d1b3"
+          },
+          "hu": {
+            "path": "translation/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "88157332e87a179c0ad48afbd4a066cc2a083e5ec11e0c0729f9185690d3b355",
+            "body_sha256": "973d1482b19faaeb29ecc4cd02aeabcb6899f5e773400b52de13eea2b69ffb37"
+          }
+        }
+      ]
+    },
+    "69": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/69-constitutional-court-procedure.md",
+            "source_sha256": "9312a2e67860cebefd75d00a1e0828dbfd9b88b0ed7e926fa7a292e4ce54746b",
+            "body_sha256": "b975f9b2e16d8be57c43b950848ebdcc60efd103843a8770296d96030c5d278f"
+          },
+          "hu": {
+            "path": "translation/69-constitutional-court-procedure.md",
+            "source_sha256": "ff2bd99cbee6a3fe6302718da6d92c863dc9f0e14aa82e06cf3bad99dbf79dab",
+            "body_sha256": "a87c65d1c852d5c96bba70ac7c70cb19458a2d42dbdc9660afe14a44665f920a"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/69-constitutional-court-procedure.md",
+            "source_sha256": "0d4f40a3809e35fcb2e7ef27b30d8c78d9f898050e0da4433e6c425dd0649e16",
+            "body_sha256": "597f6a8a80e2d1043c533bd07b1de511cff6ac3c4db50c2d4026269c20b97e41"
+          },
+          "hu": {
+            "path": "translation/69-constitutional-court-procedure.md",
+            "source_sha256": "5b831f428c3e33e0bb51554d5dc0f76823ec9a6dba31a28bb31c61a94cdcea0c",
+            "body_sha256": "e1ec2eac4c92df2a80b37926fe7e8062f8cbab4cec351944bfd64b36dd4e225e"
+          }
+        }
+      ]
+    },
+    "70": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/70-constitutional-court-decisions.md",
+            "source_sha256": "3024406d39adbb4557161bb7afc22b0e622d15604ef2f748428e376d841e226a",
+            "body_sha256": "7fb7f218e245dd937ecc6dba89993d56e23d7d93e05e0218617df6a5ace828c2"
+          },
+          "hu": {
+            "path": "translation/70-constitutional-court-decisions.md",
+            "source_sha256": "98f5da1d954b98a01ce6a8ebdfd4bc2dc71fd2df577f2e514815e70fc343f55d",
+            "body_sha256": "1ce568c097a157d0009db6e363278209b9a1dab10c4bc507f63785a45c0d3a72"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/70-constitutional-court-decisions.md",
+            "source_sha256": "d1a94578a54ee57061f2d262abfac10a1e8db88231bdbff568f6b255bc8f9ce4",
+            "body_sha256": "7fb7f218e245dd937ecc6dba89993d56e23d7d93e05e0218617df6a5ace828c2"
+          },
+          "hu": {
+            "path": "translation/70-constitutional-court-decisions.md",
+            "source_sha256": "b546f6db33e30ddaf35646a2a11e0628b09e5be0c17510797aa83153c352520e",
+            "body_sha256": "1ce568c097a157d0009db6e363278209b9a1dab10c4bc507f63785a45c0d3a72"
+          }
+        }
+      ]
+    },
+    "71": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/71-local-self-government-principle.md",
+            "source_sha256": "45423d9d585171ff38ae6ad8854b486bb8c4f1bf7d4c3d4b7869322b3f461e6a",
+            "body_sha256": "2bd14837cb1df4ed81aa089a210c87f7544d4ba9a0b448d07cb0f320ac7436d9"
+          },
+          "hu": {
+            "path": "translation/71-local-self-government-principle.md",
+            "source_sha256": "ca7875d50d454376db9a809c88c7bd7053ff11b0bb85a9ed1c646d605c3a56c1",
+            "body_sha256": "4e1dace8754ab8c31c0ed70c86ddffea9f0cc66f763769185f741ca675d333d7"
+          }
+        }
+      ]
+    },
+    "72": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/72-local-authorities-and-organs.md",
+            "source_sha256": "d3cb27cdc6e6fdb8986df209583b53ddd70e6e286c822354d64c6f9a5a192bf1",
+            "body_sha256": "af48d5b84df41fa0cc67ade2457318b1a30a8fdd25cfd0006394cce0594aeefe"
+          },
+          "hu": {
+            "path": "translation/72-local-authorities-and-organs.md",
+            "source_sha256": "145ca3ee617b84363493ec7330170e7d1e78958a7a235f268b052213ff5034f4",
+            "body_sha256": "c7cdaa8815577040932dee578d23988dfe8866d1f949e18c9b5d4c8287023864"
+          }
+        }
+      ]
+    },
+    "73": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/73-local-powers.md",
+            "source_sha256": "e8e8bcedba4da0494a9681d4f7b51e3d008d95e6930ec59ac94e5407e6fafff0",
+            "body_sha256": "fd445006f4f8286b594d7d5e853c2c6067d6221010190d3d8fecf8e676022396"
+          },
+          "hu": {
+            "path": "translation/73-local-powers.md",
+            "source_sha256": "7b9ae83d3ba90cea02448dd5fae28be140bb0edbad00f895bb66411df32828d0",
+            "body_sha256": "3090a94fe7187ea8569bd058ae608c28790a50a6e0413d6ef7c2a00619acad7a"
+          }
+        }
+      ]
+    },
+    "74": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/74-local-finances-and-supervision.md",
+            "source_sha256": "7e42528c5a84c48b9461263e1d9981e6e9bc26cd96b4e2897cd36e423307c82b",
+            "body_sha256": "2059b4d78da740ca9b0e5814c0e46a9f541d9eea4f92ff680b39b645be61a5b8"
+          },
+          "hu": {
+            "path": "translation/74-local-finances-and-supervision.md",
+            "source_sha256": "4caa48cf443093877d33187b1c0f08023400142b4ced36d1671090ff24840d63",
+            "body_sha256": "6569a70d812053f685173b0013142b348748fc6c24a04bc6bafc9eed134843ba"
+          }
+        }
+      ]
+    },
+    "75": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/75-electoral-principles.md",
+            "source_sha256": "7b555adce8fc098b46c725f8a4281d0c837ed888082f6c109472bd46ddffcc9e",
+            "body_sha256": "a2b26ad721c4df923fc2fea1c57ed6fe16f97bc2deae6dd2060fb287db7cfe3b"
+          },
+          "hu": {
+            "path": "translation/75-electoral-principles.md",
+            "source_sha256": "98888dadd2a9d7be59791281ee0f3dcebb9915eebf8ff7583490d43415582048",
+            "body_sha256": "a0977969c4796f9efa53f3651792e81f30de143face6b6f05ebd462a6e736512"
+          }
+        }
+      ]
+    },
+    "76": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/76-electoral-administration.md",
+            "source_sha256": "ce518dd59da2493cf438f45c93d732e8b7bc81d201690b6d74719b844beb3330",
+            "body_sha256": "fc0cca43c70958ab2ea267f3b1a73d9f488eebfe0c075c6ce77557a223a5fbaf"
+          },
+          "hu": {
+            "path": "translation/76-electoral-administration.md",
+            "source_sha256": "8ecf5eb0bfb0b901d04cc288276727d9eab66054508d9db78d7328d5a92ce941",
+            "body_sha256": "a5d41250863af17d97c58d79349c17fe48fda784eda484c799d6f84e7f1060f3"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/76-electoral-administration.md",
+            "source_sha256": "0230fd86fcb8eb97383b0ca515c7f89f06894909f47fcc7d2a7b2fb68a8f534b",
+            "body_sha256": "6f8800ea6aea4125a1965d09eb5ebcc3393d7891a142d0aca394830a4f0b3554"
+          },
+          "hu": {
+            "path": "translation/76-electoral-administration.md",
+            "source_sha256": "9caeafd913fb247e313f01c86612cde3dfa60ddf9c13b8388c506c4911127f43",
+            "body_sha256": "20f7f23f7e1a6e3fe40ab573979276fbfa3365af27e3aee5c711cbe2a8f774e6"
+          }
+        }
+      ]
+    },
+    "77": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/77-referendum.md",
+            "source_sha256": "ada303c658683df5191529b64c7295768ae4e90ed737ba3ce2d24a3ba7879b6d",
+            "body_sha256": "9b2ec57e77728cfc7e4d97fd170e5858aee69e2ffcecc0701dac2b7d8130ce92"
+          },
+          "hu": {
+            "path": "translation/77-referendum.md",
+            "source_sha256": "980ec7830a5c6680f48ae980064313f36bb85a3b2d7ec62418ccacd341857b07",
+            "body_sha256": "507ec16b9c11a8e03e513cfa8310c83ea1faa14635de821719d452952df14161"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/77-referendum.md",
+            "source_sha256": "748c68b66dddcfb44a96d3495dd3f588607bb128c41ead722a3f79bbfb643421",
+            "body_sha256": "9b2ec57e77728cfc7e4d97fd170e5858aee69e2ffcecc0701dac2b7d8130ce92"
+          },
+          "hu": {
+            "path": "translation/77-referendum.md",
+            "source_sha256": "ff196b1be5f7d895f519f37b1dcf2a1b3dca477d73962daa16a064fd2ba210a8",
+            "body_sha256": "507ec16b9c11a8e03e513cfa8310c83ea1faa14635de821719d452952df14161"
+          }
+        }
+      ]
+    },
+    "78": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/78-citizens-initiative.md",
+            "source_sha256": "ba516bce6eddc1d7b52b57e6062e66045f903571ced1e1346cc7effd08039538",
+            "body_sha256": "36003cfd14f6b4d561a0ff736f917370ef1804257770b1931aa39bbf83326851"
+          },
+          "hu": {
+            "path": "translation/78-citizens-initiative.md",
+            "source_sha256": "3b2ea4b2debee09f6e156dee4b8892086215636baf4ae3658f37b8ae559f6406",
+            "body_sha256": "22925457ecd89679ff93ab9eb187465608ea7e20af3cfa58a8b5bf7d1ed14ce9"
+          }
+        }
+      ]
+    },
+    "79": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/79-public-finance-principles.md",
+            "source_sha256": "3ce6c098d1e247a30b03f2072829d9a35e63dc63eb44e45b62321a74512f61a7",
+            "body_sha256": "dba744aa62d3bef0cd9d23945f40e51d95676f96272b8f9de7bf0fa0fee3dfd9"
+          },
+          "hu": {
+            "path": "translation/79-public-finance-principles.md",
+            "source_sha256": "bde6988f9c1c8857fc3d3a991a9e12ba89384e9e0a151bc95462a9bd5252714e",
+            "body_sha256": "e6b4b3dfc97d608e1015b0d77e2678fe5a6d91ce523cd37a5bf41891d63481d3"
+          }
+        }
+      ]
+    },
+    "80": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/80-state-budget-rules.md",
+            "source_sha256": "515c07cd511e12c442d9f82da2b297b294b17a1478f0650e4bdfb0401f34665a",
+            "body_sha256": "8d9e12646fa5bf8c1a1e0fd70418025355d4aa816d6b35bc40ea6bccc81d307d"
+          },
+          "hu": {
+            "path": "translation/80-state-budget-rules.md",
+            "source_sha256": "1e3cd3babfff44b47f977bec0e5e13986a8e7f8b26aa3efac6e7db01e37860f3",
+            "body_sha256": "9ef16d32f4248b1ceac141b8a7cd0c2da162237ae53d29f98ca6f857dd043479"
+          }
+        }
+      ]
+    },
+    "81": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/81-public-debt.md",
+            "source_sha256": "c50a58d79c187001022e59f97ba445d82bb439698ece5cf75331fcda939fd4da",
+            "body_sha256": "2e75f5a910b1eba317660be2630af2e18a91002604b44c4344a14cf9673efd33"
+          },
+          "hu": {
+            "path": "translation/81-public-debt.md",
+            "source_sha256": "c7ee12873001fe54d683955bb167de156e94e588047cd3db923d4cfdede0b4eb",
+            "body_sha256": "efd735b220d89fec61dd5225b7333e43d9fc1c14bfdcb35e7e57b5c34be891dd"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/81-public-debt.md",
+            "source_sha256": "2aa2be7f84e35ebe304f13bed5af164d35ef1ecd13ee566afbe6b37027b04707",
+            "body_sha256": "2e75f5a910b1eba317660be2630af2e18a91002604b44c4344a14cf9673efd33"
+          },
+          "hu": {
+            "path": "translation/81-public-debt.md",
+            "source_sha256": "619263387d3b88cd4fe2f83afa8d5c1ff049d78caa0c49c4af4f2b8916812078",
+            "body_sha256": "efd735b220d89fec61dd5225b7333e43d9fc1c14bfdcb35e7e57b5c34be891dd"
+          }
+        }
+      ]
+    },
+    "82": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/82-national-bank.md",
+            "source_sha256": "89e848f688e6a6ff353f48da3d8924e4b81ae3c30ee8efdc427d0a15651dcb90",
+            "body_sha256": "a2936c7f25fbaee9a5f051eeaad5ad2b43f02d63e4eef279bb1dc526a0ef50e2"
+          },
+          "hu": {
+            "path": "translation/82-national-bank.md",
+            "source_sha256": "d6fc38acb63d67770fb4eb0ce70c5fd70c25d2977552cebc5d1ec815916f6c76",
+            "body_sha256": "1c1f55dffc345e65575b49970bf7f20346d5c647c4ccb2c251f2b035c5b2aa86"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/82-national-bank.md",
+            "source_sha256": "e3a4a137368255d4868db9c3749d6efcc74364797ca71b94dd75b5876c046e26",
+            "body_sha256": "77954b4f7ec5ffa69bc5cd94712e3f95e743adfbc5033c295fbebfa77759ecb6"
+          },
+          "hu": {
+            "path": "translation/82-national-bank.md",
+            "source_sha256": "e6315a23d9369e37ac034a79ab2851bdfe7594dfe6784ef8212704de30d984ff",
+            "body_sha256": "6cb06e935621153690840047486f767b8c19291d425dbbeb7e153593ce6cab84"
+          }
+        }
+      ]
+    },
+    "83": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/83-state-audit-office.md",
+            "source_sha256": "74e367bc747482cdd14586fccfb470c6e5fb29dea63f638c9da09785a7ecf4f4",
+            "body_sha256": "a96276ff65230e6254041e8d9c09433a750d58c641480dd98d00a63d03916b29"
+          },
+          "hu": {
+            "path": "translation/83-state-audit-office.md",
+            "source_sha256": "960001c36e5f5cc0622c1502e87541b9480610afabea2205fb7e372da6a42a28",
+            "body_sha256": "134d713df0753ec8e8f9c86808a0be18eb5da2566d9106895edad217d89d57d7"
+          }
+        },
+        {
+          "recorded_at": "2026-09-15T09:40:11+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual revision review",
+          "note": "Compared actors, expiry/vacancy triggers, one-year fallback, voting denominators, nomination and voting periods, non-renewability and seat schedules; appointment-scenarios-2026-09-15.md. Independent native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/83-state-audit-office.md",
+            "source_sha256": "0e6a8163208db39b9175f7691abe3baf41007622a2792edadd1b57f33e1a847b",
+            "body_sha256": "5fc2cb7e18ba74ff3ee3693ed5a4e8940416c9685ac20fd89ffeb4004b0441e4"
+          },
+          "hu": {
+            "path": "translation/83-state-audit-office.md",
+            "source_sha256": "e329884b8812f76ea09b4f3e7772d585a347d9ab306c8448e15b1d8606b2da25",
+            "body_sha256": "e0fda3559de674f3a7b35e5c80aed68c389f738d8db98741d27b591ebd5989fb"
+          }
+        }
+      ]
+    },
+    "84": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "159fe7aab588abd87fe182235c8533e737471535381f0fc0bd0772943578d169",
+            "body_sha256": "f9bceba0ee2f61c3c459eab748306db5e639de23e71b6cca42de69cce1b430be"
+          },
+          "hu": {
+            "path": "translation/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "10cbe0bb0e51ace25f151099f1c29fe5343eec0cf14f6b9744bd86e5671518a0",
+            "body_sha256": "1e1fcbd1021a32198764f210bfc712d5c2074b24c6317b5d6040a4e6373f11a3"
+          }
+        },
+        {
+          "recorded_at": "2026-09-15T09:40:11+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual revision review",
+          "note": "Compared actors, expiry/vacancy triggers, one-year fallback, voting denominators, nomination and voting periods, non-renewability and seat schedules; appointment-scenarios-2026-09-15.md. Independent native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "b35009ba3fa79ef5994ee28b96025d12b9c03589220a59ee8789449a7a5949d4",
+            "body_sha256": "9076fbb698230276c408b6009705dfabe31c65d2c57ddd55e0a76a093f9eab24"
+          },
+          "hu": {
+            "path": "translation/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "98514a987208f6ddacdce2ccfcf653ec6f5bf4aa9c9c7467288afcf8cafd1f9f",
+            "body_sha256": "03f9500a47cd25d7d3e0a7c1c64fd90d197c95fcbddfcb64a66bb964fac10c34"
+          }
+        }
+      ]
+    },
+    "85": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/85-specialized-commissioners.md",
+            "source_sha256": "c9a241f0f155d7f45bee39108f832bc00a821645369d353b3fb799bc2e704ba0",
+            "body_sha256": "bbe7e9754f4cf072e2ce01e59ca689fb7e96a7c98f7ab809cc68e45d8e256020"
+          },
+          "hu": {
+            "path": "translation/85-specialized-commissioners.md",
+            "source_sha256": "9981763f640076ce30b288297059ac0ea51a9b1545837a211d5da24121145aad",
+            "body_sha256": "ada3919f337a415ec35864bfedfbbdc2277b86b3549490663947be4131b4b51b"
+          }
+        }
+      ]
+    },
+    "86": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/86-independent-regulatory-authorities.md",
+            "source_sha256": "7c00eb3096f4e0d8007d15d64d11a8c2ed99927a479bc4cc79e77b9ab2a93d9b",
+            "body_sha256": "47fba3c7a33c2c162bfac8298228da6c47b259d647ac5d6c99d64a2c44655c5b"
+          },
+          "hu": {
+            "path": "translation/86-independent-regulatory-authorities.md",
+            "source_sha256": "98d32d68398448447d27b10dc4a015343a2ee55d90ccbd2cf98702591df16e6b",
+            "body_sha256": "b4fcf9790190081adc24790d23751646349fd11a02165e57852432b509f6618d"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/86-independent-regulatory-authorities.md",
+            "source_sha256": "65f72f14d53fabce708ca07f8d42b5fd247107b23e237281848c411e5ac18d67",
+            "body_sha256": "47fba3c7a33c2c162bfac8298228da6c47b259d647ac5d6c99d64a2c44655c5b"
+          },
+          "hu": {
+            "path": "translation/86-independent-regulatory-authorities.md",
+            "source_sha256": "b5761519629a4cd8b0bfced1fe0c73d0c1d1c354a05716b8631dc9b8cb984b4c",
+            "body_sha256": "b4fcf9790190081adc24790d23751646349fd11a02165e57852432b509f6618d"
+          }
+        }
+      ]
+    },
+    "87": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/87-armed-forces-and-defence.md",
+            "source_sha256": "26ff23b1e3f1c95cd9aede16c89b2178b244726ea5f91009b205e5e7acb4f6eb",
+            "body_sha256": "43146aa244038157102519d4bb9478f03098b02faf86002f19b5b771c35ffa75"
+          },
+          "hu": {
+            "path": "translation/87-armed-forces-and-defence.md",
+            "source_sha256": "37942ca08e1d41392233b82851174fea85315d0c190e4ddcf5d1af37835579c6",
+            "body_sha256": "8feafac6022a69c64ea642547e4f3a65837696c07d7d31e6e89045884aa5abc4"
+          }
+        }
+      ]
+    },
+    "88": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/88-declaration-of-states-of-exception.md",
+            "source_sha256": "74646faf3702cbc26939fb0e0cfd2303acc641a9e94f17b019ac504e5baec91d",
+            "body_sha256": "4630df278f449ead49c8024608041f0e13bda49903126ab1bdd4e6850b4e952f"
+          },
+          "hu": {
+            "path": "translation/88-declaration-of-states-of-exception.md",
+            "source_sha256": "157fd6b3550cd2436c45f44b37007d86805970622d8f28fb2bd32ae6f8c1dd01",
+            "body_sha256": "e383a99bd4f8e3ab79f673fcec92cbe0ec6480b653a6b1e2d436f1475505322a"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/88-declaration-of-states-of-exception.md",
+            "source_sha256": "d25fc2e7dfa60d2b7df5138a52a9194edae29474fec635d0d9df506672e91dc5",
+            "body_sha256": "4ec624302013ae1eaae229d2abb6dbd11ca4b68d395dd55121754282c1ffda40"
+          },
+          "hu": {
+            "path": "translation/88-declaration-of-states-of-exception.md",
+            "source_sha256": "fec4aa94e99fece6eaf4fc1420a5f74ba4657780c996e3372b9abb190820f7bc",
+            "body_sha256": "4769ec2d9956a4ba6260fb5dd2f51285b284f0fc40a83ade55e600c08c88fadb"
+          }
+        }
+      ]
+    },
+    "89": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/89-powers-during-state-of-exception.md",
+            "source_sha256": "2e8be93965c05d53ae8dbc9f6d904cf076c43bb77d952c7d43407d84dcf368fb",
+            "body_sha256": "c17389f1d3d238796b7ddd64c1817ef62043aabde47d6dc2b253fbd2cfd2efb1"
+          },
+          "hu": {
+            "path": "translation/89-powers-during-state-of-exception.md",
+            "source_sha256": "aec9c2b9b3b6250302164c9378cdbe67d2357835d6728b86f2bab34a73e205e3",
+            "body_sha256": "b6494f42f5b424b0a60ae157503f36387014ed1ad0fca00f52befbbc3664c2b8"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/89-powers-during-state-of-exception.md",
+            "source_sha256": "294f55b058c92188e5138da0b8e5a352fd8bc8aaff9facac19ebbf5dad381274",
+            "body_sha256": "4b3f830632bd989e4617dbb1d66279470e3a64bf16a966a438743f247bb5bcb6"
+          },
+          "hu": {
+            "path": "translation/89-powers-during-state-of-exception.md",
+            "source_sha256": "c6842dd3e4df2bbb94c63e939848530e194b0df201e26886e7a747aa78eaf132",
+            "body_sha256": "59d7b7dc9a123c0922f3f536415b2557fb8c354237354b049b6ccccc9d0cad2f"
+          }
+        }
+      ]
+    },
+    "90": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "0fd3948d492e81b0fc873dd5503afe3ec15fe730396eb5e72ca0cb921d385738",
+            "body_sha256": "643aac1ee3a8929bf20608bb2191579a7ae00ce0ed76110fe9509d6e8609e446"
+          },
+          "hu": {
+            "path": "translation/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "f2dc7f21e887ee19b7c2e88da243827092e59bed7b974583aad2210bbf774fd9",
+            "body_sha256": "a1ff4a8b9dfae42e2fa2978880ad1fcb13b90e9b14941c10fec4a348066b8574"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "06a5dc7dd2828402bcaa8daed87516c76a84edd07cfd618d86b9141f1b94c95e",
+            "body_sha256": "bc4ef630e6840ce7c231fd0d6891bbe3c84b0e8d127094f32d9eadafc3b15842"
+          },
+          "hu": {
+            "path": "translation/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "c42e6985dd40a4f5675abf6d11d8f4d6f64ce5d15a81bfb46c8785e2b6433caa",
+            "body_sha256": "863eb5093aefe8c61b3656e766972d9a736820cb629dc363f2c2652b08d59cbf"
+          }
+        }
+      ]
+    },
+    "91": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/91-termination-of-states-of-exception.md",
+            "source_sha256": "7ca4a1470ff6c4c4adaada04554930570c0c8d3a3ba166909349b0c43e6e39c6",
+            "body_sha256": "2a12837ddb659e1cef0cdc65e1d931dbbfd6d7b52b667e24c2aa84f5716f8a30"
+          },
+          "hu": {
+            "path": "translation/91-termination-of-states-of-exception.md",
+            "source_sha256": "d4c79664dc0ad1d2c8ad37d5417f977a0eca3feab2b08148336ceec4437d14f9",
+            "body_sha256": "f9882b5e7c432266a7a371a2300609163aae7116bddd2f1a4b0c0c040d22f29f"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/91-termination-of-states-of-exception.md",
+            "source_sha256": "deaffe96a32f567a92edfc66c15c2e90240f3fb438f33e966331b017119d5669",
+            "body_sha256": "51150f400da54a2e32fd5309267d88f53d6b88db5e8a80d3c83935bc0871c718"
+          },
+          "hu": {
+            "path": "translation/91-termination-of-states-of-exception.md",
+            "source_sha256": "7757a78074ce91f31e6507f643e212869158c23b7c138145e21bbbf7b02abbb0",
+            "body_sha256": "70d9e8c026427127612aaf36fb43190f0adc9645bd74d4fc4c69f059a812ac34"
+          }
+        }
+      ]
+    },
+    "92": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/92-international-law-domestic-order.md",
+            "source_sha256": "b804ade80a6b3205fe9b7d15c6d67ee7fd2850c857ab263c068b6b8246df3723",
+            "body_sha256": "65cb356e21f0bc452abea1004cb589e2bf5dcc50c32b62a9e5b51b4642f691b4"
+          },
+          "hu": {
+            "path": "translation/92-international-law-domestic-order.md",
+            "source_sha256": "33bc52b23941ee81c06150caabcad14f084e41155c64622dd112d9557ec3642a",
+            "body_sha256": "d79a19633b55c0c186ea2324b95d6d0a7a1fa5ac7dc656afb8944e3876ac222a"
+          }
+        }
+      ]
+    },
+    "93": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/93-international-treaties.md",
+            "source_sha256": "63d3286c331505861f9d63d24791055901dd0dcf86410a4dd28454ed52cdcf08",
+            "body_sha256": "404d6c595ffa9c3f6d4f689cf6d388e2f0b435e3502e8eae98579bc19d568bd8"
+          },
+          "hu": {
+            "path": "translation/93-international-treaties.md",
+            "source_sha256": "c3bfc11d879ff8ff95da207cd89b1416edb7e92dee1da468119495abad5097ef",
+            "body_sha256": "26aca5a0de70b4deb7fe744b11cdba51741c89241c04325da7a5828fa938cf1f"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/93-international-treaties.md",
+            "source_sha256": "17a5205b64df67179cbae278a522ac9bb6dda835b32c96bb91855334b0da6560",
+            "body_sha256": "e27a8181191d25a54bbc8edeece53f2a89fd72c2210c22b72d4a231682525dbd"
+          },
+          "hu": {
+            "path": "translation/93-international-treaties.md",
+            "source_sha256": "779767c2c12cc2cbcf0eaffd868f03d0ab98ef066bc55306e00a35adc1e3df43",
+            "body_sha256": "94c5aec135963c88b7a3943b51f1f481e4a6137c130817cf13e4e25ede91b70a"
+          }
+        }
+      ]
+    },
+    "94": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/94-european-union-membership.md",
+            "source_sha256": "1d7a015fc564872caf1527778e332ba47ce195296006856b041629b4d645eda0",
+            "body_sha256": "c0e847fff90c41a19980a10308439b24f37d26067e14fdef7b7d6ae3581a47f9"
+          },
+          "hu": {
+            "path": "translation/94-european-union-membership.md",
+            "source_sha256": "ecbbca9be516c4fb37564af40af5ccd3389c2a73df5dbd6d31d0965d33193409",
+            "body_sha256": "cb57c256758f61d9b473612b9109c2244368a3811f0cc7d91cc0e46e2d9e6e70"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/94-european-union-membership.md",
+            "source_sha256": "31bbf1a73761871ff1bbdef4facda12887ae6ddbc25994bf622d6e1645f4f842",
+            "body_sha256": "c0e847fff90c41a19980a10308439b24f37d26067e14fdef7b7d6ae3581a47f9"
+          },
+          "hu": {
+            "path": "translation/94-european-union-membership.md",
+            "source_sha256": "e6551661c65f68e427efcff3be4a0e33cb7caa3b03a1bdba18bbab1e2dd11472",
+            "body_sha256": "cb57c256758f61d9b473612b9109c2244368a3811f0cc7d91cc0e46e2d9e6e70"
+          }
+        }
+      ]
+    },
+    "95": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/95-international-cooperation.md",
+            "source_sha256": "09c308610018f6fe6243665cc310ce311c3c39aab0536c930d0b2fff2fc5b9f3",
+            "body_sha256": "85f919b3769e8a0eae02f6591d4b332ccbc44bae3d37ff2e3ea16c1ba7f7efe9"
+          },
+          "hu": {
+            "path": "translation/95-international-cooperation.md",
+            "source_sha256": "d05de747dd8d575c830416a918b931a12668494f8b68424aa14ceab4d6131365",
+            "body_sha256": "952e7cf779f4a01a8c8715238973f62d2028f91f27a43ff62892a6eee0315348"
+          }
+        }
+      ]
+    },
+    "96": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/96-amendment-procedure.md",
+            "source_sha256": "8a6ae80d4a443a9faee4906a3a76347b301a208c86b32875fcbbf5b6bf6231da",
+            "body_sha256": "13569c9ca74603eb55e29ef8928c78493bdeb9987cec6855b0267ce30620f381"
+          },
+          "hu": {
+            "path": "translation/96-amendment-procedure.md",
+            "source_sha256": "2c04bcdf57ba2e996938badbe16bffd797b343b51303d6a11bc2573514ba71b9",
+            "body_sha256": "7b95c247e37c8beec1a3f1246dacf5ca5a496a1a8587283348c69f4d691c67bf"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final rights/emergency review agent",
+          "note": "Compared current English and Hungarian actors, scope, duties, thresholds, exceptions and coupled procedures. See research/reviews/final-rights-emergency-review-2026-09-17.md, rights-scenarios-2026-09-15.md and promulgation-scenarios-2026-09-15.md. Model-assisted semantic review, not independent legal or native proofreading; source register retains its bounded verification status.",
+          "en": {
+            "path": "articles/96-amendment-procedure.md",
+            "source_sha256": "046233a964406b4aaa02db9212e627563bc579d79126719fae100e610579f4e4",
+            "body_sha256": "418f5866b6ee38bccac801e35766bedf28d545b1f0ba07ec90cf94686b8573ba"
+          },
+          "hu": {
+            "path": "translation/96-amendment-procedure.md",
+            "source_sha256": "583b52aa8ef9d2fecdd882ddbc0df621ba790afaab740001ee5f0d20d706047f",
+            "body_sha256": "ef4b4b1e295592d9fa929ba50546e4a3502fd6b449fa86d84f749ad0e403b989"
+          }
+        }
+      ]
+    },
+    "97": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/97-material-limits-on-amendment.md",
+            "source_sha256": "968adf85fc10cefc0678d248152c546a28b87a04c4c36e328b742dba3d6a5521",
+            "body_sha256": "7290b6bf86de3ced07c4424b1f63e6a5712acb731187f5944ac790e48c61117d"
+          },
+          "hu": {
+            "path": "translation/97-material-limits-on-amendment.md",
+            "source_sha256": "650629251b74271159e024a24a5bc246ec8601331bfd1e4c3f547e015d2c1692",
+            "body_sha256": "30c94db0057a741bec5d3724012ee255d38963b46bdb6722cc3c9bc001881fad"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/97-material-limits-on-amendment.md",
+            "source_sha256": "6e6acf148b2cd529bc1e3cdfb459533812c5cd8cb0e2516cf715a383be1a74a6",
+            "body_sha256": "7290b6bf86de3ced07c4424b1f63e6a5712acb731187f5944ac790e48c61117d"
+          },
+          "hu": {
+            "path": "translation/97-material-limits-on-amendment.md",
+            "source_sha256": "9087fc4b02b953fafa6c007e48748ef7c41c972fe9412806afdfd73c9ac59300",
+            "body_sha256": "30c94db0057a741bec5d3724012ee255d38963b46bdb6722cc3c9bc001881fad"
+          }
+        }
+      ]
+    },
+    "98": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/98-entry-into-force-and-repeal.md",
+            "source_sha256": "a17a05722c31e95269b814dddd673505226e78ed17059de7017db88829518db1",
+            "body_sha256": "567bd643e4c5269f7e5ba10ff57e7050ebe319ba5732e4a6897e22438ce61a05"
+          },
+          "hu": {
+            "path": "translation/98-entry-into-force-and-repeal.md",
+            "source_sha256": "0f6ff8c28a68a0dd421034c41edd2d94a1627ef4d8be723a3d3d91b5dd99f105",
+            "body_sha256": "feaea24381571e36365319c775c03ee556188cde2ce5160d79162781d6964fb6"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/98-entry-into-force-and-repeal.md",
+            "source_sha256": "ff6a1d01b786d91a135b908842a46136beb05bad4c0d8266a19b6c3314f1bccd",
+            "body_sha256": "567bd643e4c5269f7e5ba10ff57e7050ebe319ba5732e4a6897e22438ce61a05"
+          },
+          "hu": {
+            "path": "translation/98-entry-into-force-and-repeal.md",
+            "source_sha256": "357c12f47de80ae259253cebbc2569e683fe7668f014d4bd68b09d349a3d0370",
+            "body_sha256": "feaea24381571e36365319c775c03ee556188cde2ce5160d79162781d6964fb6"
+          }
+        }
+      ]
+    },
+    "99": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/99-continuity-of-legislation.md",
+            "source_sha256": "e098a440fffd27b7da2c06c5a670b5fe5034dfb8cf0b56adfa7365474227baba",
+            "body_sha256": "dfd72f43fa76d3bca4ef3018259ac6d621a44e2c1faa5d1b8f41aa31b4ae7a89"
+          },
+          "hu": {
+            "path": "translation/99-continuity-of-legislation.md",
+            "source_sha256": "eb06376b2d3bfff5201be4862bbc45aa6cbb359ddac2f9270aedd8e514a573ad",
+            "body_sha256": "7e3e2765cc8637cf14f3f16175d055b8f99450bd420cec0eee5f6e7b0c9661e5"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/99-continuity-of-legislation.md",
+            "source_sha256": "3df13ca352c90007bb9e2a06e8c9158f3a509b7f3810d09006604b1b35367cb3",
+            "body_sha256": "dfd72f43fa76d3bca4ef3018259ac6d621a44e2c1faa5d1b8f41aa31b4ae7a89"
+          },
+          "hu": {
+            "path": "translation/99-continuity-of-legislation.md",
+            "source_sha256": "a32727635f4ca930d9b30648796e0b126b29279f9330963f048712b86747b26b",
+            "body_sha256": "7e3e2765cc8637cf14f3f16175d055b8f99450bd420cec0eee5f6e7b0c9661e5"
+          }
+        }
+      ]
+    },
+    "100": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/100-continuity-of-institutions.md",
+            "source_sha256": "02d224dfbd02a91ef912615bbc8d0b7a50ee5ae12358b50f42a50d8a98cbe90f",
+            "body_sha256": "eb03b7e635ec9d627f04d99c79426e28bbb056ea1a666a7e6abae6291cf6ad09"
+          },
+          "hu": {
+            "path": "translation/100-continuity-of-institutions.md",
+            "source_sha256": "9c08f0d331d7ab1d179869579e40015aa828f40c503d3089ac796962329ccc44",
+            "body_sha256": "71553818e03cd044dee73afdb32cad1831cb54a328bd0c1e936ee1fd4b320796"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex integrating editor and final lifecycle/remedies review agent",
+          "note": "Current paired texts rechecked after all three reported lifecycle defects were repaired. Actors, clocks, succession, standing, hierarchy and translation compared; see research/reviews/final-lifecycle-review-2026-09-17.md. Model-assisted bounded review, not independent legal or native proofreading or certification of all comparative sources.",
+          "en": {
+            "path": "articles/100-continuity-of-institutions.md",
+            "source_sha256": "58ab353efeadbff7705360519c7c5cc68570088bd215a1ded56d70e243a42e91",
+            "body_sha256": "075fa90a729a0ded3f2b545c92c92afd56ebde5ab7b2a16816c7a0f286a2a742"
+          },
+          "hu": {
+            "path": "translation/100-continuity-of-institutions.md",
+            "source_sha256": "d6db0647be3fa345618cfb7bde0cd0951813230aeeeaf358d75dd54a73c855a2",
+            "body_sha256": "bf5e194fb90990e771e88bb54c2964802111110b4772519b6823034c11dc0fea"
+          }
+        }
+      ]
+    },
+    "101": {
+      "revisions": [
+        {
+          "recorded_at": "2026-09-15T01:57:18+00:00",
+          "kind": "baseline-import",
+          "reviewer": "Mechanical import of existing committed draft",
+          "note": "Baseline import, not new semantic/native review. Existing hu-v2 status is preserved; final native proofreading remains pending.",
+          "en": {
+            "path": "articles/101-transitional-measures.md",
+            "source_sha256": "58d668603963630485d4b1b09c93c0f6a03034da65647ab6d1e66eead16d5d59",
+            "body_sha256": "a97aa4f80cf59b3cbc9de9eebd2a0ae9777e21c8f228fff9cc73cdadf15d16e0"
+          },
+          "hu": {
+            "path": "translation/101-transitional-measures.md",
+            "source_sha256": "380de11390fe0e7c139be8fb03dd10f09e869cf212fedfd13fcda0b37538cc29",
+            "body_sha256": "d09b483ee1f4da88d314f9c1518e89bbd3084859b00a8a245cad7de60cfcf656"
+          }
+        },
+        {
+          "recorded_at": "2026-09-17T15:57:51+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex integrating editor",
+          "note": "Inspected focused source-pinpoint/rationale repairs and derived inbound references; source/reference metadata is identical in both languages and both bodies are unchanged from the preceding recorded pair. See research/reviews/source-provenance-register-2026-09-14.md and DECISIONS September entries. No new body review or blanket provenance certification is claimed.",
+          "en": {
+            "path": "articles/101-transitional-measures.md",
+            "source_sha256": "07f28e339f6c1e7dc361692018981dab7ddd6b4eb8de631b417e59ccb35b27b6",
+            "body_sha256": "a97aa4f80cf59b3cbc9de9eebd2a0ae9777e21c8f228fff9cc73cdadf15d16e0"
+          },
+          "hu": {
+            "path": "translation/101-transitional-measures.md",
+            "source_sha256": "a5b722cdd9a762d1a6050f57d1f29145c312568faea802012215e7f015b8664f",
+            "body_sha256": "d09b483ee1f4da88d314f9c1518e89bbd3084859b00a8a245cad7de60cfcf656"
+          }
+        }
+      ]
+    }
+  }
+}

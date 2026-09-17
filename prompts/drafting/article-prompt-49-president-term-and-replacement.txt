@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 49: Term and replacement of the President** of the proposed Hungarian constitution.
 
-This article belongs to Part VI — The President of the Republic. Current file status: **draft-v1**
+This article belongs to Part VI — The President of the Republic. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,9 @@ This article belongs to Part VI — The President of the Republic. Current file 
     - `research/topics/the-executive-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/40-*.md` (Article 40)
+    - `articles/48-*.md` (Article 48)
+    - `articles/52-*.md` (Article 52)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -46,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The President may be re-elected once. In case of vacancy or incapacity, the Speaker of the National Assembly exercises the President's functions until a new President is elected or the incapacity ceases.
+> The President may be re-elected once. The term begins on taking office under Article 48 and ends after five years, without holdover. The Speaker acts until a successor takes office on vacancy/expiry, or during Court-determined incapacity or suspension under Article 52. The acting President relinquishes parliamentary duties to a designated Deputy Speaker; further deputies provide separate presidential and parliamentary replacement if the Speaker cannot act.
 
 ### Drafting instructions
 
@@ -67,9 +69,9 @@ primary_sources:
     why: continuity through acting president
 hungarian_baseline_used: full
 durability: two-term cap 81% of EU republics; no peer weakened a term limit post-1990 (topic 06)
-references_articles: []
-referenced_by_articles: [48]
-status: draft-v1
+references_articles: [40, 48, 52]
+referenced_by_articles: [48, 52]
+status: draft-v2
 ---
 ```
 

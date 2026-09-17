@@ -15,7 +15,7 @@ references_articles: [19]
 referenced_by_articles: [19]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v2
+translation_status: hu-v3
 ---
 
 ## 27. cikk — A munkához való jog és a méltányos munkafeltételek
@@ -24,7 +24,7 @@ translation_status: hu-v2
 19. cikk szerint, valamint a méltányos és biztonságos munkafeltételekhez.
 
 (2) Minden munkavállalónak joga van az igazságos díjazáshoz, a pihenéshez és
-a szabadidőhöz, valamint az indokolatlan elbocsátással szembeni védelemhez, a
+a szabadidőhöz, valamint az indokolatlan vagy tisztességtelen elbocsátással szembeni védelemhez, a
 törvényben meghatározott feltételek szerint.
 
 (3) Az Állam előmozdítja a teljes és termelékeny foglalkoztatást.

@@ -15,15 +15,15 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v2
+translation_status: hu-v3
 ---
 
 ## 28. cikk — A szociális biztonsághoz való jog
 
 (1) Az Állam fenntartja a szociális biztonság rendszerét.
 
-(2) A rendszer kiterjed legalább az öregségre, a rokkantságra, a betegségre,
-a gyermekvállalásra és a munkanélküliségre.
+(2) A rendszer kiterjed legalább az öregségre, a fogyatékosságra, a betegségre,
+a szülőségre és a munkanélküliségre.
 
 (3) A rendszer feltételeit törvény határozza meg; e feltételek a szolidaritás
 és az egyéni hozzájárulás elvét tükrözik.

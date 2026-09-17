@@ -4,8 +4,9 @@ title: Effects of decisions of the Constitutional Court
 part: IX — The Constitutional Court
 primary_sources:
   - country: DE
-    article: 94(2)
-    why: binding effect on all authorities
+    article: "94(4) (post-2024 Basic Law)"
+    why: "binding effect on constitutional organs, courts and authorities"
+    url: https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html
   - country: ES
     article: 164
     why: clear distinction between general and inter partes effect

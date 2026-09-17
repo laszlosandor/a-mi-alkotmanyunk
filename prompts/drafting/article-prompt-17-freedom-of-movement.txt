@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 17: Freedom of movement and residence** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v1**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -34,8 +34,9 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 11: movement, residence, and entry/exit
+- DE, Article 11: internal movement and residence; extension beyond German citizens is a drafting choice
 - PL, Article 52: freedom of movement plus right to leave and return
+- ECHR, Article Protocol 4 Articles 2, 3(2): everyone may leave; citizens may not be deprived of entry
 
 ### Hungarian baseline use
 
@@ -46,7 +47,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Every person lawfully present in Hungary has the right to move freely and choose residence. Every Hungarian citizen has the right to leave the country and to return.
+> Everyone lawfully present in Hungary may move and choose residence freely; everyone may leave Hungary. Hungarian citizens may enter and return and may not be deprived of that right. Only domestic movement/residence and exit are subject to Article 24 limits.
 
 ### Drafting instructions
 
@@ -61,15 +62,18 @@ part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
     article: 11
-    why: movement, residence, and entry/exit
+    why: internal movement and residence; extension beyond German citizens is a drafting choice
   - country: PL
     article: 52
     why: freedom of movement plus right to leave and return
+  - country: ECHR
+    article: Protocol 4 Articles 2, 3(2)
+    why: everyone may leave; citizens may not be deprived of entry
 hungarian_baseline_used: full
-durability: Mainstream durable; no-extradition limit 61% EUw distinctively EU (topic 02)
+durability: Mainstream movement and residence framework (topic 02); exit and entry safeguards follow ECHR Protocol 4
 references_articles: [24]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 

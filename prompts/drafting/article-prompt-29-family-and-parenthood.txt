@@ -35,7 +35,7 @@ This article belongs to Part III — Social, Economic, and Cultural Rights. Curr
 ### Primary source constitutions (per SKELETON.md)
 
 - DE, Article 6: marriage, family, parenthood under special protection
-- PL, Article 18: protection of family without exclusive definition
+- PL, Article 18: family and parenthood protection adapted; the source defines marriage as a man-woman union, which this draft does not adopt
 
 ### Hungarian baseline use
 
@@ -64,9 +64,9 @@ primary_sources:
     why: marriage, family, parenthood under special protection
   - country: PL
     article: 18
-    why: protection of family without exclusive definition
+    why: family and parenthood protection adapted; the source defines marriage as a man-woman union, which this draft does not adopt
 hungarian_baseline_used: full
-durability: definition uncodeable; protect-without-defining is the abuse-resistance core; no EU peer defines marriage in text (topic 03)
+durability: "family protection has peer support; definitions vary, including explicit marriage definitions in some EU constitutions; this draft deliberately leaves forms to law (topic 03, September errata)"
 references_articles: [30]
 referenced_by_articles: [30]
 status: draft-v1

@@ -25,6 +25,8 @@ NAMES = {
     "ECHR": "European Convention on Human Rights",
     "EU CFR": "EU Charter of Fundamental Rights",
     "EU GDPR": "EU General Data Protection Regulation",
+    "ICCPR": "International Covenant on Civil and Political Rights",
+    "EU TFEU": "Treaty on the Functioning of the European Union",
 }
 
 HEADER = """\

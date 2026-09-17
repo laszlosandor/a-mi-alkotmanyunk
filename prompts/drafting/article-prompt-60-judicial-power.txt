@@ -40,6 +40,7 @@ This article belongs to Part VIII — The Judiciary. Current file status: **draf
 
 - DE, Article 92, 97: judicial power vested in courts; judicial independence
 - IT, Article 101-104: judges subject only to the law; autonomous order
+- SE, Article Instrument of Government Ch. 11 Art. 3: functional independence — no outside direction of individual cases or case allocation
 
 ### Hungarian baseline use
 
@@ -69,6 +70,9 @@ primary_sources:
   - country: IT
     article: 101-104
     why: judges subject only to the law; autonomous order
+  - country: SE
+    article: Instrument of Government Ch. 11 Art. 3
+    why: functional independence — no outside direction of individual cases or case allocation
 hungarian_baseline_used: full
 durability: JUDIND 80% EUw, +85 additions, no amendment removal ever; the functional limb (case allocation) uncoded (topics 04/07)
 references_articles: [61, 62, 63]

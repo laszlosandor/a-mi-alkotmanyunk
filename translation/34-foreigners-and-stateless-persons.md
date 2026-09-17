@@ -4,8 +4,8 @@ title: Foreigners and stateless persons
 part: IV — Duties and Citizenship
 primary_sources:
   - country: DE
-    article: 16a
-    why: clear rules on residence and protection
+    article: "16a"
+    why: "asylum background for the Article 35 cross-reference, not a source for a general residence right"
   - country: ES
     article: 13
     why: foreigners enjoy public freedoms under treaty and law

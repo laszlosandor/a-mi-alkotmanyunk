@@ -15,6 +15,8 @@ import re
 import sys
 from pathlib import Path
 
+from constitution_tools import load_units, scalar, split_frontmatter, unit_key
+
 ROOT = Path(__file__).resolve().parent.parent
 ARTICLES = ROOT / "articles"
 TRANSLATION = ROOT / "translation"
@@ -75,49 +77,55 @@ def sort_key(path: Path):
     return (int(m.group(1)), m.group(2))
 
 
-def split_frontmatter(text: str, name: str):
-    parts = text.split("---", 2)
-    if len(parts) < 3:
-        sys.exit(f"missing frontmatter in {name}")
-    return parts[1], parts[2].strip()
+def render_master(root=ROOT, hu=False):
+    """Build the exact master in memory. Validation is read-only and complete."""
+    src = root / ("translation" if hu else "articles")
+    header = HEADER_HU if hu else HEADER
+    units = load_units(src)
+    chunks = [header]
+    current_part = None
+    for number in sorted(units, key=unit_key):
+        unit = units[number]
+        f, fm, body = unit["path"], unit["fm"], unit["body"]
+        part = scalar(fm, "part")
+        # Demote article headings so Parts sit above them; the Preamble's
+        # own heading stays at part level.
+        if part != "Preamble":
+            body = re.sub(r"^## ", "### ", body, flags=re.M)
+        if part and part != current_part and part != "Preamble":
+            if hu:
+                hu_part = PARTS_HU.get(part)
+                if not hu_part:
+                    raise ValueError(f"no Hungarian part name for {part!r} ({f.name})")
+                chunks.append(f"\n## {hu_part}\n")
+            else:
+                chunks.append(f"\n## Part {part}\n")
+            current_part = part
+        chunks.append("\n" + body + "\n")
+
+    return "\n".join(chunks)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hu", action="store_true",
                     help="assemble alkotmany.md from translation/ instead")
+    ap.add_argument("--check", action="store_true",
+                    help="compare the entire generated master without writing it")
+    ap.add_argument("--root", type=Path, default=ROOT, help=argparse.SUPPRESS)
     args = ap.parse_args()
-
-    src, out, header = (TRANSLATION, OUT_HU, HEADER_HU) if args.hu \
-        else (ARTICLES, OUT, HEADER)
-    files = sorted((f for f in src.glob("*.md") if f.name != "README.md"),
-                   key=sort_key)
-    if not files:
-        sys.exit("no articles found")
-
-    chunks = [header]
-    current_part = None
-    for f in files:
-        fm, body = split_frontmatter(f.read_text(encoding="utf-8"), f.name)
-        m = re.search(r"^part:\s*(.+)$", fm, re.M)
-        part = m.group(1).strip().strip('"') if m else None
-        # Demote article headings so Parts sit above them; the Preamble's
-        # own heading stays at part level.
-        if part != "Preamble":
-            body = re.sub(r"^## ", "### ", body, flags=re.M)
-        if part and part != current_part and part != "Preamble":
-            if args.hu:
-                hu = PARTS_HU.get(part)
-                if not hu:
-                    sys.exit(f"no Hungarian part name for {part!r} ({f.name})")
-                chunks.append(f"\n## {hu}\n")
-            else:
-                chunks.append(f"\n## Part {part}\n")
-            current_part = part
-        chunks.append("\n" + body + "\n")
-
-    out.write_text("\n".join(chunks), encoding="utf-8")
-    print(f"Assembled {len(files)} units into {out.relative_to(ROOT)}")
+    out = args.root / ("alkotmany.md" if args.hu else "constitution.md")
+    try:
+        expected = render_master(args.root, args.hu)
+    except ValueError as error:
+        sys.exit(str(error))
+    if args.check:
+        if not out.exists() or out.read_text(encoding="utf-8") != expected:
+            sys.exit(f"{out.name}: differs from the complete generated content; regenerate it")
+        print(f"clean: {out.name} exactly matches all 102 source units")
+    else:
+        out.write_text(expected, encoding="utf-8")
+        print(f"Assembled 102 units into {out.name}")
 
 
 if __name__ == "__main__":

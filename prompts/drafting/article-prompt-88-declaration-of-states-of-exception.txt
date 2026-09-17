@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 88: Declaration of states of exception** of the proposed Hungarian constitution.
 
-This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v2**
+This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -36,8 +36,9 @@ This article belongs to Part XIV — National Defence and Emergency Powers. Curr
 
 ### Primary source constitutions (per SKELETON.md)
 
-- ES, Article 116: three-tier model (alarm / exception / siege) — directly adopted
-- DE, Article 80a, 115a, 115c-115k: graduated parliamentary controls; Joint Committee design as fall-back; non-derogable rights floor
+- ES, Article 116: three-tier emergency structure, adapted with a parliamentary two-thirds requirement
+- DE, Article 80a, 115a, 115c-115k: graduated parliamentary safeguards; the Joint Committee mechanism is not borrowed
+- CZ, Article Constitutional Act 110/1998, Art. 5: declaration must state grounds, territory, and duration (specificity rule)
 
 ### Hungarian baseline use
 
@@ -47,7 +48,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The National Assembly may declare a state of war, a state of emergency, or a state of natural disaster, each defined by a cardinal Act. Declarations require a two-thirds majority of the members of the National Assembly. Where the Speaker certifies that the National Assembly cannot be convened in time, the President may declare a temporary state of exception, which lapses unless confirmed within fifteen days by the same two-thirds majority.
+> The National Assembly declares a state of war, emergency, or natural disaster by two-thirds of all members. A cardinal Act defines categories; all require a grave danger beyond adequate ordinary powers, and natural disaster concerns natural events. Grounds, proportionate territory and duration are stated. If the Assembly cannot meet in time, the President may declare temporarily on Speaker certification; a predesignated Deputy Speaker certifies when the Speaker acts as President. Parliamentary confirmation is due within fifteen days; substantially identical temporary declarations cannot be renewed or repeated without confirmation. Articles 89–91 govern powers, review and termination.
 
 ### Drafting instructions
 
@@ -62,15 +63,18 @@ part: XIV — National Defence and Emergency Powers
 primary_sources:
   - country: ES
     article: 116
-    why: three-tier model (alarm / exception / siege) — directly adopted
+    why: three-tier emergency structure, adapted with a parliamentary two-thirds requirement
   - country: DE
     article: 80a, 115a, 115c-115k
-    why: graduated parliamentary controls; Joint Committee design as fall-back; non-derogable rights floor
+    why: graduated parliamentary safeguards; the Joint Committee mechanism is not borrowed
+  - country: CZ
+    article: Constitutional Act 110/1998, Art. 5
+    why: declaration must state grounds, territory, and duration (specificity rule)
 hungarian_baseline_used: partial
 durability: EM 81% EUw; legislative involvement 60% EUw / 76% of EU regimes; the flat 2/3 threshold is stricter than any coded peer, deliberate (topic 10)
 references_articles: [89, 90, 91]
-referenced_by_articles: [24, 43, 50, 58, 87, 89, 96, 101]
-status: draft-v2
+referenced_by_articles: [24, 43, 50, 58, 87, 89, 91, 96, 101]
+status: draft-v3
 ---
 ```
 

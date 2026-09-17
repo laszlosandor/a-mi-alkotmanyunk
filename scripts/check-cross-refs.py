@@ -7,7 +7,7 @@ Layers (all read-only by default):
   2. dangling targets: every referenced article exists as a drafted file;
   3. inbound regeneration: `referenced_by_articles` matches the inbound set
      derived from all `references_articles` (outbound is authoritative);
-  4. master document: constitution.md contains every article heading;
+  4. master documents: both complete generated files match their sources;
   5. SKELETON sync: each SKELETON block's cross_refs_out/in equals the
      article frontmatter's references/referenced_by;
   6. CROSS-REFS.md tables: outbound rows equal the frontmatter out-edges;
@@ -21,12 +21,15 @@ Layers (all read-only by default):
      file's current status (stale = re-verify); translation_status matches
      hu-vN/hu-final; the Hungarian heading is present; the sequence of
      line-start paragraph/item markers mirrors the English exactly.
-     Untranslated articles are not findings while the phase is running.
+     Exactly Preamble + Articles 1–101 must exist uniquely in both languages.
+ 10. Hungarian prose references and both frontmatter reference lists mirror
+     the English reference graph (including shared-noun lists and ranges);
+ 11. the bilingual revision ledger matches the full source and body hashes
+     of both language versions. This records review coverage, not meaning.
 
-With --write, regenerates the derived data from the authoritative
-out-edges: article `referenced_by_articles`, SKELETON `cross_refs_in`, and
-the CROSS-REFS.md inbound table (outbound rows are reported, not rewritten,
-because their "nature" prose is hand-written).
+With --write, regenerates article `referenced_by_articles` in both languages
+from English out-edges. SKELETON and CROSS-REFS remain reported, not rewritten.
+Regenerate masters and review the metadata changes before recording new hashes.
 
 Exit code 0 = clean; 1 = findings printed.
 """
@@ -35,6 +38,12 @@ import argparse
 import re
 import sys
 from pathlib import Path
+from importlib import import_module
+
+from constitution_tools import load_units, prose_references, split_frontmatter
+from bilingual_revisions import check_ledger
+
+render_master = import_module("assemble-constitution").render_master
 
 ROOT = Path(__file__).resolve().parent.parent
 ARTICLES = ROOT / "articles"
@@ -60,15 +69,9 @@ def fm_list(fm, key):
 
 def parse_article(path: Path):
     text = path.read_text(encoding="utf-8")
-    fm, body = text.split("---", 2)[1], text.split("---", 2)[2]
+    fm, body = split_frontmatter(text, path.name)
     num = norm(re.search(r"^article:\s*(.+)$", fm, re.M).group(1))
-    body_clean = re.sub(r"(\d+[a-z]?)\(\d+\)", r"\1", body)
-    prose = set()
-    for m in re.finditer(
-        r"Articles?\s+(\d+[a-z]?(?:(?:,\s+|,?\s+and\s+)\d+[a-z]?)*)", body_clean
-    ):
-        prose.update(re.findall(r"\d+[a-z]?", m.group(1)))
-    prose.discard(num)
+    prose = prose_references(body, own_unit=num)
     status = re.search(r"^status:\s*(.+)$", fm, re.M)
     baseline = re.search(r"^hungarian_baseline_used:\s*(.+)$", fm, re.M)
     durability = re.search(r"^durability:\s*(.+)$", fm, re.M)
@@ -117,15 +120,31 @@ def parse_crossrefs_tables():
 
 
 def main():
+    global ROOT, ARTICLES, TRANSLATION, MASTER, SKELETON, CROSSREFS, GLOSSARY
     ap = argparse.ArgumentParser()
     ap.add_argument("--write", action="store_true",
                     help="regenerate derived inbound data from out-edges")
+    ap.add_argument("--root", type=Path, default=ROOT, help=argparse.SUPPRESS)
     args = ap.parse_args()
+    ROOT = args.root.resolve()
+    ARTICLES, TRANSLATION = ROOT / "articles", ROOT / "translation"
+    MASTER = ROOT / "constitution.md"
+    SKELETON, CROSSREFS, GLOSSARY = (ROOT / "research" / name for name in
+                                   ("SKELETON.md", "CROSS-REFS.md", "GLOSSARY.md"))
 
     findings = []
+    try:
+        en_units = load_units(ARTICLES)
+        hu_units = load_units(TRANSLATION)
+    except ValueError as error:
+        sys.exit(str(error))
     arts = {}
-    for p in sorted(ARTICLES.glob("*.md")):
-        a = parse_article(p)
+    for unit in en_units.values():
+        p = unit["path"]
+        try:
+            a = parse_article(p)
+        except ValueError as error:
+            sys.exit("{}: {}".format(p.name, error))
         a["path"] = p
         arts[a["num"]] = a
     nums = set(arts)
@@ -151,14 +170,14 @@ def main():
                             f"!= derived inbound {sorted(derived_in[n])}")
 
     # Layer 4
-    if MASTER.exists():
-        master = MASTER.read_text(encoding="utf-8")
-        for num in nums:
-            tag = "## Preamble" if num == "Preamble" else f"### Article {num} —"
-            if tag not in master:
-                findings.append(f"constitution.md: missing {tag}")
-    else:
-        findings.append("constitution.md missing")
+    for hu, name in ((False, "constitution.md"), (True, "alkotmany.md")):
+        master = ROOT / name
+        try:
+            expected = render_master(ROOT, hu)
+            if not master.exists() or master.read_text(encoding="utf-8") != expected:
+                findings.append(f"{name}: differs from complete generated content; regenerate the master")
+        except ValueError as error:
+            findings.append(f"{name}: {error}")
 
     # Layer 5
     skel = parse_skeleton()
@@ -227,7 +246,7 @@ def main():
     def body_markers(body):
         return [m.group(1) for m in re.finditer(r"^\((\d+|[a-z])\)", body, re.M)]
 
-    tr_files = [p for p in sorted(TRANSLATION.glob("*.md")) if p.name != "README.md"]
+    tr_files = [unit["path"] for unit in hu_units.values()]
     for p in tr_files:
         rel = f"translation/{p.name}"
         if not (ARTICLES / p.name).exists():
@@ -244,6 +263,17 @@ def main():
         if a is None or a["path"].name != p.name:
             findings.append(f"{rel}: article field {num!r} does not match its English file")
             continue
+        hu_out = fm_list(fm, "references_articles")
+        hu_in = fm_list(fm, "referenced_by_articles")
+        try:
+            hu_prose = prose_references(body, language="hu", own_unit=num)
+        except ValueError as error:
+            findings.append(f"{rel}: {error}")
+            hu_prose = set()
+        if hu_prose != hu_out:
+            findings.append(f"{rel}: Hungarian prose refs {sorted(hu_prose)} != frontmatter {sorted(hu_out)}")
+        if hu_out != a["out"] or hu_in != a["inn"]:
+            findings.append(f"{rel}: reference metadata does not mirror English outbound/inbound sets")
         tfrom = re.search(r"^translated_from:\s*(.+)$", fm, re.M)
         tstat = re.search(r"^translation_status:\s*(.+)$", fm, re.M)
         if not tfrom:
@@ -268,29 +298,33 @@ def main():
                             f"position {div} (hu {len(hu_m)} markers {hu_m[:div+1][-3:]}, "
                             f"en {len(en_m)} markers {en_m[:div+1][-3:]})")
 
+    findings.extend(check_ledger(ROOT, en_units, hu_units))
+
     if args.write:
         # Regenerate article referenced_by + SKELETON cross_refs_in.
         for n, a in arts.items():
             want = sorted(derived_in[n], key=lambda x: (len(x), x))
             rendered = "[" + ", ".join(
                 f"'{x}'" if not x.isdigit() else x for x in want) + "]"
-            text = a["path"].read_text(encoding="utf-8")
-            new = re.sub(r"^referenced_by_articles:.*$",
-                         f"referenced_by_articles: {rendered}", text, count=1, flags=re.M)
-            if new != text:
-                a["path"].write_text(new, encoding="utf-8")
-                print(f"wrote referenced_by for {n}")
-        print("--write: article inbound mirrors regenerated; re-run without "
-              "--write and fix SKELETON/CROSS-REFS by hand or rerun this layer.")
+            for path in (a["path"], hu_units[n]["path"]):
+                text = path.read_text(encoding="utf-8")
+                new = re.sub(r"^referenced_by_articles:.*$",
+                             f"referenced_by_articles: {rendered}", text, count=1, flags=re.M)
+                if new != text:
+                    path.write_text(new, encoding="utf-8")
+                    print(f"wrote referenced_by for {path.relative_to(ROOT)}")
+        print("--write: EN/HU inbound mirrors regenerated; re-run without --write. "
+              "SKELETON/CROSS-REFS are not rewritten; review changed metadata and update the bilingual ledger.")
 
     if findings:
         print(f"{len(findings)} finding(s):")
         for f in findings:
             print("  -", f)
         sys.exit(1)
-    print(f"clean: {len(nums)} units, {len(tr_files)} translated; layers 1-9 "
+    print(f"clean: {len(nums)} units, {len(tr_files)} translated; layers 1-11 "
           f"(prose/dangling/inbound/master/SKELETON/CROSS-REFS/GLOSSARY/schema/"
-          f"translation) all consistent")
+          f"translation/Hungarian-refs/source-hashes) all consistent. "
+          "Mechanical consistency does not certify semantic equivalence or native proofreading.")
 
 
 if __name__ == "__main__":

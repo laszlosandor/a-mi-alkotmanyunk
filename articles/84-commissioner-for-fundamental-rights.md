@@ -13,7 +13,7 @@ hungarian_baseline_used: full
 durability: OMBUDS 55% EUw (a floor), net +38, zero genuine peer repeals (topic 14)
 references_articles: []
 referenced_by_articles: [23]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 84 — The Commissioner for Fundamental Rights
@@ -31,6 +31,15 @@ annually to the National Assembly.
 (4) The Commissioner may apply to the Constitutional Court, under the conditions
 set out in law. The law may not subject the application to prior conditions.
 
-(5) The Commissioner remains in office until the successor takes office. Where
-the office has been vacant for one year, election requires a majority of
-three-fifths of all the members.
+(5) The Commissioner whose term expires continues in office until the successor
+takes office, unless the Commissioner resigns or is lawfully removed. Once one year has elapsed since the term expired or an earlier vacancy arose,
+election requires a majority of three-fifths of all the members of the National
+Assembly. Continued service by the incumbent does not postpone that date. The reduced
+threshold applies until a successor takes office.
+
+(6) The law provides for nominations in time for an election before the term
+expires, and within thirty days of an earlier vacancy. The National Assembly
+votes within thirty days of nomination and, after each unsuccessful vote,
+within a further thirty days. The required majority is not reduced further. The law
+provides for the continuity of the office's functions during absence or vacancy,
+without reducing its independence or changing the election rules.

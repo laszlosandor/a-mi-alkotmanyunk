@@ -34,7 +34,7 @@ This article belongs to Part IX — The Constitutional Court. Current file statu
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 94(2): binding effect on all authorities
+- DE, Article 94(4) (post-2024 Basic Law): binding effect on constitutional organs, courts and authorities
 - ES, Article 164: clear distinction between general and inter partes effect
 
 ### Hungarian baseline use
@@ -59,8 +59,8 @@ title: Effects of decisions of the Constitutional Court
 part: IX — The Constitutional Court
 primary_sources:
   - country: DE
-    article: 94(2)
-    why: binding effect on all authorities
+    article: 94(4) (post-2024 Basic Law)
+    why: binding effect on constitutional organs, courts and authorities
   - country: ES
     article: 164
     why: clear distinction between general and inter partes effect

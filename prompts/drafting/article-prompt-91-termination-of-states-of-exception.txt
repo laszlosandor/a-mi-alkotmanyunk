@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 91: Termination of states of exception** of the proposed Hungarian constitution.
 
-This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v3**
+This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,12 +30,13 @@ This article belongs to Part XIV — National Defence and Emergency Powers. Curr
     - `research/topics/emergency-powers-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/88-*.md` (Article 88)
 
 ### Primary source constitutions (per SKELETON.md)
 
 - ES, Article 116(2)-(4): clear durations with renewal procedures
-- PT, Article 19(5): maximum duration and renewal limits
+- PT, Article 19(5): duration and renewal controls; the precise Hungarian time limits are adaptations
+- PL, Article 228(7): Post-emergency electoral recovery and local territorial exception; conditional postponement and the latest voting date are adaptations
 
 ### Hungarian baseline use
 
@@ -45,7 +46,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> A state of exception terminates upon expiry of its term, upon decision of the National Assembly, or when the conditions justifying it cease. No general election, local election, or referendum may be held during a state of exception or within ninety days after its termination; an electoral term expiring in that period is extended until the election is held. Measures taken during a state of exception cease to have effect on its termination, unless specifically continued by law.
+> An exception ends on declared expiry, Assembly decision or disappearance of its grounds; only the Assembly may prolong it under Article 88(2). A declaration alone does not postpone voting. For an Assembly-declared or confirmed exception, two-thirds of all members may postpone only elections that cannot be free and fair, seeking the Election Commission's public assessment and explaining why adaptations would not suffice. Local postponement is territorial; national postponement requires impossibility of the vote as a whole. Once the grounds cease, the postponement ends; a ninety-day preparation period follows, with polling by day 120 and the Election Commission fixing the date within five days. Only affected mandates extend until successors take office. During a temporary declaration the Election Commission may defer unsafe polling to a specified date no later than fifteen days after the original polling date, without repetition on substantially identical grounds or an automatic ninety-day period. Only the affected mandates extend until successors take office. The Constitutional Court reviews both kinds of postponement within five days and may suspend or order protective measures. On annulment it orders an adequate timetable with voting within sixty days and continuity only of the affected mandates until successors take office; a fresh postponement needs new grounds and an Assembly decision. Exceptional measures lapse on termination unless a law, subject to ordinary constitutional limits, continues them.
 
 ### Drafting instructions
 
@@ -63,12 +64,15 @@ primary_sources:
     why: clear durations with renewal procedures
   - country: PT
     article: 19(5)
-    why: maximum duration and renewal limits
+    why: duration and renewal controls; the precise Hungarian time limits are adaptations
+  - country: PL
+    article: 228(7)
+    why: Post-emergency electoral recovery and local territorial exception; conditional postponement and the latest voting date are adaptations
 hungarian_baseline_used: partial
-durability: no-dissolution rule 42% EUw bordering Mainstream (one genuine peer repeal); the electoral moratorium uncoded (PL model) (topic 10)
-references_articles: []
-referenced_by_articles: [43, 88]
-status: draft-v3
+durability: "Election postponement and recovery periods are uncoded design choices; the Polish recovery model is narrowed by necessity, territorial scope, review and a latest voting date (topic 10)."
+references_articles: [88]
+referenced_by_articles: [38, 43, 47, 88]
+status: draft-v4
 ---
 ```
 

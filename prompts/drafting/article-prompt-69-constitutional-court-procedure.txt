@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 69: Procedure and access to the Constitutional Court** of the proposed Hungarian constitution.
 
-This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v2**
+This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,11 +30,13 @@ This article belongs to Part IX — The Constitutional Court. Current file statu
     - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/96-*.md` (Article 96)
+    - `articles/97-*.md` (Article 97)
+    - `articles/99-*.md` (Article 99)
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 93, 94: individual complaint as central feature
+- DE, Article 93(5), 94(1)(4a), 100(1) (post-2024 Basic Law): complaint procedure, individual complaint and judicial referral; the draft standing and interim-relief guarantees are adaptations
 - ES, Article 162-163: standing rules and referral by ordinary judges
 
 ### Hungarian baseline use
@@ -46,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Detailed rules of procedure are set out in a cardinal Act. Every person whose fundamental right has been violated by a final judicial or administrative decision may bring an individual constitutional complaint after exhausting ordinary remedies. Abstract review of a law may be requested by one-fifth of the members of the National Assembly, the President of the Republic, the Government, or the Commissioner for Fundamental Rights; the cardinal Act may widen but not narrow this standing.
+> A cardinal Act regulates Constitutional Court procedure without denying or narrowing the constitutional access floor. Individual complaints cover final judicial/administrative decisions and laws causing direct rights violations without an individual decision, after available and effective ordinary remedies. Abstract standing belongs to one-fifth of all Assembly members, the President, Government and Commissioner; it includes amendment review under Articles 96 and 97. Courts refer laws they consider unconstitutional before deciding validity-dependent cases, preserving Article 99 and EU-law powers. The Court can grant necessary interim protection against serious and irreparable harm; other courts retain theirs.
 
 ### Drafting instructions
 
@@ -60,16 +62,16 @@ title: Procedure and access to the Constitutional Court
 part: IX — The Constitutional Court
 primary_sources:
   - country: DE
-    article: 93, 94
-    why: individual complaint as central feature
+    article: 93(5), 94(1)(4a), 100(1) (post-2024 Basic Law)
+    why: complaint procedure, individual complaint and judicial referral; the draft standing and interim-relief guarantees are adaptations
   - country: ES
     article: 162-163
     why: standing rules and referral by ordinary judges
 hungarian_baseline_used: full
 durability: individual complaint is a coding gap (best proxy 27% EUw; AMPARO misses the Verfassungsbeschwerde); standing floor uncoded (topic 07)
-references_articles: []
+references_articles: [96, 97, 99]
 referenced_by_articles: [43, 68]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

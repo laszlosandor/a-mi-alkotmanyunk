@@ -4,8 +4,8 @@ title: Transitional measures
 part: XVII — Final and Transitional Provisions
 primary_sources:
   - country: PT
-    article: Articles 292-299
-    why: detailed transitional regime
+    article: "290–296 (2005 revision)"
+    why: "general transition structure; does not supply the draft exact deadlines or institutional renewal scheme"
   - country: ES
     article: Transitional Provision 9
     why: staggered first appointments to the Constitutional Court

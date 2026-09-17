@@ -13,9 +13,9 @@ hungarian_baseline_used: full
 durability: countersignature uncoded (zero codebook hits); first-pass governs (topics 04/06)
 references_articles: []
 referenced_by_articles: [50]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 51. cikk — Az ellenjegyzés és a felelősség
@@ -23,19 +23,20 @@ translation_status: hu-v2
 (1) A Köztársasági Elnök intézkedése csak a Miniszterelnök vagy a felelős
 miniszter ellenjegyzésével érvényes.
 
-(2) Nem kell ellenjegyzés a Köztársasági Elnöknek az Alkotmány őreként tett
-intézkedéseihez, amelyek a következők:
+(2) Nem kell ellenjegyzés a Köztársasági Elnök következő intézkedéseihez:
 
-(a) a Miniszterelnök személyére tett javaslat és a Miniszterelnök kinevezése;
+(a) a Miniszterelnök személyére tett javaslat;
 
 (b) az Országgyűlés feloszlatása;
 
-(c) a törvény visszaküldése az Országgyűlésnek vagy megküldése az
-Alkotmánybíróságnak;
+(c) törvény vagy alkotmánymódosítás aláírása és kihirdetése;
 
-(d) az Országgyűlés rendkívüli ülésszakra való összehívása; és
+(d) a törvény visszaküldése az Országgyűlésnek, illetve törvény vagy
+alkotmánymódosítás megküldése az Alkotmánybíróságnak;
 
-(e) az Országgyűléshez intézett beszéd.
+(e) az Országgyűlés rendkívüli ülésszakra való összehívása; és
+
+(f) az Országgyűléshez intézett beszéd.
 
 (3) Az ellenjegyzéssel a Miniszterelnök vagy a felelős miniszter az
 intézkedésért felelősséget vállal az Országgyűlés előtt.

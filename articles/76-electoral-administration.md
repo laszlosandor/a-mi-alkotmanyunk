@@ -4,41 +4,32 @@ title: Electoral administration and constituency delimitation
 part: XI — Elections and Direct Democracy
 primary_sources:
   - country: PT
-    article: 113
-    why: independent electoral commission
+    article: "113(3)(c), (7)"
+    why: "impartial public authorities and judicial electoral review; does not establish the draft commission"
   - country: PL
-    article: 100, 101
-    why: independent administration plus electoral disputes
+    article: "100–101"
+    why: "nomination, statutory procedure and judicial election-validity complaints; not an independent administration model"
   - country: IE
-    article: Constituency Commission Act (statutory floor, constitutionalised)
-    why: independent boundary commission (PLAN §7 watchlist)
-  - country: NL
-    article: 53
-    why: independent constituency design within parliamentary control
+    article: "Electoral Reform Act 2022 §§30(3), 56–59"
+    why: "statutory independent constituency recommendations adapted into a separate constitutional boundary body"
+    url: https://revisedacts.lawreform.ie/eli/2022/act/30/revised/en/html
 hungarian_baseline_used: partial
-durability: constitutional electoral commission Defensible minority (20% EUw vs a 72% leave-to-law majority; zero repeals where adopted, net +29) — deliberate PLAN-7 fix (topic 09)
+durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
 references_articles: [38]
 referenced_by_articles: [43, 75]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 76 — Electoral administration and constituency delimitation
 
-(1) Elections and referenda are administered by an independent National Election
-Commission. Its composition guarantees its independence from political
-authorities, as set out in a cardinal Act.
+(1) Elections and referenda are administered by an independent National Election Commission. Its composition guarantees its independence from political authorities, as set out in a cardinal Act.
 
-(2) Constituency boundaries are drawn by an independent Boundary Commission
-established under the same cardinal Act.
+(2) Constituency boundaries are drawn by an independent Boundary Commission established under the same cardinal Act.
 
-(3) Constituencies are drawn on the basis of equality of the population
-represented and of territorial coherence.
+(3) Constituencies are drawn on the basis of equality of the population represented and of territorial coherence.
 
-(4) A cardinal Act regulating the electoral system under Article 38, including
-constituency boundaries, takes effect no earlier than one year after its
-promulgation. It may not be amended within the twelve months before a general
-election.
+(4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act.
 
-(5) A law regulating local elections takes effect no earlier than one year after
-its promulgation. It may not be amended within the twelve months before a local
-election.
+(5) The same one-year rule applies to changes in laws regulating local elections.
+
+(6) Only the Constitutional Court may authorize an earlier application strictly necessary to remedy an established constitutional violation. Its published decision shall explain the necessity and ensure that the remedy preserves free and fair elections.

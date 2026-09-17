@@ -36,7 +36,7 @@ This article belongs to Part I — Foundational Provisions. Current file status:
 
 ### Primary source constitutions (per SKELETON.md)
 
-- FR, Article 2: consolidated single-article model for symbols, capital, and motto
+- FR, Article 2: symbols, language and motto; the capital is supplied by the other cited models
 - DE, Article 22: short, factual treatment of capital and flag
 - PL, Article 28-29: emblem, colours, anthem, capital in parallel articles
 
@@ -64,7 +64,7 @@ part: I — Foundational Provisions
 primary_sources:
   - country: FR
     article: 2
-    why: consolidated single-article model for symbols, capital, and motto
+    why: symbols, language and motto; the capital is supplied by the other cited models
   - country: DE
     article: 22
     why: short, factual treatment of capital and flag

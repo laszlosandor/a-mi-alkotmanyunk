@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 100: Continuity of institutions and officeholders** of the proposed Hungarian constitution.
 
-This article belongs to Part XVII — Final and Transitional Provisions. Current file status: **draft-v1**
+This article belongs to Part XVII — Final and Transitional Provisions. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -34,8 +34,8 @@ This article belongs to Part XVII — Final and Transitional Provisions. Current
 
 ### Primary source constitutions (per SKELETON.md)
 
-- ES, Article Transitional Provisions: orderly transition of incumbents
-- PT, Article Articles 295-296: phased renewal of officeholders
+- ES, Article Transitional Provision 8: continuity of sitting chambers and government; the general incumbent guarantee is an adaptation
+- PL, Article 238(1): existing constitutional officeholders complete their terms under the prior term rules
 
 ### Hungarian baseline use
 
@@ -45,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Officeholders elected or appointed under prior law continue in office until the expiry of their term or until their successors are designated under this Constitution, whichever is sooner. The procedures of this Constitution apply to all elections and appointments occurring after its entry into force.
+> Prior officeholders complete their terms while constitutionally permitted earlier cessation remains available, including dissolution, loss of confidence, resignation, lawful removal, incapacity and death. Successor selection alone does not end a protected fixed term; restructuring alone cannot terminate it. Transition preserves independence and continuity. After expiry, constitutional replacement/continuity rules apply; all subsequent elections and appointments follow this Constitution.
 
 ### Drafting instructions
 
@@ -59,16 +59,16 @@ title: Continuity of institutions and officeholders
 part: XVII — Final and Transitional Provisions
 primary_sources:
   - country: ES
-    article: Transitional Provisions
-    why: orderly transition of incumbents
-  - country: PT
-    article: Articles 295-296
-    why: phased renewal of officeholders
+    article: Transitional Provision 8
+    why: continuity of sitting chambers and government; the general incumbent guarantee is an adaptation
+  - country: PL
+    article: 238(1)
+    why: existing constitutional officeholders complete their terms under the prior term rules
 hungarian_baseline_used: partial
 durability: officeholder bridging uncoded; continuity-over-renewal chosen deliberately (topic 15)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 

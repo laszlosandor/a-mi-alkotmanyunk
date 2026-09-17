@@ -57,6 +57,7 @@ English structure exactly (same paragraphs, same items). Commit:
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
 | person | személy |
+| conscientious objection | jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadása |
 | fundamental right | alapvető jog |
 | cardinal Act | sarkalatos törvény |
 | ordinary law | törvény |
@@ -88,8 +89,8 @@ title: Citizenship — basic principles
 part: I — Foundational Provisions
 primary_sources:
   - country: DE
-    article: 16
-    why: protection against arbitrary deprivation; extradition limits
+    article: "16(1)"
+    why: "protection against deprivation of citizenship; no extradition rule is borrowed here"
   - country: PL
     article: 34-36
     why: citizenship by descent, naturalization, protection abroad

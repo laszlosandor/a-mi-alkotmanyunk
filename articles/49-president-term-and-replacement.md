@@ -11,16 +11,27 @@ primary_sources:
     why: continuity through acting president
 hungarian_baseline_used: full
 durability: two-term cap 81% of EU republics; no peer weakened a term limit post-1990 (topic 06)
-references_articles: []
-referenced_by_articles: [48]
-status: draft-v1
+references_articles: [40, 48, 52]
+referenced_by_articles: [48, 52]
+status: draft-v2
 ---
 
 ## Article 49 — Term and replacement of the President
 
 (1) The President of the Republic may be re-elected once.
 
-(2) If the office of President falls vacant, or if the President is unable to act,
-the Speaker of the National Assembly exercises the functions of the President. The
-Speaker does so until a new President is elected or the President is again able to
-act.
+(2) The five-year term begins on taking office under Article 48 and ends on its
+expiry. Delay in electing or swearing in a successor does not extend that term.
+
+(3) If the office falls vacant, the Speaker of the National Assembly exercises
+the President's functions until the successor takes office. The same applies
+after normal expiry if the successor has not yet taken office.
+
+(4) During incapacity or suspension determined under Article 52, the Speaker
+exercises the President's functions until that determination ends or a successor
+takes office.
+
+(5) While acting as President, the Speaker does not exercise parliamentary
+functions. The Deputy Speaker designated under Article 40 performs the Speaker's
+duties. If the Speaker is also unable to act as President, that Deputy Speaker
+acts as President and the next Deputy Speaker performs the Speaker's duties.

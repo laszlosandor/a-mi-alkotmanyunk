@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 89: Powers during a state of exception** of the proposed Hungarian constitution.
 
-This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v2**
+This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -47,7 +47,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> During a state of exception, the Government may, on the basis of the cardinal Act provided for in Article 88, take measures necessary to address the emergency, including measures limiting fundamental rights as permitted by Article 24. The non-derogable rights set out in Article 24 may not be suspended. The National Assembly may not be dissolved during a state of exception.
+> During a state of exception declared under Article 88, the Government may take only measures authorized by the cardinal Act, necessary to address its cause and proportionate to its gravity. The Article 24(3) protected rights may not be suspended or their ordinary safeguards relaxed. The National Assembly continues to sit and cannot be dissolved. The Constitutional Court retains review under Article 90.
 
 ### Drafting instructions
 
@@ -70,7 +70,7 @@ hungarian_baseline_used: partial
 durability: EMRIGHTS 69% EUw; removes HU's EMOTHER_3 (0% EU) and EMOTHER_4 (contracting) residues (topic 10)
 references_articles: [24, 88, 90]
 referenced_by_articles: [24, 43, 87, 88]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

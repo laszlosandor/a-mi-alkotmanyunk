@@ -4,8 +4,8 @@ title: Citizenship — basic principles
 part: I — Foundational Provisions
 primary_sources:
   - country: DE
-    article: 16
-    why: protection against arbitrary deprivation; extradition limits
+    article: "16(1)"
+    why: "protection against deprivation of citizenship; no extradition rule is borrowed here"
   - country: PL
     article: 34-36
     why: citizenship by descent, naturalization, protection abroad

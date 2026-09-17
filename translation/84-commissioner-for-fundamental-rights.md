@@ -13,9 +13,9 @@ hungarian_baseline_used: full
 durability: OMBUDS 55% EUw (a floor), net +38, zero genuine peer repeals (topic 14)
 references_articles: []
 referenced_by_articles: [23]
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 84. cikk — Az Alapvető Jogok Biztosa
@@ -34,6 +34,17 @@ Országgyűlésnek.
 feltételek szerint. A törvény az indítványt nem kötheti előzetes
 feltételekhez.
 
-(5) A Biztos utódja hivatalba lépéséig hivatalban marad. Ha a tisztség egy
-éve betöltetlen, az Országgyűlés a Biztost az összes képviselő
-háromötödének szavazatával választja meg.
+(5) A Biztos megbízatási ideje lejárta után utódja hivatalba lépéséig
+hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. A megbízatási idő lejártától vagy a tisztség korábbi megüresedésétől számított
+egy év elteltével a megválasztáshoz az összes országgyűlési képviselő
+háromötödének szavazata szükséges. A tisztségviselő további hivatalban maradása
+nem halasztja el ezt az időpontot. A csökkentett szavazati küszöb az utód
+hivatalba lépéséig alkalmazandó.
+
+(6) A törvény biztosítja, hogy a jelölés a megbízatási idő lejárta előtti
+választáshoz kellő időben, korábbi megüresedés esetén harminc napon belül
+megtörténjen. Az Országgyűlés a jelöléstől számított harminc napon belül
+szavaz. Minden eredménytelen szavazás után újabb harminc napon belül ismét
+szavaz. A szükséges többség tovább nem csökkenthető. A törvény
+távollét vagy megüresedés esetére biztosítja a feladatok folyamatos ellátását,
+a függetlenség csorbítása és a választási szabályok megváltoztatása nélkül.

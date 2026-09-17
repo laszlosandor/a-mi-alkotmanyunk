@@ -35,7 +35,7 @@ This article belongs to Part IX — The Constitutional Court. Current file statu
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 93: comprehensive enumerated jurisdiction
+- DE, Article 94(1)–(3) (post-2024 Basic Law): enumerated jurisdiction and statutory additions
 - ES, Article 161-162: clear list of competences and standing
 
 ### Hungarian baseline use
@@ -61,15 +61,15 @@ title: Jurisdiction of the Constitutional Court
 part: IX — The Constitutional Court
 primary_sources:
   - country: DE
-    article: 93
-    why: comprehensive enumerated jurisdiction
+    article: 94(1)–(3) (post-2024 Basic Law)
+    why: enumerated jurisdiction and statutory additions
   - country: ES
     article: 161-162
     why: clear list of competences and standing
 hungarian_baseline_used: full
 durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
 references_articles: [69, 70]
-referenced_by_articles: [3, 52, 66]
+referenced_by_articles: [3, 42, 52, 66]
 status: draft-v1
 ---
 ```

@@ -36,7 +36,7 @@ This article belongs to Part IV — Duties and Citizenship. Current file status:
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 16a: clear rules on residence and protection
+- DE, Article 16a: asylum background for the Article 35 cross-reference, not a source for a general residence right
 - ES, Article 13: foreigners enjoy public freedoms under treaty and law
 
 ### Hungarian baseline use
@@ -62,7 +62,7 @@ part: IV — Duties and Citizenship
 primary_sources:
   - country: DE
     article: 16a
-    why: clear rules on residence and protection
+    why: asylum background for the Article 35 cross-reference, not a source for a general residence right
   - country: ES
     article: 13
     why: foreigners enjoy public freedoms under treaty and law

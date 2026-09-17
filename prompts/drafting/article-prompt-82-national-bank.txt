@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 82: The National Bank of Hungary** of the proposed Hungarian constitution.
 
-This article belongs to Part XII — Public Finances. Current file status: **draft-v2**
+This article belongs to Part XII — Public Finances. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -37,7 +37,8 @@ This article belongs to Part XII — Public Finances. Current file status: **dra
 ### Primary source constitutions (per SKELETON.md)
 
 - DE, Article 88: central bank with statutory mandate
-- ES, Article 149(1)(11): independence within EU framework
+- ES, Article 149(1)(11): state competence over monetary and credit matters; does not itself establish central-bank independence
+- EU TFEU, Article 123, 130: monetary-financing prohibition and central-bank independence; read with applicable Union-law exceptions
 
 ### Hungarian baseline use
 
@@ -48,7 +49,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The National Bank of Hungary is the central bank of the State. It is independent in the performance of its mandate, which is set out in law in conformity with the obligations of Hungary under European Union law. The Bank may not finance public expenditure.
+> The National Bank of Hungary is the central bank, independent in performing its statutory mandate consistently with EU law. Public-sector credit, direct public-debt purchases and other monetary financing prohibited by EU law are barred, respecting its exceptions. Realized profit distribution remains possible only under law and EU law while preserving financial independence.
 
 ### Drafting instructions
 
@@ -66,12 +67,15 @@ primary_sources:
     why: central bank with statutory mandate
   - country: ES
     article: 149(1)(11)
-    why: independence within EU framework
+    why: state competence over monetary and credit matters; does not itself establish central-bank independence
+  - country: EU TFEU
+    article: 123, 130
+    why: monetary-financing prohibition and central-bank independence; read with applicable Union-law exceptions
 hungarian_baseline_used: full
 durability: BANK 50% EUw and the most durable fiscal cell (net +52, zero removals ever) (topics 13/14)
 references_articles: []
 referenced_by_articles: [79]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

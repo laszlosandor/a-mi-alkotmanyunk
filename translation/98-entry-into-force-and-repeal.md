@@ -4,11 +4,12 @@ title: Entry into force and repeal of the Fundamental Law of 2011
 part: XVII — Final and Transitional Provisions
 primary_sources:
   - country: ES
-    article: Final Provisions
-    why: clear repeal of prior constitutional norms
+    article: "Repealing Provision; Final Provision"
+    why: "distinguishes repeal of inconsistent prior norms from commencement and official publication"
+    url: https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229
   - country: PT
-    article: Final and Transitional Provisions
-    why: phased entry into force
+    article: "296 (2005 revision)"
+    why: "entry into force; the draft delayed commencement window is an adaptation"
 hungarian_baseline_used: partial
 durability: TRANPROV 73% EUw; the entry/repeal core near-universal in function (topic 15)
 references_articles: []

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 93: International treaties** of the proposed Hungarian constitution.
 
-This article belongs to Part XV — International Relations and EU Membership. Current file status: **draft-v1**
+This article belongs to Part XV — International Relations and EU Membership. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part XV — International Relations and EU Membership. C
     - `research/topics/eu-integration-and-international-law-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/94-*.md` (Article 94)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -46,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> International treaties ratified by Hungary form part of its legal order and have precedence over conflicting ordinary law, in accordance with their terms.
+> Ratified treaties form part of Hungary's legal order and, in accordance with their terms, prevail over conflicting laws including cardinal Acts and subordinate legal rules. Article 94 governs EU-law effects; the general treaty hierarchy creates no EU identity reservation.
 
 ### Drafting instructions
 
@@ -67,9 +67,9 @@ primary_sources:
     why: hierarchy of ratified treaties above ordinary law
 hungarian_baseline_used: full
 durability: TREAT 100% EUw; treaty-over-statute 37% literal but the modal specified rank (44% code not-specified) (topic 12)
-references_articles: []
+references_articles: [94]
 referenced_by_articles: [45, 92]
-status: draft-v1
+status: draft-v2
 ---
 ```
 

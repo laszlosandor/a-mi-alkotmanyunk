@@ -36,6 +36,7 @@ This article belongs to Part X — Local Self-Government. Current file status: *
 
 - DE, Article 28(2): open competence within law plus enumerated tasks
 - PT, Article 235-243: comprehensive local competences
+- JP, Article 95: a law aimed at a single community requires that community's consent (anti-targeting)
 
 ### Hungarian baseline use
 
@@ -65,6 +66,9 @@ primary_sources:
   - country: PT
     article: 235-243
     why: comprehensive local competences
+  - country: JP
+    article: 95
+    why: a law aimed at a single community requires that community's consent (anti-targeting)
 hungarian_baseline_used: full
 durability: competences largely uncoded; boundary-consent and anti-targeting rest on the qualitative record (JP Art 95) (topic 08)
 references_articles: [74]

@@ -15,10 +15,10 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
 references_articles: [38, 42, 43, 88, 97]
-referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+referenced_by_articles: [69]
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 96. cikk — Az alkotmánymódosítás kezdeményezése és eljárása
@@ -43,5 +43,18 @@ legalább egyharmada jóváhagyja.
 (5) A 88. cikk alapján kihirdetett különleges jogrend idején
 alkotmánymódosítás nem kezdeményezhető és nem fogadható el.
 
-(6) Az elfogadott módosítást a 42. cikk szerint hirdetik ki; ha népszavazást
-igényel, a népszavazást követően.
+(6) Az elfogadott módosítás megküldésére és kihirdetésére a 42. cikk
+vonatkozik. Ha népszavazás szükséges, a megküldési határidő a (4) bekezdés
+szerinti jóváhagyást megállapító végleges népszavazási eredmény
+közzétételével kezdődik. Egyébként a második olvasatban történő
+elfogadástól számítandó.
+
+(7) A Köztársasági Elnök a módosítást nem küldheti
+vissza az Országgyűlésnek. A 42. cikk szerinti indítványozási jogok és
+határidők, kihirdetési határidők és az Országgyűlés Elnökének kötelezettsége
+alkalmazandók. A vizsgálat az alkotmánymódosítás alkotmányos eljárásának
+és a 97. cikknek való megfelelésre terjed ki.
+
+(8) Az e követelményeket sértőnek talált módosítás nem hirdethető ki.
+Bármely javított javaslat esetén meg kell ismételni az e cikk szerinti
+eljárást, beleértve a népszavazást is, ha az szükséges.

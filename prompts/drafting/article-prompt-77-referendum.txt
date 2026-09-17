@@ -37,7 +37,7 @@ This article belongs to Part XI — Elections and Direct Democracy. Current file
 - HU, Article 8 (2011 Fundamental Law): existing Hungarian quorum and exclusions retained (hungarian-baseline §6e)
 - IT, Article 75: abrogative referendum with quorum
 - IE, Article 47: cleanest referendum model in the peer pool
-- CH, Article various: mature direct democracy as inspiration, scaled down
+- CH, Article 140–141: mandatory and optional referendum mechanisms as comparative background; Hungarian triggers and quorum are separate choices
 
 ### Hungarian baseline use
 
@@ -71,8 +71,8 @@ primary_sources:
     article: 47
     why: cleanest referendum model in the peer pool
   - country: CH
-    article: various
-    why: mature direct democracy as inspiration, scaled down
+    article: 140–141
+    why: mandatory and optional referendum mechanisms as comparative background; Hungarian triggers and quorum are separate choices
 hungarian_baseline_used: full
 durability: REFEREN 85% EUw durable; quorum and exclusions uncoded (topic 09)
 references_articles: [97]

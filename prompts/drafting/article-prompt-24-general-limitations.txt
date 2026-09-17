@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 24: General provisions on rights and their limitation** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -41,7 +41,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
 
 - DE, Article 19: limitation only by general law, never touching the essential content
 - EU CFR, Article 52: necessity and proportionality test in modern form
-- ECHR, Article 15(2): non-derogable rights floor
+- ECHR, Article 15(2): non-derogation principle; the draft adopts a broader protected list
+- ICCPR, Article 4(2), 18: ordinary manifestation limits coexist with non-derogation in emergencies
 
 ### Hungarian baseline use
 
@@ -51,7 +52,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Fundamental rights may be limited only by law, in pursuit of a legitimate aim recognized by this Constitution, where the limitation is necessary and proportionate. A law limiting a fundamental right applies generally and not to a single case. The essential content of a fundamental right may not be restricted. Notwithstanding any state of exception declared under Article 88, the rights set out in Article 7 (human dignity), Article 9 (life and integrity, including the prohibition of torture), Article 13 (freedom of conscience and religion), and Article 21 (legality in criminal matters) may not be suspended or limited. Rights addressed to citizens are addressed to nationals of other member states of the European Union and to other foreigners only as expressly provided by this Constitution or by treaties binding on Hungary.
+> Fundamental rights may be limited only by generally applicable law, for a legitimate constitutional aim, where necessary and proportionate; their essential content remains protected. Rights reserved to citizens retain that scope. During a state of exception under Articles 88 and 89, the protected Article 7 dignity, Article 9 life and integrity protections, Article 13 freedoms and Article 21 legality guarantees may not be suspended or their ordinary safeguards relaxed. This distinguishes absolute prohibitions from permissible ordinary limitations; emergency declaration creates no lower standard.
 
 ### Drafting instructions
 
@@ -72,12 +73,15 @@ primary_sources:
     why: necessity and proportionality test in modern form
   - country: ECHR
     article: 15(2)
-    why: non-derogable rights floor
+    why: non-derogation principle; the draft adopts a broader protected list
+  - country: ICCPR
+    article: 4(2), 18
+    why: ordinary manifestation limits coexist with non-derogation in emergencies
 hungarian_baseline_used: partial
-durability: uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)
+durability: "uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)"
 references_articles: [7, 9, 13, 21, 88, 89]
 referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 89]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

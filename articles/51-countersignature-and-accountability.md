@@ -13,7 +13,7 @@ hungarian_baseline_used: full
 durability: countersignature uncoded (zero codebook hits); first-pass governs (topics 04/06)
 references_articles: []
 referenced_by_articles: [50]
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 51 — Countersignature and accountability
@@ -21,19 +21,20 @@ status: draft-v1
 (1) An act of the President of the Republic is valid only with the countersignature
 of the Prime Minister or of the responsible Minister.
 
-(2) Countersignature is not required for the President's own acts of constitutional
-guardianship, namely:
+(2) Countersignature is not required for the following acts of the President:
 
-(a) proposing or appointing the Prime Minister;
+(a) proposing a candidate for Prime Minister;
 
 (b) dissolving the National Assembly;
 
-(c) returning a law to the National Assembly, or referring it to the
-Constitutional Court;
+(c) signing and promulgating a law or an amendment to this Constitution;
 
-(d) convening the National Assembly in extraordinary session; and
+(d) returning a law to the National Assembly, or referring a law or an
+amendment to this Constitution to the Constitutional Court;
 
-(e) addressing the National Assembly.
+(e) convening the National Assembly in extraordinary session; and
+
+(f) addressing the National Assembly.
 
 (3) By countersigning, the Prime Minister or the responsible Minister assumes
 responsibility for the act before the National Assembly.

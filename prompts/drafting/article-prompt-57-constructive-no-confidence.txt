@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 57: Constructive vote of no confidence** of the proposed Hungarian constitution.
 
-This article belongs to Part VII — The Government. Current file status: **draft-v1**
+This article belongs to Part VII — The Government. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -33,6 +33,7 @@ This article belongs to Part VII — The Government. Current file status: **draf
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
     - `articles/47-*.md` (Article 47)
+    - `articles/54-*.md` (Article 54)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -49,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The National Assembly may express no confidence in the Prime Minister only by electing a successor by an absolute majority of its members. On such election, the Prime Minister submits the resignation of the Government, and the successor takes office.
+> Constructive no confidence immediately elects the successor and ends the incumbent's mandate, by a majority of all MPs. One-fifth may file; vote after 48 hours and within seven days. A PM-requested confidence vote also has a seven-day deadline/48-hour notice and requires all-member majority. Refusal starts Article 54 formation and caretaker status. Allow fourteen days for a successor, then seven days of presidential dissolution discretion, subject to Article 47; the discretion then expires and formation continues. A pending motion bars dissolution for at most seven days from coexistence with a valid ground; later motions cannot reset it. Further confidence refusals during an existing formation period cannot restart/extend that period or reopen the discretionary dissolution window.
 
 ### Drafting instructions
 
@@ -73,9 +74,9 @@ primary_sources:
     why: widely-spreading-and-durable adoption of the constructive mechanism
 hungarian_baseline_used: full
 durability: no-confidence ground 80% EUw; the constructive variant uncoded — DE Art 67 track record governs (topics 04/06)
-references_articles: [47]
+references_articles: [47, 54]
 referenced_by_articles: [46, 47, 54]
-status: draft-v1
+status: draft-v2
 ---
 ```
 

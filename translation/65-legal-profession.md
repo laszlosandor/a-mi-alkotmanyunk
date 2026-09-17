@@ -4,11 +4,12 @@ title: The legal profession
 part: VIII — The Judiciary
 primary_sources:
   - country: DE
-    article: 12 (in conjunction with case law)
-    why: independent profession constitutionally protected
+    article: "12(1)"
+    why: "occupational freedom; no unidentified case-law holding is claimed"
+    url: https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html
   - country: PT
-    article: 208
-    why: lawyers as independent collaborators with the administration of justice
+    article: "208"
+    why: "lawyers role in the administration of justice and essential professional immunities"
 hungarian_baseline_used: partial
 durability: uncoded — CCP has no variable for the legal profession (topics 07/16)
 references_articles: []
