@@ -1,0 +1,328 @@
+# AGENTS.md
+
+Guidance to Codex (Codex.ai/code) when working in this repository.
+Read this file at the start of every session before touching anything else.
+
+---
+
+## Project overview
+
+A crowdsourced draft for a new Hungarian constitution. Working language is
+English; the deliverable includes a Hungarian translation. Public-facing
+materials are in Hungarian. Research and drafting artefacts are in English.
+
+The project is **past the open-ended research phase** and now follows a
+structured drafting protocol with shared scaffolding files. Read the
+scaffolding first; do not improvise.
+
+## Project status (as of 2026-09-17)
+
+- **Milestone:** a media discussion release; no deadline. László Sándor has
+  final editorial authority. English is the initial baseline; Hungarian-only
+  suggestions are welcome, and accepted changes are reconciled in both texts.
+  Publication/adoption and native legal review are separate from local checks.
+- **Research:** both passes and reconciliation completed. The September audit
+  preserves that work, repairs concrete errors and documents evidence limits in
+  `research/reviews/evidence-errata-2026-09-14.md` and the source register.
+  The local chronology CSV is absent; no new survival-count verification is
+  claimed. Do not reopen the entire literature review or treat ranking weights
+  as evidence of institutional effectiveness.
+- **Scaffolding:** SKELETON, STYLE, GLOSSARY, DECISIONS, CROSS-REFS and HANDOFF
+  remain authoritative. HANDOFF keeps current actions; its archive keeps history.
+- **Drafting:** 102 units = Preamble + Articles 1–101. September paired repairs
+  cover appointments, promulgation, rights, emergencies, elections, government
+  and presidential lifecycle, remedies, hierarchy and continuity. They have
+  bounded scenario/adversarial review, not external legal certification.
+- **Numbering:** current articles, translations, scaffolding, masters, companion
+  and prompts use 1–101. Historical research/reviews/decisions keep their original
+  numbering: pre-consolidation 42a became 43 and old 43–100 became 44–101.
+  `scripts/renumber-42a.py` records the mapping.
+- **Hungarian:** complete, with hu-v2/hu-v3 statuses. Exact paired source/body
+  versions are tracked in `research/bilingual-revisions.json`; draft labels are
+  not version identities. Record a new review only after inspecting the changed
+  pair. Native constitutional-law proofreading remains pending; no hu-final claim.
+- **Website:** the existing public site is https://amialkotmanyunk.hu/ on
+  Cloudflare Pages. The September branch is a **local, unpublished refresh**:
+  Astro 7.3.2, Node 24, 213 generated HTML pages, Hungarian and English search,
+  standalone English counterparts, native reader controls and self-hosted fonts.
+  Follow `site/ARCHITECTURE.md`, `site/DESIGN-SYSTEM.md` and `site/README.md`,
+  and use modern-web-guidance before HTML/CSS/client-side changes. Stable
+  Hungarian slugs live in `site/src/lib/slugs-hu.json`; never rewrite them.
+  July performance measurements do not validate this release. Browser QA scope
+  and remaining deployed checks are recorded in the final release verification.
+- **Suggestions:** GitHub is primary. A native, entirely Hungarian `/javaslat/`
+  fallback replaces Tally and is disabled pending real provider/delivery checks.
+  Its private recipient must never enter tracked files, browser code or PUBLIC
+  variables. See `workers/feedback/README.md`. Standing Cloudflare authority
+  permits development/deployment writes, with DNS/security read-only; the
+  requested single-widget exception is not assumed granted.
+- **Private media:** ignored `private/` contains three Qubit lengths and social
+  variants. No outlet submission or public posting has been made. The “+1” is
+  an available working contribution to the nine-step process, not a claim that
+  the original proposal omitted public draft revision.
+- **Git history:** stripped 2026-06-11; historical pre-strip hashes changed.
+  Do not redistribute restricted data/PDFs, private drafts or local agent config.
+
+## Repository structure
+
+```
+README.md                          Hungarian-language landing page (repo root)
+CONTRIBUTING.md                    Hungarian contributor guide (GitHub web UI)
+SOURCES.md                         Attribution for all consulted constitutions
+constitution.md                    Master document assembling all articles (English)
+alkotmany.md                       Hungarian master document (assemble-constitution.py --hu)
+kozertheto-kiadas.md               Plain-language Hungarian companion (non-binding civic edition)
+
+articles/                          Drafted articles (English), one file per article
+translation/                       Hungarian translations mirroring articles/ (hu-v2/hu-v3)
+
+research/
+  PLAN.md                          Research plan (methodology, weighting, etc.)
+  country-weights.md               Top-50 ranked sources with composite scores
+  SKELETON.md                      Authoritative outline (Preamble + Articles 1–101)
+  STYLE.md                         Drafting style guide
+  GLOSSARY.md                      Defined terms
+  DECISIONS.md                     Append-only log of non-obvious choices
+  CROSS-REFS.md                    Article-to-article reference map
+  HANDOFF.md                       Current state and next action (pin + status only)
+  HANDOFF-archive.md               Dated session history moved out of HANDOFF
+  STYLE-HU.md                      Hungarian translation style guide
+  topics/                          Topic research (20 first-pass + 16 pass-2 files)
+  reviews/                         Scaffolding reconciliation, future review files
+  weighing/                        Distance/SCI datasets (gitignored, not redistributable)
+  nature/                          April 2026 meta-science preprints (gitignored)
+
+data/                              Local CCP datasets (use these, not the API, for prevalence/durability)
+  characteristics/ccpcnc_v5.csv    All in-force constitutions × hundreds of variables
+  characteristics/codebook_v5.pdf  Variable definitions (158 pages, hierarchical TOC)
+  chronology/ccpcce_v6.csv         Constitutional-event timeline since 1789
+  chronology/codebook_v6.pdf       Chronology variable definitions
+
+prompts/
+  research/
+    pass-1/                        16 topic-research prompts (consumed; archived)
+    pass-2/                        Second-pass prompts (consumed; historical)
+  drafting/                        102 per-article prompts (generated from SKELETON.md)
+  translation/                     Per-article translation prompts (generated)
+  workflow/                        Cross-cutting prompts (adversarial-review,
+                                   consistency-pass, cross-reference-audit,
+                                   resume-after-interruption)
+
+scripts/
+  generate-article-prompts.py      Regenerates prompts/drafting/ from SKELETON.md
+  generate-translation-prompts.py  Regenerates prompts/translation/ from articles/
+  generate-sources.py              Regenerates SOURCES.md from article frontmatter
+  assemble-constitution.py         Regenerates constitution.md from articles/
+  check-cross-refs.py              Mechanical consistency checker (run after any edit)
+  verify-pass2-claims.py           Re-derives the load-bearing pass-2 statistics
+  renumber-42a.py                  One-off 2026-06-11 consolidation (kept as the mapping record)
+  strip-history.sh                 Pre-public git history strip (executed 2026-06-11)
+
+site/                              Public website — Astro 7 / Node 24; 213 local HTML pages
+  ARCHITECTURE.md                  Engineering design (stack, reader, participation)
+  DESIGN-SYSTEM.md                 Visual authority (tokens, type, motion, voice)
+  README.md                        How the scaffold works; deliberate deviations
+  src/                             content.config.ts (glob over ../articles + ../translation),
+                                   Kódex reader components, pages, token CSS
+
+.github/ISSUE_TEMPLATE/            Hungarian issue forms (javaslat/eszrevetel/hiba)
+private/                           Owner worksheets (gitignored; not for repo or site)
+```
+
+## Article file format
+
+Every file in `articles/` begins with YAML frontmatter:
+
+```yaml
+---
+article: 7                         # or "Preamble"
+title: Human dignity
+part: II — Fundamental Rights and Freedoms
+primary_sources:
+  - country: DE
+    article: 1
+    why: foundational, inviolable, binds all state authority
+hungarian_baseline_used: True      # True | False | "partial"
+references_articles: [24]
+referenced_by_articles: []
+status: draft-v1                   # draft-v1 → draft-v2 → final
+---
+```
+
+The body that follows is the constitutional text only — no commentary, no
+inline citations. Commentary belongs in `research/topics/*.md` or in the
+DECISIONS log.
+
+**Frontmatter YAML caveat:** any scalar value containing `": "`
+(colon-space) — common in `why`/`durability` prose — **must be quoted**.
+The repo's Python scripts parse frontmatter by regex and tolerate it, but
+the site's stricter `js-yaml` (Astro) rejects unquoted `key: a: b` and the
+build fails. Quote such values (e.g. `why: "short and clear: independent…"`).
+
+Hungarian translations in `translation/` mirror filename and frontmatter,
+with the Hungarian column of GLOSSARY.md driving terminology.
+
+## Writing principles
+
+- Plain prose over legalese; dignified-but-modern register. See
+  `research/STYLE.md` for the full guide; read it before drafting.
+- Companion and site copy (kozertheto-kiadas, README, CONTRIBUTING,
+  website, issue forms) additionally follow STYLE-HU §8 (plain-language
+  minimums); the constitutional register itself follows STYLE-HU §2–4.
+- Prefer provisions with long track records in stable democracies. Apply
+  the four-bucket provision-durability classification from `PLAN.md` §3b.
+- Avoid contentious flip-flop provisions (added and later repealed across
+  multiple constitutions). Use local CCP chronology data to detect these.
+- Frame articles so they do not contradict existing Hungarian ordinary
+  law that should reasonably survive.
+- EU membership compatibility is a hard constraint.
+- No ethno-religious essentialism. The constituent subject is civic. See
+  `PLAN.md` §4a.
+
+## Research methodology — data sources
+
+**Primary, local:**
+
+1. **CCP Characteristics (`data/characteristics/ccpcnc_v5.csv`).** For any
+   "how do other constitutions handle X" question, query this dataset
+   first. Each row is a country-year × hundreds of variables organised by
+   topic (Basic Principles, Judiciary, Rights, Federalism, etc. — see
+   `data/characteristics/codebook_v5.pdf`). Use it to compute prevalence
+   for an explicitly stated population and reference year, not just the top-50
+   in `research/country-weights.md`. The pinned snapshot has 197 terminal
+   in-force CCP polity records in 2023, not a current 193-country census;
+   17/26 weighted EU-peer records use imputed coding. See September errata.
+2. **CCP Chronology (`data/chronology/ccpcce_v6.csv`).** Adoption,
+   amendment, suspension, and reinstatement events since 1789. Use it for
+   provision-durability analysis (PLAN §3b) — how often a clause type has
+   been added, amended, or dropped. The local CSV is currently absent; restore
+   it privately before claiming a fresh reproduction of longitudinal results.
+3. **First-pass topic files (`research/topics/*.md`).** Verbatim quotations
+   from priority constitutions, already extracted. Read before re-fetching.
+
+**Secondary, remote:**
+
+4. **Constitute Project API** (`constituteproject.org/service/`). Use for
+   exact-text retrieval *only*. The local CCP data already covers
+   prevalence and durability — do not waste tokens re-deriving what is in
+   the CSVs.
+5. **Comparative Constitutions Project website**
+   (`comparativeconstitutionsproject.org`). Source citations and codebook
+   updates.
+
+Empirical claims about social/economic effects of constitutional rules
+must follow `PLAN.md` §5 (Credibility-Revolution sourcing + April 2026
+Nature meta-science calibration). See `research/nature/` for the four
+preprints that anchor that calibration.
+
+## Weighting and source ranking
+
+`research/country-weights.md` is the lookup sheet for which constitutions
+get the most weight in any borrowing decision. Top-26 are all EU
+members (the EU multiplier ensures this). Non-EU sources (Switzerland,
+Norway, Iceland, etc.) carry a × 0.65 multiplier and are consulted where
+EU sources are silent or weak on a specific topic.
+
+Hungarian baseline is the historical anchor, filtered for
+abuse-resistance per `research/topics/hungarian-baseline.md`.
+
+## Drafting protocol
+
+**Primary mode (proven in Batches 1–6): interactive batch sessions.** One
+session drafts a wave of 3–5 related articles, reading the scaffolding once.
+The per-article prompts in `prompts/drafting/` remain the briefs for
+**targeted redrafts** of single articles (draft-v2+ work). Every drafting or
+revision session, without exception:
+
+1. Reads STYLE.md, SKELETON.md, GLOSSARY.md, DECISIONS.md, CROSS-REFS.md,
+   HANDOFF.md, and the relevant topic file(s) — first-pass AND `-pass2` —
+   before writing any prose.
+2. Stays within the SKELETON summary for that article. If drafting
+   reveals the summary is wrong, flags it in HANDOFF and does not silently
+   expand scope.
+3. Updates GLOSSARY (new defined terms), DECISIONS (non-obvious choices),
+   CROSS-REFS (if outbound refs shifted), and HANDOFF (status); keeps
+   SKELETON summaries and edges in sync with any approved text change.
+4. Runs `scripts/check-cross-refs.py` and `scripts/assemble-constitution.py`
+   before declaring completion.
+5. Commits with `feat(article-NN): draft <title>` (first draft) or
+   `fix(article-NN): <change>` (revision).
+
+Batch history and the wave cadence live in `research/HANDOFF-archive.md`.
+
+## Workflow prompts
+
+After every batch of 3–5 articles:
+
+- `prompts/workflow/consistency-pass.txt` — runs the terminological,
+  stylistic, structural, substantive, source-diversity, and Hungarian-
+  baseline checks against the new articles.
+- `prompts/workflow/cross-reference-audit.txt` — regenerates
+  `cross_refs_in` from the authoritative `cross_refs_out`.
+
+After the full draft exists:
+
+- `prompts/workflow/adversarial-review.txt` — seven adversarial personas
+  (constitutional lawyer, authoritarian, opposition leader, citizen,
+  Venice Commission, economist, historian) produce parallel critiques.
+
+On resumption after any interruption:
+
+- `prompts/workflow/resume-after-interruption.txt` — restores context from
+  the scaffolding files and HANDOFF.
+
+## Regenerating article prompts
+
+If `research/SKELETON.md` changes (a new article, a renumbering, a
+substantive summary edit), regenerate:
+
+```
+python scripts/generate-article-prompts.py
+```
+
+The script is idempotent. Manual edits to a generated prompt will be
+overwritten on the next run; move customised prompts elsewhere first.
+
+## Git workflow
+
+- Commits in English. Conventional prefixes: `feat:`, `fix:`, `docs:`,
+  `research:`, `chore:`, `review:`.
+- One logical change per commit.
+- Prefer creating new commits over amending; never force-push to `main`
+  without explicit request.
+- Don't skip pre-commit hooks unless the user asks.
+- For article drafts: `feat(article-NN): draft <title>`.
+- For research updates: `research: <one-line summary>`.
+
+## Files that must not be redistributed
+
+Already in `.gitignore`:
+
+- `research/weighing/*.csv` — Facebook SCI, PSW Cultural Distance, PSW
+  Religious Distance (research use only).
+- `research/nature/*.pdf` — April 2026 Nature preprints (not for public
+  hosting).
+- `research/hungen/` — copyrighted Cell/Nature/Science/PNAS paleogenomics
+  PDFs (2026-07-02). Cite bibliographically only; see
+  `research/topics/preamble-archaeogenetics.md`.
+- `data/characteristics/ccpcnc_v5.csv` and `data/chronology/ccpcce_v6.csv`
+  — CCP files (gitignored/untracked; available from
+  comparativeconstitutionsproject.org under CC BY-NC 3.0; the local
+  `manifest` files record what to download).
+- `.DS_Store`, `.codex/`, and `private/`.
+
+**History strip executed 2026-06-11:** the restricted files are out of
+all git history (every commit hash changed; the pre-strip bundle lives
+outside the repo). `strip-history.sh` stays as the procedure record
+should history surgery ever be needed again.
+
+## When in doubt
+
+- Source of truth for *structure*: `research/SKELETON.md`.
+- Source of truth for *terminology*: `research/GLOSSARY.md`.
+- Source of truth for *style*: `research/STYLE.md`.
+- Source of truth for *past decisions*: `research/DECISIONS.md`.
+- Source of truth for *project state*: `research/HANDOFF.md`.
+- Source of truth for *what to consult per topic*:
+  `research/topics/*.md` + (after second-pass research lands)
+  `research/topics/*-pass2.md`.

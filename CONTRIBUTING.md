@@ -1,224 +1,100 @@
-# Hogyan járulj hozzá? — Lépésről lépésre, böngészőből
+# Hogyan javasolj változtatást?
 
-Ez az útmutató **nem feltételez semmilyen programozói tudást**. Mindent el lehet végezni egy böngészőből, regisztrált GitHub-fiókkal.
+Válassz egy mondatot vagy problémát. Írd le, mit változtatnál, és miért.
+Nem kell hozzá jogásznak vagy programozónak lenned. Magyarul és angolul
+is írhatsz; nem várunk fordítást vagy kész jogi szöveget.
 
-Ha bármi nem világos, nyiss egy [Issue-t](../../issues/new) és megpróbálunk segíteni.
+## A legegyszerűbb út: nyilvános javaslat
 
----
+1. Nyisd meg a [magyar űrlapokat](https://github.com/laszlosandor/a-mi-alkotmanyunk/issues/new/choose).
+   A beküldéshez jelentkezz be egy GitHub-fiókkal.
+2. Válassz szövegjavaslatot, általános észrevételt vagy hibajelentést.
+3. Add meg a cikk számát vagy linkjét, és fogalmazd meg a problémát.
+   Ha nincs konkrét új mondatod, attól még hasznos lehet az észrevételed.
+4. Küldd be. A javaslat és a hozzászólások nyilvánosak lesznek.
 
-## Tartalomjegyzék
+Például: „A 67. cikkben nem értem, mikor jár le egy későn megválasztott
+alkotmánybíró megbízatása. A választástól számít a kilenc év?”
 
-1. [GitHub-fiók létrehozása](#1-github-fiók-létrehozása)
-2. [A projekt forkolása](#2-a-projekt-forkolása)
-3. [Meglévő fájl szerkesztése](#3-meglévő-fájl-szerkesztése)
-4. [Új fájl létrehozása](#4-új-fájl-létrehozása)
-5. [Pull request beküldése](#5-pull-request-beküldése)
-6. [A visszajelzés kezelése](#6-a-visszajelzés-kezelése)
-7. [Issue nyitása vita vagy hibajelzés céljából](#7-issue-nyitása)
-8. [Tartalmi elvárások](#8-tartalmi-elvárások)
+Előbb érdemes megnézni a [meglévő vitákat](https://github.com/laszlosandor/a-mi-alkotmanyunk/issues).
+Ha már van ilyen téma, ott folytasd. Személyes adatot, más magánlevelét
+vagy bizalmas ügyiratot ne tegyél a nyilvános felületre.
+A GitHubon kívüli, már működő lehetőségeket a
+[részvételi oldalon](https://amialkotmanyunk.hu/reszvetel/) találod.
 
----
+## Mi történik a javaslattal?
 
-## 1. GitHub-fiók létrehozása
+Sándor László szerkeszti a karbantartott változatot; később meghatározott
+feladatokat másoknak is átadhat. Megkülönböztetjük a hibajavítást, a
+fordítás pontosítását és a tartalmi változtatást. Az érdemi döntéshez
+indoklás tartozik; összetartozó észrevételeket együtt is kezelhetünk.
+Nem ígérünk minden hozzászólásra azonnali vagy külön választ.
 
-Ha még nincs GitHub-fiókod:
+A [szerkesztési rend](SZERKESZTES.md) írja le a teljes folyamatot.
+A politikai nézetkülönbség önmagában nem ok egy javaslat kizárására.
+Az érvet vitasd, ne a hozzászóló személyét. Fenyegetést, személyeskedést,
+kéretlen reklámot és személyes adatokkal való visszaélést eltávolíthatunk.
 
-1. Nyisd meg: **github.com**
-2. Kattints a **„Sign up"** gombra (jobb felső sarok)
-3. Add meg az e-mail-címedet, válassz jelszót és felhasználónevet
-4. Erősítsd meg az e-mail-címedet a kapott levélben
-5. Az ingyenes („Free") csomag teljesen elegendő
+## Ha magát a szöveget szerkesztenéd
 
-> A GitHub egy ingyenes, széles körben használt platform, ahol sok nyílt projekt él. Regisztráció nélkül olvasni lehet, de szerkeszteni és javaslatot küldeni csak bejelentkezve lehet.
+A magyar cikkek a `translation/`, az angolok az `articles/` mappában vannak,
+azonos fájlnéven. A teljes `alkotmany.md` és `constitution.md` ezekből készül;
+közvetlenül a cikkfájlt javítsd.
 
----
+1. Nyisd meg a fájlt a [projektben](https://github.com/laszlosandor/a-mi-alkotmanyunk),
+   és válaszd a szerkesztést (ceruza ikon).
+2. Ha nincs írási jogosultságod, a GitHub saját másolatot, azaz forkot ajánl fel.
+3. Írd át a szöveget, majd mentsd rövid leírással. A projektben angol
+   commitcímeket használunk, például `fix: clarify appointment deadline`.
+4. Nyiss pull requestet: ez a változtatásod beemelésére tett nyilvános kérés.
+   Írd le a kívánt hatást és az indokát. A későbbi javításaid ugyanebben
+   a kérésben folytathatók.
 
-## 2. A projekt forkolása
+Az aktuális felülethez a GitHub [fájlszerkesztési útmutatója](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
+és [hibajegy-útmutatója](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue)
+ad részletes segítséget.
 
-A „fork" egy saját másolat a projektből, amelyen szabadon dolgozhatsz anélkül, hogy az eredeti dokumentumot megváltoztatnád.
+**Elég egy nyelven dolgoznod.** Az elfogadott jelentést mindkét szövegben
+érvényesítjük. A mondatok szerkezete eltérhet; a jogok, kötelezettségek,
+kivételek és határidők jelentése nem. A `needs-sync` címke és az ellenőrzések
+elmaradt egyeztetésre figyelmeztethetnek, de nem végeznek jogi lektorálást.
 
-1. Győződj meg róla, hogy be vagy jelentkezve a GitHubon
-2. Nyisd meg a projekt főoldalát: **github.com/laszlosandor/a-mi-alkotmanyunk**
-3. Keresd meg a **„Fork"** gombot — a jobb felső sarokban található, egy elágazó nyíl ikon mellett
-4. Kattints rá. Megjelenik egy „Create a new fork" oldal
-5. Hagyd az alapértelmezett beállításokat, és kattints a **„Create fork"** gombra
-6. Néhány másodperc múlva a saját fiókodban megjelenik a másolat: `github.com/TE-FELHASZNALONEVED/a-mi-alkotmanyunk`
+Új cikk vagy átszámozás előtt nyiss javaslatot. A jelenlegi szerkezet
+preambulumból és 101 cikkből áll; az átszervezés sok hivatkozást érinthet.
 
-**Kész! Ez most a te saját másolatod.** Bátran szerkesztheted — az eredetit nem fogja érinteni.
+## Források és technikai fejléc
 
----
+Egy olvasói kérdéshez nem kötelező külföldi példa. Ha más szövegből
+merítesz, jelöld meg a forrást és a pontos rendelkezést. Új megoldást is
+lehet javasolni; ne tulajdonítsunk neki nem létező előzményt.
 
-## 3. Meglévő fájl szerkesztése
+A cikkek elején a forrásokat és a kapcsolatokat YAML-fejléc rögzíti.
+Ezt nem kell kitöltened egy egyszerű javaslathoz. A szerkesztők a meglévő
+cikk fejlécéből indulnak ki; például:
 
-### Hol vannak a cikkelyek?
-
-- **`articles/`** mappa: az alkotmánycikkelyek angolul
-- **`translation/`** mappa: a magyar fordítások
-
-A fájlnevek angolul, a cikkely számával kezdődnek: pl. `articles/32-environment.md` a 32. cikkely (környezetvédelem). A magyar fordítások ugyanezzel a fájlnévvel a `translation/` mappában készülnek.
-
-> **A két nyelv együtt mozog.** A magyar és az angol változatnak mondatról
-> mondatra egyeznie kell. Ha egy cikkely szövegén változtatsz, a legtöbbet
-> azzal segítesz, ha ugyanazt a változtatást a másik mappában lévő párján is
-> elvégzed. Ha ez nem megy, semmi gond: írd bele a javaslatba, hogy csak az
-> egyik nyelven készült el, és a karbantartók átvezetik. Egy automatikus
-> ellenőrzés (`needs-sync` címke) is jelzi, ha a két nyelv eltért egymástól.
-
-### A szerkesztés lépései
-
-1. A saját forkolásodban (`github.com/TE-FELHASZNALONEVED/a-mi-alkotmanyunk`) kattints a kívánt mappára (pl. `articles/`)
-2. Kattints a szerkeszteni kívánt fájl nevére
-3. A fájl megjelenik. Keresd a **ceruza ikont (✏️)** a jobb oldalon, a fájl tartalma felett — ez a „Edit this file" gomb
-4. Kattintás után egy szövegszerkesztő nyílik meg
-5. Végezd el a módosításokat
-6. Ha kész, görgess a lap aljára
-
-### Változtatás mentése (commit)
-
-A szerkesztő alatt megjelenik a **„Commit changes"** panel:
-
-- **Első sor (kötelező):** Rövid leírás a változtatásról, pl.:
-  `"Alapjogok — 3. bekezdés pontosítása"`
-- **Második mező (opcionális):** Részletesebb magyarázat, ha szükséges
-- Hagyd bejelölve: **„Commit directly to the `main` branch"**
-- Kattints: **„Commit changes"**
-
----
-
-## 4. Új fájl létrehozása
-
-Ha teljesen új cikkelyt szeretnél javasolni:
-
-1. A saját forkolásodban navigálj a megfelelő mappába (pl. `articles/`)
-2. Kattints az **„Add file"** gombra (jobb oldal, a ceruza közelében)
-3. Válaszd: **„Create new file"**
-4. A fájlnév mezőbe írd be a fájl nevét a mappa megadásával együtt, pl.:
-   `articles/102-uj-cikkely-javaslat.md` (a tervezet preambuluma és 101 cikkelye már elkészült —
-   új cikkely javaslata előtt nyiss Issue-t, hogy megbeszélhessük a helyét)
-5. Az alatta lévő nagy mezőbe írd a tartalmat (Markdown formátumban)
-
-### Minden cikkelyfájl így kezdődik (YAML-fejléc):
-
-```markdown
----
+```yaml
 article: 32
 title: Environmental protection and sustainability
 part: III — Social, Economic, and Cultural Rights
 primary_sources:
   - country: DE
     article: 20a
-    why: a környezetvédelem állami kötelezettségként
+    why: "Environmental protection: a duty of the State"
 hungarian_baseline_used: full
+durability: "Scope and limits of the supporting evidence"
 references_articles: []
 referenced_by_articles: []
 status: draft-v1
----
-
-## Article 32 — Environmental protection and sustainability
-
-(1) ...
 ```
 
-A meglévő fájlok formátuma a minta — másold egy hasonló cikkely fejlécét.
+A magyar fájl ugyanennek a fejlécnek a másolatát kapja, két további mezővel:
 
-6. Mentsd el ugyanúgy, mint a szerkesztésnél (ld. fentebb)
+```yaml
+translated_from: draft-v1
+translation_status: hu-v1
+```
 
----
-
-## 5. Pull request beküldése
-
-A pull request (PR) a hivatalos módja annak, hogy a saját módosításaidat beküld a fő projektbe.
-
-1. Menj a saját forkolásod főoldalára: `github.com/TE-FELHASZNALONEVED/a-mi-alkotmanyunk`
-2. A lap tetején megjelenik egy **sárga vagy zöld sáv**, ami azt mondja:
-   `"This branch is X commit(s) ahead of sandorl:main"`
-3. Mellette van a **„Contribute"** gomb — kattints rá
-4. Kattints az **„Open pull request"** gombra
-5. Megjelenik a „Comparing changes" oldal. Ellenőrizd, hogy a módosításaid látszanak-e a lap alján
-
-### A PR leírása
-
-- **Cím:** Legyen egyértelmű és rövid, pl. `"feat: Alkotmánybírósági függetlenség megerősítése"`
-- **Leírás:** Válaszolj röviden ezekre a kérdésekre:
-  - Mit változtattál?
-  - Miért gondolod, hogy ez jobb?
-  - Van-e konkrét külföldi alkotmány, amelyre hivatkozol?
-
-6. Kattints: **„Create pull request"**
-
-**Kész!** A beküldött javaslat most már látható mindenki számára. A szerkesztők és a közösség reagálni fognak.
-
----
-
-## 6. A visszajelzés kezelése
-
-Előfordulhat, hogy a szerkesztők visszajelzést küldenek a PR-odhoz — ezt a pull request oldalán, a „Conversation" fülön fogod látni.
-
-### Ha módosítást kérnek:
-
-1. Menj vissza a saját forkolásodhoz
-2. Szerkeszd az érintett fájlt (ugyanúgy, mint korábban)
-3. Mentsd el a változtatást (commit)
-4. A PR **automatikusan frissül** — nem kell új PR-t nyitni
-
-### Ha elfogadják (merge):
-
-A változtatásod bekerül a fő tervezetbe. Gratulálunk, mostantól részese vagy az alkotmánytervezetnek!
-
-### Ha visszautasítják:
-
-A döntés mindig indoklással jár. Ha nem értesz egyet, kérheted a vita folytatását az Issue-ban vagy a PR kommentjei között.
-
----
-
-## 7. Issue nyitása
-
-Az Issue egy nyilvános vitaszál. Akkor nyiss Issue-t, ha:
-
-- Kérdésed van egy cikkellyel kapcsolatban
-- Hibát, ellentmondást fedeztél fel
-- Ötleted van, de még nem vagy készen megírni
-- Vitát szeretnél indítani egy alkotmányos kérdésről
-
-### Hogyan nyiss Issue-t:
-
-1. Nyisd meg: **github.com/laszlosandor/a-mi-alkotmanyunk/issues**
-2. Kattints a zöld **„New issue"** gombra
-3. Adj egy rövid, leíró címet
-4. Írj egy részletesebb magyarázatot
-5. Kattints: **„Submit new issue"**
-
----
-
-## 8. Tartalmi elvárások
-
-### Stílus
-
-- Írj **egyszerű, közérthető magyar nyelven** — nem jogi zsargonban
-- Kerüld a túlzottan elvont megfogalmazásokat
-- Az angol változatban: világos, modern alkotmányjogi próza
-
-### Hivatkozások
-
-- Minden új vagy módosított cikkely esetén jelöld meg a forrást a fájl elején lévő `primary_sources` blokkban
-- Ha egy külföldi alkotmányból veszel át gondolatot, add meg az ország nevét és az alkotmány évszámát
-
-### Mit előnyben részesítünk
-
-- Olyan rendelkezéseket, amelyeket stabil demokráciákban hosszú ideje alkalmaznak
-- Olyan cikkelyeket, amelyek EU-tagság esetén is érvényesek
-- Olyan megoldásokat, amelyek visszaélésre nehezebben adnak lehetőséget
-
-### Mit kerüljünk
-
-- Olyan rendelkezéseket, amelyeket más országokban bevezettek, majd visszavontak
-- Erősen vitatott, megosztó politikai tartalmakat — az alkotmánynak hosszú időre kell szólnia
-- Párt- vagy ideológiapropagandát
-
----
-
-## Kérdésed van?
-
-Nyiss egy [Issue-t](../../issues/new) a „kérdés" vagy „segítség" felirattal. Megpróbálunk válaszolni.
-
-Köszönjük, hogy időt szántál erre! Minden hozzájárulás számít.
+A kettőspontot és szóközt tartalmazó értékeket idézőjelek közé kell tenni.
+A példában szereplő verziók nem írják felül a meglévő cikk verzióját.
+A forrásadatokat, hivatkozásokat, generált dokumentumokat és az ellenőrzött
+szövegváltozatok nyilvántartását a karbantartók egyeztetik.

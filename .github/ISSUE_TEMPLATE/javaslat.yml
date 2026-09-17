@@ -7,7 +7,8 @@ body:
     attributes:
       value: |
         Köszönjük, hogy időt szánsz rá! Töltsd ki, amit tudsz — a hiányos javaslat is javaslat.
-        A teljes magyar szöveget az [`alkotmany.md`](../blob/main/alkotmany.md) fájlban találod.
+        A teljes magyar szöveg: [amialkotmanyunk.hu/alkotmany](https://amialkotmanyunk.hu/alkotmany/).
+        Ez nyilvános felület. Ne írj ide magánelérhetőséget vagy más személy bizalmas adatait.
   - type: input
     id: cikk
     attributes:
@@ -19,17 +20,17 @@ body:
   - type: textarea
     id: jelenlegi
     attributes:
-      label: "A jelenlegi szöveg"
+      label: "A jelenlegi szöveg (nem kötelező)"
       description: "Másold ide azt a mondatot vagy bekezdést, amin változtatnál."
     validations:
-      required: true
+      required: false
   - type: textarea
     id: javasolt
     attributes:
-      label: "A javasolt szöveg"
+      label: "A javasolt szöveg (nem kötelező)"
       description: "Írd le, hogyan szólna helyette. Nem baj, ha nem »jogászos« — a megfogalmazáson tudunk együtt dolgozni."
     validations:
-      required: true
+      required: false
   - type: textarea
     id: miert
     attributes:

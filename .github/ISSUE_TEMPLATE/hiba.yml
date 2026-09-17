@@ -3,6 +3,9 @@ description: "Elírás, következetlenség, vagy eltérés a magyar és az angol
 title: "Hiba: "
 labels: ["hiba"]
 body:
+  - type: markdown
+    attributes:
+      value: "Ez nyilvános felület. Ne írj ide magánelérhetőséget vagy más személy bizalmas adatait."
   - type: input
     id: hol
     attributes:

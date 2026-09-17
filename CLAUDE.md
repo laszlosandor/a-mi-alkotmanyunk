@@ -15,44 +15,53 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-06-11)
+## Project status (as of 2026-09-17)
 
-- **Research (both passes):** complete. 20 first-pass + 16 pass-2 topic
-  files in `research/topics/`; two reconciliation rounds applied.
-- **Scaffolding:** complete. SKELETON, STYLE, GLOSSARY, DECISIONS,
-  CROSS-REFS, HANDOFF are the single source of truth; HANDOFF's history
-  lives in `research/HANDOFF-archive.md`.
-- **Drafting:** COMPLETE and CONSOLIDATED. 102 units = Preamble +
-  Articles 1–101 (the 2026-06-11 pre-adoption consolidation renumbered
-  42a → 43 and shifted old 43–100 to 44–101). Statuses run
-  draft-v1…v4; every change is logged in DECISIONS.
-- **Numbering watch:** live layers (articles/, translation/, scaffolding,
-  master documents, kozertheto, prompts) use the consolidated 1–101
-  numbering. Historical records (research/topics, DECISIONS,
-  reviews/, HANDOFF-archive, PLAN, pass-2 prompts) keep the numbering
-  of their time — pre-consolidation, 42a existed and 43–100 sat one
-  lower. `scripts/renumber-42a.py` holds the mapping.
-- **Hungarian translation:** complete at hu-v2, bilingual-reviewed; an
-  hu-final native-proofreader pass is pending (owner schedules).
-- **Public website: LIVE at https://amialkotmanyunk.hu/ (2026-07-10,
-  110 pages, Cloudflare Pages).** Kódex reader, self-hosted fonts (HU
-  glyphs verified), all pages incl. `/kereses` (Pagefind), `/en`
-  mirror, **Hungarian slugs** (stable crosswalk
-  `site/src/lib/slugs-hu.json`; regenerate via
-  `scripts/generate-hu-slugs.py`, never overwrites), tricolor "mi"
-  brand mark, OG card, CI sync guard, `_headers`, agent readiness
-  (build-generated sitemap.xml + robots.txt, Link headers, real 404).
-  Live CWV green (LCP ≤800 ms mobile-throttled, CLS 0). Repo renamed
-  to `a-mi-alkotmanyunk`. `site/ARCHITECTURE.md` (engineering) and
-  `site/DESIGN-SYSTEM.md` (visual authority) govern; read both plus
-  `site/README.md` before site work, and run the `modern-web-guidance`
-  skill before writing any HTML/CSS. Remaining: dashboard half of
-  agent readiness (site/README §Deploying), Lighthouse on the deploy,
-  native-speaker site-copy pass. Pipeline caveat: `site/.astro/`
-  caches rendered Markdown — delete it after remark-plugin edits.
-- **Git history:** stripped 2026-06-11 (`strip-history.sh` executed;
-  all commit hashes changed). Old hashes in dated notes refer to
-  pre-strip history.
+- **Milestone:** a media discussion release; no deadline. László Sándor has
+  final editorial authority. English is the initial baseline; Hungarian-only
+  suggestions are welcome, and accepted changes are reconciled in both texts.
+  Publication/adoption and native legal review are separate from local checks.
+- **Research:** both passes and reconciliation completed. The September audit
+  preserves that work, repairs concrete errors and documents evidence limits in
+  `research/reviews/evidence-errata-2026-09-14.md` and the source register.
+  The local chronology CSV is absent; no new survival-count verification is
+  claimed. Do not reopen the entire literature review or treat ranking weights
+  as evidence of institutional effectiveness.
+- **Scaffolding:** SKELETON, STYLE, GLOSSARY, DECISIONS, CROSS-REFS and HANDOFF
+  remain authoritative. HANDOFF keeps current actions; its archive keeps history.
+- **Drafting:** 102 units = Preamble + Articles 1–101. September paired repairs
+  cover appointments, promulgation, rights, emergencies, elections, government
+  and presidential lifecycle, remedies, hierarchy and continuity. They have
+  bounded scenario/adversarial review, not external legal certification.
+- **Numbering:** current articles, translations, scaffolding, masters, companion
+  and prompts use 1–101. Historical research/reviews/decisions keep their original
+  numbering: pre-consolidation 42a became 43 and old 43–100 became 44–101.
+  `scripts/renumber-42a.py` records the mapping.
+- **Hungarian:** complete, with hu-v2/hu-v3 statuses. Exact paired source/body
+  versions are tracked in `research/bilingual-revisions.json`; draft labels are
+  not version identities. Record a new review only after inspecting the changed
+  pair. Native constitutional-law proofreading remains pending; no hu-final claim.
+- **Website:** the existing public site is https://amialkotmanyunk.hu/ on
+  Cloudflare Pages. The September branch is a **local, unpublished refresh**:
+  Astro 7.3.2, Node 24, 213 generated HTML pages, Hungarian and English search,
+  standalone English counterparts, native reader controls and self-hosted fonts.
+  Follow `site/ARCHITECTURE.md`, `site/DESIGN-SYSTEM.md` and `site/README.md`,
+  and use modern-web-guidance before HTML/CSS/client-side changes. Stable
+  Hungarian slugs live in `site/src/lib/slugs-hu.json`; never rewrite them.
+  July performance measurements do not validate this release. Browser QA scope
+  and remaining deployed checks are recorded in the final release verification.
+- **Suggestions:** GitHub is primary. A native, entirely Hungarian `/javaslat/`
+  fallback replaces Tally and is disabled pending real provider/delivery checks.
+  Its private recipient must never enter tracked files, browser code or PUBLIC
+  variables. See `workers/feedback/README.md`. Standing Cloudflare authority
+  permits development/deployment writes, with DNS/security read-only; the
+  requested single-widget exception is not assumed granted.
+- **Private media:** ignored `private/` contains three Qubit lengths and social
+  variants. No outlet submission or public posting has been made. The “+1” is
+  an available working contribution to the nine-step process, not a claim that
+  the original proposal omitted public draft revision.
+- **Git history:** stripped 2026-06-11; historical pre-strip hashes changed.
+  Do not redistribute restricted data/PDFs, private drafts or local agent config.
 
 ## Repository structure
 
@@ -65,7 +74,7 @@ alkotmany.md                       Hungarian master document (assemble-constitut
 kozertheto-kiadas.md               Plain-language Hungarian companion (non-binding civic edition)
 
 articles/                          Drafted articles (English), one file per article
-translation/                       Hungarian translations mirroring articles/ (hu-v2)
+translation/                       Hungarian translations mirroring articles/ (hu-v2/hu-v3)
 
 research/
   PLAN.md                          Research plan (methodology, weighting, etc.)
@@ -92,7 +101,7 @@ data/                              Local CCP datasets (use these, not the API, f
 prompts/
   research/
     pass-1/                        16 topic-research prompts (consumed; archived)
-    pass-2/                        Second-pass prompts (CCP-data-centric; to run)
+    pass-2/                        Second-pass prompts (consumed; historical)
   drafting/                        102 per-article prompts (generated from SKELETON.md)
   translation/                     Per-article translation prompts (generated)
   workflow/                        Cross-cutting prompts (adversarial-review,
@@ -109,7 +118,7 @@ scripts/
   renumber-42a.py                  One-off 2026-06-11 consolidation (kept as the mapping record)
   strip-history.sh                 Pre-public git history strip (executed 2026-06-11)
 
-site/                              Public website — Astro 5 scaffold, builds green (103 pages)
+site/                              Public website — Astro 7 / Node 24; 213 local HTML pages
   ARCHITECTURE.md                  Engineering design (stack, reader, participation)
   DESIGN-SYSTEM.md                 Visual authority (tokens, type, motion, voice)
   README.md                        How the scaffold works; deliberate deviations
@@ -179,12 +188,15 @@ with the Hungarian column of GLOSSARY.md driving terminology.
    first. Each row is a country-year × hundreds of variables organised by
    topic (Basic Principles, Judiciary, Rights, Federalism, etc. — see
    `data/characteristics/codebook_v5.pdf`). Use it to compute prevalence
-   across all 193 in-force constitutions, not just the top-50 in
-   `research/country-weights.md`.
+   for an explicitly stated population and reference year, not just the top-50
+   in `research/country-weights.md`. The pinned snapshot has 197 terminal
+   in-force CCP polity records in 2023, not a current 193-country census;
+   17/26 weighted EU-peer records use imputed coding. See September errata.
 2. **CCP Chronology (`data/chronology/ccpcce_v6.csv`).** Adoption,
    amendment, suspension, and reinstatement events since 1789. Use it for
    provision-durability analysis (PLAN §3b) — how often a clause type has
-   been added, amended, or dropped.
+   been added, amended, or dropped. The local CSV is currently absent; restore
+   it privately before claiming a fresh reproduction of longitudinal results.
 3. **First-pass topic files (`research/topics/*.md`).** Verbatim quotations
    from priority constitutions, already extracted. Read before re-fetching.
 

@@ -5,6 +5,9 @@ labels: ["eszrevetel"]
 body:
   - type: markdown
     attributes:
+      value: "Ez nyilvános felület. Ne írj ide magánelérhetőséget vagy más személy bizalmas adatait."
+  - type: markdown
+    attributes:
       value: |
         Ide tartozik minden, ami nem konkrét szövegjavaslat: hiányzó téma,
         szerkezeti felvetés, kérdés a módszerről, vita egy iránnyal.

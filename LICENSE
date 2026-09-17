@@ -5,8 +5,9 @@ This repository contains two kinds of material under two licenses.
 Ez a tár kétféle tartalmat tartalmaz, két licenc alatt.
 
 1. Constitutional text, translations, and research notes
-   (articles/, translation/, constitution.md, research/, prompts/,
-   README.md, CONTRIBUTING.md, SOURCES.md)
+   (articles/, translation/, constitution.md, alkotmany.md,
+   kozertheto-kiadas.md, research/, prompts/, README.md, CONTRIBUTING.md,
+   SZERKESZTES.md, VITAKERDESEK.md, SOURCES.md, and original editorial prose on the website)
 
    Licensed under Creative Commons Attribution-ShareAlike 4.0
    International (CC BY-SA 4.0).
@@ -17,7 +18,7 @@ Ez a tár kétféle tartalmat tartalmaz, két licenc alatt.
    give appropriate credit and distribute derivatives under the same
    license.
 
-2. Scripts and tooling (scripts/, site/ once it exists)
+2. Scripts and tooling (scripts/, .github/, website source code in site/)
 
    Licensed under the MIT License:
 
@@ -43,10 +44,16 @@ Ez a tár kétféle tartalmat tartalmaz, két licenc alatt.
    CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
    SOFTWARE.
 
-Third-party data
-----------------
+Third-party material
+--------------------
 
 Comparative constitutional data and quotations derive from the Constitute
 Project / Comparative Constitutions Project (CC BY-NC 3.0); see SOURCES.md.
 The restricted datasets listed in research/PLAN.md §11 are not part of this
 repository's licensed content and must not be redistributed.
+
+Third-party software, fonts and assets retain their own licenses and notices.
+This repository does not relicense their content or third-party quotations.
+Original website prose follows section 1; website implementation follows
+section 2. Private, untracked working material is not distributed by this
+repository.
