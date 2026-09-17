@@ -15,4 +15,11 @@ research/raw/
 
 # Claude internal stuff
 .claude
+.codex/
 private/
+
+# Local runtimes and derived copies of restricted input data
+.venv*/
+__pycache__/
+*.py[cod]
+logs/pass2-03/latest_full.pkl
