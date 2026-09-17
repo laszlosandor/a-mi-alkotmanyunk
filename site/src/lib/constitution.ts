@@ -6,6 +6,7 @@ export interface SourceRef {
   country: string;
   article?: string | number;
   why?: string;
+  url?: string;
 }
 
 export interface Unit {
@@ -28,7 +29,7 @@ export interface Unit {
   statusHu?: string;
   baseline?: boolean | string;
   en: CollectionEntry<'en'>;
-  hu?: CollectionEntry<'hu'>;
+  hu: CollectionEntry<'hu'>;
 }
 
 /** First Markdown heading text of a raw body, or null. */
@@ -50,9 +51,13 @@ function huTitle(entry: CollectionEntry<'hu'> | undefined, fallback: string): st
 export async function getUnits(): Promise<Unit[]> {
   const [en, hu] = await Promise.all([getCollection('en'), getCollection('hu')]);
   const huById = new Map(hu.map((e) => [e.id, e]));
+  const enIds = new Set(en.map((e) => e.id));
+  const orphaned = hu.filter((e) => !enIds.has(e.id));
+  if (orphaned.length) throw new Error(`Hungarian entries without English counterparts: ${orphaned.map((e) => e.id).join(', ')}`);
 
   const units: Unit[] = en.map((e) => {
     const h = huById.get(e.id);
+    if (!h) throw new Error(`Missing Hungarian translation for "${e.id}"; refusing to label English text as Hungarian.`);
     const a = e.data.article;
     const isPreamble = String(a).toLowerCase() === 'preamble';
     const n = isPreamble ? null : Number(a);

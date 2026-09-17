@@ -6,14 +6,23 @@ import { REPO_URL } from '../lib/site';
 
 const units = await getUnits();
 const preamble = units.find((u) => u.isPreamble)!;
-const { Content: Preamble } = await render(preamble.hu ?? preamble.en);
+const { Content: Preamble } = await render(preamble.hu);
 const articleCount = units.filter((u) => !u.isPreamble).length;
 ---
 <Base title="A Mi Alkotmányunk — közösségi alkotmánytervezet" altPath="/en/">
-  <main id="szoveg" class="reader">
+  <main id="szoveg" tabindex="-1" class="reader">
     <div class="reader-inner">
+      <header class="page-head intro">
+        <p class="eyebrow">Nyilvános vitára szánt tervezet</p>
+        <h1>A mi alkotmányunk</h1>
+        <p>Konkrét szöveg a közös vitához. Válassz egy cikket, és mondd el, min változtatnál, és miért.</p>
+        <div class="cta">
+          <a class="btn primary" href="/alkotmany/">Elolvasom a tervezetet</a>
+          <a class="btn" href="/reszvetel/">Javaslatot teszek</a>
+        </div>
+      </header>
       <section class="hero" data-pagefind-body data-pagefind-meta="title:Preambulum">
-        <p class="eyebrow">Preambulum</p>
+        <h2 class="eyebrow">Preambulum</h2>
         <div class="preamble-hero" lang="hu"><Preamble /></div>
         <p class="hero-continue" data-pagefind-ignore>
           <a href="/alkotmany#cikk-1">Olvass tovább: 1. cikk →</a>
@@ -28,8 +37,9 @@ const articleCount = units.filter((u) => !u.isPreamble).length;
           pártoktól független szövegjavaslat, amelyen közösen lehet dolgozni.
         </p>
         <p>
-          Minden cikknél látszik, honnan vettük és miért. A kutatást, a szövegezést és a fordítást
-          mesterséges intelligencia végezte, emberi irányítással; minden döntés visszakereshető.
+          A kutatást, a szövegezést és a fordítást mesterséges intelligencia segítette, emberi irányítással.
+          A fenntartott kiadást Sándor László szerkeszti. A forrásjegyzetek és a döntésnapló bemutatják a választások indokait.
+          Független jogi és magyar nyelvi ellenőrzésre továbbra is szükség van.
         </p>
         <div class="cta">
           <a class="btn primary" href="/alkotmany">Olvasd el a teljes szöveget</a>

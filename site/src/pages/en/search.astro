@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import Search from '../../components/Search.astro';
+---
+<Base title="Search — Our Constitution"
+  description="Search the English text of the draft constitution for Hungary."
+  lang="en" altPath="/kereses/">
+  <main id="szoveg" tabindex="-1" class="reader">
+    <div class="reader-inner">
+      <header class="page-head"><p class="eyebrow">Search</p><h1>What are you looking for?</h1></header>
+      <Search lang="en" />
+    </div>
+  </main>
+</Base>

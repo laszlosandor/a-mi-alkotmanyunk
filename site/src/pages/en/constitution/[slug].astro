@@ -1,0 +1,34 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ArticleView from '../../../components/ArticleView.astro';
+import { getUnits } from '../../../lib/constitution';
+
+export async function getStaticPaths() {
+  const units = await getUnits();
+  return units.filter((u) => !u.isPreamble).map((u) => ({ params: { slug: u.slug }, props: { slug: u.slug } }));
+}
+const { slug } = Astro.props as { slug: string };
+const units = await getUnits();
+const idx = units.findIndex((u) => u.slug === slug);
+const unit = units[idx];
+const prev = units[idx - 1];
+const next = units[idx + 1];
+const slugByN = Object.fromEntries(units.filter((u) => u.n != null).map((u) => [u.n, u.slug]));
+---
+<Base title={`Article ${unit.numLabel} — ${unit.titleEn} · Our Constitution`}
+  description={`Article ${unit.numLabel} — ${unit.titleEn}. A public discussion draft for Hungary.`}
+  lang="en" altPath={`/alkotmany/${unit.slug}/`}>
+  <main id="szoveg" tabindex="-1" class="reader single">
+    <div class="reader-inner">
+      <nav class="crumbs" aria-label="Reading path"><a href="/en/constitution/">← The full text</a></nav>
+      <div class="part"><span class="roman">{unit.roman}</span><span class="name">{unit.partEn}</span></div>
+      <div data-pagefind-body data-pagefind-meta={`title:Article ${unit.numLabel} — ${unit.titleEn}`}>
+        <ArticleView unit={unit} mode="single" slugByN={slugByN} primary="en" />
+      </div>
+      <nav class="pager" aria-label="Adjacent articles">
+        {prev ? <a rel="prev" href={prev.isPreamble ? '/en/constitution/#preambulum' : `/en/constitution/${prev.slug}/`}>← {prev.isPreamble ? 'Preamble' : `Article ${prev.numLabel}`}</a> : <span />}
+        {next && <a rel="next" href={`/en/constitution/${next.slug}/`}>Article {next.numLabel} →</a>}
+      </nav>
+    </div>
+  </main>
+</Base>

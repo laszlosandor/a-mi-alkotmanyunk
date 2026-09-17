@@ -1,0 +1,115 @@
+---
+import Base from '../layouts/Base.astro';
+import { REPO_URL } from '../lib/site';
+import { FEEDBACK_ENABLED, TURNSTILE_SITE_KEY } from '../lib/feedback';
+---
+<Base title="Javaslat — A mi alkotmányunk" description="Egy cikk, egy javaslat: írd le, mit változtatnál, és miért. GitHub-fiók nélkül is.">
+  <main id="szoveg" tabindex="-1" class="reader">
+    <div class="reader-inner">
+      <header class="page-head">
+        <p class="eyebrow">Részvétel</p>
+        <h1>Mi legyen másképp?</h1>
+      </header>
+      <div class="prose" lang="hu">
+        <p>Egyetlen cikkhez vagy kérdéshez is hozzászólhatsz. Nem kell kész jogi szöveget írnod: a gondolat és az indoklás a fontos.</p>
+        <p>A <a href={`${REPO_URL}/issues/new?template=javaslat.yml`}>GitHubon nyilvánosan is javasolhatsz változtatást</a>.
+          Ott mások is bekapcsolódhatnak a vitába. Az alábbi lehetőséghez nem kell fiók.</p>
+        {FEEDBACK_ENABLED ? <>
+          <p>A beküldés a szerkesztőhöz, Sándor Lászlóhoz jut. Nem jelenik meg automatikusan a honlapon vagy a GitHubon.</p>
+          <noscript><p>Az űrlap biztonsági ellenőrzéséhez JavaScript szükséges. Engedélyezd a böngészőben, majd töltsd újra az oldalt.
+            A szöveget addig is megírhatod és megőrizheted magadnak.</p></noscript>
+          <form id="feedback-form" action="/api/javaslat" method="post" novalidate data-sitekey={TURNSTILE_SITE_KEY} hidden>
+            <p>Csak a javaslat és az adatkezelési hozzájárulás kötelező.</p>
+            <div class="field">
+              <label for="article">Melyik részhez szólsz hozzá? <span>(nem kötelező)</span></label>
+              <input id="article" name="article" type="text" maxlength="400" aria-describedby="article-help article-error" />
+              <p id="article-help" class="hint">Például: 7. cikk, második bekezdés. Általános észrevételt is küldhetsz.</p>
+              <p id="article-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="suggestion">Mit változtatnál, és miért? <span>(kötelező)</span></label>
+              <textarea id="suggestion" name="suggestion" rows="7" maxlength="10000" required aria-describedby="suggestion-help suggestion-error"></textarea>
+              <p id="suggestion-help" class="hint">Egy beküldésben egy témát írj le. Legfeljebb 10 000 karakter.</p>
+              <p id="suggestion-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="replacement">Milyen szöveget javasolsz helyette? <span>(nem kötelező)</span></label>
+              <textarea id="replacement" name="replacement" rows="4" maxlength="10000" aria-describedby="replacement-error"></textarea>
+              <p id="replacement-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="name">Név vagy álnév <span>(nem kötelező)</span></label>
+              <input id="name" name="name" type="text" autocomplete="nickname" maxlength="100" aria-describedby="name-error" />
+              <p id="name-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="email">E-mail-cím, ha választ szeretnél <span>(nem kötelező)</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" aria-describedby="email-help email-error" />
+              <p id="email-help" class="hint">Az e-mail-címedet nem tesszük közzé. Választ nem minden beküldésre tudunk ígérni.</p>
+              <p id="email-error" class="field-error" hidden></p>
+            </div>
+            <fieldset class="field" id="publication" aria-describedby="publication-error">
+              <legend>Közölhetjük a javaslatodat?</legend>
+              <label class="choice"><input type="radio" name="publication" value="private" checked /><span>Csak a szerkesztőnek szánom. Nyilvános idézéshez vagy összefoglaláshoz kérjetek külön engedélyt.</span></label>
+              <label class="choice"><input type="radio" name="publication" value="anonymous" /><span>Név nélkül idézhető vagy összefoglalható a nyilvános vitában.</span></label>
+              <label class="choice"><input type="radio" name="publication" value="named" /><span>A megadott nevemmel vagy álnevemmel idézhető vagy összefoglalható.</span></label>
+              <p id="publication-error" class="field-error" hidden></p>
+            </fieldset>
+            <details class="privacy" id="adatkezeles">
+              <summary>Mi történik az adataiddal?</summary>
+              <p>A beküldést Sándor László kezeli, hogy megvizsgálja a javaslatot, és szükség esetén válaszoljon.</p>
+              <p>A Cloudflare továbbítja az üzenetet és ellenőrzi az automatizált visszaéléseket. A levél a szerkesztő Google-postafiókjába érkezik.
+                A szolgáltatók hálózati adatokat, például IP-címet is kezelnek. A beküldés szövegét nem írjuk a honlap műszaki naplójába.</p>
+              <p>Ne írj másokról személyes vagy bizalmas adatot. Politikai véleményt is megoszthatsz; ezt csak a kifejezett hozzájárulásoddal kezeljük.</p>
+              <p>A magánbeküldést legfeljebb egy évig őrizzük. A nyilvános közléshez adott engedélyed külön választás.
+                A már nyilvánosságra hozott szövegről mások másolatot készíthetnek.</p>
+              <p>Hozzáférést, javítást vagy törlést ezen az űrlapon is kérhetsz. Add meg a beküldés azonosítóját.
+                A hozzájárulásodat ugyanígy visszavonhatod; ez a korábbi adatkezelés jogszerűségét nem érinti.</p>
+              <p>Az adatkezelés alapja a hozzájárulásod. A név és az elérhetőség megadása nem feltétel.
+                Panasszal a <a href="https://www.naih.hu/ugyfelszolgalat-kapcsolat">Nemzeti Adatvédelmi és Információszabadság Hatósághoz</a> fordulhatsz.</p>
+            </details>
+            <div class="field">
+              <label class="choice"><input id="privacyConsent" name="privacyConsent" type="checkbox" required aria-describedby="privacyConsent-error" /><span>Elolvastam az adatkezelési tájékoztatót. Kifejezetten hozzájárulok a beküldésem és az esetleg benne szereplő politikai véleményem itt leírt kezeléséhez.</span></label>
+              <p id="privacyConsent-error" class="field-error" hidden></p>
+            </div>
+            <div class="trap" aria-hidden="true"><label for="website">Ezt a mezőt hagyd üresen</label><input id="website" name="website" tabindex="-1" autocomplete="off" /></div>
+            <p class="hint">A küldés előtt biztonsági ellenőrzés indul a Cloudflare segítségével. Ez is magyarul jelenik meg.</p>
+            <div id="verification" aria-label="Biztonsági ellenőrzés"></div>
+            <p id="verification-status" role="status"></p>
+            <button class="btn" type="button" id="verification-retry" hidden>Biztonsági ellenőrzés újra</button>
+            <div id="feedback-status" tabindex="-1" role="status" aria-live="polite"></div>
+            <button class="btn primary" type="submit" id="feedback-submit">Javaslat elküldése</button>
+          </form>
+        </> : <section aria-labelledby="pending-title">
+          <h2 id="pending-title">Az űrlap még nem fogad üzeneteket</h2>
+          <p>A fiók nélküli küldést előkészítjük. Addig a <a href={`${REPO_URL}/issues/new?template=javaslat.yml`}>GitHubon várjuk a javaslatodat</a>.</p>
+        </section>}
+        <p><a href="/reszvetel/">További lehetőségek és szerkesztési szabályok</a></p>
+      </div>
+    </div>
+  </main>
+</Base>
+<script>
+  import '../scripts/feedback';
+</script>
+<style>
+  .field { margin-block: 2rem; }
+  .field > label, legend { display: block; font-weight: 600; margin-block-end: .5rem; }
+  label span, .hint { font-weight: 400; }
+  .hint, .field-error { font-size: var(--step--1); margin-block: .5rem; }
+  input:not([type=radio], [type=checkbox]), textarea { display: block; inline-size: 100%; box-sizing: border-box; padding: .75rem; border: 1px solid var(--ink-muted); border-radius: var(--radius); background: var(--paper); color: var(--ink); font: inherit; font-size: 1rem; }
+  textarea { resize: vertical; min-block-size: 7rem; }
+  fieldset { padding: 0; border: 0; min-inline-size: 0; }
+  .field .choice { display: flex; align-items: start; gap: .75rem; padding-block: .6rem; font-weight: 400; cursor: pointer; }
+  .choice input { flex: 0 0 auto; inline-size: 1.25rem; block-size: 1.25rem; margin-block-start: .25rem; accent-color: var(--accent); }
+  [aria-invalid=true] { outline: 2px solid var(--alert); outline-offset: 2px; }
+  .field-error { color: var(--ink); font-weight: 600; }
+  .privacy { border-block: 1px solid var(--rule); padding-block: 1rem; }
+  summary { cursor: pointer; font-weight: 600; padding-block: .5rem; }
+  .trap { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+  #feedback-status:not(:empty) { padding: 1rem; margin-block: 1rem; border-inline-start: 3px solid var(--accent); background: var(--paper-raised); }
+  #feedback-status { overflow-wrap: anywhere; }
+  #verification { max-inline-size: 100%; }
+  button:disabled { opacity: .65; cursor: wait; }
+  [hidden] { display: none !important; }
+</style>

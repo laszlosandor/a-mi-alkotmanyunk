@@ -11,14 +11,23 @@ const articleCount = units.filter((u) => !u.isPreamble).length;
 ---
 <Base
   title="Our Constitution — a crowdsourced draft for Hungary"
-  description="A complete draft constitution for Hungary — preamble and 101 articles, in Hungarian and English, with every borrowing sourced."
+  description="A complete draft constitution for Hungary — preamble and 101 articles, in Hungarian and English, with comparative source notes."
   lang="en"
   altPath="/"
 >
-  <main id="szoveg" class="reader">
+  <main id="szoveg" tabindex="-1" class="reader">
     <div class="reader-inner">
-      <section class="hero">
-        <p class="eyebrow">Preamble</p>
+      <header class="page-head intro">
+        <p class="eyebrow">Public discussion draft</p>
+        <h1>Our Constitution</h1>
+        <p>A concrete text for a shared debate. Choose a clause and tell us what should change, and why.</p>
+        <div class="cta">
+          <a class="btn primary" href="/en/constitution/">Read the draft</a>
+          <a class="btn" href="/reszvetel/">Contribute (HU)</a>
+        </div>
+      </header>
+      <section class="hero" data-pagefind-body data-pagefind-meta="title:Preamble">
+        <h2 class="eyebrow">Preamble</h2>
         <div class="preamble-hero" lang="en"><Preamble /></div>
         <p class="hero-continue">
           <a href="/en/constitution#cikk-1">Keep reading: Article 1 →</a>
@@ -34,11 +43,11 @@ const articleCount = units.filter((u) => !u.isPreamble).length;
           proposal that people can work on together.
         </p>
         <p>
-          Every article shows where it borrows from and why. The research, drafting and
-          translation were done by an AI (Claude Code) under human direction; every
-          non-obvious decision is logged publicly. The Hungarian text is the public,
-          equal-standing layer; this English text is the drafting master and the bridge
-          to the comparative sources.
+          AI assisted the research, drafting and translation under human direction.
+          László Sándor edits the maintained edition. The source notes and decision log
+          explain its choices; independent legal and native-language reviews remain necessary.
+          English controls the initial baseline. Hungarian contributions are welcome;
+          accepted changes are reconciled in both languages before publication.
         </p>
         <div class="cta">
           <a class="btn primary" href="/en/constitution">Read the full text</a>

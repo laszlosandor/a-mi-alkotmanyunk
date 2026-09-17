@@ -9,7 +9,7 @@ const { Content } = await render(doc);
   title="Közérthetően — A Mi Alkotmányunk"
   description="A tervezet közérthető kísérő kiadása: mi van benne, mit jelent, hová fordulhatsz. Nem jogi szöveg — olvasási kulcs."
 >
-  <main id="szoveg" class="reader">
+  <main id="szoveg" tabindex="-1" class="reader">
     <div class="reader-inner">
       <header class="page-head">
         <p class="eyebrow">Közérthető kiadás</p>
@@ -19,7 +19,7 @@ const { Content } = await render(doc);
         <Content />
       </div>
       <div class="cta page-cta">
-        <a class="btn primary" href="/alkotmany">A kötelező szöveg</a>
+        <a class="btn primary" href="/alkotmany">Az alkotmánytervezet</a>
         <a class="btn" href="/reszvetel">Szólj bele</a>
       </div>
     </div>

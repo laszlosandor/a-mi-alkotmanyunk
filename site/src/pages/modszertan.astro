@@ -1,99 +1,66 @@
 ---
 import Base from '../layouts/Base.astro';
 import { REPO_URL } from '../lib/site';
+import { getUnits } from '../lib/constitution';
+const units = await getUnits();
+const refs = units.flatMap((unit) => unit.sources);
+const sourceCount = new Set(refs.map((ref) => ref.country)).size;
 ---
-<Base
-  title="Módszertan — A Mi Alkotmányunk"
-  description="Honnan jön ez a szöveg? Súlyozott európai minták, nyílt adatok, döntésnapló. Minden állítás visszakereshető."
->
-  <main id="szoveg" class="reader">
+<Base title="Módszertan — A Mi Alkotmányunk"
+  description="Az alkotmánytervezet forrásai, szerkesztési elvei és az ellenőrzés korlátai.">
+  <main id="szoveg" tabindex="-1" class="reader">
     <div class="reader-inner">
-      <header class="page-head">
-        <p class="eyebrow">Módszertan</p>
-        <h1>Honnan jön ez a szöveg?</h1>
-      </header>
-
+      <header class="page-head"><p class="eyebrow">Módszertan</p><h1>Honnan jön ez a szöveg?</h1></header>
       <div class="prose" lang="hu" data-pagefind-body data-pagefind-meta="title:Módszertan">
-        <p>
-          Ez a tervezet nem a semmiből indult, és nem is egy párt programjából.
-          Kiindulópontja a magyar alkotmányos hagyomány működő rétege — mindenekelőtt
-          az 1989–90-ben létrehozott demokratikus rend —, mércéje pedig az, ahogyan
-          a hozzánk hasonló, stabil európai demokráciák írják a saját alkotmányukat.
-        </p>
-
-        <h2>Kiktől tanultunk?</h2>
-        <p>
-          Minden szóba jöhető ország kapott egy súlyt. A súly hat tényezőből áll össze:
-          a demokrácia minősége (28%), a Magyarországgal való társadalmi
-          kapcsolatsűrűség (20%), a kulturális közelség (18%), a gazdasági fejlettség
-          (15%), a vallási közelség (12%) és az alkotmány frissessége (7%).
-          Az EU-tagok súlya teljes; a nem EU-tag demokráciáké 0,65-szörös,
-          mert az uniós jogrenddel való összeférhetőség e projekt kemény feltétele.
-          Így a rangsor élét végig uniós tagállamok foglalják el — Magyarországot
-          magát értelemszerűen nem rangsoroltuk.
-        </p>
-        <p>
-          A kész szövegben 22 forrás 234 hivatkozása oszlik el a cikkek között.
-          A leggyakrabban idézett minták: a német Grundgesetz (79 hivatkozás),
-          a spanyol (37), a portugál (27), az olasz és a lengyel alkotmány (24–24).
-          Minden cikk alatt ott áll, honnan merít — és egy kattintással megnyílik
-          a forrás.
-        </p>
-
-        <h2>Milyen adatokra épül?</h2>
-        <p>
-          A szövegek a <a href="https://www.constituteproject.org">Constitute
-          Project</a> adatbázisából származnak (CC BY-NC 3.0). Azt, hogy egy
-          megoldás mennyire elterjedt és mennyire tartós, a
-          <a href="https://comparativeconstitutionsproject.org">Comparative
-          Constitutions Project</a> adataiból számoltuk (Characteristics v5,
-          Chronology v6; CC BY-NC 3.0). A tartósság itt nem szólam: kerültük az
-          olyan rendelkezéstípusokat, amelyeket több országban is beírtak, majd
-          néhány év múlva kivettek az alkotmányból.
-        </p>
-
-        <h2>Hogyan készült?</h2>
-        <p>
-          Két kutatási kör (36 témadosszié), majd cikkenkénti szövegezés hat
-          hullámban. Minden hullám után egyeztetési menet: fogalomhasználat,
-          kereszthivatkozások, stílus. A teljes tervezetet hét szerep szerint
-          támadtuk meg: alkotmányjogász, hatalomkoncentrációra törő kormány,
-          ellenzéki vezető, hétköznapi állampolgár, a Velencei Bizottság
-          szemüvege, közgazdász, történész. Ami nem állta ki, azt átírtuk.
-          A magyar és az angol réteg mondatról mondatra egyeztetve készült.
-        </p>
-        <p>
-          Minden nem magától értetődő döntés nyilvános döntésnaplóba került:
-          mit választottunk, mi helyett, és miért. A napló, a súlyozási mátrix
-          és az összes témadosszié a <a href={REPO_URL}>projekt tárhelyén</a>
-          olvasható.
-        </p>
-
-        <h2>És a nemzet eredete?</h2>
-        <p>
-          A preambulum nem tesz származástani állítást, és ez szándékos.
-          Az alkotmányozó alany itt polgári közösség: mindenki, aki az országot
-          otthonának mondja. A magyar őstörténet régészeti-genetikai
-          szakirodalmát megvizsgáltuk, és a módszertani apparátusban tartjuk
-          számon — egy alkotmány méltóságához nem tartozik hozzá, hogy
-          laboreredményekre hivatkozzon.
-        </p>
-
-        <h2>Ki írta?</h2>
-        <p>
-          A kutatást, a szövegezést és a fordítást mesterséges intelligencia
-          végezte (Claude Code), emberi irányítással és jóváhagyással.
-          Ez nem titok, hanem a módszer része: így lett átlátható, gyors és
-          pártoktól független. És mert egy gép is tévedhet — meg az ember is —,
-          minden munkafájl nyilvános. Ha hibát találsz, <a href="/reszvetel">van
-          hová szólnod</a>.
-        </p>
+        <p>A tervezet a magyar alkotmányos hagyományból és más demokráciák megoldásaiból tanul.
+          Fontos kiindulópont az 1989–90-ben kialakított demokratikus rend.
+          A cél egy vitatható és javítható szöveg, amely ellenáll a hatalommal való visszaélésnek.</p>
+        <h2>Mit mutatnak a források?</h2>
+        <p>A jelenlegi cikkjegyzetek {sourceCount} forrásjelölést és {refs.length} hivatkozást tartalmaznak.
+          Ezek a cikkekhez rendelt minták; nem az összes elolvasott alkotmány vagy tanulmány számai.
+          Egy cikk több forrásból meríthet, és a megoldása el is térhet tőlük.</p>
+        <p>A cikkek alatti rövid forrásjelölés a minta szövegéhez vezet.
+          A részletes indoklás a <a href={`${REPO_URL}/tree/main/research/topics`}>témadossziékban</a>
+          és a <a href={`${REPO_URL}/blob/main/research/DECISIONS.md`}>döntésnaplóban</a> olvasható.
+          Egy régi feljegyzés cikkszáma a korabeli számozást követheti.</p>
+        <h2>Hogyan választottuk ki a mintákat?</h2>
+        <p>A kutatási terv európai demokráciáknak adott elsőbbséget.
+          A demokrácia minősége, a társadalmi kapcsolatok, a kulturális és gazdasági közelség is számított.
+          Az uniós tagság külön súlyt kapott. Ezek szerkesztési szempontok, nem tudományosan igazolt optimális súlyok.</p>
+        <p>Az uniós joggal való összhang a tervezet követelménye. Ennek teljesülését külön jogi vizsgálatnak kell ellenőriznie.</p>
+        <h2>Mit lehet megtudni az adatokból?</h2>
+        <p>A <a href="https://www.constituteproject.org">Constitute Project</a> összehasonlítható alkotmányszövegeket közöl.
+          A <a href="https://comparativeconstitutionsproject.org">Comparative Constitutions Project</a>
+          adatállományai segítenek vizsgálni az intézmények elterjedtségét és az alkotmányok történetét.</p>
+        <p>Egy alkotmány fennmaradása önmagában nem bizonyítja valamely rendelkezés tartósságát vagy kedvező hatását.
+          A rendelkezések történetét a szövegek és módosításaik alapján is ellenőrizni kell.
+          Az elterjedtségi arányok a dossziékban megjelölt adatkiadásra és mintára vonatkoznak, nem a mai világ teljes leltárára.</p>
+        <p>A társadalmi hatásokról szóló kutatásokat a módszerük és bizonytalanságuk alapján kell mérlegelni.
+          Egyetlen tanulmány vagy ország példája sem garantálja, hogy ugyanaz a megoldás Magyarországon ugyanúgy működne.</p>
+        <h2>Hogyan készült, és mi vár még ellenőrzésre?</h2>
+        <p>A két összehasonlító kutatási kör után cikkenként készült el az angol munkaszöveg és a magyar fordítás.
+          Mesterséges intelligencia segítette a kutatást, az írást, a fordítást és a különböző nézőpontok szerinti kritikát.
+          Ezek gépi ellenőrzések voltak; nem független jogászok vagy a Velencei Bizottság szakvéleményei.</p>
+        <p>Az automatikus vizsgálatok többek között a hivatkozásokat és a nyelvi változatok követését ellenőrzik.
+          Nem igazolják a jogi helyességet, az összes forrás pontosságát vagy a fordítás jelentésbeli azonosságát.
+          Független alkotmányjogi, EU/EJEE-jogi és magyar jogi nyelvi vizsgálatra továbbra is szükség van.</p>
+        <h2>Ki felel a karbantartott kiadásért?</h2>
+        <p>A felelős szerkesztő Sándor László. Ő dönt az elfogadott módosításokról és rögzíti a tartalmi döntések indokait.
+          Az induló tervezet alapja az angol szöveg. Magyar nyelvű javaslathoz nem kell fordítást mellékelni.
+          Az elfogadott változtatásokat kiadás előtt mindkét nyelven egyeztetjük.</p>
+        <h2>Mi nyilvános?</h2>
+        <p>A tervezet, a fordítás, a döntésnapló és a közzétehető kutatási jegyzetek nyilvánosak.
+          Egyes adatállományokat és tanulmányokat a felhasználási feltételeik miatt nem terjesztünk újra.
+          A források elérhetőségét és feltételeit a tárhely dokumentációja jelzi.</p>
+        <h2>Miért nincs származástörténet a preambulumban?</h2>
+        <p>A preambulum polgári közösségről beszél. A közös alkotmány nem származási vagy vallási feltételhez köti az összetartozást.
+          A történeti és régészeti-genetikai szakirodalom a kutatási háttér része, nem a jogok alapja.</p>
       </div>
-
       <div class="cta page-cta">
-        <a class="btn primary" href="/alkotmany">A teljes szöveg</a>
+        <a class="btn primary" href="/alkotmany/">A teljes szöveg</a>
         <a class="btn" href={`${REPO_URL}/blob/main/research/DECISIONS.md`}>A döntésnapló</a>
         <a class="btn" href={`${REPO_URL}/blob/main/SOURCES.md`}>A források listája</a>
+        <a class="btn" href="/reszvetel/">Hibát találtam</a>
       </div>
     </div>
   </main>

@@ -165,14 +165,10 @@ Conventions:
 | `--dur-med` | `300ms` | details/rail expansion |
 | `--dur-slow` | `600ms` | view transitions between pages |
 
-- **Tekercs focus fade**: scroll-driven (`animation-timeline: view()`),
-  animating `opacity` between `--unfocused-opacity` and 1 (plus a
-  ≤ 4px `translateY` settle). Gate with
-  `@supports ((animation-timeline: view()) and (animation-range: entry))`;
-  no JS fallback (decorative).
-- **Rail expansion**: `interpolate-size: allow-keywords` and
-  `block-size` to `auto` over `--dur-med`; content inside uses
-  `hidden="until-found"`.
+- **Kódex reader**: all text stays at full contrast. Scroll-spy updates
+  the contents link only; it does not fade or move constitutional prose.
+- **Comparison controls**: a per-article button changes body text only and
+  says so. The top language link navigates the complete counterpart page.
 - **Page navigation**: cross-document view transitions, fade-only.
 - **Keyboard**: ←/→ page between articles in the reader (and along the
   pager on single pages); never intercepts typing or modifier chords.
@@ -184,12 +180,12 @@ Conventions:
 
 | Component | Spec |
 |---|---|
-| **TekercsArticle** | `<article>` with heading, legal text, anchor (`#cikk-43`); carries the view-timeline; focused = full ink, unfocused = `--unfocused-opacity` |
-| **MetaRail** | margin column / folded `<details>`; blocks: Források (country-code + article + one-line why), Kapcsolódik (→ chips to refs in/out), Állapot (status + translated_from badge), EN (inline toggle swapping `lang`) |
+| **ArticleView** | `<article>` with legal text and anchor (`#cikk-43`); full contrast, hanging number; h3 under the full reader’s Part h2, h1 on standalone pages |
+| **Colophon** | quiet wrapping line below the text: sources, outbound references, version labels, body-only comparison, permalink and clause-specific GitHub suggestion |
 | **RefChip** | `→ 43` quiet pill, `--ink-muted` outline, hover = accent underline; links to `#cikk-43` |
 | **StatusBadge** | outline chip: `hu-v2 · draft-v4`; turns `--alert` outline only when stale |
-| **PartDivider** | Roman numeral + title + hairline; TOC landmark |
-| **TocRail** | sticky right-edge list on the Tekercs page; current article highlighted via the same view-timelines; collapses to a progress hairline on mobile; the spine column grows fluidly with the viewport (clamp 15–19rem) — long Hungarian titles stay unhyphenated and wrap `pretty`, never a lone article on its own line |
+| **PartDivider** | Roman numeral + title + hairline; semantic h2 in full readers |
+| **TocRail** | sticky left contents spine on desktop; an in-flow drawer on mobile, available inline without JavaScript; Escape closes and returns focus, selection focuses the article |
 | **JavaslatButton** | primary action on article pages: accent outline (not fill), opens the pre-filled Issue Form |
 | **PreambleHero** | landing: the Preamble set at `--step-4`/`--leading-tight`, no card, no image; ends in a quiet continue link into the full text (`Olvass tovább: 1. cikk →`) in pager grammar — muted sans, arrow, set to the inline-end side, never a boxed button; the method block below it opens with a hairline — the reader must see where the constitutional text ends and the site's own voice begins |
 | **KeyNumbers** | the kozertheto table (199 képviselő, 2/3, 100 000 …) as a quiet definition list, never infographic styling |
@@ -223,3 +219,14 @@ draft ("ez egy tervezet — tedd jobbá").
   cause; arrival on the page does not).
 - **Don't** introduce a second accent, a fill-style button, or a card
   shadow without amending this file first.
+
+## September 2026 implementation alignment
+
+Kódex supersedes the earlier Tekercs motion concept. Landing pages begin
+with a short public-discussion-draft introduction and reading/feedback
+links, followed by the prominent preamble. The serif, green/paper palette,
+tricolor wordmark, and generous measure remain unchanged. Search uses
+Pagefind Component UI with the same tokens and no modal. Interactive targets
+have comfortable padding; coarse-pointer targets have a 3rem minimum height.
+Site copy names the responsible editor and distinguishes machine-assisted
+checks from independent review. Private feedback addresses are never shown.

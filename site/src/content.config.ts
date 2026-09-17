@@ -1,4 +1,5 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
 
 // One source citation in an article's `primary_sources` frontmatter.
@@ -6,6 +7,7 @@ const source = z.object({
   country: z.string(),
   article: z.union([z.string(), z.number()]).optional(),
   why: z.string().optional(),
+  url: z.url({ protocol: /^https$/ }).optional(),
 });
 
 const baseSchema = {
@@ -41,7 +43,7 @@ const hu = defineCollection({
 // (kozertheto-kiadas.md has no frontmatter; keep the schema open).
 const docs = defineCollection({
   loader: glob({ pattern: 'kozertheto-kiadas.md', base: '..' }),
-  schema: z.object({}).passthrough(),
+  schema: z.looseObject({}),
 });
 
 export const collections = { en, hu, docs };

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { REPO_URL } from '../lib/site';
+import { FEEDBACK_FORM_URL } from '../lib/feedback';
 
 const forms = [
   {
@@ -16,7 +17,7 @@ const forms = [
   {
     href: `${REPO_URL}/issues/new?template=hiba.yml`,
     title: 'Hiba a két nyelvi változat között',
-    desc: 'A magyar és az angol szövegnek mondatról mondatra egyeznie kell. Ha eltérést látsz, jelezd.',
+    desc: 'A magyar és az angol szövegnek ugyanazt kell jelentenie. Ha eltérést látsz, jelezd.',
   },
 ];
 ---
@@ -24,7 +25,7 @@ const forms = [
   title="Részvétel — A Mi Alkotmányunk"
   description="Ez egy tervezet: olvasd el, tedd jobbá. Javaslat, észrevétel vagy hibajelzés — böngészőből, programozói tudás nélkül."
 >
-  <main id="szoveg" class="reader">
+  <main id="szoveg" tabindex="-1" class="reader">
     <div class="reader-inner">
       <header class="page-head">
         <p class="eyebrow">Részvétel</p>
@@ -35,11 +36,11 @@ const forms = [
         <p>
           Ez a szöveg attól lesz jobb, hogy elolvasod, és megmondod, hol téved.
           Nem kell hozzá jogi végzettség, sem programozói tudás — egy ingyenes
-          GitHub-fiók elég. A GitHubon él a tervezet minden fájlja, és ott
-          gyűlik minden javaslat, nyilvánosan.
+          GitHub-fiók elég. A nyilvános javaslatokat a GitHubon lehet együtt megvitatni.
+          Kezdd egyetlen cikkel vagy bekezdéssel: mi a gond, mit változtatnál, és miért?
         </p>
 
-        <h2>A legegyszerűbb út: űrlap</h2>
+        <h2>Nyilvános javaslat a GitHubon</h2>
         <p>Három űrlapunk van. Magyarul kérdeznek, magyarul válaszolhatsz.</p>
 
         {forms.map((f) => (
@@ -50,10 +51,19 @@ const forms = [
         ))}
 
         <p>
-          Ha még nincs GitHub-fiókod, a
-          <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}> lépésről lépésre
-          útmutató</a> első fejezete öt percben végigvezet a regisztráción.
+          A beküldés lépéseit és egy rövid példát a
+          <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>hozzászólási útmutatóban</a> találod.
+          A GitHubon közzétett javaslatot mások is olvashatják; személyes adatot vagy bizalmas iratot ne tölts fel.
         </p>
+
+        {FEEDBACK_FORM_URL && <section id="fiok-nelkul">
+          <h2>GitHub-fiók nélkül</h2>
+          <p>A rövid űrlapon add meg a cikket, a javaslatot és az indoklást.
+            Elérhetőséget csak akkor írj, ha választ szeretnél. Egy alkalommal egy témát küldj.</p>
+          <p><a class="btn" href={FEEDBACK_FORM_URL}>Javaslat küldése fiók nélkül</a></p>
+          <p>A beküldés először a szerkesztőhöz jut. A nyilvános közlést és a névfeltüntetést
+            külön választhatod az űrlapon. A GitHubon közvetlenül is részt vehetsz a vitában.</p>
+        </section>}
 
         <h2>Ha otthonosan mozogsz: szerkeszd közvetlenül</h2>
         <p>
@@ -66,22 +76,26 @@ const forms = [
         <h2>Két nyelv, egy szöveg</h2>
         <p>
           Minden cikk két változatban él: magyarul a <code>translation/</code>,
-          angolul az <code>articles/</code> mappában. A kettőnek mondatról
-          mondatra egyeznie kell.
+          angolul az <code>articles/</code> mappában. A két változatnak ugyanazokat a jogokat és szabályokat kell kifejeznie.
+          Az első tervezet angolul készült, ez az induló szöveg alapja.
         </p>
         <p>
-          Ha szerkesztesz, a legtöbbet azzal segítesz, ha ugyanazt a
-          változtatást mindkét nyelven elvégzed. Ha csak az egyik megy, az sem
-          baj: jelezd a javaslatban, és mi átvezetjük. Egy automatikus
-          ellenőrzés is figyeli, hogy a két nyelv együtt mozogjon.
+          Magyarul önmagában is javasolhatsz változtatást: nem kérünk fordítást.
+          Az elfogadott módosítást a szerkesztő mindkét nyelven egyezteti a kiadás előtt.
+          Az automatikus ellenőrzés eltéréseket jelezhet; a jelentés egyezését embernek is ellenőriznie kell.
         </p>
 
+        <h2>Ki dönt a változtatásokról?</h2>
+        <p>A karbantartott kiadás szerkesztője Sándor László. Ő dönt a szöveg, a tár és a honlap módosításairól.
+          Később további szerkesztőket is bevonhat. Egy javaslat beküldése önmagában nem módosítja a tervezetet.</p>
+        <p>Az érdemi döntés indoklása a nyilvános vitához kapcsolódik; a jelentős választások a döntésnaplóba is bekerülnek.
+          Mindenki továbbdolgozhat a szövegen; a közös vitának a karbantartott tár ad otthont.</p>
+        <p>A részletes szabályokat a <a href={`${REPO_URL}/blob/main/SZERKESZTES.md`}>szerkesztési rend</a> tartalmazza.</p>
         <h2>Házirend</h2>
         <ul>
           <li>Egy javaslat — egy téma. Így tudunk érdemben válaszolni.</li>
           <li>A tervezet nem pártpolitikai fórum: az érv számít, nem a tábor.</li>
-          <li>Minden beérkező javaslatot elolvasunk. Nem mindet fogadjuk el —
-            de a döntés indoklása nyilvános döntésnaplóba kerül.</li>
+          <li>A javaslatok feldolgozása a rendelkezésre álló időtől függ. Azonnali választ nem tudunk ígérni.</li>
           <li>Írj úgy, hogy egy gondolkodó tizenhat éves is értse. Mi is erre
             törekszünk.</li>
         </ul>

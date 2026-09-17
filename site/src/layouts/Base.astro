@@ -9,8 +9,6 @@ interface Props {
   lang?: 'hu' | 'en';
   /** Path of this page's counterpart in the other language, for hreflang. */
   altPath?: string;
-  /** Page renders bilingual units the global toggle can flip. */
-  langUnits?: boolean;
 }
 const {
   title,
@@ -18,10 +16,10 @@ const {
   showTocToggle = false,
   lang = 'hu',
   altPath,
-  langUnits = false,
 } = Astro.props;
 
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const pagePath = Astro.url.pathname.replace(/\/+$/, '') + '/';
+const canonical = new URL(pagePath, Astro.site);
 const altLang = lang === 'hu' ? 'en' : 'hu';
 const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
 ---
@@ -55,32 +53,20 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="a mi alkotmányunk — közösségi alkotmánytervezet" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script is:inline>document.documentElement.classList.add('js');</script>
+
   </head>
   <body>
     <a class="skip" href="#szoveg">{lang === 'hu' ? 'Ugrás a szöveghez' : 'Skip to the text'}</a>
     <header class="topbar">
       <a class="wordmark" href={lang === 'hu' ? '/' : '/en/'}>a <span class="mi">mi</span> alkotmányunk</a>
       <div class="actions">
-        {lang === 'hu' && <a class="btn" href="/kereses">Keresés</a>}
+        <a class="btn" href={lang === 'hu' ? '/kereses/' : '/en/search/'}>{lang === 'hu' ? 'Keresés' : 'Search'}</a>
         {showTocToggle && (
           <button class="btn toc-toggle" id="toc-toggle" type="button" aria-expanded="false" aria-controls="spine">
             {lang === 'hu' ? 'Tartalom' : 'Contents'}
           </button>
         )}
-        {langUnits ? (
-          <button
-            class="btn"
-            id="global-en"
-            type="button"
-            data-label-en={lang === 'hu' ? 'Mind angolul' : 'All in English'}
-            data-label-hu={lang === 'hu' ? 'Mind magyarul' : 'All in Hungarian'}
-          >
-            {lang === 'hu' ? 'Mind angolul' : 'All in Hungarian'}
-          </button>
-        ) : (
-          altPath && <a class="btn" href={altPath}>{lang === 'hu' ? 'In English' : 'Magyarul'}</a>
-        )}
+        {altPath && <a class="btn" href={altPath} lang={altLang} hreflang={altLang}>{lang === 'hu' ? 'In English' : 'Magyarul'}</a>}
       </div>
     </header>
 
@@ -95,13 +81,13 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
             <a href="/modszertan">Módszertan</a> ·
             <a href="/reszvetel">Részvétel</a> ·
             <a href="/kereses">Keresés</a> ·
-            <a href="/en/">In English</a>
+            <a href="/en/">Angolul</a>
           </nav>
           <span>
             Az első nyilvános tervezetet mesterséges intelligencia (Claude Code) kutatta,
-            írta és fordította — emberi irányítással. A szöveg azóta a beérkező javaslatokkal
-            együtt alakul: minden változás, vita és javaslat nyilvános
-            <a href={REPO_URL}>a GitHubon</a>. Ez egy tervezet — olvasd el, tedd jobbá.
+            írta és fordította, emberi irányítással. A fenntartott kiadás szerkesztője Sándor László.
+            A szöveg és a változások követhetők <a href={REPO_URL}>a GitHubon</a>.
+            Nyilvános vitára szánt tervezet: olvasd el, tedd jobbá.
           </span>
           <span>
             Szabadon másolható és továbbfejleszthető: a szövegre a
@@ -115,14 +101,16 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
       ) : (
         <Fragment>
           <nav class="foot-nav" aria-label="Pages">
-            <a href="/en/constitution">The full text</a> ·
+            <a href="/en/constitution/">The full text</a> ·
+            <a href="/en/search/">Search</a> ·
+            <a href="/reszvetel/" lang="hu">Részvétel</a> ·
             <a href="/">Magyarul</a>
           </nav>
           <span>
             The first public draft was researched, written and translated by an AI
-            (Claude Code) under human direction. The text keeps evolving with the
-            proposals it receives: every change, debate and suggestion is public
-            <a href={REPO_URL}>on GitHub</a>. This is a draft — read it, make it better.
+            (Claude Code) under human direction. László Sándor edits the maintained edition.
+            The text and its changes are available <a href={REPO_URL}>on GitHub</a>.
+            This is a public discussion draft — read it, make it better.
           </span>
           <span>
             Free to copy and build on: the text under
@@ -136,47 +124,22 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
     </footer>
 
     <script>
-      const showings = Array.from(document.querySelectorAll<HTMLElement>('[data-showing]'));
-      const globalBtn = document.getElementById('global-en') as HTMLButtonElement | null;
-
+      // Enhance only after this script has loaded. The alternate-language
+      // page links remain usable if JavaScript is unavailable.
+      document.documentElement.classList.add('js');
       const pageLang = document.documentElement.lang;
-      function setLang(scope: HTMLElement, lang: string) {
-        scope.setAttribute('data-showing', lang);
-        const b = scope.querySelector<HTMLButtonElement>('.lang');
-        if (b) {
-          const target = lang === 'hu' ? 'en' : 'hu';
-          b.textContent = target.toUpperCase();
-          // accessible name must contain the visible label (WCAG 2.5.3)
-          b.setAttribute(
-            'aria-label',
-            pageLang === 'hu'
-              ? (target === 'en' ? 'EN — angol változat' : 'HU — magyar változat')
-              : (target === 'en' ? 'EN — English version' : 'HU — Hungarian version')
-          );
-        }
-      }
-
-      showings.forEach((scope) => {
-        const b = scope.querySelector<HTMLButtonElement>('.lang');
-        if (b) {
-          b.addEventListener('click', () =>
-            setLang(scope, scope.getAttribute('data-showing') === 'hu' ? 'en' : 'hu')
-          );
-        }
+      document.querySelectorAll<HTMLElement>('[data-showing]').forEach((scope) => {
+        const button = scope.querySelector<HTMLButtonElement>('.lang');
+        button?.addEventListener('click', () => {
+          const target = scope.dataset.showing === 'hu' ? 'en' : 'hu';
+          scope.dataset.showing = target;
+          const next = target === 'hu' ? 'EN' : 'HU';
+          button.textContent = pageLang === 'hu' ? `Szöveg: ${next}` : `Text: ${next}`;
+          button.setAttribute('aria-label', pageLang === 'hu'
+            ? `Szöveg: ${next} — csak e cikk szövegének nyelve`
+            : `Text: ${next} — language of this article body only`);
+        });
       });
-
-      if (globalBtn) {
-        if (showings.length === 0) {
-          globalBtn.hidden = true;
-        } else {
-          let allEn = showings.every((s) => s.getAttribute('data-showing') === 'en');
-          globalBtn.addEventListener('click', () => {
-            allEn = !allEn;
-            showings.forEach((s) => setLang(s, allEn ? 'en' : 'hu'));
-            globalBtn.textContent = allEn ? globalBtn.dataset.labelHu! : globalBtn.dataset.labelEn!;
-          });
-        }
-      }
 
       // Mobile drawer: CSS hides .spine:not(.open) under 74rem when html.js —
       // here we only flip the class and the button state.
@@ -188,10 +151,19 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
           const open = spine.classList.toggle('open');
           tocToggle.setAttribute('aria-expanded', String(open));
         });
-        spine.addEventListener('click', (e) => {
-          if ((e.target as HTMLElement).closest('a') && !wide.matches) {
+        spine.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !wide.matches) {
             spine.classList.remove('open');
             tocToggle.setAttribute('aria-expanded', 'false');
+            tocToggle.focus();
+          }
+        });
+        spine.addEventListener('click', (e) => {
+          const link = (e.target as HTMLElement).closest('a');
+          if (link && !wide.matches) {
+            spine.classList.remove('open');
+            tocToggle.setAttribute('aria-expanded', 'false');
+            document.getElementById(link.hash.slice(1))?.focus({ preventScroll: true });
           }
         });
       }
@@ -208,7 +180,7 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
           if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
           if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.defaultPrevented) return;
           const t = e.target as HTMLElement | null;
-          if (t && t.closest('input, textarea, select, [contenteditable]')) return;
+          if (e.isComposing || (t && t.closest('input, textarea, select, button, a, summary, [contenteditable], [role=tab]'))) return;
           const fwd = e.key === 'ArrowRight';
           if (pagerPrev || pagerNext) {
             const link = fwd ? pagerNext : pagerPrev;

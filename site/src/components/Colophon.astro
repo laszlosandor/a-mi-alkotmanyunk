@@ -17,11 +17,13 @@ const { unit, mode = 'reader', slugByN = {}, primary = 'hu' } = Astro.props;
 
 /* toggleLabel must contain the visible "EN"/"HU" (WCAG 2.5.3 Label in Name) */
 const t = primary === 'hu'
-  ? { sources: 'Források', refs: 'Kapcs.', toggle: 'EN', toggleLabel: 'EN — angol változat' }
-  : { sources: 'Sources', refs: 'See', toggle: 'HU', toggleLabel: 'HU — Hungarian version' };
+  ? { sources: 'Források', refs: 'Kapcs.', toggle: 'Szöveg: EN', toggleLabel: 'Szöveg: EN — csak e cikk szövegének nyelve' }
+  : { sources: 'Sources', refs: 'See', toggle: 'Text: HU', toggleLabel: 'Text: HU — language of this article body only' };
 
-const refHref = (n: number) =>
-  mode === 'single' && slugByN[n] ? `/alkotmany/${slugByN[n]}` : mode === 'single' ? `/alkotmany#cikk-${n}` : `#cikk-${n}`;
+const readerPath = primary === 'hu' ? '/alkotmany' : '/en/constitution';
+const refHref = (n: number) => mode === 'reader' ? `#cikk-${n}`
+  : slugByN[n] ? `${readerPath}/${slugByN[n]}/` : `${readerPath}/#cikk-${n}`;
+const permalink = unit.isPreamble ? `${readerPath}/#preambulum` : `${readerPath}/${unit.slug}/`;
 ---
 <div class="colophon">
   {unit.sources.length > 0 && (
@@ -29,7 +31,7 @@ const refHref = (n: number) =>
       <span class="k">{t.sources}</span>
       {unit.sources.map((s, i) => {
         const code = String(s.country);
-        const url = SOURCE_URLS[code];
+        const url = s.url ?? SOURCE_URLS[code];
         const label = code.toLowerCase();
         const art = s.article != null ? ` ${s.article}` : '';
         return (
@@ -55,11 +57,13 @@ const refHref = (n: number) =>
     <span>{unit.statusHu ?? ''}{unit.statusEn ? ` · ${unit.statusEn}` : ''}</span>
     <button class="lang" type="button" aria-label={t.toggleLabel}>{t.toggle}</button>
   </span>
+  {!unit.isPreamble && <a href={permalink}>{primary === 'hu' ? 'Önálló oldal' : 'Permalink'}</a>}
 </div>
-{mode === 'single' && !unit.isPreamble && (
+{!unit.isPreamble && (
   <p class="suggest">
-    <a class="btn primary" href={javaslatUrl(unit.numLabel, unit.titleHu)}>
-      Javaslat ehhez a cikkhez
+    <a class:list={['btn', { primary: mode === 'single' }]} href={javaslatUrl(unit.numLabel, unit.titleHu)}>
+      {primary === 'hu' ? 'Javaslat ehhez a cikkhez (GitHub)' : 'Suggest a change (GitHub)'}
     </a>
+    <a class="feedback-help" href="/reszvetel/">{primary === 'hu' ? 'Hogyan szólj hozzá?' : 'How to contribute (HU)'}</a>
   </p>
 )}

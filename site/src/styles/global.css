@@ -166,7 +166,7 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
     -webkit-text-fill-color: transparent;
   }
 }
-.topbar .actions { display: flex; gap: var(--space-2); align-items: baseline; }
+.topbar .actions { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: baseline; }
 .btn {
   font-family: var(--font-sans); font-size: var(--step--1); color: var(--ink-muted);
   /* explicit: <a> inherits the body's 1.6, <button> gets the UA's `normal` —
@@ -210,7 +210,6 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 }
 /* JS-only controls stay out of the way for no-JS readers. */
 html:not(.js) .toc-toggle,
-html:not(.js) #global-en,
 html:not(.js) .colophon .lang { display: none; }
 .spine .part-label {
   text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.7rem;
@@ -275,7 +274,7 @@ html:not(.js) .colophon .lang { display: none; }
 .doc-article .col2 { grid-column: 1; }
 @media (min-width: 40rem) { .doc-article .col2 { grid-column: 2; } }
 
-.doc-article h2 { font-family: var(--font-serif); font-weight: 600; font-size: var(--step-1);
+.doc-article .article-heading { font-family: var(--font-serif); font-weight: 600; font-size: var(--step-1);
   line-height: var(--leading-tight); margin: 0 0 var(--space-4); text-wrap: balance; }
 
 /* rendered clause paragraphs (from Markdown): the "(1)"/"(a)" markers hang
@@ -320,6 +319,13 @@ html:not(.js) .colophon .lang { display: none; }
 
 /* Pagefind UI, themed to the tokens (quiet: hairlines, no fills) */
 .search-box { max-inline-size: var(--measure); margin: var(--space-5) auto 0;
+  --pf-font: var(--font-sans);
+  --pf-text: var(--ink); --pf-text-secondary: var(--ink-muted); --pf-text-muted: var(--ink-muted);
+  --pf-background: var(--paper); --pf-border: var(--ink-muted); --pf-border-focus: var(--accent);
+  --pf-hover: var(--paper-raised); --pf-mark: var(--accent); --pf-outline-focus: var(--accent);
+  --pf-shadow-sm: none; --pf-shadow-md: none; --pf-shadow-lg: none;
+  --pf-border-radius: var(--radius); --pf-input-height: 3rem;
+  --pf-summary-font-size: 0.94rem; --pf-result-title-font-size: 1.1rem; --pf-result-excerpt-font-size: 1rem;
   --pagefind-ui-scale: 0.9;
   --pagefind-ui-primary: var(--accent);
   --pagefind-ui-text: var(--ink);
@@ -395,3 +401,14 @@ html:not(.js) .colophon .lang { display: none; }
   * { transition-duration: 1ms !important; scroll-behavior: auto !important; }
   .topbar { backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
+
+/* Shared controls preserve their native semantics and comfortable targets. */
+.btn, .colophon .lang { min-block-size: 2rem; padding-block: 0.4em; }
+@media (pointer: coarse) { .btn, .colophon .lang { min-block-size: 3rem; } }
+[hidden] { display: none !important; }
+.intro p { max-inline-size: var(--measure); }
+.search-help { margin-block-start: var(--space-4); }
+.feedback-help { display: inline-block; margin-inline-start: 0.8em; font: var(--step--1)/1.4 var(--font-sans); }
+.part { font-weight: 400; }
+.doc-article .article-heading { scroll-margin-block-start: 6rem; }
+main:focus, .doc-article:focus, .preamble:focus { outline: none; }

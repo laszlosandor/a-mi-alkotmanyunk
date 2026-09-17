@@ -1,0 +1,32 @@
+---
+interface Props { lang: 'hu' | 'en'; }
+const { lang } = Astro.props;
+const readerPath = lang === 'hu' ? '/alkotmany/' : '/en/constitution/';
+---
+<search class="search-box" aria-label={lang === 'hu' ? 'Keresés a tervezetben' : 'Search the draft'}>
+  <pagefind-config bundle-path="/pagefind/" lang={lang}></pagefind-config>
+  <pagefind-input placeholder={lang === 'hu' ? 'Keresés a tervezetben…' : 'Search the draft…'}></pagefind-input>
+  <pagefind-summary></pagefind-summary>
+  <pagefind-results></pagefind-results>
+</search>
+<div class="prose search-help">
+  <p>{lang === 'hu' ? (
+    <Fragment>A kereső az oldal nyelvén keres. Használhatod a böngésző keresőjét is (⌘F / Ctrl+F)
+      <a href={readerPath}> a teljes szövegben</a>.</Fragment>
+  ) : (
+    <Fragment>Search uses this page’s language. You can also use your browser’s Find command (⌘F / Ctrl+F)
+      <a href={readerPath}> in the complete text</a>.</Fragment>
+  )}</p>
+  <noscript><p>{lang === 'hu'
+    ? 'A keresőhöz JavaScript szükséges. A fenti hivatkozással nélküle is eléred a teljes tervezetet.'
+    : 'Search needs JavaScript. The complete draft remains available through the link above.'}</p></noscript>
+  <p id="search-error" role="status" hidden>{lang === 'hu'
+    ? 'A kereső most nem tölthető be. Használd a teljes szövegben a böngésző keresőjét.'
+    : 'Search could not load. Use your browser’s Find command in the complete text.'}</p>
+</div>
+<link rel="stylesheet" href="/pagefind/pagefind-component-ui.css" />
+<script is:inline type="module">
+  import('/pagefind/pagefind-component-ui.js').catch(() => {
+    document.getElementById('search-error').hidden = false;
+  });
+</script>

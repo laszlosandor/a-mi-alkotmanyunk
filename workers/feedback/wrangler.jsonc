@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ami-alkotmanyunk-feedback",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-16",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 0.1,
+    "logs": { "enabled": true, "invocation_logs": false },
+    "traces": { "enabled": true, "head_sampling_rate": 0.1 }
+  },
+  "vars": {
+    "FEEDBACK_ENABLED": "false",
+    "FEEDBACK_HOSTNAMES": "amialkotmanyunk.hu"
+  },
+  "send_email": [{ "name": "EMAIL" }],
+  "ratelimits": [{
+    "name": "FEEDBACK_RATE_LIMIT",
+    "namespace_id": "1",
+    "simple": { "limit": 5, "period": 60 }
+  }]
+  // Configure FEEDBACK_TO, FEEDBACK_FROM and TURNSTILE_SECRET as server secrets.
+  // No public route: the existing Pages project's FEEDBACK service binding calls this Worker.
+  // Before release, restrict the EMAIL binding to the private destination in provider configuration.
+}

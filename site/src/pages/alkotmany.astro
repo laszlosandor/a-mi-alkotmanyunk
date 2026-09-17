@@ -9,21 +9,25 @@ const units = await getUnits();
 // initial viewport); everything below defers layout until scrolled near.
 const EAGER = 3;
 ---
-<Base title="A teljes szöveg — A Mi Alkotmányunk" altPath="/en/constitution" showTocToggle={true} langUnits={true}>
+<Base title="A teljes szöveg — A Mi Alkotmányunk" altPath="/en/constitution" showTocToggle={true}>
   <div class="layout">
     <Spine units={units} />
-    <main id="szoveg" class="reader">
+    <main id="szoveg" tabindex="-1" class="reader">
       <div class="reader-inner">
+        <header class="page-head">
+          <p class="eyebrow">Nyilvános vitára szánt tervezet</p>
+          <h1>Az alkotmánytervezet teljes szövege</h1>
+        </header>
         {units.map((u, i) => {
           const prev = units[i - 1];
           const newPart = !!u.roman && (!prev || prev.roman !== u.roman);
           return (
             <Fragment>
               {newPart && (
-                <div class="part">
+                <h2 class="part">
                   <span class="roman">{u.roman}</span>
                   <span class="name">{u.partHu}</span>
-                </div>
+                </h2>
               )}
               <ArticleView unit={u} defer={i >= EAGER} />
             </Fragment>

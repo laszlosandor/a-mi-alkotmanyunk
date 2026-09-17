@@ -13,22 +13,26 @@ const EAGER = 3;
   lang="en"
   altPath="/alkotmany"
   showTocToggle={true}
-  langUnits={true}
+
 >
   <div class="layout">
     <Spine units={units} primary="en" />
-    <main id="szoveg" class="reader">
+    <main id="szoveg" tabindex="-1" class="reader">
       <div class="reader-inner">
+        <header class="page-head">
+          <p class="eyebrow">Public discussion draft</p>
+          <h1>The complete draft constitution</h1>
+        </header>
         {units.map((u, i) => {
           const prev = units[i - 1];
           const newPart = !!u.roman && (!prev || prev.roman !== u.roman);
           return (
             <Fragment>
               {newPart && (
-                <div class="part">
+                <h2 class="part">
                   <span class="roman">{u.roman}</span>
                   <span class="name">{u.partEn}</span>
-                </div>
+                </h2>
               )}
               <ArticleView unit={u} defer={i >= EAGER} primary="en" />
             </Fragment>

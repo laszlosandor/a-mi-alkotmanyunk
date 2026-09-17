@@ -15,10 +15,11 @@ interface Props {
 }
 const { unit, defer = false, mode = 'reader', slugByN, primary = 'hu' } = Astro.props;
 
-const huEntry = unit.hu ?? unit.en;
+const huEntry = unit.hu;
 const { Content: HuContent } = await render(huEntry);
 const { Content: EnContent } = await render(unit.en);
 
+const Heading = mode === 'single' ? 'h1' : 'h3';
 const anchor = unit.isPreamble ? 'preambulum' : `cikk-${unit.n}`;
 const heading = primary === 'hu'
   ? `${unit.numLabel}. cikk — ${unit.titleHu}`
@@ -26,22 +27,22 @@ const heading = primary === 'hu'
 ---
 
 {unit.isPreamble ? (
-  <section class="preamble" id={anchor} data-showing={primary} aria-label={primary === 'hu' ? 'Preambulum' : 'Preamble'}>
-    <p class="eyebrow">{primary === 'hu' ? 'Preambulum' : 'Preamble'}</p>
-    <div class="preamble-hero hu-body" lang="hu"><HuContent /></div>
-    <div class="preamble-hero en-body" lang="en" data-pagefind-ignore="all"><EnContent /></div>
+  <section class="preamble" id={anchor} data-showing={primary} tabindex="-1">
+    <h2 class="eyebrow">{primary === 'hu' ? 'Preambulum' : 'Preamble'}</h2>
+    <div class="preamble-hero hu-body" lang="hu" data-pagefind-ignore={primary === 'en' ? 'all' : undefined}><HuContent /></div>
+    <div class="preamble-hero en-body" lang="en" data-pagefind-ignore={primary === 'hu' ? 'all' : undefined}><EnContent /></div>
     <div data-pagefind-ignore="all">
       <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
     </div>
   </section>
 ) : (
-  <article class:list={['doc-article', { 'cv-auto': defer }]} id={anchor} data-showing={primary}>
+  <article class:list={['doc-article', { 'cv-auto': defer }]} id={anchor} data-showing={primary} tabindex="-1">
     <div class="grid">
       <div class="figure" aria-hidden="true" data-pagefind-ignore="all">{unit.numLabel}</div>
       <div class="col2">
-        <h2>{heading}</h2>
-        <div class="doc-body hu-body" lang="hu"><HuContent /></div>
-        <div class="doc-body en-body" lang="en" data-pagefind-ignore="all"><EnContent /></div>
+        <Heading class="article-heading">{heading}</Heading>
+        <div class="doc-body hu-body" lang="hu" data-pagefind-ignore={primary === 'en' ? 'all' : undefined}><HuContent /></div>
+        <div class="doc-body en-body" lang="en" data-pagefind-ignore={primary === 'hu' ? 'all' : undefined}><EnContent /></div>
         <div data-pagefind-ignore="all">
           <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
         </div>

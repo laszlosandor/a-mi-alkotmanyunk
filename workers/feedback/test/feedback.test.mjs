@@ -1,0 +1,110 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { handleFeedback, validate, emailText } from '../src/index.js';
+import { onRequest } from '../../../site/functions/api/javaslat.js';
+
+const input = () => ({ article: '13. cikk', suggestion: 'Pontosítsuk a rendelkezés hatályát.', replacement: '', name: '', email: '', publication: 'private', privacyConsent: true, website: '', turnstileToken: 'valid-test-token' });
+function context() {
+  const sent = [];
+  const keys = [];
+  const env = {
+    FEEDBACK_ENABLED: 'true', FEEDBACK_HOSTNAMES: 'amialkotmanyunk.hu',
+    FEEDBACK_FROM: 'form@example.invalid', FEEDBACK_TO: 'editor@example.invalid',
+    TURNSTILE_SECRET: 'test-only-secret',
+    FEEDBACK_RATE_LIMIT: { async limit({ key }) { keys.push(key); return { success: true }; } },
+    EMAIL: { async send(message) { sent.push(message); return { messageId: 'test-ack' }; } },
+  };
+  const verify = async () => Response.json({ success: true, action: 'javaslat', hostname: 'amialkotmanyunk.hu' });
+  return { sent, keys, env, verify };
+}
+function request(data = input(), options = {}) {
+  return new Request(options.url || 'https://amialkotmanyunk.hu/api/javaslat', {
+    method: 'POST', headers: { Origin: 'https://amialkotmanyunk.hu', 'Content-Type': 'application/json', 'CF-Connecting-IP': '192.0.2.1', ...options.headers },
+    body: typeof data === 'string' ? data : JSON.stringify(data),
+  });
+}
+
+test('private anonymous contribution needs no reply address; acknowledgement hides all private configuration', async () => {
+  const c = context(); const response = await handleFeedback(request(), c.env, c.verify); const body = await response.json();
+  assert.equal(response.status, 200); assert.equal(body.ok, true); assert.match(body.reference, /^[a-f0-9-]{36}$/);
+  assert.equal(c.sent.length, 1); assert.equal(c.sent[0].to, c.env.FEEDBACK_TO); assert.equal(c.sent[0].replyTo, undefined);
+  assert.ok(!JSON.stringify(body).includes('example.invalid')); assert.ok(!c.keys[0].includes('192.0.2.1'));
+  assert.match(c.sent[0].text, /Csak magánjelzés/); assert.equal(response.headers.get('Cache-Control'), 'no-store');
+});
+
+test('recipient and sender supplied by a visitor cannot redirect mail; HTML content is escaped', async () => {
+  const c = context(); const data = { ...input(), to: 'attacker@example.invalid', from: 'attacker@example.invalid', suggestion: '<script>alert(1)</script>' };
+  await handleFeedback(request(data), c.env, c.verify);
+  assert.equal(c.sent[0].to, c.env.FEEDBACK_TO); assert.equal(c.sent[0].from.email, c.env.FEEDBACK_FROM);
+  assert.ok(c.sent[0].html.includes('&lt;script&gt;')); assert.ok(!c.sent[0].html.includes('<script>'));
+});
+
+for (const [name, verification] of [
+  ['invalid or replayed token', { success: false }],
+  ['wrong action', { success: true, action: 'login', hostname: 'amialkotmanyunk.hu' }],
+  ['different host', { success: true, action: 'javaslat', hostname: 'localhost' }],
+]) test(name + ' never sends email', async () => {
+  const c = context(); const r = await handleFeedback(request(), c.env, async () => Response.json(verification));
+  assert.equal(r.status, 403); assert.equal(c.sent.length, 0);
+});
+
+test('single-use Siteverify rejection prevents a second send', async () => {
+  const c = context(); let used = false;
+  const verify = async () => { const success = !used; used = true; return Response.json({ success, action: 'javaslat', hostname: 'amialkotmanyunk.hu' }); };
+  assert.equal((await handleFeedback(request(), c.env, verify)).status, 200);
+  assert.equal((await handleFeedback(request(), c.env, verify)).status, 403); assert.equal(c.sent.length, 1);
+});
+
+test('provider outage or rejection never reports success or leaks its error', async () => {
+  const c = context(); c.env.EMAIL.send = async () => { throw new Error('private provider detail editor@example.invalid'); };
+  const r = await handleFeedback(request(), c.env, c.verify); const text = await r.text();
+  assert.equal(r.status, 503); assert.ok(!text.includes('private provider')); assert.ok(!text.includes('example.invalid')); assert.match(text, /Őrizd meg/);
+});
+
+test('success waits for the email service acknowledgement', async () => {
+  const c = context(); let release; let called;
+  const waiting = new Promise(resolve => { called = resolve; });
+  c.env.EMAIL.send = () => { called(); return new Promise(resolve => { release = resolve; }); };
+  let completed = false; const pending = handleFeedback(request(), c.env, c.verify).then(r => { completed = true; return r; });
+  await waiting; assert.equal(completed, false); release({ messageId: 'accepted' }); assert.equal((await pending).status, 200);
+});
+
+test('cross-origin, unconfigured and rate-limited requests fail before sending', async () => {
+  const c = context();
+  assert.equal((await handleFeedback(request(input(), { headers: { Origin: 'https://elsewhere.invalid' } }), c.env, c.verify)).status, 403);
+  assert.equal((await handleFeedback(request(), { ...c.env, FEEDBACK_ENABLED: 'false' }, c.verify)).status, 503);
+  assert.equal((await handleFeedback(request(), { ...c.env, FEEDBACK_RATE_LIMIT: { limit: async () => ({ success: false }) } }, c.verify)).status, 429);
+  assert.equal(c.sent.length, 0);
+});
+
+test('oversized, malformed and honeypot submissions are rejected', async () => {
+  const c = context();
+  assert.equal((await handleFeedback(request('x'.repeat(96 * 1024 + 1)), c.env, c.verify)).status, 413);
+  assert.equal((await handleFeedback(request('{'), c.env, c.verify)).status, 400);
+  assert.equal((await handleFeedback(request({ ...input(), website: 'spam' }), c.env, c.verify)).status, 400);
+  assert.equal(c.sent.length, 0);
+});
+
+test('validation requires informed consent and publication choice; named quotation requires a name', () => {
+  assert.ok(validate({ ...input(), privacyConsent: false }).fields.privacyConsent);
+  assert.ok(validate({ ...input(), publication: 'named' }).fields.name);
+  assert.ok(validate({ ...input(), publication: 'anything' }).fields.publication);
+  assert.ok(validate({ ...input(), email: 'a@example.invalid\r\nBcc: other@example.invalid' }).fields.email);
+  assert.ok(validate({ ...input(), suggestion: [] }).fields.suggestion);
+  assert.match(emailText({ ...input(), publication: 'anonymous' }, 'reference'), /Név nélkül/);
+});
+
+test('Siteverify timeout, upstream failure and missing acknowledgement all fail closed', async () => {
+  const c = context();
+  assert.equal((await handleFeedback(request(), c.env, async () => { throw new Error('timeout'); })).status, 503);
+  assert.equal((await handleFeedback(request(), c.env, async () => new Response('', { status: 500 }))).status, 503);
+  c.env.EMAIL.send = async () => undefined;
+  assert.equal((await handleFeedback(request(), c.env, c.verify)).status, 503);
+});
+
+test('Pages proxy uses its private service binding and returns Hungarian failure when absent', async () => {
+  const r = request(); let forwarded;
+  const response = await onRequest({ request: r, env: { FEEDBACK: { fetch: async value => { forwarded = value; return Response.json({ ok: true, reference: 'test' }); } } } });
+  assert.equal(forwarded, r); assert.equal(response.status, 200);
+  const missing = await onRequest({ request: request(), env: {} }); assert.equal(missing.status, 503); assert.match(await missing.text(), /küldés/);
+});

@@ -22,12 +22,13 @@ for (const u of units) if (u.n != null) slugByN[u.n] = u.slug;
 ---
 <Base
   title={`${unit.numLabel}. cikk — ${unit.titleHu} · A Mi Alkotmányunk`}
+  altPath={`/en/constitution/${unit.slug}/`}
   description={`${unit.numLabel}. cikk — ${unit.titleHu}. A közösségi alkotmánytervezet szövege, forrásokkal.`}
-  langUnits={true}
+
 >
-  <main id="szoveg" class="reader single">
+  <main id="szoveg" tabindex="-1" class="reader single">
     <div class="reader-inner">
-      <nav class="crumbs"><a href="/alkotmany">← A teljes szöveg</a></nav>
+      <nav class="crumbs" aria-label="Olvasási útvonal"><a href="/alkotmany">← A teljes szöveg</a></nav>
       <div class="part">
         <span class="roman">{unit.roman}</span>
         <span class="name">{unit.partHu}</span>
@@ -38,7 +39,7 @@ for (const u of units) if (u.n != null) slugByN[u.n] = u.slug;
       >
         <ArticleView unit={unit} mode="single" slugByN={slugByN} />
       </div>
-      <nav class="pager">
+      <nav class="pager" aria-label="Szomszédos cikkek">
         {prev ? (
           <a rel="prev" href={prev.isPreamble ? '/alkotmany#preambulum' : `/alkotmany/${prev.slug}`}>
             ← {prev.isPreamble ? 'Preambulum' : `${prev.numLabel}. cikk`}
