@@ -1,27 +1,27 @@
-country,score,status
-Ireland,0.751,EU
-Malta,0.726,EU
-Austria,0.721,EU
-Germany,0.711,EU
-Luxembourg,0.701,EU
-Finland,0.697,EU
-Slovenia,0.678,EU
-Slovak Republic,0.671,EU
-Sweden,0.668,EU
-Denmark,0.661,EU
-Greece,0.651,EU
-Spain,0.643,EU
-Portugal,0.642,EU
-Poland,0.635,EU
-Netherlands,0.629,EU
-Lithuania,0.627,EU
-Estonia,0.618,EU
-Czech Republic,0.616,EU
-Latvia,0.597,EU
-Cyprus,0.591,EU
-Croatia,0.569,EU
-Romania,0.559,EU
-France,0.555,EU
-Italy,0.547,EU
-Bulgaria,0.537,EU
-Belgium,0.536,EU
+country,cowcode,score,status
+Ireland,205,0.751,EU
+Malta,338,0.726,EU
+Austria,305,0.721,EU
+Germany,260,0.711,EU
+Luxembourg,212,0.701,EU
+Finland,375,0.697,EU
+Slovenia,349,0.678,EU
+Slovak Republic,317,0.671,EU
+Sweden,380,0.668,EU
+Denmark,390,0.661,EU
+Greece,350,0.651,EU
+Spain,230,0.643,EU
+Portugal,235,0.642,EU
+Poland,290,0.635,EU
+Netherlands,210,0.629,EU
+Lithuania,368,0.627,EU
+Estonia,366,0.618,EU
+Czech Republic,316,0.616,EU
+Latvia,367,0.597,EU
+Cyprus,352,0.591,EU
+Croatia,344,0.569,EU
+Romania,360,0.559,EU
+France,220,0.555,EU
+Italy,325,0.547,EU
+Bulgaria,355,0.537,EU
+Belgium,211,0.536,EU

@@ -1,6 +1,6 @@
 # Research Plan: Új Magyar Alkotmány
 
-*Last updated: 2026-05-28 — local CCP data made primary; second-pass research methodology added; landing-site target updated to Cloudflare Pages.*
+*Research plan dated 2026-05-28; methodological errata applied 2026-09-15. The dated topic dossiers retain their original wording and numbering. See [evidence errata](reviews/evidence-errata-2026-09-14.md) for the corrected denominators, provenance and limits.*
 
 ---
 
@@ -23,7 +23,7 @@
 
 ## 1. Data access
 
-**The CCP datasets are now on disk.** Local-first is the default; the
+**Use the pinned local CCP files when available.** Characteristics v5 is present; the chronology CSV was not present at the September verification. Do not claim a new chronology reproduction without restoring the restricted file privately. Local-first is the default; the
 Constitute Project API is used only for exact-text retrieval when the
 verbatim wording of a specific clause is needed and is not already in a
 first-pass topic file.
@@ -32,19 +32,18 @@ first-pass topic file.
 
 | File | Rows | Use |
 |---|---:|---|
-| `data/characteristics/ccpcnc_v5.csv` | 21,736 | Country-year × hundreds of variables. Every coded constitutional topic has `var`, `var_article` (which article), `var_comments`. Use for prevalence counts across all 193 in-force constitutions, not just the top-50. |
+| `data/characteristics/ccpcnc_v5.csv` | 21,735 | Country-year observations through 2023, with 2,030 columns including coding and imputation flags. Use for explicitly dated and defined prevalence pools; it is not a census of 193 current constitutions. |
 | `data/characteristics/codebook_v5.pdf` | 158 pp | Variable definitions, organised into Basic Principles, Judiciary, Rights, Federalism, Elections, Special Issue Domains, etc. Use the codebook TOC to find the variables for a given topic. |
-| `data/chronology/ccpcce_v6.csv` | 20,639 | Constitutional events since 1789 (new, amendment, suspension, interim, reinstatement). Cols: `cowcode, country, year, systid, evntid, evnttype`. Use for provision durability (PLAN §3b) — how often a clause type has been added, amended, or dropped. |
+| `data/chronology/ccpcce_v6.csv` | 20,639 | Constitutional events since 1789 (new, amendment, suspension, interim, reinstatement). Cols: `cowcode, country, year, systid, evntid, evnttype`. Use to date constitutional events, then compare characteristics and exact provision text for provision durability (PLAN §3b). Events alone do not identify which clause changed. |
 | `data/chronology/codebook_v6.pdf` | 9 pp | Chronology variable definitions and version history. |
 
 **Typical local workflow for one topic** (replaces the old API workflow):
 
 1. Open the codebook TOC; locate the variables that cover the topic.
 2. With pandas/duckdb, filter `ccpcnc_v5.csv` to the latest in-force row
-   per country (`c_inforce == 1`, latest `year` per `cowcode`), and
-   compute prevalence and value distributions for those variables.
+   per polity (`c_inforce == 1`, latest `year` per `cowcode`) for historical reproduction. For a dated cross-section require the reference year explicitly. State membership, eligibility, coding coverage and value distributions before computing prevalence.
 3. Cross-tabulate against the country-weights composite score from §2 —
-   weighted prevalence is more informative than raw prevalence.
+   report weighted and unweighted rates together. Weights represent this project's editorial priorities, not superior empirical validity.
 4. With `ccpcce_v6.csv`, identify constitutional systems where the
    relevant clause type was *changed* (use `var_article` from
    characteristics to localise; use chronology events to time them) —
@@ -88,7 +87,9 @@ Constitution IDs follow the pattern `Germany_1949`, `Ireland_1937`,
 
 ## 2. Weighting scheme
 
-All 193 in-force constitutions on the Constitute Project enter the pool. None is excluded — lower-scoring ones simply carry less weight.
+The source ranking records 174 scored entries, of which 50 are tabulated; the available machine-readable extract covers only the 26 EU peers other than Hungary. This is distinct from both the Constitute collection and the CCP polity universe. Do not imply that every constitution was scored, read in full, or cited.
+
+**Interpretation:** the factors and multipliers are editorial choices about consultation order and perceived relevance to Hungary, not measured constitutional quality or causal success. Cultural or religious similarity cannot establish the suitability of a rights guarantee or institution. Evaluate the actual mechanism, EU compatibility, durability evidence and Hungary-specific adaptation. Citation counts need not be proportional to these scores; record a topic-specific reason where the chosen precedent departs from the consultation ranking.
 
 ### 2a. Country-level composite score
 
@@ -121,7 +122,7 @@ Cultural distance (PSW 2024) is built from World Values Survey questions and cap
 
 ### 2c. Full ranking (top 50 of 174 scored)
 
-All 26 EU member states occupy the top 26 positions, as intended by the EU multiplier. Scores below are after the multiplier.
+The 26 EU peers other than Hungary occupy the top 26 positions in the recorded table, as intended by the editorial weighting. Hungary is the separate baseline; “EU-26” does not mean the EU has only 26 members. Scores below are after the multiplier.
 
 *Cul. and Rel. are standardised distances from Hungary; more negative = closer.*
 
@@ -185,7 +186,7 @@ All 26 EU member states occupy the top 26 positions, as intended by the EU multi
 - **Estonia** and **Czech Republic** are held back by religious distance (highly secular / non-Christian majority).
 
 **Practical guidance for drafting:**
-- **Ranks 1–26 (all EU)**: Always consult. Weight provisions roughly in proportion to score.
+- **Ranks 1–26 (all EU)**: Always consult. Use the scores to order consultation, then justify each borrowed mechanism on its own merits.
 - **Ranks 27–44 (strong non-EU democracies)**: Consult when an EU source is absent, weak, or when the topic is a known strength of that country (Switzerland on direct democracy, Norway on ombudsman, Japan on civilian control of the military, South Africa on rights catalogue structure, Taiwan on digital-age rights).
 - **Below rank 44**: Background only. Useful chiefly for convergence checks — a clause that appears in *both* top-ranked and very low-ranked constitutions is a strong cross-cultural signal.
 
@@ -309,7 +310,7 @@ Even a Top-5 publication can be unfit for this purpose. Before citing a finding 
 4. **External validity to twenty-first-century Hungary.** An EU member state, post-transition, upper-middle-income, Central European, rule-of-law member of NATO. Evidence from very different settings can still be informative, but the burden of justification rises.
 5. **Authorial and institutional track record.** Well-cited authors at strong departments, ideally with replicated prior work and a history of openly sharing code and data. Promising younger authors count — this is not a credentialism filter, only a prior.
 
-These criteria compound. A paper passing all five is strong evidence; a paper passing four is usable with caveats; a paper passing fewer is background reading, not constitutional support.
+These are appraisal questions, not an additive score or independent probability tests. A serious identification or external-validity defect cannot be cancelled by prestige or a high count of other desirable features. State the uncertainty relevant to the particular claim.
 
 ### 5d. Finding Hungary-specific supplementary data
 
@@ -329,7 +330,7 @@ The Nature "Reliable research in the social and behavioural sciences" collection
 **1. Brodeur et al. — Reproducibility and robustness of economics and political science.** The Institute for Replication re-ran and re-specified 110 articles (79 economics, 31 political science) from 12 leading journals, 2022–2023, all of which operate mandatory data/code sharing and mostly have dedicated data editors.
 - **Computational reproducibility: ~85%** — when given the original data and code, independent researchers can reproduce the published results 85% of the time. The remaining 15% fail on path issues, partial data, or inconsistent output.
 - **Robustness: ~72%** — of statistically significant estimates, 72% remain significant and in the same direction under reasonable alternative specifications. The other 28% flip or lose significance.
-- Median reproduced effect size ≈ **99% of the original** — so among the surviving 72%, magnitudes are stable.
+- Median reproduced effect size ≈ **99% of the original** in the reported reproduction exercise. This does not establish that magnitudes are stable in the separate subset passing robustness tests.
 - **More experienced re-analysis teams found lower robustness** — a warning that a fresh look by a skilled sceptic often reveals weaknesses the original authors did not see.
 - **Author characteristics did not predict robustness** — so the §5c criterion 5 ("authorial and institutional track record") is a useful prior but must not dominate: well-known authors publish non-robust findings at roughly the same rate.
 
@@ -349,26 +350,21 @@ The Nature "Reliable research in the social and behavioural sciences" collection
 - **~49% of papers replicated** (statistical significance with the same pattern, weighted by paper). Across 13 different metrics, success rates ranged from 28.6% to 74.8%, with a median of 49.3%.
 - **Replication effect sizes were about 40% of the originals** (median Pearson's r: 0.25 → 0.10; a ~82% reduction in shared variance).
 - Replication rates across disciplines were modest: 42.5%–63.1% for fields with at least 20 replications.
-- Implication: when citing a published effect size, **assume the true magnitude is roughly half** of what the paper reports. Where the exact magnitude matters for a constitutional argument, this margin of safety should be built in.
+- Implication: examine replication estimates and publication-bias evidence for the relevant finding or literature. These sample-level comparisons do not justify halving every reported effect size or estimating the true effect of an unrelated constitutional rule.
 
-#### Compound rules derived from these findings
+#### What these findings can and cannot establish
 
-When a single paper is load-bearing for a constitutional clause, assume that each of the following independent events must hold, roughly:
+The four projects study different populations, units and outcomes; some tests also overlap conceptually. Their headline rates are not independent stages of one experiment and cannot be multiplied into the probability that a policy claim is true or will survive all scrutiny. The earlier “well under 20%” assertion is withdrawn; even its optimistic arithmetic was about 22.2%, but correcting that arithmetic would not validate the inference.
 
-1. The paper is computationally reproducible (~85% prior in top venues, much lower outside)
-2. Its main result survives reasonable re-specification (~72%)
-3. Its conclusion survives independent re-analysis with alternative justifiable choices (~34% strictly, ~74% on average)
-4. The finding replicates in new data (~49%), with effect size ~40–50% of the original
-
-Cross-multiplying even the optimistic numbers, **the probability that a single top-journal empirical finding would survive all four tests is well under 20%**. This is the compounding case against leaning on any single paper.
+Keep computational reproduction, robustness to justified analytic choices, replication in new data and external validity separate. Evidence about one does not automatically establish another. A causal constitutional recommendation additionally requires a plausible mechanism, appropriate comparison, and a reason the finding transfers to Hungary.
 
 #### Operational consequences for this project
 
-1. **Prefer convergent evidence.** A clause supported by three independent papers, each passing some of the four tests, is stronger than a clause supported by one strong paper. During drafting, do not cite a single paper for a constitutional premise without checking whether convergent findings exist.
+1. **Look for independent convergence.** Check whether relevant findings agree across credible designs and settings, including null or contrary results. Several papers sharing data or assumptions are not independent confirmation; paper counts do not outweigh research quality.
 
 2. **Prefer literatures that have been meta-analysed or replicated.** If the I4R, SCORE, Multi100, or similar projects have touched the sub-literature we care about, use their assessments as the first pass. The Brodeur/I4R corpus is explicitly economics and political science — exactly the fields we rely on most.
 
-3. **Cut reported effect sizes in half as a default.** When an `inspired_by` note cites a specific magnitude, it should use the replication-adjusted estimate (or a range from point estimate to half of it), not the original headline number. If the adjusted number still supports the clause, the clause is safe; if it stops supporting the clause, rewrite the clause.
+3. **Use study-specific uncertainty and sensitivity.** Report the original estimate and its uncertainty, relevant replication or meta-analytic estimates, and threats to identification or transferability. Where magnitude affects a recommendation, state how the recommendation changes under plausible smaller, null or opposite effects. Label hypothetical scenarios as sensitivity analysis; do not call an arbitrary adjustment a replication estimate or declare a clause “safe” on that basis.
 
 4. **Add a "robustness status" field to each empirical citation.** Every `inspired_by` or `research/` note that cites a specific paper should record:
    - Has it been computationally reproduced? (I4R, journal data editor, independent verification, or "not checked")
@@ -391,7 +387,7 @@ The preprints themselves live at `research/nature/{brodeur,miske,szászi,tyner}.
 
 A constitution is not an economics seminar. The rule is: *don't make empirical claims you cannot defend, but don't force fragile empirics into the text where a neutral, principle-based formulation will do*. Where a modern empirical finding is relevant to an article, record it in the `inspired_by` block as justification; the constitutional text itself should remain accessible and uncontested.
 
-**Explicitly:** Do not use the constitution to push any ideological position — on either side — dressed up as social science. "Woke" reformulations and reactionary counter-reformulations are equally unsuitable. The test is whether the claim could appear, uncontroversially, in a methodologically rigorous cross-country dataset's codebook — *and* survive the four meta-science tests in §5e.
+**Explicitly:** Do not use the constitution to push any ideological position — on either side — dressed up as social science. "Woke" reformulations and reactionary counter-reformulations are equally unsuitable. The test is whether the claim could appear, uncontroversially, in a methodologically rigorous cross-country dataset's codebook — with the evidential status and untested assumptions recorded under §5e. Normative choices must be identified as such; they cannot acquire legitimacy from a statistical checklist.
 
 ---
 
@@ -644,30 +640,54 @@ Save outputs to `research/raw/` (gitignored) before further processing.
 import pandas as pd
 
 df = pd.read_csv("data/characteristics/ccpcnc_v5.csv", low_memory=False)
-# Keep only currently-in-force constitutions, latest year per country.
+# Historical reproduction: latest in-force record per polity, including defunct polities.
 latest = (df[df["c_inforce"] == 1]
             .sort_values("year")
             .drop_duplicates("cowcode", keep="last"))
 print(latest.shape, latest["country"].nunique())
 ```
 
-### 10b. Topic prevalence across all 193 in-force constitutions
+### 10b. Topic prevalence in an explicitly defined pool
 
-For any variable from the codebook (e.g. the constructive-no-confidence
-variable, the eternity-clause variable):
+The historical pass-2 filter has 215 terminal in-force polity records; retaining
+terminal years from 1990 onward gives 200, including South Yemen (1990), the GDR
+(1990), and Czechoslovakia (1992). Requiring `year == 2023` gives 197 CCP polity
+records. Neither result is automatically a UN-membership census or a 2026
+cross-section. See the errata's polity register before using a global claim.
+
+The ten decision-relevant checks use 26 named EU peers, excluding Hungary,
+with 2023 records. Their membership is explicit in
+`country-weights-extract.csv` (`country`, `cowcode`, `score`, `status`). The
+extract is generated from the EU rows of `country-weights.md`; it is not a
+complete 174-country scoring dataset.
 
 ```python
-# Example: "preamble" prevalence
-preamble_rate = (latest["preamble"]
-                   .value_counts(normalize=True)
-                   .sort_index())
-
-# Cross-tab with country score
-weights = pd.read_csv("research/country-weights-extract.csv")  # name → score (generated 2026-06-10 by CS-10; created from the §2c table)
-m = latest.merge(weights, left_on="country", right_on="name", how="left")
-weighted = (m.groupby("preamble")["score"].mean(),
-            m.groupby("preamble").size())
+# Example: coded presence of an eternity clause among the 26 EU peers.
+weights = pd.read_csv("research/country-weights-extract.csv")
+eu = latest.loc[latest["year"].eq(2023)].merge(
+    weights, on=["cowcode", "country"], how="inner", validate="one_to_one")
+assert len(eu) == 26
+values = pd.to_numeric(eu["unamend"], errors="coerce")
+raw_presence = values.eq(1).sum() / len(eu)
+weighted_presence = eu.loc[values.eq(1), "score"].sum() / eu["score"].sum()
+# Always report the full code distribution and missing observations too.
+print(values.value_counts(dropna=False).sort_index())
 ```
+
+Presence, explicit negative coding, other responses (96), undetermined (97),
+unspecified (98), inapplicable (99), and missing data must remain distinct.
+Code 90 means explicitly left to non-constitutional law where the variable
+allows it. Numeric variables have their own special codes: for `CONTERM`,
+0 means unspecified and 100 means no fixed term/life tenure. Consult each
+variable's codebook and conditional eligibility; do not use a universal
+“not 1 means absent” interpretation. A share of the whole pool is a share
+with that constitutional feature coded, not a census of real-world
+institutions. Report a conditional denominator separately when relevant.
+
+`scripts/verify-pass2-claims.py` verifies the pinned data hash, membership,
+weights, and rounding, prints code distributions and coding coverage, and
+checks both the 12-year term's whole-peer (4.1%) and CC-state (5.4%) rates.
+Use `--write-extract` only to deliberately regenerate the peer crosswalk.
 
 ### 10c. Provision durability across constitutional events
 
@@ -767,13 +787,13 @@ The *derived* scores, rankings, and tables in this PLAN.md are fine to publish �
 The first-pass topic files in `research/topics/` were built from priority
 constitutions (top-26 EU + select non-EU) using direct text extraction
 from the Constitute Project. The second pass extends that coverage to
-**all 193 in-force constitutions** using the local CCP datasets, with
+**the explicitly defined CCP polity pools described in §10b** using the local datasets, with
 three goals:
 
 1. **Test SKELETON design choices against the universe.** For each
    provision currently in `research/SKELETON.md`, compute its prevalence
-   across all in-force constitutions (raw and weighted by composite
-   score). Flag any choice that is present in fewer than 20% of the pool
+   across the chosen dated polity pool (raw) and the named peer pool
+   (raw and weighted by editorial score). Flag any choice that is present in fewer than 20% of the pool
    without a strong durability or peer-quality argument.
 2. **Detect contentious flip-flops.** Use `ccpcce_v6.csv` to identify
    constitutional systems where the relevant clause type has been added

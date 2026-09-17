@@ -1,107 +1,200 @@
 #!/usr/bin/env python3
-"""Re-derive the load-bearing pass-2 statistics from the local CCP data.
+"""Verify the decision-relevant CCP v5 statistics without rewriting history.
 
-The pass-2 research (logs/pass2_*_prevalence.py) computed score-weighted
-EU-26 prevalence ("EUw") for hundreds of variables; a handful of those
-numbers were decision-critical for the drafted text. This script re-derives
-those numbers with the same methodology (latest in-force row per country,
-year >= 1990 snapshot, composite scores from research/country-weights.md)
-and PASS/FAILs them against the values quoted in DECISIONS/HANDOFF.
+This is a reproduction of dated constitutional-text coding, not a census of
+current institutions. The 26 EU peers exclude Hungary. Whole-peer rates retain
+all 26 observations in the denominator; conditional rates are labelled.
 
-Also (re)writes research/country-weights-extract.csv (the machine-readable
-weights table PLAN §10b references).
-
-Requires data/characteristics/ccpcnc_v5.csv locally (gitignored; see
-data/characteristics/manifest.txt).
+Requires the restricted local Characteristics CSV (see its manifest). Normal
+runs only check; --write-extract deliberately regenerates the public peer
+crosswalk. --json provides the same evidence, including code distributions.
 """
-
+import argparse
 import csv
+import hashlib
+import io
+import json
+import re
 import sys
+from collections import Counter
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-CSV = ROOT / "data" / "characteristics" / "ccpcnc_v5.csv"
-EXTRACT = ROOT / "research" / "country-weights-extract.csv"
+CSV = ROOT / "data/characteristics/ccpcnc_v5.csv"
+EXTRACT = ROOT / "research/country-weights-extract.csv"
+WEIGHTS = ROOT / "research/country-weights.md"
+PINNED_SHA256 = "11a3e203676edae97dbaa54d6d8008fb80fac95cd3149c59d587953013958ccf"
+REFERENCE_YEAR = 2023
 
-# Composite scores, research/country-weights.md (PLAN §2c); names as in CCP.
-EU_SCORE = {
-    "Ireland": .751, "Malta": .726, "Austria": .721, "Germany": .711,
-    "Luxembourg": .701, "Finland": .697, "Slovenia": .678,
-    "Slovak Republic": .671, "Sweden": .668, "Denmark": .661,
-    "Greece": .651, "Spain": .643, "Portugal": .642, "Poland": .635,
-    "Netherlands": .629, "Lithuania": .627, "Estonia": .618,
-    "Czech Republic": .616, "Latvia": .597, "Cyprus": .591,
-    "Croatia": .569, "Romania": .559, "France": .555, "Italy": .547,
-    "Bulgaria": .537, "Belgium": .536,
+# Table label -> (CCP name, polity identifier). Hungary is a separate baseline.
+EU_PEERS = {
+    "Ireland": ("Ireland", 205), "Malta": ("Malta", 338),
+    "Austria": ("Austria", 305), "Germany": ("Germany", 260),
+    "Luxembourg": ("Luxembourg", 212), "Finland": ("Finland", 375),
+    "Slovenia": ("Slovenia", 349), "Slovakia": ("Slovak Republic", 317),
+    "Sweden": ("Sweden", 380), "Denmark": ("Denmark", 390),
+    "Greece": ("Greece", 350), "Spain": ("Spain", 230),
+    "Portugal": ("Portugal", 235), "Poland": ("Poland", 290),
+    "Netherlands": ("Netherlands", 210), "Lithuania": ("Lithuania", 368),
+    "Estonia": ("Estonia", 366), "Czech Rep.": ("Czech Republic", 316),
+    "Latvia": ("Latvia", 367), "Cyprus": ("Cyprus", 352),
+    "Croatia": ("Croatia", 344), "Romania": ("Romania", 360),
+    "France": ("France", 220), "Italy": ("Italy", 325),
+    "Bulgaria": ("Bulgaria", 355), "Belgium": ("Belgium", 211),
 }
 
-# (label, column, value(s), quoted EUw %, tolerance pp, where quoted)
+# label, variable, numerator code, quoted rounded %, denominator, source.
+# Historical integer rounding permits at most half a percentage point, not
+# the former arbitrary 3 pp. One-decimal claims permit at most 0.05 pp.
 CLAIMS = [
-    ("voting age 18 (VOTEMIN=1)", "votemin", [1], 73, 3, "DECISIONS 2026-06-08 D1"),
-    ("limited immunity (IMMUNITY=2)", "immunity", [2], 100, 3, "HANDOFF topic 05"),
-    ("four-year term (LHTERM=4)", "lhterm", [4], 69, 3, "HANDOFF topics 05/09"),
-    ("electoral commission (OVERSGHT=1)", "oversght", [1], 20, 3, "DECISIONS 2026-06-08 C3"),
-    ("12-year CC term (CONTERM=12)", "conterm", [12], 5.4, 1.5, "HANDOFF topic 07"),
-    ("emergency regime (EM=1)", "em", [1], 81, 3, "HANDOFF topic 10"),
-    ("eternity clause (UNAMEND=1)", "unamend", [1], 37, 3, "HANDOFF topic 11"),
-    ("two-thirds amendment (AMNDAPCT=3)", "amndapct", [3], 50, 3, "HANDOFF topic 11"),
-    ("referendum mechanism (REFEREN=1)", "referen", [1], 85, 3, "HANDOFF topic 09"),
-    ("environment clause (ENV=1)", "env", [1], 88, 3, "HANDOFF topic 03"),
+    ("Voting age 18", "votemin", 1, "73", "EU-26", "DECISIONS 2026-06-08 D1"),
+    ("Limited immunity", "immunity", 2, "100", "EU-26", "HANDOFF archive topic 05"),
+    ("Four-year legislative term", "lhterm", 4, "69", "EU-26", "HANDOFF archive topics 05/09"),
+    ("Electoral commission", "oversght", 1, "20", "EU-26", "DECISIONS 2026-06-08 C3"),
+    ("12-year CC term (whole peer pool)", "conterm", 12, "4.1", "EU-26", "September 2026 errata"),
+    ("12-year CC term (CC states)", "conterm", 12, "5.4", "EU-CC", "judiciary pass-2 §2c"),
+    ("Emergency regime", "em", 1, "81", "EU-26", "HANDOFF archive topic 10"),
+    ("Eternity clause", "unamend", 1, "37", "EU-26", "HANDOFF archive topic 11"),
+    ("Two-thirds amendment threshold", "amndapct", 3, "50", "EU-26", "HANDOFF archive topic 11"),
+    ("Referendum mechanism", "referen", 1, "85", "EU-26", "HANDOFF archive topic 09"),
+    ("Environment clause", "env", 1, "88", "EU-26", "HANDOFF archive topic 03"),
 ]
+ELIGIBILITY = {"votemin": ("voteres", 1), "conterm": ("judcrts_2", 1),
+               "amndapct": ("amndamaj", 1)}
+
+
+def peer_rows():
+    rows = []
+    for line in WEIGHTS.read_text(encoding="utf-8").splitlines():
+        cells = [v.strip() for v in line.strip().strip("|").split("|")]
+        if len(cells) != 10 or not re.fullmatch(r"\d+", cells[0]) or cells[-1] != "EU":
+            continue
+        name, code = EU_PEERS[cells[1]]
+        rows.append({"country": name, "cowcode": code, "score": cells[2], "status": "EU"})
+    if len(rows) != 26 or len({row["cowcode"] for row in rows}) != 26:
+        raise ValueError("Expected exactly 26 distinct EU peers in country-weights.md")
+    return rows
+
+
+def crosswalk_text(rows):
+    out = io.StringIO(newline="")
+    writer = csv.DictWriter(out, fieldnames=["country", "cowcode", "score", "status"], lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    return out.getvalue()
+
+
+def digest(path):
+    result = hashlib.sha256()
+    with path.open("rb") as fh:
+        for block in iter(lambda: fh.read(1024 * 1024), b""):
+            result.update(block)
+    return result.hexdigest()
+
+
+def weight_sum(frame):
+    # Decimal preserves the published three-decimal editorial weights exactly.
+    return sum((Decimal(str(value)) for value in frame["score"]), Decimal(0))
+
+
+def code_distribution(frame, column):
+    values = pd.to_numeric(frame[column], errors="coerce")
+    result = {}
+    for value in sorted(values.dropna().unique()):
+        subset = frame.loc[values.eq(value)]
+        result[str(int(value)) if value == int(value) else str(value)] = {
+            "n": len(subset), "weight": str(weight_sum(subset))}
+    if values.isna().any():
+        subset = frame.loc[values.isna()]
+        result["missing"] = {"n": len(subset), "weight": str(weight_sum(subset))}
+    return result
+
+
+def check_claim(frame, claim):
+    label, column, value, expected, pool, source = claim
+    denominator = frame if pool == "EU-26" else frame.loc[frame["judcrts_2"].eq(1)]
+    series = pd.to_numeric(denominator[column], errors="coerce")
+    numerator = denominator.loc[series.eq(value)]
+    numerator_weight, denominator_weight = weight_sum(numerator), weight_sum(denominator)
+    derived = Decimal(100) * numerator_weight / denominator_weight
+    target = Decimal(expected)
+    rounded = derived.quantize(target, rounding=ROUND_HALF_UP)
+    eligibility = None
+    if column in ELIGIBILITY:
+        gate, answer = ELIGIBILITY[column]
+        eligible = frame.loc[frame[gate].eq(answer)]
+        eligibility = {"condition": f"{gate}={answer}", "n": len(eligible),
+                       "weight": str(weight_sum(eligible))}
+    return {"claim": label, "variable": column, "code": value, "source": source,
+            "pool": pool, "numerator_n": len(numerator), "denominator_n": len(denominator),
+            "numerator_weight": str(numerator_weight), "denominator_weight": str(denominator_weight),
+            "derived_percent": str(derived), "expected_rounded_percent": expected,
+            "pass": rounded == target, "code_distribution": code_distribution(denominator, column),
+            "conditional_eligibility": eligibility}
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write-extract", action="store_true")
+    parser.add_argument("--json", action="store_true", help="print verification details as JSON")
+    args = parser.parse_args()
     if not CSV.exists():
-        sys.exit(f"ERROR: {CSV} not found — download per the manifest first.")
-
-    df = pd.read_csv(CSV, low_memory=False)
-    df.columns = [c.lower() for c in df.columns]
-    latest = (df[df["c_inforce"] == 1]
-              .sort_values("year")
+        sys.exit(f"ERROR: {CSV} not found; restore it privately per the manifest.")
+    actual_hash = digest(CSV)
+    if actual_hash != PINNED_SHA256:
+        sys.exit("ERROR: Characteristics CSV differs from the verified v5 input. Review the version and errata before updating the pin.")
+    peers = peer_rows()
+    expected_extract = crosswalk_text(peers)
+    if args.write_extract:
+        EXTRACT.write_text(expected_extract, encoding="utf-8")
+    elif not EXTRACT.exists() or EXTRACT.read_text(encoding="utf-8") != expected_extract:
+        sys.exit("ERROR: peer extract differs from country-weights.md; review and run --write-extract.")
+    columns = {"country", "cowcode", "year", "c_inforce", "coding_available", "coding_imputed",
+               "judcrts_2", "voteres", "amndamaj"} | {claim[1] for claim in CLAIMS}
+    df = pd.read_csv(CSV, usecols=lambda col: col.lower() in columns, low_memory=False)
+    df.columns = df.columns.str.lower()
+    inforce = df.loc[df.c_inforce.eq(1)]
+    terminal = inforce.loc[inforce.year.eq(inforce.groupby("cowcode")["year"].transform("max"))]
+    if terminal.duplicated(["cowcode", "year"]).any():
+        sys.exit("ERROR: duplicate terminal polity-year observations; choose the appropriate event explicitly.")
+    latest = (inforce.sort_values(["year", "cowcode"], kind="stable")
               .drop_duplicates("cowcode", keep="last"))
-    n = latest[latest["year"] >= 1990].copy()
-
-    missing = [c for c in EU_SCORE if c not in set(n["country"])]
-    if missing:
-        sys.exit(f"ERROR: EU pool names missing from CCP data: {missing}")
-
-    eu = n[n["country"].isin(EU_SCORE)].copy()
-    eu["score"] = eu["country"].map(EU_SCORE)
-    totw = eu["score"].sum()
-
-    EXTRACT.parent.mkdir(exist_ok=True)
-    with EXTRACT.open("w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
-        w.writerow(["country", "score", "status"])
-        for c, s in sorted(EU_SCORE.items(), key=lambda kv: -kv[1]):
-            w.writerow([c, s, "EU"])
-    print(f"wrote {EXTRACT.relative_to(ROOT)} ({len(EU_SCORE)} EU rows)\n")
-
-    print(f"{'claim':<38} {'quoted':>7} {'derived':>8}  verdict  (source)")
-    print("-" * 90)
-    failures = 0
-    for label, col, vals, quoted, tol, src in CLAIMS:
-        if col not in eu.columns:
-            print(f"{label:<38} {quoted:>6}% {'n/a':>8}  COLUMN MISSING ({src})")
-            failures += 1
-            continue
-        # CCP columns load with mixed dtypes; compare numerically.
-        series = pd.to_numeric(eu[col], errors="coerce")
-        derived = 100 * eu.loc[series.isin(vals), "score"].sum() / totw
-        ok = abs(derived - quoted) <= tol
-        verdict = "PASS" if ok else "FAIL"
-        if not ok:
-            failures += 1
-        print(f"{label:<38} {quoted:>6}% {derived:>7.1f}%  {verdict}     ({src})")
-
-    print("-" * 90)
-    if failures:
-        print(f"{failures} claim(s) did not verify — investigate before relying on them.")
-        sys.exit(1)
-    print("All quoted pass-2 statistics re-derived within tolerance.")
+    historical = latest.loc[latest.year.ge(1990)]
+    current = latest.loc[latest.year.eq(REFERENCE_YEAR)]
+    weights = pd.DataFrame(peers)
+    eu = current.merge(weights, on=["cowcode", "country"], how="inner", validate="one_to_one")
+    if len(eu) != 26:
+        sys.exit("ERROR: not all 26 named EU peers have in-force 2023 observations.")
+    records = [check_claim(eu, claim) for claim in CLAIMS]
+    result = {"source_sha256": actual_hash, "reference_year": REFERENCE_YEAR,
+              "source_rows": len(df), "historical_duplicate_polity_year_rows": int(df.duplicated(["cowcode", "year"], keep=False).sum()),
+              "terminal_inforce_polities": len(latest),
+              "historical_post1990_polities": len(historical), "reference_year_polities": len(current),
+              "historical_terminal_years": {str(k): int(v) for k, v in sorted(Counter(historical.year).items())},
+              "historical_pre2023_members": historical.loc[historical.year.lt(REFERENCE_YEAR), ["cowcode", "country", "year"]].to_dict("records"),
+              "eu_peer_n": len(eu), "eu_peer_weight": str(weight_sum(eu)),
+              "eu_coding_available": code_distribution(eu, "coding_available"),
+              "eu_coding_imputed": code_distribution(eu, "coding_imputed"),
+              "claims": records}
+    if args.json:
+        print(json.dumps(result, indent=2))
+    else:
+        print(f"CCP v5 SHA-256: {actual_hash}")
+        print(f"{len(df)} rows; {len(latest)} terminal in-force polities; {len(historical)} terminal years >=1990; {len(current)} in {REFERENCE_YEAR}.")
+        print(f"EU peers: {len(eu)}, excluding Hungary; weight {weight_sum(eu)}. Constitutional-text coding, not institutional prevalence.")
+        print(f"EU coding available: {result['eu_coding_available']}; imputed: {result['eu_coding_imputed']}")
+        for record in records:
+            verdict = "PASS" if record["pass"] else "FAIL"
+            print(f"{verdict} {record['claim']}: {Decimal(record['derived_percent']):.4f}% ({record['numerator_n']}/{record['denominator_n']}; weighted {record['numerator_weight']}/{record['denominator_weight']}; {record['pool']}), rounds to {record['expected_rounded_percent']}%.")
+            print(f"     codes: {record['code_distribution']}")
+            if record["conditional_eligibility"]:
+                print(f"     eligibility: {record['conditional_eligibility']} (whole-pool and conditional rates must not be confused)")
+        print("No chronology-based survival counts or post-2023 legal changes are verified by this script.")
+    return 0 if all(record["pass"] for record in records) else 1
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

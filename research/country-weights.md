@@ -2,6 +2,8 @@
 
 *Last computed: 2026-04-15. Companion to `research/PLAN.md` §2. This file is the stand-alone weighting matrix used to rank peer constitutions for drafting the new Hungarian constitution.*
 
+**Interpretive correction, 15 September 2026:** these scores are editorial consultation priorities, not empirical estimates of constitutional quality, effectiveness or causal success. The factors, imputation and EU multiplier reflect value judgments about relevance to Hungary. They do not validate a provision. The recorded 174-entry scoring exercise, the 50-entry table, the 26-entry EU-peer extract, the CCP polity universe and the set of sources actually cited are different sets. “EU-26” means the EU members other than Hungary, which is treated separately as the historical baseline. See [evidence errata](reviews/evidence-errata-2026-09-14.md).
+
 ---
 
 ## Formula
@@ -19,7 +21,7 @@ Each country receives a raw composite score on [0, 1] from six normalised factor
 | Religious distance from Hungary | 12% | **Lower = better** | PSW 2024 `reldist_weighted`, 2020 wave, standardised | Inverse min–max |
 | GDP per capita PPP 2026 | 15% | Higher = better | IMF WEO 2026 | Log, then min–max |
 
-Missing distance values use the sample median. Years earlier than 1789 (none in the current sample at this cut) would be floored at 1789.
+Missing distance values use the sample median. The stated formula floors pre-1789 enactment years at 1789 for normalization; the displayed UK year of 1689 is the historical label. The original full scoring computation is not reproduced by the EU-peer extract.
 
 ### EU-membership multiplier
 
@@ -41,7 +43,7 @@ Cultural distance (PSW 2024) is built from World Values Survey questions and cap
 
 ## Top-50 ranking
 
-*Cul. and Rel. are standardised distances from Hungary; more negative = closer. All 26 EU member states occupy the top 26 positions, as intended.*
+*Cul. and Rel. are standardised distances from Hungary; more negative = closer. The 26 EU peers other than Hungary occupy the top 26 positions in the recorded ranking.*
 
 | Rank | Country | Score | Dem. | Year | SCI w/HU | Cul. | Rel. | GDP PPP | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -103,7 +105,7 @@ Cultural distance (PSW 2024) is built from World Values Survey questions and cap
 - **Ireland** takes first place: near-top democracy (9.19), very high GDP (PPP), Catholic heritage close to Hungary on both cultural and religious dimensions, moderate cultural distance.
 - **Poland, Portugal, Spain** (ranks 14, 13, 12) rise substantially once religious distance is added — Catholic heritage matters for church–state, oath, and conscience clauses.
 - **Japan** sits at rank 37: culturally close on several WVS dimensions, but religiously very distant (Shinto/Buddhist majority) — which is exactly the kind of divergence the two-distance scheme is meant to surface.
-- **Estonia** and **Czech Republic** (17, 18) are held back by religious distance (highly secular / non-Christian-majority profile), which is the right signal for church–state articles but should not block consulting them on other topics where they are strong.
+- **Estonia** and **Czech Republic** (17, 18) are held back by religious distance (highly secular / non-Christian-majority profile), which reflects this ranking’s normative preference, not demonstrated constitutional suitability. It should not block consulting them where their institutional mechanisms are relevant.
 - **Netherlands** (15) and **Belgium** (26) score lower than their content quality would suggest because their document `year_enacted` values are old (1814, 1831). Treat them as top-tier on content regardless of the score — their texts have been continuously amended; see `PLAN.md` §3.
 - **Switzerland** (27) is the highest-scoring non-EU country despite the × 0.65 multiplier: recent 1999 rewrite, high democracy (9.03), strong SCI with Hungary, moderate distances.
 
@@ -111,7 +113,7 @@ Cultural distance (PSW 2024) is built from World Values Survey questions and cap
 
 ## Practical guidance for drafting
 
-- **Ranks 1–26 (all EU)** — Always consult. Weight provisions roughly in proportion to score.
+- **Ranks 1–26 (all EU)** — Always consult. Use the scores to order consultation, then assess and justify the actual mechanism.
 - **Ranks 27–44 (strong non-EU democracies)** — Consult when an EU source is absent, weak, or when the topic is a known strength of that country:
   - Switzerland: direct democracy, popular initiative
   - Norway, Iceland: ombudsman, sovereign-wealth governance
@@ -126,11 +128,11 @@ Cultural distance (PSW 2024) is built from World Values Survey questions and cap
 
 ## Caveats
 
-1. **Scoring covers 174 in-force constitutions**; only the top 50 are tabulated here. Lower-ranked countries are weighted, not excluded.
+1. **The historical scoring exercise reports 174 entries**; only the top 50 are tabulated here. The maintained machine-readable extract contains just the 26 EU peers. No complete 174-entry scoring output is supplied here, so do not describe these tables as a reproducible all-country weighting exercise.
 2. **Year enacted ≠ document quality.** The old documents in the top 26 (Netherlands 1814, Belgium 1831, Luxembourg 1868) have been continuously amended. Do not discount them on longevity grounds. See `PLAN.md` §3 on the distinction between document recency and provision durability.
 3. **Country score ≠ article score.** Even a top-ranked country may have a weak clause on a particular topic, and even a low-ranked country may have a strong clause. The country score governs the *order of consultation*, not the final borrowing decision.
 4. **Missing distance values** (marked with median imputation in the earlier draft — here: Costa Rica, Mauritius, Taiwan, India, Brazil, South Africa on cultural distance) should be treated as low-confidence on the distance factor specifically.
-5. **Some source values are approximate** for non-EU countries where I used rounded public estimates rather than the authoritative latest IMF or WVS figures. The ranking is robust to those rounding errors; the exact scores should not be cited as precise.
+5. **Some source values are approximate** for non-EU countries where I used rounded public estimates rather than the authoritative latest IMF or WVS figures. Sensitivity of the full ranking to those approximations has not been demonstrated; do not cite exact scores as precise. Test alternative weights or plausible source values only if a borderline selection depends on the ranking.
 6. **The scheme is deliberately not EU-exclusive.** The × 0.65 multiplier on non-EU democracies keeps Switzerland, Norway, New Zealand, and others in the pool for topics where EU sources are thin. See `PLAN.md` §2 for the rationale.
 
 ---
@@ -151,3 +153,7 @@ The **derived scores in this file are safe to publish**; they do not reconstruct
 ---
 
 *See `research/PLAN.md` §2 for the methodology, §3 for the old-vs-new signal, and §5 for the empirical-evidence guardrails that apply when borrowing specific provisions.*
+
+## Using the peer extract
+
+`country-weights-extract.csv` is a 26-row crosswalk of the table's EU peers to CCP names and `cowcode` identifiers, with their recorded three-decimal scores. Regenerate it with `python3 scripts/verify-pass2-claims.py --write-extract`; a normal verifier run checks it without editing files. The September checks use 2023 observations, not current legal inventories. A topic may legitimately rely more often on a lower-ranked source: record the particular mechanism, Hungarian adaptation and limitations instead of implying that citation frequency follows the weights.
