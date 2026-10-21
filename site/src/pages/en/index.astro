@@ -17,17 +17,8 @@ const articleCount = units.filter((u) => !u.isPreamble).length;
 >
   <main id="szoveg" tabindex="-1" class="reader">
     <div class="reader-inner">
-      <header class="page-head intro">
-        <p class="eyebrow">Public discussion draft</p>
-        <h1>Our Constitution</h1>
-        <p>A concrete text for a shared debate. Choose a clause and tell us what should change, and why.</p>
-        <div class="cta">
-          <a class="btn primary" href="/en/constitution/">Read the draft</a>
-          <a class="btn" href="/reszvetel/">Contribute (HU)</a>
-        </div>
-      </header>
       <section class="hero" data-pagefind-body data-pagefind-meta="title:Preamble">
-        <h2 class="eyebrow">Preamble</h2>
+        <h1 class="eyebrow">Preamble</h1>
         <div class="preamble-hero" lang="en"><Preamble /></div>
         <p class="hero-continue">
           <a href="/en/constitution#cikk-1">Keep reading: Article 1 →</a>
@@ -37,20 +28,21 @@ const articleCount = units.filter((u) => !u.isPreamble).length;
       <section class="method" lang="en">
         <h2>What is this?</h2>
         <p>
-          A complete draft constitution for Hungary — a preamble and {articleCount} articles,
+          A complete public discussion draft for a new Hungarian constitution — a preamble and {articleCount} articles,
           in Hungarian and English. It is not a miracle cure, and it will not enter into force
-          tomorrow. It exists so that there is finally a careful, party-independent text
-          proposal that people can work on together.
+          tomorrow. It exists so that there is finally a careful, party-independent constitutional text
+          that citizens, legal scholars and civic groups can debate and improve together.
         </p>
         <p>
-          AI assisted the research, drafting and translation under human direction.
-          László Sándor edits the maintained edition. The source notes and decision log
-          explain its choices; independent legal and native-language reviews remain necessary.
-          English controls the initial baseline. Hungarian contributions are welcome;
-          accepted changes are reconciled in both languages before publication.
+          Grounded in Hungary's 1989–90 democratic constitutional tradition and weighted comparative models from
+          stable European democracies, the draft was researched, written and translated with AI assistance under human direction.
+          László Sándor edits the maintained text. Every article links its comparative sources, and the public decision log
+          records the reasoning behind each institutional choice.
         </p>
         <div class="cta">
           <a class="btn primary" href="/en/constitution">Read the full text</a>
+          <a class="btn" href="/en/methodology">Methodology</a>
+          <a class="btn" href="/reszvetel" lang="hu">Contribute (HU)</a>
           <a class="btn" href="/">Magyarul</a>
           <a class="btn" href={REPO_URL}>The project on GitHub</a>
         </div>

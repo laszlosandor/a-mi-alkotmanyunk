@@ -143,30 +143,25 @@ the Court's deadline does not permit promulgation.
 promulgated. The National Assembly may abandon the law or reconsider it to
 remedy the defects identified by the Court.
 
-(8) Reconsideration of a returned law awaits expiry of the minority filing
-period and completion of any pending review. Readoption requires the majority
-under paragraph (2) and fresh publication and transmission under paragraph (3).
-The President may not return the law again. A further presidential referral
-may concern only changes to the text or the procedure of readoption.
+(8) When the President returns a law, the National Assembly may reconsider it
+after the five-day period in paragraph (5) and any pending review have
+concluded. Readoption requires the majority in paragraph (2) and fresh
+publication and transmission under paragraph (3). The President may not return
+a readopted law; any further presidential referral may concern only changes to
+the text or the readoption procedure, and shall be filed before the
+promulgation deadline in paragraph (9). The same rules govern readoption after
+a finding of unconstitutionality.
 
-(9) The President signs and promulgates a readopted law within five days after
-the minority filing period expires, unless review is pending. Any presidential
-referral under paragraph (8) shall be made before that promulgation deadline.
-Paragraphs (8) and (9) also govern readoption after a finding of
-unconstitutionality.
+(9) Where a law is readopted, or all referrals are decided without a finding of
+unconstitutionality, the President signs and promulgates the law within five
+days after the period in paragraph (5) expires or the last decision is
+published, whichever is later. A law returned before review still requires
+readoption under paragraph (8).
 
-(10) After all referrals are decided without a finding of unconstitutionality,
-the President signs and promulgates the law within five days.
-This period runs from publication of the last decision, but no earlier than
-expiry of the minority filing period. A returned law still requires readoption
-under paragraphs (8) and (9). Otherwise the President may neither return nor
-refer that text again. A subsequent change to the text requires fresh adoption
-under this Article.
+(10) If the President fails to promulgate a law within any deadline under this
+Article, the Speaker signs and promulgates it within five days. No law may be
+promulgated while review is pending or after a finding of unconstitutionality.
 
-(11) If the President fails to complete promulgation within any deadline under
-this Article, the Speaker signs and promulgates the law within five days. This duty never
-permits promulgation during pending review or of a text found unconstitutional.
-
-(12) The state budget is adopted under Article 44, and international treaties are
+(11) The state budget is adopted under Article 44, and international treaties are
 ratified under Article 45.
 ````

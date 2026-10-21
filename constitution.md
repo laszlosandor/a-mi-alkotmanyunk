@@ -680,31 +680,26 @@ the Court's deadline does not permit promulgation.
 promulgated. The National Assembly may abandon the law or reconsider it to
 remedy the defects identified by the Court.
 
-(8) Reconsideration of a returned law awaits expiry of the minority filing
-period and completion of any pending review. Readoption requires the majority
-under paragraph (2) and fresh publication and transmission under paragraph (3).
-The President may not return the law again. A further presidential referral
-may concern only changes to the text or the procedure of readoption.
+(8) When the President returns a law, the National Assembly may reconsider it
+after the five-day period in paragraph (5) and any pending review have
+concluded. Readoption requires the majority in paragraph (2) and fresh
+publication and transmission under paragraph (3). The President may not return
+a readopted law; any further presidential referral may concern only changes to
+the text or the readoption procedure, and shall be filed before the
+promulgation deadline in paragraph (9). The same rules govern readoption after
+a finding of unconstitutionality.
 
-(9) The President signs and promulgates a readopted law within five days after
-the minority filing period expires, unless review is pending. Any presidential
-referral under paragraph (8) shall be made before that promulgation deadline.
-Paragraphs (8) and (9) also govern readoption after a finding of
-unconstitutionality.
+(9) Where a law is readopted, or all referrals are decided without a finding of
+unconstitutionality, the President signs and promulgates the law within five
+days after the period in paragraph (5) expires or the last decision is
+published, whichever is later. A law returned before review still requires
+readoption under paragraph (8).
 
-(10) After all referrals are decided without a finding of unconstitutionality,
-the President signs and promulgates the law within five days.
-This period runs from publication of the last decision, but no earlier than
-expiry of the minority filing period. A returned law still requires readoption
-under paragraphs (8) and (9). Otherwise the President may neither return nor
-refer that text again. A subsequent change to the text requires fresh adoption
-under this Article.
+(10) If the President fails to promulgate a law within any deadline under this
+Article, the Speaker signs and promulgates it within five days. No law may be
+promulgated while review is pending or after a finding of unconstitutionality.
 
-(11) If the President fails to complete promulgation within any deadline under
-this Article, the Speaker signs and promulgates the law within five days. This duty never
-permits promulgation during pending review or of a text found unconstitutional.
-
-(12) The state budget is adopted under Article 44, and international treaties are
+(11) The state budget is adopted under Article 44, and international treaties are
 ratified under Article 45.
 
 
@@ -819,20 +814,16 @@ National Assembly. The text of the oath is set out in law.
 powers and duties of the President by Article 50.
 
 (6) The Speaker begins the election between sixty and thirty days before the
-President's term expires. If the office becomes vacant earlier, the first ballot
-takes place within fifteen days of the vacancy.
+President's term expires, or within fifteen days of an earlier vacancy.
 
-(7) A President elected before normal expiry takes the oath before that expiry.
-The President-elect takes office when the preceding term ends, or upon taking
-the oath if later. After a vacancy or delayed
-election, the President-elect takes the oath and assumes office within seven
-days of election. The Speaker provides an opportunity to take the oath within
-the applicable period. A missed oath deadline voids the election only if the President-elect had
-an opportunity to take the oath. If the Assembly provided no opportunity,
-the President-elect takes the oath before the Constitutional Court within seven
-days of that deadline. The Court shall provide an opportunity within that period.
-Failure to take the oath voids the election only if that opportunity was provided.
-After a void election, a new first ballot takes place within fifteen days.
+(7) A President elected before the preceding term expires takes the oath before
+that expiry and assumes office when the preceding term ends. After a vacancy or
+delayed election, the President-elect takes the oath and assumes office within
+seven days of election. If the National Assembly does not provide an
+opportunity to take the oath within the applicable period, the President-elect
+takes the oath before the Constitutional Court within a further seven days.
+Failure to take the oath voids the election only where an opportunity was
+provided, and a new election begins within fifteen days.
 
 
 ### Article 49 — Term and replacement of the President
@@ -960,27 +951,24 @@ Article 55.
 (2) The Speaker holds a vote within seven days of nomination. A candidate is
 elected by a majority of all the members and takes office upon election.
 
-(3) After an unsuccessful vote, the President proposes a candidate within
-seven days; paragraph (2) applies again. After the first failure, or a missed
-presidential nomination deadline, one-fifth of all members may also nominate a
-candidate. The Speaker provides at least three voting opportunities, no later
-than the fourteenth, twenty-eighth and forty-second days of the formation period.
-Each requires at least forty-eight hours' notice. An opportunity counts despite
-an absent quorum or a missed nomination deadline.
+(3) After an unsuccessful vote, the President proposes a candidate within seven
+days, and paragraph (2) applies again. After the first unsuccessful vote or a
+missed presidential nomination deadline, one-fifth of all the members may also
+nominate a candidate. The Speaker ensures at least three opportunities to vote
+during the formation period.
 
-(4) If no candidate is elected within sixty days from the start of formation,
-the President dissolves the Assembly within five days, unless a Prime Minister
-has been elected before dissolution. A law in force before
-formation begins may shorten the period, but not below forty-five days.
-Failure to nominate, a withdrawn candidacy, or failure to hold a vote does not
-restart or extend that period.
+(4) If no Prime Minister is elected within sixty days from the start of
+formation, the President dissolves the National Assembly within five days,
+unless a Prime Minister is elected before dissolution. A law in force before
+formation begins may shorten that period, but not below forty-five days. A
+missed nomination, withdrawn candidacy, or missed vote does not restart or
+extend the period.
 
 (5) During a state of exception, the formation period pauses only while the
-danger prevents the Assembly from meeting. It resumes when the Assembly can meet;
-nomination and voting deadlines resume with it. The duty to dissolve is suspended
-throughout the state of exception. The other bars in Article 47 also apply. A duty to dissolve that
-has already arisen shall be performed within five days after the bar ends,
-unless a Prime Minister has been elected.
+danger prevents the National Assembly from meeting, and the duty to dissolve is
+suspended. The other bars in Article 47 also apply. A duty to dissolve that has
+already arisen shall be performed within five days after the bar ends, unless a
+Prime Minister has been elected.
 
 (6) The outgoing Government conducts only the ordinary affairs of administration
 until the new Prime Minister takes office. Outgoing Ministers then continue
@@ -1025,28 +1013,24 @@ the previous Prime Minister's mandate ends and the successor takes office.
 support of at least one-fifth of all the members of the National Assembly.
 The Speaker holds the vote no earlier than forty-eight hours and no later than
 seven days after filing. The motion remains pending until the vote or its
-withdrawal, subject to paragraph (6).
+withdrawal, subject to paragraph (5).
 
 (3) The Prime Minister may ask the National Assembly for a vote of confidence.
 The Speaker holds it within seven days, with at least forty-eight hours' notice.
 Confidence requires a majority of all the members.
 
-(4) Refusal of confidence makes the Government a caretaker under Article 54.
-The formation period under that Article starts on the day confidence is refused.
-The Assembly has at least fourteen days to elect a successor before any
-dissolution on this ground. A further refusal during an existing formation
-period does not restart or extend that period, or reopen the dissolution
-window under paragraph (5).
+(4) Upon refusal of confidence, the Government continues as a caretaker and the
+formation period under Article 54 begins. If the National Assembly does not
+elect a successor within fourteen days, the President may dissolve the National
+Assembly within the next seven days, subject to Article 47; otherwise the
+formation procedure under Article 54 continues. A further refusal of confidence
+during an existing formation period does not restart that period or reopen the
+dissolution window.
 
-(5) If no successor is elected, the President may dissolve the Assembly within
-the next seven days, subject to Article 47. That discretionary power then
-expires; the formation procedure under Article 54 continues if no dissolution
-occurs.
-
-(6) For Article 47, a motion bars dissolution until its decision or withdrawal,
-but for at most seven days. That period starts when a valid motion and a
-constitutional ground for dissolution first coexist. Later motions do not
-restart or extend the period.
+(5) Under Article 47, a pending motion of no confidence bars dissolution until
+voted on or withdrawn, for at most seven days from when a valid motion and a
+ground for dissolution first coexist. Subsequent motions do not extend or
+restart that bar.
 
 
 ### Article 58 — Powers and duties of the Government
@@ -1135,16 +1119,16 @@ discipline.
 official.
 
 (5) A member elected by the National Assembly whose term expires continues in
-office until the successor takes office, unless the member resigns or is
-lawfully removed. Once one year has elapsed since the term expired or an earlier vacancy arose,
-election requires a majority of three-fifths of all the members of the National
-Assembly. Continued service by the incumbent does not postpone that date. The reduced
-threshold applies until a successor takes office.
+office until a successor takes office, unless resigning or lawfully removed. If
+no successor is elected within one year after the term expires or an earlier
+vacancy arises, election requires a majority of three-fifths of all the members
+of the National Assembly until a successor takes office. Continued service by
+the incumbent does not postpone that one-year period.
 
-(6) The law provides for nominations in time for an election before the term
-expires, and within thirty days of an earlier vacancy. The National Assembly
-votes within thirty days of nomination and, after each unsuccessful vote,
-within a further thirty days. The required majority is not reduced further.
+(6) The law provides for nominations before the term expires, or within thirty
+days of an earlier vacancy, and for votes at intervals of at most thirty days
+until a successor is elected. The required majority may not be reduced below
+three-fifths.
 
 
 ### Article 64 — The Public Prosecution Service
@@ -1209,16 +1193,17 @@ dates.
 
 (5) Only a jurist of high standing may be elected as a justice.
 
-(6) A justice whose term expires continues in office until the successor
-takes office, unless the justice resigns or is lawfully removed. Once one year has elapsed since the term expired or an earlier vacancy arose,
-election requires a majority of three-fifths of all the members of the National
-Assembly. Continued service by the incumbent does not postpone that date. The reduced
-threshold applies until a successor takes office.
+(6) A justice whose term expires continues in office until a successor takes
+office, unless resigning or lawfully removed. If no successor is elected within
+one year after the term expires or an earlier vacancy arises, election requires
+a majority of three-fifths of all the members of the National Assembly until a
+successor takes office. Continued service by the incumbent does not postpone
+that one-year period.
 
-(7) The law provides for nominations in time for an election before the term
-expires, and within thirty days of an earlier vacancy. The National Assembly
-votes within thirty days of nomination and, after each unsuccessful vote,
-within a further thirty days. The required majority is not reduced further.
+(7) The law provides for nominations before the term expires, or within thirty
+days of an earlier vacancy, and for votes at intervals of at most thirty days
+until a successor is elected. The required majority may not be reduced below
+three-fifths.
 
 
 ### Article 68 — Jurisdiction of the Constitutional Court
@@ -1458,18 +1443,19 @@ nine years and may not be renewed.
 (4) The president and auditors of the State Audit Office enjoy the independence
 of judges in the performance of their duties.
 
-(5) The president whose term expires continues in office until the successor
-takes office, unless the president resigns or is lawfully removed. Once one year has elapsed since the term expired or an earlier vacancy arose,
-election requires a majority of three-fifths of all the members of the National
-Assembly. Continued service by the incumbent does not postpone that date. The reduced
-threshold applies until a successor takes office.
+(5) The president whose term expires continues in office until a successor
+takes office, unless resigning or lawfully removed. If no successor is elected
+within one year after the term expires or an earlier vacancy arises, election
+requires a majority of three-fifths of all the members of the National Assembly
+until a successor takes office. Continued service by the incumbent does not
+postpone that one-year period.
 
-(6) The law provides for nominations in time for an election before the term
-expires, and within thirty days of an earlier vacancy. The National Assembly
-votes within thirty days of nomination and, after each unsuccessful vote,
-within a further thirty days. The required majority is not reduced further. The law
-provides for the continuity of the office's functions during absence or vacancy,
-without reducing its independence or changing the election rules.
+(6) The law provides for nominations before the term expires, or within thirty
+days of an earlier vacancy, and for votes at intervals of at most thirty days
+until a successor is elected. The required majority may not be reduced below
+three-fifths. The law also ensures the continuity of the office's functions
+during absence or vacancy, without reducing its independence or altering the
+election rules.
 
 
 ## Part XIII — Independent Oversight Bodies
@@ -1490,18 +1476,19 @@ annually to the National Assembly.
 (4) The Commissioner may apply to the Constitutional Court, under the conditions
 set out in law. The law may not subject the application to prior conditions.
 
-(5) The Commissioner whose term expires continues in office until the successor
-takes office, unless the Commissioner resigns or is lawfully removed. Once one year has elapsed since the term expired or an earlier vacancy arose,
-election requires a majority of three-fifths of all the members of the National
-Assembly. Continued service by the incumbent does not postpone that date. The reduced
-threshold applies until a successor takes office.
+(5) The Commissioner whose term expires continues in office until a successor
+takes office, unless resigning or lawfully removed. If no successor is elected
+within one year after the term expires or an earlier vacancy arises, election
+requires a majority of three-fifths of all the members of the National Assembly
+until a successor takes office. Continued service by the incumbent does not
+postpone that one-year period.
 
-(6) The law provides for nominations in time for an election before the term
-expires, and within thirty days of an earlier vacancy. The National Assembly
-votes within thirty days of nomination and, after each unsuccessful vote,
-within a further thirty days. The required majority is not reduced further. The law
-provides for the continuity of the office's functions during absence or vacancy,
-without reducing its independence or changing the election rules.
+(6) The law provides for nominations before the term expires, or within thirty
+days of an earlier vacancy, and for votes at intervals of at most thirty days
+until a successor is elected. The required majority may not be reduced below
+three-fifths. The law also ensures the continuity of the office's functions
+during absence or vacancy, without reducing its independence or altering the
+election rules.
 
 
 ### Article 85 — Specialized commissioners
@@ -1633,21 +1620,20 @@ after those ninety days and within one hundred and twenty days of that end.
 The National Election Commission sets and publishes the date within five days.
 Only the affected electoral terms are extended, until the successors take office.
 
-(6) During a temporary declaration, the National Election Commission may defer
-polling for at most fifteen days where immediate danger prevents its safe conduct.
-It publishes reasons and confines the deferral to the affected polling.
-The decision fixes the new polling date, no later than fifteen days after the original date.
-Only affected electoral terms continue until successors take office under that timetable.
-It may not renew the deferral on substantially the same grounds.
-This deferral does not trigger the ninety-day period in paragraph (5).
+(6) During a temporary state of exception, the National Election Commission may
+defer polling for at most fifteen days where immediate danger prevents safe
+voting. The decision publishes reasons, confines the deferral to the affected
+polling, and fixes a new polling date within fifteen days. It may not be
+renewed on substantially the same grounds and does not trigger the ninety-day
+period in paragraph (5).
 
-(7) The Constitutional Court automatically reviews a decision under paragraph (3) or (6)
-within five days of its publication. It may suspend the decision and order
-measures necessary for a free and fair vote. If it annuls a postponement,
-it sets a timetable permitting adequate preparation and voting within sixty
-days of judgment. The ninety-day period does not apply to an annulled postponement.
-Affected mandates continue only until successors take office under the timetable ordered by the Court.
-A further postponement requires new grounds and a new decision under paragraph (3).
+(7) The Constitutional Court automatically reviews any decision under
+paragraph (3) or (6) within five days of publication. It may suspend the
+decision and order measures needed for a free and fair vote. If it annuls a
+postponement, it sets a timetable for voting within sixty days of judgment,
+without the ninety-day period in paragraph (5). Under paragraphs (6) and (7),
+affected mandates continue only until successors take office under the
+resulting timetable.
 
 (8) Measures taken during a state of exception cease to have effect on its
 termination, unless specifically continued by law. Such a law remains subject

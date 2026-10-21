@@ -47,21 +47,20 @@ after those ninety days and within one hundred and twenty days of that end.
 The National Election Commission sets and publishes the date within five days.
 Only the affected electoral terms are extended, until the successors take office.
 
-(6) During a temporary declaration, the National Election Commission may defer
-polling for at most fifteen days where immediate danger prevents its safe conduct.
-It publishes reasons and confines the deferral to the affected polling.
-The decision fixes the new polling date, no later than fifteen days after the original date.
-Only affected electoral terms continue until successors take office under that timetable.
-It may not renew the deferral on substantially the same grounds.
-This deferral does not trigger the ninety-day period in paragraph (5).
+(6) During a temporary state of exception, the National Election Commission may
+defer polling for at most fifteen days where immediate danger prevents safe
+voting. The decision publishes reasons, confines the deferral to the affected
+polling, and fixes a new polling date within fifteen days. It may not be
+renewed on substantially the same grounds and does not trigger the ninety-day
+period in paragraph (5).
 
-(7) The Constitutional Court automatically reviews a decision under paragraph (3) or (6)
-within five days of its publication. It may suspend the decision and order
-measures necessary for a free and fair vote. If it annuls a postponement,
-it sets a timetable permitting adequate preparation and voting within sixty
-days of judgment. The ninety-day period does not apply to an annulled postponement.
-Affected mandates continue only until successors take office under the timetable ordered by the Court.
-A further postponement requires new grounds and a new decision under paragraph (3).
+(7) The Constitutional Court automatically reviews any decision under
+paragraph (3) or (6) within five days of publication. It may suspend the
+decision and order measures needed for a free and fair vote. If it annuls a
+postponement, it sets a timetable for voting within sixty days of judgment,
+without the ninety-day period in paragraph (5). Under paragraphs (6) and (7),
+affected mandates continue only until successors take office under the
+resulting timetable.
 
 (8) Measures taken during a state of exception cease to have effect on its
 termination, unless specifically continued by law. Such a law remains subject

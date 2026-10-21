@@ -34,16 +34,15 @@ fegyelmi ügyeikről.
 (4) A bíróságok igazgatása nem összpontosítható egyetlen tisztségviselő
 kezében.
 
-(5) Az Országgyűlés által választott tag megbízatási ideje lejárta után utódja
-hivatalba lépéséig hivatalban marad, kivéve, ha lemond vagy jogszerűen
-felmentik. A megbízatási idő lejártától vagy a tisztség korábbi megüresedésétől számított
-egy év elteltével a megválasztáshoz az összes országgyűlési képviselő
-háromötödének szavazata szükséges. A tisztségviselő további hivatalban maradása
-nem halasztja el ezt az időpontot. A csökkentett szavazati küszöb az utód
-hivatalba lépéséig alkalmazandó.
+(5) Az Országgyűlés által választott tag a megbízatási ideje lejárta után az
+utód hivatalba lépéséig hivatalban marad, kivéve, ha lemond vagy jogszerűen
+felmentik. Ha a megbízatás lejártától vagy a korábbi megüresedéstől számított
+egy éven belül nem választanak utódot, az utód hivatalba lépéséig a
+megválasztáshoz az összes országgyűlési képviselő háromötödének szavazata
+szükséges. A tisztségviselő hivatalban maradása nem halasztja el az egyéves
+időszakot.
 
-(6) A törvény biztosítja, hogy a jelölés a megbízatási idő lejárta előtti
-választáshoz kellő időben, korábbi megüresedés esetén harminc napon belül
-megtörténjen. Az Országgyűlés a jelöléstől számított harminc napon belül
-szavaz. Minden eredménytelen szavazás után újabb harminc napon belül ismét
-szavaz. A szükséges többség tovább nem csökkenthető.
+(6) A törvény biztosítja a jelölést a megbízatás lejárta előtt, korábbi
+megüresedés esetén pedig harminc napon belül, valamint a legfeljebb
+harmincnaponként megismételt szavazást az utód megválasztásáig. A szükséges
+többség háromötöd alá nem csökkenthető.

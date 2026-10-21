@@ -9,6 +9,8 @@ interface Props {
   lang?: 'hu' | 'en';
   /** Path of this page's counterpart in the other language, for hreflang. */
   altPath?: string;
+  /** Page renders bilingual units the global in-place toggle can flip. */
+  langUnits?: boolean;
 }
 const {
   title,
@@ -16,6 +18,7 @@ const {
   showTocToggle = false,
   lang = 'hu',
   altPath,
+  langUnits = false,
 } = Astro.props;
 
 const pagePath = Astro.url.pathname.replace(/\/+$/, '') + '/';
@@ -66,6 +69,17 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
             {lang === 'hu' ? 'Tartalom' : 'Contents'}
           </button>
         )}
+        {langUnits && (
+          <button
+            class="btn lang-all"
+            id="global-en"
+            type="button"
+            data-label-en={lang === 'hu' ? 'Mind angolul' : 'All in English'}
+            data-label-hu={lang === 'hu' ? 'Mind magyarul' : 'All in Hungarian'}
+          >
+            {lang === 'hu' ? 'Mind angolul' : 'All in Hungarian'}
+          </button>
+        )}
         {altPath && <a class="btn" href={altPath} lang={altLang} hreflang={altLang}>{lang === 'hu' ? 'In English' : 'Magyarul'}</a>}
       </div>
     </header>
@@ -84,10 +98,10 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
             <a href="/en/">Angolul</a>
           </nav>
           <span>
-            Az első nyilvános tervezetet mesterséges intelligencia (Claude Code) kutatta,
-            írta és fordította, emberi irányítással. A fenntartott kiadás szerkesztője Sándor László.
-            A szöveg és a változások követhetők <a href={REPO_URL}>a GitHubon</a>.
-            Nyilvános vitára szánt tervezet: olvasd el, tedd jobbá.
+            Az első nyilvános tervezetet mesterséges intelligencia (Claude Code, majd OpenAI Codex)
+            kutatta, írta és fordította, emberi irányítással. A tervezet felelős szerkesztője Sándor László.
+            A szöveg és a változások nyilvánosan követhetők <a href={REPO_URL}>a GitHubon</a>.
+            Nyilvános vitára szánt tervezet — olvasd el, tedd jobbá.
           </span>
           <span>
             Szabadon másolható és továbbfejleszthető: a szövegre a
@@ -102,14 +116,15 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
         <Fragment>
           <nav class="foot-nav" aria-label="Pages">
             <a href="/en/constitution/">The full text</a> ·
+            <a href="/en/methodology/">Methodology</a> ·
             <a href="/en/search/">Search</a> ·
             <a href="/reszvetel/" lang="hu">Részvétel</a> ·
             <a href="/">Magyarul</a>
           </nav>
           <span>
-            The first public draft was researched, written and translated by an AI
-            (Claude Code) under human direction. László Sándor edits the maintained edition.
-            The text and its changes are available <a href={REPO_URL}>on GitHub</a>.
+            The initial public draft was researched, written and translated with AI assistance
+            (Claude Code and OpenAI Codex) under human direction. László Sándor is the editor of the maintained text.
+            The text and its revision history are public <a href={REPO_URL}>on GitHub</a>.
             This is a public discussion draft — read it, make it better.
           </span>
           <span>
@@ -128,18 +143,42 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
       // page links remain usable if JavaScript is unavailable.
       document.documentElement.classList.add('js');
       const pageLang = document.documentElement.lang;
-      document.querySelectorAll<HTMLElement>('[data-showing]').forEach((scope) => {
+      const showings = Array.from(document.querySelectorAll<HTMLElement>('[data-showing]'));
+      const globalBtn = document.getElementById('global-en') as HTMLButtonElement | null;
+
+      function setUnitLang(scope: HTMLElement, target: 'hu' | 'en') {
+        scope.dataset.showing = target;
         const button = scope.querySelector<HTMLButtonElement>('.lang');
-        button?.addEventListener('click', () => {
-          const target = scope.dataset.showing === 'hu' ? 'en' : 'hu';
-          scope.dataset.showing = target;
+        if (button) {
           const next = target === 'hu' ? 'EN' : 'HU';
           button.textContent = pageLang === 'hu' ? `Szöveg: ${next}` : `Text: ${next}`;
           button.setAttribute('aria-label', pageLang === 'hu'
             ? `Szöveg: ${next} — csak e cikk szövegének nyelve`
             : `Text: ${next} — language of this article body only`);
+        }
+      }
+
+      showings.forEach((scope) => {
+        const button = scope.querySelector<HTMLButtonElement>('.lang');
+        button?.addEventListener('click', () => {
+          const target = scope.dataset.showing === 'hu' ? 'en' : 'hu';
+          setUnitLang(scope, target);
         });
       });
+
+      if (globalBtn) {
+        if (showings.length === 0) {
+          globalBtn.hidden = true;
+        } else {
+          let allEn = showings.every((s) => s.dataset.showing === 'en');
+          globalBtn.addEventListener('click', () => {
+            allEn = !allEn;
+            const target = allEn ? 'en' : 'hu';
+            showings.forEach((s) => setUnitLang(s, target));
+            globalBtn.textContent = allEn ? globalBtn.dataset.labelHu! : globalBtn.dataset.labelEn!;
+          });
+        }
+      }
 
       // Mobile drawer: CSS hides .spine:not(.open) under 74rem when html.js —
       // here we only flip the class and the button state.

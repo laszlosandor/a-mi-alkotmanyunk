@@ -1116,6 +1116,38 @@
             "source_sha256": "69c65168c10fccdc2a4f1989953b55da840fd827b4b1d72dd07d22659db76b02",
             "body_sha256": "52c5217d15ab1869449e7b1e8b5f055f877234f0ce6c63f3a29facfd0aa97356"
           }
+        },
+        {
+          "recorded_at": "2026-10-21T19:07:31+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "fc97b8384a16cad256a731a301f8edb71c543fb72a9c6003e22b6c094e6eaf5f",
+            "body_sha256": "d000f39b00bbdec1117762442a2bc406d9b735aab99484baaf0fa302c52d33b5"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "71e050c74d9470843f8099815f3f15868701a93ab0228ab8f794c76b0d5eecb6",
+            "body_sha256": "16972fef4ce4f8127330530b8ef81b11ac85ccb942c6b743f6ee91e47afec302"
+          }
+        },
+        {
+          "recorded_at": "2026-10-21T19:08:00+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "fc97b8384a16cad256a731a301f8edb71c543fb72a9c6003e22b6c094e6eaf5f",
+            "body_sha256": "d000f39b00bbdec1117762442a2bc406d9b735aab99484baaf0fa302c52d33b5"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "4703c41d9fdb006e7ff012fb138c21518dcd50ed02cea9e79c6e1e5748eef23a",
+            "body_sha256": "9b9bbbaeb271603510eeb092ae372416ec519b77c374d803e54ae4b3fa01438b"
+          }
         }
       ]
     },
@@ -1267,6 +1299,22 @@
             "path": "translation/48-president-status-and-election.md",
             "source_sha256": "a8347a367e52043730bd6d2f97d8de0227e8e82eb61967ec4858425d0c17c910",
             "body_sha256": "103f05fe0490efc42d8a6491da1ed0fccb978d4b65a6a144c1b6dfe05358150b"
+          }
+        },
+        {
+          "recorded_at": "2026-10-21T19:07:31+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/48-president-status-and-election.md",
+            "source_sha256": "7b3e706deb8ae6bbfb2916f6ce2d13d2dbda786e007cea624bbc6609723810c0",
+            "body_sha256": "c062347862e2ccf1ec444d4d89a0bf44676e5e47913a81e03ac1cfa617b7f478"
+          },
+          "hu": {
+            "path": "translation/48-president-status-and-election.md",
+            "source_sha256": "c8eac32e154fd49408d870eedcbb893569eaae8818575fd8103314a8b82cd950",
+            "body_sha256": "4a36290727a7c87a2c940a2b02f2c0167124c98bbb5f73710a847ea917d0101d"
           }
         }
       ]
@@ -1452,6 +1500,22 @@
             "source_sha256": "54208300aa6f41b72d746aac77d93d1165237d08d3d557195ad513de875cbde2",
             "body_sha256": "cc396057101be4f630eef3080b5129a4eb9712250ec63d27871c2a670f3902a0"
           }
+        },
+        {
+          "recorded_at": "2026-10-21T19:07:31+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/54-government-formation.md",
+            "source_sha256": "97d2912ecf67f4d42155c0ef6c5086dd098bb6814ed02639bcab05293c8d1822",
+            "body_sha256": "cdea42306a88418b9f0fbb9b57040eb130ffa95d463a0ef90c474f0a20ebc3f3"
+          },
+          "hu": {
+            "path": "translation/54-government-formation.md",
+            "source_sha256": "cb5db2205264216b59b8f45d32f36d414ad420d1abc6d294e3cd2f2ad6ecf134",
+            "body_sha256": "0e2c585f2f605ffa760272925c60fc3da3ea5fc7904ab6b0c72dc812ca53a405"
+          }
         }
       ]
     },
@@ -1527,6 +1591,22 @@
             "path": "translation/57-constructive-no-confidence.md",
             "source_sha256": "82c0bd977e3628bbb6379bd01c7ab734e16f8cb449a6034372e32576ce1f71e9",
             "body_sha256": "1775946fab1d0976aecafd44a767d94ba99bed5889ee851906aef7694217e1ff"
+          }
+        },
+        {
+          "recorded_at": "2026-10-21T19:07:31+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/57-constructive-no-confidence.md",
+            "source_sha256": "04245dfb15140616dc31b70b27fa4dc4db1372c63aaf4bd0a99f647d89c35041",
+            "body_sha256": "87b9507022f2d3bba9aa33385e71242033d4914c317319184168cf746ec38ac4"
+          },
+          "hu": {
+            "path": "translation/57-constructive-no-confidence.md",
+            "source_sha256": "44ff88b3e3ebde324c1a4163faa22b5dce11b97ad9b9feae4ee912fbae57aa46",
+            "body_sha256": "80f31466ae6ff8e1860c276ec178f0f07e7707f408782cf419e9b5a25c0ecec6"
           }
         }
       ]
@@ -1663,6 +1743,22 @@
             "path": "translation/63-administration-of-judiciary.md",
             "source_sha256": "f85bd99dad8de05d2fc28134801d9039c51fafdc2628138096fb74e1aad27632",
             "body_sha256": "f9f0a1c6d578cf5c996574c6304d3b5618dbb0c5cc44fe6bfb9085804df24a08"
+          }
+        },
+        {
+          "recorded_at": "2026-10-21T19:07:31+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/63-administration-of-judiciary.md",
+            "source_sha256": "cd6e18d64e87cd9ca0d2da00080db7e414703fd311b9e2ea1e35051c970f13fa",
+            "body_sha256": "7c0f0151248efc9545cf9ec55a0a41f9b47993d4ec2030b32359879a9dcf3c8e"
+          },
+          "hu": {
+            "path": "translation/63-administration-of-judiciary.md",
+            "source_sha256": "833c19631dd61a5f6fa510440bdc9b1e8e7cc5677267f47d4e8002b9315443a2",
+            "body_sha256": "b55cf8c91cc832f976e94f6d90535ae56560ab791b4e3542b31e32f3985df16e"
           }
         }
       ]
@@ -1807,6 +1903,22 @@
             "path": "translation/67-constitutional-court-election.md",
             "source_sha256": "eb280fd7d4423af26603d9870e537131cac4a47afa5048825ccd55f96130690b",
             "body_sha256": "9d0eab1c95793515d0b76ba45ddc6437e309b8ca9a4ee77d684aea91c3b12dc6"
+          }
+        },
+        {
+          "recorded_at": "2026-10-21T19:07:31+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/67-constitutional-court-election.md",
+            "source_sha256": "f0b125c7f323c5f4ff0efbf702510d7f0f894c9091406ceca687f57e154190ea",
+            "body_sha256": "7890d13e1d67090998bec6360b6f8f93b959b1a81c83d9ee0c2a7cbdaaf69447"
+          },
+          "hu": {
+            "path": "translation/67-constitutional-court-election.md",
+            "source_sha256": "ec4152a321f762e29bb10969b56c5d57618f7583edbb58dde89bb39c6d1430fa",
+            "body_sha256": "bc71703afae48c2fd27f3027264f747c9bde9e183fc8b00b734e84e3d89142d5"
           }
         }
       ]
@@ -2256,6 +2368,22 @@
             "source_sha256": "e329884b8812f76ea09b4f3e7772d585a347d9ab306c8448e15b1d8606b2da25",
             "body_sha256": "e0fda3559de674f3a7b35e5c80aed68c389f738d8db98741d27b591ebd5989fb"
           }
+        },
+        {
+          "recorded_at": "2026-10-21T19:07:31+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/83-state-audit-office.md",
+            "source_sha256": "e4adf3cf4f8db589b5c304cf1a1838e2d45ac1c80c411c04de3c8a37759046f8",
+            "body_sha256": "7c688b39571710d548f3a9372dfcf0b5c1a4b435ffba056358233edb10f33b64"
+          },
+          "hu": {
+            "path": "translation/83-state-audit-office.md",
+            "source_sha256": "69f3886a40068cfd82e03b9904b3d9b6bfc14db669a1d1a212cc9f4c856b90eb",
+            "body_sha256": "b166f5924075d8d4541d71e6b8b66ea02cbdc163d9a31e66e903869b0d0e1121"
+          }
         }
       ]
     },
@@ -2291,6 +2419,22 @@
             "path": "translation/84-commissioner-for-fundamental-rights.md",
             "source_sha256": "98514a987208f6ddacdce2ccfcf653ec6f5bf4aa9c9c7467288afcf8cafd1f9f",
             "body_sha256": "03f9500a47cd25d7d3e0a7c1c64fd90d197c95fcbddfcb64a66bb964fac10c34"
+          }
+        },
+        {
+          "recorded_at": "2026-10-21T19:07:31+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "80ca480589ec149a4f418272fcb19934f3e28db9cf4842f1c41a5bf22b562eba",
+            "body_sha256": "603c55d1c97a9e9cdf205c05aeb533c64ebcd213cab976091c81e0a6372c7ec6"
+          },
+          "hu": {
+            "path": "translation/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "b335ac11d5c29a21bac92f0b0002fe9d270f26755aec954ab93765e03e5034a0",
+            "body_sha256": "28766af132a683a5e88f5e80d3bb3f1fafde9f47dad08049baab2bd9af7177ee"
           }
         }
       ]
@@ -2511,6 +2655,22 @@
             "path": "translation/91-termination-of-states-of-exception.md",
             "source_sha256": "7757a78074ce91f31e6507f643e212869158c23b7c138145e21bbbf7b02abbb0",
             "body_sha256": "70d9e8c026427127612aaf36fb43190f0adc9645bd74d4fc4c69f059a812ac34"
+          }
+        },
+        {
+          "recorded_at": "2026-10-21T19:07:31+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity paired style-tightening review (2026-10-21)",
+          "note": "Tightened statutory bloat in E1-E9 repaired paragraphs while preserving all anti-capture safeguards and bilingual semantic parity",
+          "en": {
+            "path": "articles/91-termination-of-states-of-exception.md",
+            "source_sha256": "05cae1a400832e6dedf401ad1b232192eb22f7eb7624654171df0e481164a94a",
+            "body_sha256": "9e22fa8117be77981a3d1e7051d072f78697da28abedb7f26fa7369dbc61cbb4"
+          },
+          "hu": {
+            "path": "translation/91-termination-of-states-of-exception.md",
+            "source_sha256": "d770d66b4e6c37080711e321d95c0e24b53461bcc2ad5d00a73770df056d1d70",
+            "body_sha256": "6737f161515b35086ec7d31b99b7156df99bbc85811d879c9c17bf6e46a9ccfd"
           }
         }
       ]

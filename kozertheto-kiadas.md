@@ -1,411 +1,171 @@
-# Az alkotmánytervezet közérthetően
+# Az alkotmánytervezet közérthető kiadása
 
-**Ez egy javaslat magyarázata, nem a ma hatályos jog leírása.** A következő
-fejezetek azt mutatják meg, hogyan működnének a tervezet szabályai.
-A magyarázat nem része az alkotmányszövegnek. Eltérés esetén a projektben
-[a tervezet szövege](https://amialkotmanyunk.hu/alkotmany/) az irányadó;
-az eltérést javítani kell.
+*Ez a kísérő szöveg a közösségi alkotmánytervezet ([`alkotmany.md`](https://amialkotmanyunk.hu/alkotmany/)) megértését szolgálja. Nem a ma hatályos jogot írja le, hanem azt, hogyan működnének a tervezet szabályai. Nem része magának az Alkotmánynak: ha bármiben eltér tőle, a tervezet szövege az irányadó. Úgy íródott, hogy egy gondolkodó tizenhat éves is végigolvashassa.*
 
-A cél egy megvitatható közös szöveg. A megoldások értékválasztásokat is
-kifejeznek: védik az emberi méltóságot, megosztják a hatalmat, és korlátozzák
-a visszaélés lehetőségét. Egyetlen szabály sem garantálja önmagában, hogy az
-intézmények jól működnek.
+Olvasás közben érdemes egyetlen kérdést szem előtt tartani: **világos a szabály, végrehajtható, és mi történne, ha valaki megpróbálná kijátszani?** Egyetlen pontos észrevétel is sokat ér — nem kell hozzá kész jogi szöveget vagy fordítást írnod.
 
-Olvasás közben válassz egy kérdést: **világos a szabály, végrehajtható,
-és mi történne, ha valaki kijátszaná?** Egy pontos észrevétel is hasznos.
-Nem kell kész jogi szöveget vagy fordítást írnod.
+---
 
-## 1. Olvasási kulcs
+## 1. Olvasási kulcs — hogyan érdemes ezt a szöveget olvasni?
 
-**Mi az Alkotmány szerepe?** Köti az Országgyűlést, a Kormányt, a bíróságokat
-és a többi állami szervet (3. cikk). Egyszerű törvénnyel nem írható felül.
-Módosításának külön eljárása és tartalmi korlátai vannak (96–97. cikk).
+**Mi az Alkotmány szerepe?** Az ország alaptörvénye: minden más jogszabály és minden állami szerv — az Országgyűlés, a Kormány, a bíróságok — fölött áll (3. cikk). Amit az Alkotmány kimond, azt egyszerű törvénnyel nem lehet felülírni. Módosításának szigorú eljárása és tartalmi korlátai vannak (96–97. cikk).
 
-**Hogyan épül fel a tervezet?** A Preambulumot, vagyis a bevezetőt 101 cikk
-követi, tizenhét részben. Előbb az állam alapjai és a jogok szerepelnek.
-Utánuk az intézmények, a választások, a közpénzek és a rendkívüli helyzetek
-szabályai következnek. A végén a nemzetközi kapcsolatok, a módosítás és az
-átmenet szabályai állnak.
+**Hogyan épül fel?** Egy Preambulum (ünnepélyes bevezető), majd 101 cikk tizenhét részben. Az első négy rész rólad szól: az állam alapjairól, a szabadságjogokról, a szociális jogokról és az állampolgárságról. A középső részek az intézmények munkamegosztását rendezik (Országgyűlés, Köztársasági Elnök, Kormány, bíróságok, Alkotmánybíróság, helyi önkormányzatok). A záró részek a választások, a közpénzek, a független ellenőrző szervek, a különleges jogrend, az európai és nemzetközi kapcsolatok, valamint az alkotmánymódosítás és az átmenet szabályait tartalmazzák.
 
-**Mi a sarkalatos törvény?** Elfogadásához az összes országgyűlési képviselő
-kétharmadának szavazata kell. A 43. cikk pontosan kilenc tárgykört tart fenn
-ilyen törvénynek. Más témát nem lehet egyszerűen kétharmadossá tenni.
-A lista bővítéséhez alkotmánymódosítás és népszavazás is kell (96. cikk).
+**Mi az a „sarkalatos törvény"?** Olyan törvény, amelynek elfogadásához és módosításához az összes országgyűlési képviselő kétharmadának szavazata kell (43. cikk). A tervezet egyik legfontosabb garanciája, hogy **zárt listát** ad — pontosan kilenc tárgykört —, és kimondja: más tárgykör nem tehető kétharmadossá. A lista bővítéséhez alkotmánymódosítás és ügydöntő népszavazás is kell (96. cikk). Így egyetlen kormánytöbbség sem betonozhatja be a napi szakpolitikáját kétharmados törvényekbe.
 
-**Mit jelent, ha a részleteket törvény határozza meg?** Az Országgyűlésnek
-ki kell dolgoznia a feltételeket és az eljárást. Közben tiszteletben kell
-tartania az alkotmányos jogot. Az egyszerű többség a leadott szavazatok
-többségét jelenti; a határozatképességhez a képviselők többségének jelen kell
-lennie (40. cikk). Ahol a tervezet nagyobb többséget kíván, azt külön jelzi.
+**Mit jelent, ha a részleteket törvény határozza meg?** Azt, hogy a részletszabályokat az Országgyűlés rendes törvényben (a jelen lévő képviselők egyszerű többségével, határozatképes ülésen — 40. cikk) dolgozza ki, de a jog magja az Alkotmányban van, és azt törvény nem üresítheti ki (24. cikk). Ahol a tervezet minősített többséget kíván, azt mindig kifejezetten megjelöli.
 
-**Néhány fontos szám.** Mindegyik a javasolt rendszerre vonatkozik.
+**Ki mit csinál?** Az Országgyűlés törvényt alkot és ellenőrzi a Kormányt; a Kormány irányítja a végrehajtó hatalmat; a Köztársasági Elnök őrködik az államszervezet demokratikus működése felett (kihirdet, egyszer visszaküldhet törvényt, vagy előzetes normakontrollt kérhet az Alkotmánybíróságtól); a bíróságok függetlenül ítélkeznek; az Alkotmánybíróság az Alkotmányt védi mindenkivel — az Országgyűléssel szemben is; az Alapvető Jogok Biztosához pedig bárki fordulhat, ha közhatalmi szerv eljárása alapjogát sérti vagy veszélyezteti.
 
-| Szám | Mit jelent? |
+**A legfontosabb számok a tervezetben**
+
+| Szám | Mire vonatkozik? |
 |---|---|
 | 199 képviselő | Az Országgyűlés létszáma (37. cikk). |
-| 4 év | Az Országgyűlés rendes megbízatási ideje (38. cikk). |
+| 4 év | Az Országgyűlés rendes megbízatása (38. cikk). |
 | 5 év | A Köztársasági Elnök megbízatása; egyszer újraválasztható (48–49. cikk). |
-| 9 év | Az alkotmánybírói hely rendes ciklusa; a később megválasztott bíró a hátralévő időt tölti ki (67. cikk). A Legfőbb Ügyész és a számvevőszéki elnök megbízatása is kilenc év, megújítás nélkül (64., 83. cikk). |
-| Az összes képviselő 2/3-a | Sarkalatos törvény és alkotmánymódosítás; az elnökválasztás első két szavazásának küszöbe is ennyi (43., 48., 96. cikk). |
-| Az összes képviselő több mint fele | Az elnökválasztás harmadik szavazásán ennyi elegendő (48. cikk). |
-| Az összes képviselő 3/5-e | Egy év után ennyi szavazat kell a megválasztáshoz négy intézménynél. A részleteket a 7. fejezet magyarázza (63., 67., 83., 84. cikk). |
-| 100 000 választópolgár | Törvénykezdeményezést nyújthat be. Az Országgyűlés hat hónapon belül megtárgyalja, és indokolt választ ad; elfogadni nem köteles (78. cikk). |
-| 200 000 választópolgár | Népszavazás elrendelését kezdeményezheti, a kizárt témák kivételével (77. cikk). |
+| 9 év | Az alkotmánybírói helyek ciklusa (harmaduk háromévente újul meg; az időközben megüresedett helyre választott bíró a hátralévő időt tölti ki — 67. cikk). Ugyanígy 9 év, megújítás nélkül, a Legfőbb Ügyész és az Állami Számvevőszék elnökének megbízatása (64., 83. cikk). |
+| Az összes képviselő 2/3-a | Sarkalatos törvény, alkotmánymódosítás, legfőbb ügyészi és bírói-ellenőrző választások főszabálya, valamint az államfőválasztás első két fordulója (43., 48., 64., 67., 83–84., 96. cikk). |
+| Az összes képviselő több mint fele | A Miniszterelnök megválasztása és a konstruktív bizalmatlansági indítvány (54., 57. cikk), továbbá az államfőválasztás harmadik fordulója (48. cikk). |
+| Az összes képviselő 3/5-e | Egyéves parlamenti mulasztás után életbe lépő elakadásoldó küszöb négy független intézménynél (63., 67., 83., 84. cikk; lásd a 7. fejezetet). |
+| 15 nap | A Köztársasági Elnök rendes határideje az elfogadott törvény kihirdetésére, visszaküldésére vagy alkotmánybírósági vizsgálatára (42. cikk). |
+| 60 nap | A kormányalakítás végső alkotmányos határideje (54. cikk), valamint a két parlamenti szavazás közötti kötelező várakozási idő alkotmánymódosításnál (96. cikk). |
+| 90 nap | A különleges jogrend megszűnése utáni felkészülési idő az elhalasztott választás megtartása előtt (91. cikk). |
+| 100 000 választópolgár | Állampolgári törvénykezdeményezés: az Országgyűlés hat hónapon belül köteles megtárgyalni és indokolt határozattal megválaszolni (78. cikk). |
+| 200 000 választópolgár | Kötelezően elrendelendő ügydöntő népszavazás kezdeményezése a nem tiltott tárgykörökben (77. cikk). |
+
+---
 
 ## 2. Mi van benne — részről részre
 
-**Preambulum.** A polgárok közössége fogalmazza meg a közös célokat.
-Az ország minden itt élő ember otthona. Az összetartozás nem származási vagy
-vallási feltétel.
+**Preambulum.** A polgárok közössége fogalmazza meg a közös alapokat: az ország minden itt élő ember otthona, az összetartozás pedig polgári — nem származási vagy vallási — kötelék.
 
-**I. Alapvető rendelkezések (1–6. cikk).** Magyarország független,
-demokratikus, parlamentáris köztársaság. Az Állam világnézetileg semleges.
-A „nemzet” a magyar állampolgárok közösségét jelenti. Ide tartoznak a
-jelképek, a nyelvek és az állampolgárság alapjai is.
+**I. Alapvető rendelkezések (1–6. cikk).** Magyarország független, demokratikus, parlamentáris köztársaság. Az Állam világnézetileg semleges. A népszuverenitás alanya a magyar állampolgárok közössége. Ide tartoznak az állami jelképek, a főváros, a nemzeti ünnepek, a magyar nyelv és a nemzetiségek nyelvhasználatának védelme, valamint az állampolgárság alapjai.
 
-**II. Alapvető jogok (7–24. cikk).** Méltóság, szabadság, egyenlőség,
-magánélet, tulajdon, politikai jogok és jogorvoslat. A jogok korlátozását
-a 24. cikk fogja össze. Nem minden jog korlátozhatatlan: a különbséget a
-3. fejezet példákkal mutatja meg. Magyarország elhagyásához mindenkinek
-joga van; a belépés és visszatérés külön garanciája a magyar állampolgárokat
-illeti meg (17. cikk).
+**II. Alapvető jogok és szabadságok (7–24. cikk).** Az emberi méltóságtól a személyes szabadságon, a magánélet és a személyes adatok védelmén, a szólás-, gyülekezési és egyesülési szabadságon át a tisztességes eljárásig. A 24. cikk adja meg a jogkorlátozás általános mércéjét és azoknak az alapjogoknak a körét, amelyek különleges jogrendben sem függeszthetők fel (erről szól a 3. fejezet). Magyarország elhagyásához mindenkinek joga van; a belépés és a hazatérés korlátozhatatlan garanciája a magyar állampolgárokat illeti meg (17. cikk).
 
-**III. Szociális, gazdasági és kulturális jogok (25–32. cikk).** Oktatás,
-egészség, munka, szociális biztonság, család, gyermekek, fogyatékossággal
-élők, idősek és környezet. Egyes szabályok közvetlen jogokat adnak,
-mások intézmények fenntartását követelik meg. A részletekről a 4. fejezet szól.
+**III. Szociális, gazdasági és kulturális jogok (25–32. cikk).** Oktatás és tudományos-művészeti szabadság, testi és lelki egészség, munka és szakszervezeti jogok, szociális biztonság, a család és a gyermekek védelme, a fogyatékossággal élők és az idősek jogai, valamint az egészséges környezethez való jog és a jövő nemzedékek védelme. A 4. fejezet részletesen bemutatja, mi kérhető számon közvetlenül bíróság előtt, és mi kötelezi a törvényhozót intézményfenntartásra.
 
-**IV. Kötelességek és állampolgárság (33–36. cikk).** Az állampolgárság nem
-vehető el önkényesen; magyar állampolgár nem utasítható ki. A külföldieket
-is megilletik az alapvető jogok, az állampolgároknak fenntartott kivételekkel.
-A tervezet közteherviselési és honvédelmi kötelességeket is megállapít.
+**IV. Kötelességek és állampolgárság (33–36. cikk).** A magyar állampolgárság senkitől nem vehető el önkényesen, és magyar állampolgár nem utasítható ki. A külföldieket is megilletik az alapvető jogok (az állampolgároknak fenntartott politikai jogok kivételével), kollektív kiutasításuk tilos, és senki nem küldhető vissza olyan államba, ahol kínzás vagy embertelen bánásmód fenyegetné. Az alkotmányos kötelességek: a jogszabályok megtartása, a teherbíró képességhez igazodó közteherviselés és a honvédelem.
 
-**V. Az Országgyűlés (37–47. cikk).** Választás, ülésezés, törvényalkotás,
-és a Kormány ellenőrzése. A képviselők egynegyede vizsgálóbizottság felállítását
-kérheti; ezt a többség nem utasíthatja el (41. cikk).
-A törvények kihirdetését határidők és alkotmánybírósági ellenőrzés kísérik
-(42. cikk; részletesebben a 7. fejezetben).
+**V. Az Országgyűlés (37–47. cikk).** 199 képviselő, arányos elemet tartalmazó vegyes választási rendszerben. A képviselők egynegyede parlamenti vizsgálóbizottság felállítását kényszerítheti ki — ezt a kormánytöbbség nem szavazhatja le (41. cikk). A 42. cikk a törvények elfogadását, előzetes normakontrollját és kihirdetését rendezi (lásd a 7. fejezetet), a 43. cikk pedig a sarkalatos törvények kilencelemű zárt listáját.
 
-**VI. A Köztársasági Elnök (48–52. cikk).** Az Országgyűlés választja,
-az első két szavazáson az összes képviselő kétharmadával, a harmadiktól az összes képviselő többségével.
-Az Elnök nem kormányoz. Egyes intézkedéseihez miniszteri ellenjegyzés kell:
-az aláíró miniszter ezzel felelősséget vállal. A törvény kihirdetéséhez,
-visszaküldéséhez vagy alkotmánybírósági vizsgálatának kéréséhez nem kell ilyen
-aláírás. Az Elnököt büntetésként csak az Alkotmánybíróság mozdíthatja el.
+**VI. A Köztársasági Elnök (48–52. cikk).** Az Országgyűlés választja öt évre: az első két fordulóban az összes képviselő kétharmadával, a harmadikban az összes képviselő többségével. Nem a végrehajtó hatalom feje, hanem alkotmányos őrködő szereplő. Döntéseinek többségéhez miniszteri ellenjegyzés szükséges, amellyel a politikai felelősséget a miniszter vállalja; a törvények kihirdetéséhez, visszaküldéséhez vagy alkotmánybírósági vizsgálatához azonban nem kell ellenjegyzés (51. cikk). Tisztségéből szándékos alkotmánysértés vagy súlyos bűncselekmény miatt csak az Alkotmánybíróság mozdíthatja el.
 
-**VII. A Kormány (53–59. cikk).** A Miniszterelnököt az Országgyűlés
-választja. Bizalmatlanságát csak az utód egyidejű megválasztásával fejezheti ki:
-ez a konstruktív bizalmatlansági indítvány. A Miniszterelnök maga is kérhet
-bizalmi szavazást. A két eljárás nem ugyanaz (57. cikk).
-A közigazgatás pártatlan és érdemalapú.
+**VII. A Kormány (53–59. cikk).** A Miniszterelnököt az Országgyűlés választja. Leváltani **konstruktív bizalmatlansági indítvánnyal** lehet: az Országgyűlés csak úgy vonhatja meg a bizalmat, ha egyidejűleg megválasztja az új Miniszterelnököt (57. cikk). A Miniszterelnök maga is kérhet bizalmi szavazást. A közigazgatás pártatlan és érdemalapú.
 
-**VIII. Az igazságszolgáltatás (60–65. cikk).** A bírák nem utasíthatók.
-Külső szerv nem szabhatja meg az ügyek bírák közötti elosztását.
-A bírákat az Országos Bírói Tanács nevezi ki; tagjainak többségét bírák
-választják maguk közül. A nyugdíjkorhatár csökkentése csak az újonnan
-kinevezett bírákra vonatkozhat.
+**VIII. Az igazságszolgáltatás (60–65. cikk).** A bírák függetlenek és nem utasíthatók; az ügyek elosztását előre rögzített, objektív szabályok határozzák meg, külső szerv abba nem avatkozhat be. A bírákat az Országos Bírói Tanács (OBT) javaslatára nevezik ki; az OBT tagjainak többségét a bírák titkos szavazással maguk közül választják. A bírói nyugdíjkorhatár leszállítása csak a módosítás után kinevezett bírákra alkalmazható — hivatalban lévő bírákat tehát nem lehet korhatárcsökkentéssel eltávolítani (61. cikk). A Legfőbb Ügyész független, az Országgyűlésnek felel, és a vádhatósági monopóliumot bírósági pótmagánvádas kontroll egészíti ki (64. cikk).
 
-**IX. Az Alkotmánybíróság (66–70. cikk).** Tizenöt alkotmánybíró védi
-az Alkotmányt. Az Országgyűlés bírói többségű jelölő testület jelöltjei közül
-választhat. Az alkotmánybírói helyek harmadának kilencéves ciklusa háromévente
-jár le. Ez időben elosztja a választásokat; tartós politikai többség idővel
-így is minden hely betöltésében részt vehet. Az Alkotmánybíróság alkotmányos
-hatáskörét törvény nem szűkítheti. Döntése mindenkire kötelező.
+**IX. Az Alkotmánybíróság (66–70. cikk).** Tizenöt bíró, kilenc évre. Az Országgyűlés kétharmaddal választja őket egy bírói többségű szakmai jelölőbizottság nyilvános meghallgatáson kiválasztott jelöltjei közül. A tizenöt bírói hely harmadának ciklusa háromévente jár le, így a testület fokozatosan újul meg. Az Alkotmánybíróság alkotmányos hatáskörét törvény nem szűkítheti, döntése mindenkire kötelező.
 
-**X. A helyi önkormányzatok (71–74. cikk).** A feladatot lehetőleg az
-emberekhez legközelebbi, arra képes szint lássa el. Az állami felügyelet a
-törvényességet ellenőrzi. Új feladathoz forrás is jár.
-Egyetlen, név szerint megjelölt helyi közösségre irányuló törvényhez annak
-hozzájárulása kell. Ez meghatározott tilalom; nem minden hátrányos állami
-döntést zár ki.
+**X. A helyi önkormányzatok (71–74. cikk).** A közügyeket lehetőleg az állampolgárokhoz legközelebb eső szinten kell intézni (szubszidiaritás). Az állami felügyelet kizárólag törvényességi lehet. Kötelező új önkormányzati feladathoz arányos költségvetési forrást is biztosítani kell. Egyetlen, név szerint megjelölt helyi közösségre vonatkozó törvény csak az érintett önkormányzat hozzájárulásával léphet hatályba (73. cikk).
 
-**XI. Választások és közvetlen demokrácia (75–78. cikk).** Független
-bizottság állapítja meg a választókerületek határait.
-A módosított szabályok főszabály szerint csak a kihirdetésük után legalább
-egy évvel tartott választásra alkalmazhatók. Előrehozott választáson ezért
-a korábbi szabályok érvényesek. Korábbi alkalmazást csak az Alkotmánybíróság
-engedélyezhet, megállapított alkotmánysértés szükséges orvoslására (76. cikk).
-A kétszázezer választópolgár által kezdeményezett népszavazást el kell rendelni,
-ha nem tiltott témáról szól. Az érvényességhez kettős szavazati küszöb tartozik;
-erre a 6. fejezet ad példát.
+**XI. Választások és közvetlen demokrácia (75–78. cikk).** A választókerületek határait független bizottság határozza meg. A választási törvény módosítása a kihirdetését követő egy éven belül tartott választáson nem alkalmazható — előrehozott választáson tehát a korábbi szabályok érvényesek —, kivéve ha az Alkotmánybíróság megállapított alkotmánysértés orvoslására kifejezetten elrendeli a korábbi alkalmazást (76. cikk). Kétszázezer választópolgár érvényes kezdeményezésére népszavazást kell kiírni; százezer választópolgár pedig parlamenti vitára bocsátandó törvényjavaslatot nyújthat be.
 
-**XII. A közpénzügyek (79–83. cikk).** Adót csak törvény vethet ki.
-A kiadást létrehozó vagy növelő törvény megjelöli annak fedezetét.
-A jegybank független; feladatait az uniós kötelezettségekkel összhangban látja el.
-Az állam tiltott jegybanki hitelezése és a jogszerű nyereségfelosztás különböző
-dolog: az előbbit tiltja, az utóbbit feltételekhez köti a 82. cikk.
-Az Állami Számvevőszék jelentései nyilvánosak.
+**XII. A közpénzügyek (79–83. cikk).** Adót és más közterhet csak törvény vethet ki. Minden olyan törvényjavaslatnak, amely új kiadást teremt vagy meglévőt növel, meg kell jelölnie a fedezetet. A Magyar Nemzeti Bank független, feladatait az európai uniós kötelezettségekkel összhangban látja el; az állam tiltott monetáris finanszírozása tilos, a jegybanki nyereség felosztása pedig csak szigorú tartalékolási szabályok mellett lehetséges (82. cikk). Az Állami Számvevőszék jelentései nyilvánosak.
 
-**XIII. Független ellenőrző szervek (84–86. cikk).** Az Alapvető Jogok
-Biztosához bárki fordulhat közhatalmi panasszal. Külön biztosokat sarkalatos
-törvény hozhat létre, és működésük független. A szabályozó hatóságoknál a
-86. cikk külön szervezeti biztosítékokat kíván a politikai túlhatalom ellen.
-A panasz feltételeiről az 5. fejezet szól.
+**XIII. Független ellenőrző szervek (84–86. cikk).** Az Alapvető Jogok Biztosa, a sarkalatos törvénnyel létrehozható szakbiztosok és az önálló szabályozó hatóságok. A 86. cikk szervezeti garanciákat ír elő a politikai befolyástól mentes működésre.
 
-**XIV. Honvédelem és különleges jogrend (87–91. cikk).** A fegyveres erők
-polgári irányítás alatt állnak. Súlyos veszélyben különleges jogrend
-hirdethető ki, ha a rendes eszközök nem elegendők.
-A Kormány ekkor sem kap korlátlan hatalmat. Az Országgyűlés ülésezik,
-a bíróságok működnek. A kihirdetés nem halasztja el automatikusan a választást.
-A kivételeket és az ellenőrzést a 7. fejezet mutatja be.
+**XIV. Honvédelem és különleges jogrend (87–91. cikk).** A Magyar Honvédség polgári irányítás alatt áll. Különleges jogrend (hadiállapot, szükségállapot, veszélyhelyzet) csak végső eszközként, kétharmados parlamenti döntéssel, meghatározott célra, területre és legfeljebb harminc napra hirdethető ki (és alkalmanként legfeljebb harminc nappal hosszabbítható meg). Közben az Országgyűlés folyamatosan ülésezik és nem oszlatható fel, az Alkotmánybíróság és a rendes bíróságok teljes hatáskörrel működnek, a választások pedig nem maradnak el automatikusan (88–91. cikk; részletesen a 7. fejezetben).
 
-**XV. Nemzetközi kapcsolatok és EU-tagság (92–95. cikk).** A nemzetközi
-kötelezettségeket jóhiszeműen teljesíteni kell. A megerősített szerződés saját
-feltételei szerint elsőbbséget élvez az ellentétes törvénnyel szemben;
-ez a sarkalatos törvényre is vonatkozik (93. cikk). A tervezet rögzíti az
-uniós tagságot. További hatáskör átadásához az összes országgyűlési képviselő
-kétharmadának hozzájárulása szükséges (94. cikk).
+**XV. Nemzetközi kapcsolatok és európai uniós tagság (92–95. cikk).** Magyarország jóhiszeműen teljesíti nemzetközi kötelezettségeit. A kihirdetett nemzetközi szerződés elsőbbséget élvez az ellentétes belső törvénnyel — így a sarkalatos törvénnyel — szemben is (93. cikk). A 94. cikk rögzíti Magyarország európai uniós tagságát; további hatáskörök átadásához az összes képviselő kétharmadának szavazata szükséges.
 
-**XVI. Az Alkotmány módosítása (96–97. cikk).** Az összes képviselő
-kétharmada, két szavazás, közöttük legalább hatvan nap.
-Bizonyos változtatásokhoz népszavazás is kell: például a módosítási eljárás
-átírásához vagy a sarkalatos tárgykörök bővítéséhez.
-Védett mag a méltóság, a jogállamiság, a demokratikus és parlamentáris jelleg,
-a hatalommegosztás és az alkotmánybírósági felülvizsgálat.
-Lényeges tartalmukat népszavazással sem lehet csorbítani (97. cikk).
-Különleges jogrend alatt módosítás nem kezdeményezhető és nem fogadható el.
+**XVI. Az Alkotmány módosítása (96–97. cikk).** Az összes képviselő kétharmada, két szavazás, közöttük legalább hatvan nap. Ha a módosítás a 97. cikkben felsorolt alapelveket, a módosítási szabályokat vagy a sarkalatos törvények körét érinti, a hatálybalépéshez érvényes és eredményes országos népszavazás is kell (96. cikk). Az alkotmányos alapmag — az emberi méltóság, a jogállamiság, a demokratikus és parlamentáris berendezkedés, a hatalommegosztás és az alkotmánybírósági felülvizsgálat — lényeges tartalmát csorbító módosítás népszavazással sem fogadható el (97. cikk). Különleges jogrend idején alkotmánymódosítás nem kezdeményezhető és nem fogadható el.
 
-**XVII. Záró és átmeneti rendelkezések (98–101. cikk).** A tervezet
-hatálybalépése váltaná fel a 2011-es Alaptörvényt. A korábbi jogszabályok
-megmaradnának, amennyiben összeegyeztethetők az új Alkotmánnyal.
-A tisztségviselő megbízatását egy utód kijelölése vagy puszta átszervezés
-nem rövidítheti le (100. cikk). Lemondás, halál vagy jogszerű elmozdítás
-korábban is megszüntetheti.
-A részletes átmeneti törvényt és az elfogadás jogi útját még ki kell dolgozni.
-A 101. cikk önmagában nem ad felhatalmazást egy új alkotmány elfogadására.
+**XVII. Záró és átmeneti rendelkezések (98–101. cikk).** Az új Alkotmány hatálybalépésével a 2011-es Alaptörvény hatályát veszti. A korábbi jogszabályok hatályban maradnak, amennyiben nem ellentétesek az új Alkotmánnyal (az ellentétes rendelkezéseket az Alkotmánybíróság megsemmisíti). Hivatalban lévő tisztségviselő megbízatását intézményi átnevezés vagy puszta átszervezés nem rövidítheti le (100. cikk). Az intézményi átmenet részletes menetrendjét külön, alkotmányozó többséggel elfogadott átmeneti törvénynek kell kidolgoznia; a 101. cikk önmagában még nem a hatálybaléptetés aktusa.
 
-## 3. Mikor korlátozható egy jog?
+---
 
-A 24. cikk több együttes feltételt szab:
+## 3. Mikor és hogyan korlátozható egy alapjog?
 
-1. A korlátozást **törvénynek** kell meghatároznia.
-2. A törvény **általánosan alkalmazandó**; nem egyetlen esetre szól.
-3. A célját az Alkotmánynak el kell ismernie.
-4. A korlátozásnak **szükségesnek** kell lennie: enyhébb eszköz nem elég a célhoz.
-5. **Arányosnak** kell lennie: a jogsérelem nem lehet túlzott a védett célhoz képest.
-6. A jog **lényeges tartalma** megmarad.
+A legtöbb alapjog csak a 24. cikk általános szűrőjén keresztül korlátozható. Ehhez **hat együttes feltételnek** kell teljesülnie:
 
-Ezek nem adnak engedélyt a korlátozhatatlan jogok megsértésére.
-A kínzás és a halálbüntetés tilalma például minden körülmények között érvényes
-(9. cikk). A testi sérthetetlenség viszont a fenti feltételekkel korlátozható.
-A vallási meggyőződés szabad megválasztását nem lehet korlátozni;
-kinyilvánításának módjára alkalmazhatók a 24. cikk szabályai (13. cikk).
+1. A korlátozást **törvény** írja elő (kormányrendelet vagy hatósági utasítás nem elég).
+2. A törvény **általánosan alkalmazandó** — nem egyetlen személyre vagy ügyre szabott.
+3. A korlátozás az Alkotmány által elismert **legitim célt** szolgál (vagy mások jogait védi).
+4. A korlátozás **szükséges**: enyhébb eszközzel a cél nem érhető el.
+5. A korlátozás **arányos**: az elérni kívánt közérdek súlya arányban áll az okozott jogsérelemmel.
+6. A jog **lényeges tartalma** érintetlen marad.
 
-**Tüntetés.** A békés, fegyvertelen gyülekezéshez nem kérhető előzetes engedély.
-Közterületen törvény előírhat előzetes bejelentést, de ezt maga a tervezet
-nem teszi minden gyűlésre kötelezővé (15. cikk).
-Egy hatósági korlátozásnak meg kell felelnie a 24. cikknek.
+Vannak ugyanakkor olyan jogok, amelyek **egyáltalán nem korlátozhatók**, és olyanok is, amelyek különleges jogrend idején sem függeszthetők fel (24. cikk (3) bekezdés és 89. cikk). Az emberi méltóság (7. cikk), az élethez való jog és a halálbüntetés, a kínzás, az embertelen bánásmód vagy a rabszolgaság tilalma (9–10. cikk), a belső vallási és lelkiismereti meggyőződés szabadsága (13. cikk), valamint a büntetőjogi törvényesség elve (21. cikk) vészhelyzetben is érinthetetlen. (Amikor a meggyőződés külső cselekedetben nyilvánul meg, arra már alkalmazható a 24. cikk arányossági mércéje.)
 
-**Kisajátítás.** A tervezet szerint a telkedet útépítéshez is csak közérdekből,
-törvény alapján, azonnali és méltányos kártalanítással lehet kisajátítani
-(18. cikk). Ez a kisajátítás szabálya; más tulajdoni korlátozást külön is
-vizsgálni kell a 24. cikk alapján.
+- **Példa — tüntetés:** A békés, fegyvertelen gyülekezéshez nem kérhető előzetes hatósági engedély; közterületi rendezvényhez törvény előírhat előzetes bejelentést (15. cikk). Korlátozni vagy feloszlatni csak törvény alapján, szükséges és arányos módon lehet — pusztán a vélemény tartalma miatt soha.
+- **Példa — kisajátítás:** Tulajdont elvonni kivételesen, közérdekből, törvény alapján és **azonnali, teljes és méltányos kártalanítás** mellett lehet (18. cikk). Kártalanítás nélküli „közérdekű" elvétel az Alkotmány szerint tilos.
 
-**Különleges jogrend.** A 24. cikk védett listáján álló jogok nem függeszthetők
-fel, és rendes alkotmányos garanciáik nem enyhíthetők (89. cikk).
-Ez nem tesz minden ilyen jogot eleve korlátozhatatlanná.
-A már rendes körülmények között megengedett korlátozások feltételei továbbra is
-érvényesek. A bírósági ellenőrzés is megmarad (90. cikk).
+---
 
-## 4. Mit ígérnek a szociális jogok?
+## 4. Mit ígérnek a szociális jogok — őszintén?
 
-**Kapnék ettől automatikusan állást vagy meghatározott összegű ellátást?**
-A tervezet nem állapít meg egyéni állásgaranciát vagy ellátási összegeket.
-Jogokat és állami feladatokat határoz meg; a részletes feltételeket törvény
-rendezi (25–28. cikk).
+A 25–28. cikkben több helyen szerepel a fordulat: *„törvényben meghatározott feltételek szerint"*. Jogos a kérdés: mi ebből a bíróság előtt is számonkérhető jog, és mi a törvényhozó mozgástere?
 
-**Milyen konkrét követelmények vannak?** Az alapfokú oktatás ingyenes és
-kötelező. A felsőoktatásba jutás a képességeken alapul (25. cikk).
-A munkavállalót megilleti a szakszervezeti szerveződés, a kollektív tárgyalás
-és fellépés joga, törvényi feltételekkel (27. cikk).
-A hátrányos megkülönböztetés tilalmát itt is tiszteletben kell tartani (8. cikk).
+- **Ami közvetlenül, egyéni jogként érvényesíthető:** az alapfokú oktatás ingyenessége és kötelezősége, valamint a képességeken alapuló hozzáférés a felsőoktatáshoz (25. cikk); a szakszervezet alapításának, a kollektív tárgyalásnak és a sztrájknak a joga, továbbá az indokolatlan vagy tisztességtelen elbocsátással szembeni védelem (27. cikk); és minden szociális ellátásnál a hátrányos megkülönböztetés tilalma (8. cikk).
+- **Amit az Államnak intézményként kötelező fenntartania:** a mindenki számára hozzáférhető egészségügyi ellátórendszert (26. cikk), valamint a szociális biztonság olyan rendszerét, amely **legalább** az öregségre, a fogyatékosságra, a betegségre, a szülőségre és a munkanélküliségre kiterjed (28. cikk). A „fogyatékosság" itt nem szűkíthető le a puszta munkaképtelenségre, a „szülőség" pedig nem csak a szülés pillanatát jelenti. Egyetlen kormány sem vonulhat ki ezekről a területekről.
+- **Amit törvény tölt ki:** az egyes ellátások pontos összegét és jogosultsági feltételeit az Országgyűlés állapítja meg a gazdasági teherbíró képesség függvényében — de úgy, hogy az intézményrendszert és a jog lényeges tartalmát nem üresítheti ki.
 
-**Milyen rendszert kell fenntartani?** Mindenkinek hozzáférhető egészségügyi
-ellátórendszert (26. cikk). A szociális biztonság rendszerének legalább az
-öregségre, a fogyatékosságra, a betegségre, a szülőségre és a munkanélküliségre
-ki kell terjednie (28. cikk). A fogyatékosság nem csupán munkaképtelenséget
-jelent, a szülőség pedig nem csak a gyermek megszületésének időszakát.
-Az ellátások feltételeit és összegét törvény tölti ki; az alkotmányos
-követelményeket közben nem üresítheti ki.
+---
 
-**Mitől védene a munkajogi szabály?** A 27. cikk indokolatlan vagy
-tisztességtelen elbocsátással szembeni védelmet ír elő. A kifogás ezért nem
-csak az lehet, hogy hiányzik az indok; az eljárás tisztességtelensége is számít.
-A részletes védelmet törvény határozza meg.
+## 5. Hová fordulhatsz, ha jogsérelem ér?
 
-## 5. Milyen utat nyitna a tervezet jogsérelem esetén?
+1. **Tisztességes hatósági eljárás és indokolt döntés (23. cikk):** minden közhatalmi szerv köteles az ügyedet részrehajlás nélkül, észszerű határidőn belül intézni, és döntését megindokolni.
+2. **Bírósági jogorvoslat (20. cikk):** a közhatalom által okozott jogsérelem ellen hatékony bírósági út jár, független és pártatlan bíróság előtt. Büntetőügyben a bíróság indokolt ítéletet köteles hozni.
+3. **Alkotmányjogi panasz (69. cikk):** ha a rendelkezésre álló és hatékony rendes jogorvoslatokat kimerítetted, és alapvető jogodat jogerős bírósági ítélet vagy végleges hatósági döntés sértette meg — vagy ha maga a törvény közvetlenül, egyedi döntés nélkül okoz alapjogsérelmet —, az Alkotmánybírósághoz fordulhatsz. Ha a peredben eljáró rendes bíró tartja alkotmányellenesnek az alkalmazandó törvényt, ő maga is felfüggeszti a pert, és az Alkotmánybírósághoz fordul. Súlyos, helyrehozhatatlan sérelem megelőzésére az Alkotmánybíróság ideiglenes jogvédelmet is elrendelhet.
+4. **Az Alapvető Jogok Biztosa (84. cikk):** bárki fordulhat hozzá, ha közhatalmi szerv eljárása vagy mulasztása alapjogot sért. A Biztos vizsgálatot folytat, nyilvános jelentést tesz, és előfeltétel nélkül maga is kérheti bármely jogszabály alkotmánybírósági felülvizsgálatát.
 
-1. **Kérelem vagy panasz a közhatalmi szervhez** (23. cikk).
-   Észszerű időn belül indokolt választ kell adnia, és részrehajlás nélkül
-   kell intéznie az ügyet.
-2. **Bírósági jogorvoslat** (20. cikk).
-   A közhatalom által okozott jogsérelem ellen hatékony bírósági út jár.
-   A büntetőeljárásban a tervezet kifejezetten indokolást tartalmazó
-   határozatot követel meg.
-3. **Alkotmányjogi panasz** (69. cikk).
-   Alapvető jogot sértő jogerős bírósági vagy végleges közigazgatási döntés
-   miatt az Alkotmánybírósághoz lehet fordulni.
-   Akkor is lehet panaszt tenni, ha maga a törvény okoz közvetlen jogsérelmet,
-   egyedi döntés nélkül. Előbb a rendelkezésre álló és hatékony rendes
-   jogorvoslatokat kell kimeríteni. A részletes eljárást sarkalatos törvény szabályozza;
-   a biztosított hozzáférést nem szűkítheti.
-4. **Az Alapvető Jogok Biztosa** (84. cikk).
-   Bárki fordulhat hozzá közhatalmi panasszal. A cikk nem határozza meg a
-   panasz minden eljárási feltételét, határidejét vagy költségét.
-   Az előzetes feltételek tilalma a Biztos saját alkotmánybírósági
-   indítványára vonatkozik; nem jelent minden panaszosnak feltétel nélküli eljárást.
+---
 
-Ezek különböző utak. A Biztoshoz tett panasz önmagában nem ugyanaz, mint
-bírósági ítéletet kérni. Ha a bíróság az ügyben alkalmazandó törvényt
-alkotmányellenesnek tartja, maga is az Alkotmánybírósághoz fordul (69. cikk).
-Súlyos, helyrehozhatatlan sérelem megelőzésére az Alkotmánybíróság már a
-folyamatban lévő eljárás alatt ideiglenes jogvédelmet adhat.
-Ez lehetőség, nem minden ügyben automatikusan járó intézkedés.
+## 6. A népszavazás számtana — egy kidolgozott példa
 
-## 6. A népszavazás számtana
+A 77. cikk két együttes feltételt szab az országos népszavazás érvényességéhez és eredményességéhez: az egyik válasznak meg kell kapnia **az érvényes szavazatok több mint felét**, **és** el kell érnie **az összes választópolgár legalább egyharmadát** (ez az „igen" és a „nem" válaszra egyaránt igaz).
 
-A 77. cikk két feltételt kapcsol össze. Egy válasznak meg kell kapnia
-**az érvényes szavazatok több mint felét**, és **az összes választópolgár
-legalább egyharmadának** támogatását. Az „igen” és a „nem” is lehet a
-küszöböt elérő válasz.
+Tegyük fel, hogy **8 millió** választópolgár szerepel a névjegyzékben. Az egyharmados küszöb így **2 666 667** szavazat.
 
-Legyen 8 millió választópolgár. Az egyharmados küszöbhöz legalább
-**2 666 667** támogató szavazat kell. Az alábbi példákban minden leadott
-szavazat érvényes.
+- **„A" eset:** 3 millió érvényes szavazat születik, ebből 1,9 millió „igen". Bár az „igen" a szavazók között többségben van, nem éri el a 2,67 milliós küszöböt → a népszavazás **érvénytelen**.
+- **„B" eset:** 5,6 millió érvényes szavazat születik, ebből 3 millió „igen". Az „igen" a leadott szavazatok többségét és a választópolgárok több mint egyharmadát is megszerezte → a népszavazás **érvényes és eredményes**, döntése pedig **köti az Országgyűlést**: ugyanabban a parlamenti ciklusban nem írható felül (77. cikk (5) bekezdés).
 
-- **3 millió szavazatból 1,9 millió igen:** az igen többségben van,
-  de egyik válasz sem éri el az egyharmados küszöböt. A népszavazás érvénytelen.
-- **5,6 millió szavazatból 3 millió igen:** az igen mindkét feltételt teljesíti.
-  A népszavazás érvényes, és döntése köti az Országgyűlést.
-  Ugyanabban a parlamenti ciklusban nem másítható meg; a további időtartamot
-  és feltételeket törvény szabályozza (77. cikk (5) bekezdés).
+**Miről nem lehet népszavazást tartani?** A költségvetésről, adókról, nemzetközi szerződésből eredő kötelezettségekről, személyi kérdésekről, valamint olyan javaslatról, amely alapjogot korlátozna vagy a 97. cikk védett alkotmányos magját érintené (77. cikk (3) bekezdés). Az alkotmánymódosítást megerősítő népszavazás külön eljárás (96. cikk): ott a módosítást jóváhagyó „igen" szavazatoknak kell mindkét küszöböt elérniük.
 
-**Bármilyen kérdésben elég kétszázezer aláírás?** Nem. Kizárt például az
-állami költségvetés, az adó, a megerősített szerződésekből eredő kötelezettség
-és a tisztségviselő személye. Népszavazás alapvető jogot sem korlátozhat,
-és nem érintheti a 97. cikkben védett tárgyakat (77. cikk (3) bekezdés).
+---
 
-Az alkotmánymódosításhoz szükséges népszavazás külön eljárás (96. cikk).
-Ott a módosítást jóváhagyó szavazatoknak kell mindkét küszöböt elérniük.
-A védett mag lényeges tartalmát még ez az eljárás sem írhatja felül.
+## 7. Mi történik, ha elakad a rendszer, vagy valaki szabotálni próbálja?
 
-## 7. Mi történik, ha elakad a rendszer?
+Egy jó alkotmánynak arra is választ kell adnia, mi történik, ha a politikai szereplők nem hajlandók együttműködni, vagy ha valaki a határidők kijátszásával próbál hatalmat szerezni.
 
-**Mi van, ha nem választanak új tisztségviselőt?** A 63., 67., 83. és
-84. cikk előre ütemezett jelölést és ismételt szavazást kíván.
-A szabály az Országos Bírói Tanács parlamenti tagjaira, az alkotmánybírákra,
-a számvevőszéki elnökre és az Alapvető Jogok Biztosára vonatkozik.
-A megbízatási idő lejártától vagy a korábbi megüresedéstől számított egy év
-után kétharmad helyett az összes képviselő háromötöde szükséges.
-Az óra akkor is jár, ha az előző tisztségviselő az utódig hivatalban marad.
-A küszöb tovább nem csökken: az eljárás megállapodásra ösztönöz, de nem
-biztosítja, hogy mindig lesz megállapodás.
+**Mi van, ha a kétharmad hiánya miatt nem választanak új alkotmánybírót vagy ellenőrző vezetőt?**
+Az Országos Bírói Tanács parlamenti tagjaira (63. cikk), az alkotmánybírákra (67. cikk), az Állami Számvevőszék elnökére (83. cikk) és az Alapvető Jogok Biztosára (84. cikk) egységes elakadásoldó szabály vonatkozik. Ha az előző tisztségviselő megbízatási idejének lejártától (vagy a tisztség korábbi megüresedésétől) számított **egy éven belül** nem sikerül kétharmaddal utódot választani, a szükséges küszöb **az összes képviselő háromötödére** csökken. Az egyéves óra a megbízatás lejártakor akkor is elindul, ha a leköszönő tisztségviselő az utód hivatalba lépéséig ügyvezetőként helyén marad — így a kisebbség nem tarthatja fenn végtelenségig a korábbi tisztségviselőt pusztán azzal, hogy blokkolja a kétharmadot. Az alkotmánybíráknál ráadásul maga a bírói szék kilencéves ciklusa ketyeg tovább: a késve megválasztott bíró csak a szék hátralévő idejét tölti ki, így a késlekedésért nem jár „jutalomidő".
 
-**Ki gondoskodik a következő választásról?** A rendes választást az alakuló ülés
-negyedik évfordulója előtti hatvan napban tartják (38. cikk).
-A Nemzeti Választási Bizottság legalább kilencven nappal előre kitűzi a napját.
-Feloszlatás után 45–60 napon belül szavaznak, az esetleges különleges
-halasztási szabályok szerint (47. és 91. cikk).
-Az új Országgyűlés legkésőbb a szavazást követő harmincadik napon összeül;
-ha nem hívják össze korábbra, ezen a napon külön meghívás nélkül is megtartja
-alakuló ülését (40. cikk).
+**Megakasztható egy megválasztott tisztségviselő hivatalba lépése azzal, hogy nem veszik ki az esküjét?**
+Nem. Ha az Országgyűlés megválasztotta a Köztársasági Elnököt, de a parlamenti eskütételt tizenöt napon belül nem teszik lehetővé, a megválasztott államfő az Alkotmánybíróság teljes ülése előtt teszi le az esküt, és hivatalba lép (48. cikk).
 
-**Mi történik, ha az államfő nem tudja ellátni a feladatait?** Az
-akadályoztatásról az Alkotmánybíróság dönt, szükség esetén független orvosi
-bizonyíték alapján (52. cikk). Politikai nézetkülönbség nem elég ehhez.
-A döntést rendszeresen felülvizsgálja; a végleges akadályoztatás megüresíti a tisztséget.
-Az Országgyűlés Elnöke helyettesíti az államfőt, parlamenti feladatait pedig
-külön alelnök látja el (49. cikk). Az államfő ötéves megbízatását az utód
-késedelme nem hosszabbítja meg. Az utód esküjének megtagadott fogadásával sem
-lehet érvényteleníteni a megválasztását (48. cikk).
+**Mi történik, ha az államfő tartósan nem tudja ellátni a feladatait?**
+Az átmeneti vagy végleges akadályoztatás megállapításáról nem a parlamenti többség, hanem az Alkotmánybíróság dönt — egészségügyi ok esetén független orvosi bizonyíték alapján (52. cikk). Az államfőt ilyenkor az Országgyűlés Elnöke helyettesíti, aki erre az időre nem gyakorolhatja házelnöki jogköreit; azokat egy előre kijelölt alelnök veszi át (49. cikk).
 
-**Elhúzható a kormányalakítás azzal, hogy senki nem szavaz?** Az 54. cikk
-jelölési és szavazási határidőket szab. Sikertelen jelölés vagy szavazás nem
-indítja újra a hatvan napot. Korábban elfogadott törvény ezt rövidítheti,
-de negyvenöt napnál rövidebb határidőt nem szabhat. Ha addig nincs megválasztott Miniszterelnök,
-öt napon belül feloszlatják az Országgyűlést. Ha még a feloszlatás előtt
-megválasztják a Miniszterelnököt, nincs feloszlatás ezen az alapon.
-Különleges jogrendben csak az ülés tényleges akadálya állítja meg a
-kormányalakítás óráját; a feloszlatás viszont végig tilos.
+**Elhúzható a kormányalakítás végtelenül?**
+Nem. Az 54. cikk szerint a kormányalakítási óra az új Országgyűlés alakuló ülésén (vagy a miniszterelnöki tisztség megüresedésekor) indul, és a sikertelen jelölések nem indítják újra. Ha **hatvan napon belül** (illetve a törvényben előre rögzített, de legalább negyvenöt napos határidőn belül) nem választanak Miniszterelnököt, a Köztársasági Elnök öt napon belül feloszlatja az Országgyűlést — kivéve, ha az Országgyűlés még a feloszlatás kihirdetése előtt megválasztja a Miniszterelnököt. Különleges jogrendben az Országgyűlés nem oszlatható fel.
 
-**Mi lesz, ha a Kormány elveszíti a maga kérte bizalmi szavazást?**
-Ügyvezetőként folytatja, és új kormányalakítás kezdődik (54. és 57. cikk).
-A parlamentnek tizennégy napja van utódot választani. Ezután az államfő
-hét napig mérlegelheti a feloszlatást. Ha nem oszlatja fel, a kormányalakítás
-folytatódik. Újabb bizalmi kudarc nem indítja újra ezeket a határidőket.
-A bizalmatlansági indítványok sorozata sem hosszabbíthatja korlátlanul a feloszlatási tilalmat.
+**Mi történik, ha az ügyvezető miniszterelnök sorozatos bizalmi szavazásokkal próbálja blokkolni a feloszlatást?**
+Ha egy hivatalban lévő Miniszterelnök elveszíti a maga által kért bizalmi szavazást (57. cikk), az Országgyűlésnek tizennégy napja van új Miniszterelnököt választani; ha ez nem sikerül, a Köztársasági Elnök hét napon belül feloszlathatja az Országgyűlést. Ügyvezető kormányfő nem kérhet újabb bizalmi szavazást azért, hogy újraindítsa ezeket a határidőket.
 
-**Visszatartható egy elfogadott törvény?** A 42. cikk külön kezeli az első
-elfogadást, az újabb elfogadást és az alkotmánybírósági vizsgálat lezárását.
-A képviselők egyharmadának minden elfogadott szövegnél öt napja van előzetes
-vizsgálatot kérni. Addig nincs kihirdetés.
-Az első elnöki határidő tizenöt nap; folyamatban lévő vizsgálat alatt nyugszik.
-Újabb elfogadásnál vagy a vizsgálat kedvező lezárásakor a cikkben meghatározott
-kezdőnaptól öt nap a kihirdetési határidő.
-Ha az Elnök ezt elmulasztja, az Országgyűlés Elnöke öt napon belül kihirdeti
-a törvényt. Folyamatban lévő vizsgálatot vagy megállapított alkotmányellenességet
-ezzel sem lehet megkerülni. Miniszteri ellenjegyzés nem szükséges (51. cikk).
+**Zsebre teheti a Köztársasági Elnök az Országgyűlés által elfogadott törvényt?**
+Nem (42. cikk). Az elfogadott törvényt öt napig nem lehet kihirdetni, hogy a képviselők egyharmada előzetes alkotmánybírósági vizsgálatot kérhessen. Ha nem kérnek, az Elnöknek tizenöt napja van: kihirdeti a törvényt, egyszer indokolással visszaküldi az Országgyűlésnek, vagy az Alkotmánybírósághoz küldi. Ha az Országgyűlés a visszaküldött törvényt újra elfogadja, vagy az Alkotmánybíróság nem talál alkotmánysértést, az Elnöknek öt napon belül ki kell hirdetnie. Ha ezt elmulasztja, **az Országgyűlés Elnöke öt napon belül maga hirdeti ki a törvényt**.
 
-Alkotmánymódosítást az Elnök nem küldhet vissza, de alkotmánybírósági
-vizsgálatát kérheti (96. cikk). Ha népszavazás is kell, a megküldés határideje
-csak a jóváhagyást megállapító végleges eredmény közzétételével kezdődik.
-A hibásnak talált módosítás javításához újra végig kell járni az elfogadási
-eljárást, szükség esetén a népszavazással együtt.
+**Kihirdethet a Kormány különleges jogrendet a parlament megkerülésével?**
+Főszabály szerint különleges jogrendet csak az Országgyűlés hirdethet ki, kétharmaddal (88. cikk). Csak akkor léphet ideiglenesen a helyébe a Köztársasági Elnök, ha az Országgyűlés ténylegesen nem képes időben összeülni — és ehhez a házelnök igazolása valamint a miniszterelnök ellenjegyzése egyaránt kell. Az ideiglenes kihirdetés tizenöt nap után parlamenti kétharmados megerősítés nélkül hatályát veszti, és azonos okból nem ismételhető meg. Az Alkotmánybíróság minden kihirdetést és hosszabbítást hivatalból, öt napon belül felülvizsgál (90. cikk).
 
-**Ki hirdethet különleges jogrendet?** Főszabály szerint az Országgyűlés,
-az összes képviselő kétharmadával. Ha nem tud időben összeülni, az Elnök
-ideiglenesen is kihirdetheti (88. cikk). Ehhez az Országgyűlés Elnökének
-igazolása és miniszteri ellenjegyzés kell. Ha a házelnök éppen az államfőt
-helyettesíti, az igazolást az előre kijelölt alelnök adja.
-Parlamenti megerősítés nélkül a kihirdetés tizenöt nap után megszűnik;
-azonos lényegi okból nem ismételhető újra.
-Az Alkotmánybíróság öt napon belül felülvizsgálja a kihirdetést, a megerősítést
-és a hosszabbítást is (90. cikk).
+**Elhalasztható egy országos választás egy helyi árvíz vagy veszélyhelyzet ürügyén?**
+Nem (91. cikk). A különleges jogrend kihirdetése önmagában nem halaszt el semmilyen választást. Halasztáshoz külön kétharmados parlamenti döntés és a Nemzeti Választási Bizottság előzetes nyilvános értékelése kell. Helyi választást csak az érintett területen lehet elhalasztani; országos választást pedig kizárólag akkor, ha az országos szavazás egésze nem tartható meg szabadon és tisztességesen. A halasztást az Alkotmánybíróság öt napon belül hivatalból felülvizsgálja. Amint a különleges jogrend véget ér, a rendkívüli rendeletek hatályukat vesztik, a választást pedig kilencven nap felkészülési idő után (a 90. és a 120. nap között) meg kell tartani.
 
-**Egy árvíz miatt elmaradhat az egész ország választása?** A kihirdetés
-önmagában nem halaszt el szavazást (91. cikk).
-A parlamenti halasztáshoz újabb kétharmados döntés és indoklás kell,
-a választási bizottság nyilvános értékelésének előzetes bekérésével.
-Helyi szavazást csak az érintett területen lehet elhalasztani.
-Országos szavazást csak akkor, ha egésze nem tartható meg szabadon és tisztességesen.
-A halasztás az ok megszűnésével véget ér. Utána kilencven nap felkészülési
-idő jár; a szavazást ezután, legkésőbb a százhuszadik napig kell megtartani.
+---
 
-Az ideiglenes különleges jogrend más eset: közvetlen veszély miatt a választási
-bizottság legfeljebb tizenöt napra halaszthat. Ez nem indít kilencvennapos
-várakozást. Lényegében azonos okból nem hosszabbíthatja meg a halasztást.
-A halasztásokról öt napon belül az Alkotmánybíróság is dönt.
-Ha megsemmisíti a halasztást, határozatától számított hatvan napon belüli
-szavazást biztosító ütemezést állapít meg. Csak az érintett választott
-tisztségek megbízatása tart tovább, az új ütemezés szerinti utód hivatalba lépéséig.
+## 8. Nyitott kérdések, amelyeken érdemes tovább vitatkozni
 
-**Minden rendkívüli intézkedés automatikusan megszűnik?** Főszabály szerint
-igen, a különleges jogrend végével. Törvény azonban kifejezetten fenntarthat
-intézkedést. Erre a törvényre a rendes alkotmányos korlátok vonatkoznak
-(91. cikk (8) bekezdés).
+Egy alkotmánytervezetben több olyan intézményi választás van, ahol jó érvek szólnak más megoldások mellett is. Néhány példa a [vitakérdések](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/VITAKERDESEK.md) közül:
 
-## 8. Mit érdemes még vitatni?
+- **Közvetett vagy közvetlen államfőválasztás (48. cikk):** parlamentáris köztársaságban a parlamenti választás (kétharmados első két fordulóval) elkerüli a „kétfejű" végrehajtó hatalom konfliktusát, de sokan érvelnek a közvetlen államfőválasztás szimbolikus súlya mellett.
+- **Mentelmi jog (39. cikk):** a képviselő büntetőeljárásához (a tettenérés kivételével) a jelen lévő képviselők öthatodának hozzájárulása kell. Elég erős védelem-e ez a politikai célú büntetőeljárások ellen úgy, hogy közben a korrupció se maradjon büntetlenül?
+- **Választási rendszer (38. cikk):** a tervezet „arányos elemet tartalmazó vegyes választási rendszert" ír elő. Rögzítsen-e maga az Alkotmány ennél szigorúbb arányossági minimumot, vagy maradjon ez a sarkalatos választási törvény tárgya?
+- **Az európai uniós tagság védelme (94., 96–97. cikk):** az uniós tagság szerepel az Alkotmányban, de nem része a 97. cikk módosíthatatlan magjának. Kössön-e a 96. cikk kifejezetten kötelező népszavazást bármilyen olyan módosításhoz, amely Magyarország uniós tagságát érintené?
 
-A részletes megoldások között nehéz választások vannak. Például:
+---
 
-- A képviselő büntetőeljárásához főszabály szerint a szavazó képviselők
-  öthatodának hozzájárulása kell. Tettenérés kivétel (39. cikk).
-  Elég jól védi-e ez a politikai üldözéstől a képviselőt úgy, hogy közben
-  a súlyos visszaélések számonkérhetők maradjanak?
-- Az arányos elemet tartalmazó vegyes választási rendszer önmagában nem mondja
-  meg, mennyire legyen arányos az eredmény (38. cikk). Elég pontos-e a garancia?
-- A népszavazás egyharmados támogatási küszöbe széles jóváhagyást kíván.
-  Mikor véd a kisebbség döntése ellen, és mikor nehezít meg egy hasznos változást?
-- Az uniós tagság szerepel a tervezetben, de nem része a 97. cikk védett magjának.
-  A 96. cikk sem nevesít külön kilépési népszavazást. Elég világos-e így az
-  uniós tagságról szóló döntés útja?
-
-A kutatáshoz, fogalmazáshoz és ellenőrzéshez mesterséges intelligenciát is
-használtunk. Ez nem helyettesíti a független alkotmányjogi és magyar jogi
-nyelvi vizsgálatot. A végső anyanyelvi jogi és nyelvi ellenőrzés még hátravan.
-
-A részletes [magyar szöveg](https://amialkotmanyunk.hu/alkotmany/) és az
-[angol munkaszöveg](https://amialkotmanyunk.hu/en/constitution/) együtt követhető.
-Javaslatot a [hozzászólási útmutató](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/CONTRIBUTING.md) alapján
-küldhetsz. Az elfogadott változtatásokról Sándor László dönt, a
-[szerkesztési rend](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/SZERKESZTES.md) szerint.
+*A tervezet magyar szövege a [honlapon](https://amialkotmanyunk.hu/alkotmany/) és az [`alkotmany.md`](alkotmany.md) fájlban, az angol szöveg az [angol olvasófelületen](https://amialkotmanyunk.hu/en/constitution/) és a [`constitution.md`](constitution.md) fájlban olvasható. Javaslatot vagy észrevételt a [hozzászólási útmutató](CONTRIBUTING.md) szerint küldhetsz; a szerkesztés rendjét a [`SZERKESZTES.md`](SZERKESZTES.md) írja le.*

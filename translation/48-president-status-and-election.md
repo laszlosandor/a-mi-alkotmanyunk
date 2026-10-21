@@ -44,21 +44,15 @@ tesz. Az eskü szövegét törvény állapítja meg.
 49. cikk, hatásköreiről és feladatairól az 50. cikk rendelkezik.
 
 (6) Az Országgyűlés Elnöke a választást a Köztársasági Elnök megbízatási
-idejének lejártát megelőző hatvanadik és harmincadik nap között megkezdi.
-Ha a tisztség korábban megüresedik, az első szavazást a megüresedéstől
-számított tizenöt napon belül megtartják.
+idejének lejártát megelőző hatvanadik és harmincadik nap között, korábbi
+megüresedés esetén pedig tizenöt napon belül megkezdi.
 
-(7) A rendes lejárat előtt megválasztott Köztársasági Elnök a lejárat
-előtt esküt tesz. Az előző megbízatás megszűnésekor, vagy ha az eskütétel
-későbbi, annak időpontjában lép hivatalba.
-Megüresedés vagy késedelmes választás esetén a megválasztott Köztársasági
-Elnök hét napon belül esküt tesz és hivatalba lép. Az Országgyűlés Elnöke
-az alkalmazandó határidőn belül lehetőséget biztosít az eskütételre.
-Az eskütételi határidő elmulasztása csak akkor teszi hatálytalanná a megválasztást,
-ha a megválasztott Köztársasági Elnöknek volt lehetősége esküt tenni.
-Ha az Országgyűlés ezt nem biztosította, a megválasztott Köztársasági Elnök
-a határidő lejártát követő hét napon belül az Alkotmánybíróság előtt tesz esküt.
-Az Alkotmánybíróság e határidőn belül lehetőséget biztosít az eskütételre.
-Az eskütétel elmulasztása csak akkor teszi hatálytalanná a megválasztást,
-ha ezt a lehetőséget biztosították. A hatálytalanná vált
-megválasztást követő tizenöt napon belül új első szavazást tartanak.
+(7) Az előző megbízatás lejárta előtt megválasztott Köztársasági Elnök a
+lejárat előtt esküt tesz, és az előző megbízatás megszűnésekor lép hivatalba.
+Megüresedés vagy késedelmes választás esetén a megválasztott Köztársasági Elnök
+hét napon belül esküt tesz és hivatalba lép. Ha az Országgyűlés az irányadó
+határidőn belül nem biztosít lehetőséget az eskütételre, a megválasztott
+Köztársasági Elnök további hét napon belül az Alkotmánybíróság előtt tesz
+esküt. Az eskütétel elmulasztása csak akkor teszi hatálytalanná a
+megválasztást, ha az eskütételre lehetőséget biztosítottak; ekkor tizenöt napon
+belül új választás kezdődik.

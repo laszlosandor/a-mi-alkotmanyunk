@@ -5,7 +5,9 @@
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "check": "wrangler deploy --dry-run",
-    "types": "wrangler types"
+    "types": "wrangler types",
+    "provision:prepare": "node scripts/provision.mjs --prepare-only",
+    "provision": "node scripts/provision.mjs"
   },
   "engines": {
     "node": "24.x"

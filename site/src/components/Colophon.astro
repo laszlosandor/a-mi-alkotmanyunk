@@ -1,6 +1,7 @@
 ---
 import type { Unit } from '../lib/constitution';
 import { SOURCE_URLS, javaslatUrl } from '../lib/site';
+import { FEEDBACK_FORM_URL } from '../lib/feedback';
 
 interface Props {
   unit: Unit;
@@ -64,6 +65,11 @@ const permalink = unit.isPreamble ? `${readerPath}/#preambulum` : `${readerPath}
     <a class:list={['btn', { primary: mode === 'single' }]} href={javaslatUrl(unit.numLabel, unit.titleHu)}>
       {primary === 'hu' ? 'Javaslat ehhez a cikkhez (GitHub)' : 'Suggest a change (GitHub)'}
     </a>
+    {FEEDBACK_FORM_URL && (
+      <a class="btn" href={`${FEEDBACK_FORM_URL}?cikk=${unit.numLabel}`}>
+        {primary === 'hu' ? 'Javaslat fiók nélkül' : 'Suggest without account (HU)'}
+      </a>
+    )}
     <a class="feedback-help" href="/reszvetel/">{primary === 'hu' ? 'Hogyan szólj hozzá?' : 'How to contribute (HU)'}</a>
   </p>
 )}

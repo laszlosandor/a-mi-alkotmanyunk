@@ -34,29 +34,25 @@ szavazást tart. A jelöltet az összes képviselő többségének szavazatával
 választják meg; megválasztásával hivatalba lép.
 
 (3) Sikertelen szavazás után a Köztársasági Elnök hét napon belül jelöltet
-javasol; a (2) bekezdést ismét alkalmazni kell. Az első kudarc vagy az
-elnöki jelölési határidő elmulasztása után az összes képviselő egyötöde
-is állíthat jelöltet. Az Országgyűlés Elnöke legalább három szavazási
-lehetőséget biztosít, legkésőbb a kormányalakítási időszak tizennegyedik,
-huszonnyolcadik és negyvenkettedik napjáig. Mindegyiket legalább
-negyvennyolc órával előbb be kell jelenteni. A lehetőség akkor is
-beszámít, ha nincs határozatképesség, vagy a jelölési határidőt elmulasztották.
+javasol, és a (2) bekezdést ismét alkalmazni kell. Az első sikertelen szavazás
+vagy az elnöki jelölési határidő elmulasztása után az összes képviselő
+egyötöde is állíthat jelöltet. Az Országgyűlés Elnöke a kormányalakítási
+időszak alatt legalább három szavazási lehetőséget biztosít.
 
-(4) Ha a kormányalakítás kezdetétől számított hatvan napon belül senkit
-nem választanak meg, a Köztársasági Elnök öt napon belül feloszlatja az
-Országgyűlést, kivéve, ha a feloszlatás előtt megválasztották a Miniszterelnököt.
-A kormányalakítás kezdete előtt hatályba lépett törvény
-ezt az időszakot rövidítheti, de negyvenöt napnál rövidebbre nem.
-Elmaradt jelölés, visszavont jelöltség vagy elmaradt szavazás az időszakot
-nem indítja újra és nem hosszabbítja meg.
+(4) Ha a kormányalakítás kezdetétől számított hatvan napon belül nem
+választanak Miniszterelnököt, a Köztársasági Elnök öt napon belül feloszlatja
+az Országgyűlést, kivéve, ha a feloszlatás előtt megválasztották a
+Miniszterelnököt. A kormányalakítás kezdete előtt hatályba lépett törvény ezt
+az időszakot rövidítheti, de negyvenöt napnál rövidebbre nem. Elmaradt
+jelölés, visszavont jelöltség vagy elmaradt szavazás az időszakot nem indítja
+újra és nem hosszabbítja meg.
 
 (5) Különleges jogrend idején a kormányalakítási időszak csak addig nyugszik,
-amíg a veszély megakadályozza az Országgyűlés összeülését. Amint az
-Országgyűlés össze tud ülni, az időszak, valamint a jelölési és szavazási
-határidők tovább folynak. A feloszlatási kötelezettség a különleges jogrend
-egész ideje alatt nyugszik. A 47. cikk szerinti további tilalmak is alkalmazandók. A már beállt feloszlatási kötelezettséget a
-tilalom megszűnésétől számított öt napon belül teljesíteni kell, kivéve,
-ha megválasztották a Miniszterelnököt.
+amíg a veszély megakadályozza az Országgyűlés összeülését, a feloszlatási
+kötelezettség pedig a különleges jogrend egész ideje alatt nyugszik. A 47. cikk
+szerinti további tilalmak is alkalmazandók. A már beállt feloszlatási
+kötelezettséget a tilalom megszűnésétől számított öt napon belül teljesíteni
+kell, kivéve, ha megválasztották a Miniszterelnököt.
 
 (6) A távozó Kormány az új Miniszterelnök hivatalba lépéséig csak az
 igazgatás rendes ügyeit intézi. A távozó miniszterek e feladatokat

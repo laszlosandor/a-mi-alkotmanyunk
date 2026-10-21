@@ -7,23 +7,23 @@ const forms = [
   {
     href: `${REPO_URL}/issues/new?template=javaslat.yml`,
     title: 'Szövegjavaslat egy cikkhez',
-    desc: 'Változtatnál egy mondaton? Írd le, mi áll ott most, mi állna helyette, és miért. A megfogalmazáson tudunk együtt dolgozni — a gondolat a fontos.',
+    desc: 'Változtatnál egy mondaton? Írd le, mi áll ott most, mi állna helyette, és miért. A pontos megfogalmazáson tudunk együtt dolgozni — a gondolat és az érv a fontos.',
   },
   {
     href: `${REPO_URL}/issues/new?template=eszrevetel.yml`,
     title: 'Általános észrevétel',
-    desc: 'Hiányzik valami? Aránytalan valami? Minden, ami nem egy konkrét szövegjavaslat, ide fér be.',
+    desc: 'Hiányzik egy garancia? Aránytalan egy hatáskör? Minden, ami nem egyetlen mondat átírása, ide tartozik.',
   },
   {
     href: `${REPO_URL}/issues/new?template=hiba.yml`,
-    title: 'Hiba a két nyelvi változat között',
-    desc: 'A magyar és az angol szövegnek ugyanazt kell jelentenie. Ha eltérést látsz, jelezd.',
+    title: 'Eltérés a magyar és az angol szöveg között',
+    desc: 'A magyar és az angol változatnak ugyanazt kell jelentenie. Ha pontatlanságot vagy félrefordítást látsz, jelezd itt.',
   },
 ];
 ---
 <Base
   title="Részvétel — A Mi Alkotmányunk"
-  description="Ez egy tervezet: olvasd el, tedd jobbá. Javaslat, észrevétel vagy hibajelzés — böngészőből, programozói tudás nélkül."
+  description="Ez egy nyilvános vitára szánt tervezet: olvasd el, tedd jobbá. Javaslat, észrevétel vagy hibajelzés — böngészőből, programozói tudás nélkül."
 >
   <main id="szoveg" tabindex="-1" class="reader">
     <div class="reader-inner">
@@ -34,14 +34,13 @@ const forms = [
 
       <div class="prose" lang="hu" data-pagefind-body data-pagefind-meta="title:Részvétel">
         <p>
-          Ez a szöveg attól lesz jobb, hogy elolvasod, és megmondod, hol téved.
-          Nem kell hozzá jogi végzettség, sem programozói tudás — egy ingyenes
-          GitHub-fiók elég. A nyilvános javaslatokat a GitHubon lehet együtt megvitatni.
-          Kezdd egyetlen cikkel vagy bekezdéssel: mi a gond, mit változtatnál, és miért?
+          Ez a szöveg attól lesz jobb, ha elolvasod, és megmondod, hol téved vagy hol szorul pontosításra.
+          Nem kell hozzá jogi végzettség, sem programozói tudás. Kezdd egyetlen cikkel vagy bekezdéssel:
+          mi a gond vele, mit változtatnál, és miért?
         </p>
 
         <h2>Nyilvános javaslat a GitHubon</h2>
-        <p>Három űrlapunk van. Magyarul kérdeznek, magyarul válaszolhatsz.</p>
+        <p>Három rövid magyar nyelvű űrlapunk van — ott mások is olvashatják és megvitathatják a felvetésedet:</p>
 
         {forms.map((f) => (
           <p class="form-item">
@@ -51,26 +50,23 @@ const forms = [
         ))}
 
         <p>
-          A beküldés lépéseit és egy rövid példát a
+          A beküldés lépéseit és egy kidolgozott példát a
           <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>hozzászólási útmutatóban</a> találod.
-          A GitHubon közzétett javaslatot mások is olvashatják; személyes adatot vagy bizalmas iratot ne tölts fel.
+          A GitHubon közzétett javaslat nyilvános — személyes adatot vagy bizalmas iratot ne írj bele.
         </p>
 
         {FEEDBACK_FORM_URL && <section id="fiok-nelkul">
           <h2>GitHub-fiók nélkül</h2>
-          <p>A rövid űrlapon add meg a cikket, a javaslatot és az indoklást.
-            Elérhetőséget csak akkor írj, ha választ szeretnél. Egy alkalommal egy témát küldj.</p>
-          <p><a class="btn" href={FEEDBACK_FORM_URL}>Javaslat küldése fiók nélkül</a></p>
-          <p>A beküldés először a szerkesztőhöz jut. A nyilvános közlést és a névfeltüntetést
-            külön választhatod az űrlapon. A GitHubon közvetlenül is részt vehetsz a vitában.</p>
+          <p>Ha nem szeretnél GitHub-fiókot regisztrálni, a honlap saját magyar nyelvű űrlapján is elküldheted a javaslatodat.
+            Elérhetőséget csak akkor adj meg, ha választ szeretnél, és külön megválaszthatod, hogy a javaslatodat idézhetjük-e a nyilvános vitában.</p>
+          <p><a class="btn primary" href={FEEDBACK_FORM_URL}>Javaslat küldése fiók nélkül</a></p>
         </section>}
 
-        <h2>Ha otthonosan mozogsz: szerkeszd közvetlenül</h2>
+        <h2>Ha otthonosan mozogsz a GitHubon: szerkeszd közvetlenül</h2>
         <p>
-          Minden cikk egy-egy Markdown-fájl. A GitHub webes szerkesztőjében
-          megnyitod, átírod, és a rendszer magától elkészíti a javaslatot
-          (pull requestet) — a részleteket az
-          <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>útmutató</a> írja le.
+          Minden cikk egy-egy Markdown-fájl. A GitHub webes felületén a ceruza ikonra kattintva
+          közvetlenül is átírhatod a szöveget, és a rendszer automatikusan elkészíti a módosítási javaslatot
+          (pull requestet) — a menetét az <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>útmutató</a> mutatja be.
         </p>
 
         <h2>Két nyelv, egy szöveg</h2>
@@ -80,30 +76,32 @@ const forms = [
           Az első tervezet angolul készült, ez az induló szöveg alapja.
         </p>
         <p>
-          Magyarul önmagában is javasolhatsz változtatást: nem kérünk fordítást.
-          Az elfogadott módosítást a szerkesztő mindkét nyelven egyezteti a kiadás előtt.
-          Az automatikus ellenőrzés eltéréseket jelezhet; a jelentés egyezését embernek is ellenőriznie kell.
+          Magyarul önmagában is javasolhatsz változtatást: nem kérünk hozzá angol fordítást.
+          Az elfogadott módosítást a szerkesztő mindkét nyelven átvezeti és egyezteti.
         </p>
 
         <h2>Ki dönt a változtatásokról?</h2>
-        <p>A karbantartott kiadás szerkesztője Sándor László. Ő dönt a szöveg, a tár és a honlap módosításairól.
-          Később további szerkesztőket is bevonhat. Egy javaslat beküldése önmagában nem módosítja a tervezetet.</p>
-        <p>Az érdemi döntés indoklása a nyilvános vitához kapcsolódik; a jelentős választások a döntésnaplóba is bekerülnek.
-          Mindenki továbbdolgozhat a szövegen; a közös vitának a karbantartott tár ad otthont.</p>
-        <p>A részletes szabályokat a <a href={`${REPO_URL}/blob/main/SZERKESZTES.md`}>szerkesztési rend</a> tartalmazza.</p>
+        <p>
+          A tervezet felelős szerkesztője Sándor László. Ő dönt a szöveg, a dokumentáció és a honlap módosításairól;
+          később további társ-szerkesztőket is bevonhat. Egy javaslat beküldése önmagában még nem módosítja a tervezetet:
+          minden érdemi döntéshez nyilvános indoklás tartozik, a jelentős tartalmi választások pedig bekerülnek a
+          <a href={`${REPO_URL}/blob/main/research/DECISIONS.md`}>döntésnaplóba</a>.
+          A részletes elveket a <a href={`${REPO_URL}/blob/main/SZERKESZTES.md`}>szerkesztési rend</a> tartalmazza.
+        </p>
+
         <h2>Házirend</h2>
         <ul>
-          <li>Egy javaslat — egy téma. Így tudunk érdemben válaszolni.</li>
-          <li>A tervezet nem pártpolitikai fórum: az érv számít, nem a tábor.</li>
-          <li>A javaslatok feldolgozása a rendelkezésre álló időtől függ. Azonnali választ nem tudunk ígérni.</li>
-          <li>Írj úgy, hogy egy gondolkodó tizenhat éves is értse. Mi is erre
-            törekszünk.</li>
+          <li>Egy javaslat — egy téma. Így tudunk érdemben válaszolni és dönteni.</li>
+          <li>A tervezet nem pártpolitikai fórum: az érv számít, nem a politikai tábor.</li>
+          <li>A javaslatokat a szerkesztői kapacitás függvényében dolgozzuk fel; azonnali választ nem tudunk ígérni.</li>
+          <li>Írj úgy, hogy egy gondolkodó tizenhat éves is értse. Mi is erre törekszünk.</li>
         </ul>
       </div>
 
       <div class="cta page-cta">
-        <a class="btn" href="/alkotmany">Előbb elolvasnám</a>
+        <a class="btn primary" href="/alkotmany">Előbb elolvasnám</a>
         <a class="btn" href="/kozerthetoen">Közérthető kiadás</a>
+        <a class="btn" href={`${REPO_URL}/blob/main/VITAKERDESEK.md`}>Nyitott vitakérdések</a>
       </div>
     </div>
   </main>

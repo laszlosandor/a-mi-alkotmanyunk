@@ -698,36 +698,29 @@ határidejének lejárta nem teszi lehetővé a kihirdetést.
 a törvény nem hirdethető ki. Az Országgyűlés elállhat a törvénytől, vagy
 újratárgyalhatja az Alkotmánybíróság által megállapított hibák orvoslására.
 
-(8) Az Országgyűlés a visszaküldött törvényt a kisebbségi indítványozási
-határidő és minden folyamatban lévő vizsgálat lezárulta után tárgyalhatja újra.
-Az újabb elfogadáshoz a (2) bekezdés szerinti többség és a (3) bekezdés
-szerinti újabb közzététel és megküldés szükséges. A Köztársasági Elnök a
-törvényt ismét nem küldheti vissza. Újabb elnöki indítvány kizárólag a
-szöveg változásaira vagy az újabb elfogadás eljárására vonatkozhat.
+(8) Ha a Köztársasági Elnök visszaküldi a törvényt, az Országgyűlés az (5)
+bekezdés szerinti ötnapos határidő és minden folyamatban lévő vizsgálat
+lezárulta után tárgyalhatja újra. Az újabb elfogadáshoz a (2) bekezdés szerinti
+többség, valamint a (3) bekezdés szerinti újabb közzététel és megküldés
+szükséges. Az újra elfogadott törvényt a Köztársasági Elnök nem küldheti
+vissza; újabb elnöki indítvány kizárólag a szöveg változásaira vagy az újabb
+elfogadás eljárására vonatkozhat, és a (9) bekezdés szerinti kihirdetési
+határidőn belül nyújtható be. Ugyanezek a szabályok irányadók az
+alkotmányellenesség megállapítását követő újabb elfogadásra is.
 
-(9) A Köztársasági Elnök a kisebbségi indítványozási határidő lejártától
-számított öt napon belül aláírja és kihirdeti az újra elfogadott törvényt,
-ha nincs folyamatban vizsgálat. A (8) bekezdés szerinti elnöki indítvány
-ezen kihirdetési határidő lejárta előtt nyújtható be. Az alkotmányellenesség
-megállapítását követő újabb elfogadásra is a (8) és (9) bekezdés
-vonatkozik.
+(9) Ha a törvényt újra elfogadták, vagy a rá vonatkozó minden indítványt
+alkotmányellenesség megállapítása nélkül elbíráltak, a Köztársasági Elnök
+az (5) bekezdés szerinti határidő lejártától vagy az utolsó határozat
+közzétételétől — amelyik későbbi — számított öt napon belül aláírja és
+kihirdeti a törvényt. A vizsgálat előtt visszaküldött törvényt a (8) bekezdés
+szerint újra el kell fogadni.
 
-(10) Ha a szövegre vonatkozó minden indítványt alkotmányellenesség
-megállapítása nélkül elbíráltak, a Köztársasági Elnök öt napon belül
-aláírja és kihirdeti a törvényt. E határidő az utolsó határozat
-közzétételétől, de legkorábban a kisebbségi indítványozási határidő
-lejártától számítandó. A visszaküldött törvényt a (8) és (9) bekezdés
-szerint újra el kell fogadni. Egyéb esetben a Köztársasági Elnök e szöveget
-ismét nem küldheti vissza, és újabb vizsgálatát sem kezdeményezheti. A szöveg későbbi
-módosításához e cikk szerinti újabb elfogadás szükséges.
+(10) Ha a Köztársasági Elnök az e cikk szerinti bármely kihirdetési határidőt
+elmulasztja, az Országgyűlés Elnöke öt napon belül aláírja és kihirdeti a
+törvényt. Folyamatban lévő vizsgálat idején vagy alkotmányellenesnek talált
+szöveg esetén törvény nem hirdethető ki.
 
-(11) Ha a Köztársasági Elnök az e cikk szerinti bármely kihirdetési
-határidőt elmulasztja, az Országgyűlés Elnöke öt napon belül aláírja és
-kihirdeti a törvényt. E kötelezettség folyamatban lévő vizsgálat idején
-vagy alkotmányellenesnek talált szöveg esetén sem teszi lehetővé a
-kihirdetést.
-
-(12) Az állami költségvetés elfogadásáról a 44. cikk, a nemzetközi szerződések
+(11) Az állami költségvetés elfogadásáról a 44. cikk, a nemzetközi szerződések
 megerősítéséről a 45. cikk rendelkezik.
 
 
@@ -847,24 +840,18 @@ tesz. Az eskü szövegét törvény állapítja meg.
 49. cikk, hatásköreiről és feladatairól az 50. cikk rendelkezik.
 
 (6) Az Országgyűlés Elnöke a választást a Köztársasági Elnök megbízatási
-idejének lejártát megelőző hatvanadik és harmincadik nap között megkezdi.
-Ha a tisztség korábban megüresedik, az első szavazást a megüresedéstől
-számított tizenöt napon belül megtartják.
+idejének lejártát megelőző hatvanadik és harmincadik nap között, korábbi
+megüresedés esetén pedig tizenöt napon belül megkezdi.
 
-(7) A rendes lejárat előtt megválasztott Köztársasági Elnök a lejárat
-előtt esküt tesz. Az előző megbízatás megszűnésekor, vagy ha az eskütétel
-későbbi, annak időpontjában lép hivatalba.
-Megüresedés vagy késedelmes választás esetén a megválasztott Köztársasági
-Elnök hét napon belül esküt tesz és hivatalba lép. Az Országgyűlés Elnöke
-az alkalmazandó határidőn belül lehetőséget biztosít az eskütételre.
-Az eskütételi határidő elmulasztása csak akkor teszi hatálytalanná a megválasztást,
-ha a megválasztott Köztársasági Elnöknek volt lehetősége esküt tenni.
-Ha az Országgyűlés ezt nem biztosította, a megválasztott Köztársasági Elnök
-a határidő lejártát követő hét napon belül az Alkotmánybíróság előtt tesz esküt.
-Az Alkotmánybíróság e határidőn belül lehetőséget biztosít az eskütételre.
-Az eskütétel elmulasztása csak akkor teszi hatálytalanná a megválasztást,
-ha ezt a lehetőséget biztosították. A hatálytalanná vált
-megválasztást követő tizenöt napon belül új első szavazást tartanak.
+(7) Az előző megbízatás lejárta előtt megválasztott Köztársasági Elnök a
+lejárat előtt esküt tesz, és az előző megbízatás megszűnésekor lép hivatalba.
+Megüresedés vagy késedelmes választás esetén a megválasztott Köztársasági Elnök
+hét napon belül esküt tesz és hivatalba lép. Ha az Országgyűlés az irányadó
+határidőn belül nem biztosít lehetőséget az eskütételre, a megválasztott
+Köztársasági Elnök további hét napon belül az Alkotmánybíróság előtt tesz
+esküt. Az eskütétel elmulasztása csak akkor teszi hatálytalanná a
+megválasztást, ha az eskütételre lehetőséget biztosítottak; ekkor tizenöt napon
+belül új választás kezdődik.
 
 
 ### 49. cikk — A Köztársasági Elnök megbízatási ideje és helyettesítése
@@ -1001,29 +988,25 @@ szavazást tart. A jelöltet az összes képviselő többségének szavazatával
 választják meg; megválasztásával hivatalba lép.
 
 (3) Sikertelen szavazás után a Köztársasági Elnök hét napon belül jelöltet
-javasol; a (2) bekezdést ismét alkalmazni kell. Az első kudarc vagy az
-elnöki jelölési határidő elmulasztása után az összes képviselő egyötöde
-is állíthat jelöltet. Az Országgyűlés Elnöke legalább három szavazási
-lehetőséget biztosít, legkésőbb a kormányalakítási időszak tizennegyedik,
-huszonnyolcadik és negyvenkettedik napjáig. Mindegyiket legalább
-negyvennyolc órával előbb be kell jelenteni. A lehetőség akkor is
-beszámít, ha nincs határozatképesség, vagy a jelölési határidőt elmulasztották.
+javasol, és a (2) bekezdést ismét alkalmazni kell. Az első sikertelen szavazás
+vagy az elnöki jelölési határidő elmulasztása után az összes képviselő
+egyötöde is állíthat jelöltet. Az Országgyűlés Elnöke a kormányalakítási
+időszak alatt legalább három szavazási lehetőséget biztosít.
 
-(4) Ha a kormányalakítás kezdetétől számított hatvan napon belül senkit
-nem választanak meg, a Köztársasági Elnök öt napon belül feloszlatja az
-Országgyűlést, kivéve, ha a feloszlatás előtt megválasztották a Miniszterelnököt.
-A kormányalakítás kezdete előtt hatályba lépett törvény
-ezt az időszakot rövidítheti, de negyvenöt napnál rövidebbre nem.
-Elmaradt jelölés, visszavont jelöltség vagy elmaradt szavazás az időszakot
-nem indítja újra és nem hosszabbítja meg.
+(4) Ha a kormányalakítás kezdetétől számított hatvan napon belül nem
+választanak Miniszterelnököt, a Köztársasági Elnök öt napon belül feloszlatja
+az Országgyűlést, kivéve, ha a feloszlatás előtt megválasztották a
+Miniszterelnököt. A kormányalakítás kezdete előtt hatályba lépett törvény ezt
+az időszakot rövidítheti, de negyvenöt napnál rövidebbre nem. Elmaradt
+jelölés, visszavont jelöltség vagy elmaradt szavazás az időszakot nem indítja
+újra és nem hosszabbítja meg.
 
 (5) Különleges jogrend idején a kormányalakítási időszak csak addig nyugszik,
-amíg a veszély megakadályozza az Országgyűlés összeülését. Amint az
-Országgyűlés össze tud ülni, az időszak, valamint a jelölési és szavazási
-határidők tovább folynak. A feloszlatási kötelezettség a különleges jogrend
-egész ideje alatt nyugszik. A 47. cikk szerinti további tilalmak is alkalmazandók. A már beállt feloszlatási kötelezettséget a
-tilalom megszűnésétől számított öt napon belül teljesíteni kell, kivéve,
-ha megválasztották a Miniszterelnököt.
+amíg a veszély megakadályozza az Országgyűlés összeülését, a feloszlatási
+kötelezettség pedig a különleges jogrend egész ideje alatt nyugszik. A 47. cikk
+szerinti további tilalmak is alkalmazandók. A már beállt feloszlatási
+kötelezettséget a tilalom megszűnésétől számított öt napon belül teljesíteni
+kell, kivéve, ha megválasztották a Miniszterelnököt.
 
 (6) A távozó Kormány az új Miniszterelnök hivatalba lépéséig csak az
 igazgatás rendes ügyeit intézi. A távozó miniszterek e feladatokat
@@ -1069,7 +1052,7 @@ megszűnik, és az utód hivatalba lép.
 összes országgyűlési képviselő legalább egyötödének támogatásával nyújtható be.
 Az Országgyűlés Elnöke a benyújtástól számított negyvennyolc óra elteltével,
 de legkésőbb hét napon belül megtartja a szavazást. Az indítvány a
-szavazásig vagy visszavonásáig folyamatban marad, a (6) bekezdés
+szavazásig vagy visszavonásáig folyamatban marad, az (5) bekezdés
 figyelembevételével.
 
 (3) A Miniszterelnök bizalmi szavazást kérhet az Országgyűléstől.
@@ -1077,24 +1060,19 @@ Az Országgyűlés Elnöke a szavazást hét napon belül, legalább negyvennyol
 órával korábbi bejelentéssel megtartja. A bizalomhoz az összes képviselő
 többségének szavazata szükséges.
 
-(4) A bizalom megtagadásával a Kormány az 54. cikk szerinti ügyvezető
-Kormánnyá válik. Az említett cikk szerinti kormányalakítási időszak a
-bizalom megtagadásának napján kezdődik. Az Országgyűlésnek legalább
-tizennégy napja van utód megválasztására, mielőtt e jogcímen feloszlathatnák.
-A már folyamatban lévő kormányalakítás alatt a bizalom újabb megtagadása
-nem indítja újra és nem hosszabbítja meg az időszakot. Az (5) bekezdés
-szerinti feloszlatási időablakot sem nyitja meg újra.
+(4) A bizalom megtagadásával a Kormány ügyvezetőként folytatja működését, és
+megkezdődik az 54. cikk szerinti kormányalakítási időszak. Ha az Országgyűlés
+tizennégy napon belül nem választ utódot, a Köztársasági Elnök a következő hét
+napban a 47. cikk szerint feloszlathatja az Országgyűlést; ellenkező esetben az
+54. cikk szerinti kormányalakítási eljárás folytatódik. A folyamatban lévő
+kormányalakítás alatt a bizalom újabb megtagadása nem indítja újra az
+időszakot, és nem nyitja meg újra a feloszlatási határidőt.
 
-(5) Ha nem választanak utódot, a Köztársasági Elnök a következő hét
-napban feloszlathatja az Országgyűlést, a 47. cikk szerint.
-E mérlegelési jog ezután megszűnik; ha nincs feloszlatás, az 54. cikk
-szerinti kormányalakítási eljárás folytatódik.
-
-(6) A 47. cikk alkalmazásában az indítvány elbírálásáig vagy
-visszavonásáig, de legfeljebb hét napig zárja ki a feloszlatást.
-E határidő akkor kezdődik, amikor először áll fenn egyidejűleg érvényes
-indítvány és alkotmányos feloszlatási jogcím. Újabb indítvány nem indítja
-újra és nem hosszabbítja meg ezt a határidőt.
+(5) A 47. cikk alkalmazásában a folyamatban lévő bizalmatlansági indítvány a
+szavazásig vagy visszavonásáig, de legfeljebb hét napig zárja ki a
+feloszlatást, attól számítva, hogy az érvényes indítvány és a feloszlatási ok
+először egyidejűleg fennáll. Újabb indítvány ezt a határidőt nem indítja újra
+és nem hosszabbítja meg.
 
 
 ### 58. cikk — A Kormány hatáskörei és feladatai
@@ -1185,19 +1163,18 @@ fegyelmi ügyeikről.
 (4) A bíróságok igazgatása nem összpontosítható egyetlen tisztségviselő
 kezében.
 
-(5) Az Országgyűlés által választott tag megbízatási ideje lejárta után utódja
-hivatalba lépéséig hivatalban marad, kivéve, ha lemond vagy jogszerűen
-felmentik. A megbízatási idő lejártától vagy a tisztség korábbi megüresedésétől számított
-egy év elteltével a megválasztáshoz az összes országgyűlési képviselő
-háromötödének szavazata szükséges. A tisztségviselő további hivatalban maradása
-nem halasztja el ezt az időpontot. A csökkentett szavazati küszöb az utód
-hivatalba lépéséig alkalmazandó.
+(5) Az Országgyűlés által választott tag a megbízatási ideje lejárta után az
+utód hivatalba lépéséig hivatalban marad, kivéve, ha lemond vagy jogszerűen
+felmentik. Ha a megbízatás lejártától vagy a korábbi megüresedéstől számított
+egy éven belül nem választanak utódot, az utód hivatalba lépéséig a
+megválasztáshoz az összes országgyűlési képviselő háromötödének szavazata
+szükséges. A tisztségviselő hivatalban maradása nem halasztja el az egyéves
+időszakot.
 
-(6) A törvény biztosítja, hogy a jelölés a megbízatási idő lejárta előtti
-választáshoz kellő időben, korábbi megüresedés esetén harminc napon belül
-megtörténjen. Az Országgyűlés a jelöléstől számított harminc napon belül
-szavaz. Minden eredménytelen szavazás után újabb harminc napon belül ismét
-szavaz. A szükséges többség tovább nem csökkenthető.
+(6) A törvény biztosítja a jelölést a megbízatás lejárta előtt, korábbi
+megüresedés esetén pedig harminc napon belül, valamint a legfeljebb
+harmincnaponként megismételt szavazást az utód megválasztásáig. A szükséges
+többség háromötöd alá nem csökkenthető.
 
 
 ### 64. cikk — Az Ügyészség
@@ -1261,18 +1238,17 @@ nem változtatja meg a megújulás időpontját.
 
 (5) Alkotmánybíróvá csak kiemelkedő tekintélyű jogász választható.
 
-(6) Az alkotmánybíró megbízatási ideje lejárta után utódja hivatalba lépéséig
-hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. A megbízatási idő lejártától vagy a tisztség korábbi megüresedésétől számított
-egy év elteltével a megválasztáshoz az összes országgyűlési képviselő
-háromötödének szavazata szükséges. A tisztségviselő további hivatalban maradása
-nem halasztja el ezt az időpontot. A csökkentett szavazati küszöb az utód
-hivatalba lépéséig alkalmazandó.
+(6) Az alkotmánybíró a megbízatási ideje lejárta után az utód hivatalba
+lépéséig hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. Ha a
+megbízatás lejártától vagy a korábbi megüresedéstől számított egy éven belül
+nem választanak utódot, az utód hivatalba lépéséig a megválasztáshoz az összes
+országgyűlési képviselő háromötödének szavazata szükséges. Az alkotmánybíró
+hivatalban maradása nem halasztja el az egyéves időszakot.
 
-(7) A törvény biztosítja, hogy a jelölés a megbízatási idő lejárta előtti
-választáshoz kellő időben, korábbi megüresedés esetén harminc napon belül
-megtörténjen. Az Országgyűlés a jelöléstől számított harminc napon belül
-szavaz. Minden eredménytelen szavazás után újabb harminc napon belül ismét
-szavaz. A szükséges többség tovább nem csökkenthető.
+(7) A törvény biztosítja a jelölést a megbízatás lejárta előtt, korábbi
+megüresedés esetén pedig harminc napon belül, valamint a legfeljebb
+harmincnaponként megismételt szavazást az utód megválasztásáig. A szükséges
+többség háromötöd alá nem csökkenthető.
 
 
 ### 68. cikk — Az Alkotmánybíróság hatásköre
@@ -1515,20 +1491,19 @@ szól, és nem újítható meg.
 (4) Az Állami Számvevőszék elnökét és számvevőit feladataik ellátásában a
 bírákéval azonos függetlenség illeti meg.
 
-(5) Az elnök megbízatási ideje lejárta után utódja hivatalba lépéséig
-hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. A megbízatási idő lejártától vagy a tisztség korábbi megüresedésétől számított
-egy év elteltével a megválasztáshoz az összes országgyűlési képviselő
-háromötödének szavazata szükséges. A tisztségviselő további hivatalban maradása
-nem halasztja el ezt az időpontot. A csökkentett szavazati küszöb az utód
-hivatalba lépéséig alkalmazandó.
+(5) Az elnök a megbízatási ideje lejárta után az utód hivatalba lépéséig
+hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. Ha a megbízatás
+lejártától vagy a korábbi megüresedéstől számított egy éven belül nem
+választanak utódot, az utód hivatalba lépéséig a megválasztáshoz az összes
+országgyűlési képviselő háromötödének szavazata szükséges. Az elnök hivatalban
+maradása nem halasztja el az egyéves időszakot.
 
-(6) A törvény biztosítja, hogy a jelölés a megbízatási idő lejárta előtti
-választáshoz kellő időben, korábbi megüresedés esetén harminc napon belül
-megtörténjen. Az Országgyűlés a jelöléstől számított harminc napon belül
-szavaz. Minden eredménytelen szavazás után újabb harminc napon belül ismét
-szavaz. A szükséges többség tovább nem csökkenthető. A törvény
-távollét vagy megüresedés esetére biztosítja a feladatok folyamatos ellátását,
-a függetlenség csorbítása és a választási szabályok megváltoztatása nélkül.
+(6) A törvény biztosítja a jelölést a megbízatás lejárta előtt, korábbi
+megüresedés esetén pedig harminc napon belül, valamint a legfeljebb
+harmincnaponként megismételt szavazást az utód megválasztásáig. A szükséges
+többség háromötöd alá nem csökkenthető. A törvény távollét vagy megüresedés
+esetére biztosítja a feladatok folyamatos ellátását, a függetlenség csorbítása
+és a választási szabályok megváltoztatása nélkül.
 
 
 ## XIII. rész — A független ellenőrző szervek
@@ -1550,20 +1525,19 @@ Országgyűlésnek.
 feltételek szerint. A törvény az indítványt nem kötheti előzetes
 feltételekhez.
 
-(5) A Biztos megbízatási ideje lejárta után utódja hivatalba lépéséig
-hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. A megbízatási idő lejártától vagy a tisztség korábbi megüresedésétől számított
-egy év elteltével a megválasztáshoz az összes országgyűlési képviselő
-háromötödének szavazata szükséges. A tisztségviselő további hivatalban maradása
-nem halasztja el ezt az időpontot. A csökkentett szavazati küszöb az utód
-hivatalba lépéséig alkalmazandó.
+(5) A Biztos a megbízatási ideje lejárta után az utód hivatalba lépéséig
+hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. Ha a megbízatás
+lejártától vagy a korábbi megüresedéstől számított egy éven belül nem
+választanak utódot, az utód hivatalba lépéséig a megválasztáshoz az összes
+országgyűlési képviselő háromötödének szavazata szükséges. A Biztos hivatalban
+maradása nem halasztja el az egyéves időszakot.
 
-(6) A törvény biztosítja, hogy a jelölés a megbízatási idő lejárta előtti
-választáshoz kellő időben, korábbi megüresedés esetén harminc napon belül
-megtörténjen. Az Országgyűlés a jelöléstől számított harminc napon belül
-szavaz. Minden eredménytelen szavazás után újabb harminc napon belül ismét
-szavaz. A szükséges többség tovább nem csökkenthető. A törvény
-távollét vagy megüresedés esetére biztosítja a feladatok folyamatos ellátását,
-a függetlenség csorbítása és a választási szabályok megváltoztatása nélkül.
+(6) A törvény biztosítja a jelölést a megbízatás lejárta előtt, korábbi
+megüresedés esetén pedig harminc napon belül, valamint a legfeljebb
+harmincnaponként megismételt szavazást az utód megválasztásáig. A szükséges
+többség háromötöd alá nem csökkenthető. A törvény távollét vagy megüresedés
+esetére biztosítja a feladatok folyamatos ellátását, a függetlenség csorbítása
+és a választási szabályok megváltoztatása nélkül.
 
 
 ### 85. cikk — A külön biztosok
@@ -1699,22 +1673,20 @@ kitűzi és közzéteszi az időpontot. Csak az érintett választott tisztsége
 megbízatása hosszabbodik meg, az utódok hivatalba lépéséig.
 
 (6) Ideiglenes különleges jogrend idején a Nemzeti Választási Bizottság
-legfeljebb tizenöt nappal elhalaszthatja a szavazást, ha közvetlen veszély miatt
-az biztonságosan nem bonyolítható le. Indokait közzéteszi, és a halasztást az
-érintett szavazásra korlátozza. A döntés kitűzi az új időpontot, legfeljebb tizenöt nappal az eredeti időpont után.
-Csak az érintett választott tisztségek megbízatása marad fenn, az ezen ütemezés szerint megválasztott utódok hivatalba lépéséig. Lényegében azonos okból a halasztást nem
-hosszabbíthatja meg. E halasztás nem indítja el az (5) bekezdés szerinti
-kilencvennapos időszakot.
+legfeljebb tizenöt nappal elhalaszthatja a szavazást, ha közvetlen veszély
+miatt az biztonságosan nem tartható meg. A döntés közzéteszi az indokokat, a
+halasztást az érintett szavazásra korlátozza, és tizenöt napon belüli új
+időpontot tűz ki. A halasztás lényegében azonos okból nem hosszabbítható meg,
+és nem indítja el az (5) bekezdés szerinti kilencvennapos időszakot.
 
-(7) Az Alkotmánybíróság hivatalból felülvizsgálja a (3) vagy (6) bekezdés szerinti döntést annak
-közzétételétől számított öt napon belül. A döntést
-felfüggesztheti, és elrendelheti a szabad és tisztességes szavazáshoz
-szükséges intézkedéseket. A halasztás megsemmisítésekor olyan ütemezést állapít
-meg, amely megfelelő felkészülést és a határozattól számított hatvan napon
-belüli szavazást biztosít. A megsemmisített halasztásra a kilencvennapos
-időszak nem alkalmazható. Az érintett megbízatások csak az Alkotmánybíróság által elrendelt ütemezés szerint megválasztott utódok hivatalba lépéséig maradnak fenn.
-Újabb halasztáshoz új indokok és a (3) bekezdés
-szerinti új döntés szükséges.
+(7) Az Alkotmánybíróság a (3) vagy (6) bekezdés szerinti döntést a
+közzétételtől számított öt napon belül hivatalból felülvizsgálja. A döntést
+felfüggesztheti, és elrendelheti a szabad és tisztességes szavazáshoz szükséges
+intézkedéseket. A halasztás megsemmisítésekor a határozattól számított hatvan
+napon belüli szavazást biztosító ütemezést állapít meg, az (5) bekezdés
+szerinti kilencvennapos időszak alkalmazása nélkül. A (6) és (7) bekezdés
+esetén az érintett megbízatások csak az így megállapított ütemezés szerint
+megválasztott utódok hivatalba lépéséig maradnak fenn.
 
 (8) A különleges jogrend idején hozott intézkedések annak megszűnésével
 hatályukat vesztik, kivéve, ha azokat törvény kifejezetten fenntartja.

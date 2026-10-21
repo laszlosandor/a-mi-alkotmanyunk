@@ -42,9 +42,21 @@ npm ci
 npm test
 npm run types
 npm run check
+npm run provision:prepare
 ```
 
 The tests use fake services and `.invalid` addresses; they send no email.
+`npm run provision:prepare` writes the gitignored deployment configuration
+(`../../private/wrangler.feedback.deploy.json`) that locks the `send_email`
+binding's `destination_address` to the private recipient in
+`../../private/feedback-delivery.json` and runs a dry-run bundle check.
+To authenticate with Cloudflare and wire up the Turnstile widget, Email Routing
+destination verification, restricted Worker deploy, Worker secrets, and Pages
+service binding in one step, run:
+
+```sh
+npm run provision
+```
 The dry run validates packaging, not Cloudflare account setup. Generated runtime
 types match the compatibility date; they are ignored. Local email emulation
 must remain local; never enable a remote email binding during routine tests.

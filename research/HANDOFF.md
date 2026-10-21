@@ -1,69 +1,50 @@
 # HANDOFF
 
-Current state and next actions, updated **2026-09-17**. Historical records live
+Current state and next actions, updated **2026-10-21**. Historical records live
 in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS.md).
 
 ## Release state
 
-The owner approved a **media discussion release**, with no deadline. The
-September implementation is on `codex/media-launch-refresh`, from `5f3e77d`.
-It has not been pushed, deployed, submitted to an outlet or posted publicly.
-The existing production website remains unchanged.
+The public discussion draft is live on `https://amialkotmanyunk.hu/` and pushed
+to `main`. László Sándor has editorial authority. English is the initial
+baseline; Hungarian-only contributions are welcome and accepted changes are
+reconciled both ways. GitHub is primary. The fallback recipient exists only in
+ignored private configuration; never publish it in code, documentation or build
+output.
 
-László Sándor has editorial authority. English is the initial baseline;
-Hungarian-only contributions are welcome and accepted changes are reconciled
-both ways. GitHub is primary. The fallback recipient exists only in ignored
-private configuration; never publish it in code, documentation or build output.
-
-## Completed locally
+## Completed
 
 - Targeted evidence reproduction and errata, with the historical dossiers
   preserved. Source corrections integrated; the dated baseline inventory remains
   distinguishable from the current 236-entry/24-identifier inventory.
-- Paired substantive and translation repairs E1–E9, shared scaffolding,
-  generated prompts, both masters and the Hungarian companion synchronized.
-  Final scenario reviews include all seven adversarial perspectives; the three
-  last lifecycle defects were repaired and rechecked in both languages.
-- All 102 paired source versions recorded. Full mechanical consistency passes;
-  17 Python tests, 11 CI-label tests and 13 feedback tests pass. Eleven targeted
-  statistical checks pass. These are bounded checks, not native legal approval.
-- Editorial/contribution rules, issue forms, public explanations, open policy
-  choices, debate map and later adoption-work matrix updated.
-- Astro 7.3.2/Node 24 site: bilingual search and standalone English counterparts,
-  native reader/accessibility improvements and 213-page build. Elena assessed;
-  no demonstrated benefit from introducing it for the current controls.
-- Native Hungarian suggestion form replaces Tally. Local validation, failure,
-  consent and acceptance states tested; actual public-test widget success and
-  failure copy visually checked in Hungarian. **Disabled by default**.
-- Private Qubit drafts at three lengths and two social variants prepared and
-  checked against the discussion draft. The “+1” is an available contribution
-  to the nine-step process, which already includes public revision. Pozsár-
-  Szentmiklósy's full subscriber article was not available; only its introduction
-  was reviewed. Do not claim otherwise.
-
-See [release verification](reviews/release-verification-2026-09-17.md) for
-exact fingerprints and limits, and [implementation record](reviews/media-release-implementation.md).
+- Paired substantive and translation repairs E1–E9, followed by the October
+  style-tightening pass across Articles 42, 48, 54, 57, 63, 67, 83, 84 and 91
+  (removing statutory bloat while preserving all anti-capture safeguards).
+  Shared scaffolding, generated prompts, both masters (`constitution.md`,
+  `alkotmany.md`) and the Hungarian companion (`kozertheto-kiadas.md`) are
+  synchronized.
+- All 102 paired source versions recorded in `research/bilingual-revisions.json`.
+  Full mechanical consistency passes (11 layers); 17 Python tests, 11 CI-label
+  tests and 14 feedback Worker tests pass.
+- Refreshed Hungarian public guides (`README.md`, `CONTRIBUTING.md`,
+  `SZERKESZTES.md`, `VITAKERDESEK.md`, `kozertheto-kiadas.md`) and website copy
+  (`/modszertan/`, `/en/methodology/`, `/reszvetel/`, `/` and `/en/`) to blend
+  warm, plain-language Hungarian with accurate September/October institutional
+  detail.
+- Astro 7.3.2/Node 24 site: 214-page clean build, Preamble-first landing page,
+  in-place global and per-article language toggles, bilingual search and
+  standalone English counterparts (including `/en/methodology/`).
+- Cloudflare Turnstile widget (`amialkotmanyunk.hu`), Email Routing destination
+  verification (`verified: true`), restricted private Worker
+  `ami-alkotmanyunk-feedback` (`send_email.destination_address` locked via
+  ignored config, `FEEDBACK_ENABLED=true`), Worker secrets and Pages `FEEDBACK`
+  service binding + `NODE_VERSION=24` + `PUBLIC_FEEDBACK_ENABLED=true` wired on
+  `a-mi-alkotmanyunk` via `workers/feedback/scripts/provision.mjs`.
 
 ## Next actions
 
-1. Owner reviews the concrete local release and chooses a media version. Native
-   constitutional-law review and Hungarian prose proofreading remain scheduled
-   by the owner; retain hu-v2/hu-v3, not hu-final.
-2. Restore appropriate Cloudflare access for Email Service/Turnstile reads.
-   The current connection returns authentication errors for those services.
-   Standing authority permits development/deployment writes, **not DNS/security
-   writes**. The specific request to create one Turnstile widget is unanswered;
-   do not treat continuation as an expanded permission grant.
-3. Complete [the feedback runbook](../workers/feedback/README.md): restricted
-   private email binding, actual verified destination/sender, required widget
-   exception, owner-adopted handling policy, real Hungarian widget states and
-   inbox/replay/outage checks. No email or production form has been tested yet.
-   Keep the form closed and its contribution link hidden until these pass.
-4. After release review, configure Node 24 on the existing Pages project and
-   verify a deployment preview, including edge headers, true 404s, language
-   links, search and contribution paths. Local QA does not certify those checks.
-   Publish the discussion draft and any enabled form only when ready; then pin
-   the actual release identifier in private media notes before outlet submission.
+1. Native constitutional-law review and Hungarian legal-prose proofreading
+   remain scheduled by the owner; retain `hu-v2`/`hu-v3` until completed.
 
 ## Later milestone / standing constraints
 

@@ -122,14 +122,15 @@ dates.
 
 (5) Only a jurist of high standing may be elected as a justice.
 
-(6) A justice whose term expires continues in office until the successor
-takes office, unless the justice resigns or is lawfully removed. Once one year has elapsed since the term expired or an earlier vacancy arose,
-election requires a majority of three-fifths of all the members of the National
-Assembly. Continued service by the incumbent does not postpone that date. The reduced
-threshold applies until a successor takes office.
+(6) A justice whose term expires continues in office until a successor takes
+office, unless resigning or lawfully removed. If no successor is elected within
+one year after the term expires or an earlier vacancy arises, election requires
+a majority of three-fifths of all the members of the National Assembly until a
+successor takes office. Continued service by the incumbent does not postpone
+that one-year period.
 
-(7) The law provides for nominations in time for an election before the term
-expires, and within thirty days of an earlier vacancy. The National Assembly
-votes within thirty days of nomination and, after each unsuccessful vote,
-within a further thirty days. The required majority is not reduced further.
+(7) The law provides for nominations before the term expires, or within thirty
+days of an earlier vacancy, and for votes at intervals of at most thirty days
+until a successor is elected. The required majority may not be reduced below
+three-fifths.
 ````

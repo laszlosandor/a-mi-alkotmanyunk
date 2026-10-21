@@ -29,25 +29,21 @@ the previous Prime Minister's mandate ends and the successor takes office.
 support of at least one-fifth of all the members of the National Assembly.
 The Speaker holds the vote no earlier than forty-eight hours and no later than
 seven days after filing. The motion remains pending until the vote or its
-withdrawal, subject to paragraph (6).
+withdrawal, subject to paragraph (5).
 
 (3) The Prime Minister may ask the National Assembly for a vote of confidence.
 The Speaker holds it within seven days, with at least forty-eight hours' notice.
 Confidence requires a majority of all the members.
 
-(4) Refusal of confidence makes the Government a caretaker under Article 54.
-The formation period under that Article starts on the day confidence is refused.
-The Assembly has at least fourteen days to elect a successor before any
-dissolution on this ground. A further refusal during an existing formation
-period does not restart or extend that period, or reopen the dissolution
-window under paragraph (5).
+(4) Upon refusal of confidence, the Government continues as a caretaker and the
+formation period under Article 54 begins. If the National Assembly does not
+elect a successor within fourteen days, the President may dissolve the National
+Assembly within the next seven days, subject to Article 47; otherwise the
+formation procedure under Article 54 continues. A further refusal of confidence
+during an existing formation period does not restart that period or reopen the
+dissolution window.
 
-(5) If no successor is elected, the President may dissolve the Assembly within
-the next seven days, subject to Article 47. That discretionary power then
-expires; the formation procedure under Article 54 continues if no dissolution
-occurs.
-
-(6) For Article 47, a motion bars dissolution until its decision or withdrawal,
-but for at most seven days. That period starts when a valid motion and a
-constitutional ground for dissolution first coexist. Later motions do not
-restart or extend the period.
+(5) Under Article 47, a pending motion of no confidence bars dissolution until
+voted on or withdrawn, for at most seven days from when a valid motion and a
+ground for dissolution first coexist. Subsequent motions do not extend or
+restart that bar.

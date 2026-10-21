@@ -9,7 +9,7 @@ const units = await getUnits();
 // initial viewport); everything below defers layout until scrolled near.
 const EAGER = 3;
 ---
-<Base title="A teljes szöveg — A Mi Alkotmányunk" altPath="/en/constitution" showTocToggle={true}>
+<Base title="A teljes szöveg — A Mi Alkotmányunk" altPath="/en/constitution" showTocToggle={true} langUnits={true}>
   <div class="layout">
     <Spine units={units} />
     <main id="szoveg" tabindex="-1" class="reader">

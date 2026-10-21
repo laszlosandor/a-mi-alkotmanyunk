@@ -30,27 +30,24 @@ Article 55.
 (2) The Speaker holds a vote within seven days of nomination. A candidate is
 elected by a majority of all the members and takes office upon election.
 
-(3) After an unsuccessful vote, the President proposes a candidate within
-seven days; paragraph (2) applies again. After the first failure, or a missed
-presidential nomination deadline, one-fifth of all members may also nominate a
-candidate. The Speaker provides at least three voting opportunities, no later
-than the fourteenth, twenty-eighth and forty-second days of the formation period.
-Each requires at least forty-eight hours' notice. An opportunity counts despite
-an absent quorum or a missed nomination deadline.
+(3) After an unsuccessful vote, the President proposes a candidate within seven
+days, and paragraph (2) applies again. After the first unsuccessful vote or a
+missed presidential nomination deadline, one-fifth of all the members may also
+nominate a candidate. The Speaker ensures at least three opportunities to vote
+during the formation period.
 
-(4) If no candidate is elected within sixty days from the start of formation,
-the President dissolves the Assembly within five days, unless a Prime Minister
-has been elected before dissolution. A law in force before
-formation begins may shorten the period, but not below forty-five days.
-Failure to nominate, a withdrawn candidacy, or failure to hold a vote does not
-restart or extend that period.
+(4) If no Prime Minister is elected within sixty days from the start of
+formation, the President dissolves the National Assembly within five days,
+unless a Prime Minister is elected before dissolution. A law in force before
+formation begins may shorten that period, but not below forty-five days. A
+missed nomination, withdrawn candidacy, or missed vote does not restart or
+extend the period.
 
 (5) During a state of exception, the formation period pauses only while the
-danger prevents the Assembly from meeting. It resumes when the Assembly can meet;
-nomination and voting deadlines resume with it. The duty to dissolve is suspended
-throughout the state of exception. The other bars in Article 47 also apply. A duty to dissolve that
-has already arisen shall be performed within five days after the bar ends,
-unless a Prime Minister has been elected.
+danger prevents the National Assembly from meeting, and the duty to dissolve is
+suspended. The other bars in Article 47 also apply. A duty to dissolve that has
+already arisen shall be performed within five days after the bar ends, unless a
+Prime Minister has been elected.
 
 (6) The outgoing Government conducts only the ordinary affairs of administration
 until the new Prime Minister takes office. Outgoing Ministers then continue

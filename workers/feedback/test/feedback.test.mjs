@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { handleFeedback, validate, emailText } from '../src/index.js';
 import { onRequest } from '../../../site/functions/api/javaslat.js';
+import { buildRestrictedWranglerConfig } from '../scripts/provision.mjs';
 
 const input = () => ({ article: '13. cikk', suggestion: 'Pontosítsuk a rendelkezés hatályát.', replacement: '', name: '', email: '', publication: 'private', privacyConsent: true, website: '', turnstileToken: 'valid-test-token' });
 function context() {
@@ -107,4 +108,12 @@ test('Pages proxy uses its private service binding and returns Hungarian failure
   const response = await onRequest({ request: r, env: { FEEDBACK: { fetch: async value => { forwarded = value; return Response.json({ ok: true, reference: 'test' }); } } } });
   assert.equal(forwarded, r); assert.equal(response.status, 200);
   const missing = await onRequest({ request: request(), env: {} }); assert.equal(missing.status, 503); assert.match(await missing.text(), /küldés/);
+});
+
+test('restricted deployment config locks send_email destination_address and rejects invalid recipients', () => {
+  const cfg = buildRestrictedWranglerConfig('editor@example.invalid', true);
+  assert.equal(cfg.send_email[0].destination_address, 'editor@example.invalid');
+  assert.equal(cfg.vars.FEEDBACK_ENABLED, 'true');
+  assert.equal(cfg.workers_dev, false);
+  assert.throws(() => buildRestrictedWranglerConfig(''));
 });

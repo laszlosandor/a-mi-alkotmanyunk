@@ -42,17 +42,13 @@ National Assembly. The text of the oath is set out in law.
 powers and duties of the President by Article 50.
 
 (6) The Speaker begins the election between sixty and thirty days before the
-President's term expires. If the office becomes vacant earlier, the first ballot
-takes place within fifteen days of the vacancy.
+President's term expires, or within fifteen days of an earlier vacancy.
 
-(7) A President elected before normal expiry takes the oath before that expiry.
-The President-elect takes office when the preceding term ends, or upon taking
-the oath if later. After a vacancy or delayed
-election, the President-elect takes the oath and assumes office within seven
-days of election. The Speaker provides an opportunity to take the oath within
-the applicable period. A missed oath deadline voids the election only if the President-elect had
-an opportunity to take the oath. If the Assembly provided no opportunity,
-the President-elect takes the oath before the Constitutional Court within seven
-days of that deadline. The Court shall provide an opportunity within that period.
-Failure to take the oath voids the election only if that opportunity was provided.
-After a void election, a new first ballot takes place within fifteen days.
+(7) A President elected before the preceding term expires takes the oath before
+that expiry and assumes office when the preceding term ends. After a vacancy or
+delayed election, the President-elect takes the oath and assumes office within
+seven days of election. If the National Assembly does not provide an
+opportunity to take the oath within the applicable period, the President-elect
+takes the oath before the Constitutional Court within a further seven days.
+Failure to take the oath voids the election only where an opportunity was
+provided, and a new election begins within fifteen days.

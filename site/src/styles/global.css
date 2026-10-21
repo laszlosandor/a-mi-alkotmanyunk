@@ -210,6 +210,7 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 }
 /* JS-only controls stay out of the way for no-JS readers. */
 html:not(.js) .toc-toggle,
+html:not(.js) .lang-all,
 html:not(.js) .colophon .lang { display: none; }
 .spine .part-label {
   text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.7rem;

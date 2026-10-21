@@ -50,22 +50,20 @@ kitűzi és közzéteszi az időpontot. Csak az érintett választott tisztsége
 megbízatása hosszabbodik meg, az utódok hivatalba lépéséig.
 
 (6) Ideiglenes különleges jogrend idején a Nemzeti Választási Bizottság
-legfeljebb tizenöt nappal elhalaszthatja a szavazást, ha közvetlen veszély miatt
-az biztonságosan nem bonyolítható le. Indokait közzéteszi, és a halasztást az
-érintett szavazásra korlátozza. A döntés kitűzi az új időpontot, legfeljebb tizenöt nappal az eredeti időpont után.
-Csak az érintett választott tisztségek megbízatása marad fenn, az ezen ütemezés szerint megválasztott utódok hivatalba lépéséig. Lényegében azonos okból a halasztást nem
-hosszabbíthatja meg. E halasztás nem indítja el az (5) bekezdés szerinti
-kilencvennapos időszakot.
+legfeljebb tizenöt nappal elhalaszthatja a szavazást, ha közvetlen veszély
+miatt az biztonságosan nem tartható meg. A döntés közzéteszi az indokokat, a
+halasztást az érintett szavazásra korlátozza, és tizenöt napon belüli új
+időpontot tűz ki. A halasztás lényegében azonos okból nem hosszabbítható meg,
+és nem indítja el az (5) bekezdés szerinti kilencvennapos időszakot.
 
-(7) Az Alkotmánybíróság hivatalból felülvizsgálja a (3) vagy (6) bekezdés szerinti döntést annak
-közzétételétől számított öt napon belül. A döntést
-felfüggesztheti, és elrendelheti a szabad és tisztességes szavazáshoz
-szükséges intézkedéseket. A halasztás megsemmisítésekor olyan ütemezést állapít
-meg, amely megfelelő felkészülést és a határozattól számított hatvan napon
-belüli szavazást biztosít. A megsemmisített halasztásra a kilencvennapos
-időszak nem alkalmazható. Az érintett megbízatások csak az Alkotmánybíróság által elrendelt ütemezés szerint megválasztott utódok hivatalba lépéséig maradnak fenn.
-Újabb halasztáshoz új indokok és a (3) bekezdés
-szerinti új döntés szükséges.
+(7) Az Alkotmánybíróság a (3) vagy (6) bekezdés szerinti döntést a
+közzétételtől számított öt napon belül hivatalból felülvizsgálja. A döntést
+felfüggesztheti, és elrendelheti a szabad és tisztességes szavazáshoz szükséges
+intézkedéseket. A halasztás megsemmisítésekor a határozattól számított hatvan
+napon belüli szavazást biztosító ütemezést állapít meg, az (5) bekezdés
+szerinti kilencvennapos időszak alkalmazása nélkül. A (6) és (7) bekezdés
+esetén az érintett megbízatások csak az így megállapított ütemezés szerint
+megválasztott utódok hivatalba lépéséig maradnak fenn.
 
 (8) A különleges jogrend idején hozott intézkedések annak megszűnésével
 hatályukat vesztik, kivéve, ha azokat törvény kifejezetten fenntartja.

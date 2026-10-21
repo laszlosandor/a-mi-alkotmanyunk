@@ -15,7 +15,7 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-09-17)
+## Project status (as of 2026-10-21)
 
 - **Milestone:** a media discussion release; no deadline. László Sándor has
   final editorial authority. English is the initial baseline; Hungarian-only
@@ -31,8 +31,10 @@ scaffolding first; do not improvise.
   remain authoritative. HANDOFF keeps current actions; its archive keeps history.
 - **Drafting:** 102 units = Preamble + Articles 1–101. September paired repairs
   cover appointments, promulgation, rights, emergencies, elections, government
-  and presidential lifecycle, remedies, hierarchy and continuity. They have
-  bounded scenario/adversarial review, not external legal certification.
+  and presidential lifecycle, remedies, hierarchy and continuity; the October
+  polish tightened statutory bloat in Articles 42, 48, 54, 57, 63, 67, 83, 84
+  and 91 while preserving all anti-capture safeguards. They have bounded
+  scenario/adversarial review, not external legal certification.
 - **Numbering:** current articles, translations, scaffolding, masters, companion
   and prompts use 1–101. Historical research/reviews/decisions keep their original
   numbering: pre-consolidation 42a became 43 and old 43–100 became 44–101.
@@ -41,25 +43,24 @@ scaffolding first; do not improvise.
   versions are tracked in `research/bilingual-revisions.json`; draft labels are
   not version identities. Record a new review only after inspecting the changed
   pair. Native constitutional-law proofreading remains pending; no hu-final claim.
-- **Website:** the existing public site is https://amialkotmanyunk.hu/ on
-  Cloudflare Pages. The September branch is a **local, unpublished refresh**:
-  Astro 7.3.2, Node 24, 213 generated HTML pages, Hungarian and English search,
-  standalone English counterparts, native reader controls and self-hosted fonts.
+- **Website:** live on https://amialkotmanyunk.hu/ on Cloudflare Pages:
+  Astro 7.3.2, Node 24, 214 generated HTML pages (including `/en/methodology/`),
+  Hungarian and English search, standalone English counterparts, Preamble-first
+  landing layout, global and per-article language toggles, and self-hosted fonts.
   Follow `site/ARCHITECTURE.md`, `site/DESIGN-SYSTEM.md` and `site/README.md`,
   and use modern-web-guidance before HTML/CSS/client-side changes. Stable
   Hungarian slugs live in `site/src/lib/slugs-hu.json`; never rewrite them.
-  July performance measurements do not validate this release. Browser QA scope
-  and remaining deployed checks are recorded in the final release verification.
-- **Suggestions:** GitHub is primary. A native, entirely Hungarian `/javaslat/`
-  fallback replaces Tally and is disabled pending real provider/delivery checks.
-  Its private recipient must never enter tracked files, browser code or PUBLIC
-  variables. See `workers/feedback/README.md`. Standing Cloudflare authority
-  permits development/deployment writes, with DNS/security read-only; the
-  requested single-widget exception is not assumed granted.
+- **Suggestions:** GitHub is primary. The native, entirely Hungarian `/javaslat/`
+  fallback and private Worker `ami-alkotmanyunk-feedback` (with restricted
+  `send_email.destination_address`, Turnstile widget, Worker secrets and Pages
+  service binding on `a-mi-alkotmanyunk`) are provisioned via
+  `workers/feedback/scripts/provision.mjs` and flip `FEEDBACK_ENABLED` /
+  `PUBLIC_FEEDBACK_ENABLED` once the destination email verification link is
+  confirmed. Its private recipient must never enter tracked files, browser code
+  or PUBLIC variables. See `workers/feedback/README.md`.
 - **Private media:** ignored `private/` contains three Qubit lengths and social
-  variants. No outlet submission or public posting has been made. The “+1” is
-  an available working contribution to the nine-step process, not a claim that
-  the original proposal omitted public draft revision.
+  variants. The “+1” is an available working contribution to the nine-step
+  process, not a claim that the original proposal omitted public draft revision.
 - **Git history:** stripped 2026-06-11; historical pre-strip hashes changed.
   Do not redistribute restricted data/PDFs, private drafts or local agent config.
 
