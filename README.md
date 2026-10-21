@@ -1,84 +1,99 @@
 # A mi alkotmányunk
 
-**Nyilvános, javítható alkotmánytervezet.** Olvasd a
-[honlapon](https://amialkotmanyunk.hu/), vagy kezdd a
-[közérthető kísérőszöveggel](kozertheto-kiadas.md).
+**Nyilvános, közösen javítható alkotmánytervezet.** Olvasd a
+[honlapon](https://amialkotmanyunk.hu/), böngészd a
+[teljes magyar szöveget](alkotmany.md), vagy kezdd a
+[közérthető kiadással](kozertheto-kiadas.md).
 
-A preambulum és a 101 cikk egy lehetséges magyar alkotmányt vázol fel.
-A cél most a nyilvános vita: konkrét mondatokon lehessen megmutatni,
-mitől működne jobban, vagy hol adna alkalmat visszaélésre.
-Ez civil szövegjavaslat; nincs alkotmányozói felhatalmazása, és nem hatályos jog.
+Ez a projekt egy teljes, vitára bocsátott magyar alkotmánytervezetet ad közre:
+preambulumot és 101 cikket, magyarul és angolul. Nem csodaszer, nincs mögötte
+alkotmányozói felhatalmazás, és nem hatályos jog. Arra való, hogy a közös
+gondolkodás végre konkrét mondatokból indulhasson ki: hol pontos a szöveg,
+mitől működne jobban, és hol hagyna kiskaput a hatalommal való visszaélésre.
 
 ## Mire épül?
 
-A tervezet polgári közösségként tekint Magyarországra. Az egyenlő jogokat,
-a parlamentáris demokráciát, a hatalom ellenőrzését és az EU-tagsággal
-összeegyeztethető szabályokat tartja szem előtt. Ezek vállalt szerkesztői
-kiindulópontok. A konkrét megoldásokról lehet vitázni.
-
-A [kutatási terv](research/PLAN.md) ötven ország alkotmányát rangsorolta
-lehetséges forrásként, az EU-tagállamokat előnyben részesítve. A ténylegesen
-felhasznált rendelkezéseket a [forrásjegyzék](SOURCES.md) és a
-[témakutatások](research/topics/) mutatják meg. A rangsor nem minőségi
-bizonyítvány, és nem jelenti mind az ötven szöveg teljes feldolgozását.
-
-A Constitute Project alkotmányszövegei és a Comparative Constitutions
-Project kódolt adatai segítették az összehasonlítást. Egy szabály gyakorisága
-vagy fennmaradása önmagában nem bizonyítja, hogy jól működik. Az
-újraellenőrizhető állításokat és a korlátokat külön dokumentáljuk.
-Az EU-joggal és a megőrzendő magyar joggal való összhang vizsgálati
-követelmény; teljes körű jogi megfelelőségi vizsgálat még nem készült.
-
-A kutatásban, szövegezésben, fordításban és honlapépítésben mesterséges
-intelligencia segített: az első változat Claude Code-dal, a későbbi
-ellenőrzés és javítás Codexszel készült. A modellek tévedhetnek, és nem
-pártatlan döntőbírák. A [döntésnapló](research/DECISIONS.md) rögzíti a
-lényeges választásokat. A különböző szerepekből végzett gépi bírálat
-nem független szakértői vélemény. Az automatikus ellenőrzés pedig nem
-igazolja a magyar és angol mondatok jogi egyenértékűségét.
+- **Vállalt alapelvekre.** A tervezet polgári közösségként tekint Magyarországra:
+  az összetartozás alapja a közös állampolgárság és az itt élők jogegyenlősége,
+  nem a származás vagy a vallás. Parlamentáris demokráciából, erős alapjogi
+  védelemből, egymást ellensúlyozó intézményekből és az európai uniós tagságból
+  indul ki. Ezek tudatos szerkesztői választások, amelyeknek a részleteiről
+  érdemes és kell is vitázni.
+- **Összehasonlító kutatásra és adatokra.** A [kutatási terv](research/PLAN.md)
+  ötven demokratikus ország alkotmányát rangsorolta lehetséges mintaként,
+  az EU-tagállamokat előnyben részesítve. A szövegek összevetéséhez a
+  [Constitute Project](https://www.constituteproject.org) gyűjteményét és a
+  [Comparative Constitutions Project](https://comparativeconstitutionsproject.org)
+  adatbázisait használtuk. Minden cikknél látható, mely külföldi rendelkezésekből
+  és milyen magyar alkotmányos tapasztalatból merít ([forrásjegyzék](SOURCES.md),
+  [témadossziék](research/topics/)). Egy szabály elterjedtsége vagy tartóssága
+  hasznos támpont, de önmagában még nem bizonyítja, hogy Magyarországon is
+  ugyanúgy működne; a statisztikai hátteret és korlátokat külön is
+  [dokumentáljuk](research/reviews/evidence-errata-2026-09-14.md).
+- **Mesterséges intelligenciára és nyílt naplózásra.** A kutatást, az első
+  szövegváltozatot, a fordítást és a honlapot a Claude Code nevű eszközzel,
+  a második körös hibakeresést és pontosítást a Codexszel készítettük,
+  végig emberi irányítás mellett. Minden nem magától értetődő választást
+  nyilvános [döntésnapló](research/DECISIONS.md) rögzít. A gépi segítség és a
+  hét különböző szemszögből (alkotmányjogász, hatalomtechnikus, ellenzéki
+  vezető, állampolgár, Velencei Bizottság, közgazdász, történész) lefuttatott
+  modellbírálat sok hibát kiszűrt, de nem helyettesíti a független alkotmányjogi,
+  uniós jogi és anyanyelvi szakértői lektorálást.
 
 ## Hogyan szólhatsz bele?
 
-1. **Válassz egy cikket, és mondd el, mit változtatnál, miért.** A
-   [magyar GitHub-űrlapok](https://github.com/laszlosandor/a-mi-alkotmanyunk/issues/new/choose)
-   javaslatot, kérdést és hibajelzést is fogadnak. Beküldéshez GitHub-fiók kell;
-   olvasáshoz nem.
-2. **Ha kész szöveged van, javítást is küldhetsz.** A
-   [közreműködési útmutató](CONTRIBUTING.md) segít. Egyetlen nyelven is
-   elég javaslatot tenni; az elfogadott változás másik nyelvét a szerkesztők egyeztetik.
-3. **Kövesd a vitát, vagy add tovább a cikk linkjét.** Az elérhető
-   beküldési lehetőségeket mindig a
-   [részvételi oldal](https://amialkotmanyunk.hu/reszvetel/) mutatja.
+Három út áll előtted, mindegyik közvetlenül a böngészőből:
 
-A karbantartott változat szerkesztője **Sándor László**. A beérkező
-javaslatok nem változtatják meg automatikusan a szöveget. Az érdemi
-elfogadott, elutasított vagy későbbre tett javaslatok indoklása a nyilvános
-vitához kapcsolódik. A [szerkesztési rend](SZERKESZTES.md) leírja, ki dönt,
-hogyan egyeztetjük a nyelveket, és mit jelent egy ellenőrzött kiadás.
+1. **Válassz egy cikket, és írd le, min változtatnál.** A
+   [magyar nyelvű GitHub-űrlapokon](https://github.com/laszlosandor/a-mi-alkotmanyunk/issues/new/choose)
+   konkrét szövegjavaslatot, általános észrevételt vagy hibajelzést is
+   beküldhetsz. Nem kell hozzá sem jogi végzettség, sem programozói tudás
+   (a beküldéshez egy ingyenes GitHub-fiók szükséges, az olvasáshoz az sem).
+2. **Javítsd közvetlenül a szöveget.** Ha kész megfogalmazásod van, a
+   [közreműködési útmutató](CONTRIBUTING.md) lépésről lépésre megmutatja,
+   hogyan nyithatsz módosítási javaslatot (pull requestet). Elég egyetlen
+   nyelven dolgoznod: az elfogadott változtatást a másik nyelvi változatba is
+   átvezetjük.
+3. **Kapcsolódj be a vitába, vagy add tovább.** Nézd meg a
+   [nyitott vitakérdéseket](VITAKERDESEK.md) — például a választási rendszer
+   arányosságáról, a mentelmi jogról, a kinevezési patthelyzetek feloldásáról
+   vagy az EU-tagság garanciáiról —, és kövesd az érveket az
+   [Issues](https://github.com/laszlosandor/a-mi-alkotmanyunk/issues) fülön
+   vagy a [részvételi oldalon](https://amialkotmanyunk.hu/reszvetel/).
 
-## Mit találsz a tárban?
+A karbantartott kiadás felelős szerkesztője **Sándor László**. A beérkező
+javaslatok nem írják át automatikusan a tervezetet: minden érdemi javaslatról
+nyilvános indoklással születik döntés. A részleteket a
+[szerkesztési rend](SZERKESZTES.md) ismerteti.
 
-| Fájl, mappa | Tartalom |
+## Mit találsz itt?
+
+| Fájl / mappa | Tartalom |
 |---|---|
-| [alkotmany.md](alkotmany.md) | A teljes magyar tervezet |
-| [constitution.md](constitution.md) | Az angol munkaszöveg |
-| [kozertheto-kiadas.md](kozertheto-kiadas.md) | Magyarázat a tervezethez |
-| `translation/`, `articles/` | A magyar és angol cikkek; ezeket szerkesztjük |
-| `research/` | Közzétehető kutatás, döntésnapló, fogalomtár és felülvizsgálatok |
-| [SOURCES.md](SOURCES.md) | A cikkekben megjelölt források |
-| [research/HANDOFF.md](research/HANDOFF.md) | Munkaállapot és hátralévő ellenőrzések |
-| [site/README.md](site/README.md) | A honlap fejlesztési és kiadási útmutatója |
+| [`alkotmany.md`](alkotmany.md) | A teljes magyar alkotmánytervezet egyben |
+| [`kozertheto-kiadas.md`](kozertheto-kiadas.md) | Közérthető kiadás: mit jelentenek a szabályok a gyakorlatban |
+| [`constitution.md`](constitution.md) | A teljes angol munkaszöveg |
+| `translation/` · `articles/` | A magyar és angol szöveg cikkenként — itt érdemes javítani |
+| [`VITAKERDESEK.md`](VITAKERDESEK.md) | Tudatos dilemmák és nyitott alkotmányos vitapontok |
+| [`SZERKESZTES.md`](SZERKESZTES.md) | Hogyan bíráljuk el a javaslatokat és hogyan tartjuk szinkronban a két nyelvet |
+| [`SOURCES.md`](SOURCES.md) | Mely külföldi alkotmányokból merítettünk, cikkre pontosan |
+| `research/` | Kutatási terv, témadossziék, fogalomtár, stíluskalauz, döntésnapló és ellenőrzések |
+| [`research/HANDOFF.md`](research/HANDOFF.md) | A projekt aktuális munkaállapota és a hátralévő feladatok |
+| [`site/`](site/README.md) | Az [amialkotmanyunk.hu](https://amialkotmanyunk.hu/) honlap forráskódja és dokumentációja |
 
-A magyar szöveg végleges anyanyelvi jogi lektorálása még hátravan.
-Az elfogadás jogi útja és a teljes átmeneti törvénycsomag külön feladat.
-Az olvasottság vagy a hozzászólások száma nem igazol társadalmi támogatottságot.
+A tervezet az új Alkotmány szövegére tesz javaslatot; az elfogadás jogi útja
+és a részletes átmeneti törvénycsomag kidolgozása külön feladat.
 
-## Felhasználás
+## Licenc és felhasználás
 
-A saját szövegek **CC BY-SA 4.0**, a programkód **MIT** licencű.
-A másoktól származó idézetek, adatok és betűtípusok külön feltételeit a
-[LICENSE](LICENSE) és a forrásjelölések adják meg. Egyes kutatási adatok
-és tanulmányok nem terjeszthetők a tárral; ezek nem nyilvánosak.
+A projekt saját szövegei (magyar és angol) **CC BY-SA 4.0**, a szkriptek és a
+honlap kódja **MIT** licenc alatt állnak — szabadon másolhatók, idézhetők és
+továbbfejleszthetők a [LICENSE](LICENSE) feltételei szerint. A Constitute
+Projectből és a Comparative Constitutions Projectből származó idézetekre és
+adatokra a **CC BY-NC 3.0** licenc vonatkozik; egyes háttéradatbázisok és
+szakcikkek szerzői jogi okokból nem terjeszthetők a tárhelyen.
 
-A [vitára érdemes választások](VITAKERDESEK.md) között megtalálod a választási
-arányosság, a mentelmi jog, a kinevezési patthelyzet és az EU-tagság kérdéseit.
+---
+
+*Ez a projekt senki megbízásából nem készül, és egyetlen párt vagy szervezet
+nevében sem beszél. Célja, hogy legyen min közösen gondolkodni.*
