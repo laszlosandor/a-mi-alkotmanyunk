@@ -20,8 +20,6 @@ from collections import Counter
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
-import pandas as pd
-
 ROOT = Path(__file__).resolve().parent.parent
 CSV = ROOT / "data/characteristics/ccpcnc_v5.csv"
 EXTRACT = ROOT / "research/country-weights-extract.csv"
@@ -95,29 +93,39 @@ def digest(path):
     return result.hexdigest()
 
 
-def weight_sum(frame):
+def parse_num(val):
+    if val is None or val == "":
+        return None
+    try:
+        f = float(val)
+        return int(f) if f == int(f) else f
+    except ValueError:
+        return None
+
+
+def weight_sum(records):
     # Decimal preserves the published three-decimal editorial weights exactly.
-    return sum((Decimal(str(value)) for value in frame["score"]), Decimal(0))
+    return sum((Decimal(str(row["score"])) for row in records), Decimal(0))
 
 
-def code_distribution(frame, column):
-    values = pd.to_numeric(frame[column], errors="coerce")
+def code_distribution(records, column):
+    parsed = [(row, parse_num(row.get(column))) for row in records]
+    unique_vals = sorted({val for _, val in parsed if val is not None})
     result = {}
-    for value in sorted(values.dropna().unique()):
-        subset = frame.loc[values.eq(value)]
-        result[str(int(value)) if value == int(value) else str(value)] = {
-            "n": len(subset), "weight": str(weight_sum(subset))}
-    if values.isna().any():
-        subset = frame.loc[values.isna()]
-        result["missing"] = {"n": len(subset), "weight": str(weight_sum(subset))}
+    for value in unique_vals:
+        subset = [row for row, val in parsed if val == value]
+        key = str(int(value)) if isinstance(value, int) or value == int(value) else str(value)
+        result[key] = {"n": len(subset), "weight": str(weight_sum(subset))}
+    missing = [row for row, val in parsed if val is None]
+    if missing:
+        result["missing"] = {"n": len(missing), "weight": str(weight_sum(missing))}
     return result
 
 
-def check_claim(frame, claim):
+def check_claim(records, claim):
     label, column, value, expected, pool, source = claim
-    denominator = frame if pool == "EU-26" else frame.loc[frame["judcrts_2"].eq(1)]
-    series = pd.to_numeric(denominator[column], errors="coerce")
-    numerator = denominator.loc[series.eq(value)]
+    denominator = records if pool == "EU-26" else [r for r in records if parse_num(r.get("judcrts_2")) == 1]
+    numerator = [r for r in denominator if parse_num(r.get(column)) == value]
     numerator_weight, denominator_weight = weight_sum(numerator), weight_sum(denominator)
     derived = Decimal(100) * numerator_weight / denominator_weight
     target = Decimal(expected)
@@ -125,7 +133,7 @@ def check_claim(frame, claim):
     eligibility = None
     if column in ELIGIBILITY:
         gate, answer = ELIGIBILITY[column]
-        eligible = frame.loc[frame[gate].eq(answer)]
+        eligible = [r for r in records if parse_num(r.get(gate)) == answer]
         eligibility = {"condition": f"{gate}={answer}", "n": len(eligible),
                        "weight": str(weight_sum(eligible))}
     return {"claim": label, "variable": column, "code": value, "source": source,
@@ -152,29 +160,60 @@ def main():
         EXTRACT.write_text(expected_extract, encoding="utf-8")
     elif not EXTRACT.exists() or EXTRACT.read_text(encoding="utf-8") != expected_extract:
         sys.exit("ERROR: peer extract differs from country-weights.md; review and run --write-extract.")
-    columns = {"country", "cowcode", "year", "c_inforce", "coding_available", "coding_imputed",
-               "judcrts_2", "voteres", "amndamaj"} | {claim[1] for claim in CLAIMS}
-    df = pd.read_csv(CSV, usecols=lambda col: col.lower() in columns, low_memory=False)
-    df.columns = df.columns.str.lower()
-    inforce = df.loc[df.c_inforce.eq(1)]
-    terminal = inforce.loc[inforce.year.eq(inforce.groupby("cowcode")["year"].transform("max"))]
-    if terminal.duplicated(["cowcode", "year"]).any():
+    needed_cols = {"country", "cowcode", "year", "c_inforce", "coding_available", "coding_imputed",
+                   "judcrts_2", "voteres", "amndamaj"} | {claim[1] for claim in CLAIMS}
+    rows = []
+    pair_counts = Counter()
+    with CSV.open("r", encoding="utf-8", errors="replace", newline="") as fh:
+        reader = csv.reader(fh)
+        header = [col.lower() for col in next(reader)]
+        col_idx = {col: idx for idx, col in enumerate(header) if col in needed_cols}
+        for raw in reader:
+            rec = {col: raw[idx] for col, idx in col_idx.items() if idx < len(raw)}
+            rec["cowcode"] = int(rec["cowcode"])
+            rec["year"] = int(rec["year"])
+            rec["c_inforce_num"] = parse_num(rec.get("c_inforce"))
+            pair_counts[(rec["cowcode"], rec["year"])] += 1
+            rows.append(rec)
+
+    inforce = [r for r in rows if r["c_inforce_num"] == 1]
+    max_year_by_cow = {}
+    for r in inforce:
+        c = r["cowcode"]
+        if c not in max_year_by_cow or r["year"] > max_year_by_cow[c]:
+            max_year_by_cow[c] = r["year"]
+    terminal = [r for r in inforce if r["year"] == max_year_by_cow[r["cowcode"]]]
+    term_pairs = Counter((r["cowcode"], r["year"]) for r in terminal)
+    if any(v > 1 for v in term_pairs.values()):
         sys.exit("ERROR: duplicate terminal polity-year observations; choose the appropriate event explicitly.")
-    latest = (inforce.sort_values(["year", "cowcode"], kind="stable")
-              .drop_duplicates("cowcode", keep="last"))
-    historical = latest.loc[latest.year.ge(1990)]
-    current = latest.loc[latest.year.eq(REFERENCE_YEAR)]
-    weights = pd.DataFrame(peers)
-    eu = current.merge(weights, on=["cowcode", "country"], how="inner", validate="one_to_one")
+
+    latest_by_cow = {}
+    for r in sorted(inforce, key=lambda x: (x["year"], x["cowcode"])):
+        latest_by_cow[r["cowcode"]] = r
+    latest = list(latest_by_cow.values())
+    historical = [r for r in latest if r["year"] >= 1990]
+    current = [r for r in latest if r["year"] == REFERENCE_YEAR]
+
+    peer_by_key = {(p["cowcode"], p["country"]): p for p in peers}
+    eu = []
+    for r in current:
+        key = (r["cowcode"], r["country"])
+        if key in peer_by_key:
+            merged = dict(r)
+            merged.update(peer_by_key[key])
+            eu.append(merged)
     if len(eu) != 26:
         sys.exit("ERROR: not all 26 named EU peers have in-force 2023 observations.")
+
     records = [check_claim(eu, claim) for claim in CLAIMS]
+    dup_rows = sum(v for v in pair_counts.values() if v > 1)
     result = {"source_sha256": actual_hash, "reference_year": REFERENCE_YEAR,
-              "source_rows": len(df), "historical_duplicate_polity_year_rows": int(df.duplicated(["cowcode", "year"], keep=False).sum()),
+              "source_rows": len(rows), "historical_duplicate_polity_year_rows": dup_rows,
               "terminal_inforce_polities": len(latest),
               "historical_post1990_polities": len(historical), "reference_year_polities": len(current),
-              "historical_terminal_years": {str(k): int(v) for k, v in sorted(Counter(historical.year).items())},
-              "historical_pre2023_members": historical.loc[historical.year.lt(REFERENCE_YEAR), ["cowcode", "country", "year"]].to_dict("records"),
+              "historical_terminal_years": {str(k): int(v) for k, v in sorted(Counter(r["year"] for r in historical).items())},
+              "historical_pre2023_members": [{"cowcode": r["cowcode"], "country": r["country"], "year": r["year"]}
+                                             for r in historical if r["year"] < REFERENCE_YEAR],
               "eu_peer_n": len(eu), "eu_peer_weight": str(weight_sum(eu)),
               "eu_coding_available": code_distribution(eu, "coding_available"),
               "eu_coding_imputed": code_distribution(eu, "coding_imputed"),
@@ -183,7 +222,7 @@ def main():
         print(json.dumps(result, indent=2))
     else:
         print(f"CCP v5 SHA-256: {actual_hash}")
-        print(f"{len(df)} rows; {len(latest)} terminal in-force polities; {len(historical)} terminal years >=1990; {len(current)} in {REFERENCE_YEAR}.")
+        print(f"{len(rows)} rows; {len(latest)} terminal in-force polities; {len(historical)} terminal years >=1990; {len(current)} in {REFERENCE_YEAR}.")
         print(f"EU peers: {len(eu)}, excluding Hungary; weight {weight_sum(eu)}. Constitutional-text coding, not institutional prevalence.")
         print(f"EU coding available: {result['eu_coding_available']}; imputed: {result['eu_coding_imputed']}")
         for record in records:

@@ -444,3 +444,11 @@ No fiscal provision in the current text fails an EU-law test directly; the abuse
 ---
 
 *Session 13 complete: Public finances and fiscal rules*
+
+
+---
+
+## October 2026 Update — NBER Public Economics & Fiscal-Constitution Evidence
+
+- **Fiscal Rules, Debt Sustainability & Escape Clauses (`Articles 79–81`):** **Halac & Yared (*AER* / NBER WP 25463)** and **Auerbach & Yagan (NBER WP 33374, Jan 2025)** show that under limited enforcement and macroeconomic uncertainty, rigid balanced-budget rules without an escape clause break down or force pro-cyclical austerity, whereas a structural sustainability rule paired with an explicit, high-threshold escape clause for extraordinary economic shocks (**Article 81(1)–(2)**, requiring the approval of an absolute majority of all members of the National Assembly, modeled on Germany Art. 115 and Italy Art. 81) achieves credible stabilization.
+- **Public Accounting for All Bodies Managing Public Funds or Public Property (`Article 79(1)` & `Article 83`):** Synthesizing randomized audit studies and horizontal/diagonal accountability mechanisms, **Ferraz & Finan (NBER WP 34198, Sept 2025)** and **Fisman, Malatinszky, & Yegen (NBER WP 35248, May 2026)** show that public audit findings (`Article 83`) and citizen transparency rights (`Article 14(5)`) are effective against corruption only when disclosure obligations bind every entity handling public money. To close Hungary's post-2011 public-foundation loophole (*"elvesztette közpénz jellegét"*) in line with *Decision 32/1992 (V. 29.) AB* and peer constitutions (**Finland § 12(2)**, **Poland Art. 61(1)**), **Article 79(1)** explicitly stipulates that every body managing public funds or public property shall account publicly for its management.

@@ -260,3 +260,11 @@ Hungarian Fundamental Law (2011) consulted as baseline per PLAN §6; the jogtar.
 ---
 
 *End of topic research. Article 6 drafting begins in the Phase 2 drafting session; this file is the inputs record. Do not modify without updating the provenance summary in §9.*
+
+
+---
+
+## October 2026 Update — Constitute *Parents* Data Story & Empirical School-Finance Evidence
+
+- **Constitute Project Data Story (*"What do Constitutions say about parents, if anything?"*):** Cross-national analysis of the ~95 in-force constitutions addressing parenthood shows that durable democratic constitutions structure family and child clauses around a three-part balance: (1) protecting the family and parenthood without exclusionary demographic/marital definitions (**Article 29(1), (3)**); (2) framing child-rearing simultaneously as a parental *right* and *duty* (**Article 29(2)**, modeled on Germany Art. 6(2) GG); and (3) anchoring both parental authority and state action in the **best interests of the child** and the child's autonomous right to care and protection (**Article 29(2) and Article 30(1)–(2)**, modeled on Finland § 6(3) and EU Charter Art. 24).
+- **NBER Empirical Evidence on Constitutional Education Clauses (`Article 25` & `Article 24(4)`):** **Hanushek & Joyce-Wirtz (NBER WP 31252, May 2023)** evaluate the universe of U.S. state supreme court school-finance litigation (1968–2021) using staggered event-study difference-in-differences, confirming that constitutional education clauses work best when they guarantee free compulsory primary/secondary education, equal access to higher education, and academic/institutional autonomy (**Article 25(1)–(4)**) while leaving detailed fiscal equalization formulas to democratic legislation (**Article 24(4)**).

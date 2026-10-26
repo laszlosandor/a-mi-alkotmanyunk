@@ -368,3 +368,11 @@ Hungarian baseline: Magyarország Alaptörvénye (2011), Articles 48–54; A Mag
 ---
 
 *Session 10 research note. See `research/PLAN.md` §§2, 3, 4, 7 for weighting, provision-durability, adaptation, and abuse-resistance framing.*
+
+
+---
+
+## October 2026 Update — NBER Evidence on Conflict/Emergency Backsliding & Finland's Section 73 Debate
+
+- **Executive Exploitation of Security Emergencies (`Benmelech & Monteiro, NBER WP 34734, Jan 2026`):** Analyzing global panel data from 1800 to 2023, **Benmelech & Monteiro (NBER WP 34734)** demonstrate that external conflicts and security emergencies systematically trigger democratic backsliding when executives use emergency powers to purge or sideline courts, censor the media, and indefinitely postpone elections. This provides direct empirical validation for the four structural firewalls in **Part XIV (Articles 88–91)**: (1) strict parliamentary authorization and 30-day renewal by two-thirds majority (`Art. 88`); (2) continuous sitting of the National Assembly and the Constitutional Court, with a ban on dissolving Parliament or limiting the powers of the Constitutional Court, ordinary courts, or Commissioner (`Art. 90(1)–(3)`); (3) automatic expiry of emergency decrees upon termination (`Art. 89(4)`); and (4) separating election postponement into a distinct two-thirds resolution valid for at most 30 days at a time, followed by a mandatory 90–120 day campaign recovery window (`Art. 91(3)`).
+- **Finland's July 2024 Border Security Law (`Section 73` Exception Procedure):** Finland's controversial use of its Section 73 supermajority "exceptive statute" procedure in 2024 to enact temporary border-asylum restrictions underscored the danger of permitting constitutional derogations via ordinary legislation passed by a two-thirds vote. Our draft deliberately rejects any Section 73-style constitutional exception statute: under **Article 3** and **Article 96**, no law may derogate from the Constitution unless enacted as an explicit text amendment under Article 96, and emergency measures are strictly bounded by **Article 24(3)** and **Articles 88–91**.

@@ -4,6 +4,8 @@ research/weighing/cultural_distance_PSW2024.csv
 research/weighing/religious_distance_PSW2024.csv
 data/characteristics/ccpcnc_v5.csv
 data/chronology/ccpcce_v6.csv
+data/constitute/
+data/constitute_cache/
 
 # Preprints / journal PDFs — not for public hosting (copyright)
 research/nature/*.pdf

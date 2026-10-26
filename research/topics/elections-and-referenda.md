@@ -389,3 +389,12 @@ Provisions in the "Adopted and repealed" bucket worth noting and *avoiding*:
 ---
 
 *Source pool: Constitute Project (CC BY-NC 3.0), in-force texts via `service/sectionstopicsearch` endpoint; supplemented with established comparative constitutional knowledge where API access was unavailable. Country weights from `research/country-weights.md`. Drafting guidance from `research/PLAN.md` §§2–4, 7.*
+
+
+---
+
+## October 2026 Update — NBER Electoral Turnover & General-Law Evidence
+
+- **Peaceful Electoral Turnover & Level Playing Field Safeguards (`Articles 38, 75–76`):** Using a regression discontinuity design across the global universe of close national elections since 1945, **Marx, Pons, & Rollet (*Review of Economic Studies* 2025 / NBER WP 29766)** establish that electoral turnover of incumbents significantly improves macroeconomic performance, governance quality, and corruption control. Protecting the institutional conditions for electoral turnover directly motivates **Article 76(1)–(4)** (independent electoral administration, non-partisan constituency boundary commission, and the one-year pre-election freeze on applicability of electoral-law amendments).
+- **General Laws vs. Special-Legislation Capture (`Articles 42–43`):** **Lamoreaux & Wallis (NBER WP 34171, Aug 2025)** show from 19th-century constitutional reforms that requiring general laws and curbing ad-hoc legislative entrenchment is foundational to durable, competitive political parties—reinforcing our **Article 24(1)** (generally applicable laws) and **Article 43** (closed nine-item cardinal-law list).
+- **Greece's 2019 Popular Initiative (`Art. 73(6) GR`):** Greece's introduction of a citizen legislative initiative (with subject-matter exclusions for budget, foreign policy, and defence) provides an additional EU-peer benchmark alongside Austria, Spain, Italy, Poland, Finland, Lithuania, Latvia, and Slovenia for our **Article 78**.

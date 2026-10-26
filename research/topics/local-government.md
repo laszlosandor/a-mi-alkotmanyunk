@@ -309,3 +309,10 @@ This is the strongest case in the entire research programme so far for treating 
 ---
 
 *Session 08 of the comparative research programme. The next applicable phase in `PLAN.md` §8 that touches local government is Art. 14–15 (Phase 6) on electoral oversight and independent institutions; the financial-connectivity rule (§2e above) also connects to Art. 9 (Phase 3) on the proper scope of cardinal laws.*
+
+
+---
+
+## October 2026 Update — NBER Subnational Fiscal & Municipal Autonomy Evidence
+
+- **Municipal Revenue Capacity & Protection Against Unfunded Mandates (`Articles 73–74`):** **Ferraz, Foremny, & Santini (NBER WP 32440, May 2024)** and **Ahern (NBER WP 35228, Apr 2026)** show that local government resilience to economic shocks depends critically on own-source revenue capacity and predictable intergovernmental transfers. **Hegde & Van Parys (NBER WP 32257, rev. 2026)** further document the economic costs of arbitrary state-level pre-emption of municipal public-service provision. Together with Latvia's *Satversmes tiesa* municipal jurisprudence, these findings reinforce **Article 73(2)** (subsidiarity in local public affairs) and **Article 74(1)–(3)** (local property and revenue autonomy, prohibition of unfunded statutory duties without proportionate financial resources, and supervision limited to legality subject to judicial review).
