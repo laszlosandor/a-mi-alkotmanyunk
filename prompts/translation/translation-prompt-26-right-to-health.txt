@@ -12,12 +12,12 @@ Translate **Article 26 (Right to health protection)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 26")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/26-right-to-health.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-26): translate Right to health protection`.
 
@@ -98,7 +98,7 @@ hungarian_baseline_used: full
 durability: Mainstream by first-pass; subjective-right coding understates the duty register (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 26 — Right to health protection
@@ -107,6 +107,6 @@ status: draft-v1
 
 (2) The State shall organize a health-care system accessible to all.
 
-(3) The State shall promote public health, healthy living conditions, and a safe
-environment.
+(3) The State shall protect public health and promote healthy living conditions
+and a safe environment.
 ````

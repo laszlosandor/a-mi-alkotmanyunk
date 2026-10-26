@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 2: Sovereignty and source of authority** of the proposed Hungarian constitution.
 
-This article belongs to Part I — Foundational Provisions. Current file status: **draft-v2**
+This article belongs to Part I — Foundational Provisions. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part I — Foundational Provisions. Current file status:
     - `research/topics/structure-of-government-separation-of-powers-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/77-*.md` (Article 77)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -69,9 +69,9 @@ primary_sources:
     why: supreme power vested in the Nation; exercised directly or through representatives
 hungarian_baseline_used: full
 durability: Mainstream; popular sovereignty coding gap — anti-appropriation limb uncoded (topic 01)
-references_articles: [77]
-referenced_by_articles: [1]
-status: draft-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
 ---
 ```
 

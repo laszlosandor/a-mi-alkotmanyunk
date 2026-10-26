@@ -19,7 +19,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: REFEREN 85% EUw durable; quorum and exclusions uncoded (topic 09)
 references_articles: [97]
-referenced_by_articles: [2, 22]
+referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
 translation_status: hu-v2

@@ -14,9 +14,9 @@ primary_sources:
     why: declaration must state grounds, territory, and duration (specificity rule)
 hungarian_baseline_used: partial
 durability: EM 81% EUw; legislative involvement 60% EUw / 76% of EU regimes; the flat 2/3 threshold is stricter than any coded peer, deliberate (topic 10)
-references_articles: [89, 90, 91]
-referenced_by_articles: [24, 43, 50, 58, 87, 89, 91, 96, 101]
-status: draft-v3
+references_articles: []
+referenced_by_articles: [24, 43, 50, 58, 89, 91, 96, 101]
+status: draft-v4
 ---
 
 ## Article 88 — Declaration of states of exception
@@ -39,6 +39,3 @@ under the rules of procedure gives that certification. The declaration lapses
 unless the National Assembly confirms it within fifteen days under paragraph (2).
 A temporary declaration may not be renewed or repeated on substantially the
 same grounds without that confirmation.
-
-(5) Powers during a state of exception are governed by Article 89, its
-oversight by Article 90, and its termination by Article 91.

@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: IMMUNITY=2 100% EUw (HU alone coded absolute); 5/6 waiver threshold uncoded safeguard (topic 05)
 references_articles: []
-referenced_by_articles: [37]
+referenced_by_articles: []
 status: draft-v1
 ---
 

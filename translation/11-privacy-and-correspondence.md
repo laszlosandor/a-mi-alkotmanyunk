@@ -11,11 +11,11 @@ primary_sources:
     why: integrated treatment of privacy, communications, and the home
 hungarian_baseline_used: full
 durability: PRIVACY 84% EUw anchor-grade (topic 02)
-references_articles: [12, 24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 11. cikk — A magánélet, az otthon és a kapcsolattartás
@@ -25,7 +25,3 @@ tiszteletben tartásához.
 
 (2) Átkutatásnak vagy megfigyelésnek kizárólag törvény alapján van helye; ha
 az Alkotmány vagy törvény megköveteli, csak bírói engedéllyel rendelhető el.
-
-(3) A személyes adatok védelméről a 12. cikk rendelkezik.
-
-(4) E jog kizárólag a 24. cikk szerint korlátozható.

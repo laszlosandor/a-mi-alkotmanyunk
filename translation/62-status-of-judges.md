@@ -11,11 +11,11 @@ primary_sources:
     why: detailed protections by self-governing body
 hungarian_baseline_used: full
 durability: retirement-age-by-law the EU plurality (58% EUw); the phase-in rule uncoded — anti-C-286/12 device (topic 07)
-references_articles: [63]
-referenced_by_articles: [60, 64]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+references_articles: []
+referenced_by_articles: [64]
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 62. cikk — A bírák jogállása
@@ -28,8 +28,8 @@ kinevezett bírákra alkalmazható.
 
 (3) Bírót elmozdítani, felfüggeszteni, hozzájárulása nélkül áthelyezni vagy
 más joghátránnyal sújtani csak törvényben meghatározott okból és eljárás
-szerint lehet. Ilyen döntést csak bíróság vagy a 63. cikk szerinti Országos
-Bírói Tanács hozhat.
+szerint lehet. Ilyen döntést csak bíróság vagy az Országos Bírói Tanács
+hozhat.
 
 (4) A bírák nem lehetnek párt tagjai, nem tölthetnek be politikai tisztséget,
 és nem folytathatnak politikai tevékenységet.

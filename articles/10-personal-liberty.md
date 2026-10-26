@@ -11,9 +11,9 @@ primary_sources:
     why: clear procedural protections
 hungarian_baseline_used: full
 durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
-references_articles: [20, 24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 10 — Personal liberty and security
@@ -25,6 +25,3 @@ procedures established by law.
 
 (3) Anyone deprived of liberty has the right to be informed promptly of the
 reasons, to a prompt judicial review of its lawfulness, and to legal assistance.
-
-(4) The further guarantees of court proceedings are set out in Article 20, and
-this right may be limited only as provided in Article 24.

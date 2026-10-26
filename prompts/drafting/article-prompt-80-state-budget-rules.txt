@@ -30,7 +30,7 @@ This article belongs to Part XII — Public Finances. Current file status: **dra
     - `research/topics/public-finances-and-fiscal-rules-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/44-*.md` (Article 44)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -46,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The Government prepares the draft state budget and the final accounts. Their adoption by the National Assembly follows the procedure set out in Article 44. Detailed rules are set out in law.
+> The Government prepares the draft state budget and the final accounts. The National Assembly adopts the state budget and approves the final accounts by law. Detailed rules are set out in law.
 
 ### Drafting instructions
 
@@ -67,8 +67,8 @@ primary_sources:
     why: clear annual budget cycle
 hungarian_baseline_used: full
 durability: special budget process 92% EUw; mechanics ordinary law per the A1 downgrade (topic 13)
-references_articles: [44]
-referenced_by_articles: [44, 79]
+references_articles: []
+referenced_by_articles: []
 status: draft-v1
 ---
 ```

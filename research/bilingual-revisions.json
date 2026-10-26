@@ -40,6 +40,22 @@
             "source_sha256": "0eddf4c4dcaf6277262f2ac66a1e93fb9ea7dae25bac9a71137a41d1915fbbcc",
             "body_sha256": "11676f6ca4e0d8bb901f194fd3560bcf728c6a3d4323b084ce88dc2c75a06be1"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/01-state-and-its-form.md",
+            "source_sha256": "41354ce2082510ebd97ad8cc112ee907cbc7176851e89d4f16e4f49221c6ff57",
+            "body_sha256": "dadd3d1d5cbaade6ecdb21d172b58a161b18cc4584ccf42f06cbc0c5e22c44ff"
+          },
+          "hu": {
+            "path": "translation/01-state-and-its-form.md",
+            "source_sha256": "53154889df3cf47945918eab86091b8362e7f4d828a1c03f36bf4b7e16f993f7",
+            "body_sha256": "32af65137cf93c93192d66ff44c5de3f0acfc1df3b96ef7855bdb58672dfe41e"
+          }
         }
       ]
     },
@@ -76,6 +92,22 @@
             "source_sha256": "85b5f852b883dc2714cd2bf375944b8930b2995241df38bd09c99d1816f5e6b6",
             "body_sha256": "9abaaf2c697464ea5c648bf341e3ae47f9d7c999d6c691b8df0c1532d94b0b47"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/02-sovereignty.md",
+            "source_sha256": "79363f6c344b3b8a23538b26016dfbd1badb9637ecfebc22d09379fd6981b8ff",
+            "body_sha256": "f58699d4eec113000190cbbadf9cbe222c815ca8717c3fd212b7dc4271d7df80"
+          },
+          "hu": {
+            "path": "translation/02-sovereignty.md",
+            "source_sha256": "88ef03838ad082768fc2b7c5978bc90d5849cba1bfb90d1f6bbd7c71b5d25c22",
+            "body_sha256": "cfbd2ea68d119b941a14e181f285a3001a4975502012324fa19159824967a67f"
+          }
         }
       ]
     },
@@ -95,6 +127,22 @@
             "path": "translation/03-rule-of-law-and-constitutional-supremacy.md",
             "source_sha256": "20736a8ea045b3017f75257eb8ec686c7f79c490e13b5ab4c04b37b368ed9431",
             "body_sha256": "88cd5a6e685da71b1fa584c1cadd360463e91e94571fd7ce36f351e825a914ec"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "f08fc461b418d0f751aa3507879ac8cdc834b47b94af5c8cc10585976471ef13",
+            "body_sha256": "b3cd5c54490d9db2370ee00183944c7ddd4788c20b0af0ab3f0e20098f909f16"
+          },
+          "hu": {
+            "path": "translation/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "a554addea6dc80d74e4ec6d80c66b7a01930552ee8dd138c43eb6c63c30313c5",
+            "body_sha256": "dbb3b06e54484c43f13c589556f894384a6e80173dfbb692f6ad345206b0fd75"
           }
         }
       ]
@@ -152,6 +200,22 @@
             "source_sha256": "f9bd2bce0dd103587b1668839ea59dd2e431dc661e03a9eb4321e5ae9b63d62c",
             "body_sha256": "05c3b8e1269b808ad200ba547c667e38bc3ab93df18ff42054293f0d76685d9b"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/05-official-language.md",
+            "source_sha256": "808004325bfc77cef2f9d820e994dff8284a70c78bef7bc30d86a80bf7e94005",
+            "body_sha256": "b29cf40334d5c1220ca5e7e6a70d96bf2240341476a41090c5ca0352844b5c97"
+          },
+          "hu": {
+            "path": "translation/05-official-language.md",
+            "source_sha256": "3bc2b718345cc6359e2e6c7eb9b1323b64f2efcc41a0851e7ceac1469efc77f1",
+            "body_sha256": "db9cfc3bdd00924a8821b88199e30a759f1beb2fe92eefd0c6206c89cd8422d6"
+          }
         }
       ]
     },
@@ -188,6 +252,22 @@
             "source_sha256": "bf72151c1b325455f70746fccf40f175fd5da1392b23ce5fea282a15b9482ead",
             "body_sha256": "e390a48c8133e481542588bca25f0c5bc0c48b6d07d1bb3952ce384959da611c"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/06-citizenship-principles.md",
+            "source_sha256": "4b7fc3fd5376b806de9055c0f62e2ddd8d7d0684d302508a2202224a5a09a59a",
+            "body_sha256": "6cd74b73c1bf522cf3082f591e0ad7b534832b86fd6414b0b0ac61ac25a26b85"
+          },
+          "hu": {
+            "path": "translation/06-citizenship-principles.md",
+            "source_sha256": "5a257970d636fdaa969011243eb59f57f4f585924b9f9623de86ffcbf82d4ea5",
+            "body_sha256": "db0d22346a556ab058c85d33eeafd5551ed10e835075e7d8efdd8677c5aa665e"
+          }
         }
       ]
     },
@@ -208,6 +288,22 @@
             "source_sha256": "645e5bf193995552cbd648a206f0ef4ea0732a0c9abee9250619612a19480a70",
             "body_sha256": "decd21f41e20b3183b6fc628ba87f1fcf3ca3fad88eb748db9e2c6dcc1d349e9"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/07-human-dignity.md",
+            "source_sha256": "568776ecab854911b1a1ba5e691e853688f34eb62e2643e0fa00518d1bc1fce4",
+            "body_sha256": "af37cdf9f0cb125dc8e1b793aeb678f67f7b1dfb15a313a4f9f759577362e5ab"
+          },
+          "hu": {
+            "path": "translation/07-human-dignity.md",
+            "source_sha256": "facbc2edafe01fb6555011e5b75d3ccd5d494e96460fcde430a99584b12d4250",
+            "body_sha256": "c09aecee5cd13eb0b9f19546787209e8a6b2c357feb3c87718d797e6437934c1"
+          }
         }
       ]
     },
@@ -227,6 +323,22 @@
             "path": "translation/08-equality-and-non-discrimination.md",
             "source_sha256": "feeb1fa61881ebf076a3d2c1580eb7a30a8f9698c003df40c497732d9aab2959",
             "body_sha256": "7a55739912ca850305121916d52e0b4d630133354d9003cd4fef473ab1f5d955"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/08-equality-and-non-discrimination.md",
+            "source_sha256": "6af5300e876d08766a57b32a6e79985dbeebeb73c4f1b4b8ab29effe81725a8a",
+            "body_sha256": "079af77cefaa003225b0ef36ea2b2cac57c16bc579402cf99fbec1d46cc47138"
+          },
+          "hu": {
+            "path": "translation/08-equality-and-non-discrimination.md",
+            "source_sha256": "5dcc7fd2983ff91b7b2e2c194a981a8c898d9aa81df03cfbd2ff43313c128364",
+            "body_sha256": "686cf20138f2afe5e682abdc764882d2bc69321334db91ab914089c42d4a6050"
           }
         }
       ]
@@ -284,6 +396,22 @@
             "source_sha256": "5026d2a549671bf6b83d3344d093dcf043b7fb68edcf44e6b7395ffdfe17c382",
             "body_sha256": "39b6e1c8012f5408ee16678e0874a0d865d290ec001c5b020f49d36dc7d0ed29"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/10-personal-liberty.md",
+            "source_sha256": "823486b161ac716a6e91595e70c32425f0de43758235093a6e6268997ec2d65a",
+            "body_sha256": "cd1505306ff58e83c1c3b784edb7135aaf3afaf2d174eb6733b8c88f4e97e557"
+          },
+          "hu": {
+            "path": "translation/10-personal-liberty.md",
+            "source_sha256": "2c87dd63aeffb5cbdf4f1121bb9a1245bc39d5437c070a1f41933d59b67b5fc7",
+            "body_sha256": "6d91f2d173b77bbe3aa6204b228403f0dac0205aac8da41aa45768eb20add528"
+          }
         }
       ]
     },
@@ -304,6 +432,22 @@
             "source_sha256": "78a36b13cb559882b4247128a91238871106f84b2eda1dab3765bd99ac35df33",
             "body_sha256": "620e7b5e0023a37a48cd79dfca2cdc938cfc82a777b90ea4b88377bd68ca3876"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/11-privacy-and-correspondence.md",
+            "source_sha256": "91266aaf93a3878977f4dad8944f04325a6828657b928b092e9b4f6c27b8ff41",
+            "body_sha256": "df12044660cb77932c56d851f746ad0c30d37cd40864f2719d8e8b3202c6f2ad"
+          },
+          "hu": {
+            "path": "translation/11-privacy-and-correspondence.md",
+            "source_sha256": "fd080d971f397d90d8603b263e99f3fc21956de917dde9034a04814cdb553560",
+            "body_sha256": "441abef127830fe9266e2a24ad04c1c1b639cd8799a97f3670398fbc4c175554"
+          }
         }
       ]
     },
@@ -323,6 +467,22 @@
             "path": "translation/12-data-protection.md",
             "source_sha256": "dae6ae01f175456fd18166d63fa84fc91e284ebdfb2d5f6c8051d055a7e7a60e",
             "body_sha256": "0f884b25790c682335ea0bfd07c8b7b216ad22aa0e953e189d18ab67574d45b1"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/12-data-protection.md",
+            "source_sha256": "9d23b97c75a3075588d0e588a252a5ecc3f04bc2073b82d6955f00cd921e44f3",
+            "body_sha256": "b6ffac52953359647cdb0053c6db55d35a5024e7d20ca31c6ebaff68bfc7a054"
+          },
+          "hu": {
+            "path": "translation/12-data-protection.md",
+            "source_sha256": "d9c2b058d0bbaf8030f94a93fdc9614795b89af4dc8275d270f0d0ac124a1e4a",
+            "body_sha256": "f18b1c21e1ecad8815cba1f604147a14da7a02bd29ddaf9f6b72928a48137cd8"
           }
         }
       ]
@@ -360,6 +520,22 @@
             "source_sha256": "802f6d9e745a3399dad6c3e28f314bd8a04e23c999f1fcff320fe3b3b8767b81",
             "body_sha256": "6bcfb85dc68cb4863baff9eba21837febd4dc5a93dc1f3768b134be378f25e96"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "b25eddec1e197a287a5bf4d7cbf855ea4c84e72ac7af798681a27650ab998536",
+            "body_sha256": "b5428bc0bac61b22cd42f93ac6dc58ffad7e6394e377c8fd4fd6e28d89596cd3"
+          },
+          "hu": {
+            "path": "translation/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "d29593aab0557542b484de8f9848d9986cc02c93f175a7aebf22ce95fd3259e8",
+            "body_sha256": "d9782efeafce4c24eeacd5f9a772ef843b4574d939b1cbf951732ff9ed6f2116"
+          }
         }
       ]
     },
@@ -379,6 +555,38 @@
             "path": "translation/14-freedom-of-expression-and-media.md",
             "source_sha256": "5495cfb81498fed551956da8a3b5295551f80756d670dd61985d7958e973205f",
             "body_sha256": "2bd54b8131af7b2470de38453af65f2108a72613b749ef312250b8255af45479"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/14-freedom-of-expression-and-media.md",
+            "source_sha256": "be886a7e08caf5aac36ec26028b6203065de91031c889c71b503ad918d21f65a",
+            "body_sha256": "99fd522215d7b53e0139f6df1b8f398ce2dcddfde0b77be9af280302d99e8a9c"
+          },
+          "hu": {
+            "path": "translation/14-freedom-of-expression-and-media.md",
+            "source_sha256": "b7abd009fe273e4c305bd09199d7177cc0a54d2b96589abc2dc8feebe8cac319",
+            "body_sha256": "569186306e90f0293f22e956527a569a7060fd35d7f9217f40596cb3c05a68f2"
+          }
+        },
+        {
+          "recorded_at": "2026-10-26T22:18:42+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "2026-10-26 Research Update Plan synthesis (peer revisions + NBER empirical evidence)",
+          "note": "Paired EN/HU refinement from 2024-2026 peer revisions and NBER empirical synthesis",
+          "en": {
+            "path": "articles/14-freedom-of-expression-and-media.md",
+            "source_sha256": "6c7732bd9d1430a5207b4cd1748a751c71422dafb2f1f47509c0c67de185543b",
+            "body_sha256": "2f704fe9cb3ca8ce629fe79020a4095bec6fa675dce8b5a34a8a382348a515a6"
+          },
+          "hu": {
+            "path": "translation/14-freedom-of-expression-and-media.md",
+            "source_sha256": "3b1be046beaba00a691f86766acd6c470433c33ff078aaa3018bbd2fca2be412",
+            "body_sha256": "665c2c3b507d7664bd7894e29fd71c22d7a6c80c82dbeda6547272e074e8cc3b"
           }
         }
       ]
@@ -400,6 +608,22 @@
             "source_sha256": "597bb467bd8caf9e5eff45a06bdd052cbcd8362f5a0d16a0b3c4727f0cb31a4e",
             "body_sha256": "e4919b5224100cf119307d8ca2f2782bccb932e5b85f5b45e6733de68bd2107f"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/15-freedom-of-assembly.md",
+            "source_sha256": "d4c66a028ba072a5114fe1772b174b06a636d140130012d9ee7762ddffdf4dcc",
+            "body_sha256": "a8ad48c1bf0129f342689598cfebc71013d8f4c00b0d14411a86a7c82d2642ec"
+          },
+          "hu": {
+            "path": "translation/15-freedom-of-assembly.md",
+            "source_sha256": "0c2e46f1cec134dab9579b08baca466cfed2e10b986a5e2a0d2d5a2ece04204a",
+            "body_sha256": "eae3a08bd4528ea55c011dab542a678d59ec12b020eda2bf681da77c545c8b12"
+          }
         }
       ]
     },
@@ -419,6 +643,22 @@
             "path": "translation/16-freedom-of-association.md",
             "source_sha256": "ef386232696fc6157f284822829c73c2dce270df47982edf565718dee23c5011",
             "body_sha256": "9af2f202d6520a532530d323040694dd89275854b0adecc0bf2d0aa84b7eaee1"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/16-freedom-of-association.md",
+            "source_sha256": "f10af277de6d438cdd55d376605813abdcdcf01eadb09bd9236fb362cc16d619",
+            "body_sha256": "fd4888a64e177592bf7499c77d1bd731e78aee0fd2bd5b8369df5c9fb1e583e1"
+          },
+          "hu": {
+            "path": "translation/16-freedom-of-association.md",
+            "source_sha256": "3964dc055f6e55ff78b927bfa4802a7d29553c0bc5d0c50c1c8d9aac5ac7a45b",
+            "body_sha256": "2584414b62e658dd6c093f3d495fa348379ab5a50741295a9dd8536c4a26a439"
           }
         }
       ]
@@ -492,6 +732,22 @@
             "source_sha256": "4fe19c6b993ec91196e6cab807cad7b2da9873dfcf79cd09b7e39818ada740c7",
             "body_sha256": "a9f888437b51aa4dc62f62e989f08aaf9fa237e22109129cf9597e20dd5e2ead"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/18-right-to-property.md",
+            "source_sha256": "ef1d6182e9055f0fcc972411a028f3e3111c2fe9955a119d3119cad134c95f76",
+            "body_sha256": "9406e4307567282354bf951c550ba546ccb924cd25d95f5292725d6d2a71e7a0"
+          },
+          "hu": {
+            "path": "translation/18-right-to-property.md",
+            "source_sha256": "80426d6d5dcd86e0201ce895e9145f6f428cab40687322a4ca2d5641647bfe8e",
+            "body_sha256": "e8f2bac214df0446bd0bff484e5024e4d711ce6d9e18a6c2ff511e47a5742d10"
+          }
         }
       ]
     },
@@ -511,6 +767,22 @@
             "path": "translation/19-freedom-of-occupation-and-enterprise.md",
             "source_sha256": "34e001f63f4637e18e154e23a115d2672127954f03fae318805ccf7a3ebca329",
             "body_sha256": "abc719a43bb074d01699595bc24fa3a65475f6d172e152a27098856d2985b18b"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "a5be384e65d28e169ded8aa7a59e3391046d562661adadcc761d2baa4a0b2af2",
+            "body_sha256": "7f39e509c9d41001cc008ba21112914012416ce89dadaf8ef77815b7325bfb6a"
+          },
+          "hu": {
+            "path": "translation/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "a631cfca09e8a8be7fef3fcb7098a793395d411302f0e348c2df138ff6f110cd",
+            "body_sha256": "a4757e3ebb7daf2de55bb7f56f7a4f43328c130a1bcbee99436ebc4c6879b3d5"
           }
         }
       ]
@@ -548,6 +820,22 @@
             "source_sha256": "3e83702ad72b5b576683bed5eddb529e28182ec01d42094f083c9349cb1cd402",
             "body_sha256": "3a7e829d1b9f322e3d2b0a284091fead526504b325eb33c2d699a95d92b11c15"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/20-fair-trial.md",
+            "source_sha256": "2acb3d462f18a8b42a7d412315e9ebce8c90e03395c5afc2706745d475ea134e",
+            "body_sha256": "2a4170b412b9ecf5bb704bc70c6fefb3baa4c888a4422ee6c0cd2907642f85c6"
+          },
+          "hu": {
+            "path": "translation/20-fair-trial.md",
+            "source_sha256": "87a76d0084f7537717b86c12ac4c528939cc0978b7eafc7644c65e5be1909318",
+            "body_sha256": "5b5ba16af88a5bed66cd974c0545b53d692097c529318922575dba99dc1ef419"
+          }
         }
       ]
     },
@@ -567,6 +855,22 @@
             "path": "translation/21-legality-in-criminal-matters.md",
             "source_sha256": "e35b31abeefcb897efff6a4c245234d1a03df3767fdea7bb4890849274fb7cee",
             "body_sha256": "bb2a4299a9dbfecc1a7e2781355811f8d14470f735af9022d31acc7d006a9a4a"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/21-legality-in-criminal-matters.md",
+            "source_sha256": "b2f77eee3f61b6c26d3b86bcd65e11ab8de3d29c49b10e448e1996aa6a302663",
+            "body_sha256": "8fd441486fbd53d4a01694703beeb26ea2a6d48b37d6cf6571c8cf84e3b6113d"
+          },
+          "hu": {
+            "path": "translation/21-legality-in-criminal-matters.md",
+            "source_sha256": "013597084b4e896235c380e5934dd27dc741049c9ec29ca2d8e741556a3d68a3",
+            "body_sha256": "a3e70130df3c58813be392fa75b075ccb8f7c57bd52a871f52fbb3918421c827"
           }
         }
       ]
@@ -588,6 +892,22 @@
             "source_sha256": "89f1cba42ebdd53694a506aa91d85b7d25df5e7a9e075033f9fc48b7277e9692",
             "body_sha256": "d9a25297bd850e5f3d0ae8278d10214179306bc4b8f84dafd4effbe6acfe455d"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/22-political-rights.md",
+            "source_sha256": "b30e70f30cc7a62d116e34d22c34436f40b7208764e9e62b7a0e6ecd3c4e3f23",
+            "body_sha256": "50ff31ce056357a4cd73ae7377c1ccd470456cb765e7cbbd0c8e0c0c1fc1b49a"
+          },
+          "hu": {
+            "path": "translation/22-political-rights.md",
+            "source_sha256": "fea6450a465bb1b7fe62e77ff03a447e741d05d04f1cd06514a89c4ed6e2d67e",
+            "body_sha256": "65ae4703196fad2d35cf4e2f4754b3761f6c173b42f871a235d2825e9b4ea189"
+          }
         }
       ]
     },
@@ -607,6 +927,22 @@
             "path": "translation/23-petition-and-good-administration.md",
             "source_sha256": "1d6511184606567d4bfb848c35e597e85f2a76673d22b3f5ca027a88bf09bea6",
             "body_sha256": "4cb5e455fdb1fcf5f6ed2472818a92035808dd1bfeac8f51a95c4b74934d87f2"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/23-petition-and-good-administration.md",
+            "source_sha256": "62b0716e361b0a77d6e9284ded579a6ec2c382a46a734afba0455b946c09ee44",
+            "body_sha256": "301627e27e9c7c65d6cb56ae6d6cc66bf7daf3001ec633c9e8ac88c498bc0921"
+          },
+          "hu": {
+            "path": "translation/23-petition-and-good-administration.md",
+            "source_sha256": "66a0f78ddabd31d490df3c43671fed2a902a02b097b305e13cca9a8a2a611291",
+            "body_sha256": "4f5bfb2b2f1bbc6fe52d84be8513cf9f975cf304cf63726e3172eac045b3e168"
           }
         }
       ]
@@ -643,6 +979,22 @@
             "path": "translation/24-general-limitations.md",
             "source_sha256": "76988d0ba3fc7b913ee76ab4bc22c6109556f8ae0b37e458fe2a74d2635de4bd",
             "body_sha256": "796b77d95167df29e20fdcda0cf254c338b37980c409ccad5073624e2decb0e8"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/24-general-limitations.md",
+            "source_sha256": "2c51b2ebe8ca49430cff7edfe9334142e8400890341d83d9c0bb77524c7cb994",
+            "body_sha256": "135a19ceb723c9a7010b733d598e92ee84ddbd36e58084bc5897bb0dc8b2a73e"
+          },
+          "hu": {
+            "path": "translation/24-general-limitations.md",
+            "source_sha256": "0ebf6d816ab164b9e3f4acacb9280266e126727edff66a25d466cedbdde931e1",
+            "body_sha256": "bf1a6fb843140fe3f0b0fe39f9ae7586daadb375728cf8737fa5ec48c5f77eaa"
           }
         }
       ]
@@ -684,6 +1036,22 @@
             "source_sha256": "815c945d0510c17d184dbb4c2cbaf2274120416bce09c5cf2f4a776df1fddeec",
             "body_sha256": "570c1264d008372c073a21fccdc0065bb65d4233dce7f93d4abb2bb5de7ff855"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/26-right-to-health.md",
+            "source_sha256": "3bde5eaca959d9ca518bd7313bc412406ac64272ea0a7971c670bb9616fda14b",
+            "body_sha256": "22746b2e28748118970b4e82a97696a83a57ab49cd8e92d81e4d13bdf0bb073c"
+          },
+          "hu": {
+            "path": "translation/26-right-to-health.md",
+            "source_sha256": "9afc5b88471bd845f8740cc00d98efd3227728ba668061789431cf175814d0b1",
+            "body_sha256": "b18e982b518b3c8d356a9e1825811a54fce9cccd8afbdb3f10f5b84b55c636f8"
+          }
         }
       ]
     },
@@ -719,6 +1087,22 @@
             "path": "translation/27-right-to-work.md",
             "source_sha256": "6165cd1b06751aeabfc744e5336a0ad56394fce524abc40b8290d207b3ecdb45",
             "body_sha256": "1eaf9fa41abe454aa6602167147a8e5f150151fa0c889b011804ced83444551f"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/27-right-to-work.md",
+            "source_sha256": "4e553c485bae33825d346e2272bc3daaf6abf981f76103ec7bc25cfcde057e3b",
+            "body_sha256": "d4aa291c34ebd040e40267172780b1042d1deefba7b32211d6ea8e2a775456aa"
+          },
+          "hu": {
+            "path": "translation/27-right-to-work.md",
+            "source_sha256": "a9e1844e374138f2692bdd80080ccde667f79792b8622b7fe08928af0e23e54c",
+            "body_sha256": "5fd99663004870a69ec611fb0213a8b313151c17cfb7da6b0b68be85a1365c40"
           }
         }
       ]
@@ -792,6 +1176,22 @@
             "source_sha256": "cb9d0e3ce3e1e3e2100f077cea9587be681a8e9db81a288ecfcde53cd5139501",
             "body_sha256": "9902f4c50d817a57379b5d77885635d4f9c509411a97b417e5ad035279666e10"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/29-family-and-parenthood.md",
+            "source_sha256": "54b2319dfb0901c34c9e0429480e5ef3100877fccf80295ad9407dcf2ba8a328",
+            "body_sha256": "96abb1f2f0f4867da12876ba8b54153bf9ade7234e259a9b7aa6cf93b8a5e59d"
+          },
+          "hu": {
+            "path": "translation/29-family-and-parenthood.md",
+            "source_sha256": "9f227f63a615cbc84ee30a372c799074afd68e989d637a9d7366188c37c08d2f",
+            "body_sha256": "fc0e05b2df1f5bd084d8abb311ab1977e52322a5efeee6f3019769d62b1593a3"
+          }
         }
       ]
     },
@@ -812,6 +1212,22 @@
             "source_sha256": "86d68f3d0003016ac30c63d6f76f2d0f2a4d9fbca4701d47d49355742efdd824",
             "body_sha256": "dfb7762d20ba04d5387b533f6e1903a9a081904213ba43a3392afce9fe8b9b3b"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/30-rights-of-the-child.md",
+            "source_sha256": "34169c0301b5e0e01d0857433a080d1ba5bfb3a18ff988d9a6aa6f72364850ca",
+            "body_sha256": "573006318f324d32351adfd8a4ead286efeb7252c6dda3748cc1a6104c9adab3"
+          },
+          "hu": {
+            "path": "translation/30-rights-of-the-child.md",
+            "source_sha256": "75a53b4e75b5b99c417204b1be69f5054124de152aadb21f4e350db9ce797f29",
+            "body_sha256": "cfe098b13c9e043eff1606a4a4355ddd2b9ad213df8e9c6cd6f04ad8598bf90f"
+          }
         }
       ]
     },
@@ -831,6 +1247,22 @@
             "path": "translation/31-persons-with-disabilities-and-elderly.md",
             "source_sha256": "bad42bb574679c07c6c3bbb4b2d20c6a0f81f960dd3e228b0e714ed8c9945f35",
             "body_sha256": "8fea644bff82d77b3a151aa43d448e6a5d5a05bd6683b4fbac59a5f6ee9500ac"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "5e1234c91e9b51f10cb4265f1928ad3454a2de831d1f59e98b6e0abbe12ca912",
+            "body_sha256": "51a14512c95e5e8c57173d1c254c44549f4fee68db3d16ff0069c9757266f166"
+          },
+          "hu": {
+            "path": "translation/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "658c53407a41ba3e8116175f0c7a3fdba2c13a0b0efda9ceb404e3dc851e4b5e",
+            "body_sha256": "9bbf5096b5e17e2f7cebebf2658f27a17fe357b5c0222fa3d9d4ff9519b5f2e8"
           }
         }
       ]
@@ -872,6 +1304,22 @@
             "source_sha256": "3d2627df8caa40dd46f468a23503379a971173f4b37201167f9d525ae455210a",
             "body_sha256": "e1425f79759bd9f91fb4868a7996101983d7d17b6bd7bdfd23cffd7bb915e0a6"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/33-acquisition-and-loss-of-citizenship.md",
+            "source_sha256": "a8d7166408863017c41e862a26846116560c246cfcb79985ddf315f86c313c25",
+            "body_sha256": "61e5ac83bb4c560d6c47b0affb63b4f83a866530870cb576bbbc9600b3b7f2ea"
+          },
+          "hu": {
+            "path": "translation/33-acquisition-and-loss-of-citizenship.md",
+            "source_sha256": "6ad2219af6a8e6f2789ac645e37384ed5654ccda3e8282ab0557e9bbeb0d5b12",
+            "body_sha256": "7572fbd19a7081f98cacfb41a278d6eed2b6f44eb8e9d8adb3b3594e59e1ec3e"
+          }
         }
       ]
     },
@@ -908,6 +1356,22 @@
             "source_sha256": "a44340f3eb38f950f788576066183fc6c66e8869f47dfd915cf2eba9158c8560",
             "body_sha256": "7c76ceff88e3a21799c71b8c0cb4a15c8c2234bc2e232afe72e5c8eb3e8ef881"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/34-foreigners-and-stateless-persons.md",
+            "source_sha256": "128939b8395ea4d2b3f4c0255bac7a4dcf7f25c476806f177d2f45cdfd10ae1f",
+            "body_sha256": "2d26a091b8497fb7d9f42758bb51bc8585655ba7cfe6e896d5402af6fef77f33"
+          },
+          "hu": {
+            "path": "translation/34-foreigners-and-stateless-persons.md",
+            "source_sha256": "d67d0f0983f07f9c77b35fd8b2b679c41467eaad8ab78429d95975eb2c6e808c",
+            "body_sha256": "854c7c6f2ab97f88f50ccfe35e29ecb2f2f6c9fba2999b42e4e446c964490399"
+          }
         }
       ]
     },
@@ -927,6 +1391,22 @@
             "path": "translation/35-right-of-asylum.md",
             "source_sha256": "0ae2357080e11fc007af9af3a0acbc65c0c9c9274d96d4c02d0e4e5811dad716",
             "body_sha256": "490f359cc574289ba9bf237f37f966819b3ed65c7ad79846b14b54e1b21acf80"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/35-right-of-asylum.md",
+            "source_sha256": "9328ecbab16afc8307976f9df0831ceba7ae3d8b7186fdb3942e7aba277b00fd",
+            "body_sha256": "78113660dd642414e1413de3e8dfcd51c9a2a769e1325c1cbb07274a7171fe48"
+          },
+          "hu": {
+            "path": "translation/35-right-of-asylum.md",
+            "source_sha256": "11441c203014f84dd3d4427479bc90f10da1bfce6b3223dd3a90f498f2e4865c",
+            "body_sha256": "b6f68f28bd1f34e0a7d65f1972d4d421843b597a90d6a44ac00fc59047c7cfc1"
           }
         }
       ]
@@ -968,6 +1448,22 @@
             "source_sha256": "dfe69f97fe53c8aba2301aa128853f052137e617d4ee5bee97515f2fdb6fed68",
             "body_sha256": "323f0373f26e94289664836de51d741ffaf42d8aa81e01f688b3af5749ad53d6"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/37-assembly-status-and-composition.md",
+            "source_sha256": "9891f75917619ea22c4d8839ea9e8843613b0d4da41d62398425f7a7c1b06af3",
+            "body_sha256": "c581a5b81ec5be2a22e9cf66bab5257b5f4274cb64ea7c6b0751a0c9dae9d335"
+          },
+          "hu": {
+            "path": "translation/37-assembly-status-and-composition.md",
+            "source_sha256": "8ace0112f06df343ef09190a118fa4caa22448edea7305b0886493bd2c1bcb0b",
+            "body_sha256": "fcf0f0fa80eaf08b13fad988d6e9bb417f70bd6c6595f4e8a58f27ff6ea7d764"
+          }
         }
       ]
     },
@@ -1004,6 +1500,22 @@
             "source_sha256": "2b623bf94b9d96962df860fb45816fcd188e310c839278c67e53169c579634d3",
             "body_sha256": "b77966eba3475b1d757291fd4304aef62eedd8e97fbc4887626c1b1f5dcc1aed"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/38-assembly-election-and-term.md",
+            "source_sha256": "f769e2149b4c20ec051315d439d0e2ada16b229f60bda64d6b2c2e5ea4ea8276",
+            "body_sha256": "e4c61a5ab300658a0f45d751ce1c046be41a4cb0fce3efd8b1fab181eae1d68c"
+          },
+          "hu": {
+            "path": "translation/38-assembly-election-and-term.md",
+            "source_sha256": "42ea65d96e2300abd12c1194ccd2e40bfa327a20971edc083ab8a137923ff77a",
+            "body_sha256": "b77966eba3475b1d757291fd4304aef62eedd8e97fbc4887626c1b1f5dcc1aed"
+          }
         }
       ]
     },
@@ -1022,6 +1534,22 @@
           "hu": {
             "path": "translation/39-status-of-members.md",
             "source_sha256": "868778fbd244e38f61900d03ce2851578fead7acc85288166a0781652f7e7022",
+            "body_sha256": "b4a7b7d6490486773f3a93cbafe2827479cfb57841acea2090a58d6547b14a74"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/39-status-of-members.md",
+            "source_sha256": "e509420773f251146a763c77da275056e9321771fcf303a3d4fc1d373db57d7d",
+            "body_sha256": "b7aa0ffe109635cb5342e823eb78bd4779cadd02c384718f0a4e3a453e0fea91"
+          },
+          "hu": {
+            "path": "translation/39-status-of-members.md",
+            "source_sha256": "0c08992a995f1ff90bdecf9b1f930e9411c4ccccb55e86ef2e5b5bf06e322261",
             "body_sha256": "b4a7b7d6490486773f3a93cbafe2827479cfb57841acea2090a58d6547b14a74"
           }
         }
@@ -1148,6 +1676,22 @@
             "source_sha256": "4703c41d9fdb006e7ff012fb138c21518dcd50ed02cea9e79c6e1e5748eef23a",
             "body_sha256": "9b9bbbaeb271603510eeb092ae372416ec519b77c374d803e54ae4b3fa01438b"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "1d31cc42f77b0216cb925293b2bc62ba94fc9f2daf3129f0b9b9f82eb07a9de9",
+            "body_sha256": "0b687aac02d26991303eef2a5ef984658b90bcb12226201d4e4dbec29e5f5ccc"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "c306514ed4cc8b24babb699fc053ca7c0067efef949e538446dc5e060c584bb6",
+            "body_sha256": "062026ec71b07b2af71b696f8043b8c1d1d3ec5d54d697fdd0835835436b2d1d"
+          }
         }
       ]
     },
@@ -1188,6 +1732,38 @@
             "source_sha256": "a483883cadcc60df11c91d7700964c262fabf3af40de3d3065bfe373df126a99",
             "body_sha256": "9b77e3a4ca50a25a881112e50caaff779dd24ca293f045e40746c2e38ab1d660"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/44-state-budget.md",
+            "source_sha256": "a752cdf4df19ce3cfa84bb0bc2f71f0eb802eba1e776e363df9fa31c290065ce",
+            "body_sha256": "80b74e4d271466fb1f0e3103c8a9c9c52dbe93b808a05ac03ceeb9e7ac3c0401"
+          },
+          "hu": {
+            "path": "translation/44-state-budget.md",
+            "source_sha256": "0dac40c0245c188e844d3d8f50d611b4ec0e27e6a486201b99fa14f9050636e1",
+            "body_sha256": "4eca287b1e8e93294d630c2592eec48fe28644cc73b57cd72a755beca6f7b909"
+          }
+        },
+        {
+          "recorded_at": "2026-10-26T22:18:42+00:00",
+          "kind": "metadata-review",
+          "reviewer": "2026-10-26 Research Update Plan inbound cross-reference sync",
+          "note": "Inbound referenced_by_articles updated after pruning signposts in Articles 52 and 80",
+          "en": {
+            "path": "articles/44-state-budget.md",
+            "source_sha256": "4c625f57ad663b8b321030c324cd9d6e7a3c8060bb1e8566b4df800f51bbbf4e",
+            "body_sha256": "80b74e4d271466fb1f0e3103c8a9c9c52dbe93b808a05ac03ceeb9e7ac3c0401"
+          },
+          "hu": {
+            "path": "translation/44-state-budget.md",
+            "source_sha256": "cf4299a0480d86d944e93212897e2c3e3cdc28830fef7379e054fa12da04babc",
+            "body_sha256": "4eca287b1e8e93294d630c2592eec48fe28644cc73b57cd72a755beca6f7b909"
+          }
         }
       ]
     },
@@ -1208,6 +1784,22 @@
             "source_sha256": "e8906d71da410b480302c6126bbb5235446ce74dadccd2abc91bdabd5600159e",
             "body_sha256": "5243b9e56d8e28330625bf815abea1ab503d5f684dc187e1c4c8c038139e7cd7"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/45-ratification-of-treaties.md",
+            "source_sha256": "cf987072c9d3ce3fc3f570271a256b2a75b0b001f6d761df4b23ffddb93ebf6d",
+            "body_sha256": "58f041ab83f11c79412cad4fcbca2d73683086752386af3594a6f740d4d71568"
+          },
+          "hu": {
+            "path": "translation/45-ratification-of-treaties.md",
+            "source_sha256": "dec5723526caf81dd7d6c8c4742bca54b529741e6983f59058f8cfe3ba264e8f",
+            "body_sha256": "578c87c926600a1da5427dc8db3aa7afc4da87279755b6065d9336ac599f585e"
+          }
         }
       ]
     },
@@ -1227,6 +1819,22 @@
             "path": "translation/46-oversight-of-executive.md",
             "source_sha256": "b64f3378012c1348677403acef2c359239f9aedb122463cf7942559d41137438",
             "body_sha256": "83d9b6a26514ceb6fe404ea2e788025c7e3f12f9334e5937a53e8196c6bb0c9a"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/46-oversight-of-executive.md",
+            "source_sha256": "b5fa4f21b081acbc044fdc1826c582b7f45656763d64bad1eb01676495b41ec8",
+            "body_sha256": "7b4c159d4847c7b765b54f7f7373cc55b52a57563db8e328f00fe9cb0c5228e2"
+          },
+          "hu": {
+            "path": "translation/46-oversight-of-executive.md",
+            "source_sha256": "4293f958d1bf84d9478504715af263541c16b0866d0ac64be2553581e49bc433",
+            "body_sha256": "82747b7d6dc431397e23dfd08a21573e18f55f5e890482153c4e3df2f425889d"
           }
         }
       ]
@@ -1263,6 +1871,22 @@
             "path": "translation/47-dissolution.md",
             "source_sha256": "e1406bdf4240d5c38dfa11f4ad7de6ce13e3f5df73d689993e40f37266c07841",
             "body_sha256": "8f158c00bfb3f989c5d8dfc1731ce866234de6e1c9d5759ed0ca833458fc0c29"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/47-dissolution.md",
+            "source_sha256": "692120f269160d9c50c6af916e8f17204666b1bc4d1f05ac0f112fcb308eff74",
+            "body_sha256": "96c163657a303b5605bfde3c5d75ca540bfb7c18947b529e2cb1e7fdfa684d10"
+          },
+          "hu": {
+            "path": "translation/47-dissolution.md",
+            "source_sha256": "12ade3110e5b6992bc4ce7d315f8585bef401944ee7e52e2c3961d47285ea70c",
+            "body_sha256": "f1fb0a3444e650e9e41f6b42614824aadabfc3142b595c779c323917907ea4d5"
           }
         }
       ]
@@ -1316,6 +1940,22 @@
             "source_sha256": "c8eac32e154fd49408d870eedcbb893569eaae8818575fd8103314a8b82cd950",
             "body_sha256": "4a36290727a7c87a2c940a2b02f2c0167124c98bbb5f73710a847ea917d0101d"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/48-president-status-and-election.md",
+            "source_sha256": "0c68f10e9d4e3ef6e1663d9f0ce1d3c564935009407cdb8113fff8d7c5bd8a49",
+            "body_sha256": "08660f129a37e6d76afbe0a7ba9eeae68ca6d624f295224e639568502c394d6f"
+          },
+          "hu": {
+            "path": "translation/48-president-status-and-election.md",
+            "source_sha256": "cf55be30ecc36a18e99c651dc12db03054f178605b0b15afd3bcbe9b424162c1",
+            "body_sha256": "2d4ba248877b2344929a6708064dc7ec906de5151c9b93cdc720d89aea368b91"
+          }
         }
       ]
     },
@@ -1352,6 +1992,22 @@
             "source_sha256": "91292ae8d44269e2e6f31b6f1474f3783a5f9bfed33ace38ba9dc9e05fd96507",
             "body_sha256": "ce11e7ca15b14f790a10b1aa5e999dd427de59c4496b5d284cd73531ba3e4e7b"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/49-president-term-and-replacement.md",
+            "source_sha256": "ac466cb2455da255a9681f4d685985a7a5aa7e9147f5623339207705f4a907d1",
+            "body_sha256": "a2dfb1373333fc665a9e38e08ecad8a044f605c8edaa6b79012d4699f31ace34"
+          },
+          "hu": {
+            "path": "translation/49-president-term-and-replacement.md",
+            "source_sha256": "ae8c45386fd42bab491636c57ffb520db83a98273c3cf02a99d64c8ab3c892cc",
+            "body_sha256": "ce11e7ca15b14f790a10b1aa5e999dd427de59c4496b5d284cd73531ba3e4e7b"
+          }
         }
       ]
     },
@@ -1370,6 +2026,22 @@
           "hu": {
             "path": "translation/50-president-powers.md",
             "source_sha256": "58068ce9122371d8ad4a610389e0472e1ad0cb8f2890dbefa2b7724126b7726d",
+            "body_sha256": "8931d0df64b7c1f9aa40fe2ede8be7c44c7aae0bbafc6fcbadabab5744879cd5"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/50-president-powers.md",
+            "source_sha256": "c795e68c9111daf2b455abef1721cca84b288ccd434994579872558f98515081",
+            "body_sha256": "0a44f36adbf408dc675f885be12a4158c1ee275bf1bbbb81aef480bf29015309"
+          },
+          "hu": {
+            "path": "translation/50-president-powers.md",
+            "source_sha256": "327cac13d3f65801852c39e7d51c2d42e03e874001d04bab632cf477702cc105",
             "body_sha256": "8931d0df64b7c1f9aa40fe2ede8be7c44c7aae0bbafc6fcbadabab5744879cd5"
           }
         }
@@ -1444,6 +2116,22 @@
             "source_sha256": "ed042b88a6df1a2a2cbb622633e497a84ac95a0abeeafdece8cdd053b3c21355",
             "body_sha256": "ea25f0fd42b8d3eef6e92bf71c3815af9fd0fe9a333225776e965d391caaf885"
           }
+        },
+        {
+          "recorded_at": "2026-10-26T22:18:42+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "2026-10-26 Research Update Plan synthesis (peer revisions + NBER empirical evidence)",
+          "note": "Paired EN/HU refinement from 2024-2026 peer revisions and NBER empirical synthesis",
+          "en": {
+            "path": "articles/52-removal-and-incapacity.md",
+            "source_sha256": "d9dba15ed71475a7b8ab58c3b2bf5ed0fc996bfc77c9b2729efc70d494510fd1",
+            "body_sha256": "156c2dfabc4c9c4b5079912c4fae1154948e478ca0790044b9044bbef01085c3"
+          },
+          "hu": {
+            "path": "translation/52-removal-and-incapacity.md",
+            "source_sha256": "d01735f39cdaaa8658c87f54d009e83bf63bbe2ba39fbc9a521391c64a98b331",
+            "body_sha256": "89de3ebbf2617612664438fa155144752fc64e1e0d8ae50603b1af5f8a59ae69"
+          }
         }
       ]
     },
@@ -1463,6 +2151,22 @@
             "path": "translation/53-government-status.md",
             "source_sha256": "710ed25124460a1af4e444a9393ddea9ecb4171d03d2a98482a5cb42173dd1f3",
             "body_sha256": "c237b20bec4c5753ccc3c07e584ff0e5f904af2a33411adbedac5bb05b5ae7aa"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/53-government-status.md",
+            "source_sha256": "bdc34dd9f3bc9e5d6b9c7212115b757c7d8054dd3e450ae921c136200fda4135",
+            "body_sha256": "b34cb13e73e825f166bead644212d3ce2831a2ecf60bec5b9296486d4fd1d5d6"
+          },
+          "hu": {
+            "path": "translation/53-government-status.md",
+            "source_sha256": "5ac962aac784b5d77728aa6dfae2ddd52e2c786067a3734116db6541325abebe",
+            "body_sha256": "e532390a98bcae2a1a5f831e07ee41429318fbbdc567ed78e4a06b2ea3fb11b9"
           }
         }
       ]
@@ -1516,6 +2220,22 @@
             "source_sha256": "cb5db2205264216b59b8f45d32f36d414ad420d1abc6d294e3cd2f2ad6ecf134",
             "body_sha256": "0e2c585f2f605ffa760272925c60fc3da3ea5fc7904ab6b0c72dc812ca53a405"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/54-government-formation.md",
+            "source_sha256": "884d317626c786e60fe7c5f33cb814f9ce0e81f57baa5c6d18cb280da2d2d057",
+            "body_sha256": "80fb0fc5c6faa791e078748c188a1ee1b0421b233173d26b7044b829a478d58d"
+          },
+          "hu": {
+            "path": "translation/54-government-formation.md",
+            "source_sha256": "4fd4877c58cf7ee21a586df8b049e4567c142e2b5cb865ef8525339fbeb4c9f2",
+            "body_sha256": "0d872e34b6544b7e73ab11c9ba895f72b5d004b16c123e847454d6172dfb6e31"
+          }
         }
       ]
     },
@@ -1536,6 +2256,22 @@
             "source_sha256": "76383e0299b7e22c35da04db2aade452c60f02a3913086c7469b6f04ba8ece70",
             "body_sha256": "4f2444cc1e698dfc6a9748866c746668d4b8c17926b3ca46fc3fa219df2a3f4e"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/55-prime-minister.md",
+            "source_sha256": "6cae68055c5c2396d45a94b8840a0bd29497157c68f0431f3541eec0cb880f3e",
+            "body_sha256": "e78b15999acb1604a8758831ea972a537b04c85070aa50023e3f4cde09051143"
+          },
+          "hu": {
+            "path": "translation/55-prime-minister.md",
+            "source_sha256": "e42c61b8c5107c4b0e6310bb8f73ff8d50da4b8828f13ddbcc5abb656bebd10d",
+            "body_sha256": "e0a29c55f433e955ff51bcb9516007bbe015b5857be00ced035bc1f40c9b341f"
+          }
         }
       ]
     },
@@ -1554,6 +2290,22 @@
           "hu": {
             "path": "translation/56-ministers.md",
             "source_sha256": "cf4d5819982c13c6ef59ddd257bc989630f7b71230810df875f9bfb58b095167",
+            "body_sha256": "d1368d43f64eafac45cd8127ac5ef1b8503fe116ad2db8844f84f79fbbfa6d35"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/56-ministers.md",
+            "source_sha256": "8bee2d854fd71cca30e2d7bca37aa713a41b577ddfff7c196329f7c0553e9830",
+            "body_sha256": "d9ce56b09df26e8b5d224025ec258b4766abf816c222d7f56de8c76e3c08d905"
+          },
+          "hu": {
+            "path": "translation/56-ministers.md",
+            "source_sha256": "901054341bd4b9d917c2483abb2ce86ff2fbf4d81567d566b8521afa935d7de9",
             "body_sha256": "d1368d43f64eafac45cd8127ac5ef1b8503fe116ad2db8844f84f79fbbfa6d35"
           }
         }
@@ -1608,6 +2360,22 @@
             "source_sha256": "44ff88b3e3ebde324c1a4163faa22b5dce11b97ad9b9feae4ee912fbae57aa46",
             "body_sha256": "80f31466ae6ff8e1860c276ec178f0f07e7707f408782cf419e9b5a25c0ecec6"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/57-constructive-no-confidence.md",
+            "source_sha256": "0a3b32143befdb5f0467396d890ac070753bba477bb931fb266245b64405887c",
+            "body_sha256": "87b9507022f2d3bba9aa33385e71242033d4914c317319184168cf746ec38ac4"
+          },
+          "hu": {
+            "path": "translation/57-constructive-no-confidence.md",
+            "source_sha256": "28356b54d724aafe70ac6493c17ed7a60e5afddabfb616f16a111634dc45b066",
+            "body_sha256": "80f31466ae6ff8e1860c276ec178f0f07e7707f408782cf419e9b5a25c0ecec6"
+          }
         }
       ]
     },
@@ -1626,6 +2394,22 @@
           "hu": {
             "path": "translation/58-government-powers.md",
             "source_sha256": "acb97841bcf9b71dc0af19898aa08ab3fb4c9ba87a4ca00f43aa095f695ffad5",
+            "body_sha256": "6bda9a48a59516c69d0548bddfd71db9028677822e84959c62ae4f545c53a2ab"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/58-government-powers.md",
+            "source_sha256": "5813cf36e6f999d115a26a405a4f2f3b24d38453ab19bf98f2110f01fed28764",
+            "body_sha256": "63a22f1aad6fe7ec4365e4281989a7cb002fcddc0ff3aa778e88b7d60180791c"
+          },
+          "hu": {
+            "path": "translation/58-government-powers.md",
+            "source_sha256": "48f60d3b5a0deeb40a06581169cad0bf35c5c2b35cb67b36a480f32f27c28ccc",
             "body_sha256": "6bda9a48a59516c69d0548bddfd71db9028677822e84959c62ae4f545c53a2ab"
           }
         }
@@ -1648,6 +2432,22 @@
             "source_sha256": "a0ecb985ee24a893c98e13d9e998cef3c1e7b8432157ccc12dafc51565f999fe",
             "body_sha256": "191e24643b4001e15fcf5768e4924f2e00eeb68f73aaf2d0c5288875198a1575"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/59-civil-service.md",
+            "source_sha256": "707ac29eeef35a0a51b89849beaac4cc09448b8d768c3ea4e57931de64cf4aa4",
+            "body_sha256": "d92a09145efe87db66bcb4629e1a41f1765f04de906748339e82bb8d3b2f4304"
+          },
+          "hu": {
+            "path": "translation/59-civil-service.md",
+            "source_sha256": "64a72e172d551555b0aad762e9319a776f1c401575862aedcd74c33d0afabb83",
+            "body_sha256": "3e6f047039991ee534461b6102a2c136b5e4dbddc5e75ea56fd304252c0f9180"
+          }
         }
       ]
     },
@@ -1667,6 +2467,22 @@
             "path": "translation/60-judicial-power.md",
             "source_sha256": "f112bfc864565b8aba11607fd4eda470eab0f44a14b8d6252fb87dd416fcffbd",
             "body_sha256": "ddbae6bb93536cfb4c9f03187beb7677e16d114122f5ee881472292b4567e1a5"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/60-judicial-power.md",
+            "source_sha256": "2fdb28ec32b51325c09a58b579a7a7d18efb0fac79b6be5bb5730ace4f319bf3",
+            "body_sha256": "f84d2f9340e245be4b984c1d911f575875d0095ebb2ee6e5db88054554f9e715"
+          },
+          "hu": {
+            "path": "translation/60-judicial-power.md",
+            "source_sha256": "fbfbdf363585243ac076b8eabc7f69ee9ccb408c3fd5d7035593dd19ba0c29fe",
+            "body_sha256": "04ba341801a19d5932856b4367f71a9f496e3f170c4e1c8dc819a0970c39c1cd"
           }
         }
       ]
@@ -1688,6 +2504,22 @@
             "source_sha256": "61158ec3626ffc4f2785afe2ed486cba1abcfcd9a901997c3c4f774c804cd7a5",
             "body_sha256": "54effbe64b31726adddbc9eb861cd2dbcf0a93d85ec9b118b2d8ceabff78eb9f"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/61-court-structure.md",
+            "source_sha256": "8d7d3d72c0239fd5df9b08615041d6439cf4093c97c0c3bfb59957fb9ce5f182",
+            "body_sha256": "f1e368f85d0852e82cba2eeb47ff296b7419997f85ba4ed927db75bc72dc9e1a"
+          },
+          "hu": {
+            "path": "translation/61-court-structure.md",
+            "source_sha256": "97a831b41cce755bca7ded19f88c9f97cc3d6066ee6983411a4a942e1f006a8a",
+            "body_sha256": "54effbe64b31726adddbc9eb861cd2dbcf0a93d85ec9b118b2d8ceabff78eb9f"
+          }
         }
       ]
     },
@@ -1707,6 +2539,22 @@
             "path": "translation/62-status-of-judges.md",
             "source_sha256": "39cd0d85c7cadb1fbd13b83bac3b2976e2af5bfbe8148b2950318cd10288823f",
             "body_sha256": "19484ed64e263f620deea4fc361995ef10f7530713e0a9589df6abb96407a154"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/62-status-of-judges.md",
+            "source_sha256": "b6363005fd9be329949d760109ad42bbe04b891b6067270a065bf4156eae1626",
+            "body_sha256": "13500bf2f3c263941b9fcaddc202395515b496c7ca808ea53ae991dc0460fb73"
+          },
+          "hu": {
+            "path": "translation/62-status-of-judges.md",
+            "source_sha256": "b3dc5559f04ae42fa456e11f6491fca978aed504213affa4bbcc9b5ead78eb22",
+            "body_sha256": "5b1f4f7417abcb4e78d07c72d636f2aae80d4019b902aa77e150b5565298a5a3"
           }
         }
       ]
@@ -1760,6 +2608,22 @@
             "source_sha256": "833c19631dd61a5f6fa510440bdc9b1e8e7cc5677267f47d4e8002b9315443a2",
             "body_sha256": "b55cf8c91cc832f976e94f6d90535ae56560ab791b4e3542b31e32f3985df16e"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/63-administration-of-judiciary.md",
+            "source_sha256": "7c575cc777de5eba3fc491ace67c537ee53ab85708bd4e7422d49c97e6a2433c",
+            "body_sha256": "7c0f0151248efc9545cf9ec55a0a41f9b47993d4ec2030b32359879a9dcf3c8e"
+          },
+          "hu": {
+            "path": "translation/63-administration-of-judiciary.md",
+            "source_sha256": "970b3ac3c64e56270b851ac541c8bfa33e82ea127d09cc91dce460e35cb9001a",
+            "body_sha256": "b55cf8c91cc832f976e94f6d90535ae56560ab791b4e3542b31e32f3985df16e"
+          }
         }
       ]
     },
@@ -1779,6 +2643,22 @@
             "path": "translation/64-public-prosecution.md",
             "source_sha256": "760ec8839ec990dc73e8051477c3035d6e3e79d2bf4d3b646d170b01ec5abcb7",
             "body_sha256": "ba9ef8b012f14a6157096e47745578fb6f1bd16ca1e96ba1ecffe9135bf08f66"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/64-public-prosecution.md",
+            "source_sha256": "76759ec9b8eebe4559aab5d980a54e8b7bd12eeccd4a13e4982f1ec0e0ad2882",
+            "body_sha256": "1fe01749bbbc163c8318242d741854fddc2d44d3fec9580ff4b1672222f1d416"
+          },
+          "hu": {
+            "path": "translation/64-public-prosecution.md",
+            "source_sha256": "1fa01c5f7ead7ac44e3f2c0f8b9021e635713bd2e5944500f36f409a2b15391c",
+            "body_sha256": "67a81c8fdb1fcaf25dbb8b6c5296b27130b6a2a4fdc4cf1241c37bed8f054854"
           }
         }
       ]
@@ -1852,6 +2732,38 @@
             "source_sha256": "cece16048412aa5e9ede6c78489834b4ed6be99068518035920ffa82edd44a70",
             "body_sha256": "f49b6b32b5e15e1c10abd49b95ae487edfe1d8b11a77c99fcbeb983b12428435"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/66-constitutional-court-status.md",
+            "source_sha256": "866ba0860db3f3329fb071b1241abc3be215bad112a8cd01cfe10e7ec3c13edf",
+            "body_sha256": "2ec6e2b3add6be7c21dd1afccca4be47c6f9a7e5b5e14e8c93f8f54c21dcb89b"
+          },
+          "hu": {
+            "path": "translation/66-constitutional-court-status.md",
+            "source_sha256": "d8feaffe71dd9217cac17aba9768a5fb3131c2d1163d765f83d75984ef5fb18f",
+            "body_sha256": "785d8ee511a59c6951d2d5c13df49102d8f84c76d343a31ea94ab813b9edf558"
+          }
+        },
+        {
+          "recorded_at": "2026-10-26T22:18:42+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "2026-10-26 Research Update Plan synthesis (peer revisions + NBER empirical evidence)",
+          "note": "Paired EN/HU refinement from 2024-2026 peer revisions and NBER empirical synthesis",
+          "en": {
+            "path": "articles/66-constitutional-court-status.md",
+            "source_sha256": "c82a4837baf8449dcd666644eda65d6a0621ee8143b71ffdf035490a038f5b08",
+            "body_sha256": "e1c3571541641ffa2ef505fcf18df3aeb51a17120de347264d0abc074ca44526"
+          },
+          "hu": {
+            "path": "translation/66-constitutional-court-status.md",
+            "source_sha256": "bf9cb9547a88ea2264eab471f417e41d3f2979b6711edb646162dd6e2ea8364f",
+            "body_sha256": "05c3508bbaf8d7ee800b69ca04076e6eb2e4c0596190d68a7c310780b6b6bb38"
+          }
         }
       ]
     },
@@ -1920,6 +2832,22 @@
             "source_sha256": "ec4152a321f762e29bb10969b56c5d57618f7583edbb58dde89bb39c6d1430fa",
             "body_sha256": "bc71703afae48c2fd27f3027264f747c9bde9e183fc8b00b734e84e3d89142d5"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/67-constitutional-court-election.md",
+            "source_sha256": "49a371b85863303f01fd2e3796d87ff320efc7e3a02549203271c41933a3f72f",
+            "body_sha256": "7890d13e1d67090998bec6360b6f8f93b959b1a81c83d9ee0c2a7cbdaaf69447"
+          },
+          "hu": {
+            "path": "translation/67-constitutional-court-election.md",
+            "source_sha256": "a1073006ef42d454e3165d20fb8583a04f7fc58352c26432ea08840e5c86f2f0",
+            "body_sha256": "bc71703afae48c2fd27f3027264f747c9bde9e183fc8b00b734e84e3d89142d5"
+          }
         }
       ]
     },
@@ -1955,6 +2883,38 @@
             "path": "translation/68-constitutional-court-jurisdiction.md",
             "source_sha256": "88157332e87a179c0ad48afbd4a066cc2a083e5ec11e0c0729f9185690d3b355",
             "body_sha256": "973d1482b19faaeb29ecc4cd02aeabcb6899f5e773400b52de13eea2b69ffb37"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "8d71b415d35314f9f6ee1e281319e7c62b0b67aacaeead68042efabccf6bdd5a",
+            "body_sha256": "4d89c9d6442473a05cc704d582465221ad22fc4114191c60a788b5727d56c1e6"
+          },
+          "hu": {
+            "path": "translation/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "368f5cfcf489dd8c9e4eb52c8bbe431421c91fba80d6b4e5b77c4602a8761fc8",
+            "body_sha256": "685938a1c2616b457cb0333a10b07cd560396ff55fa458835ecf79041c849caf"
+          }
+        },
+        {
+          "recorded_at": "2026-10-26T22:18:42+00:00",
+          "kind": "metadata-review",
+          "reviewer": "2026-10-26 Research Update Plan inbound cross-reference sync",
+          "note": "Inbound referenced_by_articles updated after pruning signposts in Articles 52 and 80",
+          "en": {
+            "path": "articles/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "c57d08ab0f68f76f528b7cc4c29295652bc807f4e5c65e0648a0aef75a051d6f",
+            "body_sha256": "4d89c9d6442473a05cc704d582465221ad22fc4114191c60a788b5727d56c1e6"
+          },
+          "hu": {
+            "path": "translation/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "dc4fe6a111b736852b70b26f9cfa895dc78b28330ddb816495885332182f5768",
+            "body_sha256": "685938a1c2616b457cb0333a10b07cd560396ff55fa458835ecf79041c849caf"
           }
         }
       ]
@@ -2028,6 +2988,22 @@
             "source_sha256": "b546f6db33e30ddaf35646a2a11e0628b09e5be0c17510797aa83153c352520e",
             "body_sha256": "1ce568c097a157d0009db6e363278209b9a1dab10c4bc507f63785a45c0d3a72"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/70-constitutional-court-decisions.md",
+            "source_sha256": "5e2540ed96a24b508fb3fce226f756fb7046150e5051d8f820dc10b0f667a4af",
+            "body_sha256": "7fb7f218e245dd937ecc6dba89993d56e23d7d93e05e0218617df6a5ace828c2"
+          },
+          "hu": {
+            "path": "translation/70-constitutional-court-decisions.md",
+            "source_sha256": "c9db8605b6eeeb3ae38cc38694023aa7a7a5bb00fbf696477fb717286a483f44",
+            "body_sha256": "1ce568c097a157d0009db6e363278209b9a1dab10c4bc507f63785a45c0d3a72"
+          }
         }
       ]
     },
@@ -2048,6 +3024,22 @@
             "source_sha256": "ca7875d50d454376db9a809c88c7bd7053ff11b0bb85a9ed1c646d605c3a56c1",
             "body_sha256": "4e1dace8754ab8c31c0ed70c86ddffea9f0cc66f763769185f741ca675d333d7"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/71-local-self-government-principle.md",
+            "source_sha256": "e4e8450dd7523b74f3792700fbd42888bd15adb956f78ad2acad7c9e9a32599c",
+            "body_sha256": "d4dba808364dc4a5928412994c6f14e149ef2af0b8604b07bbbbf69a2c4000eb"
+          },
+          "hu": {
+            "path": "translation/71-local-self-government-principle.md",
+            "source_sha256": "c563f3da75fb4e27edf8c1abc31da2cb25e22e5ccd1e552cde87e10c60ef8f18",
+            "body_sha256": "1b594c41ff981e5f317310f8681ec3f189e34247b7640b76ca76b6faa41543d3"
+          }
         }
       ]
     },
@@ -2066,6 +3058,22 @@
           "hu": {
             "path": "translation/72-local-authorities-and-organs.md",
             "source_sha256": "145ca3ee617b84363493ec7330170e7d1e78958a7a235f268b052213ff5034f4",
+            "body_sha256": "c7cdaa8815577040932dee578d23988dfe8866d1f949e18c9b5d4c8287023864"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/72-local-authorities-and-organs.md",
+            "source_sha256": "6b99b0491415c35100a781f2191e3aa7505718012d73f13ed4dedb5509293ccd",
+            "body_sha256": "af48d5b84df41fa0cc67ade2457318b1a30a8fdd25cfd0006394cce0594aeefe"
+          },
+          "hu": {
+            "path": "translation/72-local-authorities-and-organs.md",
+            "source_sha256": "012346b8f20ab3f53faf1edcb8a1e23e110f8f43585fc3fc643fcded4d415276",
             "body_sha256": "c7cdaa8815577040932dee578d23988dfe8866d1f949e18c9b5d4c8287023864"
           }
         }
@@ -2088,6 +3096,22 @@
             "source_sha256": "7b9ae83d3ba90cea02448dd5fae28be140bb0edbad00f895bb66411df32828d0",
             "body_sha256": "3090a94fe7187ea8569bd058ae608c28790a50a6e0413d6ef7c2a00619acad7a"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/73-local-powers.md",
+            "source_sha256": "70933057c05a8b5b3feecd563c0736f78dc00ce774a0f9e024ff555066208037",
+            "body_sha256": "09cc1a7ec1f66791e755a421c64aad78330fc6f06c3fa44f4189404fb91a008a"
+          },
+          "hu": {
+            "path": "translation/73-local-powers.md",
+            "source_sha256": "4ba08de104cbac8abe047e429be2d634d32f3cfab7d51ca2933bc78378dfd7ed",
+            "body_sha256": "6dbf15deb383c8a8b8163f10003c5e54d8683cafa5019498e88bf3a2ef73265a"
+          }
         }
       ]
     },
@@ -2106,6 +3130,22 @@
           "hu": {
             "path": "translation/74-local-finances-and-supervision.md",
             "source_sha256": "4caa48cf443093877d33187b1c0f08023400142b4ced36d1671090ff24840d63",
+            "body_sha256": "6569a70d812053f685173b0013142b348748fc6c24a04bc6bafc9eed134843ba"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/74-local-finances-and-supervision.md",
+            "source_sha256": "9094aaff7c2bad73e734aa5a21c25fd5b1ff4fd0ea79a111171774fd1c82e330",
+            "body_sha256": "2059b4d78da740ca9b0e5814c0e46a9f541d9eea4f92ff680b39b645be61a5b8"
+          },
+          "hu": {
+            "path": "translation/74-local-finances-and-supervision.md",
+            "source_sha256": "d28cc96d1d068c3333c82d3c4012e53aa3984f90583174c35e28e3c2b67ba3b6",
             "body_sha256": "6569a70d812053f685173b0013142b348748fc6c24a04bc6bafc9eed134843ba"
           }
         }
@@ -2127,6 +3167,22 @@
             "path": "translation/75-electoral-principles.md",
             "source_sha256": "98888dadd2a9d7be59791281ee0f3dcebb9915eebf8ff7583490d43415582048",
             "body_sha256": "a0977969c4796f9efa53f3651792e81f30de143face6b6f05ebd462a6e736512"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/75-electoral-principles.md",
+            "source_sha256": "f2c519b22a617a9118a57aa997947566b4978b8efb1479958e32a13f641c5916",
+            "body_sha256": "2c63e14ebca5754acd5f9fc5dfddc32fbe2f3459314d9be5926bf11ee9440d7c"
+          },
+          "hu": {
+            "path": "translation/75-electoral-principles.md",
+            "source_sha256": "ea23a7ecc4252ce53c5d72f76e2afce7947fa3acea80615d353516b958221a2c",
+            "body_sha256": "5c930e67ac081ec0eba9283d34d900f86482ecd9117e3254d7a3d7f113edb81c"
           }
         }
       ]
@@ -2164,6 +3220,22 @@
             "source_sha256": "9caeafd913fb247e313f01c86612cde3dfa60ddf9c13b8388c506c4911127f43",
             "body_sha256": "20f7f23f7e1a6e3fe40ab573979276fbfa3365af27e3aee5c711cbe2a8f774e6"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/76-electoral-administration.md",
+            "source_sha256": "1221bf2a366189003220c73525503b61d881895399a1ab18cd076bb731121c31",
+            "body_sha256": "6f8800ea6aea4125a1965d09eb5ebcc3393d7891a142d0aca394830a4f0b3554"
+          },
+          "hu": {
+            "path": "translation/76-electoral-administration.md",
+            "source_sha256": "012f97b7222b033546fcaa5e4d0a9d0d185088a5d20888f7f0fb1e4c8e5cfcf5",
+            "body_sha256": "20f7f23f7e1a6e3fe40ab573979276fbfa3365af27e3aee5c711cbe2a8f774e6"
+          }
         }
       ]
     },
@@ -2198,6 +3270,22 @@
           "hu": {
             "path": "translation/77-referendum.md",
             "source_sha256": "ff196b1be5f7d895f519f37b1dcf2a1b3dca477d73962daa16a064fd2ba210a8",
+            "body_sha256": "507ec16b9c11a8e03e513cfa8310c83ea1faa14635de821719d452952df14161"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/77-referendum.md",
+            "source_sha256": "bbfe309ad3e25be72790d56bdf2974d2ec44debac07329df55752b347614a6a2",
+            "body_sha256": "9b2ec57e77728cfc7e4d97fd170e5858aee69e2ffcecc0701dac2b7d8130ce92"
+          },
+          "hu": {
+            "path": "translation/77-referendum.md",
+            "source_sha256": "73159b3cbbf5d7b2ffad4e86900a098f04362c067938988e87cb4417e1a7a6f2",
             "body_sha256": "507ec16b9c11a8e03e513cfa8310c83ea1faa14635de821719d452952df14161"
           }
         }
@@ -2240,6 +3328,38 @@
             "source_sha256": "bde6988f9c1c8857fc3d3a991a9e12ba89384e9e0a151bc95462a9bd5252714e",
             "body_sha256": "e6b4b3dfc97d608e1015b0d77e2678fe5a6d91ce523cd37a5bf41891d63481d3"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/79-public-finance-principles.md",
+            "source_sha256": "cb8327df67a3e5ade4528bb0ad0355d782b39726140bb7f0fb746b69367d37bc",
+            "body_sha256": "db7f7c6bcb33d2cc6852c38c6780124d0bf00f8c0e46ea70f616549404fcf91c"
+          },
+          "hu": {
+            "path": "translation/79-public-finance-principles.md",
+            "source_sha256": "db64bad1922dfaa6de9de2e0842fe54691ece3f3751591a1c327604ecdc1cdaa",
+            "body_sha256": "b40d700fa458e0908226500f7afbcd45866cc3e086ecf6953bc6afcbee77be23"
+          }
+        },
+        {
+          "recorded_at": "2026-10-26T22:18:42+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "2026-10-26 Research Update Plan synthesis (peer revisions + NBER empirical evidence)",
+          "note": "Paired EN/HU refinement from 2024-2026 peer revisions and NBER empirical synthesis",
+          "en": {
+            "path": "articles/79-public-finance-principles.md",
+            "source_sha256": "1d22b9a32675a228ff0ad45edc366369b5fc99322e5561de339a52ad5a5e7a13",
+            "body_sha256": "ff8024376e9823bb9ba5b24d38f40c81b9e12092b0d720d78f4356da8bbdba2f"
+          },
+          "hu": {
+            "path": "translation/79-public-finance-principles.md",
+            "source_sha256": "f7594d24ef8472e5110336be9c9abe39caa7f6e32a47d5f7d20f20cca96abe10",
+            "body_sha256": "c71a55a3250ed29f2d89d998e358bae7504f82688431e040735358ab7563676e"
+          }
         }
       ]
     },
@@ -2259,6 +3379,38 @@
             "path": "translation/80-state-budget-rules.md",
             "source_sha256": "1e3cd3babfff44b47f977bec0e5e13986a8e7f8b26aa3efac6e7db01e37860f3",
             "body_sha256": "9ef16d32f4248b1ceac141b8a7cd0c2da162237ae53d29f98ca6f857dd043479"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/80-state-budget-rules.md",
+            "source_sha256": "a6012d57faf18e7ea9cfe997042b5a7d2aef0f3fb461751adda676fc2827e7d3",
+            "body_sha256": "8d9e12646fa5bf8c1a1e0fd70418025355d4aa816d6b35bc40ea6bccc81d307d"
+          },
+          "hu": {
+            "path": "translation/80-state-budget-rules.md",
+            "source_sha256": "05f1b13c680b8df8edf3c27260892e650f5e805626b4206b6f943128dc9bf168",
+            "body_sha256": "9ef16d32f4248b1ceac141b8a7cd0c2da162237ae53d29f98ca6f857dd043479"
+          }
+        },
+        {
+          "recorded_at": "2026-10-26T22:18:42+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "2026-10-26 Research Update Plan synthesis (peer revisions + NBER empirical evidence)",
+          "note": "Paired EN/HU refinement from 2024-2026 peer revisions and NBER empirical synthesis",
+          "en": {
+            "path": "articles/80-state-budget-rules.md",
+            "source_sha256": "6d410f6afc47d0ed12463eff386d0aabf9046ea92bf7514075ce0068b446eeb7",
+            "body_sha256": "3c8dfefb0a9ec58a5c04b08adecaf9123734fa84008206b179c8577aeba56805"
+          },
+          "hu": {
+            "path": "translation/80-state-budget-rules.md",
+            "source_sha256": "aacfdf8087afe676c25c36bb20f87c097c3eca39539444c00b0afec7c98fe504",
+            "body_sha256": "bdc88e7a56b92e4eda1db81882fb680318e51a14cc8fe7dd41a01719acb44b5b"
           }
         }
       ]
@@ -2296,6 +3448,22 @@
             "source_sha256": "619263387d3b88cd4fe2f83afa8d5c1ff049d78caa0c49c4af4f2b8916812078",
             "body_sha256": "efd735b220d89fec61dd5225b7333e43d9fc1c14bfdcb35e7e57b5c34be891dd"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/81-public-debt.md",
+            "source_sha256": "ed3bb3fdd7bb24bb1599f97ddb5213e3f5195892dbd8dddc2ce19c886c098feb",
+            "body_sha256": "2e75f5a910b1eba317660be2630af2e18a91002604b44c4344a14cf9673efd33"
+          },
+          "hu": {
+            "path": "translation/81-public-debt.md",
+            "source_sha256": "edb0084bebaf72b6012649a8e20769865e7bb31b33df90fb8193f38a9a983417",
+            "body_sha256": "efd735b220d89fec61dd5225b7333e43d9fc1c14bfdcb35e7e57b5c34be891dd"
+          }
         }
       ]
     },
@@ -2330,6 +3498,22 @@
           "hu": {
             "path": "translation/82-national-bank.md",
             "source_sha256": "e6315a23d9369e37ac034a79ab2851bdfe7594dfe6784ef8212704de30d984ff",
+            "body_sha256": "6cb06e935621153690840047486f767b8c19291d425dbbeb7e153593ce6cab84"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/82-national-bank.md",
+            "source_sha256": "fdb6e89b65aa709b155277a48c5ecf3b6d00015aeab6608e83469c82d33e670b",
+            "body_sha256": "77954b4f7ec5ffa69bc5cd94712e3f95e743adfbc5033c295fbebfa77759ecb6"
+          },
+          "hu": {
+            "path": "translation/82-national-bank.md",
+            "source_sha256": "c7ecdd0e1999168cdfa6d8d432df69cf1dfd2c4b60e7b44a9b53a6cfe1343d43",
             "body_sha256": "6cb06e935621153690840047486f767b8c19291d425dbbeb7e153593ce6cab84"
           }
         }
@@ -2384,6 +3568,22 @@
             "source_sha256": "69f3886a40068cfd82e03b9904b3d9b6bfc14db669a1d1a212cc9f4c856b90eb",
             "body_sha256": "b166f5924075d8d4541d71e6b8b66ea02cbdc163d9a31e66e903869b0d0e1121"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/83-state-audit-office.md",
+            "source_sha256": "fc62faaef911a3997b25820af280855e041a427511cd49a7200e591ccc970b49",
+            "body_sha256": "7c688b39571710d548f3a9372dfcf0b5c1a4b435ffba056358233edb10f33b64"
+          },
+          "hu": {
+            "path": "translation/83-state-audit-office.md",
+            "source_sha256": "81e4eddc8388824fd83a8cf0ed6a3ca71053a251101a524f0a12406fead682d0",
+            "body_sha256": "b166f5924075d8d4541d71e6b8b66ea02cbdc163d9a31e66e903869b0d0e1121"
+          }
         }
       ]
     },
@@ -2436,6 +3636,22 @@
             "source_sha256": "b335ac11d5c29a21bac92f0b0002fe9d270f26755aec954ab93765e03e5034a0",
             "body_sha256": "28766af132a683a5e88f5e80d3bb3f1fafde9f47dad08049baab2bd9af7177ee"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "3785e72735a9366de1f4ec3b5546a15a4a2cc0a8f46a01c98cfe34c0501bb710",
+            "body_sha256": "603c55d1c97a9e9cdf205c05aeb533c64ebcd213cab976091c81e0a6372c7ec6"
+          },
+          "hu": {
+            "path": "translation/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "0c4ee23ea82e12b1cae22b8c83b108366ceb30d27500b587c8b1a0c1cb8495c6",
+            "body_sha256": "28766af132a683a5e88f5e80d3bb3f1fafde9f47dad08049baab2bd9af7177ee"
+          }
         }
       ]
     },
@@ -2454,6 +3670,22 @@
           "hu": {
             "path": "translation/85-specialized-commissioners.md",
             "source_sha256": "9981763f640076ce30b288297059ac0ea51a9b1545837a211d5da24121145aad",
+            "body_sha256": "ada3919f337a415ec35864bfedfbbdc2277b86b3549490663947be4131b4b51b"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/85-specialized-commissioners.md",
+            "source_sha256": "32d8b4e838f7e037b4b5060197ec989e809502beb7ed84324fcb045dae22c6bd",
+            "body_sha256": "bbe7e9754f4cf072e2ce01e59ca689fb7e96a7c98f7ab809cc68e45d8e256020"
+          },
+          "hu": {
+            "path": "translation/85-specialized-commissioners.md",
+            "source_sha256": "32ae360a11d403fddfbe9fd3699603061e07cba18586fdfb0cb5f60e1b98e928",
             "body_sha256": "ada3919f337a415ec35864bfedfbbdc2277b86b3549490663947be4131b4b51b"
           }
         }
@@ -2512,6 +3744,22 @@
             "source_sha256": "37942ca08e1d41392233b82851174fea85315d0c190e4ddcf5d1af37835579c6",
             "body_sha256": "8feafac6022a69c64ea642547e4f3a65837696c07d7d31e6e89045884aa5abc4"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/87-armed-forces-and-defence.md",
+            "source_sha256": "ab0a9e14fb680c18419b9ba1b3f0de95c1548713f216f3c107c283b7ed0516c7",
+            "body_sha256": "3a176b5def2062db21974e1ea1b06c79a233384da1b1097cd6ebd7ac10806576"
+          },
+          "hu": {
+            "path": "translation/87-armed-forces-and-defence.md",
+            "source_sha256": "0a0d135f3614623ce547a9f600fd7d7ef48d57c9432a99a4e62980f9774042ac",
+            "body_sha256": "75e0a826921feac6391da470db6cdd2976033b473c6c7b2ee86466fd01464e83"
+          }
         }
       ]
     },
@@ -2547,6 +3795,22 @@
             "path": "translation/88-declaration-of-states-of-exception.md",
             "source_sha256": "fec4aa94e99fece6eaf4fc1420a5f74ba4657780c996e3372b9abb190820f7bc",
             "body_sha256": "4769ec2d9956a4ba6260fb5dd2f51285b284f0fc40a83ade55e600c08c88fadb"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/88-declaration-of-states-of-exception.md",
+            "source_sha256": "6eb47afebb4b0ecf14c6f282496c8cc1e424c30f5dbdb2e0e5e46ee619e31f78",
+            "body_sha256": "984fa948c71c5ac4bccd4e5979ec6fac9cc2e2abb5932fb6fffd025b71a80c59"
+          },
+          "hu": {
+            "path": "translation/88-declaration-of-states-of-exception.md",
+            "source_sha256": "7326ad9047ea2750b00f27e68f0cf17cdf367989f98c9afc4966d7d60ecd6bf0",
+            "body_sha256": "e55d0873cd21dc2b4a2e06136997e02ed5382d891eda1feca261eed99952afe2"
           }
         }
       ]
@@ -2584,6 +3848,22 @@
             "source_sha256": "c6842dd3e4df2bbb94c63e939848530e194b0df201e26886e7a747aa78eaf132",
             "body_sha256": "59d7b7dc9a123c0922f3f536415b2557fb8c354237354b049b6ccccc9d0cad2f"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/89-powers-during-state-of-exception.md",
+            "source_sha256": "ba0a2904321d5e225b3799adc6a4b4787656082b5ebe7d756e3a8393da7d2dc6",
+            "body_sha256": "7f3c4f01999d951eacbb15e1bfa26a240fa567e4eeae0aad998ec60c88ac49d5"
+          },
+          "hu": {
+            "path": "translation/89-powers-during-state-of-exception.md",
+            "source_sha256": "81dafe80c1e9c35345ce2f610f7f9e9e2e59c4692b7d332c2baa6fa680e53fdf",
+            "body_sha256": "83d1d6a9dc803f423be3d87e67d256b4346e5927cb66a405b5841dd9bcae4624"
+          }
         }
       ]
     },
@@ -2618,6 +3898,22 @@
           "hu": {
             "path": "translation/90-limitations-and-oversight-during-state-of-exception.md",
             "source_sha256": "c42e6985dd40a4f5675abf6d11d8f4d6f64ce5d15a81bfb46c8785e2b6433caa",
+            "body_sha256": "863eb5093aefe8c61b3656e766972d9a736820cb629dc363f2c2652b08d59cbf"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "53f42513d628a4ffcf4008718e7f15c8f84a5f52ce864c14d2944e016908bf85",
+            "body_sha256": "bc4ef630e6840ce7c231fd0d6891bbe3c84b0e8d127094f32d9eadafc3b15842"
+          },
+          "hu": {
+            "path": "translation/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "97d5726e97e1d8157345326aeec5f9052e1843e6a4ab829779b5e4540d2547e3",
             "body_sha256": "863eb5093aefe8c61b3656e766972d9a736820cb629dc363f2c2652b08d59cbf"
           }
         }
@@ -2672,6 +3968,22 @@
             "source_sha256": "d770d66b4e6c37080711e321d95c0e24b53461bcc2ad5d00a73770df056d1d70",
             "body_sha256": "6737f161515b35086ec7d31b99b7156df99bbc85811d879c9c17bf6e46a9ccfd"
           }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/91-termination-of-states-of-exception.md",
+            "source_sha256": "b75e906a27fb6722f3a0a67b19a0aca157561677d16129b19e9838da295b5ae3",
+            "body_sha256": "9e22fa8117be77981a3d1e7051d072f78697da28abedb7f26fa7369dbc61cbb4"
+          },
+          "hu": {
+            "path": "translation/91-termination-of-states-of-exception.md",
+            "source_sha256": "355eb3d9ce8b256741ad9673f7cb616f978738b84f68afb39e75897be1abaa60",
+            "body_sha256": "6737f161515b35086ec7d31b99b7156df99bbc85811d879c9c17bf6e46a9ccfd"
+          }
         }
       ]
     },
@@ -2691,6 +4003,22 @@
             "path": "translation/92-international-law-domestic-order.md",
             "source_sha256": "33bc52b23941ee81c06150caabcad14f084e41155c64622dd112d9557ec3642a",
             "body_sha256": "d79a19633b55c0c186ea2324b95d6d0a7a1fa5ac7dc656afb8944e3876ac222a"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inspected paired EN/HU revisions: pruned redundant Article 24 limitation boilerplate and pure table-of-contents signposts; refined Art 13 (vallás vagy meggyőződés), Art 16(2) dissolution logic, Art 10(3)/20(2)(b) jogi segítségnyújtás, Art 10(3)/21(1)/34(2)/59(1) jog/jogszerűség vs törvény, Art 7(3)/21(4) unqualified non-derogation, Art 24(3) syntax, and Art 26(3) phrasing.",
+          "en": {
+            "path": "articles/92-international-law-domestic-order.md",
+            "source_sha256": "c2c10672f455e8e35111fcb91e508f7be4fd6fd3aa531f134adafb5254b23fbb",
+            "body_sha256": "08d7f72a2696717898d798558cb99298b15325b4fa2290de879de8658092bf9e"
+          },
+          "hu": {
+            "path": "translation/92-international-law-domestic-order.md",
+            "source_sha256": "c2b4439d673bea48d019be538f78257c5e4305a24d7fe78f50726ea0dc355f31",
+            "body_sha256": "d23ae9a9c1af19441666f33ab9e0c0b449c8e8068829a49a606590aa002dbafb"
           }
         }
       ]
@@ -2726,6 +4054,22 @@
           "hu": {
             "path": "translation/93-international-treaties.md",
             "source_sha256": "779767c2c12cc2cbcf0eaffd868f03d0ab98ef066bc55306e00a35adc1e3df43",
+            "body_sha256": "94c5aec135963c88b7a3943b51f1f481e4a6137c130817cf13e4e25ede91b70a"
+          }
+        },
+        {
+          "recorded_at": "2026-10-22T21:08:26+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (October 2026 editorial & cross-reference pass)",
+          "note": "Inbound referenced_by_articles metadata regenerated after pruning pure signpost cross-references.",
+          "en": {
+            "path": "articles/93-international-treaties.md",
+            "source_sha256": "0781364bbd41e0eeae220dc89e144ff78e19398b6524cb9a54d80c919cb3d921",
+            "body_sha256": "e27a8181191d25a54bbc8edeece53f2a89fd72c2210c22b72d4a231682525dbd"
+          },
+          "hu": {
+            "path": "translation/93-international-treaties.md",
+            "source_sha256": "363c477b180f9ccdae6a2df21ae3ff9a1f012b3d360d98813272e0c70871ea04",
             "body_sha256": "94c5aec135963c88b7a3943b51f1f481e4a6137c130817cf13e4e25ede91b70a"
           }
         }

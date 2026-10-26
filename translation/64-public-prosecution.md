@@ -11,11 +11,11 @@ primary_sources:
     why: detailed autonomous prosecution
 hungarian_baseline_used: partial
 durability: NA-elected prosecutor was an 11% EUw minority — relocated to the council route; 9-yr non-renewable insulation (topic 07)
-references_articles: [62, 63]
+references_articles: [62]
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 64. cikk — Az Ügyészség
@@ -25,8 +25,8 @@ meghatározott eljárásokban képviseli a közérdeket.
 
 (2) Az Ügyészséget a Legfőbb Ügyész vezeti.
 
-(3) A Legfőbb Ügyészt a 63. cikk szerinti Országos Bírói Tanács jelölése
-alapján nevezik ki, az Országgyűlés megerősítésével.
+(3) A Legfőbb Ügyészt az Országos Bírói Tanács jelölése alapján nevezik ki, az
+Országgyűlés megerősítésével.
 
 (4) A Legfőbb Ügyész megbízatása kilenc évre szól, és nem újítható meg.
 

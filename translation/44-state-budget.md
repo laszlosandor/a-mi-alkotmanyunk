@@ -11,11 +11,11 @@ primary_sources:
     why: clear procedure plus deadlines
 hungarian_baseline_used: full
 durability: special budget process 92% EUw (topics 05/13)
-references_articles: [80]
-referenced_by_articles: [42, 80]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 44. cikk — Az állami költségvetés elfogadása
@@ -26,6 +26,3 @@ alapján fogadja el.
 (2) Ha az állami költségvetést a költségvetési év kezdete előtt nem fogadják
 el, a kiadások teljesítése az előző költségvetés alapján folytatódik. E
 kiadások teljesítése havonta időarányos, az új költségvetés elfogadásáig.
-
-(3) Az állami költségvetésre vonatkozó további szabályokról a 80. cikk
-rendelkezik.

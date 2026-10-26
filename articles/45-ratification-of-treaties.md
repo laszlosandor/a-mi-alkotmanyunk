@@ -11,9 +11,9 @@ primary_sources:
     why: treaty hierarchy and procedure clearly set out
 hungarian_baseline_used: full
 durability: HEADFORN 83% / TREATINI_1 64% / TREATAP_4 70% EUw; one peer repeal (NL 2002) noted, below the bar (topics 05/12)
-references_articles: [92, 93, 94]
-referenced_by_articles: [42, 50]
-status: draft-v2
+references_articles: [94]
+referenced_by_articles: [50]
+status: draft-v3
 ---
 
 ## Article 45 — Ratification of international treaties
@@ -25,6 +25,3 @@ and concludes international treaties.
 fundamental rights, binds the public finances, or concerns a matter reserved to
 legislation. Hungary is bound by such a treaty only upon ratification. A treaty
 transferring competences to the European Union is subject to Article 94.
-
-(3) The place of international law and of treaties in the legal order of Hungary is
-set out in Articles 92 and 93.

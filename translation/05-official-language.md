@@ -11,11 +11,11 @@ primary_sources:
     why: official language plus recognition of regional languages
 hungarian_baseline_used: full
 durability: LANGPROT fastest-spreading identity provision (+40 since 1990); sign language uncoded (topic 01)
-references_articles: [8]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 5. cikk — A hivatalos nyelv és az elismert nyelvek
@@ -27,4 +27,4 @@ Használatuk törvényben meghatározott feltételek szerint biztosított.
 
 (3) Magyarország elismeri és támogatja a magyar jelnyelvet.
 
-(4) A nyelv a 8. cikk szerint nem lehet hátrányos megkülönböztetés alapja.
+(4) A nyelv nem lehet hátrányos megkülönböztetés alapja.

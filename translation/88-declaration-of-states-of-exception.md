@@ -14,10 +14,10 @@ primary_sources:
     why: declaration must state grounds, territory, and duration (specificity rule)
 hungarian_baseline_used: partial
 durability: EM 81% EUw; legislative involvement 60% EUw / 76% of EU regimes; the flat 2/3 threshold is stricter than any coded peer, deliberate (topic 10)
-references_articles: [89, 90, 91]
-referenced_by_articles: [24, 43, 50, 58, 87, 89, 91, 96, 101]
-status: draft-v3
-translated_from: draft-v3
+references_articles: []
+referenced_by_articles: [24, 43, 50, 58, 89, 91, 96, 101]
+status: draft-v4
+translated_from: draft-v4
 translation_status: hu-v3
 ---
 
@@ -42,6 +42,3 @@ A kihirdetés hatályát veszti, ha az Országgyűlés tizenöt napon belül
 a (2) bekezdés szerint meg nem erősíti. E megerősítés nélkül lényegében
 azonos okból az ideiglenes különleges jogrend nem hosszabbítható meg és nem
 hirdethető ki újra.
-
-(5) A különleges jogrend idején gyakorolható hatáskörökről a 89. cikk,
-ellenőrzéséről a 90. cikk, megszüntetéséről a 91. cikk rendelkezik.

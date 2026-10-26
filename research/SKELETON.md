@@ -76,7 +76,7 @@ primary_sources:
     why: explicit ideological and religious neutrality clause (PLAN §7 watchlist)
 hungarian_baseline: yes
 length: short
-cross_refs_out: [2, 3]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -100,8 +100,8 @@ primary_sources:
     why: supreme power vested in the Nation; exercised directly or through representatives
 hungarian_baseline: yes
 length: short
-cross_refs_out: [77]
-cross_refs_in: [1]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Sovereignty belongs to the People, expressly defined as Hungarian citizens collectively. Sovereignty is exercised directly through referendum under Article 77 and indirectly through elected representatives. No body or person may appropriate sovereign authority.
@@ -121,8 +121,8 @@ primary_sources:
     why: the Constitution is the supreme law of the Republic
 hungarian_baseline: partial
 length: short
-cross_refs_out: [66, 68]
-cross_refs_in: [1]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 This Constitution is the supreme law of Hungary. State power is exercised by
@@ -171,7 +171,7 @@ primary_sources:
     why: official language plus recognition of regional languages
 hungarian_baseline: yes
 length: short
-cross_refs_out: [8]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -195,8 +195,8 @@ primary_sources:
     why: citizenship by descent, naturalization, protection abroad
 hungarian_baseline: yes
 length: short
-cross_refs_out: [33]
-cross_refs_in: [33]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Establishes the principle of Hungarian citizenship, protection against
@@ -222,7 +222,7 @@ primary_sources:
     why: incorporates dignity into the foundational article
 hungarian_baseline: yes
 length: short
-cross_refs_out: [24]
+cross_refs_out: []
 cross_refs_in: [24]
 ```
 
@@ -244,8 +244,8 @@ primary_sources:
     why: broad equality plus express prohibition on grounds including age
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [24]
-cross_refs_in: [5, 31]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Every person is equal before the law. No person may be discriminated against
@@ -292,7 +292,7 @@ primary_sources:
     why: clear procedural protections
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [20, 24]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -316,7 +316,7 @@ primary_sources:
     why: integrated treatment of privacy, communications, and the home
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [12, 24]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -339,8 +339,8 @@ primary_sources:
     why: explicit protection in the constitutional text
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [85]
-cross_refs_in: [11]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Every person has the right to the protection of personal data concerning
@@ -351,7 +351,7 @@ authority.
 ```yaml
 id: 13
 slug: freedom-of-conscience-and-religion
-title: Freedom of conscience, religion, and belief
+title: Freedom of thought, conscience, and religion
 part: II — Fundamental Rights and Freedoms
 topics: [fundamental-rights-and-freedoms]
 primary_sources:
@@ -384,7 +384,7 @@ primary_sources:
     why: gold standard for media pluralism and protection of sources
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [24]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -393,8 +393,9 @@ image, or any other form. The freedom and pluralism of the press are
 guaranteed. There shall be no prior censorship. The protection of journalistic
 sources is guaranteed by law. Public broadcasting shall serve the public
 interest and operate independently of political control. Every person has the
-right of access to data of public interest held by public authorities,
-subject to limits set by law.
+right of access to data of public interest held by public authorities or
+relating to the use of public funds and public property, subject to limits set
+by law.
 
 ```yaml
 id: 15
@@ -411,7 +412,7 @@ primary_sources:
     why: combined treatment with freedom of association
 hungarian_baseline: yes
 length: short
-cross_refs_out: [24]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -434,7 +435,7 @@ primary_sources:
     why: clear treatment of formation and dissolution
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [24]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -482,7 +483,7 @@ primary_sources:
     why: clear expropriation procedure with compensation
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [24]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -506,8 +507,8 @@ primary_sources:
     why: free economic initiative subject to social purpose
 hungarian_baseline: partial
 length: short
-cross_refs_out: [24, 27]
-cross_refs_in: [27]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Every person has the right to choose an occupation and to pursue economic
@@ -528,8 +529,8 @@ primary_sources:
     why: convention-aligned wording for predictable interpretation
 hungarian_baseline: yes
 length: long
-cross_refs_out: [24, 60, 61]
-cross_refs_in: [10]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Every person has the right of access to a court and to a fair and public
@@ -553,7 +554,7 @@ primary_sources:
     why: convention-aligned wording
 hungarian_baseline: yes
 length: short
-cross_refs_out: [24]
+cross_refs_out: []
 cross_refs_in: [24]
 ```
 
@@ -577,8 +578,8 @@ primary_sources:
     why: comprehensive treatment of political participation
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [75, 77]
-cross_refs_in: [75]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Every Hungarian citizen of voting age has the right to vote and to stand for
@@ -602,7 +603,7 @@ primary_sources:
     why: modern right to good administration
 hungarian_baseline: partial
 length: short
-cross_refs_out: [84]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -633,7 +634,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [7, 9, 13, 21, 88, 89]
-cross_refs_in: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 89]
+cross_refs_in: [9, 13, 17, 89]
 ```
 
 Fundamental rights may be limited only by generally applicable law, for a legitimate constitutional aim, where necessary and proportionate; their essential content remains protected. Rights reserved to citizens retain that scope. During a state of exception under Articles 88 and 89, the protected Article 7 dignity, Article 9 life and integrity protections, Article 13 freedoms and Article 21 legality guarantees may not be suspended or their ordinary safeguards relaxed. This distinguishes absolute prohibitions from permissible ordinary limitations; emergency declaration creates no lower standard.
@@ -703,8 +704,8 @@ primary_sources:
     why: right to work plus dignity and remuneration
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [19]
-cross_refs_in: [19]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Every person has the right to work, to freely chosen occupation, and to fair
@@ -750,8 +751,8 @@ primary_sources:
     why: "family and parenthood protection adapted; the source defines marriage as a man-woman union, which this draft does not adopt"
 hungarian_baseline: yes
 length: short
-cross_refs_out: [30]
-cross_refs_in: [30]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Marriage and family enjoy the protection of the State. The right and duty of
@@ -773,8 +774,8 @@ primary_sources:
     why: detailed protection including against exploitation
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [29]
-cross_refs_in: [29]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Every child has the right to the care and protection necessary for their
@@ -797,7 +798,7 @@ primary_sources:
     why: state action duty plus dignity guarantee
 hungarian_baseline: yes
 length: short
-cross_refs_out: [8]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -847,8 +848,8 @@ primary_sources:
     why: balanced treatment of descent and naturalization
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [6]
-cross_refs_in: [6]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Hungarian citizenship is acquired primarily by descent. Naturalization is
@@ -872,8 +873,8 @@ primary_sources:
     why: foreigners enjoy public freedoms under treaty and law
 hungarian_baseline: partial
 length: short
-cross_refs_out: [35]
-cross_refs_in: [35]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Foreigners present in Hungary enjoy the fundamental rights set out in this
@@ -896,8 +897,8 @@ primary_sources:
     why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline: partial
 length: short
-cross_refs_out: [9, 34]
-cross_refs_in: [34]
+cross_refs_out: [9]
+cross_refs_in: []
 ```
 
 Hungary grants asylum on the conditions set by law and by international
@@ -947,7 +948,7 @@ primary_sources:
     why: combined institutional and compositional treatment
 hungarian_baseline: yes
 length: short
-cross_refs_out: [38, 39]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -971,7 +972,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [40, 43, 75, 91]
-cross_refs_in: [37, 43, 75, 76, 96, 101]
+cross_refs_in: [43, 76, 96, 101]
 ```
 
 The Assembly's four-year electoral period runs from its first sitting.
@@ -997,7 +998,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [37]
+cross_refs_in: []
 ```
 
 Members enjoy immunity from legal proceedings for opinions expressed and
@@ -1074,7 +1075,7 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline: yes
 length: long
-cross_refs_out: [43, 44, 45, 50, 68, 78]
+cross_refs_out: [43, 68, 78]
 cross_refs_in: [50, 96]
 ```
 
@@ -1148,8 +1149,8 @@ primary_sources:
     why: clear procedure plus deadlines
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [80]
-cross_refs_in: [42, 80]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 The National Assembly adopts the state budget annually on the proposal of
@@ -1172,8 +1173,8 @@ primary_sources:
     why: treaty hierarchy and procedure clearly set out
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [92, 93, 94]
-cross_refs_in: [42, 50]
+cross_refs_out: [94]
+cross_refs_in: [50]
 ```
 
 The President of the Republic represents Hungary in international relations
@@ -1197,7 +1198,7 @@ primary_sources:
     why: well-organized accountability mechanisms
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [57, 58]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -1222,7 +1223,7 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline: partial
 length: short
-cross_refs_out: [50, 57, 91]
+cross_refs_out: [57, 91]
 cross_refs_in: [50, 54, 57]
 ```
 
@@ -1259,7 +1260,7 @@ primary_sources:
     url: https://www.finlex.fi/api/media/statute-foreign-language-translation/688686/mainPdf/main.pdf
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [49, 50]
+cross_refs_out: []
 cross_refs_in: [49, 101]
 ```
 
@@ -1290,7 +1291,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [40, 48, 52]
-cross_refs_in: [48, 52]
+cross_refs_in: [52]
 ```
 
 The President may be re-elected once. The term begins on taking office under
@@ -1316,7 +1317,7 @@ primary_sources:
 hungarian_baseline: yes
 length: long
 cross_refs_out: [42, 45, 47, 51, 88]
-cross_refs_in: [42, 47, 48]
+cross_refs_in: []
 ```
 
 The President promulgates laws; concludes treaties (subject to Article 45);
@@ -1366,13 +1367,14 @@ primary_sources:
     why: criminal liability only for treason or against the Constitution
 hungarian_baseline: partial
 length: short
-cross_refs_out: [49, 68]
+cross_refs_out: [49]
 cross_refs_in: [49]
 ```
 
 Removal requires the Constitutional Court's decision, initiated by two-thirds
 of all MPs for grave constitutional violation or serious crime; the Court may
-suspend office pending proceedings. The Court determines incapacity and recovery
+suspend office pending proceedings and removes the President if it establishes
+the violation or offence. The Court determines incapacity and recovery
 on request of the President, Government, Speaker or one-fifth of all MPs within
 five days, hearing the President where possible and using independent medical
 evidence when relevant. Interim replacement follows Article 49. Political
@@ -1398,7 +1400,7 @@ primary_sources:
     why: government as executive of policy and administration
 hungarian_baseline: yes
 length: short
-cross_refs_out: [55, 56]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -1423,7 +1425,7 @@ primary_sources:
     why: three-attempts-then-dissolution timing close to the synthesised 60-day window
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [47, 55, 57]
+cross_refs_out: [47, 57]
 cross_refs_in: [57]
 ```
 
@@ -1454,8 +1456,8 @@ primary_sources:
     why: directs and coordinates government activity
 hungarian_baseline: yes
 length: short
-cross_refs_out: [56]
-cross_refs_in: [53, 54]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 The Prime Minister directs the work of the Government and bears political
@@ -1478,7 +1480,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [53, 55]
+cross_refs_in: []
 ```
 
 Ministers head ministries. Each Minister is responsible for the affairs of
@@ -1504,7 +1506,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [47, 54]
-cross_refs_in: [46, 47, 54]
+cross_refs_in: [47, 54]
 ```
 
 Constructive no confidence immediately elects the successor and ends the
@@ -1535,7 +1537,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [87, 88]
-cross_refs_in: [46]
+cross_refs_in: []
 ```
 
 The Government directs domestic and foreign policy, civil administration, and
@@ -1587,8 +1589,8 @@ primary_sources:
     why: functional independence — no outside direction of individual cases or case allocation
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [61, 62, 63]
-cross_refs_in: [20]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Judicial power is exercised by independent courts established by law. Judges
@@ -1613,7 +1615,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [20, 60]
+cross_refs_in: []
 ```
 
 The court system consists of the Curia as the supreme judicial body, regional
@@ -1635,8 +1637,8 @@ primary_sources:
     why: detailed protections by self-governing body
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [63]
-cross_refs_in: [60, 64]
+cross_refs_out: []
+cross_refs_in: [64]
 ```
 
 Judges are appointed for life, until the retirement age set by law. Judges
@@ -1660,7 +1662,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [60, 62, 64]
+cross_refs_in: []
 ```
 
 The administration of the judiciary is conducted by a National Council of
@@ -1691,7 +1693,7 @@ primary_sources:
     why: detailed autonomous prosecution
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [62, 63]
+cross_refs_out: [62]
 cross_refs_in: []
 ```
 
@@ -1742,20 +1744,22 @@ primary_sources:
     article: 24 (2011 Fundamental Law)
     why: 15-justice composition retained as the "kept" shell per hungarian-baseline §6e
   - country: DE
-    article: "93(2)–(3) (post-2024 Basic Law)"
-    why: "composition and nonrenewable term; the separate two-thirds statutory election model is BVerfGG §§6–7"
+    article: "93(1)–(4) (post-2024 Basic Law)"
+    why: "composition, nonrenewable term, and procedural autonomy; the separate two-thirds statutory election model is BVerfGG §§6–7"
     url: https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html
   - country: ES
-    article: 159
-    why: staggered renewal by thirds every three years
+    article: 159-160
+    why: staggered renewal by thirds every three years and election of the Court President by the justices
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [67, 68]
-cross_refs_in: [3, 101]
+cross_refs_out: []
+cross_refs_in: [101]
 ```
 
 The Constitutional Court is the body that interprets and protects this
-Constitution. It consists of fifteen justices.
+Constitution. It consists of fifteen justices. The justices elect the President
+of the Constitutional Court from among their members, and the Court adopts its
+own rules of procedure within the framework of law.
 
 ```yaml
 id: 67
@@ -1774,7 +1778,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [66, 101]
+cross_refs_in: [101]
 ```
 
 Justices are elected by the National Assembly by a two-thirds majority, from
@@ -1807,8 +1811,8 @@ primary_sources:
     why: clear list of competences and standing
 hungarian_baseline: yes
 length: long
-cross_refs_out: [69, 70]
-cross_refs_in: [3, 42, 52, 66]
+cross_refs_out: [69]
+cross_refs_in: [42]
 ```
 
 The Constitutional Court rules on the conformity of laws and other legal
@@ -1856,7 +1860,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [68]
+cross_refs_in: []
 ```
 
 Decisions of the Constitutional Court are final and binding on all public
@@ -1887,7 +1891,7 @@ primary_sources:
     why: subsidiarity as the principle of competence assignment
 hungarian_baseline: yes
 length: short
-cross_refs_out: [72, 73]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -1915,7 +1919,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [71]
+cross_refs_in: []
 ```
 
 Hungary is divided into municipalities and counties. Each local community
@@ -1943,8 +1947,8 @@ primary_sources:
     why: a law aimed at a single community requires that community's consent (anti-targeting)
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [74]
-cross_refs_in: [71, 101]
+cross_refs_out: []
+cross_refs_in: [101]
 ```
 
 Local governments manage local public affairs within their territory,
@@ -1973,7 +1977,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [73]
+cross_refs_in: []
 ```
 
 Local governments dispose of their own revenues and receive transfers from
@@ -2000,8 +2004,8 @@ primary_sources:
     why: parallel treatment of universality and secrecy
 hungarian_baseline: yes
 length: short
-cross_refs_out: [22, 38, 76]
-cross_refs_in: [22, 38]
+cross_refs_out: []
+cross_refs_in: [38]
 ```
 
 Elections in Hungary are universal, equal, direct, free, and secret. The
@@ -2027,7 +2031,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [38]
-cross_refs_in: [43, 75]
+cross_refs_in: [43]
 ```
 
 Independent National Election and Boundary Commissions administer votes and draw population-equal, territorially coherent constituencies. Cardinal law secures their independence. Changes to the Article 38 electoral system, including boundaries, apply only at elections at least one year after promulgation; an earlier poll uses prior rules. The same applies to local electoral-law changes. Only a published Constitutional Court decision may authorize earlier application strictly necessary to remedy an established constitutional violation while preserving free and fair elections.
@@ -2055,7 +2059,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [97]
-cross_refs_in: [2, 22]
+cross_refs_in: []
 ```
 
 A referendum may be initiated by the National Assembly, by the Government,
@@ -2113,15 +2117,16 @@ primary_sources:
     why: a law creating new expenditure shall identify the resources to cover it
 hungarian_baseline: yes
 length: short
-cross_refs_out: [80, 81, 82, 83]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
 Public revenues and expenditures rest on principles of legality, equity,
-transparency, and sustainability. The principles of taxation are set by law,
-under which every person contributes according to ability. A law that creates
-or increases a public expenditure shall identify the resources to meet it, as
-verified under the procedure set out in law.
+transparency, and sustainability. Every body managing public funds or public
+property shall account publicly for its management. The principles of taxation
+are set by law, under which every person contributes according to ability. A
+law that creates or increases a public expenditure shall identify the resources
+to meet it, as verified under the procedure set out in law.
 
 ```yaml
 id: 80
@@ -2138,13 +2143,13 @@ primary_sources:
     why: clear annual budget cycle
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [44]
-cross_refs_in: [44, 79]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 The Government prepares the draft state budget and the final accounts.
-Their adoption by the National Assembly follows the procedure set out in
-Article 44. Detailed rules are set out in law.
+The National Assembly adopts the state budget and approves the final accounts
+by law. Detailed rules are set out in law.
 
 ```yaml
 id: 81
@@ -2165,7 +2170,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
-cross_refs_in: [43, 79, 101]
+cross_refs_in: [43, 101]
 ```
 
 Public debt shall be maintained at a level consistent with sustainability
@@ -2193,7 +2198,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [79]
+cross_refs_in: []
 ```
 
 The National Bank of Hungary is the central bank, independent in performing its statutory mandate consistently with EU law. Public-sector credit, direct public-debt purchases and other monetary financing prohibited by EU law are barred, respecting its exceptions. Realized profit distribution remains possible only under law and EU law while preserving financial independence.
@@ -2220,7 +2225,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [79]
+cross_refs_in: []
 ```
 
 The State Audit Office is the supreme financial and audit body of the
@@ -2254,7 +2259,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [23]
+cross_refs_in: []
 ```
 
 The Commissioner for Fundamental Rights protects the fundamental rights of
@@ -2287,7 +2292,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [12, 43]
+cross_refs_in: [43]
 ```
 
 Specialized commissioners may be established by cardinal Act to protect
@@ -2337,7 +2342,7 @@ primary_sources:
     why: clear principles for national defence
 hungarian_baseline: yes
 length: short
-cross_refs_out: [88, 89]
+cross_refs_out: []
 cross_refs_in: [58]
 ```
 
@@ -2363,8 +2368,8 @@ primary_sources:
     why: declaration must state grounds, territory, and duration (specificity rule)
 hungarian_baseline: partial
 length: long
-cross_refs_out: [89, 90, 91]
-cross_refs_in: [24, 43, 50, 58, 87, 89, 91, 96, 101]
+cross_refs_out: []
+cross_refs_in: [24, 43, 50, 58, 89, 91, 96, 101]
 ```
 
 The National Assembly declares a state of war, emergency, or natural disaster
@@ -2392,8 +2397,8 @@ primary_sources:
     why: parliament continues in session; no dissolution
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [24, 88, 90]
-cross_refs_in: [24, 43, 87, 88]
+cross_refs_out: [24, 88]
+cross_refs_in: [24, 43]
 ```
 
 During a state of exception declared under Article 88, the Government may take only measures authorized by the cardinal Act, necessary to address its cause and proportionate to its gravity. The Article 24(3) protected rights may not be suspended or their ordinary safeguards relaxed. The National Assembly continues to sit and cannot be dissolved. The Constitutional Court retains review under Article 90.
@@ -2414,7 +2419,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [43, 88, 89]
+cross_refs_in: [43]
 ```
 
 The Constitutional Court and ordinary courts retain their full functions.
@@ -2444,7 +2449,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: [88]
-cross_refs_in: [38, 43, 47, 88]
+cross_refs_in: [38, 43, 47]
 ```
 
 An exception ends on declared expiry, Assembly decision or disappearance of its
@@ -2486,8 +2491,8 @@ primary_sources:
     why: conformity with generally recognized rules
 hungarian_baseline: yes
 length: short
-cross_refs_out: [93]
-cross_refs_in: [45]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 The generally recognized rules of international law form part of the legal
@@ -2509,7 +2514,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: [94]
-cross_refs_in: [45, 92]
+cross_refs_in: []
 ```
 
 Ratified treaties form part of Hungary's legal order and, in accordance with their terms, prevail over conflicting laws including cardinal Acts and subordinate legal rules. Article 94 governs EU-law effects; the general treaty hierarchy creates no EU identity reservation.

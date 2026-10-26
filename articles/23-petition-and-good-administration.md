@@ -11,9 +11,9 @@ primary_sources:
     why: modern right to good administration
 hungarian_baseline_used: partial
 durability: PETITION 79% EUw; good administration uncoded (EU CFR 41 register) (topics 02/14)
-references_articles: [84]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 23 — Right of petition and right to good administration
@@ -23,6 +23,3 @@ authorities and to receive a reasoned reply within a reasonable time.
 
 (2) Every person has the right to have their affairs handled by public authorities
 impartially, fairly, and within a reasonable time.
-
-(3) The Commissioner for Fundamental Rights, under Article 84, helps to protect
-these rights.

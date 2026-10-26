@@ -11,11 +11,11 @@ primary_sources:
     why: well-organized accountability mechanisms
 hungarian_baseline_used: partial
 durability: government accountability cluster EU-concentrated and durable (dismissable 88%, no-confidence 80%, interpellation 80% EUw) (topics 04/05)
-references_articles: [57, 58]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 46. cikk — A végrehajtó hatalom ellenőrzése és felelőssége
@@ -25,7 +25,3 @@ translation_status: hu-v2
 (2) Az országgyűlési képviselők kérdést és interpellációt intézhetnek a
 Kormányhoz és tagjaihoz, akik a házszabályban meghatározott időn belül
 válaszolnak.
-
-(3) Az ellenőrzés további eszközeiről, köztük a bizalmatlansági indítványról,
-az 57. cikk rendelkezik. A Kormány az 58. cikk szerinti hatásköreit e
-felelősség mellett gyakorolja.

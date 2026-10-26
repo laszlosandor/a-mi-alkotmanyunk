@@ -97,7 +97,7 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: judicial council the topic's fastest riser (+91); reverses HU's 2011 abolition, rejoins the 63% EUw norm (topic 07)
 references_articles: []
-referenced_by_articles: [60, 62, 64]
+referenced_by_articles: []
 status: draft-v3
 ---
 

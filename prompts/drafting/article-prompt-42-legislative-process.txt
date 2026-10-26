@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 42: Legislative process** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v4**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -31,9 +31,6 @@ This article belongs to Part V — The National Assembly. Current file status: *
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
     - `articles/43-*.md` (Article 43)
-    - `articles/44-*.md` (Article 44)
-    - `articles/45-*.md` (Article 45)
-    - `articles/50-*.md` (Article 50)
     - `articles/68-*.md` (Article 68)
     - `articles/78-*.md` (Article 78)
 
@@ -72,9 +69,9 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
-references_articles: [43, 44, 45, 50, 68, 78]
+references_articles: [43, 68, 78]
 referenced_by_articles: [50, 96]
-status: draft-v4
+status: draft-v5
 ---
 ```
 

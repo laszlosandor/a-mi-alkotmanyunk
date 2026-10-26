@@ -15,7 +15,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: two-tier naming 53% EUw, durable where adopted (HU moves 0->1); Budapest status uncoded (topic 08)
 references_articles: []
-referenced_by_articles: [71]
+referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
 translation_status: hu-v2

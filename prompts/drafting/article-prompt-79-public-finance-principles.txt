@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 79: Principles of public finance** of the proposed Hungarian constitution.
 
-This article belongs to Part XII — Public Finances. Current file status: **draft-v2**
+This article belongs to Part XII — Public Finances. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,10 +30,7 @@ This article belongs to Part XII — Public Finances. Current file status: **dra
     - `research/topics/public-finances-and-fiscal-rules-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/80-*.md` (Article 80)
-    - `articles/81-*.md` (Article 81)
-    - `articles/82-*.md` (Article 82)
-    - `articles/83-*.md` (Article 83)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -50,7 +47,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Public revenues and expenditures rest on principles of legality, equity, transparency, and sustainability. The principles of taxation are set by law, under which every person contributes according to ability. A law that creates or increases a public expenditure shall identify the resources to meet it, as verified under the procedure set out in law.
+> Public revenues and expenditures rest on principles of legality, equity, transparency, and sustainability. Every body managing public funds or public property shall account publicly for its management. The principles of taxation are set by law, under which every person contributes according to ability. A law that creates or increases a public expenditure shall identify the resources to meet it, as verified under the procedure set out in law.
 
 ### Drafting instructions
 
@@ -74,9 +71,9 @@ primary_sources:
     why: a law creating new expenditure shall identify the resources to cover it
 hungarian_baseline_used: full
 durability: tax legality universal; ability-to-pay 25% EUw understated (HU=96 is that framing); funding-identification spreading (IT/HR/RO/LV) (topic 13)
-references_articles: [80, 81, 82, 83]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

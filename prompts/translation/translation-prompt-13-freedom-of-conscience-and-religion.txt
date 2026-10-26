@@ -1,8 +1,8 @@
-# Translation brief — Article 13: Freedom of conscience, religion, and belief
+# Translation brief — Article 13: Freedom of thought, conscience, and religion
 
 ## Task
 
-Translate **Article 13 (Freedom of conscience, religion, and belief)** into Hungarian, producing
+Translate **Article 13 (Freedom of thought, conscience, and religion)** into Hungarian, producing
 `translation/13-freedom-of-conscience-and-religion.md`.
 
 ### Required reading (in this order)
@@ -12,14 +12,14 @@ Translate **Article 13 (Freedom of conscience, religion, and belief)** into Hung
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 13")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/13-freedom-of-conscience-and-religion.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
-`feat(translation-13): translate Freedom of conscience, religion, and belief`.
+`feat(translation-13): translate Freedom of thought, conscience, and religion`.
 
 ### Discipline
 
@@ -85,7 +85,7 @@ English structure exactly (same paragraphs, same items). Commit:
 ````markdown
 ---
 article: 13
-title: Freedom of conscience, religion, and belief
+title: Freedom of thought, conscience, and religion
 part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
@@ -98,25 +98,25 @@ hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
 references_articles: [24]
 referenced_by_articles: [24]
-status: draft-v2
+status: draft-v3
 ---
 
-## Article 13 — Freedom of conscience, religion, and belief
+## Article 13 — Freedom of thought, conscience, and religion
 
-(1) Every person has the right to freedom of thought, conscience, religion, and
-belief, including the freedom to hold, adopt, or change a conviction.
+(1) Every person has the right to freedom of thought, conscience, and religion,
+including the freedom to hold, adopt, or change a religion or belief.
 
 (2) Every person has the right to manifest a religion or belief, alone or in
 community with others, in worship, teaching, practice, and observance.
 
 (3) The State is neutral in matters of religion and belief and does not establish
-any religion or belief. Religious communities are separate from the State, have
-equal rights, and operate freely under law.
+a state religion. Religious communities are separate from the State, have equal
+rights, and operate freely under law.
 
 (4) The right of conscientious objection is recognized under conditions set out in
 law.
 
 (5) The freedom to manifest a religion or belief may be limited only as provided in
-Article 24. The freedom of thought, conscience, religion, and belief itself may not
-be suspended or limited, even during a state of exception.
+Article 24. The freedom of thought, conscience, and religion itself may not be
+suspended or limited, even during a state of exception.
 ````

@@ -97,7 +97,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: two-term cap 81% of EU republics; no peer weakened a term limit post-1990 (topic 06)
 references_articles: [40, 48, 52]
-referenced_by_articles: [48, 52]
+referenced_by_articles: [52]
 status: draft-v2
 ---
 

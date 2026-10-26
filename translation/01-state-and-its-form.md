@@ -17,11 +17,11 @@ primary_sources:
     why: explicit ideological and religious neutrality clause (PLAN §7 watchlist)
 hungarian_baseline_used: full
 durability: Mainstream + durable core (democratic republic, rule of law, dignity); neutrality clause Defensible minority, deliberate (topics 01/04)
-references_articles: [2, 3]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 1. cikk — Az Állam és államformája
@@ -31,5 +31,4 @@ jogállamiságon és az ember sérthetetlen méltóságán alapul.
 
 (2) Az Állam egyetlen ideológiához és egyetlen valláshoz sem kötődik.
 
-(3) Magyarország egységes és oszthatatlan állam. Szuverenitásáról a 2. cikk,
-az Alkotmány elsőbbségéről a 3. cikk rendelkezik.
+(3) Magyarország egységes és oszthatatlan állam.

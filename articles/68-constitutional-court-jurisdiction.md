@@ -12,9 +12,9 @@ primary_sources:
     why: clear list of competences and standing
 hungarian_baseline_used: full
 durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
-references_articles: [69, 70]
-referenced_by_articles: [3, 42, 52, 66]
-status: draft-v1
+references_articles: [69]
+referenced_by_articles: [42]
+status: draft-v2
 ---
 
 ## Article 68 — Jurisdiction of the Constitutional Court
@@ -39,6 +39,3 @@ and
 (2) Law may confer further powers on the Constitutional Court. The powers
 conferred on the Court by this Constitution may not be withdrawn or curtailed by
 law.
-
-(3) The effects of the decisions of the Constitutional Court are set out in
-Article 70.

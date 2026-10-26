@@ -97,7 +97,7 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: specialised commissioners uncoded; a separate HR commission is 0% EUw — the unified architecture is the EU-correct one (topic 14)
 references_articles: []
-referenced_by_articles: [12, 43]
+referenced_by_articles: [43]
 status: draft-v1
 ---
 

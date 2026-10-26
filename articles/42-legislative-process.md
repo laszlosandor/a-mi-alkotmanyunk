@@ -11,9 +11,9 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
-references_articles: [43, 44, 45, 50, 68, 78]
+references_articles: [43, 68, 78]
 referenced_by_articles: [50, 96]
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 42 — Legislative process
@@ -36,8 +36,8 @@ adopted text, makes it publicly available, and transmits it to the President.
 Publication and transmission take place on the same day.
 
 (4) The President of the Republic signs and promulgates the law within fifteen
-days of transmission, exercising the power set out in Article 50. Within that
-period the President may instead, once for the same law:
+days of transmission. Within that period the President may instead, once for
+the same law:
 
 (a) return the law to the National Assembly with reasoned objections; or
 
@@ -76,6 +76,3 @@ readoption under paragraph (8).
 (10) If the President fails to promulgate a law within any deadline under this
 Article, the Speaker signs and promulgates it within five days. No law may be
 promulgated while review is pending or after a finding of unconstitutionality.
-
-(11) The state budget is adopted under Article 44, and international treaties are
-ratified under Article 45.

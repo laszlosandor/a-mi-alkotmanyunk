@@ -11,11 +11,11 @@ primary_sources:
     why: combined treatment with freedom of association
 hungarian_baseline_used: full
 durability: ASSEM 92% EUw anchor-grade (topic 02)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 15. cikk — A gyülekezés szabadsága
@@ -24,5 +24,3 @@ translation_status: hu-v2
 
 (2) Közterületen tartott gyülekezés törvényben meghatározott feltételek
 szerint előzetes bejelentéshez köthető, előzetes engedélyhez azonban nem.
-
-(3) E jog kizárólag a 24. cikk szerint korlátozható.

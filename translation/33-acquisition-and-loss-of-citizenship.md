@@ -11,11 +11,11 @@ primary_sources:
     why: balanced treatment of descent and naturalization
 hungarian_baseline_used: full
 durability: descent + naturalization Mainstream; stripping-clause discard EU-law-compelled; non-expulsion 23% EUw durable (topics 02/16)
-references_articles: [6]
-referenced_by_articles: [6]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 33. cikk — Az állampolgárság megszerzése és elvesztése
@@ -28,5 +28,3 @@ született magyar állampolgár állampolgárságától hozzájárulása nélkü
 fosztható meg.
 
 (3) Magyar állampolgár Magyarország területéről nem utasítható ki.
-
-(4) Az állampolgárság alapelveiről a 6. cikk rendelkezik.

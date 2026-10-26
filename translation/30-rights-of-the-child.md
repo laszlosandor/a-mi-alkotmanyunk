@@ -11,11 +11,11 @@ primary_sources:
     why: detailed protection including against exploitation
 hungarian_baseline_used: full
 durability: Mainstream child-protection cluster; best-interests standard uncoded (topic 03)
-references_articles: [29]
-referenced_by_articles: [29]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 30. cikk — A gyermek jogai
@@ -26,6 +26,3 @@ védelemhez.
 (2) A gyermekeket érintő minden intézkedésben, akár közhatalmi szerv, akár
 magánintézmény jár el, a gyermek mindenek felett álló érdeke elsődleges
 szempont.
-
-(3) A család védelméről, amelyben a gyermekek nevelkednek, a 29. cikk
-rendelkezik.

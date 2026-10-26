@@ -14,11 +14,11 @@ primary_sources:
     why: a law aimed at a single community requires that community's consent (anti-targeting)
 hungarian_baseline_used: full
 durability: competences largely uncoded; boundary-consent and anti-targeting rest on the qualitative record (JP Art 95) (topic 08)
-references_articles: [74]
-referenced_by_articles: [71, 101]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+references_articles: []
+referenced_by_articles: [101]
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 73. cikk — A helyi önkormányzatok feladat- és hatáskörei
@@ -32,6 +32,3 @@ nélkül nem változtathatók meg.
 
 (3) Az egyetlen, név szerint meghatározott helyi közösségre irányuló törvény
 e közösség hozzájárulása nélkül hatálytalan.
-
-(4) A helyi önkormányzatok pénzügyeiről és felügyeletéről a 74. cikk
-rendelkezik.

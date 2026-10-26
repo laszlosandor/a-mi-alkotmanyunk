@@ -74,7 +74,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
 references_articles: [42, 45, 47, 51, 88]
-referenced_by_articles: [42, 47, 48]
+referenced_by_articles: []
 status: draft-v1
 ---
 ```

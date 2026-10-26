@@ -54,15 +54,14 @@ jogállamiságon és az ember sérthetetlen méltóságán alapul.
 
 (2) Az Állam egyetlen ideológiához és egyetlen valláshoz sem kötődik.
 
-(3) Magyarország egységes és oszthatatlan állam. Szuverenitásáról a 2. cikk,
-az Alkotmány elsőbbségéről a 3. cikk rendelkezik.
+(3) Magyarország egységes és oszthatatlan állam.
 
 
 ### 2. cikk — A szuverenitás és a közhatalom forrása
 
 (1) A szuverenitás a nemzeté. A nemzet a magyar állampolgárok összessége.
 
-(2) A nemzet a szuverenitását közvetlenül, a 77. cikk szerinti népszavazás útján, valamint közvetve, választott képviselői útján gyakorolja.
+(2) A nemzet a szuverenitását közvetlenül népszavazás útján, valamint közvetve, választott képviselői útján gyakorolja.
 
 (3) A szuverén hatalom gyakorlását egyetlen szerv vagy személy sem sajátíthatja ki.
 
@@ -80,9 +79,7 @@ ruházott hatáskörök keretei között járnak el.
 
 (4) Az Alkotmánnyal ellentétes törvény vagy más jogi aktus hatálytalan.
 
-(5) Az Alkotmánnyal való összhangot az Alkotmánybíróság biztosítja, amelyet a
-66. cikk hoz létre, és amely a 68. cikkben meghatározott hatásköröket
-gyakorolja.
+(5) Az Alkotmánnyal való összhangot az Alkotmánybíróság biztosítja.
 
 
 ### 4. cikk — A nemzeti jelképek, a főváros és a nemzeti ünnepek
@@ -109,7 +106,7 @@ Használatuk törvényben meghatározott feltételek szerint biztosított.
 
 (3) Magyarország elismeri és támogatja a magyar jelnyelvet.
 
-(4) A nyelv a 8. cikk szerint nem lehet hátrányos megkülönböztetés alapja.
+(4) A nyelv nem lehet hátrányos megkülönböztetés alapja.
 
 
 ### 6. cikk — Az állampolgárság alapelvei
@@ -118,9 +115,6 @@ Használatuk törvényben meghatározott feltételek szerint biztosított.
 
 (2) Magyarország védelmezi állampolgárait, külföldi tartózkodásuk ideje alatt
 is.
-
-(3) A magyar állampolgárság megszerzéséről és elvesztéséről a 33. cikk
-rendelkezik.
 
 
 ## II. rész — Alapvető jogok és szabadságok
@@ -133,8 +127,8 @@ rendelkezik.
 (2) Az Alkotmányban foglalt valamennyi alapvető jog az emberi méltóságból
 ered.
 
-(3) Az emberi méltóság nem korlátozható. A 24. cikk szerint még különleges
-jogrend idején sem függeszthető fel és nem korlátozható.
+(3) Az emberi méltóság nem korlátozható. Még különleges jogrend idején sem
+függeszthető fel és nem korlátozható.
 
 
 ### 8. cikk — A törvény előtti egyenlőség és a hátrányos megkülönböztetés tilalma
@@ -148,8 +142,6 @@ fogyatékossága vagy egyéb helyzete alapján.
 
 (3) A nők és a férfiak egyenjogúak. Az Állam előmozdítja egyenlőségük
 tényleges megvalósulását.
-
-(4) Az e cikkben foglalt jogok kizárólag a 24. cikk szerint korlátozhatók.
 
 
 ### 9. cikk — Az élethez, valamint a testi és szellemi sérthetetlenséghez való jog
@@ -175,11 +167,8 @@ A testi és szellemi sérthetetlenség kizárólag a 24. cikk szerint korlátozh
 meghatározott okokból és törvényben meghatározott eljárás alapján.
 
 (3) Akit szabadságától megfosztottak, jogosult arra, hogy ennek okairól
-haladéktalanul tájékoztassák, hogy a megfosztás törvényességét bíróság
-haladéktalanul felülvizsgálja, és hogy jogi segítséget kapjon.
-
-(4) A bírósági eljárás további biztosítékait a 20. cikk határozza meg; e jog
-kizárólag a 24. cikk szerint korlátozható.
+haladéktalanul tájékoztassák, hogy a megfosztás jogszerűségét bíróság
+haladéktalanul felülvizsgálja, és hogy jogi segítségnyújtásban részesüljön.
 
 
 ### 11. cikk — A magánélet, az otthon és a kapcsolattartás
@@ -190,10 +179,6 @@ tiszteletben tartásához.
 (2) Átkutatásnak vagy megfigyelésnek kizárólag törvény alapján van helye; ha
 az Alkotmány vagy törvény megköveteli, csak bírói engedéllyel rendelhető el.
 
-(3) A személyes adatok védelméről a 12. cikk rendelkezik.
-
-(4) E jog kizárólag a 24. cikk szerint korlátozható.
-
 
 ### 12. cikk — A személyes adatok védelme
 
@@ -202,30 +187,30 @@ az Alkotmány vagy törvény megköveteli, csak bírói engedéllyel rendelhető
 (2) Személyes adat kizárólag az érintett hozzájárulásával vagy törvényben
 meghatározott más jogszerű alapon kezelhető.
 
-(3) A személyes adatok védelméhez való jog érvényesülését a 85. cikk szerint
-független hatóság ellenőrzi.
+(3) A személyes adatok védelméhez való jog érvényesülését független hatóság
+ellenőrzi.
 
 
-### 13. cikk — A lelkiismeret, a vallás és a meggyőződés szabadsága
+### 13. cikk — A gondolat, a lelkiismeret és a vallás szabadsága
 
-(1) Mindenkinek joga van a gondolat, a lelkiismeret, a vallás és a meggyőződés
-szabadságához, ideértve a meggyőződés megtartásának, megválasztásának vagy
-megváltoztatásának szabadságát.
+(1) Mindenkinek joga van a gondolat, a lelkiismeret és a vallás szabadságához,
+ideértve a vallás vagy más meggyőződés szabad megválasztását és
+megváltoztatását.
 
 (2) Mindenkinek joga van vallását vagy meggyőződését egyedül vagy másokkal
 közösségben, istentisztelet, tanítás, gyakorlás és szertartás útján
 kinyilvánítani.
 
-(3) Az Állam a vallás és a meggyőződés kérdéseiben semleges; államvallást vagy
-hivatalos meggyőződést nem létesít. A vallási közösségek az Államtól
-elválasztva, egyenlő jogokkal és a törvény keretei között szabadon működnek.
+(3) Az Állam világnézetileg semleges, és nem létesít államvallást. A vallási
+közösségek az Államtól elválasztva, egyenlő jogokkal és a törvény keretei között
+szabadon működnek.
 
 (4) A jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadásához való jog törvényben meghatározott feltételek szerint elismert.
 
 (5) A vallás vagy a meggyőződés kinyilvánításának szabadsága kizárólag a
-24. cikk szerint korlátozható. Maga a gondolat, a lelkiismeret, a vallás és a
-meggyőződés szabadsága még különleges jogrend idején sem függeszthető fel és
-nem korlátozható.
+24. cikk szerint korlátozható. A gondolat, a lelkiismeret és a vallás
+szabadsága még különleges jogrend idején sem függeszthető fel és nem
+korlátozható.
 
 
 ### 14. cikk — A véleménynyilvánítás és a média szabadsága
@@ -241,10 +226,9 @@ cenzúra tilos.
 (4) A közszolgálati médiaszolgáltatás a közérdeket szolgálja, és politikai
 irányítástól függetlenül működik.
 
-(5) Mindenkinek joga van a közhatalmi szervek kezelésében lévő közérdekű
-adatok megismeréséhez, a törvényben meghatározott korlátok között.
-
-(6) Az e cikkben foglalt jogok kizárólag a 24. cikk szerint korlátozhatók.
+(5) Mindenkinek joga van a közhatalmi szervek kezelésében lévő, valamint a
+közpénzek és a köztulajdon felhasználására vonatkozó közérdekű adatok
+megismeréséhez, a törvényben meghatározott korlátok között.
 
 
 ### 15. cikk — A gyülekezés szabadsága
@@ -254,18 +238,15 @@ adatok megismeréséhez, a törvényben meghatározott korlátok között.
 (2) Közterületen tartott gyülekezés törvényben meghatározott feltételek
 szerint előzetes bejelentéshez köthető, előzetes engedélyhez azonban nem.
 
-(3) E jog kizárólag a 24. cikk szerint korlátozható.
-
 
 ### 16. cikk — Az egyesülés szabadsága
 
 (1) Mindenkinek joga van szabadon és előzetes engedély nélkül szervezetet,
 köztük pártot és szakszervezetet, létrehozni és ahhoz csatlakozni.
 
-(2) Olyan szervezet, amelynek célja vagy eszközei a büntető törvénybe vagy az
-Alkotmányba ütköznek, kizárólag bírósági határozattal oszlatható fel.
-
-(3) E jog kizárólag a 24. cikk szerint korlátozható.
+(2) Tilos az olyan szervezet, amelynek célja vagy tevékenysége a büntető
+törvénybe ütközik, vagy az alkotmányos rend ellen irányul. Szervezetet
+feloszlatni kizárólag ezen okokból, bírósági határozattal lehet.
 
 
 ### 17. cikk — A mozgás és a tartózkodási hely szabadsága
@@ -293,8 +274,6 @@ méltányos kártalanítás mellett van helye.
 
 (4) Az öröklés joga biztosított.
 
-(5) A tulajdonhoz való jog kizárólag a 24. cikk szerint korlátozható.
-
 
 ### 19. cikk — A foglalkozás és a vállalkozás szabadsága
 
@@ -303,23 +282,18 @@ tevékenységet folytatni, a törvényben meghatározott feltételek szerint.
 
 (2) A kényszermunka tilos.
 
-(3) A munkához és a méltányos munkafeltételekhez való jogról a 27. cikk
-rendelkezik. Az e cikkben foglalt szabadságok kizárólag a 24. cikk szerint
-korlátozhatók.
-
 
 ### 20. cikk — A tisztességes eljáráshoz és a hatékony jogorvoslathoz való jog
 
 (1) Mindenkinek joga van bírósághoz fordulni, és ahhoz, hogy ügyét
 tisztességes és nyilvános tárgyaláson, észszerű időn belül bírálják el. Az
-eljáró bíróság törvény által felállított, független és pártatlan. Az e
-hatáskört gyakorló bíróságokról a 60. és a 61. cikk rendelkezik.
+eljáró bíróság törvény által felállított, független és pártatlan.
 
 (2) Minden bűncselekménnyel vádolt személynek joga van:
 
 (a) a vádról való haladéktalan tájékoztatáshoz;
 
-(b) jogi segítséghez, ideértve az ingyenes jogi segítséget, ha az
+(b) jogi segítségnyújtáshoz, ideértve az ingyenes jogi segítségnyújtást, ha az
 igazságszolgáltatás érdeke megkívánja;
 
 (c) a tanúk kihallgatásához; és
@@ -329,13 +303,11 @@ igazságszolgáltatás érdeke megkívánja;
 (3) Mindenkinek, akinek jogait a közhatalom megsértette, joga van bíróság
 előtti hatékony jogorvoslathoz.
 
-(4) Az e cikkben foglalt jogok kizárólag a 24. cikk szerint korlátozhatók.
-
 
 ### 21. cikk — A büntetőjogi törvényesség elve
 
 (1) Senki sem büntethető olyan cselekmény miatt, amely az elkövetés idején
-hatályos törvény szerint nem volt bűncselekmény.
+hatályos jog szerint nem volt bűncselekmény.
 
 (2) Az elkövetés idején alkalmazható büntetésnél súlyosabb büntetés nem
 szabható ki. Ha az elkövetés után hatályba lépett törvény enyhébb büntetést
@@ -344,15 +316,14 @@ rendel, azt kell alkalmazni.
 (3) A bűncselekménnyel vádolt személyt mindaddig ártatlannak kell tekinteni,
 amíg bűnösségét a törvénynek megfelelően meg nem állapították.
 
-(4) A büntetőjogi törvényesség elve a 24. cikk szerint még különleges jogrend
-idején sem függeszthető fel és nem korlátozható.
+(4) A büntetőjogi törvényesség elve még különleges jogrend idején sem
+függeszthető fel és nem korlátozható.
 
 
 ### 22. cikk — Az állampolgárok politikai jogai
 
 (1) Minden választókorú magyar állampolgár a törvényben meghatározott
-feltételek szerint választó és választható. A választásokat a 75. cikkben
-foglalt választási alapelvek szerint tartják meg.
+feltételek szerint választó és választható.
 
 (2) A választójogi korhatár nem magasabb tizennyolc évnél.
 
@@ -360,8 +331,7 @@ foglalt választási alapelvek szerint tartják meg.
 viselhet közhivatalt.
 
 (4) Az állampolgároknak joguk van a közügyek vitelében közvetlenül vagy
-szabadon választott képviselőik útján részt venni, ideértve a 77. cikk
-szerinti népszavazást.
+szabadon választott képviselőik útján részt venni, ideértve a népszavazást.
 
 
 ### 23. cikk — A petíciós jog és a megfelelő ügyintézéshez való jog
@@ -371,8 +341,6 @@ szervekhez, és észszerű időn belül indokolt választ kapni.
 
 (2) Mindenkinek joga van ahhoz, hogy ügyeit a közhatalmi szervek részrehajlás
 nélkül, tisztességesen és észszerű időn belül intézzék.
-
-(3) E jogok védelmét a 84. cikk szerint az Alapvető Jogok Biztosa segíti.
 
 
 ### 24. cikk — Az alapvető jogok és korlátozásuk általános szabályai
@@ -384,19 +352,18 @@ korlátozó törvény általánosan, nem pedig egyedi esetre szól.
 
 (2) Alapvető jog lényeges tartalma nem korlátozható.
 
-(3) A 88. cikk szerinti kihirdetés és a 89. cikk szerinti rendkívüli
-hatalomgyakorlás nem függesztheti fel az alábbi jogokat. Nem enyhítheti a
-különleges jogrenden kívül érvényesülő alkotmányos garanciáikat sem:
+(3) A 88. és a 89. cikk szerinti különleges jogrend idején sem függeszthetők
+fel az alábbi jogok és elvek, és rendes alkotmányos biztosítékaik sem
+enyhíthetők:
 
-(a) az emberi méltóság, a 7. cikk szerint;
+(a) az emberi méltóság (7. cikk);
 
-(b) az élethez, valamint a testi és szellemi sérthetetlenséghez való jog, és
-a 9. cikkben foglalt tilalmak;
+(b) az élethez, valamint a testi és szellemi sérthetetlenséghez való jog,
+továbbá a 9. cikkben foglalt tilalmak;
 
-(c) a gondolat, a lelkiismeret, a vallás és a meggyőződés szabadsága, a
-13. cikk szerint; és
+(c) a gondolat, a lelkiismeret és a vallás szabadsága (13. cikk); és
 
-(d) a büntetőjogi törvényesség elve, a 21. cikk szerint.
+(d) a büntetőjogi törvényesség elve (21. cikk).
 
 (4) Az Alkotmányban foglalt egyes jogok kizárólag a magyar állampolgárokat
 illetik meg. Az ilyen jog az Európai Unió más tagállamainak állampolgáraira
@@ -426,14 +393,14 @@ feltételeit. A felsőfokú oktatáshoz való hozzáférés a képességeken ala
 (2) Az Állam megszervezi a mindenki számára hozzáférhető egészségügyi
 ellátórendszert.
 
-(3) Az Állam előmozdítja a közegészségügyet, az egészséges életfeltételeket
-és a biztonságos környezetet.
+(3) Az Állam védi a közegészséget, valamint elősegíti az egészséges
+életfeltételek és a biztonságos környezet megteremtését.
 
 
 ### 27. cikk — A munkához való jog és a méltányos munkafeltételek
 
-(1) Mindenkinek joga van a munkához és a szabadon választott foglalkozáshoz a
-19. cikk szerint, valamint a méltányos és biztonságos munkafeltételekhez.
+(1) Mindenkinek joga van a munkához, a szabadon választott foglalkozáshoz,
+valamint a méltányos és biztonságos munkafeltételekhez.
 
 (2) Minden munkavállalónak joga van az igazságos díjazáshoz, a pihenéshez és
 a szabadidőhöz, valamint az indokolatlan vagy tisztességtelen elbocsátással szembeni védelemhez, a
@@ -462,8 +429,8 @@ a szülőségre és a munkanélküliségre.
 (1) A házasság és a család az Állam védelmét élvezi.
 
 (2) Védelemben részesül a szülők joga és kötelessége, hogy gyermekeiket
-neveljék és róluk gondoskodjanak. E kérdésekben a gyermeknek a 30. cikk
-szerinti mindenek felett álló érdeke elsődleges szempont.
+neveljék és róluk gondoskodjanak. E kérdésekben a gyermek mindenek felett álló
+érdeke elsődleges szempont.
 
 (3) A házasság és a családi kapcsolatok formáit törvény határozza meg.
 
@@ -477,9 +444,6 @@ védelemhez.
 magánintézmény jár el, a gyermek mindenek felett álló érdeke elsődleges
 szempont.
 
-(3) A család védelméről, amelyben a gyermekek nevelkednek, a 29. cikk
-rendelkezik.
-
 
 ### 31. cikk — A fogyatékossággal élő személyek és az idősek jogai
 
@@ -487,8 +451,6 @@ rendelkezik.
 önállóságát, társadalmi részvételét és befogadását.
 
 (2) Az Állam méltóságuknak megfelelő feltételeket biztosít.
-
-(3) E személyeket megilleti a 8. cikkben biztosított egyenlő védelem.
 
 
 ### 32. cikk — A környezet védelme és a fenntarthatóság
@@ -516,8 +478,6 @@ fosztható meg.
 
 (3) Magyar állampolgár Magyarország területéről nem utasítható ki.
 
-(4) Az állampolgárság alapelveiről a 6. cikk rendelkezik.
-
 
 ### 34. cikk — A külföldiek és a hontalanok
 
@@ -525,11 +485,9 @@ fosztható meg.
 foglalt alapvető jogok, kivéve a kifejezetten a magyar állampolgároknak
 fenntartott jogokat.
 
-(2) A hontalanok a nemzetközi jog és a törvény alapján védelmet élveznek.
+(2) A hontalanok a nemzetközi jog és a magyar jog alapján védelmet élveznek.
 
 (3) Tilos a külföldiek kollektív kiutasítása.
-
-(4) A menedékjogról a 35. cikk rendelkezik.
 
 
 ### 35. cikk — A menedékjog
@@ -540,9 +498,6 @@ menedékjog iránti kérelmet egyedileg bírálnak el.
 
 (2) Senki sem küldhető vissza olyan országba, ahol üldöztetés vagy a
 9. cikkbe ütköző bánásmód valós veszélye fenyegeti.
-
-(3) A külföldiek és a hontalanok védelméről egyebekben a 34. cikk
-rendelkezik.
 
 
 ### 36. cikk — Az állampolgári kötelességek
@@ -564,12 +519,10 @@ meghatározott feltételek szerint.
 
 (1) Az Országgyűlés a nemzet legfőbb képviseleti szerve.
 
-(2) Az Országgyűlés százkilencvenkilenc képviselőből áll, akiket a 38. cikk
-szerint választanak.
+(2) Az Országgyűlés százkilencvenkilenc képviselőből áll.
 
 (3) Az országgyűlési képviselők megbízatásukat szabadon és lelkiismeretük
-szerint gyakorolják, és semmilyen utasítás nem köti őket. Jogállásukról és
-mentelmi jogukról a 39. cikk rendelkezik.
+szerint gyakorolják, és semmilyen utasítás nem köti őket.
 
 
 ### 38. cikk — Az Országgyűlés megválasztása és megbízatási ideje
@@ -674,8 +627,8 @@ az elfogadott szöveget, nyilvánosan közzéteszi, és megküldi a Köztársas�
 Elnöknek. A közzététel és a megküldés napja azonos.
 
 (4) A Köztársasági Elnök a megküldéstől számított tizenöt napon belül
-aláírja és kihirdeti a törvényt, az 50. cikkben meghatározott hatáskörében.
-E határidőn belül ehelyett, ugyanazon törvény tekintetében egyszer:
+aláírja és kihirdeti a törvényt. E határidőn belül ehelyett, ugyanazon
+törvény tekintetében egyszer:
 
 (a) a törvényt indokolt kifogásaival visszaküldheti az Országgyűlésnek; vagy
 
@@ -719,9 +672,6 @@ szerint újra el kell fogadni.
 elmulasztja, az Országgyűlés Elnöke öt napon belül aláírja és kihirdeti a
 törvényt. Folyamatban lévő vizsgálat idején vagy alkotmányellenesnek talált
 szöveg esetén törvény nem hirdethető ki.
-
-(11) Az állami költségvetés elfogadásáról a 44. cikk, a nemzetközi szerződések
-megerősítéséről a 45. cikk rendelkezik.
 
 
 ### 43. cikk — A sarkalatos törvények
@@ -767,9 +717,6 @@ alapján fogadja el.
 el, a kiadások teljesítése az előző költségvetés alapján folytatódik. E
 kiadások teljesítése havonta időarányos, az új költségvetés elfogadásáig.
 
-(3) Az állami költségvetésre vonatkozó további szabályokról a 80. cikk
-rendelkezik.
-
 
 ### 45. cikk — A nemzetközi szerződések megerősítése
 
@@ -781,9 +728,6 @@ jogokat érint, az államháztartást kötelezi, vagy törvényhozási tárgykö
 vonatkozik. Magyarországot az ilyen szerződés csak a megerősítéssel köti. Az
 Európai Unióra hatáskört átruházó szerződésre a 94. cikket kell alkalmazni.
 
-(3) A nemzetközi jognak és a nemzetközi szerződéseknek a magyar jogrendben
-elfoglalt helyéről a 92. és a 93. cikk rendelkezik.
-
 
 ### 46. cikk — A végrehajtó hatalom ellenőrzése és felelőssége
 
@@ -793,10 +737,6 @@ elfoglalt helyéről a 92. és a 93. cikk rendelkezik.
 Kormányhoz és tagjaihoz, akik a házszabályban meghatározott időn belül
 válaszolnak.
 
-(3) Az ellenőrzés további eszközeiről, köztük a bizalmatlansági indítványról,
-az 57. cikk rendelkezik. A Kormány az 58. cikk szerinti hatásköreit e
-felelősség mellett gyakorolja.
-
 
 ### 47. cikk — A feloszlatás és a megbízatás megszűnése
 
@@ -804,8 +744,7 @@ felelősség mellett gyakorolja.
 általános választáson megválasztott Országgyűlés alakuló ülését megtartja.
 
 (2) A Köztársasági Elnök az Országgyűlést csak az Alkotmányban meghatározott
-esetekben oszlathatja fel. E hatáskör az 50. cikkben meghatározott feladatok
-közé tartozik.
+esetekben oszlathatja fel.
 
 (3) Az Országgyűlés különleges jogrend idején nem oszlatható fel.
 A folyamatban lévő bizalmatlansági indítvány is kizárja a feloszlatást,
@@ -836,14 +775,11 @@ hét napon belül megismétlik, amíg a Köztársasági Elnököt meg nem válas
 (4) Hivatalba lépése előtt a Köztársasági Elnök az Országgyűlés előtt esküt
 tesz. Az eskü szövegét törvény állapítja meg.
 
-(5) A Köztársasági Elnök megbízatási idejéről és helyettesítéséről a
-49. cikk, hatásköreiről és feladatairól az 50. cikk rendelkezik.
-
-(6) Az Országgyűlés Elnöke a választást a Köztársasági Elnök megbízatási
+(5) Az Országgyűlés Elnöke a választást a Köztársasági Elnök megbízatási
 idejének lejártát megelőző hatvanadik és harmincadik nap között, korábbi
 megüresedés esetén pedig tizenöt napon belül megkezdi.
 
-(7) Az előző megbízatás lejárta előtt megválasztott Köztársasági Elnök a
+(6) Az előző megbízatás lejárta előtt megválasztott Köztársasági Elnök a
 lejárat előtt esküt tesz, és az előző megbízatás megszűnésekor lép hivatalba.
 Megüresedés vagy késedelmes választás esetén a megválasztott Köztársasági Elnök
 hét napon belül esküt tesz és hivatalba lép. Ha az Országgyűlés az irányadó
@@ -939,9 +875,10 @@ meg.
 határozatával indítható meg. Az eljárás csak az Alkotmány súlyos megsértése
 vagy súlyos bűncselekmény elkövetése miatt indítható meg.
 
-(3) Az ügyben az Alkotmánybíróság dönt, a 68. cikkben meghatározott
-hatásköre szerint. Az eljárás ideje alatt az Alkotmánybíróság a Köztársasági
-Elnököt tisztségéből felfüggesztheti.
+(3) Az eljárás ideje alatt az Alkotmánybíróság a Köztársasági Elnököt
+tisztségéből felfüggesztheti. Ha az Alkotmánybíróság megállapítja az
+alkotmánysértést vagy a bűncselekmény elkövetését, a Köztársasági Elnököt
+megfosztja tisztségétől.
 
 (4) A Köztársasági Elnök akadályoztatását és annak megszűnését az
 Alkotmánybíróság állapítja meg. Az eljárást a Köztársasági Elnök, a
@@ -971,8 +908,8 @@ találja, a tisztség megüresedik.
 
 (2) A Kormány a Miniszterelnökből és a miniszterekből áll.
 
-(3) A Kormányt a Miniszterelnök vezeti, az 55. cikk szerint; a
-minisztériumokat a miniszterek vezetik, az 56. cikk szerint.
+(3) A Kormányt a Miniszterelnök vezeti; a minisztériumokat a miniszterek
+vezetik.
 
 
 ### 54. cikk — A Kormány megalakulása
@@ -980,8 +917,7 @@ minisztériumokat a miniszterek vezetik, az 56. cikk szerint.
 (1) A kormányalakítás az általános választást követő alakuló ülésen,
 a Miniszterelnök tisztségének más okból történő megüresedésekor vagy az
 57. cikk szerint kezdődik. A Köztársasági Elnök hét napon belül jelöltet
-javasol az Országgyűlésnek. A Miniszterelnök tisztségéről az 55. cikk
-rendelkezik.
+javasol az Országgyűlésnek.
 
 (2) Az Országgyűlés Elnöke a jelöléstől számított hét napon belül
 szavazást tart. A jelöltet az összes képviselő többségének szavazatával
@@ -1014,9 +950,6 @@ utódjuk kinevezéséig továbbra is ellátják. Törvény előre kijelöli azt
 a minisztert, aki az ügyvezető miniszterelnöki feladatokat ellátja, ha
 a Miniszterelnök nem tud eljárni.
 
-(7) A Miniszterelnök személye az 57. cikk szerinti bizalmatlansági indítvány
-útján is megváltozhat.
-
 
 ### 55. cikk — A Miniszterelnök
 
@@ -1025,7 +958,7 @@ visel annak politikájáért.
 
 (2) A Miniszterelnök meghatározza a Kormány politikájának általános
 irányvonalát. Ezen irányvonal keretei között minden miniszter önálló
-felelősséggel vezeti minisztériuma ügyeit, az 56. cikk szerint.
+felelősséggel vezeti minisztériuma ügyeit.
 
 (3) A Miniszterelnök kinevezi és felmenti a minisztereket, és javaslatot
 tehet a minisztériumok rendjének megváltoztatására.
@@ -1088,7 +1021,7 @@ A rendelet törvénnyel nem lehet ellentétes.
 
 ### 59. cikk — A közszolgálat és a közigazgatás
 
-(1) A közigazgatás a törvénynek megfelelően, részrehajlás nélkül és a
+(1) A közigazgatás a jognak megfelelően, részrehajlás nélkül és a
 közérdek szolgálatában jár el.
 
 (2) A közszolgálat az érdemeken, a szakmaiságon és a politikai semlegességen
@@ -1103,7 +1036,7 @@ alapul.
 ### 60. cikk — A bírói hatalom és a bírói függetlenség
 
 (1) A bírói hatalmat törvény által létrehozott független bíróságok
-gyakorolják, a 61. cikkben meghatározott szervezetben.
+gyakorolják.
 
 (2) A bírák függetlenek, és csak az Alkotmánynak és a törvénynek vannak
 alárendelve. Ítélkezési tevékenységükben nem utasíthatók.
@@ -1111,9 +1044,6 @@ alárendelve. Ítélkezési tevékenységükben nem utasíthatók.
 (3) Egyetlen közhatalmi szerv sem határozhatja meg, hogy a bíróság egy egyedi
 ügyben hogyan döntsön. Bíróságon kívül más szerv nem határozhatja meg az
 ügyek bírák közötti elosztásának rendjét.
-
-(4) A bírák jogállásáról a 62. cikk, a bíróságok igazgatásáról a 63. cikk
-rendelkezik.
 
 
 ### 61. cikk — A bíróságok és a bírósági szervezet
@@ -1140,8 +1070,8 @@ kinevezett bírákra alkalmazható.
 
 (3) Bírót elmozdítani, felfüggeszteni, hozzájárulása nélkül áthelyezni vagy
 más joghátránnyal sújtani csak törvényben meghatározott okból és eljárás
-szerint lehet. Ilyen döntést csak bíróság vagy a 63. cikk szerinti Országos
-Bírói Tanács hozhat.
+szerint lehet. Ilyen döntést csak bíróság vagy az Országos Bírói Tanács
+hozhat.
 
 (4) A bírák nem lehetnek párt tagjai, nem tölthetnek be politikai tisztséget,
 és nem folytathatnak politikai tevékenységet.
@@ -1184,8 +1114,8 @@ meghatározott eljárásokban képviseli a közérdeket.
 
 (2) Az Ügyészséget a Legfőbb Ügyész vezeti.
 
-(3) A Legfőbb Ügyészt a 63. cikk szerinti Országos Bírói Tanács jelölése
-alapján nevezik ki, az Országgyűlés megerősítésével.
+(3) A Legfőbb Ügyészt az Országos Bírói Tanács jelölése alapján nevezik ki, az
+Országgyűlés megerősítésével.
 
 (4) A Legfőbb Ügyész megbízatása kilenc évre szól, és nem újítható meg.
 
@@ -1212,9 +1142,11 @@ szerint önkormányzattal rendelkeznek.
 (1) Az Alkotmánybíróság az Alkotmányt értelmező és védő szerv. Az
 Alkotmánybíróság független, és csak az Alkotmánynak van alárendelve.
 
-(2) Az Alkotmánybíróság tizenöt alkotmánybíróból áll. Az Alkotmánybíróság a
-68. cikkben meghatározott hatásköröket gyakorolja; az alkotmánybírákat a
-67. cikkben meghatározott időre választják.
+(2) Az Alkotmánybíróság tizenöt alkotmánybíróból áll.
+
+(3) Az Alkotmánybíróság tagjai maguk közül választják meg az Alkotmánybíróság
+elnökét. Az Alkotmánybíróság a törvény keretei között maga állapítja meg
+ügyrendjét.
 
 
 ### 67. cikk — Az alkotmánybírák megválasztása és megbízatási ideje
@@ -1273,8 +1205,6 @@ szerint benyújtott egyéni alkotmányjogi panaszokról;
 Alkotmánybíróságnak az Alkotmányban biztosított hatáskörei törvénnyel nem
 vonhatók el és nem szűkíthetők.
 
-(3) Az Alkotmánybíróság határozatainak joghatásairól a 70. cikk rendelkezik.
-
 
 ### 69. cikk — Az Alkotmánybíróság eljárása és az Alkotmánybírósághoz fordulás
 
@@ -1316,9 +1246,6 @@ választott testületeik útján, a törvény keretei között intézik.
 (2) A közfeladatokat, amennyire lehetséges, az állampolgárokhoz legközelebbi
 olyan kormányzati szint gyakorolja, amelyen azok hatékonyan elláthatók.
 
-(3) A helyi önkormányzatok szervezetéről a 72. cikk, hatásköreikről a
-73. cikk rendelkezik.
-
 
 ### 72. cikk — A helyi önkormányzatok és szerveik
 
@@ -1348,9 +1275,6 @@ nélkül nem változtathatók meg.
 (3) Az egyetlen, név szerint meghatározott helyi közösségre irányuló törvény
 e közösség hozzájárulása nélkül hatálytalan.
 
-(4) A helyi önkormányzatok pénzügyeiről és felügyeletéről a 74. cikk
-rendelkezik.
-
 
 ### 74. cikk — A helyi önkormányzatok pénzügyei és felügyelete
 
@@ -1374,11 +1298,8 @@ szabadságukat.
 (1) Magyarországon a választások általánosak, egyenlőek, közvetlenek,
 szabadok és titkosak.
 
-(2) A választás és a választhatóság jogáról a 22. cikk és törvény
+(2) A választás és a választhatóság jogáról az Alkotmány és törvény
 rendelkezik.
-
-(3) Az Országgyűlés megválasztásáról a 38. cikk, a választások és a
-népszavazások lebonyolításáról a 76. cikk rendelkezik.
 
 
 ### 76. cikk — A választási igazgatás és a választókerületek kialakítása
@@ -1432,7 +1353,9 @@ Országgyűléshez.
 ### 79. cikk — A közpénzügyek alapelvei
 
 (1) A közbevételek és a közkiadások a törvényesség, a méltányosság, az
-átláthatóság és a fenntarthatóság elvein alapulnak.
+átláthatóság és a fenntarthatóság elvein alapulnak. A közpénzekkel vagy a
+köztulajdonnal gazdálkodó minden szervezet köteles a nyilvánosság előtt
+elszámolni gazdálkodásával.
 
 (2) Adó csak törvényben vethető ki. A törvény alapján a közkiadásokhoz
 mindenki teherbíró képessége szerint járul hozzá.
@@ -1441,19 +1364,14 @@ mindenki teherbíró képessége szerint járul hozzá.
 szolgáló forrásokat; ennek ellenőrzése a törvényben meghatározott eljárás
 szerint történik.
 
-(4) Az állami költségvetésről a 80. cikk, az államadósságról a 81. cikk, a
-Magyar Nemzeti Bankról a 82. cikk, az Állami Számvevőszékről a 83. cikk
-rendelkezik.
-
 
 ### 80. cikk — Az állami költségvetés
 
 (1) A Kormány elkészíti az állami költségvetés tervezetét és a
 végrehajtásáról szóló zárszámadást.
 
-(2) Az Országgyűlés a 44. cikkben meghatározott eljárás szerint fogadja el az
-állami költségvetést, és hagyja jóvá a zárszámadást. A részletes szabályokat
-törvény határozza meg.
+(2) Az Országgyűlés törvénnyel fogadja el az állami költségvetést, és hagyja
+jóvá a zárszámadást. A részletes szabályokat törvény határozza meg.
 
 
 ### 81. cikk — Az államadósság
@@ -1574,9 +1492,6 @@ kötelezettségeinek teljesítését is.
 
 (2) A fegyveres erők polgári irányítás alatt állnak.
 
-(3) A hadiállapot kihirdetéséről és a rendkívüli hatalomgyakorlásról a 88. és
-a 89. cikk rendelkezik.
-
 
 ### 88. cikk — A különleges jogrend kihirdetése
 
@@ -1600,9 +1515,6 @@ a (2) bekezdés szerint meg nem erősíti. E megerősítés nélkül lényegébe
 azonos okból az ideiglenes különleges jogrend nem hosszabbítható meg és nem
 hirdethető ki újra.
 
-(5) A különleges jogrend idején gyakorolható hatáskörökről a 89. cikk,
-ellenőrzéséről a 90. cikk, megszüntetéséről a 91. cikk rendelkezik.
-
 
 ### 89. cikk — A különleges jogrend idején gyakorolható hatáskörök
 
@@ -1618,9 +1530,6 @@ enyhíthetők.
 
 (3) Az Országgyűlés különleges jogrend idején is ülésezik. Nem oszlatható
 fel.
-
-(4) Az e cikk alapján hozott intézkedések a 90. cikk szerinti felülvizsgálat
-alá tartoznak.
 
 
 ### 90. cikk — A különleges jogrend korlátai és ellenőrzése
@@ -1701,8 +1610,7 @@ E törvényre az általános alkotmányos korlátok vonatkoznak.
 (1) A nemzetközi jog általánosan elismert szabályai a magyar jogrend részét
 képezik.
 
-(2) Magyarország nemzetközi jogi kötelezettségeit jóhiszeműen teljesíti. A
-nemzetközi szerződések jogrendbeli helyéről a 93. cikk rendelkezik.
+(2) Magyarország nemzetközi jogi kötelezettségeit jóhiszeműen teljesíti.
 
 
 ### 93. cikk — A nemzetközi szerződések

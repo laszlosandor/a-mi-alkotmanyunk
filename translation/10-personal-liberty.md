@@ -11,11 +11,11 @@ primary_sources:
     why: clear procedural protections
 hungarian_baseline_used: full
 durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
-references_articles: [20, 24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 10. cikk — A személyi szabadság és biztonság
@@ -26,8 +26,5 @@ translation_status: hu-v2
 meghatározott okokból és törvényben meghatározott eljárás alapján.
 
 (3) Akit szabadságától megfosztottak, jogosult arra, hogy ennek okairól
-haladéktalanul tájékoztassák, hogy a megfosztás törvényességét bíróság
-haladéktalanul felülvizsgálja, és hogy jogi segítséget kapjon.
-
-(4) A bírósági eljárás további biztosítékait a 20. cikk határozza meg; e jog
-kizárólag a 24. cikk szerint korlátozható.
+haladéktalanul tájékoztassák, hogy a megfosztás jogszerűségét bíróság
+haladéktalanul felülvizsgálja, és hogy jogi segítségnyújtásban részesüljön.

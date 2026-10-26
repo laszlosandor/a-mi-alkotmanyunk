@@ -54,15 +54,14 @@ the rule of law and on the inviolable dignity of the human person.
 
 (2) The State is not bound to any ideology or to any religion.
 
-(3) Hungary is a single and indivisible State. Its sovereignty is the subject of
-Article 2, and the supremacy of this Constitution the subject of Article 3.
+(3) Hungary is a single and indivisible State.
 
 
 ### Article 2 — Sovereignty and source of authority
 
 (1) Sovereignty belongs to the People. The People are the Hungarian citizens collectively.
 
-(2) The People exercise their sovereignty directly through referendum, as provided in Article 77, and indirectly through the representatives whom they elect.
+(2) The People exercise their sovereignty directly through referendum and indirectly through the representatives whom they elect.
 
 (3) No body and no person may appropriate the exercise of sovereign authority.
 
@@ -81,9 +80,7 @@ powers it confers on them.
 (4) A law or other legal act that is inconsistent with this Constitution has no
 force.
 
-(5) Conformity with this Constitution is guaranteed by the Constitutional Court,
-which is established under Article 66 and exercises the powers set out in
-Article 68.
+(5) Conformity with this Constitution is guaranteed by the Constitutional Court.
 
 
 ### Article 4 — National symbols, capital, and national holidays
@@ -110,7 +107,7 @@ in Hungary. Their use is guaranteed under conditions set by law.
 
 (3) Hungary recognizes and supports Hungarian Sign Language.
 
-(4) Language may not be a ground of discrimination, as provided in Article 8.
+(4) Language may not be a ground of discrimination.
 
 
 ### Article 6 — Citizenship: basic principles
@@ -118,9 +115,6 @@ in Hungary. Their use is guaranteed under conditions set by law.
 (1) No Hungarian citizen may be deprived of citizenship arbitrarily.
 
 (2) Hungary protects its citizens, including during their stay abroad.
-
-(3) The acquisition and loss of Hungarian citizenship are governed by
-Article 33.
 
 
 ## Part II — Fundamental Rights and Freedoms
@@ -132,8 +126,8 @@ Article 33.
 
 (2) All fundamental rights set out in this Constitution flow from human dignity.
 
-(3) Human dignity may not be restricted. Under Article 24 it may not be suspended
-or limited, even during a state of exception.
+(3) Human dignity may not be restricted. It may not be suspended or limited,
+even during a state of exception.
 
 
 ### Article 8 — Equality before the law and non-discrimination
@@ -146,8 +140,6 @@ political or other opinion, property, birth, age, disability, or other status.
 
 (3) Women and men have equal rights. The State shall promote the achievement of
 equality between them in practice.
-
-(4) The rights under this Article may be limited only as provided in Article 24.
 
 
 ### Article 9 — Right to life and physical and mental integrity
@@ -175,9 +167,6 @@ procedures established by law.
 (3) Anyone deprived of liberty has the right to be informed promptly of the
 reasons, to a prompt judicial review of its lawfulness, and to legal assistance.
 
-(4) The further guarantees of court proceedings are set out in Article 20, and
-this right may be limited only as provided in Article 24.
-
 
 ### Article 11 — Privacy of person, home, and correspondence
 
@@ -186,10 +175,6 @@ correspondence.
 
 (2) A search or a measure of surveillance may be authorized only by law and, where
 this Constitution or law so requires, by judicial order.
-
-(3) The protection of personal data is set out in Article 12.
-
-(4) This right may be limited only as provided in Article 24.
 
 
 ### Article 12 — Protection of personal data
@@ -200,27 +185,27 @@ this Constitution or law so requires, by judicial order.
 or on another lawful basis laid down by law.
 
 (3) Compliance with the right to the protection of personal data is supervised by
-an independent authority, as set out in Article 85.
+an independent authority.
 
 
-### Article 13 — Freedom of conscience, religion, and belief
+### Article 13 — Freedom of thought, conscience, and religion
 
-(1) Every person has the right to freedom of thought, conscience, religion, and
-belief, including the freedom to hold, adopt, or change a conviction.
+(1) Every person has the right to freedom of thought, conscience, and religion,
+including the freedom to hold, adopt, or change a religion or belief.
 
 (2) Every person has the right to manifest a religion or belief, alone or in
 community with others, in worship, teaching, practice, and observance.
 
 (3) The State is neutral in matters of religion and belief and does not establish
-any religion or belief. Religious communities are separate from the State, have
-equal rights, and operate freely under law.
+a state religion. Religious communities are separate from the State, have equal
+rights, and operate freely under law.
 
 (4) The right of conscientious objection is recognized under conditions set out in
 law.
 
 (5) The freedom to manifest a religion or belief may be limited only as provided in
-Article 24. The freedom of thought, conscience, religion, and belief itself may not
-be suspended or limited, even during a state of exception.
+Article 24. The freedom of thought, conscience, and religion itself may not be
+suspended or limited, even during a state of exception.
 
 
 ### Article 14 — Freedom of expression and freedom of the media
@@ -237,9 +222,8 @@ guaranteed. There shall be no prior censorship.
 independently of political control.
 
 (5) Every person has the right of access to data of public interest held by public
-authorities, subject to limits set out in law.
-
-(6) The rights under this Article may be limited only as provided in Article 24.
+authorities or relating to the use of public funds and public property, subject
+to limits set out in law.
 
 
 ### Article 15 — Freedom of assembly
@@ -249,18 +233,15 @@ authorities, subject to limits set out in law.
 (2) An assembly in a public place may be made subject to prior notification under
 conditions set out in law, but not to prior permission.
 
-(3) This right may be limited only as provided in Article 24.
-
 
 ### Article 16 — Freedom of association
 
 (1) Every person has the right to form and to join associations, including
 political parties and trade unions, freely and without prior authorization.
 
-(2) An association whose aims or means are contrary to the criminal law or to this
-Constitution may be dissolved only by decision of a court.
-
-(3) This right may be limited only as provided in Article 24.
+(2) Associations whose aims or activities are contrary to the criminal law or
+directed against the constitutional order are prohibited. An association may be
+dissolved only on those grounds and only by decision of a court.
 
 
 ### Article 17 — Freedom of movement and residence
@@ -288,8 +269,6 @@ and against immediate and fair compensation.
 
 (4) The right of inheritance is guaranteed.
 
-(5) The right to property may be limited only as provided in Article 24.
-
 
 ### Article 19 — Freedom of occupation and enterprise
 
@@ -298,16 +277,12 @@ economic activity, subject to conditions set out in law.
 
 (2) Forced labour is prohibited.
 
-(3) The right to work and to fair working conditions is set out in Article 27. The
-freedoms under this Article may be limited only as provided in Article 24.
-
 
 ### Article 20 — Right to a fair trial and effective remedy
 
 (1) Every person has the right of access to a court and to a fair and public
 hearing within a reasonable time. The court shall be an independent and impartial
-tribunal established by law. The courts that exercise this jurisdiction are set out
-in Articles 60 and 61.
+tribunal established by law.
 
 (2) Every person charged with a criminal offence has the right:
 
@@ -323,13 +298,11 @@ justice so require;
 (3) Every person whose rights are violated by public authority has the right to an
 effective remedy before a court.
 
-(4) The rights under this Article may be limited only as provided in Article 24.
-
 
 ### Article 21 — Principle of legality in criminal matters
 
-(1) No person may be punished except on the basis of a law that was in force at the
-time of the act and defined the act as an offence.
+(1) No person may be punished for an act that did not constitute a criminal
+offence under law in force at the time it was committed.
 
 (2) No penalty heavier than the one applicable at the time of the act may be
 imposed. Where the law in force after the act provides a lighter penalty, that law
@@ -338,15 +311,14 @@ applies.
 (3) Every person charged with an offence is presumed innocent until proven guilty
 according to law.
 
-(4) The principle of legality in criminal matters may not be suspended or limited
-under Article 24, even during a state of exception.
+(4) The principle of legality in criminal matters may not be suspended or limited,
+even during a state of exception.
 
 
 ### Article 22 — Political rights of citizens
 
 (1) Every Hungarian citizen of voting age has the right to vote and to stand for
-election, under the conditions set out in law. Elections are held in accordance
-with the electoral principles of Article 75.
+election, under the conditions set out in law.
 
 (2) The voting age is not higher than eighteen years.
 
@@ -354,7 +326,7 @@ with the electoral principles of Article 75.
 qualification.
 
 (4) Citizens have the right to take part in public affairs, directly or through
-freely chosen representatives, including through the referendum under Article 77.
+freely chosen representatives, including through referendum.
 
 
 ### Article 23 — Right of petition and right to good administration
@@ -364,9 +336,6 @@ authorities and to receive a reasoned reply within a reasonable time.
 
 (2) Every person has the right to have their affairs handled by public authorities
 impartially, fairly, and within a reasonable time.
-
-(3) The Commissioner for Fundamental Rights, under Article 84, helps to protect
-these rights.
 
 
 ### Article 24 — General provisions on rights and their limitation
@@ -378,18 +347,18 @@ limiting a fundamental right shall apply generally and not to a single case.
 
 (2) The essential content of a fundamental right may not be restricted.
 
-(3) Neither a declaration under Article 88 nor emergency powers under
-Article 89 may suspend the following rights or relax their ordinary
-constitutional safeguards:
+(3) Even during a state of exception under Articles 88 and 89, the following
+rights and principles may not be suspended, and their ordinary constitutional
+safeguards may not be relaxed:
 
-(a) human dignity, under Article 7;
+(a) human dignity (Article 7);
 
 (b) the right to life and to physical and mental integrity, and the
 prohibitions in Article 9;
 
-(c) freedom of thought, conscience, religion, and belief, under Article 13; and
+(c) freedom of thought, conscience, and religion (Article 13); and
 
-(d) the principle of legality in criminal matters, under Article 21.
+(d) the principle of legality in criminal matters (Article 21).
 
 (4) Some rights under this Constitution are reserved to Hungarian citizens. Such
 a right extends to nationals of other member states of the European Union, and to
@@ -418,14 +387,14 @@ education. Access to higher education rests on ability.
 
 (2) The State shall organize a health-care system accessible to all.
 
-(3) The State shall promote public health, healthy living conditions, and a safe
-environment.
+(3) The State shall protect public health and promote healthy living conditions
+and a safe environment.
 
 
 ### Article 27 — Right to work and fair working conditions
 
-(1) Every person has the right to work and to a freely chosen occupation, as set
-out in Article 19, and to fair and safe working conditions.
+(1) Every person has the right to work, to a freely chosen occupation, and to
+fair and safe working conditions.
 
 (2) Every worker has the right to just remuneration, to rest and leisure, and to
 protection against unfair dismissal, under conditions set out in law.
@@ -452,8 +421,8 @@ solidarity and personal contribution.
 (1) Marriage and the family enjoy the protection of the State.
 
 (2) The right and the duty of parents to raise and provide for their children are
-protected. In these matters the best interests of the child, under Article 30, are
-a primary consideration.
+protected. In these matters the best interests of the child are a primary
+consideration.
 
 (3) The forms of marriage and of family relationships are set out in ordinary law.
 
@@ -466,9 +435,6 @@ well-being.
 (2) In all actions concerning children, whether by public authorities or by private
 institutions, the best interests of the child shall be a primary consideration.
 
-(3) The protection of the family, within which children are raised, is set out in
-Article 29.
-
 
 ### Article 31 — Rights of persons with disabilities and the elderly
 
@@ -476,8 +442,6 @@ Article 29.
 persons with disabilities and of the elderly.
 
 (2) The State shall ensure conditions appropriate to their dignity.
-
-(3) These persons enjoy the equal protection guaranteed by Article 8.
 
 
 ### Article 32 — Environmental protection and sustainability
@@ -504,19 +468,16 @@ birth may not be deprived of citizenship without their consent.
 
 (3) No Hungarian citizen may be expelled from the territory of Hungary.
 
-(4) The principles of citizenship are set out in Article 6.
-
 
 ### Article 34 — Foreigners and stateless persons
 
 (1) Foreigners present in Hungary enjoy the fundamental rights set out in this
 Constitution, except those expressly reserved to Hungarian citizens.
 
-(2) Stateless persons enjoy protection on the basis of international law and of law.
+(2) Stateless persons enjoy protection on the basis of international law and
+Hungarian law.
 
 (3) The collective expulsion of foreigners is prohibited.
-
-(4) The right of asylum is set out in Article 35.
 
 
 ### Article 35 — Right of asylum
@@ -527,8 +488,6 @@ individually.
 
 (2) No person may be returned to a country where they would face a real risk of
 persecution, or of treatment contrary to Article 9.
-
-(3) Foreigners and stateless persons are otherwise protected under Article 34.
 
 
 ### Article 36 — Civic duties
@@ -549,12 +508,10 @@ ability.
 
 (1) The National Assembly is the supreme representative body of the People.
 
-(2) The National Assembly consists of one hundred and ninety-nine members,
-elected as provided in Article 38.
+(2) The National Assembly consists of one hundred and ninety-nine members.
 
 (3) Members of the National Assembly exercise their mandate freely and according
-to their conscience, and are not bound by any instruction. Their status and
-immunity are set out in Article 39.
+to their conscience, and are not bound by any instruction.
 
 
 ### Article 38 — Election and term of the National Assembly
@@ -658,8 +615,8 @@ adopted text, makes it publicly available, and transmits it to the President.
 Publication and transmission take place on the same day.
 
 (4) The President of the Republic signs and promulgates the law within fifteen
-days of transmission, exercising the power set out in Article 50. Within that
-period the President may instead, once for the same law:
+days of transmission. Within that period the President may instead, once for
+the same law:
 
 (a) return the law to the National Assembly with reasoned objections; or
 
@@ -698,9 +655,6 @@ readoption under paragraph (8).
 (10) If the President fails to promulgate a law within any deadline under this
 Article, the Speaker signs and promulgates it within five days. No law may be
 promulgated while review is pending or after a finding of unconstitutionality.
-
-(11) The state budget is adopted under Article 44, and international treaties are
-ratified under Article 45.
 
 
 ### Article 43 — Cardinal Acts
@@ -742,8 +696,6 @@ the Government.
 expenditure continues on the basis of the previous budget. That expenditure is
 scaled to each month, until a new budget is adopted.
 
-(3) The further rules governing the state budget are set out in Article 80.
-
 
 ### Article 45 — Ratification of international treaties
 
@@ -755,9 +707,6 @@ fundamental rights, binds the public finances, or concerns a matter reserved to
 legislation. Hungary is bound by such a treaty only upon ratification. A treaty
 transferring competences to the European Union is subject to Article 94.
 
-(3) The place of international law and of treaties in the legal order of Hungary is
-set out in Articles 92 and 93.
-
 
 ### Article 46 — Oversight and accountability of the executive
 
@@ -767,10 +716,6 @@ set out in Articles 92 and 93.
 the Government and to its members, who shall reply within the time the rules of
 procedure set.
 
-(3) Further means of oversight, including the vote of no confidence, are set
-out in Article 57. The Government exercises its powers under Article 58 subject
-to this accountability.
-
 
 ### Article 47 — Dissolution and end of term
 
@@ -778,8 +723,7 @@ to this accountability.
 the next general election holds its first sitting.
 
 (2) The President of the Republic may dissolve the National Assembly only in the
-cases set out in this Constitution. This power is among the duties set out in
-Article 50.
+cases set out in this Constitution.
 
 (3) The National Assembly may not be dissolved during a state of exception.
 A pending motion of no confidence also bars dissolution for the period
@@ -810,13 +754,10 @@ President is elected.
 (4) Before assuming office, the President takes the oath of office before the
 National Assembly. The text of the oath is set out in law.
 
-(5) The term and replacement of the President are governed by Article 49, and the
-powers and duties of the President by Article 50.
-
-(6) The Speaker begins the election between sixty and thirty days before the
+(5) The Speaker begins the election between sixty and thirty days before the
 President's term expires, or within fifteen days of an earlier vacancy.
 
-(7) A President elected before the preceding term expires takes the oath before
+(6) A President elected before the preceding term expires takes the oath before
 that expiry and assumes office when the preceding term ends. After a vacancy or
 delayed election, the President-elect takes the oath and assumes office within
 seven days of election. If the National Assembly does not provide an
@@ -906,9 +847,9 @@ Constitutional Court.
 the members of the National Assembly. They may be initiated only for a grave violation
 of this Constitution, or for the commission of a serious criminal offence.
 
-(3) The Constitutional Court decides the matter under the jurisdiction set out in
-Article 68. While the proceedings are pending, the Court may suspend the
-President from the exercise of office.
+(3) While the proceedings are pending, the Constitutional Court may suspend the
+President from the exercise of office. If the Court establishes the violation or
+offence, it removes the President from office.
 
 (4) The Constitutional Court determines the President's inability to act and
 its cessation. A request may be made by the President, the Government, the
@@ -936,8 +877,7 @@ incapacity permanent, the office becomes vacant.
 
 (2) The Government consists of the Prime Minister and the Ministers.
 
-(3) The Prime Minister heads the Government, as set out in Article 55; the
-Ministers head the ministries, as set out in Article 56.
+(3) The Prime Minister heads the Government; the Ministers head the ministries.
 
 
 ### Article 54 — Formation of the Government
@@ -945,8 +885,7 @@ Ministers head the ministries, as set out in Article 56.
 (1) Government formation begins at the first sitting after a general election,
 upon another vacancy in the office of Prime Minister, or as required by
 Article 57. The President of the Republic proposes a candidate to the National
-Assembly within seven days. The office of Prime Minister is set out in
-Article 55.
+Assembly within seven days.
 
 (2) The Speaker holds a vote within seven days of nomination. A candidate is
 elected by a majority of all the members and takes office upon election.
@@ -976,9 +915,6 @@ those duties until their successors are appointed. A law designates in advance
 the Minister who performs caretaker Prime Ministerial functions if the Prime
 Minister cannot act.
 
-(7) A change of Prime Minister may also occur through a vote of no confidence
-under Article 57.
-
 
 ### Article 55 — The Prime Minister
 
@@ -987,7 +923,7 @@ responsibility for its policy.
 
 (2) The Prime Minister determines the general guidelines of the Government's
 policy. Within those guidelines, each Minister conducts the affairs of their
-ministry on their own responsibility, as set out in Article 56.
+ministry on their own responsibility.
 
 (3) The Prime Minister appoints and dismisses the Ministers, and may propose
 changes in the structure of the ministries.
@@ -1059,17 +995,13 @@ of the public interest.
 
 ### Article 60 — Judicial power and independence
 
-(1) Judicial power is exercised by independent courts established by law, within
-the structure set out in Article 61.
+(1) Judicial power is exercised by independent courts established by law.
 
 (2) Judges are independent and subject only to this Constitution and to the law.
 They may not be instructed in the exercise of their judicial functions.
 
 (3) No public authority may determine how a court decides an individual case. No
 authority other than a court may determine how cases are distributed among judges.
-
-(4) The status of judges is governed by Article 62 and the administration of the
-judiciary by Article 63.
 
 
 ### Article 61 — Courts and structure of the judiciary
@@ -1095,8 +1027,7 @@ appointed after its entry into force.
 
 (3) A judge may be removed, suspended, transferred without consent, or otherwise
 sanctioned only on the grounds and under the procedures set out in law. Such a
-decision may be taken only by a court or by the National Council of the Judiciary
-under Article 63.
+decision may be taken only by a court or by the National Council of the Judiciary.
 
 (4) Judges may not be members of a political party, hold political office, or
 engage in political activity.
@@ -1140,8 +1071,7 @@ by law.
 (2) The Prosecutor General heads the Public Prosecution Service.
 
 (3) The Prosecutor General is appointed on the nomination of the National Council
-of the Judiciary under Article 63, subject to confirmation by the National
-Assembly.
+of the Judiciary, subject to confirmation by the National Assembly.
 
 (4) The term of the Prosecutor General is nine years and may not be renewed.
 
@@ -1168,9 +1098,11 @@ set by law.
 (1) The Constitutional Court is the body that interprets and protects this
 Constitution. It is independent and bound only by this Constitution.
 
-(2) The Constitutional Court consists of fifteen justices. The Court exercises
-the powers set out in Article 68, and its justices are elected for the term
-provided in Article 67.
+(2) The Constitutional Court consists of fifteen justices.
+
+(3) The justices of the Constitutional Court elect the President of the
+Constitutional Court from among their members. The Court adopts its own rules of
+procedure within the framework of law.
 
 
 ### Article 67 — Election and term of justices
@@ -1229,9 +1161,6 @@ and
 conferred on the Court by this Constitution may not be withdrawn or curtailed by
 law.
 
-(3) The effects of the decisions of the Constitutional Court are set out in
-Article 70.
-
 
 ### Article 69 — Procedure and access to the Constitutional Court
 
@@ -1266,15 +1195,12 @@ opinion is published with the decision.
 
 ### Article 71 — Principle of local self-government
 
-(1) Local communities have the right of self-government. They administer their
-affairs through elected councils, within the framework of law.
+(1) Local communities have the right of local self-government. They administer
+their affairs through elected councils, within the framework of law.
 
 (2) Public responsibilities are exercised, so far as practicable, by the level
 of government closest to the citizen at which they can be discharged
 effectively.
-
-(3) The structure of local self-government is set out in Article 72 and its
-powers in Article 73.
 
 
 ### Article 72 — Local authorities and their organs
@@ -1305,9 +1231,6 @@ the community concerned.
 (3) A law directed at a single named local community has no effect without the
 consent of that community.
 
-(4) The finances and supervision of local governments are governed by
-Article 74.
-
 
 ### Article 74 — Local finances and supervision
 
@@ -1329,11 +1252,8 @@ legality. It may not impede their initiative or freedom of action.
 
 (1) Elections in Hungary are universal, equal, direct, free, and secret.
 
-(2) The right to vote and to stand for election is governed by Article 22 and
-by law.
-
-(3) The election of the National Assembly is governed by Article 38, and the
-administration of elections and referenda by Article 76.
+(2) The right to vote and to stand for election is governed by this
+Constitution and by law.
 
 
 ### Article 76 — Electoral administration and constituency delimitation
@@ -1387,16 +1307,14 @@ months and shall reply with reasons.
 ### Article 79 — Principles of public finance
 
 (1) Public revenues and expenditures rest on the principles of legality, equity,
-transparency, and sustainability.
+transparency, and sustainability. Every body managing public funds or public
+property shall account publicly for its management.
 
 (2) Taxes may be imposed only by law. Under the law, every person contributes to
 public expenditure according to ability.
 
 (3) A law that creates or increases a public expenditure shall identify the
 resources to meet it, as verified under the procedure set out in law.
-
-(4) The state budget is governed by Article 80, public debt by Article 81, the
-National Bank of Hungary by Article 82, and the State Audit Office by Article 83.
 
 
 ### Article 80 — The state budget
@@ -1405,8 +1323,7 @@ National Bank of Hungary by Article 82, and the State Audit Office by Article 83
 execution.
 
 (2) The National Assembly adopts the state budget and approves the final
-accounts under the procedure set out in Article 44. Detailed rules are set out
-in law.
+accounts by law. Detailed rules are set out in law.
 
 
 ### Article 81 — Public debt
@@ -1525,9 +1442,6 @@ of Hungary's international obligations.
 
 (2) The armed forces are subject to civilian command.
 
-(3) The declaration of a state of war and the use of emergency powers are
-governed by Articles 88 and 89.
-
 
 ### Article 88 — Declaration of states of exception
 
@@ -1550,9 +1464,6 @@ unless the National Assembly confirms it within fifteen days under paragraph (2)
 A temporary declaration may not be renewed or repeated on substantially the
 same grounds without that confirmation.
 
-(5) Powers during a state of exception are governed by Article 89, its
-oversight by Article 90, and its termination by Article 91.
-
 
 ### Article 89 — Powers during a state of exception
 
@@ -1566,9 +1477,6 @@ constitutional safeguards may not be relaxed.
 
 (3) The National Assembly continues to sit during a state of exception. It may
 not be dissolved.
-
-(4) Measures taken under this Article are subject to the review provided in
-Article 90.
 
 
 ### Article 90 — Limitations and oversight during a state of exception
@@ -1648,8 +1556,7 @@ to the ordinary constitutional limits.
 (1) The generally recognized rules of international law form part of the legal
 order of Hungary.
 
-(2) Hungary performs its obligations under international law in good faith. The
-status of international treaties is governed by Article 93.
+(2) Hungary performs its obligations under international law in good faith.
 
 
 ### Article 93 — International treaties

@@ -1,4 +1,4 @@
-# Drafting brief — Article 13: Freedom of conscience, religion, and belief
+# Drafting brief — Article 13: Freedom of thought, conscience, and religion
 
 This brief serves a targeted draft or re-draft of one article. For batch
 work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
@@ -7,9 +7,9 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 ## Task
 
-Draft **Article 13: Freedom of conscience, religion, and belief** of the proposed Hungarian constitution.
+Draft **Article 13: Freedom of thought, conscience, and religion** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -55,7 +55,7 @@ frontmatter (filled in by you):
 ```yaml
 ---
 article: 13
-title: Freedom of conscience, religion, and belief
+title: Freedom of thought, conscience, and religion
 part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
@@ -68,7 +68,7 @@ hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
 references_articles: [24]
 referenced_by_articles: [24]
-status: draft-v2
+status: draft-v3
 ---
 ```
 
@@ -99,7 +99,7 @@ After writing the article and before declaring completion:
 5. **Run** `scripts/check-cross-refs.py` and
    `scripts/assemble-constitution.py`; both must pass.
 
-Commit a first draft with `feat(article-13): draft Freedom of conscience, religion, and belief`; commit a
+Commit a first draft with `feat(article-13): draft Freedom of thought, conscience, and religion`; commit a
 revision with `fix(article-13): <short summary of the change>`.
 
 ### Self-review pass
@@ -117,4 +117,4 @@ Before declaring done, re-read the article and verify:
 
 - Primary output file: `articles/13-freedom-of-conscience-and-religion.md`
 - Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
-- Confirm completion by printing: "Article 13 complete: Freedom of conscience, religion, and belief"
+- Confirm completion by printing: "Article 13 complete: Freedom of thought, conscience, and religion"

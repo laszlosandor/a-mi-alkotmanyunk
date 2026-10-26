@@ -11,9 +11,9 @@ primary_sources:
     why: integrated treatment of privacy, communications, and the home
 hungarian_baseline_used: full
 durability: PRIVACY 84% EUw anchor-grade (topic 02)
-references_articles: [12, 24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 11 — Privacy of person, home, and correspondence
@@ -23,7 +23,3 @@ correspondence.
 
 (2) A search or a measure of surveillance may be authorized only by law and, where
 this Constitution or law so requires, by judicial order.
-
-(3) The protection of personal data is set out in Article 12.
-
-(4) This right may be limited only as provided in Article 24.

@@ -14,17 +14,19 @@ primary_sources:
     why: a law creating new expenditure shall identify the resources to cover it
 hungarian_baseline_used: full
 durability: tax legality universal; ability-to-pay 25% EUw understated (HU=96 is that framing); funding-identification spreading (IT/HR/RO/LV) (topic 13)
-references_articles: [80, 81, 82, 83]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 79. cikk — A közpénzügyek alapelvei
 
 (1) A közbevételek és a közkiadások a törvényesség, a méltányosság, az
-átláthatóság és a fenntarthatóság elvein alapulnak.
+átláthatóság és a fenntarthatóság elvein alapulnak. A közpénzekkel vagy a
+köztulajdonnal gazdálkodó minden szervezet köteles a nyilvánosság előtt
+elszámolni gazdálkodásával.
 
 (2) Adó csak törvényben vethető ki. A törvény alapján a közkiadásokhoz
 mindenki teherbíró képessége szerint járul hozzá.
@@ -32,7 +34,3 @@ mindenki teherbíró képessége szerint járul hozzá.
 (3) A közkiadást létrehozó vagy növelő törvény megjelöli a fedezetéül
 szolgáló forrásokat; ennek ellenőrzése a törvényben meghatározott eljárás
 szerint történik.
-
-(4) Az állami költségvetésről a 80. cikk, az államadósságról a 81. cikk, a
-Magyar Nemzeti Bankról a 82. cikk, az Állami Számvevőszékről a 83. cikk
-rendelkezik.

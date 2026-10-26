@@ -12,12 +12,12 @@ Translate **Article 1 (The State and its form)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 1")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/01-state-and-its-form.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-1): translate The State and its form`.
 
@@ -102,9 +102,9 @@ primary_sources:
     why: explicit ideological and religious neutrality clause (PLAN §7 watchlist)
 hungarian_baseline_used: full
 durability: Mainstream + durable core (democratic republic, rule of law, dignity); neutrality clause Defensible minority, deliberate (topics 01/04)
-references_articles: [2, 3]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 1 — The State and its form
@@ -114,6 +114,5 @@ the rule of law and on the inviolable dignity of the human person.
 
 (2) The State is not bound to any ideology or to any religion.
 
-(3) Hungary is a single and indivisible State. Its sovereignty is the subject of
-Article 2, and the supremacy of this Constitution the subject of Article 3.
+(3) Hungary is a single and indivisible State.
 ````

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 64: The Public Prosecution Service** of the proposed Hungarian constitution.
 
-This article belongs to Part VIII — The Judiciary. Current file status: **draft-v2**
+This article belongs to Part VIII — The Judiciary. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -31,7 +31,6 @@ This article belongs to Part VIII — The Judiciary. Current file status: **draf
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
     - `articles/62-*.md` (Article 62)
-    - `articles/63-*.md` (Article 63)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -67,9 +66,9 @@ primary_sources:
     why: detailed autonomous prosecution
 hungarian_baseline_used: partial
 durability: NA-elected prosecutor was an 11% EUw minority — relocated to the council route; 9-yr non-renewable insulation (topic 07)
-references_articles: [62, 63]
+references_articles: [62]
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

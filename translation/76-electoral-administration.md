@@ -16,7 +16,7 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
 references_articles: [38]
-referenced_by_articles: [43, 75]
+referenced_by_articles: [43]
 status: draft-v3
 translated_from: draft-v3
 translation_status: hu-v3

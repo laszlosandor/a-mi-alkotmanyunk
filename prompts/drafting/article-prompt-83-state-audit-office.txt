@@ -78,7 +78,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
 references_articles: []
-referenced_by_articles: [79]
+referenced_by_articles: []
 status: draft-v4
 ---
 ```

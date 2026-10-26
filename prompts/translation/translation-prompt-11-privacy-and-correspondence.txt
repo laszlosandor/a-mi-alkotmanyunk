@@ -12,12 +12,12 @@ Translate **Article 11 (Privacy of person, home, and correspondence)** into Hung
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 11")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/11-privacy-and-correspondence.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-11): translate Privacy of person, home, and correspondence`.
 
@@ -96,9 +96,9 @@ primary_sources:
     why: integrated treatment of privacy, communications, and the home
 hungarian_baseline_used: full
 durability: PRIVACY 84% EUw anchor-grade (topic 02)
-references_articles: [12, 24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 11 — Privacy of person, home, and correspondence
@@ -108,8 +108,4 @@ correspondence.
 
 (2) A search or a measure of surveillance may be authorized only by law and, where
 this Constitution or law so requires, by judicial order.
-
-(3) The protection of personal data is set out in Article 12.
-
-(4) This right may be limited only as provided in Article 24.
 ````

@@ -11,9 +11,9 @@ primary_sources:
     why: gold standard for media pluralism and protection of sources
 hungarian_baseline_used: partial
 durability: EXPRESS 88% EUw; no-censorship improves the HU baseline; pluralism wording ahead of the coded field, deliberate; INFOACC fastest-spreading (topic 02)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 14 — Freedom of expression and freedom of the media
@@ -30,6 +30,5 @@ guaranteed. There shall be no prior censorship.
 independently of political control.
 
 (5) Every person has the right of access to data of public interest held by public
-authorities, subject to limits set out in law.
-
-(6) The rights under this Article may be limited only as provided in Article 24.
+authorities or relating to the use of public funds and public property, subject
+to limits set out in law.

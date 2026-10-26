@@ -11,11 +11,11 @@ primary_sources:
     why: treaty hierarchy and procedure clearly set out
 hungarian_baseline_used: full
 durability: HEADFORN 83% / TREATINI_1 64% / TREATAP_4 70% EUw; one peer repeal (NL 2002) noted, below the bar (topics 05/12)
-references_articles: [92, 93, 94]
-referenced_by_articles: [42, 50]
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+references_articles: [94]
+referenced_by_articles: [50]
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 45. cikk — A nemzetközi szerződések megerősítése
@@ -27,6 +27,3 @@ kapcsolatokban, és nemzetközi szerződéseket köt.
 jogokat érint, az államháztartást kötelezi, vagy törvényhozási tárgykörre
 vonatkozik. Magyarországot az ilyen szerződés csak a megerősítéssel köti. Az
 Európai Unióra hatáskört átruházó szerződésre a 94. cikket kell alkalmazni.
-
-(3) A nemzetközi jognak és a nemzetközi szerződéseknek a magyar jogrendben
-elfoglalt helyéről a 92. és a 93. cikk rendelkezik.

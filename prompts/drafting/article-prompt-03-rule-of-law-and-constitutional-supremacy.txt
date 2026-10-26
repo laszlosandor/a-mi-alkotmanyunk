@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 3: Rule of law and constitutional supremacy** of the proposed Hungarian constitution.
 
-This article belongs to Part I — Foundational Provisions. Current file status: **draft-v2**
+This article belongs to Part I — Foundational Provisions. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,8 +32,7 @@ This article belongs to Part I — Foundational Provisions. Current file status:
     - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/66-*.md` (Article 66)
-    - `articles/68-*.md` (Article 68)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -69,9 +68,9 @@ primary_sources:
     why: the Constitution is the supreme law of the Republic
 hungarian_baseline_used: partial
 durability: Mainstream + durable (constitutional-supremacy/court cluster 76% EUw, zero peer removals); separation clause uncoded (topic 04)
-references_articles: [66, 68]
-referenced_by_articles: [1]
-status: draft-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
 ---
 ```
 

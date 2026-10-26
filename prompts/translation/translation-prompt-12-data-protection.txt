@@ -12,12 +12,12 @@ Translate **Article 12 (Protection of personal data)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 12")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/12-data-protection.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-12): translate Protection of personal data`.
 
@@ -96,9 +96,9 @@ primary_sources:
     why: explicit protection in the constitutional text
 hungarian_baseline_used: full
 durability: uncoded — data protection has no CCP variable; first-pass governs (topic 02)
-references_articles: [85]
-referenced_by_articles: [11]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 
 ## Article 12 — Protection of personal data
@@ -109,5 +109,5 @@ status: draft-v1
 or on another lawful basis laid down by law.
 
 (3) Compliance with the right to the protection of personal data is supervised by
-an independent authority, as set out in Article 85.
+an independent authority.
 ````

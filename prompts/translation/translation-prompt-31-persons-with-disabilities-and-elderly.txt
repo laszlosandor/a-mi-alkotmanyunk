@@ -12,12 +12,12 @@ Translate **Article 31 (Rights of persons with disabilities and the elderly)** i
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 31")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/31-persons-with-disabilities-and-elderly.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-31): translate Rights of persons with disabilities and the elderly`.
 
@@ -96,9 +96,9 @@ primary_sources:
     why: state action duty plus dignity guarantee
 hungarian_baseline_used: full
 durability: Mainstream state-duty register; CRPD framing uncoded (topic 03)
-references_articles: [8]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 31 — Rights of persons with disabilities and the elderly
@@ -107,6 +107,4 @@ status: draft-v1
 persons with disabilities and of the elderly.
 
 (2) The State shall ensure conditions appropriate to their dignity.
-
-(3) These persons enjoy the equal protection guaranteed by Article 8.
 ````

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 27: Right to work and fair working conditions** of the proposed Hungarian constitution.
 
-This article belongs to Part III — Social, Economic, and Cultural Rights. Current file status: **draft-v1**
+This article belongs to Part III — Social, Economic, and Cultural Rights. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part III — Social, Economic, and Cultural Rights. Curr
     - `research/topics/social-and-economic-rights-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/19-*.md` (Article 19)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -67,9 +67,9 @@ primary_sources:
     why: right to work plus dignity and remuneration
 hungarian_baseline_used: full
 durability: JOINTRDE 77% EUw; just remuneration restores the 1949 right the 2011 text dropped (topic 03)
-references_articles: [19]
-referenced_by_articles: [19]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 ```
 

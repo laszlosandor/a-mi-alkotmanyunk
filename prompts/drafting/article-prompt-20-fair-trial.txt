@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 20: Right to a fair trial and effective remedy** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v1**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,9 +32,7 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
     - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/24-*.md` (Article 24)
-    - `articles/60-*.md` (Article 60)
-    - `articles/61-*.md` (Article 61)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -71,9 +69,9 @@ primary_sources:
     why: convention-aligned wording for predictable interpretation
 hungarian_baseline_used: full
 durability: Mainstream + durable criminal-procedure cluster (topic 02)
-references_articles: [24, 60, 61]
-referenced_by_articles: [10]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 ```
 

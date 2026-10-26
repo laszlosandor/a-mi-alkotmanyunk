@@ -11,9 +11,9 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline_used: partial
 durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
-references_articles: [50, 57, 91]
+references_articles: [57, 91]
 referenced_by_articles: [50, 54, 57]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 47 — Dissolution and end of term
@@ -22,8 +22,7 @@ status: draft-v2
 the next general election holds its first sitting.
 
 (2) The President of the Republic may dissolve the National Assembly only in the
-cases set out in this Constitution. This power is among the duties set out in
-Article 50.
+cases set out in this Constitution.
 
 (3) The National Assembly may not be dissolved during a state of exception.
 A pending motion of no confidence also bars dissolution for the period

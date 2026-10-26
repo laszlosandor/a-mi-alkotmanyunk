@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 34: Foreigners and stateless persons** of the proposed Hungarian constitution.
 
-This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v2**
+This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part IV — Duties and Citizenship. Current file status:
     - `research/topics/fundamental-rights-and-freedoms-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/35-*.md` (Article 35)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -68,9 +68,9 @@ primary_sources:
     why: foreigners enjoy public freedoms under treaty and law
 hungarian_baseline_used: partial
 durability: protective default Mainstream; collective-expulsion ban is the ECHR P4-4 floor (topic 02)
-references_articles: [35]
-referenced_by_articles: [35]
-status: draft-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
 ---
 ```
 

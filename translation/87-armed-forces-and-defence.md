@@ -11,11 +11,11 @@ primary_sources:
     why: clear principles for national defence
 hungarian_baseline_used: full
 durability: MILITARY 100% EUw; the commander-in-chief office question left open deliberately (topics 10/16)
-references_articles: [88, 89]
+references_articles: []
 referenced_by_articles: [58]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 87. cikk — A fegyveres erők és a honvédelem
@@ -25,6 +25,3 @@ lakosságának megóvását szolgálják. Szolgálják Magyarország nemzetközi
 kötelezettségeinek teljesítését is.
 
 (2) A fegyveres erők polgári irányítás alatt állnak.
-
-(3) A hadiállapot kihirdetéséről és a rendkívüli hatalomgyakorlásról a 88. és
-a 89. cikk rendelkezik.

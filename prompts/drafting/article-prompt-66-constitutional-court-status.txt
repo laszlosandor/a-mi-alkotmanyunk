@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 66: Status and composition of the Constitutional Court** of the proposed Hungarian constitution.
 
-This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v1**
+This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,14 +30,13 @@ This article belongs to Part IX — The Constitutional Court. Current file statu
     - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/67-*.md` (Article 67)
-    - `articles/68-*.md` (Article 68)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
 - HU, Article 24 (2011 Fundamental Law): 15-justice composition retained as the "kept" shell per hungarian-baseline §6e
-- DE, Article 93(2)–(3) (post-2024 Basic Law): composition and nonrenewable term; the separate two-thirds statutory election model is BVerfGG §§6–7
-- ES, Article 159: staggered renewal by thirds every three years
+- DE, Article 93(1)–(4) (post-2024 Basic Law): composition, nonrenewable term, and procedural autonomy; the separate two-thirds statutory election model is BVerfGG §§6–7
+- ES, Article 159-160: staggered renewal by thirds every three years and election of the Court President by the justices
 
 ### Hungarian baseline use
 
@@ -48,7 +47,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The Constitutional Court is the body that interprets and protects this Constitution. It consists of fifteen justices.
+> The Constitutional Court is the body that interprets and protects this Constitution. It consists of fifteen justices. The justices elect the President of the Constitutional Court from among their members, and the Court adopts its own rules of procedure within the framework of law.
 
 ### Drafting instructions
 
@@ -65,16 +64,16 @@ primary_sources:
     article: 24 (2011 Fundamental Law)
     why: 15-justice composition retained as the "kept" shell per hungarian-baseline §6e
   - country: DE
-    article: 93(2)–(3) (post-2024 Basic Law)
-    why: composition and nonrenewable term; the separate two-thirds statutory election model is BVerfGG §§6–7
+    article: 93(1)–(4) (post-2024 Basic Law)
+    why: composition, nonrenewable term, and procedural autonomy; the separate two-thirds statutory election model is BVerfGG §§6–7
   - country: ES
-    article: 159
-    why: staggered renewal by thirds every three years
+    article: 159-160
+    why: staggered renewal by thirds every three years and election of the Court President by the justices
 hungarian_baseline_used: full
 durability: "constitutional court anchor-grade: 76% EUw, zero peer within-system removals ever (topic 07)"
-references_articles: [67, 68]
-referenced_by_articles: [3, 101]
-status: draft-v1
+references_articles: []
+referenced_by_articles: [101]
+status: draft-v2
 ---
 ```
 

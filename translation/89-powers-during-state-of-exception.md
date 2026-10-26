@@ -11,10 +11,10 @@ primary_sources:
     why: parliament continues in session; no dissolution
 hungarian_baseline_used: partial
 durability: EMRIGHTS 69% EUw; removes HU's EMOTHER_3 (0% EU) and EMOTHER_4 (contracting) residues (topic 10)
-references_articles: [24, 88, 90]
-referenced_by_articles: [24, 43, 87, 88]
-status: draft-v3
-translated_from: draft-v3
+references_articles: [24, 88]
+referenced_by_articles: [24, 43]
+status: draft-v4
+translated_from: draft-v4
 translation_status: hu-v3
 ---
 
@@ -32,6 +32,3 @@ enyhíthetők.
 
 (3) Az Országgyűlés különleges jogrend idején is ülésezik. Nem oszlatható
 fel.
-
-(4) Az e cikk alapján hozott intézkedések a 90. cikk szerinti felülvizsgálat
-alá tartoznak.

@@ -11,9 +11,9 @@ primary_sources:
     why: balanced treatment of descent and naturalization
 hungarian_baseline_used: full
 durability: descent + naturalization Mainstream; stripping-clause discard EU-law-compelled; non-expulsion 23% EUw durable (topics 02/16)
-references_articles: [6]
-referenced_by_articles: [6]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 
 ## Article 33 — Acquisition and loss of citizenship
@@ -25,5 +25,3 @@ available under conditions set out in law.
 birth may not be deprived of citizenship without their consent.
 
 (3) No Hungarian citizen may be expelled from the territory of Hungary.
-
-(4) The principles of citizenship are set out in Article 6.

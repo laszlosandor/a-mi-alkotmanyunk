@@ -11,11 +11,11 @@ primary_sources:
     why: state action duty plus dignity guarantee
 hungarian_baseline_used: full
 durability: Mainstream state-duty register; CRPD framing uncoded (topic 03)
-references_articles: [8]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 31. cikk — A fogyatékossággal élő személyek és az idősek jogai
@@ -24,5 +24,3 @@ translation_status: hu-v2
 önállóságát, társadalmi részvételét és befogadását.
 
 (2) Az Állam méltóságuknak megfelelő feltételeket biztosít.
-
-(3) E személyeket megilleti a 8. cikkben biztosított egyenlő védelem.

@@ -101,7 +101,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: BANK 50% EUw and the most durable fiscal cell (net +52, zero removals ever) (topics 13/14)
 references_articles: []
-referenced_by_articles: [79]
+referenced_by_articles: []
 status: draft-v3
 ---
 

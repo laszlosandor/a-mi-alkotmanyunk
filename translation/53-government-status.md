@@ -11,11 +11,11 @@ primary_sources:
     why: government as executive of policy and administration
 hungarian_baseline_used: full
 durability: dual-executive parliamentary structure 92% EUw (topics 04/06)
-references_articles: [55, 56]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 53. cikk — A Kormány jogállása és összetétele
@@ -24,5 +24,5 @@ translation_status: hu-v2
 
 (2) A Kormány a Miniszterelnökből és a miniszterekből áll.
 
-(3) A Kormányt a Miniszterelnök vezeti, az 55. cikk szerint; a
-minisztériumokat a miniszterek vezetik, az 56. cikk szerint.
+(3) A Kormányt a Miniszterelnök vezeti; a minisztériumokat a miniszterek
+vezetik.

@@ -17,9 +17,9 @@ primary_sources:
     why: explicit ideological and religious neutrality clause (PLAN §7 watchlist)
 hungarian_baseline_used: full
 durability: Mainstream + durable core (democratic republic, rule of law, dignity); neutrality clause Defensible minority, deliberate (topics 01/04)
-references_articles: [2, 3]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 1 — The State and its form
@@ -29,5 +29,4 @@ the rule of law and on the inviolable dignity of the human person.
 
 (2) The State is not bound to any ideology or to any religion.
 
-(3) Hungary is a single and indivisible State. Its sovereignty is the subject of
-Article 2, and the supremacy of this Constitution the subject of Article 3.
+(3) Hungary is a single and indivisible State.

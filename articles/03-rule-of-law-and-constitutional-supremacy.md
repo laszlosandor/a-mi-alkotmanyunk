@@ -11,9 +11,9 @@ primary_sources:
     why: the Constitution is the supreme law of the Republic
 hungarian_baseline_used: partial
 durability: Mainstream + durable (constitutional-supremacy/court cluster 76% EUw, zero peer removals); separation clause uncoded (topic 04)
-references_articles: [66, 68]
-referenced_by_articles: [1]
-status: draft-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
 ---
 
 ## Article 3 — Rule of law and constitutional supremacy
@@ -30,6 +30,4 @@ powers it confers on them.
 (4) A law or other legal act that is inconsistent with this Constitution has no
 force.
 
-(5) Conformity with this Constitution is guaranteed by the Constitutional Court,
-which is established under Article 66 and exercises the powers set out in
-Article 68.
+(5) Conformity with this Constitution is guaranteed by the Constitutional Court.

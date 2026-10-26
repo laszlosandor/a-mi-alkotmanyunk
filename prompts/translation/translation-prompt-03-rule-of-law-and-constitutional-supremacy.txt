@@ -12,12 +12,12 @@ Translate **Article 3 (Rule of law and constitutional supremacy)** into Hungaria
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 3")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/03-rule-of-law-and-constitutional-supremacy.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-3): translate Rule of law and constitutional supremacy`.
 
@@ -96,9 +96,9 @@ primary_sources:
     why: the Constitution is the supreme law of the Republic
 hungarian_baseline_used: partial
 durability: Mainstream + durable (constitutional-supremacy/court cluster 76% EUw, zero peer removals); separation clause uncoded (topic 04)
-references_articles: [66, 68]
-referenced_by_articles: [1]
-status: draft-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
 ---
 
 ## Article 3 — Rule of law and constitutional supremacy
@@ -115,7 +115,5 @@ powers it confers on them.
 (4) A law or other legal act that is inconsistent with this Constitution has no
 force.
 
-(5) Conformity with this Constitution is guaranteed by the Constitutional Court,
-which is established under Article 66 and exercises the powers set out in
-Article 68.
+(5) Conformity with this Constitution is guaranteed by the Constitutional Court.
 ````

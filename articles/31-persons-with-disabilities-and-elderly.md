@@ -11,9 +11,9 @@ primary_sources:
     why: state action duty plus dignity guarantee
 hungarian_baseline_used: full
 durability: Mainstream state-duty register; CRPD framing uncoded (topic 03)
-references_articles: [8]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 31 — Rights of persons with disabilities and the elderly
@@ -22,5 +22,3 @@ status: draft-v1
 persons with disabilities and of the elderly.
 
 (2) The State shall ensure conditions appropriate to their dignity.
-
-(3) These persons enjoy the equal protection guaranteed by Article 8.

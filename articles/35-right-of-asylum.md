@@ -11,9 +11,9 @@ primary_sources:
     why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline_used: partial
 durability: ASYLUM 53% EUw, distinctively EU; individual examination ECHR-aligned (topics 02/16)
-references_articles: [9, 34]
-referenced_by_articles: [34]
-status: draft-v2
+references_articles: [9]
+referenced_by_articles: []
+status: draft-v3
 ---
 
 ## Article 35 — Right of asylum
@@ -24,5 +24,3 @@ individually.
 
 (2) No person may be returned to a country where they would face a real risk of
 persecution, or of treatment contrary to Article 9.
-
-(3) Foreigners and stateless persons are otherwise protected under Article 34.

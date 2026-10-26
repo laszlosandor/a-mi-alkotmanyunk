@@ -12,12 +12,12 @@ Translate **Article 35 (Right of asylum)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 35")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/35-right-of-asylum.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-35): translate Right of asylum`.
 
@@ -96,9 +96,9 @@ primary_sources:
     why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline_used: partial
 durability: ASYLUM 53% EUw, distinctively EU; individual examination ECHR-aligned (topics 02/16)
-references_articles: [9, 34]
-referenced_by_articles: [34]
-status: draft-v2
+references_articles: [9]
+referenced_by_articles: []
+status: draft-v3
 ---
 
 ## Article 35 — Right of asylum
@@ -109,6 +109,4 @@ individually.
 
 (2) No person may be returned to a country where they would face a real risk of
 persecution, or of treatment contrary to Article 9.
-
-(3) Foreigners and stateless persons are otherwise protected under Article 34.
 ````

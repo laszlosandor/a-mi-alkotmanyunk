@@ -14,11 +14,11 @@ primary_sources:
     why: subsidiarity as the principle of competence assignment
 hungarian_baseline_used: full
 durability: local-tier recognition 100% EUw with zero peer removals ever (topic 08)
-references_articles: [72, 73]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 71. cikk — A helyi önkormányzás elve
@@ -28,6 +28,3 @@ választott testületeik útján, a törvény keretei között intézik.
 
 (2) A közfeladatokat, amennyire lehetséges, az állampolgárokhoz legközelebbi
 olyan kormányzati szint gyakorolja, amelyen azok hatékonyan elláthatók.
-
-(3) A helyi önkormányzatok szervezetéről a 72. cikk, hatásköreikről a
-73. cikk rendelkezik.

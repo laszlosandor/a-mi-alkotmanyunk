@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 26: Right to health protection** of the proposed Hungarian constitution.
 
-This article belongs to Part III — Social, Economic, and Cultural Rights. Current file status: **draft-v1**
+This article belongs to Part III — Social, Economic, and Cultural Rights. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -69,7 +69,7 @@ hungarian_baseline_used: full
 durability: Mainstream by first-pass; subjective-right coding understates the duty register (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 

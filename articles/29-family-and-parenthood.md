@@ -11,9 +11,9 @@ primary_sources:
     why: "family and parenthood protection adapted; the source defines marriage as a man-woman union, which this draft does not adopt"
 hungarian_baseline_used: full
 durability: "family protection has peer support; definitions vary, including explicit marriage definitions in some EU constitutions; this draft deliberately leaves forms to law (topic 03, September errata)"
-references_articles: [30]
-referenced_by_articles: [30]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 
 ## Article 29 — Protection of marriage, family, and parenthood
@@ -21,7 +21,7 @@ status: draft-v1
 (1) Marriage and the family enjoy the protection of the State.
 
 (2) The right and the duty of parents to raise and provide for their children are
-protected. In these matters the best interests of the child, under Article 30, are
-a primary consideration.
+protected. In these matters the best interests of the child are a primary
+consideration.
 
 (3) The forms of marriage and of family relationships are set out in ordinary law.

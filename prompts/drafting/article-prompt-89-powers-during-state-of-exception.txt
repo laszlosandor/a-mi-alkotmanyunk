@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 89: Powers during a state of exception** of the proposed Hungarian constitution.
 
-This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v3**
+This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,6 @@ This article belongs to Part XIV — National Defence and Emergency Powers. Curr
     article's own current file in `articles/`):
     - `articles/24-*.md` (Article 24)
     - `articles/88-*.md` (Article 88)
-    - `articles/90-*.md` (Article 90)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -68,9 +67,9 @@ primary_sources:
     why: parliament continues in session; no dissolution
 hungarian_baseline_used: partial
 durability: EMRIGHTS 69% EUw; removes HU's EMOTHER_3 (0% EU) and EMOTHER_4 (contracting) residues (topic 10)
-references_articles: [24, 88, 90]
-referenced_by_articles: [24, 43, 87, 88]
-status: draft-v3
+references_articles: [24, 88]
+referenced_by_articles: [24, 43]
+status: draft-v4
 ---
 ```
 

@@ -11,9 +11,9 @@ primary_sources:
     why: broad equality plus express prohibition on grounds including age
 hungarian_baseline_used: full
 durability: EQUAL 100% EUw Mainstream; explicit SO/GI/age grounds sub-20%/uncoded — deliberate forward-signalling (topic 02)
-references_articles: [24]
-referenced_by_articles: [5, 31]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 
 ## Article 8 — Equality before the law and non-discrimination
@@ -26,5 +26,3 @@ political or other opinion, property, birth, age, disability, or other status.
 
 (3) Women and men have equal rights. The State shall promote the achievement of
 equality between them in practice.
-
-(4) The rights under this Article may be limited only as provided in Article 24.

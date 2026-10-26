@@ -11,17 +11,17 @@ primary_sources:
     why: right to work plus dignity and remuneration
 hungarian_baseline_used: full
 durability: JOINTRDE 77% EUw; just remuneration restores the 1949 right the 2011 text dropped (topic 03)
-references_articles: [19]
-referenced_by_articles: [19]
-status: draft-v1
-translated_from: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
+translated_from: draft-v2
 translation_status: hu-v3
 ---
 
 ## 27. cikk — A munkához való jog és a méltányos munkafeltételek
 
-(1) Mindenkinek joga van a munkához és a szabadon választott foglalkozáshoz a
-19. cikk szerint, valamint a méltányos és biztonságos munkafeltételekhez.
+(1) Mindenkinek joga van a munkához, a szabadon választott foglalkozáshoz,
+valamint a méltányos és biztonságos munkafeltételekhez.
 
 (2) Minden munkavállalónak joga van az igazságos díjazáshoz, a pihenéshez és
 a szabadidőhöz, valamint az indokolatlan vagy tisztességtelen elbocsátással szembeni védelemhez, a

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 10: Personal liberty and security** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v1**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,8 +30,7 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
     - `research/topics/fundamental-rights-and-freedoms-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/20-*.md` (Article 20)
-    - `articles/24-*.md` (Article 24)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -68,9 +67,9 @@ primary_sources:
     why: clear procedural protections
 hungarian_baseline_used: full
 durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
-references_articles: [20, 24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 

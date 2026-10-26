@@ -11,9 +11,9 @@ primary_sources:
     why: clear treatment of formation and dissolution
 hungarian_baseline_used: full
 durability: ASSOC 88% EUw anchor-grade (topic 02)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 16 — Freedom of association
@@ -21,7 +21,6 @@ status: draft-v1
 (1) Every person has the right to form and to join associations, including
 political parties and trade unions, freely and without prior authorization.
 
-(2) An association whose aims or means are contrary to the criminal law or to this
-Constitution may be dissolved only by decision of a court.
-
-(3) This right may be limited only as provided in Article 24.
+(2) Associations whose aims or activities are contrary to the criminal law or
+directed against the constitutional order are prohibited. An association may be
+dissolved only on those grounds and only by decision of a court.

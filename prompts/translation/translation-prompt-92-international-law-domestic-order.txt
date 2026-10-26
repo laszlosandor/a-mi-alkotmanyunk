@@ -12,12 +12,12 @@ Translate **Article 92 (International law in the domestic legal order)** into Hu
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 92")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/92-international-law-domestic-order.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-92): translate International law in the domestic legal order`.
 
@@ -96,9 +96,9 @@ primary_sources:
     why: conformity with generally recognized rules
 hungarian_baseline_used: full
 durability: CUSTLAW 58% EUw Mainstream; the milder CUSTLAW2=1 rank kept per decision B2 (topic 12)
-references_articles: [93]
-referenced_by_articles: [45]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 
 ## Article 92 — International law in the domestic legal order
@@ -106,6 +106,5 @@ status: draft-v1
 (1) The generally recognized rules of international law form part of the legal
 order of Hungary.
 
-(2) Hungary performs its obligations under international law in good faith. The
-status of international treaties is governed by Article 93.
+(2) Hungary performs its obligations under international law in good faith.
 ````

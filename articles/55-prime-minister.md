@@ -11,9 +11,9 @@ primary_sources:
     why: directs and coordinates government activity
 hungarian_baseline_used: full
 durability: Richtlinienkompetenz uncoded; first-pass-recommended formulation (topic 06)
-references_articles: [56]
-referenced_by_articles: [53, 54]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 
 ## Article 55 — The Prime Minister
@@ -23,7 +23,7 @@ responsibility for its policy.
 
 (2) The Prime Minister determines the general guidelines of the Government's
 policy. Within those guidelines, each Minister conducts the affairs of their
-ministry on their own responsibility, as set out in Article 56.
+ministry on their own responsibility.
 
 (3) The Prime Minister appoints and dismisses the Ministers, and may propose
 changes in the structure of the ministries.

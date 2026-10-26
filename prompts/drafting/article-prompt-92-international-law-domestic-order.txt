@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 92: International law in the domestic legal order** of the proposed Hungarian constitution.
 
-This article belongs to Part XV — International Relations and EU Membership. Current file status: **draft-v1**
+This article belongs to Part XV — International Relations and EU Membership. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part XV — International Relations and EU Membership. C
     - `research/topics/eu-integration-and-international-law-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/93-*.md` (Article 93)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -67,9 +67,9 @@ primary_sources:
     why: conformity with generally recognized rules
 hungarian_baseline_used: full
 durability: CUSTLAW 58% EUw Mainstream; the milder CUSTLAW2=1 rank kept per decision B2 (topic 12)
-references_articles: [93]
-referenced_by_articles: [45]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 ```
 

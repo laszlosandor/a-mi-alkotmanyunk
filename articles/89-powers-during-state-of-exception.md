@@ -11,9 +11,9 @@ primary_sources:
     why: parliament continues in session; no dissolution
 hungarian_baseline_used: partial
 durability: EMRIGHTS 69% EUw; removes HU's EMOTHER_3 (0% EU) and EMOTHER_4 (contracting) residues (topic 10)
-references_articles: [24, 88, 90]
-referenced_by_articles: [24, 43, 87, 88]
-status: draft-v3
+references_articles: [24, 88]
+referenced_by_articles: [24, 43]
+status: draft-v4
 ---
 
 ## Article 89 — Powers during a state of exception
@@ -28,6 +28,3 @@ constitutional safeguards may not be relaxed.
 
 (3) The National Assembly continues to sit during a state of exception. It may
 not be dissolved.
-
-(4) Measures taken under this Article are subject to the review provided in
-Article 90.

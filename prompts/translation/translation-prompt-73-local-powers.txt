@@ -12,12 +12,12 @@ Translate **Article 73 (Powers and competences of local government)** into Hunga
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 73")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/73-local-powers.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-73): translate Powers and competences of local government`.
 
@@ -99,9 +99,9 @@ primary_sources:
     why: a law aimed at a single community requires that community's consent (anti-targeting)
 hungarian_baseline_used: full
 durability: competences largely uncoded; boundary-consent and anti-targeting rest on the qualitative record (JP Art 95) (topic 08)
-references_articles: [74]
-referenced_by_articles: [71, 101]
-status: draft-v1
+references_articles: []
+referenced_by_articles: [101]
+status: draft-v2
 ---
 
 ## Article 73 — Powers and competences of local government
@@ -115,7 +115,4 @@ the community concerned.
 
 (3) A law directed at a single named local community has no effect without the
 consent of that community.
-
-(4) The finances and supervision of local governments are governed by
-Article 74.
 ````

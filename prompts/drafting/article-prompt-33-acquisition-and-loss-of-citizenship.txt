@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 33: Acquisition and loss of citizenship** of the proposed Hungarian constitution.
 
-This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v1**
+This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part IV — Duties and Citizenship. Current file status:
     - `research/topics/fundamental-rights-and-freedoms-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/06-*.md` (Article 6)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -69,9 +69,9 @@ primary_sources:
     why: balanced treatment of descent and naturalization
 hungarian_baseline_used: full
 durability: descent + naturalization Mainstream; stripping-clause discard EU-law-compelled; non-expulsion 23% EUw durable (topics 02/16)
-references_articles: [6]
-referenced_by_articles: [6]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 ```
 

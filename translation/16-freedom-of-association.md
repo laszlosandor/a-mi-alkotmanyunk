@@ -11,11 +11,11 @@ primary_sources:
     why: clear treatment of formation and dissolution
 hungarian_baseline_used: full
 durability: ASSOC 88% EUw anchor-grade (topic 02)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 16. cikk — Az egyesülés szabadsága
@@ -23,7 +23,6 @@ translation_status: hu-v2
 (1) Mindenkinek joga van szabadon és előzetes engedély nélkül szervezetet,
 köztük pártot és szakszervezetet, létrehozni és ahhoz csatlakozni.
 
-(2) Olyan szervezet, amelynek célja vagy eszközei a büntető törvénybe vagy az
-Alkotmányba ütköznek, kizárólag bírósági határozattal oszlatható fel.
-
-(3) E jog kizárólag a 24. cikk szerint korlátozható.
+(2) Tilos az olyan szervezet, amelynek célja vagy tevékenysége a büntető
+törvénybe ütközik, vagy az alkotmányos rend ellen irányul. Szervezetet
+feloszlatni kizárólag ezen okokból, bírósági határozattal lehet.

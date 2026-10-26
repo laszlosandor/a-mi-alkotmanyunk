@@ -15,7 +15,7 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: connectivity rule and legality-only supervision uncoded — first-pass's highest-yield abuse-resistance clauses (topic 08)
 references_articles: []
-referenced_by_articles: [73]
+referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
 translation_status: hu-v2

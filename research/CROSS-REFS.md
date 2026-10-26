@@ -84,77 +84,43 @@ mechanically derived from those `cross_refs_out` values.
 > **September integration, 2026-09-16.** The following tables reflect the
 > revised bilingual discussion draft; historical audit notes above are unchanged.
 
+> **Editorial cross-reference pruning, 2026-10-22.** Redundant Article 24
+> limitation boilerplate on ordinary rights (Articles 8, 10, 11, 14, 15, 16,
+> 18, 19, 20) and pure table-of-contents signposts across Parts I–XV were
+> removed to match European peer constitutional drafting practice, while
+> retaining all normatively operative cross-references (including non-derogable
+> and split-regime clauses in Articles 9, 13, 17, 24, 89 and the closed
+> cardinal-Act list in Article 43).
+
 ## Outbound references (article references → which articles)
 
 | Source | Targets | Nature |
 |--------|---------|--------|
-| 1 | 2, 3 | foundational principles elaborated |
-| 2 | 77 | direct sovereignty exercised through referendum |
-| 3 | 66, 68 | constitutional supremacy enforced by Constitutional Court |
-| 5 | 8 | language as ground of non-discrimination |
-| 6 | 33 | citizenship principles detailed in Part IV |
-| 7 | 24 | dignity referenced in limitation clause |
-| 8 | 24 | equality subject to general limitation framework |
 | 9 | 24 | ordinary bodily-integrity limits; absolute prohibitions retained |
-| 10 | 20, 24 | liberty linked to fair trial; subject to limitations |
-| 11 | 12, 24 | privacy linked to data protection |
-| 12 | 85 | data protection authority |
-| 13 | 24 | manifestation limits; inner freedom absolute |
-| 14 | 24 | expression subject to limitation framework |
-| 15 | 24 | assembly subject to limitation framework |
-| 16 | 24 | association subject to limitation framework |
+| 13 | 24 | manifestation limits; inner freedom of thought, conscience, and religion absolute |
 | 17 | 24 | ordinary movement/exit limits; citizen entry guarantee retained |
-| 18 | 24 | property subject to limitation framework |
-| 19 | 24, 27 | occupation linked to right to work |
-| 20 | 24, 60, 61 | fair trial linked to courts |
-| 21 | 24 | legality subject to general limitations |
-| 22 | 75, 77 | political rights detailed in elections and referendum |
-| 23 | 84 | good administration linked to Commissioner |
 | 24 | 7, 9, 13, 21, 88, 89 | non-derogable rights enumeration; emergency framework limits |
-| 27 | 19 | right to work linked to freedom of occupation |
-| 29 | 30 | family linked to child rights |
-| 30 | 29 | child rights linked to family |
-| 31 | 8 | special protection within equality framework |
-| 33 | 6 | citizenship detail points back to the Part I principles |
-| 34 | 35 | foreigners linked to asylum |
-| 35 | 9, 34 | non-refoulement (no return to risk of treatment contrary to Article 9); asylum linked to foreigners |
-| 37 | 38, 39 | composition detailed in election and member status |
+| 35 | 9 | non-refoulement (no return to risk of treatment contrary to Article 9) |
 | 38 | 40, 43, 75, 91 | election timetable, first sitting, cardinal rules and emergency postponement |
 | 40 | 43 | higher-majority carve-out points to the cardinal-Act definition |
 | 41 | 43 | inquiry powers set out in a cardinal Act (definition pointer) |
-| 42 | 43, 44, 45, 50, 68, 78 | legislative procedures, presidential action and Constitutional Court jurisdiction |
+| 42 | 43, 68, 78 | citizens' initiative, cardinal-Act adoption, and Constitutional Court referral |
 | 43 | 38, 41, 69, 76, 81, 85, 86, 88, 89, 90, 91, 94 | closed (exhaustive) list of cardinal-Act subjects |
-| 44 | 80 | budget procedure detailed in finance article |
-| 45 | 92, 93, 94 | treaty ratification linked to international law articles; competence-transfer treaties subject to the EU clause |
-| 46 | 57, 58 | oversight linked to no-confidence and government powers |
-| 47 | 50, 57, 91 | dissolution, bounded pending motions and emergency electoral timetable |
-| 48 | 49, 50 | presidential status linked to term and powers |
+| 45 | 94 | competence-transfer treaties subject to the EU clause |
+| 47 | 57, 91 | bounded pending no-confidence motions and emergency electoral timetable |
 | 49 | 40, 48, 52 | Speaker succession, taking office and Court-determined incapacity |
-| 50 | 42, 45, 47, 51, 88 | presidential powers linked to multiple articles |
-| 52 | 49, 68 | Court jurisdiction and interim presidential replacement |
-| 53 | 55, 56 | government composition |
-| 54 | 47, 55, 57 | dissolution, Prime Minister and confidence replacement |
-| 55 | 56 | PM appoints Ministers |
+| 50 | 42, 45, 47, 51, 88 | presidential powers linked to promulgation, treaties, dissolution, countersignature, and emergency |
+| 52 | 49 | interim presidential replacement during incapacity proceedings |
+| 54 | 47, 57 | dissolution bars and constructive no-confidence trigger |
 | 57 | 47, 54 | dissolution and caretaker/formation procedure |
 | 58 | 87, 88 | Government directs the armed forces, subject to the defence and emergency articles |
-| 60 | 61, 62, 63 | judiciary structure |
-| 62 | 63 | judge status linked to administration |
-| 64 | 62, 63 | Prosecutor General nominated by the Council; removable only per Article 62(3) |
-| 66 | 67, 68 | Constitutional Court status |
-| 68 | 69, 70 | jurisdiction linked to procedure and effects |
+| 64 | 62 | Prosecutor General removable only on the grounds and procedure of Article 62(3) |
+| 68 | 69 | constitutional complaints brought under Article 69 |
 | 69 | 96, 97, 99 | amendment review and ordinary courts retained powers |
-| 71 | 72, 73 | local government structure |
-| 73 | 74 | competences linked to finance |
-| 75 | 22, 38, 76 | electoral principles linked to political rights, assembly election, and administration |
 | 76 | 38 | electoral-system cycle floor coupling |
 | 77 | 97 | referendum may not concern the subjects Article 97 protects |
-| 79 | 80, 81, 82, 83 | finance principles to specific institutions |
-| 80 | 44 | budget adoption follows the Article 44 procedure |
-| 87 | 88, 89 | armed forces linked to declaration and emergency powers |
-| 88 | 89, 90, 91 | emergency declaration to powers, oversight, termination |
-| 89 | 24, 88, 90 | ordinary limitations, emergency legal basis and oversight |
+| 89 | 24, 88 | ordinary limitations, non-derogation, and emergency legal basis |
 | 91 | 88 | parliamentary renewal threshold |
-| 92 | 93 | international law in general linked to treaties |
 | 93 | 94 | separate European Union effects |
 | 96 | 38, 42, 43, 88, 97 | amendment procedure: referendum triggers (96-core, 38, 43-expansion); promulgation under 42; bar during emergency |
 | 101 | 38, 48, 66, 67, 73, 81, 88 | transitional bridges for elections, courts, local government, debt and emergency laws |
@@ -165,74 +131,41 @@ Derived mechanically from the authoritative outbound references.
 
 | Article | Referenced by |
 |---------|---------------|
-| 2 | 1 |
-| 3 | 1 |
-| 6 | 33 |
 | 7 | 24 |
-| 8 | 5, 31 |
 | 9 | 24, 35 |
-| 12 | 11 |
 | 13 | 24 |
-| 19 | 27 |
-| 20 | 10 |
 | 21 | 24 |
-| 22 | 75 |
-| 24 | 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 89 |
-| 27 | 19 |
-| 29 | 30 |
-| 30 | 29 |
-| 33 | 6 |
-| 34 | 35 |
-| 35 | 34 |
-| 38 | 37, 43, 75, 76, 96, 101 |
-| 39 | 37 |
+| 24 | 9, 13, 17, 89 |
+| 38 | 43, 76, 96, 101 |
 | 40 | 38, 49 |
 | 41 | 43 |
 | 42 | 50, 96 |
 | 43 | 38, 40, 41, 42, 96 |
-| 44 | 42, 80 |
-| 45 | 42, 50 |
+| 45 | 50 |
 | 47 | 50, 54, 57 |
 | 48 | 49, 101 |
-| 49 | 48, 52 |
-| 50 | 42, 47, 48 |
+| 49 | 52 |
 | 51 | 50 |
 | 52 | 49 |
 | 54 | 57 |
-| 55 | 53, 54 |
-| 56 | 53, 55 |
-| 57 | 46, 47, 54 |
-| 58 | 46 |
-| 60 | 20 |
-| 61 | 20, 60 |
-| 62 | 60, 64 |
-| 63 | 60, 62, 64 |
-| 66 | 3, 101 |
-| 67 | 66, 101 |
-| 68 | 3, 42, 52, 66 |
+| 57 | 47, 54 |
+| 62 | 64 |
+| 66 | 101 |
+| 67 | 101 |
+| 68 | 42 |
 | 69 | 43, 68 |
-| 70 | 68 |
-| 72 | 71 |
-| 73 | 71, 101 |
-| 74 | 73 |
-| 75 | 22, 38 |
-| 76 | 43, 75 |
-| 77 | 2, 22 |
+| 73 | 101 |
+| 75 | 38 |
+| 76 | 43 |
 | 78 | 42 |
-| 80 | 44, 79 |
-| 81 | 43, 79, 101 |
-| 82 | 79 |
-| 83 | 79 |
-| 84 | 23 |
-| 85 | 12, 43 |
+| 81 | 43, 101 |
+| 85 | 43 |
 | 86 | 43 |
 | 87 | 58 |
-| 88 | 24, 43, 50, 58, 87, 89, 91, 96, 101 |
-| 89 | 24, 43, 87, 88 |
-| 90 | 43, 88, 89 |
-| 91 | 38, 43, 47, 88 |
-| 92 | 45 |
-| 93 | 45, 92 |
+| 88 | 24, 43, 50, 58, 89, 91, 96, 101 |
+| 89 | 24, 43 |
+| 90 | 43 |
+| 91 | 38, 43, 47 |
 | 94 | 43, 45, 93 |
 | 96 | 69 |
 | 97 | 69, 77, 96 |
@@ -251,4 +184,4 @@ Derived mechanically from the authoritative outbound references.
 
 ## Units without explicit outbound article references
 
-Preamble, 4, 25, 26, 28, 32, 36, 39, 51, 56, 59, 61, 63, 65, 67, 70, 72, 74, 78, 81, 82, 83, 84, 85, 86, 90, 94, 95, 97, 98, 99, 100.
+Preamble, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 39, 44, 46, 48, 51, 53, 55, 56, 59, 60, 61, 62, 63, 65, 66, 67, 70, 71, 72, 73, 74, 75, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 90, 92, 94, 95, 97, 98, 99, 100.

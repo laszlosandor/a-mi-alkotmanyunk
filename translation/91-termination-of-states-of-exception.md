@@ -15,7 +15,7 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: "Election postponement and recovery periods are uncoded design choices; the Polish recovery model is narrowed by necessity, territorial scope, review and a latest voting date (topic 10)."
 references_articles: [88]
-referenced_by_articles: [38, 43, 47, 88]
+referenced_by_articles: [38, 43, 47]
 status: draft-v4
 translated_from: draft-v4
 translation_status: hu-v3

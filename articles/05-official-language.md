@@ -11,9 +11,9 @@ primary_sources:
     why: official language plus recognition of regional languages
 hungarian_baseline_used: full
 durability: LANGPROT fastest-spreading identity provision (+40 since 1990); sign language uncoded (topic 01)
-references_articles: [8]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 5 — Official and recognized languages
@@ -25,4 +25,4 @@ in Hungary. Their use is guaranteed under conditions set by law.
 
 (3) Hungary recognizes and supports Hungarian Sign Language.
 
-(4) Language may not be a ground of discrimination, as provided in Article 8.
+(4) Language may not be a ground of discrimination.

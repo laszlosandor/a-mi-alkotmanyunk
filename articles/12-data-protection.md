@@ -11,9 +11,9 @@ primary_sources:
     why: explicit protection in the constitutional text
 hungarian_baseline_used: full
 durability: uncoded — data protection has no CCP variable; first-pass governs (topic 02)
-references_articles: [85]
-referenced_by_articles: [11]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 
 ## Article 12 — Protection of personal data
@@ -24,4 +24,4 @@ status: draft-v1
 or on another lawful basis laid down by law.
 
 (3) Compliance with the right to the protection of personal data is supervised by
-an independent authority, as set out in Article 85.
+an independent authority.

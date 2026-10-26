@@ -14,17 +14,17 @@ primary_sources:
     why: functional independence — no outside direction of individual cases or case allocation
 hungarian_baseline_used: full
 durability: JUDIND 80% EUw, +85 additions, no amendment removal ever; the functional limb (case allocation) uncoded (topics 04/07)
-references_articles: [61, 62, 63]
-referenced_by_articles: [20]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 60. cikk — A bírói hatalom és a bírói függetlenség
 
 (1) A bírói hatalmat törvény által létrehozott független bíróságok
-gyakorolják, a 61. cikkben meghatározott szervezetben.
+gyakorolják.
 
 (2) A bírák függetlenek, és csak az Alkotmánynak és a törvénynek vannak
 alárendelve. Ítélkezési tevékenységükben nem utasíthatók.
@@ -32,6 +32,3 @@ alárendelve. Ítélkezési tevékenységükben nem utasíthatók.
 (3) Egyetlen közhatalmi szerv sem határozhatja meg, hogy a bíróság egy egyedi
 ügyben hogyan döntsön. Bíróságon kívül más szerv nem határozhatja meg az
 ügyek bírák közötti elosztásának rendjét.
-
-(4) A bírák jogállásáról a 62. cikk, a bíróságok igazgatásáról a 63. cikk
-rendelkezik.

@@ -12,12 +12,12 @@ Translate **Article 55 (The Prime Minister)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 55")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/55-prime-minister.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-55): translate The Prime Minister`.
 
@@ -96,9 +96,9 @@ primary_sources:
     why: directs and coordinates government activity
 hungarian_baseline_used: full
 durability: Richtlinienkompetenz uncoded; first-pass-recommended formulation (topic 06)
-references_articles: [56]
-referenced_by_articles: [53, 54]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 
 ## Article 55 — The Prime Minister
@@ -108,7 +108,7 @@ responsibility for its policy.
 
 (2) The Prime Minister determines the general guidelines of the Government's
 policy. Within those guidelines, each Minister conducts the affairs of their
-ministry on their own responsibility, as set out in Article 56.
+ministry on their own responsibility.
 
 (3) The Prime Minister appoints and dismisses the Ministers, and may propose
 changes in the structure of the ministries.

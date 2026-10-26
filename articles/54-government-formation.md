@@ -14,9 +14,9 @@ primary_sources:
     why: three-attempts-then-dissolution timing close to the synthesised 60-day window
 hungarian_baseline_used: full
 durability: multi-body investiture 88% EUw; formation window and caretaker clause uncoded (topic 06)
-references_articles: [47, 55, 57]
+references_articles: [47, 57]
 referenced_by_articles: [57]
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 54 — Formation of the Government
@@ -24,8 +24,7 @@ status: draft-v4
 (1) Government formation begins at the first sitting after a general election,
 upon another vacancy in the office of Prime Minister, or as required by
 Article 57. The President of the Republic proposes a candidate to the National
-Assembly within seven days. The office of Prime Minister is set out in
-Article 55.
+Assembly within seven days.
 
 (2) The Speaker holds a vote within seven days of nomination. A candidate is
 elected by a majority of all the members and takes office upon election.
@@ -54,6 +53,3 @@ until the new Prime Minister takes office. Outgoing Ministers then continue
 those duties until their successors are appointed. A law designates in advance
 the Minister who performs caretaker Prime Ministerial functions if the Prime
 Minister cannot act.
-
-(7) A change of Prime Minister may also occur through a vote of no confidence
-under Article 57.

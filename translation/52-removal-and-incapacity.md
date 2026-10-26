@@ -11,7 +11,7 @@ primary_sources:
     why: criminal liability only for treason or against the Constitution
 hungarian_baseline_used: partial
 durability: CC-tried removal matches the durable EU-republic model cell-for-cell (zero peer removals, net +10) (topic 06)
-references_articles: [49, 68]
+references_articles: [49]
 referenced_by_articles: [49]
 status: draft-v2
 translated_from: draft-v2
@@ -27,9 +27,10 @@ meg.
 határozatával indítható meg. Az eljárás csak az Alkotmány súlyos megsértése
 vagy súlyos bűncselekmény elkövetése miatt indítható meg.
 
-(3) Az ügyben az Alkotmánybíróság dönt, a 68. cikkben meghatározott
-hatásköre szerint. Az eljárás ideje alatt az Alkotmánybíróság a Köztársasági
-Elnököt tisztségéből felfüggesztheti.
+(3) Az eljárás ideje alatt az Alkotmánybíróság a Köztársasági Elnököt
+tisztségéből felfüggesztheti. Ha az Alkotmánybíróság megállapítja az
+alkotmánysértést vagy a bűncselekmény elkövetését, a Köztársasági Elnököt
+megfosztja tisztségétől.
 
 (4) A Köztársasági Elnök akadályoztatását és annak megszűnését az
 Alkotmánybíróság állapítja meg. Az eljárást a Köztársasági Elnök, a

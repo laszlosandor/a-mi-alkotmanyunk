@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: cabinet 100% EUw; collective responsibility 89% EUw (topic 06)
 references_articles: []
-referenced_by_articles: [53, 55]
+referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
 translation_status: hu-v2

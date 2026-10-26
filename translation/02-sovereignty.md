@@ -11,10 +11,10 @@ primary_sources:
     why: supreme power vested in the Nation; exercised directly or through representatives
 hungarian_baseline_used: full
 durability: Mainstream; popular sovereignty coding gap — anti-appropriation limb uncoded (topic 01)
-references_articles: [77]
-referenced_by_articles: [1]
-status: draft-v2
-translated_from: draft-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
+translated_from: draft-v3
 translation_status: hu-v3
 ---
 
@@ -22,6 +22,6 @@ translation_status: hu-v3
 
 (1) A szuverenitás a nemzeté. A nemzet a magyar állampolgárok összessége.
 
-(2) A nemzet a szuverenitását közvetlenül, a 77. cikk szerinti népszavazás útján, valamint közvetve, választott képviselői útján gyakorolja.
+(2) A nemzet a szuverenitását közvetlenül népszavazás útján, valamint közvetve, választott képviselői útján gyakorolja.
 
 (3) A szuverén hatalom gyakorlását egyetlen szerv vagy személy sem sajátíthatja ki.

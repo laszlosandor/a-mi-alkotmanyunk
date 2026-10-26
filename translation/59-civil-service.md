@@ -15,12 +15,12 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v2
+translation_status: hu-v3
 ---
 
 ## 59. cikk — A közszolgálat és a közigazgatás
 
-(1) A közigazgatás a törvénynek megfelelően, részrehajlás nélkül és a
+(1) A közigazgatás a jognak megfelelően, részrehajlás nélkül és a
 közérdek szolgálatában jár el.
 
 (2) A közszolgálat az érdemeken, a szakmaiságon és a politikai semlegességen

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 35: Right of asylum** of the proposed Hungarian constitution.
 
-This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v2**
+This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -33,7 +33,6 @@ This article belongs to Part IV — Duties and Citizenship. Current file status:
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
     - `articles/09-*.md` (Article 9)
-    - `articles/34-*.md` (Article 34)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -69,9 +68,9 @@ primary_sources:
     why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline_used: partial
 durability: ASYLUM 53% EUw, distinctively EU; individual examination ECHR-aligned (topics 02/16)
-references_articles: [9, 34]
-referenced_by_articles: [34]
-status: draft-v2
+references_articles: [9]
+referenced_by_articles: []
+status: draft-v3
 ---
 ```
 

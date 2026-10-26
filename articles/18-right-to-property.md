@@ -11,9 +11,9 @@ primary_sources:
     why: clear expropriation procedure with compensation
 hungarian_baseline_used: full
 durability: EXPROP Mainstream with ~0 post-1990 repeals; 'fair' is the EU modal compensation standard (topics 02/03)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 18 — Right to property
@@ -26,5 +26,3 @@ status: draft-v3
 and against immediate and fair compensation.
 
 (4) The right of inheritance is guaranteed.
-
-(5) The right to property may be limited only as provided in Article 24.

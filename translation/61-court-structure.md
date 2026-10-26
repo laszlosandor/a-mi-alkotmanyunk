@@ -15,7 +15,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: structured hierarchy Mainstream; extraordinary-courts ban classic and durable (topic 07)
 references_articles: []
-referenced_by_articles: [20, 60]
+referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
 translation_status: hu-v2

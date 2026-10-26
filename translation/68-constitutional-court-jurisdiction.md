@@ -12,11 +12,11 @@ primary_sources:
     why: clear list of competences and standing
 hungarian_baseline_used: full
 durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
-references_articles: [69, 70]
-referenced_by_articles: [3, 42, 52, 66]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+references_articles: [69]
+referenced_by_articles: [42]
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 68. cikk — Az Alkotmánybíróság hatásköre
@@ -40,5 +40,3 @@ szerint benyújtott egyéni alkotmányjogi panaszokról;
 (2) Törvény az Alkotmánybíróságra további hatásköröket ruházhat. Az
 Alkotmánybíróságnak az Alkotmányban biztosított hatáskörei törvénnyel nem
 vonhatók el és nem szűkíthetők.
-
-(3) Az Alkotmánybíróság határozatainak joghatásairól a 70. cikk rendelkezik.

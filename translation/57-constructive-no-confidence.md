@@ -15,7 +15,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: no-confidence ground 80% EUw; the constructive variant uncoded — DE Art 67 track record governs (topics 04/06)
 references_articles: [47, 54]
-referenced_by_articles: [46, 47, 54]
+referenced_by_articles: [47, 54]
 status: draft-v2
 translated_from: draft-v2
 translation_status: hu-v3

@@ -12,12 +12,12 @@ Translate **Article 34 (Foreigners and stateless persons)** into Hungarian, prod
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 34")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/34-foreigners-and-stateless-persons.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-34): translate Foreigners and stateless persons`.
 
@@ -96,9 +96,9 @@ primary_sources:
     why: foreigners enjoy public freedoms under treaty and law
 hungarian_baseline_used: partial
 durability: protective default Mainstream; collective-expulsion ban is the ECHR P4-4 floor (topic 02)
-references_articles: [35]
-referenced_by_articles: [35]
-status: draft-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
 ---
 
 ## Article 34 — Foreigners and stateless persons
@@ -106,9 +106,8 @@ status: draft-v2
 (1) Foreigners present in Hungary enjoy the fundamental rights set out in this
 Constitution, except those expressly reserved to Hungarian citizens.
 
-(2) Stateless persons enjoy protection on the basis of international law and of law.
+(2) Stateless persons enjoy protection on the basis of international law and
+Hungarian law.
 
 (3) The collective expulsion of foreigners is prohibited.
-
-(4) The right of asylum is set out in Article 35.
 ````

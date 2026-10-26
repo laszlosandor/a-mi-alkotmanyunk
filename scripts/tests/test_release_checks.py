@@ -124,9 +124,9 @@ class ReleaseMutationTests(unittest.TestCase):
                 path.write_text(original, encoding="utf-8")
 
     def test_wrong_hungarian_prose_reference_fails(self):
-        path = self.article("translation")
-        path.write_text(path.read_text(encoding="utf-8").replace("2. cikk,", "99. cikk,"), encoding="utf-8")
-        self.assert_fails_with("Hungarian prose refs ['3', '99'] != frontmatter ['2', '3']")
+        path = self.article("translation", "24")
+        path.write_text(path.read_text(encoding="utf-8").replace("7. cikk", "99. cikk"), encoding="utf-8")
+        self.assert_fails_with("Hungarian prose refs ['13', '21', '88', '89', '9', '99'] != frontmatter ['13', '21', '7', '88', '89', '9']")
 
     def test_hungarian_reference_metadata_must_mirror_english(self):
         path = self.article("translation")

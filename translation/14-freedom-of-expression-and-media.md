@@ -11,11 +11,11 @@ primary_sources:
     why: gold standard for media pluralism and protection of sources
 hungarian_baseline_used: partial
 durability: EXPRESS 88% EUw; no-censorship improves the HU baseline; pluralism wording ahead of the coded field, deliberate; INFOACC fastest-spreading (topic 02)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 14. cikk — A véleménynyilvánítás és a média szabadsága
@@ -31,7 +31,6 @@ cenzúra tilos.
 (4) A közszolgálati médiaszolgáltatás a közérdeket szolgálja, és politikai
 irányítástól függetlenül működik.
 
-(5) Mindenkinek joga van a közhatalmi szervek kezelésében lévő közérdekű
-adatok megismeréséhez, a törvényben meghatározott korlátok között.
-
-(6) Az e cikkben foglalt jogok kizárólag a 24. cikk szerint korlátozhatók.
+(5) Mindenkinek joga van a közhatalmi szervek kezelésében lévő, valamint a
+közpénzek és a köztulajdon felhasználására vonatkozó közérdekű adatok
+megismeréséhez, a törvényben meghatározott korlátok között.

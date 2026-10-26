@@ -55,16 +55,22 @@ const countFor = (code: string) => refs.filter((ref) => String(ref.country) === 
           Az idézett külföldi alkotmányszövegek a <a href="https://www.constituteproject.org">Constitute Project</a>
           adatbázisából származnak (CC BY-NC 3.0). Azt, hogy egy-egy intézményi megoldás mennyire elterjedt
           és mennyire állta ki az idő próbáját, a <a href="https://comparativeconstitutionsproject.org">Comparative
-          Constitutions Project</a> (CCP Characteristics v5 és Chronology v6; CC BY-NC 3.0) adatállományaiból
-          vizsgáltuk. Kerültük az olyan „csiki-csuki" rendelkezéseket, amelyeket több országban is beírtak
+          Constitutions Project</a> (CCP Characteristics v5 és Chronology v6; CC BY-NC 3.0) adatállományaiból,
+          valamint a <a href="https://conceptintegration.github.io">Concept Integration Lab</a> és a
+          <a href="https://www.sartori.network">Sartori Network</a> fogalmi-korpuszelemző módszertanával
+          vizsgáltuk (<a href={`${REPO_URL}/blob/main/research/reviews/corpus-alignment-2026.md`}>korpuszilleszkedési jelentés</a>),
+          kiegészítve a 2024–2026-os európai alkotmánymódosítások és a Constitute adat-elemzéseinek
+          <a href={`${REPO_URL}/blob/main/research/reviews/peer-revisions-2024-2026.md`}>áttekintésével</a>.
+          Kerültük az olyan „csiki-csuki" rendelkezéseket, amelyeket több országban is beírtak
           az alkotmányba, majd néhány év múlva hatályon kívül helyeztek.
         </p>
         <p>
           Az adatok használatánál a korlátokat is nyíltan rögzítjük: az elterjedtségi arányok a dossziékban
           megjelölt adatkiadásra és mintára vonatkoznak, egy alkotmány fennmaradása pedig önmagában még nem
           bizonyítja minden egyes cikkének beválását. Az alkotmányos szabályok gazdasági és társadalmi
-          hatásairól szóló empirikus szakirodalmat a modern oksági módszertan és a 2026-os metatudományi
-          reprodukciós kutatások óvatosságával mérlegeltük.
+          hatásairól szóló empirikus szakirodalmat — köztük az NBER politikai gazdaságtani, közpénzügyi,
+          gazdaságtörténeti és jog-gazdaságtani kutatásainak <a href={`${REPO_URL}/blob/main/research/reviews/nber-empirical-synthesis-2026.md`}>2026-os szintézisét</a> —
+          a modern oksági módszertan és a 2026-os metatudományi reprodukciós kutatások óvatosságával mérlegeltük.
         </p>
 
         <h2>Hogyan készült, és mi vár még ellenőrzésre?</h2>
@@ -79,7 +85,7 @@ const countFor = (code: string) => refs.filter((ref) => String(ref.country) === 
         </p>
         <p>
           A kutatást, a szövegezést, a fordítást és a belső kritikai próbákat mesterséges intelligencia
-          (Claude Code, majd OpenAI Codex) segítette, emberi irányítással. Ezek a gépi és szerkesztői
+          (Claude Code, OpenAI Codex, majd Google Antigravity) segítette, emberi irányítással. Ezek a gépi és szerkesztői
           ellenőrzések a belső koherenciát, a kereszthivatkozásokat és a két nyelvi változat illeszkedését
           biztosítják — de nem helyettesítik a független alkotmányjogi, európai jognak való megfelelési
           és anyanyelvi jogi-nyelvi szaklektori vizsgálatot, amelyre a nyilvános vitában is számítunk.

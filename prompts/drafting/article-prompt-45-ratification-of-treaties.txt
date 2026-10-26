@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 45: Ratification of international treaties** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v2**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,8 +32,6 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/eu-integration-and-international-law-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/92-*.md` (Article 92)
-    - `articles/93-*.md` (Article 93)
     - `articles/94-*.md` (Article 94)
 
 ### Primary source constitutions (per SKELETON.md)
@@ -71,9 +69,9 @@ primary_sources:
     why: treaty hierarchy and procedure clearly set out
 hungarian_baseline_used: full
 durability: HEADFORN 83% / TREATINI_1 64% / TREATAP_4 70% EUw; one peer repeal (NL 2002) noted, below the bar (topics 05/12)
-references_articles: [92, 93, 94]
-referenced_by_articles: [42, 50]
-status: draft-v2
+references_articles: [94]
+referenced_by_articles: [50]
+status: draft-v3
 ---
 ```
 

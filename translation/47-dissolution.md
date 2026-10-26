@@ -11,10 +11,10 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline_used: partial
 durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
-references_articles: [50, 57, 91]
+references_articles: [57, 91]
 referenced_by_articles: [50, 54, 57]
-status: draft-v2
-translated_from: draft-v2
+status: draft-v3
+translated_from: draft-v3
 translation_status: hu-v3
 ---
 
@@ -24,8 +24,7 @@ translation_status: hu-v3
 általános választáson megválasztott Országgyűlés alakuló ülését megtartja.
 
 (2) A Köztársasági Elnök az Országgyűlést csak az Alkotmányban meghatározott
-esetekben oszlathatja fel. E hatáskör az 50. cikkben meghatározott feladatok
-közé tartozik.
+esetekben oszlathatja fel.
 
 (3) Az Országgyűlés különleges jogrend idején nem oszlatható fel.
 A folyamatban lévő bizalmatlansági indítvány is kizárja a feloszlatást,

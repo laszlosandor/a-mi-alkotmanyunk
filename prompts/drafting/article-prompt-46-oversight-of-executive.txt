@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 46: Oversight and accountability of the executive** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v2**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -34,8 +34,7 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/structure-of-government-separation-of-powers-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/57-*.md` (Article 57)
-    - `articles/58-*.md` (Article 58)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -71,9 +70,9 @@ primary_sources:
     why: well-organized accountability mechanisms
 hungarian_baseline_used: partial
 durability: government accountability cluster EU-concentrated and durable (dismissable 88%, no-confidence 80%, interpellation 80% EUw) (topics 04/05)
-references_articles: [57, 58]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

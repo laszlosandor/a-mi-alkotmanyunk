@@ -12,12 +12,12 @@ Translate **Article 54 (Formation of the Government)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 54")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v4)
+5. The English original, embedded below (status: draft-v5)
 
 ### Output
 
 `translation/54-government-formation.md` — frontmatter copied from the original plus
-`translated_from: draft-v4` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v5` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-54): translate Formation of the Government`.
 
@@ -99,9 +99,9 @@ primary_sources:
     why: three-attempts-then-dissolution timing close to the synthesised 60-day window
 hungarian_baseline_used: full
 durability: multi-body investiture 88% EUw; formation window and caretaker clause uncoded (topic 06)
-references_articles: [47, 55, 57]
+references_articles: [47, 57]
 referenced_by_articles: [57]
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 54 — Formation of the Government
@@ -109,8 +109,7 @@ status: draft-v4
 (1) Government formation begins at the first sitting after a general election,
 upon another vacancy in the office of Prime Minister, or as required by
 Article 57. The President of the Republic proposes a candidate to the National
-Assembly within seven days. The office of Prime Minister is set out in
-Article 55.
+Assembly within seven days.
 
 (2) The Speaker holds a vote within seven days of nomination. A candidate is
 elected by a majority of all the members and takes office upon election.
@@ -139,7 +138,4 @@ until the new Prime Minister takes office. Outgoing Ministers then continue
 those duties until their successors are appointed. A law designates in advance
 the Minister who performs caretaker Prime Ministerial functions if the Prime
 Minister cannot act.
-
-(7) A change of Prime Minister may also occur through a vote of no confidence
-under Article 57.
 ````

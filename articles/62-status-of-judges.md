@@ -11,9 +11,9 @@ primary_sources:
     why: detailed protections by self-governing body
 hungarian_baseline_used: full
 durability: retirement-age-by-law the EU plurality (58% EUw); the phase-in rule uncoded — anti-C-286/12 device (topic 07)
-references_articles: [63]
-referenced_by_articles: [60, 64]
-status: draft-v1
+references_articles: []
+referenced_by_articles: [64]
+status: draft-v2
 ---
 
 ## Article 62 — Status of judges
@@ -26,8 +26,7 @@ appointed after its entry into force.
 
 (3) A judge may be removed, suspended, transferred without consent, or otherwise
 sanctioned only on the grounds and under the procedures set out in law. Such a
-decision may be taken only by a court or by the National Council of the Judiciary
-under Article 63.
+decision may be taken only by a court or by the National Council of the Judiciary.
 
 (4) Judges may not be members of a political party, hold political office, or
 engage in political activity.

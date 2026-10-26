@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 75: Electoral principles** of the proposed Hungarian constitution.
 
-This article belongs to Part XI — Elections and Direct Democracy. Current file status: **draft-v1**
+This article belongs to Part XI — Elections and Direct Democracy. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,9 +30,7 @@ This article belongs to Part XI — Elections and Direct Democracy. Current file
     - `research/topics/elections-and-referenda-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/22-*.md` (Article 22)
-    - `articles/38-*.md` (Article 38)
-    - `articles/76-*.md` (Article 76)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -69,9 +67,9 @@ primary_sources:
     why: parallel treatment of universality and secrecy
 hungarian_baseline_used: full
 durability: principles Mainstream and durable (universal 76%, secret 87%, direct 100% EUw, zero modern peer removals) (topic 09)
-references_articles: [22, 38, 76]
-referenced_by_articles: [22, 38]
-status: draft-v1
+references_articles: []
+referenced_by_articles: [38]
+status: draft-v2
 ---
 ```
 

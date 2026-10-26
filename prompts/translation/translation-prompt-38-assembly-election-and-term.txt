@@ -97,7 +97,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: 4-year term 69% EUw post-1990 convergence point; PR floor Defensible minority, deliberate (topics 05/09)
 references_articles: [40, 43, 75, 91]
-referenced_by_articles: [37, 43, 75, 76, 96, 101]
+referenced_by_articles: [43, 76, 96, 101]
 status: draft-v3
 ---
 

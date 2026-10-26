@@ -11,11 +11,11 @@ primary_sources:
     why: citizenship by descent, naturalization, protection abroad
 hungarian_baseline_used: full
 durability: citizenship irrevocability/non-expulsion Defensible minority, durable (22-23% EUw); NATCIT flip-trigger is reclassification only (topics 02/16)
-references_articles: [33]
-referenced_by_articles: [33]
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 6. cikk — Az állampolgárság alapelvei
@@ -24,6 +24,3 @@ translation_status: hu-v2
 
 (2) Magyarország védelmezi állampolgárait, külföldi tartózkodásuk ideje alatt
 is.
-
-(3) A magyar állampolgárság megszerzéséről és elvesztéséről a 33. cikk
-rendelkezik.

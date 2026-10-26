@@ -11,11 +11,11 @@ primary_sources:
     why: foreigners enjoy public freedoms under treaty and law
 hungarian_baseline_used: partial
 durability: protective default Mainstream; collective-expulsion ban is the ECHR P4-4 floor (topic 02)
-references_articles: [35]
-referenced_by_articles: [35]
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 34. cikk — A külföldiek és a hontalanok
@@ -24,8 +24,6 @@ translation_status: hu-v2
 foglalt alapvető jogok, kivéve a kifejezetten a magyar állampolgároknak
 fenntartott jogokat.
 
-(2) A hontalanok a nemzetközi jog és a törvény alapján védelmet élveznek.
+(2) A hontalanok a nemzetközi jog és a magyar jog alapján védelmet élveznek.
 
 (3) Tilos a külföldiek kollektív kiutasítása.
-
-(4) A menedékjogról a 35. cikk rendelkezik.

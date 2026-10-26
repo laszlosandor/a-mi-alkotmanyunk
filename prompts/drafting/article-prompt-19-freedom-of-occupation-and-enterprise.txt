@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 19: Freedom of occupation and enterprise** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v1**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,8 +32,7 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
     - `research/topics/social-and-economic-rights-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/24-*.md` (Article 24)
-    - `articles/27-*.md` (Article 27)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -69,9 +68,9 @@ primary_sources:
     why: free economic initiative subject to social purpose
 hungarian_baseline_used: partial
 durability: Mainstream; forced-labour bar ~0 post-1990 repeals (topics 02/03)
-references_articles: [24, 27]
-referenced_by_articles: [27]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 ```
 

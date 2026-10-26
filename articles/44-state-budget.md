@@ -11,9 +11,9 @@ primary_sources:
     why: clear procedure plus deadlines
 hungarian_baseline_used: full
 durability: special budget process 92% EUw (topics 05/13)
-references_articles: [80]
-referenced_by_articles: [42, 80]
-status: draft-v1
+references_articles: []
+referenced_by_articles: []
+status: draft-v2
 ---
 
 ## Article 44 — Adoption of the state budget
@@ -24,5 +24,3 @@ the Government.
 (2) If the state budget is not adopted before the start of the financial year,
 expenditure continues on the basis of the previous budget. That expenditure is
 scaled to each month, until a new budget is adopted.
-
-(3) The further rules governing the state budget are set out in Article 80.

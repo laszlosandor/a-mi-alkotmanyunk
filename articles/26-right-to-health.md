@@ -13,7 +13,7 @@ hungarian_baseline_used: full
 durability: Mainstream by first-pass; subjective-right coding understates the duty register (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 26 — Right to health protection
@@ -22,5 +22,5 @@ status: draft-v1
 
 (2) The State shall organize a health-care system accessible to all.
 
-(3) The State shall promote public health, healthy living conditions, and a safe
-environment.
+(3) The State shall protect public health and promote healthy living conditions
+and a safe environment.

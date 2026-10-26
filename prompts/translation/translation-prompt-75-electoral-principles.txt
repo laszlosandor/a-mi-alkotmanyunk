@@ -12,12 +12,12 @@ Translate **Article 75 (Electoral principles)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 75")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/75-electoral-principles.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-75): translate Electoral principles`.
 
@@ -96,18 +96,15 @@ primary_sources:
     why: parallel treatment of universality and secrecy
 hungarian_baseline_used: full
 durability: principles Mainstream and durable (universal 76%, secret 87%, direct 100% EUw, zero modern peer removals) (topic 09)
-references_articles: [22, 38, 76]
-referenced_by_articles: [22, 38]
-status: draft-v1
+references_articles: []
+referenced_by_articles: [38]
+status: draft-v2
 ---
 
 ## Article 75 — Electoral principles
 
 (1) Elections in Hungary are universal, equal, direct, free, and secret.
 
-(2) The right to vote and to stand for election is governed by Article 22 and
-by law.
-
-(3) The election of the National Assembly is governed by Article 38, and the
-administration of elections and referenda by Article 76.
+(2) The right to vote and to stand for election is governed by this
+Constitution and by law.
 ````

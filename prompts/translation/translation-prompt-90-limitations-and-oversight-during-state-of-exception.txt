@@ -97,7 +97,7 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: judicial review during emergency uncoded — deliberately ahead of the pool (topic 10)
 references_articles: []
-referenced_by_articles: [43, 88, 89]
+referenced_by_articles: [43]
 status: draft-v3
 ---
 

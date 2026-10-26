@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 87: The armed forces and national defence** of the proposed Hungarian constitution.
 
-This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v1**
+This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,8 +32,7 @@ This article belongs to Part XIV — National Defence and Emergency Powers. Curr
     - `research/topics/the-executive-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/88-*.md` (Article 88)
-    - `articles/89-*.md` (Article 89)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -70,9 +69,9 @@ primary_sources:
     why: clear principles for national defence
 hungarian_baseline_used: full
 durability: MILITARY 100% EUw; the commander-in-chief office question left open deliberately (topics 10/16)
-references_articles: [88, 89]
+references_articles: []
 referenced_by_articles: [58]
-status: draft-v1
+status: draft-v2
 ---
 ```
 

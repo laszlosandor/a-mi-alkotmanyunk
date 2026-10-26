@@ -11,9 +11,9 @@ primary_sources:
     why: combined treatment with freedom of association
 hungarian_baseline_used: full
 durability: ASSEM 92% EUw anchor-grade (topic 02)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 15 — Freedom of assembly
@@ -22,5 +22,3 @@ status: draft-v1
 
 (2) An assembly in a public place may be made subject to prior notification under
 conditions set out in law, but not to prior permission.
-
-(3) This right may be limited only as provided in Article 24.

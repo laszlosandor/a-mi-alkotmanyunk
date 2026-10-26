@@ -12,12 +12,12 @@ Translate **Article 10 (Personal liberty and security)** into Hungarian, produci
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 10")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/10-personal-liberty.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-10): translate Personal liberty and security`.
 
@@ -96,9 +96,9 @@ primary_sources:
     why: clear procedural protections
 hungarian_baseline_used: full
 durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
-references_articles: [20, 24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 10 — Personal liberty and security
@@ -110,7 +110,4 @@ procedures established by law.
 
 (3) Anyone deprived of liberty has the right to be informed promptly of the
 reasons, to a prompt judicial review of its lawfulness, and to legal assistance.
-
-(4) The further guarantees of court proceedings are set out in Article 20, and
-this right may be limited only as provided in Article 24.
 ````

@@ -11,10 +11,10 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
-references_articles: [43, 44, 45, 50, 68, 78]
+references_articles: [43, 68, 78]
 referenced_by_articles: [50, 96]
-status: draft-v4
-translated_from: draft-v4
+status: draft-v5
+translated_from: draft-v5
 translation_status: hu-v3
 ---
 
@@ -38,8 +38,8 @@ az elfogadott szöveget, nyilvánosan közzéteszi, és megküldi a Köztársas�
 Elnöknek. A közzététel és a megküldés napja azonos.
 
 (4) A Köztársasági Elnök a megküldéstől számított tizenöt napon belül
-aláírja és kihirdeti a törvényt, az 50. cikkben meghatározott hatáskörében.
-E határidőn belül ehelyett, ugyanazon törvény tekintetében egyszer:
+aláírja és kihirdeti a törvényt. E határidőn belül ehelyett, ugyanazon
+törvény tekintetében egyszer:
 
 (a) a törvényt indokolt kifogásaival visszaküldheti az Országgyűlésnek; vagy
 
@@ -83,6 +83,3 @@ szerint újra el kell fogadni.
 elmulasztja, az Országgyűlés Elnöke öt napon belül aláírja és kihirdeti a
 törvényt. Folyamatban lévő vizsgálat idején vagy alkotmányellenesnek talált
 szöveg esetén törvény nem hirdethető ki.
-
-(11) Az állami költségvetés elfogadásáról a 44. cikk, a nemzetközi szerződések
-megerősítéséről a 45. cikk rendelkezik.

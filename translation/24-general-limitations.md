@@ -18,9 +18,9 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: "uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)"
 references_articles: [7, 9, 13, 21, 88, 89]
-referenced_by_articles: [7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 89]
-status: draft-v3
-translated_from: draft-v3
+referenced_by_articles: [9, 13, 17, 89]
+status: draft-v4
+translated_from: draft-v4
 translation_status: hu-v3
 ---
 
@@ -33,19 +33,18 @@ korlátozó törvény általánosan, nem pedig egyedi esetre szól.
 
 (2) Alapvető jog lényeges tartalma nem korlátozható.
 
-(3) A 88. cikk szerinti kihirdetés és a 89. cikk szerinti rendkívüli
-hatalomgyakorlás nem függesztheti fel az alábbi jogokat. Nem enyhítheti a
-különleges jogrenden kívül érvényesülő alkotmányos garanciáikat sem:
+(3) A 88. és a 89. cikk szerinti különleges jogrend idején sem függeszthetők
+fel az alábbi jogok és elvek, és rendes alkotmányos biztosítékaik sem
+enyhíthetők:
 
-(a) az emberi méltóság, a 7. cikk szerint;
+(a) az emberi méltóság (7. cikk);
 
-(b) az élethez, valamint a testi és szellemi sérthetetlenséghez való jog, és
-a 9. cikkben foglalt tilalmak;
+(b) az élethez, valamint a testi és szellemi sérthetetlenséghez való jog,
+továbbá a 9. cikkben foglalt tilalmak;
 
-(c) a gondolat, a lelkiismeret, a vallás és a meggyőződés szabadsága, a
-13. cikk szerint; és
+(c) a gondolat, a lelkiismeret és a vallás szabadsága (13. cikk); és
 
-(d) a büntetőjogi törvényesség elve, a 21. cikk szerint.
+(d) a büntetőjogi törvényesség elve (21. cikk).
 
 (4) Az Alkotmányban foglalt egyes jogok kizárólag a magyar állampolgárokat
 illetik meg. Az ilyen jog az Európai Unió más tagállamainak állampolgáraira

@@ -12,7 +12,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: coded government regulation Defensible minority (38% EUw, HU's own coding) (topic 06)
 references_articles: [87, 88]
-referenced_by_articles: [46]
+referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
 translation_status: hu-v2

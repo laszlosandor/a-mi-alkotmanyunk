@@ -11,9 +11,9 @@ primary_sources:
     why: detailed autonomous prosecution
 hungarian_baseline_used: partial
 durability: NA-elected prosecutor was an 11% EUw minority — relocated to the council route; 9-yr non-renewable insulation (topic 07)
-references_articles: [62, 63]
+references_articles: [62]
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 64 — The Public Prosecution Service
@@ -25,8 +25,7 @@ by law.
 (2) The Prosecutor General heads the Public Prosecution Service.
 
 (3) The Prosecutor General is appointed on the nomination of the National Council
-of the Judiciary under Article 63, subject to confirmation by the National
-Assembly.
+of the Judiciary, subject to confirmation by the National Assembly.
 
 (4) The term of the Prosecutor General is nine years and may not be renewed.
 

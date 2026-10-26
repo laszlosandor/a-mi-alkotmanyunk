@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 47: Dissolution and end of term** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v2**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,6 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/the-executive-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/50-*.md` (Article 50)
     - `articles/57-*.md` (Article 57)
     - `articles/91-*.md` (Article 91)
 
@@ -70,9 +69,9 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline_used: partial
 durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
-references_articles: [50, 57, 91]
+references_articles: [57, 91]
 referenced_by_articles: [50, 54, 57]
-status: draft-v2
+status: draft-v3
 ---
 ```
 
