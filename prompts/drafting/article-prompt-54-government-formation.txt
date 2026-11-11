@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 54: Formation of the Government** of the proposed Hungarian constitution.
 
-This article belongs to Part VII — The Government. Current file status: **draft-v5**
+This article belongs to Part VII — The Government. Current file status: **draft-v6**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Formation begins at the first sitting, another prime-ministerial vacancy or refused confidence under Article 57. Nomination and voting have seven-day limits. After failure or presidential default, one-fifth of all MPs may nominate. Provide at least three voting opportunities by days 14/28/42 with 48 hours' notice. Election requires a majority of all MPs and immediately confers office. The outer period is sixty days; pre-existing law may shorten it no further than forty-five. Nomination/vote failures do not restart the clock. During emergencies only actual inability to meet pauses formation; dissolution stays barred throughout. Dissolve within five days of a matured deadline/bar ending unless a PM has been elected. Caretaker administration and ministers continue until successors; law predesignates an acting caretaker PM.
+> (1) Government formation begins at the first sitting after a general election, upon another vacancy in the office of Prime Minister, or as required by Article 57. The President of the Republic proposes a candidate to the National Assembly within seven days. (2) The Speaker holds a vote within seven days of nomination. A candidate is elected by a majority of all the members and takes office upon election. (3) After an unsuccessful vote, the President proposes a candidate within seven days. From then on, one-fifth of all the members may also nominate a candidate. (4) If no Prime Minister is elected within sixty days from the start of formation, the President dissolves the National Assembly within five days, subject to Article 47. (5) The outgoing Government conducts only the ordinary affairs of administration until the new Prime Minister takes office. A law designates in advance the Minister who acts when the Prime Minister cannot.
 
 ### Drafting instructions
 
@@ -74,7 +74,7 @@ hungarian_baseline_used: full
 durability: multi-body investiture 88% EUw; formation window and caretaker clause uncoded (topic 06)
 references_articles: [47, 57]
 referenced_by_articles: [57]
-status: draft-v5
+status: draft-v6
 ---
 ```
 

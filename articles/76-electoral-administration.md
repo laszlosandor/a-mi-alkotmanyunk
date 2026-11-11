@@ -17,16 +17,16 @@ hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
 references_articles: [38]
 referenced_by_articles: [43]
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 76 — Electoral administration and constituency delimitation
 
 (1) Elections and referenda are administered by an independent National Election Commission. Its composition guarantees its independence from political authorities, as set out in a cardinal Act.
 
-(2) Constituency boundaries are drawn by an independent Boundary Commission established under the same cardinal Act.
+(2) Where the electoral system uses constituencies, their boundaries are drawn by an independent Boundary Commission established under the same cardinal Act.
 
-(3) Constituencies are drawn on the basis of equality of the population represented and of territorial coherence.
+(3) Constituencies are drawn, and seats are allotted among them, on the basis of equality of the population represented and of territorial coherence.
 
 (4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act.
 

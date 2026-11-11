@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 18: Right to property** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v4**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The right to property is guaranteed. Property entails social obligations. Expropriation is permitted only in the public interest, on the basis of law, and with immediate and fair compensation. The right of inheritance is guaranteed.
+> (1) The right to property is guaranteed. (2) Property entails obligations; its use shall also serve the public good. (3) Expropriation is permitted only in the public interest, on the basis of law, and against immediate and fair compensation. A restriction on the use of property that is equivalent in effect to expropriation is compensated in the same way. (4) The right of inheritance is guaranteed.
 
 ### Drafting instructions
 
@@ -71,7 +71,7 @@ hungarian_baseline_used: full
 durability: EXPROP Mainstream with ~0 post-1990 repeals; 'fair' is the EU modal compensation standard (topics 02/03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v4
+status: draft-v5
 ---
 ```
 

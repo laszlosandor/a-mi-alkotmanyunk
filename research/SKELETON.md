@@ -296,15 +296,18 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right to personal liberty and security. No person may
-be deprived of liberty except on grounds and according to procedures established
-by law. Anyone deprived of liberty has the right to prompt judicial review,
-to be informed promptly of the reasons, and to legal assistance.
+(1) Every person has the right to personal liberty and security. (2) No person
+may be deprived of liberty except on grounds and according to procedures
+established by law. (3) Anyone deprived of liberty has the right to be informed
+promptly of the reasons, to a prompt judicial review of its lawfulness, and to
+legal assistance. (4) No person may be deprived of liberty merely because of
+inability to fulfil a contractual obligation. (5) Every person unlawfully
+deprived of liberty has the right to compensation.
 
 ```yaml
 id: 11
 slug: privacy-and-correspondence
-title: Privacy of person, home, and correspondence
+title: Privacy of person, home, and communications
 part: II — Fundamental Rights and Freedoms
 topics: [fundamental-rights-and-freedoms]
 primary_sources:
@@ -320,9 +323,10 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right to respect for private and family life, home, and
-correspondence. Searches and surveillance may be authorized only by law and,
-where required, by judicial order.
+(1) Every person has the right to respect for private and family life, home,
+communications, and good reputation. (2) A search or a measure of surveillance
+may be authorized only by law and, where this Constitution or law so requires,
+by judicial order.
 
 ```yaml
 id: 12
@@ -343,10 +347,13 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right to the protection of personal data concerning
-them. Personal data shall be processed only on the basis of consent or another
-lawful basis provided by law, and subject to supervision by an independent
-authority.
+(1) Every person has the right to the protection of personal data concerning
+them. (2) Personal data may be processed only with the consent of the person
+concerned, or on another lawful basis laid down by law. (3) Compliance with the
+right to the protection of personal data is supervised by an independent
+authority. (4) Personal data may be processed for official statistics and for
+scientific research under safeguards set out in law. Published results may not
+identify any person.
 
 ```yaml
 id: 13
@@ -439,10 +446,17 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right to form and join associations, including political
-parties and trade unions, freely and without prior authorization. Associations
-whose aims or means are contrary to the criminal law or to this Constitution
-may be dissolved only by judicial decision.
+(1) Every person has the right to form and to join associations, including
+political parties and trade unions, freely and without prior authorization. (2)
+Associations whose aims or activities are contrary to the criminal law or
+directed against the constitutional order are prohibited. An association may be
+dissolved only on those grounds and only by decision of a court. (3) No person
+may be compelled to join an association or to remain a member of one. (4)
+Political parties take part in forming and expressing the will of the People.
+Their internal organization conforms to democratic principles. They may not
+exercise public power directly. (5) Political parties account publicly for the
+sources and the use of their funds and for their assets. Law sets limits on the
+financing of parties and of election campaigns, and makes it public.
 
 ```yaml
 id: 17
@@ -487,9 +501,11 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-The right to property is guaranteed. Property entails social obligations.
-Expropriation is permitted only in the public interest, on the basis of law,
-and with immediate and fair compensation. The right of inheritance is
+(1) The right to property is guaranteed. (2) Property entails obligations; its
+use shall also serve the public good. (3) Expropriation is permitted only in the
+public interest, on the basis of law, and against immediate and fair
+compensation. A restriction on the use of property that is equivalent in effect
+to expropriation is compensated in the same way. (4) The right of inheritance is
 guaranteed.
 
 ```yaml
@@ -511,8 +527,10 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right to choose an occupation and to pursue economic
-activity freely, subject to conditions set by law. Forced labour is prohibited.
+(1) Every person has the right to choose an occupation freely and to pursue
+economic activity, subject to conditions set out in law. (2) Forced labour is
+prohibited. (3) The State protects fair economic competition and the rights of
+consumers. It acts against the abuse of economic power.
 
 ```yaml
 id: 20
@@ -533,11 +551,15 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right of access to a court and to a fair and public
-hearing within a reasonable time by an independent and impartial tribunal
-established by law. The right to legal assistance, to be informed of charges,
-to examine witnesses, and to a reasoned decision are guaranteed. Every person
-whose rights are violated has the right to an effective remedy.
+(1) Every person has the right of access to a court and to a fair and public
+hearing within a reasonable time. The court shall be an independent and
+impartial tribunal established by law. Every judgment states its reasons. (2)
+Every person charged with a criminal offence has the right: (a) to be informed
+promptly of the charge; (b) to legal assistance, including free legal assistance
+where the interests of justice so require; (c) to examine witnesses; and (d) to
+appeal against a conviction to a higher court. (3) Every person has the right to
+an effective remedy before a court against a decision of a court or of a public
+authority that infringes their rights.
 
 ```yaml
 id: 21
@@ -558,10 +580,15 @@ cross_refs_out: []
 cross_refs_in: [24]
 ```
 
-No person may be punished except on the basis of a law in force at the time
-of the act. No heavier penalty may be imposed than was applicable at that
-time. A more lenient subsequent law applies retroactively. Every person
-charged with an offence is presumed innocent until proven guilty.
+(1) No person may be punished for an act that did not constitute a criminal
+offence under law in force at the time it was committed. (2) No penalty heavier
+than the one applicable at the time of the act may be imposed. Where the law in
+force after the act provides a lighter penalty, that law applies. (3) Every
+person charged with an offence is presumed innocent until proven guilty
+according to law. (4) No person may be tried or punished again for an offence of
+which they have already been finally acquitted or convicted according to law.
+(5) The principle of legality in criminal matters may not be suspended or
+limited, even during a state of exception.
 
 ```yaml
 id: 22
@@ -607,10 +634,12 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right to address petitions to public authorities and to
-receive a reasoned reply within a reasonable time. Every person has the right
-to have their affairs handled by public authorities impartially, fairly, and
-within a reasonable time.
+(1) Every person has the right to address petitions or complaints to public
+authorities and to receive a reasoned reply within a reasonable time. (2) Every
+person has the right to have their affairs handled by public authorities
+impartially, fairly, and within a reasonable time. Authorities give reasons for
+their decisions. (3) The State compensates damage unlawfully caused in the
+exercise of public authority, as set out in law.
 
 ```yaml
 id: 24
@@ -637,17 +666,36 @@ cross_refs_out: [7, 9, 13, 21, 88, 89]
 cross_refs_in: [9, 13, 17, 89]
 ```
 
-Fundamental rights may be limited only by generally applicable law, for a legitimate constitutional aim, where necessary and proportionate; their essential content remains protected. Rights reserved to citizens retain that scope. During a state of exception under Articles 88 and 89, the protected Article 7 dignity, Article 9 life and integrity protections, Article 13 freedoms and Article 21 legality guarantees may not be suspended or their ordinary safeguards relaxed. This distinguishes absolute prohibitions from permissible ordinary limitations; emergency declaration creates no lower standard.
+(1) A fundamental right may be limited only by law. A limit may serve only the
+rights of others, national security, public safety and order, public health, the
+environment, or another value protected by this Constitution. A limitation is
+permitted only where it is necessary to achieve that aim and proportionate to
+it. A law limiting a fundamental right shall apply generally and not to a single
+case. (2) The essential content of a fundamental right may not be restricted.
+(3) Even during a state of exception under Articles 88 and 89, the following
+rights and principles may not be suspended, and their ordinary constitutional
+safeguards may not be relaxed: (a) human dignity (Article 7); (b) the right to
+life and to physical and mental integrity, and the prohibitions in Article 9;
+(c) freedom of thought, conscience, and religion (Article 13); and (d) the
+principle of legality in criminal matters (Article 21). (4) Some rights under
+this Constitution are reserved to Hungarian citizens. Such a right extends to
+nationals of other member states of the European Union, and to other foreigners,
+only as this Constitution or a treaty binding on Hungary expressly provides. (5)
+Fundamental rights and duties also apply to legal persons, to the extent that
+their nature permits. (6) Where this Constitution sets an objective of the
+State, public authorities pursue it within the means available. An objective
+guides the making and the interpretation of laws. It creates no individual
+claim, except as law provides.
 
 ---
 
-## Part III — Social, Economic, and Cultural Rights
+## Part III — Social, Economic, and Cultural Rights and Objectives of the State
 
 ```yaml
 id: 25
 slug: right-to-education
 title: Right to education
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 topics: [social-and-economic-rights]
 primary_sources:
   - country: DE
@@ -662,15 +710,22 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right to education. Primary education is free and
-compulsory. The State shall provide the conditions for accessible secondary
-and higher education. Academic freedom is guaranteed.
+(1) Every person has the right to education. (2) Primary education is free and
+compulsory. (3) In higher education maintained by the State, every person has an
+equal opportunity of admission according to ability. (4) Parents have the right
+to choose the education of their children. Schools may be founded freely under
+conditions set out in law. All schools are subject to State supervision of the
+standards that law prescribes. (5) The freedom of science, of the arts, and of
+teaching is guaranteed. The State may not decide questions of scientific truth;
+only those engaged in science may evaluate scientific research. (6) It is an
+objective of the State that secondary and higher education be open to all who
+are able, and that science and culture flourish and be accessible to all.
 
 ```yaml
 id: 26
 slug: right-to-health
 title: Right to health protection
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 topics: [social-and-economic-rights]
 primary_sources:
   - country: IT
@@ -685,15 +740,18 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right to the protection of their health. The State
-shall organize a health-care system accessible to all, and shall promote
-public health, healthy living conditions, and a safe environment.
+(1) Every person has the right to the protection of their health. (2) Every
+person has access to basic health care, whose scope and conditions are set out
+in law. This guarantee does not exclude further care at a person's own expense.
+(3) No person may be compelled to undergo medical treatment, except in the cases
+set out in law. (4) It is an objective of the State to protect public health and
+to promote healthy living conditions.
 
 ```yaml
 id: 27
 slug: right-to-work
-title: Right to work and fair working conditions
-part: III — Social, Economic, and Cultural Rights
+title: Work and fair working conditions
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 topics: [social-and-economic-rights]
 primary_sources:
   - country: IT
@@ -708,16 +766,19 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person has the right to work, to freely chosen occupation, and to fair
-and safe working conditions. The State shall promote full and productive
-employment. Workers have the right to organize, to bargain collectively, and
-to take industrial action under conditions set by law.
+(1) Every worker has the right to fair and safe working conditions. (2) Every
+worker has the right to just remuneration, to rest and leisure, and to
+protection against unfair dismissal, under conditions set out in law. (3)
+Workers have the right to organize in trade unions, to bargain collectively, and
+to take industrial action, under conditions set out in law. Employers have the
+right to organize and to bargain collectively. (4) It is an objective of the
+State that every person who is able and willing to work can find employment.
 
 ```yaml
 id: 28
 slug: right-to-social-security
 title: Right to social security
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 topics: [social-and-economic-rights]
 primary_sources:
   - country: DE
@@ -732,15 +793,20 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-The State shall provide a system of social security covering at least old
-age, disability, sickness, parenthood, and unemployment, on terms set by law
-that reflect the principles of solidarity and personal contribution.
+(1) Every person who cannot provide for themselves has the right to the
+assistance indispensable for a life in dignity. (2) In old age, sickness,
+disability, parenthood, and unemployment, every person is entitled to the
+benefits set out in law. (3) The State maintains social insurance and a system
+of social benefits. Their terms are set out in law, and reflect the principles
+of solidarity and personal contribution. (4) It is an objective of the State
+that every person have social security, adequate housing, and access to basic
+public services.
 
 ```yaml
 id: 29
 slug: family-and-parenthood
 title: Protection of marriage, family, and parenthood
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 topics: [social-and-economic-rights]
 primary_sources:
   - country: DE
@@ -763,7 +829,7 @@ family relationships are set out in ordinary law.
 id: 30
 slug: rights-of-the-child
 title: Rights of the child
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 topics: [social-and-economic-rights, fundamental-rights-and-freedoms]
 primary_sources:
   - country: FI
@@ -778,16 +844,18 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every child has the right to the care and protection necessary for their
-well-being. The best interests of the child shall be a primary consideration
-in all actions concerning children, whether undertaken by public authorities
-or by private institutions.
+(1) Every child has the right to the care and protection necessary for their
+well-being. (2) In all actions concerning children, whether by public
+authorities or by private institutions, the best interests of the child shall be
+a primary consideration. (3) Every child has the right to express their views on
+matters that concern them. Those views are given due weight according to the
+child's age and maturity.
 
 ```yaml
 id: 31
 slug: persons-with-disabilities-and-elderly
 title: Rights of persons with disabilities and the elderly
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 topics: [social-and-economic-rights, fundamental-rights-and-freedoms]
 primary_sources:
   - country: PT
@@ -802,15 +870,18 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-The State shall promote the autonomy, social participation, and inclusion of
-persons with disabilities and the elderly, and shall ensure conditions
-appropriate to their dignity.
+(1) Persons with disabilities have the right to live independently and to take
+part in the life of the community. Law ensures accessibility and reasonable
+accommodation. (2) Older persons have the right to lead a life of dignity and
+independence and to take part in social and cultural life. (3) It is an
+objective of the State to promote the autonomy, social participation, and
+inclusion of persons with disabilities and of older persons.
 
 ```yaml
 id: 32
 slug: environment
 title: Environmental protection and sustainability
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 topics: [social-and-economic-rights]
 primary_sources:
   - country: DE
@@ -825,9 +896,11 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-The State shall protect the natural environment, biodiversity, and the
-cultural heritage for present and future generations. Every person has the
-right to a healthy environment and shares responsibility for its protection.
+(1) Every person has the right to a healthy environment. (2) Every person shares
+responsibility for protecting the environment. Those who cause environmental
+damage bear the cost of restoring it. (3) It is an objective of the State to
+protect the natural environment, biodiversity, and the cultural heritage for
+present and future generations.
 
 ---
 
@@ -909,7 +982,7 @@ real risk of persecution or of treatment contrary to Article 9.
 ```yaml
 id: 36
 slug: civic-duties
-title: Civic duties
+title: Fundamental duties
 part: IV — Duties and Citizenship
 topics: [misc-provisions]
 primary_sources:
@@ -925,9 +998,10 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Every person in Hungary owes loyalty to this Constitution and to the laws of
-Hungary. Citizens have the duty to contribute to public burdens according to
-their ability and to defend Hungary under conditions set by law.
+(1) Every person in Hungary shall observe this Constitution and the laws of
+Hungary. (2) Every person contributes to public burdens according to their
+ability, as set out in law. (3) Citizens have the duty to defend Hungary, under
+conditions set out in law.
 
 ---
 
@@ -1001,12 +1075,14 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Members enjoy immunity from legal proceedings for opinions expressed and
-votes cast in the exercise of their mandate. Criminal proceedings against a
-member require the consent of the National Assembly, except in cases of
-flagrant offence. The National Assembly may lift a member's immunity only by
-a majority of five-sixths of those voting, so that a bare majority cannot
-expose an opponent to prosecution.
+(1) A member of the National Assembly may not be held liable before any court or
+authority for a vote cast or an opinion expressed in the exercise of the
+mandate. This immunity continues after the mandate has ended. (2) Criminal
+proceedings may be brought against a member only with the consent of the
+National Assembly, unless the member is caught in the act of committing an
+offence. (3) The National Assembly may give that consent only by a majority of
+two-thirds of the members voting. (4) No person may be prevented from accepting
+or exercising the mandate of a member.
 
 ```yaml
 id: 40
@@ -1079,25 +1155,25 @@ cross_refs_out: [43, 68, 78]
 cross_refs_in: [50, 96]
 ```
 
-Legislation may be initiated by the Government, any member, a committee, or
-citizens under Article 78. Adoption uses the ordinary or Article 43 cardinal-Act
-majority. Within five days the Speaker signs, publishes and transmits the adopted
-text; publication and transmission occur together. The initial presidential
-period is fifteen days from transmission, with one reasoned return or referral
-to the Constitutional Court under Article 68. One-third of all members has five
-days after each publication, including readoption, to refer the text; no early
-promulgation. The Court decides and publishes within thirty days of each filing;
-pending review bars return and promulgation, without deemed approval on expiry.
-An unconstitutional text cannot be promulgated and may be abandoned or corrected.
-A returned law awaits the filing interval and any review, then may be readopted
-by the applicable original majority. Readoption repeats public transmission and
-the minority window; no second political return, with presidential referral
-limited to changes or the readoption procedure. The President promulgates within
-five days after the readoption filing interval or Court clearance, as applicable;
-Court clearance does not bypass an already required readoption. The Speaker
-completes promulgation within five days of any missed presidential deadline.
-Budget and treaty references remain Articles 44 and 45; presidential power is
-linked to Article 50.
+(1) A law may be initiated by: (a) the Government; (b) any member of the
+National Assembly; (c) a committee of the National Assembly; or (d) citizens,
+under the conditions set out in Article 78. (2) Laws are adopted by the National
+Assembly. A cardinal Act is adopted as provided in Article 43. (3) Within five
+days of adoption, the Speaker of the National Assembly signs the law and
+transmits it to the President of the Republic. (4) The President signs and
+promulgates the law within fifteen days of transmission. Within that period the
+President may instead, once for the same law: (a) return the law to the National
+Assembly with reasoned objections; or (b) refer the law to the Constitutional
+Court, under Article 68, to examine its conformity with this Constitution. (5)
+The Constitutional Court decides the referral within thirty days. The law may
+not be promulgated while the referral is pending, or if the Court finds a
+provision unconstitutional. (6) The National Assembly may readopt a returned law
+by the majority required for its adoption. It may also amend a law to remedy the
+defects that the Court has identified. (7) The President signs and promulgates
+within five days a law that the National Assembly has readopted, or that the
+Court has found consistent with this Constitution. (8) If the President does not
+promulgate a law within a deadline set by this Article, the Speaker signs and
+promulgates it within five days.
 
 ```yaml
 id: 43
@@ -1149,14 +1225,17 @@ primary_sources:
     why: clear procedure plus deadlines
 hungarian_baseline: yes
 length: medium
-cross_refs_out: []
+cross_refs_out: [47]
 cross_refs_in: []
 ```
 
-The National Assembly adopts the state budget annually on the proposal of
-the Government. If the budget is not adopted by the start of the financial
-year, expenditures continue under the previous budget, scaled monthly, until
-a new budget is adopted.
+(1) The National Assembly adopts the state budget each year, on the proposal of
+the Government. (2) If the state budget is not adopted before the start of the
+financial year, expenditure continues on the basis of the previous budget. That
+expenditure is scaled to each month, until a new budget is adopted. (3) If the
+state budget is not adopted within three months of the start of the financial
+year, the President of the Republic dissolves the National Assembly, subject to
+Article 47.
 
 ```yaml
 id: 45
@@ -1202,11 +1281,12 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-The Government is collectively responsible to the National Assembly. Members
-of the Government may be questioned by members of the National Assembly and
-must respond. Further oversight, including the vote of no confidence, is set
-out in Article 57; the Government exercises its powers under Article 58 subject
-to this accountability.
+(1) The Government is collectively responsible to the National Assembly. (2)
+Members of the National Assembly may address questions and interpellations to
+the Government and to its members, who shall reply within the time the rules of
+procedure set. (3) The National Assembly shall ensure that the effects of laws
+and of public spending are evaluated. The State Audit Office assists it, and the
+evaluations are public.
 
 ```yaml
 id: 47
@@ -1223,16 +1303,19 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline: partial
 length: short
-cross_refs_out: [57, 91]
-cross_refs_in: [50, 54, 57]
+cross_refs_out: [91]
+cross_refs_in: [44, 50, 54]
 ```
 
-The outgoing Assembly's term ends when its successor first sits. Dissolution
-is allowed only on constitutional grounds, never during a state of exception,
-and subject to Article 57's bounded pending-motion protection. The National
-Election Commission sets the date within five days of dissolution; polling is
-45–60 days after dissolution, subject to Article 91. Dissolution cannot extend
-an already fixed Article 91 timetable.
+(1) The term of the National Assembly ends when the National Assembly elected at
+the next general election holds its first sitting. (2) The President of the
+Republic may dissolve the National Assembly only in the cases set out in this
+Constitution. (3) The National Assembly may not be dissolved during a state of
+exception. A dissolution that falls due during a state of exception takes place
+within five days after it ends. (4) Within five days of dissolution, the
+National Election Commission sets and publishes the date of the general
+election. Polling takes place between forty-five and sixty days after
+dissolution, subject to Article 91.
 
 ---
 
@@ -1264,16 +1347,19 @@ cross_refs_out: []
 cross_refs_in: [49, 101]
 ```
 
-The indirectly elected President represents civic unity and guards the
-Constitution. Five-year term; two-thirds of all MPs in the first two ballots,
-then a majority of all, repeated within seven days. Begin the election 60–30
-days before expiry; first vacancy ballot within fifteen days. The President-elect
-takes the oath before Parliament before normal succession or within seven days
-after a vacancy/delayed election. A withheld ceremony cannot nullify an election:
-the Constitutional Court provides an opportunity to receive the oath within
-seven additional days. Taking office cannot precede the oath. Failure
-to use an available oath opportunity voids the election; a new first ballot
-follows within fifteen days. Article 49 governs expiry and replacement.
+(1) The President of the Republic is the head of state. The President represents
+the unity of the nation and is the guardian of this Constitution. (2) The
+President is elected by the National Assembly for a term of five years. (3)
+Election requires a majority of two-thirds of all the members of the National
+Assembly in the first two ballots. From the third ballot, a majority of all the
+members suffices. Unsuccessful ballots are repeated within seven days until a
+President is elected. (4) Before assuming office, the President takes the oath
+of office before the National Assembly. The text of the oath is set out in law.
+(5) The Speaker begins the election between sixty and thirty days before the
+President's term expires, or within fifteen days of an earlier vacancy. (6) A
+President elected before the preceding term expires assumes office when that
+term ends. After a vacancy or a delayed election, the President assumes office
+within seven days of election.
 
 ```yaml
 id: 49
@@ -1404,8 +1490,10 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-The Government conducts the executive functions of the State. The Government
-consists of the Prime Minister and Ministers.
+(1) The Government is the general organ of executive power. It exercises every
+executive function that this Constitution or a law does not assign to another
+body. (2) The Government consists of the Prime Minister and the Ministers. (3)
+The Prime Minister heads the Government; the Ministers head the ministries.
 
 ```yaml
 id: 54
@@ -1429,17 +1517,18 @@ cross_refs_out: [47, 57]
 cross_refs_in: [57]
 ```
 
-Formation begins at the first sitting, another prime-ministerial vacancy or
-refused confidence under Article 57. Nomination and voting have seven-day
-limits. After failure or presidential default, one-fifth of all MPs may nominate.
-Provide at least three voting opportunities by days 14/28/42 with 48 hours'
-notice. Election requires a majority of all MPs and immediately confers office.
-The outer period is sixty days; pre-existing law may shorten it no further than
-forty-five. Nomination/vote failures do not restart the clock. During emergencies
-only actual inability to meet pauses formation; dissolution stays barred
-throughout. Dissolve within five days of a matured deadline/bar ending unless a
-PM has been elected. Caretaker administration and ministers continue until
-successors; law predesignates an acting caretaker PM.
+(1) Government formation begins at the first sitting after a general election,
+upon another vacancy in the office of Prime Minister, or as required by Article
+57. The President of the Republic proposes a candidate to the National Assembly
+within seven days. (2) The Speaker holds a vote within seven days of nomination.
+A candidate is elected by a majority of all the members and takes office upon
+election. (3) After an unsuccessful vote, the President proposes a candidate
+within seven days. From then on, one-fifth of all the members may also nominate
+a candidate. (4) If no Prime Minister is elected within sixty days from the
+start of formation, the President dissolves the National Assembly within five
+days, subject to Article 47. (5) The outgoing Government conducts only the
+ordinary affairs of administration until the new Prime Minister takes office. A
+law designates in advance the Minister who acts when the Prime Minister cannot.
 
 ```yaml
 id: 55
@@ -1505,21 +1594,21 @@ primary_sources:
     why: widely-spreading-and-durable adoption of the constructive mechanism
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [47, 54]
-cross_refs_in: [47, 54]
+cross_refs_out: [54]
+cross_refs_in: [54]
 ```
 
-Constructive no confidence immediately elects the successor and ends the
-incumbent's mandate, by a majority of all MPs. One-fifth may file; vote after
-48 hours and within seven days. A PM-requested confidence vote also has a
-seven-day deadline/48-hour notice and requires all-member majority. Refusal
-starts Article 54 formation and caretaker status. Allow fourteen days for a
-successor, then seven days of presidential dissolution discretion, subject to
-Article 47; the discretion then expires and formation continues. A pending
-motion bars dissolution for at most seven days from coexistence with a valid
-ground; later motions cannot reset it. Further confidence refusals during an
-existing formation period cannot restart/extend that period or reopen the
-discretionary dissolution window.
+(1) The National Assembly may express no confidence in the Prime Minister only
+by electing a successor, by a majority of all its members. On that election, the
+previous Prime Minister's mandate ends and the successor takes office. (2) A
+motion of no confidence names a candidate for successor, and requires the
+support of at least one-fifth of all the members of the National Assembly. The
+Speaker holds the vote no earlier than forty-eight hours and no later than seven
+days after filing. (3) The Prime Minister may ask the National Assembly for a
+vote of confidence. The Speaker holds it within seven days, with at least forty-
+eight hours' notice. Confidence requires a majority of all the members. (4) Upon
+refusal of confidence, the Government continues as a caretaker and government
+formation begins under Article 54.
 
 ```yaml
 id: 58
@@ -1540,9 +1629,14 @@ cross_refs_out: [87, 88]
 cross_refs_in: []
 ```
 
-The Government directs domestic and foreign policy, civil administration, and
-the armed forces (subject to Articles 87 and 88). It issues regulations
-within the limits set by law.
+(1) The Government directs domestic and foreign policy and the civil
+administration, and ensures that the laws are carried out. (2) The Government
+directs the armed forces, subject to Articles 87 and 88. (3) The Government
+issues regulations to carry out the laws. A regulation that imposes duties on
+persons or limits their rights requires an authorization by law, which states
+its content, purpose, and scope. (4) A regulation may not conflict with a law.
+Outside a state of exception, it may neither suspend a law nor exempt any person
+from it.
 
 ```yaml
 id: 59
@@ -1661,22 +1755,18 @@ primary_sources:
     why: comparable autonomous body
 hungarian_baseline: partial
 length: medium
-cross_refs_out: []
+cross_refs_out: [86]
 cross_refs_in: []
 ```
 
-The administration of the judiciary is conducted by a National Council of
-the Judiciary, composed of judges elected by their peers and additional
-members elected by the National Assembly by a qualified majority. The Council
-appoints judges and decides on their assignment, discipline, and promotion.
-Members' terms are fixed by law before election and cannot subsequently be
-extended. After term expiry, parliamentary members continue until their
-successors take office unless they resign or are lawfully removed. The
-three-fifths election threshold applies one year after term expiry or an
-earlier vacancy, regardless of continued service, until a successor takes
-office. Nominations precede term expiry or follow an earlier vacancy within
-thirty days; votes follow within thirty days and recur after unsuccessful
-votes. There is no further threshold reduction.
+(1) The administration of the judiciary is conducted by the National Council of
+the Judiciary. (2) The Council consists of judges elected by their peers and of
+further members elected by the National Assembly. The National Assembly elects
+them by a majority of two-thirds of all its members, as provided in Article 86.
+The judges elected by their peers form the majority of the Council. (3) The
+Council appoints judges and decides on their assignment, promotion, and
+discipline. (4) The administration of the courts may not be concentrated in a
+single official.
 
 ```yaml
 id: 64
@@ -1726,8 +1816,9 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-The legal profession is independent. Lawyers and bar associations operate
-on the basis of self-regulation under conditions set by law.
+(1) The legal profession is independent. (2) Lawyers and their bar associations
+regulate themselves under the conditions set by law, for the protection of the
+public interest.
 
 ---
 
@@ -1777,23 +1868,21 @@ primary_sources:
     why: qualified majority requirement
 hungarian_baseline: partial
 length: medium
-cross_refs_out: []
+cross_refs_out: [86]
 cross_refs_in: [101]
 ```
 
-Justices are elected by the National Assembly by a two-thirds majority, from
-candidates put forward by a nominating body in which judges elected by their
-peers form the majority, for a non-renewable term of nine years. One-third of
-the Court is renewed every three years. Justices must be jurists of high
-standing. The regular nine-year term attaches to the seat, with replacements
-serving only the unexpired portion; neither delay nor continued service moves
-the three-year renewal dates. After term expiry, a justice continues until the
-successor takes office unless the justice resigns or is lawfully removed.
-The three-fifths threshold applies one year after term expiry or an earlier
-vacancy, regardless of continued service, until a successor takes office.
-Nominations precede term expiry or follow an earlier vacancy within thirty
-days; votes follow within thirty days and recur after unsuccessful votes.
-There is no further threshold reduction.
+(1) The justices of the Constitutional Court are elected by the National
+Assembly by a majority of two-thirds of all its members, as provided in Article
+86. (2) The National Assembly elects each justice from among the candidates put
+forward, for that office, by a nominating body in which judges elected by their
+peers form the majority. It may not elect a person who has not been so
+nominated. The nomination process is set out in law. (3) A justice may not be
+re-elected. The regular term attached to each seat is nine years. A justice
+elected during that term serves its unexpired portion. (4) The terms of one-
+third of the seats expire every three years. A delayed election or continued
+service by an incumbent does not change the renewal dates. (5) Only a jurist of
+high standing may be elected as a justice.
 
 ```yaml
 id: 68
@@ -1895,10 +1984,12 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Local communities have the right of self-government. They administer their
-affairs through elected councils within the framework of law. Public
+(1) Local communities have the right of local self-government. They administer
+their affairs through elected councils, within the framework of law. (2) Public
 responsibilities are exercised, so far as practicable, by the level of
 government closest to the citizen at which they can be discharged effectively.
+(3) The voters of a local community may decide local public affairs by local
+referendum, as set out in law.
 
 ```yaml
 id: 72
@@ -1922,12 +2013,14 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Hungary is divided into municipalities and counties. Each local community
-has a representative body elected by universal, equal, direct, and secret
-suffrage for a term of five years, and a mayor or president of the council
-elected as set out in law.
-The capital, Budapest, is a municipality that also performs the functions of
-a county; its division into districts is set out in law.
+(1) Hungary is divided into municipalities and counties. The municipality is the
+basic unit of local self-government; it may comprise one settlement or several.
+(2) Each local community has a representative body elected by universal, equal,
+direct, and secret suffrage. The representative body is elected for a term of
+five years. (3) Each local community has a mayor or a president of the council,
+elected as set out in law. (4) The capital, Budapest, is a municipality that
+also performs the functions of a county. Its division into districts is set out
+in law.
 
 ```yaml
 id: 73
@@ -1951,12 +2044,12 @@ cross_refs_out: []
 cross_refs_in: [101]
 ```
 
-Local governments manage local public affairs within their territory,
-including local services, planning, local taxes within the limits of law,
-and other matters conferred on them by law. The boundaries of a local
-community may not be altered without consulting the community concerned. A
-law directed at a single named local community has no effect without that
-community's consent.
+(1) Local governments manage the local public affairs of their territory. Within
+the limits of law, these include local services, planning, and local taxes, and
+other matters conferred on them by law. (2) The boundaries of a local community
+may not be altered without consulting the community concerned. (3) A law
+directed at a single named local community has no effect without the consent of
+that community.
 
 ```yaml
 id: 74
@@ -2034,7 +2127,21 @@ cross_refs_out: [38]
 cross_refs_in: [43]
 ```
 
-Independent National Election and Boundary Commissions administer votes and draw population-equal, territorially coherent constituencies. Cardinal law secures their independence. Changes to the Article 38 electoral system, including boundaries, apply only at elections at least one year after promulgation; an earlier poll uses prior rules. The same applies to local electoral-law changes. Only a published Constitutional Court decision may authorize earlier application strictly necessary to remedy an established constitutional violation while preserving free and fair elections.
+(1) Elections and referenda are administered by an independent National Election
+Commission. Its composition guarantees its independence from political
+authorities, as set out in a cardinal Act. (2) Where the electoral system uses
+constituencies, their boundaries are drawn by an independent Boundary Commission
+established under the same cardinal Act. (3) Constituencies are drawn, and seats
+are allotted among them, on the basis of equality of the population represented
+and of territorial coherence. (4) Changes to the electoral system under Article
+38, including constituency boundaries, apply only to elections held at least one
+year after their promulgation. If an earlier election is called, the previous
+rules apply to that election. Changes are adopted by cardinal Act. (5) The same
+one-year rule applies to changes in laws regulating local elections. (6) Only
+the Constitutional Court may authorize an earlier application strictly necessary
+to remedy an established constitutional violation. Its published decision shall
+explain the necessity and ensure that the remedy preserves free and fair
+elections.
 
 ```yaml
 id: 77
@@ -2201,7 +2308,16 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-The National Bank of Hungary is the central bank, independent in performing its statutory mandate consistently with EU law. Public-sector credit, direct public-debt purchases and other monetary financing prohibited by EU law are barred, respecting its exceptions. Realized profit distribution remains possible only under law and EU law while preserving financial independence.
+(1) The National Bank of Hungary is the central bank of the State. (2) The Bank
+is independent in the performance of its mandate. Its mandate is set out in law,
+in conformity with the obligations of Hungary under European Union law. (3) The
+Bank may not provide credit to public authorities, bodies or undertakings, or
+purchase their debt directly, except as permitted by European Union law. Other
+forms of monetary financing prohibited by that law are also forbidden. Realized
+profits may be distributed only in accordance with law and European Union law,
+while preserving the Bank's financial independence. (4) The President of the
+Republic appoints the Governor of the Bank for a term of six years. The Governor
+may be removed only on the grounds that European Union law permits.
 
 ```yaml
 id: 83
@@ -2224,20 +2340,18 @@ primary_sources:
     why: Supreme Audit Office with clear mandate
 hungarian_baseline: yes
 length: short
-cross_refs_out: []
+cross_refs_out: [86]
 cross_refs_in: []
 ```
 
-The State Audit Office is the supreme financial and audit body of the
-National Assembly. Its president is elected by a two-thirds majority of the
-members of the National Assembly for a non-renewable term of nine years.
-After term expiry, the president continues until the successor takes office
-unless the president resigns or is lawfully removed. The three-fifths threshold
-applies one year after term expiry or an earlier vacancy, regardless of
-continued service, until a successor takes office. Law provides timely
-nominations and independent continuity during absence or vacancy; the
-Assembly votes within thirty days of nomination and every thirty days after
-an unsuccessful vote. There is no further threshold reduction.
+(1) The State Audit Office is the supreme financial and audit body of the
+National Assembly. It audits the execution of the state budget and the
+management of public funds and national assets. (2) The Office reports to the
+National Assembly. Its reports are public. (3) The president of the State Audit
+Office is elected by a majority of two-thirds of all the members of the National
+Assembly, as provided in Article 86. The president's term is nine years and may
+not be renewed. (4) The president and auditors of the State Audit Office enjoy
+the independence of judges in the performance of their duties.
 
 ---
 
@@ -2258,23 +2372,19 @@ primary_sources:
     why: ombudsman as guarantor of fundamental rights
 hungarian_baseline: yes
 length: medium
-cross_refs_out: []
+cross_refs_out: [86]
 cross_refs_in: []
 ```
 
-The Commissioner for Fundamental Rights protects the fundamental rights of
-persons and investigates complaints against public authorities; any person
-may apply to the Commissioner. The Commissioner is elected by the National
-Assembly by a two-thirds majority for a non-renewable term of six years, is
-independent in the exercise of the mandate, reports annually, and may apply
-to the Constitutional Court (the law may not impose prior conditions). The
-Commissioner continues after term expiry until the successor takes office,
-unless the Commissioner resigns or is lawfully removed. The three-fifths
-threshold applies one year after term expiry or an earlier vacancy, regardless
-of continued service, until a successor takes office. Law provides timely
-nominations and independent continuity during absence or vacancy; the
-Assembly votes within thirty days of nomination and every thirty days after
-an unsuccessful vote. There is no further threshold reduction.
+(1) The Commissioner for Fundamental Rights protects the fundamental rights of
+persons and investigates complaints against public authorities. Any person may
+apply to the Commissioner. (2) The Commissioner is elected by a majority of two-
+thirds of all the members of the National Assembly, as provided in Article 86.
+The term is six years and may not be renewed. (3) The Commissioner is
+independent in the exercise of the mandate and reports annually to the National
+Assembly. (4) The Commissioner may apply to the Constitutional Court, under the
+conditions set out in law. The law may not subject the application to prior
+conditions.
 
 ```yaml
 id: 85
@@ -2303,7 +2413,7 @@ in the exercise of their mandates.
 ```yaml
 id: 86
 slug: independent-regulatory-authorities
-title: Independent regulatory authorities
+title: Independent authorities and offices
 part: XIII — Independent Oversight Bodies
 topics: [ombudsman-and-oversight-bodies, misc-provisions]
 primary_sources:
@@ -2313,15 +2423,30 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [43]
+cross_refs_in: [43, 63, 67, 83, 84]
 ```
 
-Independent regulatory authorities may be established by cardinal Act for
-sectors requiring expertise and insulation from short-term political
-pressures, including media, competition, electronic communications, and
-financial supervision. Their independence is guaranteed by law. The cardinal
-Act guarantees, through composition, terms, and staggered renewal, that no
-single political force can determine an authority's decisions.
+(1) Independent regulatory authorities may be established by cardinal Act for
+sectors that require expertise and insulation from short-term political
+pressures. These sectors include the media, competition, electronic
+communications, and financial supervision. (2) Their independence is guaranteed
+by law. (3) The cardinal Act shall guarantee, through the composition of these
+authorities, the terms of their members, and their staggered renewal, that no
+single political force can determine their decisions. (4) The rules in
+paragraphs (5) to (7) apply to the election by the National Assembly of: (a) the
+justices of the Constitutional Court; (b) the members of the National Council of
+the Judiciary whom it elects; (c) the president of the State Audit Office; and
+(d) the Commissioner for Fundamental Rights. (5) The National Assembly may elect
+only a candidate proposed by a nominating body designated by law. Persons whom
+neither the National Assembly nor the Government has elected or appointed form
+the majority of that body. It ranks its candidates, and proposes them before the
+term expires or within thirty days of an earlier vacancy. (6) The holder of the
+office remains in office after the term expires until a successor takes office.
+If the National Assembly elects no successor within six months after the term
+expires or an earlier vacancy arises, the candidate ranked first by the
+nominating body is deemed elected. (7) A term may not be extended. Before it
+expires, the holder may be removed only for incapacity or serious misconduct,
+established by a court.
 
 ---
 
@@ -2452,25 +2577,19 @@ cross_refs_out: [88]
 cross_refs_in: [38, 43, 47]
 ```
 
-An exception ends on declared expiry, Assembly decision or disappearance of its
-grounds; only the Assembly may prolong it under Article 88(2). A declaration
-alone does not postpone voting. For an Assembly-declared or confirmed exception,
-two-thirds of all members may postpone only elections that cannot be free and
-fair, seeking the Election Commission's public assessment and explaining why
-adaptations would not suffice. Local postponement is territorial; national
-postponement requires impossibility of the vote as a whole. Once the grounds
-cease, the postponement ends; a ninety-day preparation period follows, with
-polling by day 120 and the Election Commission fixing the date within five days.
-Only affected mandates extend until successors take office. During a temporary
-declaration the Election Commission may defer unsafe polling to a specified
-date no later than fifteen days after the original polling date, without
-repetition on substantially identical grounds or an automatic ninety-day period.
-Only the affected mandates extend until successors take office. The Constitutional Court reviews both kinds of postponement within five
-days and may suspend or order protective measures. On annulment it orders an
-adequate timetable with voting within sixty days and continuity only of the
-affected mandates until successors take office; a fresh postponement needs new
-grounds and an Assembly decision. Exceptional measures lapse on termination
-unless a law, subject to ordinary constitutional limits, continues them.
+(1) A state of exception terminates upon the expiry of its declared term, upon
+the decision of the National Assembly, or when the conditions justifying it
+cease. (2) A state of exception may be prolonged only by a new declaration of
+the National Assembly under Article 88(2). (3) A state of exception does not by
+itself postpone an election or a referendum. The National Assembly may postpone
+a vote that cannot be free and fair, by a majority of two-thirds of all its
+members. (4) A postponement is limited to the affected territory and ends as
+soon as its grounds cease. The Constitutional Court reviews it within five days
+of its publication. (5) The postponed vote is held within one hundred and twenty
+days after the postponement ends. Terms of office are extended only until the
+successors take office. (6) Measures taken during a state of exception cease to
+have effect on its termination, unless specifically continued by law. Such a law
+remains subject to the ordinary constitutional limits.
 
 ---
 
@@ -2597,23 +2716,29 @@ cross_refs_out: [38, 42, 43, 88, 97]
 cross_refs_in: [69]
 ```
 
-This Constitution may be amended on the initiative of the President, the
-Government, or one-fifth of the members of the National Assembly. An
-amendment requires adoption by a two-thirds majority of all members of the
-National Assembly in two successive readings separated by at least sixty
-days. Where an amendment affects the provisions enumerated in Article 97
-(other than to extend their protection), or alters this Article 96, or alters
-Article 38 (electoral system), or extends the matters reserved to a cardinal
-Act under Article 43, it shall in addition be submitted to a national
-referendum and is adopted only if approved by a majority of the valid votes
-and by at least one-third of all registered voters. No amendment may be
-initiated or adopted during a state of exception. An adopted amendment is transmitted and promulgated under Article 42. The
-transmission period begins after the second reading, or, where a referendum is
-required, publication of the final approving referendum result. The President
-cannot return an amendment. Article 42's referral rights, filing periods,
-promulgation deadlines and Speaker backstop apply; review concerns constitutional
-amendment procedure and Article 97. A defective amendment cannot be promulgated;
-any corrected proposal repeats Article 96, including a required referendum.
+(1) An amendment to this Constitution may be initiated by the President of the
+Republic, by the Government, or by one-fifth of the members of the National
+Assembly. (2) An amendment requires adoption by a majority of two-thirds of all
+the members of the National Assembly, in two readings separated by at least
+sixty days. (3) An amendment is also submitted to a national referendum where it
+affects the provisions enumerated in Article 97, other than to extend their
+protection. The same applies to an amendment of this Article or of Article 38,
+and to an amendment that extends the matters reserved to a cardinal Act under
+Article 43. (4) An amendment requiring a referendum is adopted only if it is
+approved by a majority of the valid votes and by at least one-third of all
+registered voters. (5) No amendment may be initiated or adopted during a state
+of exception declared under Article 88. (6) An adopted amendment is transmitted
+and promulgated under Article 42. Where a referendum is required, the
+transmission period starts upon publication of the final referendum result
+establishing approval under paragraph (4). Otherwise it starts upon adoption in
+the second reading. (7) The President may not return an amendment to the
+National Assembly, but may refer it to the Constitutional Court. The deadlines
+and the Speaker's duty under Article 42 apply. Review concerns compliance with
+the constitutional procedure for amendment and with Article 97. (8) An amendment
+found to breach those requirements may not be promulgated. Any corrected
+proposal shall repeat the procedure in this Article, including the referendum
+where required.
+
 ```yaml
 id: 97
 slug: material-limits-on-amendment
@@ -2685,8 +2810,10 @@ cross_refs_out: []
 cross_refs_in: [69]
 ```
 
-Laws and other legal acts in force on the date this Constitution enters
-into force remain in force to the extent that they are not contrary to it.
+(1) Laws and other legal acts in force on the date this Constitution enters into
+force remain in force, to the extent that they are not contrary to it. (2) The
+entry into force of this Constitution does not affect the rights and obligations
+of the State, including its obligations under international treaties.
 
 ```yaml
 id: 100

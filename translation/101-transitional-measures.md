@@ -32,7 +32,7 @@ megkívánt többséggel fogadják el.
 
 (a) az Alkotmánybíróság lépcsőzetes első kinevezéseiről (66. és 67. cikk);
 
-(b) a Köztársasági Elnöknek az Alkotmány szerinti első megválasztásáról
+(b) a köztársasági elnöknek az Alkotmány szerinti első megválasztásáról
 (48. cikk);
 
 (c) az Országgyűlés első általános választásáról (38. cikk); és

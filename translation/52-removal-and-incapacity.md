@@ -18,34 +18,34 @@ translated_from: draft-v2
 translation_status: hu-v3
 ---
 
-## 52. cikk — A Köztársasági Elnök tisztségétől való megfosztása és akadályoztatása
+## 52. cikk — A köztársasági elnök tisztségétől való megfosztása és akadályoztatása
 
-(1) A Köztársasági Elnököt tisztségétől csak az Alkotmánybíróság foszthatja
+(1) A köztársasági elnököt tisztségétől csak az Alkotmánybíróság foszthatja
 meg.
 
 (2) A megfosztási eljárás csak az összes országgyűlési képviselő kétharmadának
 határozatával indítható meg. Az eljárás csak az Alkotmány súlyos megsértése
 vagy súlyos bűncselekmény elkövetése miatt indítható meg.
 
-(3) Az eljárás ideje alatt az Alkotmánybíróság a Köztársasági Elnököt
+(3) Az eljárás ideje alatt az Alkotmánybíróság a köztársasági elnököt
 tisztségéből felfüggesztheti. Ha az Alkotmánybíróság megállapítja az
-alkotmánysértést vagy a bűncselekmény elkövetését, a Köztársasági Elnököt
+alkotmánysértést vagy a bűncselekmény elkövetését, a köztársasági elnököt
 megfosztja tisztségétől.
 
-(4) A Köztársasági Elnök akadályoztatását és annak megszűnését az
-Alkotmánybíróság állapítja meg. Az eljárást a Köztársasági Elnök, a
-Kormány, az Országgyűlés Elnöke vagy az összes országgyűlési képviselő
+(4) A köztársasági elnök akadályoztatását és annak megszűnését az
+Alkotmánybíróság állapítja meg. Az eljárást a köztársasági elnök, a
+Kormány, az Országgyűlés elnöke vagy az összes országgyűlési képviselő
 egyötöde kezdeményezheti.
 
 (5) Az Alkotmánybíróság öt napon belül dönt; lehetőség szerint meghallgatja
-a Köztársasági Elnököt, egészségi kérdésben pedig független orvosi
+a köztársasági elnököt, egészségi kérdésben pedig független orvosi
 bizonyítékot szerez be. Döntéséig ideiglenes helyettesítést rendelhet el
-a 49. cikk szerint. A Köztársasági Elnök politikai vagy alkotmányos
+a 49. cikk szerint. A köztársasági elnök politikai vagy alkotmányos
 álláspontjával való egyet nem értés nem alapoz meg akadályoztatást.
 
 (6) Az Alkotmánybíróság a fennálló akadályoztatást legalább harmincnaponként
-és a Köztársasági Elnök visszatérésre irányuló kérelmére is felülvizsgálja.
+és a köztársasági elnök visszatérésre irányuló kérelmére is felülvizsgálja.
 Ha az akadályoztatás a tisztség betöltése alatt megszűnik, a Köztársasági
-Elnök haladéktalanul újra ellátja feladatait, kivéve, ha más okból
+elnök haladéktalanul újra ellátja feladatait, kivéve, ha más okból
 felfüggesztették. Ha az Alkotmánybíróság az akadályoztatást véglegesnek
 találja, a tisztség megüresedik.

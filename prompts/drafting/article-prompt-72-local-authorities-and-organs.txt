@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 72: Local authorities and their organs** of the proposed Hungarian constitution.
 
-This article belongs to Part X — Local Self-Government. Current file status: **draft-v2**
+This article belongs to Part X — Local Self-Government. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -47,7 +47,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Hungary is divided into municipalities and counties. Each local community has a representative body elected by universal, equal, direct, and secret suffrage for a term of five years, and a mayor or president of the council elected as set out in law. The capital, Budapest, is a municipality that also performs the functions of a county; its division into districts is set out in law.
+> (1) Hungary is divided into municipalities and counties. The municipality is the basic unit of local self-government; it may comprise one settlement or several. (2) Each local community has a representative body elected by universal, equal, direct, and secret suffrage. The representative body is elected for a term of five years. (3) Each local community has a mayor or a president of the council, elected as set out in law. (4) The capital, Budapest, is a municipality that also performs the functions of a county. Its division into districts is set out in law.
 
 ### Drafting instructions
 
@@ -73,7 +73,7 @@ hungarian_baseline_used: full
 durability: two-tier naming 53% EUw, durable where adopted (HU moves 0->1); Budapest status uncoded (topic 08)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

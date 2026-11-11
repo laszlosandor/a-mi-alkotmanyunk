@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 20: Right to a fair trial and effective remedy** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Every person has the right of access to a court and to a fair and public hearing within a reasonable time by an independent and impartial tribunal established by law. The right to legal assistance, to be informed of charges, to examine witnesses, and to a reasoned decision are guaranteed. Every person whose rights are violated has the right to an effective remedy.
+> (1) Every person has the right of access to a court and to a fair and public hearing within a reasonable time. The court shall be an independent and impartial tribunal established by law. Every judgment states its reasons. (2) Every person charged with a criminal offence has the right: (a) to be informed promptly of the charge; (b) to legal assistance, including free legal assistance where the interests of justice so require; (c) to examine witnesses; and (d) to appeal against a conviction to a higher court. (3) Every person has the right to an effective remedy before a court against a decision of a court or of a public authority that infringes their rights.
 
 ### Drafting instructions
 
@@ -71,7 +71,7 @@ hungarian_baseline_used: full
 durability: Mainstream + durable criminal-procedure cluster (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

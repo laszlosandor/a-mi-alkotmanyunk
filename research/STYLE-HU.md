@@ -43,16 +43,20 @@ count as one word; do not chain clauses to stay under it).
 
 ## 4. Names, capitalization, numbers
 
-- Institution names per GLOSSARY exactly: az Országgyűlés, a Köztársasági
-  Elnök, az Alkotmánybíróság, a Kúria, az Állami Számvevőszék, az Alapvető
-  Jogok Biztosa, a Nemzeti Választási Bizottság, az Országos Bírói Tanács,
-  a Magyar Nemzeti Bank.
-- "this Constitution" → "ez az Alkotmány" (nagy A); "the State" (sovereign
-  capacity) → "az Állam"; "the People" → "a nemzet" (lowercase; GLOSSARY
-  convention, owner-settled 2026-06-11 — the capital-N "Nép" register was
-  rejected for its state-socialist echo; the civic sense is fixed by the
-  GLOSSARY definition; nép- statutory compounds like népszavazás are
-  unaffected).
+- Named bodies per GLOSSARY, capitalised: az Országgyűlés, a Kormány, az
+  Alkotmánybíróság, a Kúria, az Állami Számvevőszék, a Nemzeti Választási
+  Bizottság, az Országos Bírói Tanács, a Magyar Nemzeti Bank.
+- Offices are lower-case, as in the 1989 and 2011 texts and in Hungarian
+  orthography: a köztársasági elnök, a miniszterelnök, az Országgyűlés
+  elnöke, a legfőbb ügyész, az alapvető jogok biztosa; likewise az
+  ügyészség and az állam (owner decision 2026-11-10; the earlier capitals
+  read as translated English).
+- "this Constitution" → "ez az Alkotmány" (nagy A); "the State" → "az
+  állam"; "an objective of the State" → "államcél"; "the People" → "a
+  nemzet" (lowercase; GLOSSARY convention, owner-settled 2026-06-11 — the
+  capital-N "Nép" register was rejected for its state-socialist echo; the
+  civic sense is fixed by the GLOSSARY definition; nép- statutory compounds
+  like népszavazás and népakarat are unaffected).
 - "cardinal Act" → "sarkalatos törvény"; "ordinary law" → "törvény";
   "transitional constitutional Act" → "átmeneti alkotmányerejű törvény".
 - Spelled-out numbers follow the English original's practice (egyszázkilencvenkilenc
@@ -105,7 +109,8 @@ nem ütközik a normatív pontossággal (az igeközpontúság ott is jót tesz).
 
 **Mondat:**
 
-- Egy mondat egy gondolat. 15–20 szó fölött bontsd; legfeljebb két
+- Minden mondatban van ige: a töredék („Tizenöt bíró, kilenc évre.”) nem
+  rövid mondat, hanem hiányos. Egy mondat egy gondolat. 15–20 szó fölött bontsd; legfeljebb két
   tagmondat, a harmadikhoz erős indok kell.
 - Cselekvő szerkezet. A „kerül"-körülírás tilos: „kifizetésre kerül" →
   „kifizetik"; a cselekvő megnevezése nem udvariatlanság, hanem
@@ -132,3 +137,6 @@ nem ütközik a normatív pontossággal (az igeközpontúság ott is jót tesz).
 - Idegen szó helyett magyar, ha van bevett („alkalmazás", nem
   „applikáció"); a meghonosodott kivétel („fájl").
 - A kétértelmű szót kerüld („szignifikáns": a laikus „nagyot" ért).
+- „Választás" ebben a projektben csak szavazást jelent; a „choice" magyarul
+  döntés vagy megoldás. Tükörfordított képet ne használj („zsebre teszi a
+  törvényt", „ketyeg az óra", „elakadásoldó"): mondd ki, mi történik.

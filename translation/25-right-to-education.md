@@ -1,7 +1,7 @@
 ---
 article: 25
 title: Right to education
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 primary_sources:
   - country: DE
     article: 7
@@ -9,13 +9,25 @@ primary_sources:
   - country: PT
     article: 73-77
     why: comprehensive but not prescriptive
+  - country: NO
+    article: "109"
+    why: "equal opportunities to higher education on the basis of qualifications"
+  - country: FI
+    article: "16"
+    why: "equal opportunity according to ability; freedom of science, the arts and higher education"
+  - country: PL
+    article: "48(1)"
+    why: "parents' right to rear their children according to their convictions"
+  - country: HU
+    article: "X(2) (2011 Fundamental Law); 70/G (1989 Constitution)"
+    why: "the State does not decide questions of scientific truth"
 hungarian_baseline_used: full
 durability: EDUCATE 96% EUw anchor-grade, near-immovable (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 25. cikk — Az oktatáshoz való jog
@@ -24,7 +36,18 @@ translation_status: hu-v2
 
 (2) Az alapfokú oktatás ingyenes és kötelező.
 
-(3) Az Állam megteremti a középfokú és a felsőfokú oktatáshoz való hozzáférés
-feltételeit. A felsőfokú oktatáshoz való hozzáférés a képességeken alapul.
+(3) Az állam által fenntartott felsőoktatásban mindenkinek képességei szerint
+egyenlő esélye van a felvételre.
 
-(4) Az akadémiai szabadság és a tudományos kutatás szabadsága biztosított.
+(4) A szülőknek joguk van megválasztani a gyermeküknek adandó nevelést és
+oktatást. Iskola a törvényben meghatározott feltételek szerint szabadon
+alapítható. Az állam minden iskolában ellenőrzi a törvényben előírt
+követelmények teljesülését.
+
+(5) A tudomány, a művészet és a tanítás szabadsága biztosított. Tudományos
+igazság kérdésében az állam nem dönthet; a tudományos kutatások értékelésére
+kizárólag a tudomány művelői jogosultak.
+
+(6) Államcél, hogy a közép- és a felsőfokú oktatás nyitva álljon mindenki
+előtt, aki arra képes, és hogy a tudomány és a kultúra gyarapodjék, és
+mindenkinek hozzáférhető legyen.

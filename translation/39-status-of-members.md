@@ -13,9 +13,9 @@ hungarian_baseline_used: full
 durability: IMMUNITY=2 100% EUw (HU alone coded absolute); 5/6 waiver threshold uncoded safeguard (topic 05)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 39. cikk — Az országgyűlési képviselők jogállása
@@ -27,7 +27,7 @@ véleménye miatt. E mentesség a megbízatás megszűnése után is fennmarad.
 (2) Képviselő ellen büntetőeljárás csak az Országgyűlés hozzájárulásával
 indítható, kivéve, ha a képviselőt bűncselekmény elkövetésén tetten érik.
 
-(3) Az Országgyűlés e hozzájárulást csak a szavazó képviselők öthatodának
+(3) Az Országgyűlés e hozzájárulást csak a szavazó képviselők kétharmadának
 szavazatával adhatja meg.
 
 (4) Senki sem akadályozható meg abban, hogy képviselői megbízatást vállaljon

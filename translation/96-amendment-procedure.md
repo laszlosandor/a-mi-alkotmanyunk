@@ -16,14 +16,14 @@ hungarian_baseline_used: partial
 durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
 references_articles: [38, 42, 43, 88, 97]
 referenced_by_articles: [69]
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v3
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v4
 ---
 
 ## 96. cikk — Az alkotmánymódosítás kezdeményezése és eljárása
 
-(1) Az Alkotmány módosítását kezdeményezheti a Köztársasági Elnök, a Kormány
+(1) Az Alkotmány módosítását kezdeményezheti a köztársasági elnök, a Kormány
 vagy az országgyűlési képviselők egyötöde.
 
 (2) A módosítást az Országgyűlés az összes képviselő kétharmadának
@@ -49,11 +49,11 @@ szerinti jóváhagyást megállapító végleges népszavazási eredmény
 közzétételével kezdődik. Egyébként a második olvasatban történő
 elfogadástól számítandó.
 
-(7) A Köztársasági Elnök a módosítást nem küldheti
-vissza az Országgyűlésnek. A 42. cikk szerinti indítványozási jogok és
-határidők, kihirdetési határidők és az Országgyűlés Elnökének kötelezettsége
-alkalmazandók. A vizsgálat az alkotmánymódosítás alkotmányos eljárásának
-és a 97. cikknek való megfelelésre terjed ki.
+(7) A köztársasági elnök a módosítást nem küldheti vissza az Országgyűlésnek,
+de megküldheti az Alkotmánybíróságnak. A 42. cikk szerinti határidők és az
+Országgyűlés elnökének kötelezettsége alkalmazandók. A vizsgálat az
+alkotmánymódosítás alkotmányos eljárásának és a 97. cikknek való megfelelésre
+terjed ki.
 
 (8) Az e követelményeket sértőnek talált módosítás nem hirdethető ki.
 Bármely javított javaslat esetén meg kell ismételni az e cikk szerinti

@@ -18,9 +18,9 @@ translated_from: draft-v1
 translation_status: hu-v2
 ---
 
-## 50. cikk — A Köztársasági Elnök hatáskörei és feladatai
+## 50. cikk — A köztársasági elnök hatáskörei és feladatai
 
-(1) A Köztársasági Elnök:
+(1) A köztársasági elnök:
 
 (a) kihirdeti a törvényeket, és a 42. cikk szerint visszaküldheti vagy az
 Alkotmánybíróságnak megküldheti azokat;
@@ -42,5 +42,5 @@ kegyelmezés jogát;
 (h) gyakorolja az Alkotmányban ráruházott további hatásköröket, ideértve
 azokat, amelyek a 88. cikk szerint különleges jogrend idején illetik meg.
 
-(2) A Köztársasági Elnök intézkedései az 51. cikk szerint ellenjegyzéshez
+(2) A köztársasági elnök intézkedései az 51. cikk szerint ellenjegyzéshez
 kötöttek.

@@ -12,20 +12,20 @@ primary_sources:
     why: qualified majority requirement
 hungarian_baseline_used: partial
 durability: 9-year term is the EU norm (43% EUw; the 12-year shell was a 2011 HU innovation at 5%); the 2/3, staggering, and gate are uncoded load-bearing safeguards (topic 07)
-references_articles: []
+references_articles: [86]
 referenced_by_articles: [101]
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v3
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v4
 ---
 
 ## 67. cikk — Az alkotmánybírák megválasztása és megbízatási ideje
 
 (1) Az alkotmánybírákat az Országgyűlés választja, az összes képviselő
-kétharmadának szavazatával.
+kétharmadának szavazatával, a 86. cikk szerint.
 
 (2) Az Országgyűlés minden alkotmánybírót azok közül a jelöltek közül választ
-meg, akiket erre a tisztségre olyan jelölő testület állít, amelyben a bírák
+meg, akiket erre a tisztségre olyan jelölőtestület állít, amelyben a bírák
 által maguk közül választott bírák alkotják a többséget. Az Országgyűlés nem
 választhat meg olyan személyt, akit nem így jelöltek. A jelölési eljárást
 törvény határozza meg.
@@ -39,15 +39,3 @@ le. A késedelmes választás vagy a korábbi alkotmánybíró hivatalban marad�
 nem változtatja meg a megújulás időpontját.
 
 (5) Alkotmánybíróvá csak kiemelkedő tekintélyű jogász választható.
-
-(6) Az alkotmánybíró a megbízatási ideje lejárta után az utód hivatalba
-lépéséig hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. Ha a
-megbízatás lejártától vagy a korábbi megüresedéstől számított egy éven belül
-nem választanak utódot, az utód hivatalba lépéséig a megválasztáshoz az összes
-országgyűlési képviselő háromötödének szavazata szükséges. Az alkotmánybíró
-hivatalban maradása nem halasztja el az egyéves időszakot.
-
-(7) A törvény biztosítja a jelölést a megbízatás lejárta előtt, korábbi
-megüresedés esetén pedig harminc napon belül, valamint a legfeljebb
-harmincnaponként megismételt szavazást az utód megválasztásáig. A szükséges
-többség háromötöd alá nem csökkenthető.

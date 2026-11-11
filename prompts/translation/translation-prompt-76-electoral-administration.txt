@@ -12,12 +12,12 @@ Translate **Article 76 (Electoral administration and constituency delimitation)*
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 76")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v3)
+5. The English original, embedded below (status: draft-v4)
 
 ### Output
 
 `translation/76-electoral-administration.md` — frontmatter copied from the original plus
-`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v4` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-76): translate Electoral administration and constituency delimitation`.
 
@@ -36,23 +36,23 @@ English structure exactly (same paragraphs, same items). Commit:
 | English | Hungarian |
 |---|---|
 | Hungary | Magyarország |
-| the State | az Állam |
+| the State | az állam |
 | the People | a nemzet |
 | this Constitution | ez az Alkotmány |
 | the Republic | a Köztársaság |
 | the Government | a Kormány |
 | the National Assembly | az Országgyűlés |
-| the President of the Republic | a Köztársasági Elnök |
-| the Prime Minister | a Miniszterelnök |
+| the President of the Republic | a köztársasági elnök |
+| the Prime Minister | a miniszterelnök |
 | Minister | miniszter |
 | the Constitutional Court | az Alkotmánybíróság |
 | justice | alkotmánybíró |
 | the Curia | a Kúria |
-| the Public Prosecution Service | az Ügyészség |
-| the Prosecutor General | a Legfőbb Ügyész |
+| the Public Prosecution Service | az ügyészség |
+| the Prosecutor General | a legfőbb ügyész |
 | the National Bank of Hungary | a Magyar Nemzeti Bank |
 | the State Audit Office | az Állami Számvevőszék |
-| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the Commissioner for Fundamental Rights | az alapvető jogok biztosa |
 | the National Council of the Judiciary | az Országos Bírói Tanács |
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
@@ -66,9 +66,9 @@ English structure exactly (same paragraphs, same items). Commit:
 | referendum | népszavazás |
 | legislative initiative | törvénykezdeményezés |
 | local self-government | helyi önkormányzat |
-| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| Speaker of the National Assembly | az Országgyűlés elnöke |
 | nationalities living in Hungary | a Magyarországon élő nemzetiségek |
-| municipality | település |
+| municipality | község vagy város; önkormányzata a községi vagy városi önkormányzat |
 | county | megye |
 | Boundary Commission | Választókerületi Bizottság |
 | registered voter | választópolgár |
@@ -76,6 +76,8 @@ English structure exactly (same paragraphs, same items). Commit:
 | general election | általános választás |
 | national assets | nemzeti vagyon |
 | promulgation | kihirdetés |
+| objective of the State | államcél |
+| nominating body | jelölőtestület |
 | proclamation | kihirdetési nyilatkozat |
 
 ---
@@ -102,16 +104,16 @@ hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
 references_articles: [38]
 referenced_by_articles: [43]
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 76 — Electoral administration and constituency delimitation
 
 (1) Elections and referenda are administered by an independent National Election Commission. Its composition guarantees its independence from political authorities, as set out in a cardinal Act.
 
-(2) Constituency boundaries are drawn by an independent Boundary Commission established under the same cardinal Act.
+(2) Where the electoral system uses constituencies, their boundaries are drawn by an independent Boundary Commission established under the same cardinal Act.
 
-(3) Constituencies are drawn on the basis of equality of the population represented and of territorial coherence.
+(3) Constituencies are drawn, and seats are allotted among them, on the basis of equality of the population represented and of territorial coherence.
 
 (4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act.
 

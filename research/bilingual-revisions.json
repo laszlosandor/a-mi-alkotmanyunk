@@ -56,6 +56,22 @@
             "source_sha256": "53154889df3cf47945918eab86091b8362e7f4d828a1c03f36bf4b7e16f993f7",
             "body_sha256": "32af65137cf93c93192d66ff44c5de3f0acfc1df3b96ef7855bdb58672dfe41e"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/01-state-and-its-form.md",
+            "source_sha256": "41354ce2082510ebd97ad8cc112ee907cbc7176851e89d4f16e4f49221c6ff57",
+            "body_sha256": "dadd3d1d5cbaade6ecdb21d172b58a161b18cc4584ccf42f06cbc0c5e22c44ff"
+          },
+          "hu": {
+            "path": "translation/01-state-and-its-form.md",
+            "source_sha256": "6dee2607138e193fc1ab1cd71c3c5ba7d9dba0722f8b402b597820e17cfdd8ca",
+            "body_sha256": "b47649be03b5190314d328bc8960b0c09adb033ba83621af186ec3938b7daeae"
+          }
         }
       ]
     },
@@ -144,6 +160,22 @@
             "source_sha256": "a554addea6dc80d74e4ec6d80c66b7a01930552ee8dd138c43eb6c63c30313c5",
             "body_sha256": "dbb3b06e54484c43f13c589556f894384a6e80173dfbb692f6ad345206b0fd75"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "f08fc461b418d0f751aa3507879ac8cdc834b47b94af5c8cc10585976471ef13",
+            "body_sha256": "b3cd5c54490d9db2370ee00183944c7ddd4788c20b0af0ab3f0e20098f909f16"
+          },
+          "hu": {
+            "path": "translation/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "756d7d24265326777d6d0969f12ee7e6789c6055aa2c149742267ff105070abe",
+            "body_sha256": "ce396be3d424e217da1df3385bab3fb30255bc94010f91d432679a84f6160686"
+          }
         }
       ]
     },
@@ -215,6 +247,22 @@
             "path": "translation/05-official-language.md",
             "source_sha256": "3bc2b718345cc6359e2e6c7eb9b1323b64f2efcc41a0851e7ceac1469efc77f1",
             "body_sha256": "db9cfc3bdd00924a8821b88199e30a759f1beb2fe92eefd0c6206c89cd8422d6"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/05-official-language.md",
+            "source_sha256": "808004325bfc77cef2f9d820e994dff8284a70c78bef7bc30d86a80bf7e94005",
+            "body_sha256": "b29cf40334d5c1220ca5e7e6a70d96bf2240341476a41090c5ca0352844b5c97"
+          },
+          "hu": {
+            "path": "translation/05-official-language.md",
+            "source_sha256": "ff85171f816e0f6698c06b2ead05cd5e267468bca9aadf3f3ebb2abd75f53f89",
+            "body_sha256": "288bc3bf19b763e26899081ca9d4dde49169cdbd8688553262edfe694e04ed74"
           }
         }
       ]
@@ -304,6 +352,22 @@
             "source_sha256": "facbc2edafe01fb6555011e5b75d3ccd5d494e96460fcde430a99584b12d4250",
             "body_sha256": "c09aecee5cd13eb0b9f19546787209e8a6b2c357feb3c87718d797e6437934c1"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/07-human-dignity.md",
+            "source_sha256": "568776ecab854911b1a1ba5e691e853688f34eb62e2643e0fa00518d1bc1fce4",
+            "body_sha256": "af37cdf9f0cb125dc8e1b793aeb678f67f7b1dfb15a313a4f9f759577362e5ab"
+          },
+          "hu": {
+            "path": "translation/07-human-dignity.md",
+            "source_sha256": "eaf9527f3206f51e703df2ee726f8f373bf1eac8266b976e6273ac7bba7aa913",
+            "body_sha256": "e669fbd0c55db71cbe98822a4dffbde4cac3b9e1acad94ea4c7191afffc2fb20"
+          }
         }
       ]
     },
@@ -339,6 +403,22 @@
             "path": "translation/08-equality-and-non-discrimination.md",
             "source_sha256": "5dcc7fd2983ff91b7b2e2c194a981a8c898d9aa81df03cfbd2ff43313c128364",
             "body_sha256": "686cf20138f2afe5e682abdc764882d2bc69321334db91ab914089c42d4a6050"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/08-equality-and-non-discrimination.md",
+            "source_sha256": "6af5300e876d08766a57b32a6e79985dbeebeb73c4f1b4b8ab29effe81725a8a",
+            "body_sha256": "079af77cefaa003225b0ef36ea2b2cac57c16bc579402cf99fbec1d46cc47138"
+          },
+          "hu": {
+            "path": "translation/08-equality-and-non-discrimination.md",
+            "source_sha256": "5364b2d23d41280cb34c4ef19b0a2971e2b33708056e404ab4970ced9032d50c",
+            "body_sha256": "ef5a312b45ad3e1d77dccea47f10f570517334cfbb634524edc189dd2d910b81"
           }
         }
       ]
@@ -412,6 +492,22 @@
             "source_sha256": "2c87dd63aeffb5cbdf4f1121bb9a1245bc39d5437c070a1f41933d59b67b5fc7",
             "body_sha256": "6d91f2d173b77bbe3aa6204b228403f0dac0205aac8da41aa45768eb20add528"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/10-personal-liberty.md",
+            "source_sha256": "40115465ebbcd58ac1ff21f012cf3dc3e76d9e9ef1610e600c33abaf948d99d0",
+            "body_sha256": "ca7e167ba124cb5d99753991764a42677ab3df5bccd617dd4636cc2da77f975d"
+          },
+          "hu": {
+            "path": "translation/10-personal-liberty.md",
+            "source_sha256": "eb80b6d4637ba111ef13020fe5b04a739eace4bb27818d66017ea1620ba180a0",
+            "body_sha256": "bdcd535844c386f2aa93839962a2ab7cf3830b08f2a58862c5601d4338df6769"
+          }
         }
       ]
     },
@@ -448,6 +544,22 @@
             "source_sha256": "fd080d971f397d90d8603b263e99f3fc21956de917dde9034a04814cdb553560",
             "body_sha256": "441abef127830fe9266e2a24ad04c1c1b639cd8799a97f3670398fbc4c175554"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/11-privacy-and-correspondence.md",
+            "source_sha256": "c2085a073688903801a096d570c16d87dd7df4b18d7839bdc1a70dcd576660ed",
+            "body_sha256": "48dca3b1868138ba3bc7d33d88b0bef03f52e84d104f577ca4e1c9ed6e1415b6"
+          },
+          "hu": {
+            "path": "translation/11-privacy-and-correspondence.md",
+            "source_sha256": "26c5c4a2662a77ff724358f6e58547042db7ff1716b8f6d59b9bf8d86f0bd1ff",
+            "body_sha256": "d420b5d2f55d7d878e243b705cb01903289c02bff6975d044e7f5e4b9be1849d"
+          }
         }
       ]
     },
@@ -483,6 +595,22 @@
             "path": "translation/12-data-protection.md",
             "source_sha256": "d9c2b058d0bbaf8030f94a93fdc9614795b89af4dc8275d270f0d0ac124a1e4a",
             "body_sha256": "f18b1c21e1ecad8815cba1f604147a14da7a02bd29ddaf9f6b72928a48137cd8"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/12-data-protection.md",
+            "source_sha256": "0b05a45fc4028bcf5c41bed1d33c96fcd29f89d4877cbcd2af937beb6d1e4017",
+            "body_sha256": "558721f9889ded6b4838745d5bde2d88bd7a54b8ce12a1243ca8c9a0408c65b4"
+          },
+          "hu": {
+            "path": "translation/12-data-protection.md",
+            "source_sha256": "441c85ff27ba7b46153afc7ea87dbc509e86ef523bfc73e0cf274fcbf0749fde",
+            "body_sha256": "0e04ca1e4b81c5e12c661e61cac20095a7134a178bcaa16ba1aedc2aa29fe702"
           }
         }
       ]
@@ -535,6 +663,22 @@
             "path": "translation/13-freedom-of-conscience-and-religion.md",
             "source_sha256": "d29593aab0557542b484de8f9848d9986cc02c93f175a7aebf22ce95fd3259e8",
             "body_sha256": "d9782efeafce4c24eeacd5f9a772ef843b4574d939b1cbf951732ff9ed6f2116"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "b25eddec1e197a287a5bf4d7cbf855ea4c84e72ac7af798681a27650ab998536",
+            "body_sha256": "b5428bc0bac61b22cd42f93ac6dc58ffad7e6394e377c8fd4fd6e28d89596cd3"
+          },
+          "hu": {
+            "path": "translation/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "9283419fbf6293c08a44d88c0f97866686e25b1d8be23dd2d7d5a698a401712e",
+            "body_sha256": "a2093258c13a1410106517195e07feccbf567521f04f649b1f53f6a718d70001"
           }
         }
       ]
@@ -660,6 +804,22 @@
             "source_sha256": "3964dc055f6e55ff78b927bfa4802a7d29553c0bc5d0c50c1c8d9aac5ac7a45b",
             "body_sha256": "2584414b62e658dd6c093f3d495fa348379ab5a50741295a9dd8536c4a26a439"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/16-freedom-of-association.md",
+            "source_sha256": "f7068261c9689fce234da4a91f57c74addfe76102d747d4614b21cb4e029ab81",
+            "body_sha256": "68cb8debe620cb0e30264350d3b5576273e6538c7dfb16eaeea7a51773ed6990"
+          },
+          "hu": {
+            "path": "translation/16-freedom-of-association.md",
+            "source_sha256": "1062486d5d1e027cdc9e6fa29ba0c34565e641e9da43b4026fd07f2c5099ef27",
+            "body_sha256": "d1a05e30f63923decb78b0121b79487c6001c8d5e4fef381904e922c4f0fccf8"
+          }
         }
       ]
     },
@@ -748,6 +908,22 @@
             "source_sha256": "80426d6d5dcd86e0201ce895e9145f6f428cab40687322a4ca2d5641647bfe8e",
             "body_sha256": "e8f2bac214df0446bd0bff484e5024e4d711ce6d9e18a6c2ff511e47a5742d10"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/18-right-to-property.md",
+            "source_sha256": "5cae70eca53bf1bfc493a8ba8e6680e714533bddf3a23097dd2181c2d65c0d36",
+            "body_sha256": "54f6baa36a59d50ad2c00f528bc6bc33f5c7ee84c7bc6dcf2d7c16ef216dff0c"
+          },
+          "hu": {
+            "path": "translation/18-right-to-property.md",
+            "source_sha256": "dc98f4705a9ea60214a60c47b41583ee5a9dc253e669181244aec941fc970238",
+            "body_sha256": "6a9f372acc76147727d691609879f69fcbdf91515f24f9f634550304049d0fb8"
+          }
         }
       ]
     },
@@ -783,6 +959,22 @@
             "path": "translation/19-freedom-of-occupation-and-enterprise.md",
             "source_sha256": "a631cfca09e8a8be7fef3fcb7098a793395d411302f0e348c2df138ff6f110cd",
             "body_sha256": "a4757e3ebb7daf2de55bb7f56f7a4f43328c130a1bcbee99436ebc4c6879b3d5"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "ca129fd5674f5777c14c1b3e845116a73a1d081cade16ce2078085d5f817ac72",
+            "body_sha256": "762ae931e1d715d2f491ddc2f023d74b7eb2632128b3441fc16e1c9a727a79cf"
+          },
+          "hu": {
+            "path": "translation/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "1acea11b7f0fbf4fec5a7c6bcd1b22762d25475a3bee25f264a991a05f447ec9",
+            "body_sha256": "7bc96b40f10a147aa0834633db98081f815571bccacc49de1f963bc62a8d78d3"
           }
         }
       ]
@@ -836,6 +1028,22 @@
             "source_sha256": "87a76d0084f7537717b86c12ac4c528939cc0978b7eafc7644c65e5be1909318",
             "body_sha256": "5b5ba16af88a5bed66cd974c0545b53d692097c529318922575dba99dc1ef419"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/20-fair-trial.md",
+            "source_sha256": "9b72b85890899198fcc2f099a74dead6f1468d7d8c961ed790c925b4093a3d06",
+            "body_sha256": "d143dbc24a8f3f6cb2b6731b2079353ed5c359423abc92440c9939c081951f41"
+          },
+          "hu": {
+            "path": "translation/20-fair-trial.md",
+            "source_sha256": "db891d7dd44657fe5c045bceea0d9d7e6649b51666112abed974e9e207f7d2ad",
+            "body_sha256": "3f851ea340cacaa8fd4292c869e4ebf71850e1ff0c3a0eae297b1af305bb0c00"
+          }
         }
       ]
     },
@@ -871,6 +1079,22 @@
             "path": "translation/21-legality-in-criminal-matters.md",
             "source_sha256": "013597084b4e896235c380e5934dd27dc741049c9ec29ca2d8e741556a3d68a3",
             "body_sha256": "a3e70130df3c58813be392fa75b075ccb8f7c57bd52a871f52fbb3918421c827"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/21-legality-in-criminal-matters.md",
+            "source_sha256": "00b7a634d511ee9f50de1fdd4c0b74393dc19e5dd3e5eec56bc7d7d5e2a1b162",
+            "body_sha256": "aec45456f33d23407b100a033b6de05ede933dcce21e39993c76e3588e658652"
+          },
+          "hu": {
+            "path": "translation/21-legality-in-criminal-matters.md",
+            "source_sha256": "08d5b1733a3041e3cf1a15c3867574513547dfd057d012ad5024655b1f1ebbbf",
+            "body_sha256": "b17273ade4242b495668b89a78e2bbb886ee59444a839b01c1b8973360acc4d6"
           }
         }
       ]
@@ -944,6 +1168,22 @@
             "source_sha256": "66a0f78ddabd31d490df3c43671fed2a902a02b097b305e13cca9a8a2a611291",
             "body_sha256": "4f5bfb2b2f1bbc6fe52d84be8513cf9f975cf304cf63726e3172eac045b3e168"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/23-petition-and-good-administration.md",
+            "source_sha256": "af5c567e11c991bef0693399610150616f817d0bc4ddc951a001ac7a7d897b49",
+            "body_sha256": "55fe46ac0760fb4c875cc44b7ca8cb2e5916fe3cfef515e37a2e1eae559384cd"
+          },
+          "hu": {
+            "path": "translation/23-petition-and-good-administration.md",
+            "source_sha256": "32e3f1c4c3e2235d465a7db6b90bb8efcc69fa3b4c0cf3cb193ad0fe31df9bd5",
+            "body_sha256": "2c3038969d1d057befe0d352725b3b3cf375fda9ff65afd19a66b3c7c9823832"
+          }
         }
       ]
     },
@@ -996,6 +1236,22 @@
             "source_sha256": "0ebf6d816ab164b9e3f4acacb9280266e126727edff66a25d466cedbdde931e1",
             "body_sha256": "bf1a6fb843140fe3f0b0fe39f9ae7586daadb375728cf8737fa5ec48c5f77eaa"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/24-general-limitations.md",
+            "source_sha256": "db0da7ee820b3c3a1690f7f561327b34918f98fb8cf07f3443400a7e89ce44ed",
+            "body_sha256": "633b387f90fa9fd4a5e1e6eff01ee5f31ce23b2425fc55c34afb974eddb5ffd8"
+          },
+          "hu": {
+            "path": "translation/24-general-limitations.md",
+            "source_sha256": "e7913f455558b7a5c67660aebc0b252bd9354c8abde5e9307fce0032d855b307",
+            "body_sha256": "67bfd4c7a2240ecb7f967dfa24b3d84a88925e9578dc4e981d3e49aec08e849d"
+          }
         }
       ]
     },
@@ -1015,6 +1271,22 @@
             "path": "translation/25-right-to-education.md",
             "source_sha256": "e55863d12df613667d76f051fe4d5eb3ff4913b25cfb47ecd9647885db209a4d",
             "body_sha256": "91b0e360190647335013889827462e1bee061f4f83addf28c4cc625aaae0b687"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/25-right-to-education.md",
+            "source_sha256": "0465fa65a49b6c108327f3dcffb8a869154d3a6600a53f09b87d5c348244e6ab",
+            "body_sha256": "8f812a6e059762b0fcb22187dab3da20929c024a3041d45ab751d7788915bc89"
+          },
+          "hu": {
+            "path": "translation/25-right-to-education.md",
+            "source_sha256": "458437c466f13418622999e25d96ee2d9b418190cf9e3c5b151357e537b55b3b",
+            "body_sha256": "518afb06a521fae75d8820f5daf631d8a36f50e643fe2e914444b05a5846d42f"
           }
         }
       ]
@@ -1051,6 +1323,22 @@
             "path": "translation/26-right-to-health.md",
             "source_sha256": "9afc5b88471bd845f8740cc00d98efd3227728ba668061789431cf175814d0b1",
             "body_sha256": "b18e982b518b3c8d356a9e1825811a54fce9cccd8afbdb3f10f5b84b55c636f8"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/26-right-to-health.md",
+            "source_sha256": "321356e911fb985241b5a7323ee817200cff2bf0891f06a64019b19d0fa17d3a",
+            "body_sha256": "fc3a493a92272ac7bfde338aa20e841c177f73c0d96bec521e8457a242bd5fdf"
+          },
+          "hu": {
+            "path": "translation/26-right-to-health.md",
+            "source_sha256": "8403f03779800b695ab7274f33a8aceef14b1cb9bb6ac0797f4d2ad1fe63496e",
+            "body_sha256": "cf14dfd22631a6c417e5749b1f78f1c63da39bf8c943e4aee9ddc999581bc0ea"
           }
         }
       ]
@@ -1104,6 +1392,22 @@
             "source_sha256": "a9e1844e374138f2692bdd80080ccde667f79792b8622b7fe08928af0e23e54c",
             "body_sha256": "5fd99663004870a69ec611fb0213a8b313151c17cfb7da6b0b68be85a1365c40"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/27-right-to-work.md",
+            "source_sha256": "55c140b7bebe1d9c3a46853e4712f257df50c7a9c9819368226be63b87491016",
+            "body_sha256": "b451e5dcea1e7299078d767abfff978462bc150a7e7bb73e9b82d7087cb471f2"
+          },
+          "hu": {
+            "path": "translation/27-right-to-work.md",
+            "source_sha256": "bc8cd44ba4652b9d0685be3328d08682bf7ee3363079e809784633f1e0445825",
+            "body_sha256": "930698a6dfc76ef4a4c19b089412d4b15dce4ac636ab88b07c65a3e35d11cc17"
+          }
         }
       ]
     },
@@ -1139,6 +1443,22 @@
             "path": "translation/28-right-to-social-security.md",
             "source_sha256": "6b88dcb889ade02b073d34838985a8928513e005280112bf435831278d6a80f5",
             "body_sha256": "14f7bd2328a8217aa0885cf05331f210a251f17a7e66cc9badbd991eb132de0c"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/28-right-to-social-security.md",
+            "source_sha256": "400077fb7aea1ba929561c1a10d3aff4c1c6afa7d1e6291dd4a35bc37a22ea68",
+            "body_sha256": "653ae5cec9182d7bcea3313608070329bb3e52d80396af03e269b90c11269d6a"
+          },
+          "hu": {
+            "path": "translation/28-right-to-social-security.md",
+            "source_sha256": "bfbfcfa499ca8680a6b29f244edd748071af8b68592020052074657e7d41f958",
+            "body_sha256": "1835ecd2ed9aba700ef9d8bb0deb8512a2e26fce656ac62cf6dda47e9ed80339"
           }
         }
       ]
@@ -1192,6 +1512,22 @@
             "source_sha256": "9f227f63a615cbc84ee30a372c799074afd68e989d637a9d7366188c37c08d2f",
             "body_sha256": "fc0e05b2df1f5bd084d8abb311ab1977e52322a5efeee6f3019769d62b1593a3"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/29-family-and-parenthood.md",
+            "source_sha256": "9c7cb9d3ad6cb4d0030f5be3c510be79a81132333b7f37b72b14b161507799f9",
+            "body_sha256": "96abb1f2f0f4867da12876ba8b54153bf9ade7234e259a9b7aa6cf93b8a5e59d"
+          },
+          "hu": {
+            "path": "translation/29-family-and-parenthood.md",
+            "source_sha256": "ecb877346c33351fecd50aa9ac21b5507c2c04e18a0658f9ce64a433093ba002",
+            "body_sha256": "f7c1ec1549a73b062ee378045fb043b9575feb7b98c535795db8a7489b9a8b5e"
+          }
         }
       ]
     },
@@ -1227,6 +1563,22 @@
             "path": "translation/30-rights-of-the-child.md",
             "source_sha256": "75a53b4e75b5b99c417204b1be69f5054124de152aadb21f4e350db9ce797f29",
             "body_sha256": "cfe098b13c9e043eff1606a4a4355ddd2b9ad213df8e9c6cd6f04ad8598bf90f"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/30-rights-of-the-child.md",
+            "source_sha256": "f4422b63aeaa369c500fd4171f0c6730b17433282ea6319e4e1eb110efe1d4dc",
+            "body_sha256": "d502f43a254890726f95256bc2bb36a5dcb7f3e84c9031ff280935951addc0dd"
+          },
+          "hu": {
+            "path": "translation/30-rights-of-the-child.md",
+            "source_sha256": "eb5f1f73f3ff8cdb6f2d868b51648fe3c3b0de4acf2bdba0bd23df4f0ae6ef3f",
+            "body_sha256": "96cd3b02db6a45e4fce296d449f1398df785cface5ed8459fe7633b6d9ed6651"
           }
         }
       ]
@@ -1264,6 +1616,22 @@
             "source_sha256": "658c53407a41ba3e8116175f0c7a3fdba2c13a0b0efda9ceb404e3dc851e4b5e",
             "body_sha256": "9bbf5096b5e17e2f7cebebf2658f27a17fe357b5c0222fa3d9d4ff9519b5f2e8"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "3670eda73d20dabefa7abeacddb50ebf29af05fc4e518a39878a2e851b989fa9",
+            "body_sha256": "1815da83882268adfa4d9d440705cd2728b40618d9f375ccbfb938402455b518"
+          },
+          "hu": {
+            "path": "translation/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "a38008bc5029edc9a1dfeec9aede12a8a3157483fa0a1b2c198eb4778e0fd3b6",
+            "body_sha256": "23b81afb720cf6a2918cb22c69f2572a81a5aeea903b3f3e062c6cfdbaef9dae"
+          }
         }
       ]
     },
@@ -1283,6 +1651,22 @@
             "path": "translation/32-environment.md",
             "source_sha256": "247979892e1c20d4a57cfe59b520b46dda50e2ad256810455f9d10400e06b0cc",
             "body_sha256": "04834015e3c0f4f32c5d848c0fbd7f0aadacb5f59615883345f5b08162191910"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/32-environment.md",
+            "source_sha256": "386918c0c787e1a9075d5ca9b900b13301da2d1a78b385851d61fa1866970a26",
+            "body_sha256": "66307507ef808b44e520b8556e0a00435c468a6e5a5d9ed1ae419f126b3af5f3"
+          },
+          "hu": {
+            "path": "translation/32-environment.md",
+            "source_sha256": "a0019002d81f8be89bbfd72703ed344598c033f5c87924558493aeddd1d1a335",
+            "body_sha256": "49d706ae171babfeb52cf93f812d22575b1808d39dc4886e8d2baa05fe47e32c"
           }
         }
       ]
@@ -1428,6 +1812,22 @@
             "source_sha256": "5228e0b3a7c4d74fc303714e52d3d5a31268dd218a0d62d5db3cd42eca4197de",
             "body_sha256": "9bf22faa3d1f8b7c79b97e2a49c15ce053b1a8a37eda970bcd9ccf6f09217ad5"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/36-civic-duties.md",
+            "source_sha256": "49741a5985c141e53c3a811bd424eb40463fb081056df390c0865cee6487f508",
+            "body_sha256": "4c0c4354bf018aea3c2f4cda6b88cc5fff50778021b4c24b101edf100203b302"
+          },
+          "hu": {
+            "path": "translation/36-civic-duties.md",
+            "source_sha256": "e1b15e62cf81a7cfec954a648241c678c5011e6dfb895647ad3e57f009eabc78",
+            "body_sha256": "df2951c5e7d73c9aa4fe84f4a72f32b493d2f3b28e849d024612730c6be12487"
+          }
         }
       ]
     },
@@ -1552,6 +1952,22 @@
             "source_sha256": "0c08992a995f1ff90bdecf9b1f930e9411c4ccccb55e86ef2e5b5bf06e322261",
             "body_sha256": "b4a7b7d6490486773f3a93cbafe2827479cfb57841acea2090a58d6547b14a74"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/39-status-of-members.md",
+            "source_sha256": "81cf2f48b1d8ee4c0eebaaa5e93bf41c1a5a6a244ab829018cc49388c31991d9",
+            "body_sha256": "0987b621d32ad83f324b5a04b2921f2c15aaa62d6eaee5b0af27f69d0cbb11c3"
+          },
+          "hu": {
+            "path": "translation/39-status-of-members.md",
+            "source_sha256": "537a0c808ac55751a070a491bc2e3c29575840d85f19b6060f2029f3141349d4",
+            "body_sha256": "0a676e42b50a606f069967a87e457a5b04331f28cc6c9e7ed4d551d4e678bae8"
+          }
         }
       ]
     },
@@ -1587,6 +2003,22 @@
             "path": "translation/40-assembly-sessions-and-rules.md",
             "source_sha256": "985d4534a3508c72cfaa213b9c30a92ccdf8002a3eb36521884c6b7c3ea93d29",
             "body_sha256": "e5dd15ad6b55547536fa5ec0d312616be528d6ef7e6bd7c25896c05223b35ddc"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/40-assembly-sessions-and-rules.md",
+            "source_sha256": "5e74bbbc0d78ccb6a99cfa14ff16156ed6a74cab670b0767d4ff58632e2513bf",
+            "body_sha256": "37b0ae001334318822028fcf1d30c2ac42f82977555a4961aeb82221bdd3a2bc"
+          },
+          "hu": {
+            "path": "translation/40-assembly-sessions-and-rules.md",
+            "source_sha256": "54cb24ef5ab6ba9ddbc7845d634df212d32c064f8a95fce91c65776ab4211ce0",
+            "body_sha256": "a3386911a34514283a21439fd049cd01b18fce3ed5821010669c7592c05b06d6"
           }
         }
       ]
@@ -1692,6 +2124,22 @@
             "source_sha256": "c306514ed4cc8b24babb699fc053ca7c0067efef949e538446dc5e060c584bb6",
             "body_sha256": "062026ec71b07b2af71b696f8043b8c1d1d3ec5d54d697fdd0835835436b2d1d"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "2d40bd7ac88b2867a6bacf90f92afd74221aa41b2506df3824431568b23e13f4",
+            "body_sha256": "ddf2fca31ce05f7151e010d2aca78c43149467d64369f06f302d6f83bb617200"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "2d9ee75db2215be1a2baf8d39eb48d2b61a2db543a4a4409d687c14c236411bd",
+            "body_sha256": "9928ddcc77a162c31915246f31d38fe6609469bd6036251aa1d225d7bee5fa3f"
+          }
         }
       ]
     },
@@ -1764,6 +2212,22 @@
             "source_sha256": "cf4299a0480d86d944e93212897e2c3e3cdc28830fef7379e054fa12da04babc",
             "body_sha256": "4eca287b1e8e93294d630c2592eec48fe28644cc73b57cd72a755beca6f7b909"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/44-state-budget.md",
+            "source_sha256": "de1bc2d55874cb54582f46c1ff5fee70a5fda30330078335a4d7d5fbd7dc0184",
+            "body_sha256": "cf2c97ebae9d5c27aacba1082b496112124acd74f132d085274d12967c7874b3"
+          },
+          "hu": {
+            "path": "translation/44-state-budget.md",
+            "source_sha256": "82bb495b03ed638e741b9daf18e8544c3a18b83b18d2365d1f660f6f1b55ddf6",
+            "body_sha256": "a38698bf2b76b746a6423d14d798e11c886464cb485ea9fef9706f19a5de7c3d"
+          }
         }
       ]
     },
@@ -1800,6 +2264,22 @@
             "source_sha256": "dec5723526caf81dd7d6c8c4742bca54b529741e6983f59058f8cfe3ba264e8f",
             "body_sha256": "578c87c926600a1da5427dc8db3aa7afc4da87279755b6065d9336ac599f585e"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/45-ratification-of-treaties.md",
+            "source_sha256": "cf987072c9d3ce3fc3f570271a256b2a75b0b001f6d761df4b23ffddb93ebf6d",
+            "body_sha256": "58f041ab83f11c79412cad4fcbca2d73683086752386af3594a6f740d4d71568"
+          },
+          "hu": {
+            "path": "translation/45-ratification-of-treaties.md",
+            "source_sha256": "352fddc778cb8a7ea486f9d8703316dbde151f860dbdca78c2d11b6535ecaf92",
+            "body_sha256": "bb822aa0c6fde9188b79e28596310d00aa75d3891c0ac41d852fbed9d6238ccb"
+          }
         }
       ]
     },
@@ -1835,6 +2315,22 @@
             "path": "translation/46-oversight-of-executive.md",
             "source_sha256": "4293f958d1bf84d9478504715af263541c16b0866d0ac64be2553581e49bc433",
             "body_sha256": "82747b7d6dc431397e23dfd08a21573e18f55f5e890482153c4e3df2f425889d"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/46-oversight-of-executive.md",
+            "source_sha256": "c55a52b25ecf1025b23f177ddd0b34ea5279cfd948247ee5a49cf87ec5ee3f45",
+            "body_sha256": "d0bbebf1ed9371623841aed4ee7689fdbea624f199b29d0504d165d2a7f9bbad"
+          },
+          "hu": {
+            "path": "translation/46-oversight-of-executive.md",
+            "source_sha256": "0b8dcbfc6d86dffba622b2c241fba5e9398adf834ec5acac94ce30fb51e39c02",
+            "body_sha256": "eb9426b7917a2bf3a8abdbff0c938e8355ac08ca80c596a32e19e9534c760005"
           }
         }
       ]
@@ -1887,6 +2383,22 @@
             "path": "translation/47-dissolution.md",
             "source_sha256": "12ade3110e5b6992bc4ce7d315f8585bef401944ee7e52e2c3961d47285ea70c",
             "body_sha256": "f1fb0a3444e650e9e41f6b42614824aadabfc3142b595c779c323917907ea4d5"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/47-dissolution.md",
+            "source_sha256": "7416a38666ac3fe540d7e5a7f7e79af852d1e47b0d065d6e10d18beac241baff",
+            "body_sha256": "b80ab8929ad8dd46ce76231fa34f9b0a02f934fa810413c21b9a67c9c0dd8817"
+          },
+          "hu": {
+            "path": "translation/47-dissolution.md",
+            "source_sha256": "d3e5bdc139559f6bd58c8f7f2ddab57061648af871525b6438c521422b3bc7f4",
+            "body_sha256": "224c023ab4d657c087d69eee6a163dff0ab58d5d5bcdd7026693f6a8c44bce79"
           }
         }
       ]
@@ -1956,6 +2468,22 @@
             "source_sha256": "cf55be30ecc36a18e99c651dc12db03054f178605b0b15afd3bcbe9b424162c1",
             "body_sha256": "2d4ba248877b2344929a6708064dc7ec906de5151c9b93cdc720d89aea368b91"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/48-president-status-and-election.md",
+            "source_sha256": "1f7a671aceb63ba1ef74ece03aa11eda9a039e211e073192f1d49425c6fb13fe",
+            "body_sha256": "e94b9523410b14a3b503b3e8516e141b38912ec6109b3c312e774cbcfa1a4677"
+          },
+          "hu": {
+            "path": "translation/48-president-status-and-election.md",
+            "source_sha256": "eb806446da1a282051aa872c9afcedbf7eceb30a09f0ca0028e17c03dabad91c",
+            "body_sha256": "8a809f37739e1df41f82e9d672ea1394345388545266a82f62030cdcd7b7022b"
+          }
         }
       ]
     },
@@ -2008,6 +2536,22 @@
             "source_sha256": "ae8c45386fd42bab491636c57ffb520db83a98273c3cf02a99d64c8ab3c892cc",
             "body_sha256": "ce11e7ca15b14f790a10b1aa5e999dd427de59c4496b5d284cd73531ba3e4e7b"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/49-president-term-and-replacement.md",
+            "source_sha256": "ac466cb2455da255a9681f4d685985a7a5aa7e9147f5623339207705f4a907d1",
+            "body_sha256": "a2dfb1373333fc665a9e38e08ecad8a044f605c8edaa6b79012d4699f31ace34"
+          },
+          "hu": {
+            "path": "translation/49-president-term-and-replacement.md",
+            "source_sha256": "1e9932f74ee652717c32a1041cc029658cf6cb8bed1003d6bb0c146390afb4ac",
+            "body_sha256": "20ced48e6ea73eb3940598754c0caa4e8daf5e8bca9ba4840d6875f1047d5a71"
+          }
         }
       ]
     },
@@ -2044,6 +2588,22 @@
             "source_sha256": "327cac13d3f65801852c39e7d51c2d42e03e874001d04bab632cf477702cc105",
             "body_sha256": "8931d0df64b7c1f9aa40fe2ede8be7c44c7aae0bbafc6fcbadabab5744879cd5"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/50-president-powers.md",
+            "source_sha256": "c795e68c9111daf2b455abef1721cca84b288ccd434994579872558f98515081",
+            "body_sha256": "0a44f36adbf408dc675f885be12a4158c1ee275bf1bbbb81aef480bf29015309"
+          },
+          "hu": {
+            "path": "translation/50-president-powers.md",
+            "source_sha256": "34af9607b65de5ced0f49f8d7029e44f1a7f3d17796144326c1cb5a6d0233a76",
+            "body_sha256": "2d758f5038a4b62c61379e41db10bea76a7344ed79f73f718d1020b33274d638"
+          }
         }
       ]
     },
@@ -2079,6 +2639,22 @@
             "path": "translation/51-countersignature-and-accountability.md",
             "source_sha256": "9e5c706dd3271a47b9938ce2ae393354993b0ed8c86814670ceb7f84800f8483",
             "body_sha256": "712f7dffa5c13165a1e2711573d454910f618d8700e1d4cc25c286a66b0320a3"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/51-countersignature-and-accountability.md",
+            "source_sha256": "8d5bd90f478762fc9c9d0d2fabe4f2eb8cf1139458cabc7f5160cf0cecaf8031",
+            "body_sha256": "bb50f9bb641372d10b6ce3295394d486ccd754fa616d7b6203966aeb3997e1ac"
+          },
+          "hu": {
+            "path": "translation/51-countersignature-and-accountability.md",
+            "source_sha256": "a67f2ae0d097447c4c1d21fa0c6ec0c62e5b11bc5f490e64dbfee7f12b8c41c0",
+            "body_sha256": "70cfd07080e90e652b58884e3b093206f7b5a53b85dfaf5693f1808035217227"
           }
         }
       ]
@@ -2132,6 +2708,22 @@
             "source_sha256": "d01735f39cdaaa8658c87f54d009e83bf63bbe2ba39fbc9a521391c64a98b331",
             "body_sha256": "89de3ebbf2617612664438fa155144752fc64e1e0d8ae50603b1af5f8a59ae69"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/52-removal-and-incapacity.md",
+            "source_sha256": "d9dba15ed71475a7b8ab58c3b2bf5ed0fc996bfc77c9b2729efc70d494510fd1",
+            "body_sha256": "156c2dfabc4c9c4b5079912c4fae1154948e478ca0790044b9044bbef01085c3"
+          },
+          "hu": {
+            "path": "translation/52-removal-and-incapacity.md",
+            "source_sha256": "682576ab80a54c5c3a403502ffb60087d4ef30cfadba805bf1acb83e903df441",
+            "body_sha256": "2a7ddbe1289b8a8747c7d25f00d64b77e2d3dd3e06ee4267b151345c3db8118b"
+          }
         }
       ]
     },
@@ -2167,6 +2759,22 @@
             "path": "translation/53-government-status.md",
             "source_sha256": "5ac962aac784b5d77728aa6dfae2ddd52e2c786067a3734116db6541325abebe",
             "body_sha256": "e532390a98bcae2a1a5f831e07ee41429318fbbdc567ed78e4a06b2ea3fb11b9"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/53-government-status.md",
+            "source_sha256": "c26b939aec6a577220d36d65f693b16425ed0d0eb8d90acca98274b0e57136c1",
+            "body_sha256": "bec469ee4cae788f95b4a184c8ff94ac3a4fee19ff26e2ceaa4f8244acfd8a0c"
+          },
+          "hu": {
+            "path": "translation/53-government-status.md",
+            "source_sha256": "de1c97bf193430283c9d09d2eead67abdddf1306b60f7bf3ab7af926f197000a",
+            "body_sha256": "1c1fcf2cfb23cc5df89e84451f0b677c22518201432526bd4c1996a62b495e6a"
           }
         }
       ]
@@ -2236,6 +2844,22 @@
             "source_sha256": "4fd4877c58cf7ee21a586df8b049e4567c142e2b5cb865ef8525339fbeb4c9f2",
             "body_sha256": "0d872e34b6544b7e73ab11c9ba895f72b5d004b16c123e847454d6172dfb6e31"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/54-government-formation.md",
+            "source_sha256": "ef91ebd8ef2039190d96878898175fe6470078e580bcd3c5a435f97f43b84a15",
+            "body_sha256": "0faefe4bb5b4ea7f0af6eacf817e211edf8ec107d3ed1741e4ce56c3a744325b"
+          },
+          "hu": {
+            "path": "translation/54-government-formation.md",
+            "source_sha256": "22946b2019ced821e4bfd811c0df7647f4a20de747a969d23f382870f5f7f863",
+            "body_sha256": "cd1ae7b75765d41a20f014a0014fac3d67a6d11a225c87738cf19b56a47fbd83"
+          }
         }
       ]
     },
@@ -2271,6 +2895,22 @@
             "path": "translation/55-prime-minister.md",
             "source_sha256": "e42c61b8c5107c4b0e6310bb8f73ff8d50da4b8828f13ddbcc5abb656bebd10d",
             "body_sha256": "e0a29c55f433e955ff51bcb9516007bbe015b5857be00ced035bc1f40c9b341f"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/55-prime-minister.md",
+            "source_sha256": "6cae68055c5c2396d45a94b8840a0bd29497157c68f0431f3541eec0cb880f3e",
+            "body_sha256": "e78b15999acb1604a8758831ea972a537b04c85070aa50023e3f4cde09051143"
+          },
+          "hu": {
+            "path": "translation/55-prime-minister.md",
+            "source_sha256": "7ee8682672dbb3c538983f2672f36855d9bbee3a5f34ef62b56ca1b11204f11d",
+            "body_sha256": "76f9bce26a668545d334685d8ba0a06b7c0d4e5ca971ee8bd4aacbaecb776f30"
           }
         }
       ]
@@ -2376,6 +3016,22 @@
             "source_sha256": "28356b54d724aafe70ac6493c17ed7a60e5afddabfb616f16a111634dc45b066",
             "body_sha256": "80f31466ae6ff8e1860c276ec178f0f07e7707f408782cf419e9b5a25c0ecec6"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/57-constructive-no-confidence.md",
+            "source_sha256": "d132477e1caf147c55a25d098c6403c2caf6e45225e70de85f856c86fa84ef48",
+            "body_sha256": "784dd47374cc5f27be952ea79c53853c6d387e42173d6551cb841ca1f5b8afff"
+          },
+          "hu": {
+            "path": "translation/57-constructive-no-confidence.md",
+            "source_sha256": "2aa322e637449e269d6a7131451af34bbecd618fdba7443112ac5d56d1c2cc5f",
+            "body_sha256": "ea9a531a05b97bf5683487562ab8338bc403d304a8d70c06e0e80762f79b0090"
+          }
         }
       ]
     },
@@ -2411,6 +3067,22 @@
             "path": "translation/58-government-powers.md",
             "source_sha256": "48f60d3b5a0deeb40a06581169cad0bf35c5c2b35cb67b36a480f32f27c28ccc",
             "body_sha256": "6bda9a48a59516c69d0548bddfd71db9028677822e84959c62ae4f545c53a2ab"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/58-government-powers.md",
+            "source_sha256": "e807628bca07bfc5836f6b39bed442608e86d6625b3b0d317ce5baad9b3ba0a8",
+            "body_sha256": "afd5418008bab5c7c1c581d40355a8a6117fcc8308f7869aa69935e21ea41bea"
+          },
+          "hu": {
+            "path": "translation/58-government-powers.md",
+            "source_sha256": "369048948f57e97e340c9ff9bc79f35873608e67d252e3726f1efa4836c4b1f6",
+            "body_sha256": "6a47558b5d1ece5eef1e55d4be9d97a09716107979b3ec8b86030b7d77c9712b"
           }
         }
       ]
@@ -2624,6 +3296,22 @@
             "source_sha256": "970b3ac3c64e56270b851ac541c8bfa33e82ea127d09cc91dce460e35cb9001a",
             "body_sha256": "b55cf8c91cc832f976e94f6d90535ae56560ab791b4e3542b31e32f3985df16e"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/63-administration-of-judiciary.md",
+            "source_sha256": "e95ddd8672a67853e157ba06e765c149323fd217e61bb11882baf4bfeb610df0",
+            "body_sha256": "766d43bc7c04564bdf8296858f8919ccd467f5fed3997759bdfa8ae11fff696f"
+          },
+          "hu": {
+            "path": "translation/63-administration-of-judiciary.md",
+            "source_sha256": "4a21eef1d1b218dc0dcf9689677cfbd2f14088f90a20082c6292c31cd0ee46ea",
+            "body_sha256": "f5f109be01bf0cc1dfcf9d5f05196887555ef995d58fafd6ce05d55fb7b2822e"
+          }
         }
       ]
     },
@@ -2660,6 +3348,22 @@
             "source_sha256": "1fa01c5f7ead7ac44e3f2c0f8b9021e635713bd2e5944500f36f409a2b15391c",
             "body_sha256": "67a81c8fdb1fcaf25dbb8b6c5296b27130b6a2a4fdc4cf1241c37bed8f054854"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/64-public-prosecution.md",
+            "source_sha256": "76759ec9b8eebe4559aab5d980a54e8b7bd12eeccd4a13e4982f1ec0e0ad2882",
+            "body_sha256": "1fe01749bbbc163c8318242d741854fddc2d44d3fec9580ff4b1672222f1d416"
+          },
+          "hu": {
+            "path": "translation/64-public-prosecution.md",
+            "source_sha256": "297478733c24adb61ed39fc0bce2b74e3f10b61db50a4c2505dd833a005a247d",
+            "body_sha256": "538934742dfc81be7ca1456abbaec798922829930661199dc22a68ca0c9bb881"
+          }
         }
       ]
     },
@@ -2695,6 +3399,22 @@
             "path": "translation/65-legal-profession.md",
             "source_sha256": "eee5c7a4a8211edf9403807dc8386919a883b63ecb3da3889fb99c3a84966746",
             "body_sha256": "d3dc96203b034ee15402c1d7538570342e71b72542d5d4dd3e5b1d55763806fa"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/65-legal-profession.md",
+            "source_sha256": "753ff78679c6af55255789e030e5b64902da71b672c33b4bc3e92b7d8a65d31e",
+            "body_sha256": "417e71ed28fa1fefec3af5d00831ea67f48a903fe92868843b7234a7f8de3780"
+          },
+          "hu": {
+            "path": "translation/65-legal-profession.md",
+            "source_sha256": "7124555e45ef589efee7e6a3c041955e20492a30088cda83c68fe9d69fb447ca",
+            "body_sha256": "247a1c7d323098ca1416dc349f6929e327162f073033c85e9aa06a24fc5158b4"
           }
         }
       ]
@@ -2848,6 +3568,22 @@
             "source_sha256": "a1073006ef42d454e3165d20fb8583a04f7fc58352c26432ea08840e5c86f2f0",
             "body_sha256": "bc71703afae48c2fd27f3027264f747c9bde9e183fc8b00b734e84e3d89142d5"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/67-constitutional-court-election.md",
+            "source_sha256": "bf91ec29a5a26da54439840e737c4c69ba9a02700c7b753697c3d60b85ac0f16",
+            "body_sha256": "0d71e1e3bb2ebbc57a5f29bdd01aab3775a9d4ef926e19dabd5a676f8700f937"
+          },
+          "hu": {
+            "path": "translation/67-constitutional-court-election.md",
+            "source_sha256": "9b1cd38d7e5ce668dea1cc92e1810cd6066037be464d6604bb179ea71534b50d",
+            "body_sha256": "76d66e9e71ef5fa8d27ad5404d1740ee48c06d04dca05ca031260b00e69d3fe5"
+          }
         }
       ]
     },
@@ -2952,6 +3688,22 @@
             "source_sha256": "5b831f428c3e33e0bb51554d5dc0f76823ec9a6dba31a28bb31c61a94cdcea0c",
             "body_sha256": "e1ec2eac4c92df2a80b37926fe7e8062f8cbab4cec351944bfd64b36dd4e225e"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/69-constitutional-court-procedure.md",
+            "source_sha256": "0d4f40a3809e35fcb2e7ef27b30d8c78d9f898050e0da4433e6c425dd0649e16",
+            "body_sha256": "597f6a8a80e2d1043c533bd07b1de511cff6ac3c4db50c2d4026269c20b97e41"
+          },
+          "hu": {
+            "path": "translation/69-constitutional-court-procedure.md",
+            "source_sha256": "ce7e2af74bfc402b07c0ff5da0b68d1e3f1d9b7bf113d674d7de8264fa166e42",
+            "body_sha256": "122a6aff57af282411d303ecbff38f5c630a4ae3c80f827a8f93dac9df1331a0"
+          }
         }
       ]
     },
@@ -3040,6 +3792,22 @@
             "source_sha256": "c563f3da75fb4e27edf8c1abc31da2cb25e22e5ccd1e552cde87e10c60ef8f18",
             "body_sha256": "1b594c41ff981e5f317310f8681ec3f189e34247b7640b76ca76b6faa41543d3"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/71-local-self-government-principle.md",
+            "source_sha256": "d1e553badfbeba2c419af3e6d657da1d1e41c5a2e452ecaaef955dde517beceb",
+            "body_sha256": "1cf61756b94911e75e5681b9a89a682426364da32c0986430f3c0dff9f9a26fa"
+          },
+          "hu": {
+            "path": "translation/71-local-self-government-principle.md",
+            "source_sha256": "b24666cc6e55be20c6e9c7d8813fe9a5263728329786197b62c7fd0d917769d8",
+            "body_sha256": "0d2155e3996bdeb483b46eac291014f24c116265310aa9c3366cfe2009d58df0"
+          }
         }
       ]
     },
@@ -3076,6 +3844,22 @@
             "source_sha256": "012346b8f20ab3f53faf1edcb8a1e23e110f8f43585fc3fc643fcded4d415276",
             "body_sha256": "c7cdaa8815577040932dee578d23988dfe8866d1f949e18c9b5d4c8287023864"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/72-local-authorities-and-organs.md",
+            "source_sha256": "9d8656d08c4f098e72587fa2adab6df1340afe1e49a50aeaf10c8a03626cc6ab",
+            "body_sha256": "6860e35339e263f60b6fd08272c3f77eae0f4c8776a79dfc20f3211ed74974eb"
+          },
+          "hu": {
+            "path": "translation/72-local-authorities-and-organs.md",
+            "source_sha256": "4947719f0f83f4c138e0b80df1fb42927cdc1e3ec4b7417508692c793db481cc",
+            "body_sha256": "bd1d44805476a2d9e62797c4a9860b91436d1a9647a55dc6fa3e215f043018ed"
+          }
         }
       ]
     },
@@ -3111,6 +3895,22 @@
             "path": "translation/73-local-powers.md",
             "source_sha256": "4ba08de104cbac8abe047e429be2d634d32f3cfab7d51ca2933bc78378dfd7ed",
             "body_sha256": "6dbf15deb383c8a8b8163f10003c5e54d8683cafa5019498e88bf3a2ef73265a"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/73-local-powers.md",
+            "source_sha256": "aa5137c7b3b7f9d294013cb11b58de4fa27287e077b3ac1b6da0e729b785f1dd",
+            "body_sha256": "bc7c29e8e36b4bbab80cae20a65c8db9989b921c79bba7755ef6efb6efe16742"
+          },
+          "hu": {
+            "path": "translation/73-local-powers.md",
+            "source_sha256": "589af359239c856d1f7864d55966da9e04a3b5d307966ac2d23e5856bfc21eed",
+            "body_sha256": "bb943392fd71f3650d711b8da71e0e0b7697dab3a6e8310c16efb19468adb238"
           }
         }
       ]
@@ -3235,6 +4035,22 @@
             "path": "translation/76-electoral-administration.md",
             "source_sha256": "012f97b7222b033546fcaa5e4d0a9d0d185088a5d20888f7f0fb1e4c8e5cfcf5",
             "body_sha256": "20f7f23f7e1a6e3fe40ab573979276fbfa3365af27e3aee5c711cbe2a8f774e6"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/76-electoral-administration.md",
+            "source_sha256": "0a2e359da45afa589abeb10c7b9eb859080d873ea433097e1c7be0477a947016",
+            "body_sha256": "1e39ea098b6bb079c96ed1758b27d8606793747da68c552c7d611b349d622e59"
+          },
+          "hu": {
+            "path": "translation/76-electoral-administration.md",
+            "source_sha256": "5bef52eab61bf03a64434f391c3f5f54548cc5828b1ca8375e1583fbf5d99e81",
+            "body_sha256": "ef83184630b954f8939059700269bce458c020f7cec1a1f465a503b3a220c42d"
           }
         }
       ]
@@ -3516,6 +4332,22 @@
             "source_sha256": "c7ecdd0e1999168cdfa6d8d432df69cf1dfd2c4b60e7b44a9b53a6cfe1343d43",
             "body_sha256": "6cb06e935621153690840047486f767b8c19291d425dbbeb7e153593ce6cab84"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/82-national-bank.md",
+            "source_sha256": "12766977da5ff5b7ad5fef8395448df47ac67dc6577afac7cf11a245a7f1049c",
+            "body_sha256": "e06dd5271a27107b94cf2242c14fa84fdf9c3bc141139db5a94b321dc5750ef6"
+          },
+          "hu": {
+            "path": "translation/82-national-bank.md",
+            "source_sha256": "2284bbfea77ea3c4f66a0300187b665aef8c0467f50e368b8aac4f11363d16f6",
+            "body_sha256": "ca11c5cb2741a6c7fbbcda51feb9fcfde3baa0e26ed5f1f2a88e27482e8e1e64"
+          }
         }
       ]
     },
@@ -3584,6 +4416,22 @@
             "source_sha256": "81e4eddc8388824fd83a8cf0ed6a3ca71053a251101a524f0a12406fead682d0",
             "body_sha256": "b166f5924075d8d4541d71e6b8b66ea02cbdc163d9a31e66e903869b0d0e1121"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/83-state-audit-office.md",
+            "source_sha256": "900cae3e79878aaf1251a0c168e1e667476b81a87845d5fe10077d2fe757bb7f",
+            "body_sha256": "ec40fb186898f495a3b164cd74ec41102f75864c47562b0b08eb96abb054bd63"
+          },
+          "hu": {
+            "path": "translation/83-state-audit-office.md",
+            "source_sha256": "1b941ec00f959fe8c4c8789921f76ae11f739647aea613d76b01bd7d83f5a155",
+            "body_sha256": "583b08cdbc66b81c33cbb0ad06a3b775b3989aa16bcf78cee3651d1309b7dd8b"
+          }
         }
       ]
     },
@@ -3651,6 +4499,22 @@
             "path": "translation/84-commissioner-for-fundamental-rights.md",
             "source_sha256": "0c4ee23ea82e12b1cae22b8c83b108366ceb30d27500b587c8b1a0c1cb8495c6",
             "body_sha256": "28766af132a683a5e88f5e80d3bb3f1fafde9f47dad08049baab2bd9af7177ee"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "91f96dd3628fd9aa439a2f37f18fc253a5ea12282e9fe294047f38eaf780b7ef",
+            "body_sha256": "362b5d760f0890331c9a555b0e7bd32e1fbb05e44386335c35607d90d3cca675"
+          },
+          "hu": {
+            "path": "translation/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "ff369b420da2e1839f93e4f52bcc5e7886f62fd85949f4677d0acfb96a15f8b7",
+            "body_sha256": "ac852199618b791551cdf8c67a673c3a943303ba60b059cdef9ab26a9d63bb94"
           }
         }
       ]
@@ -3723,6 +4587,22 @@
             "path": "translation/86-independent-regulatory-authorities.md",
             "source_sha256": "b5761519629a4cd8b0bfced1fe0c73d0c1d1c354a05716b8631dc9b8cb984b4c",
             "body_sha256": "b4fcf9790190081adc24790d23751646349fd11a02165e57852432b509f6618d"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/86-independent-regulatory-authorities.md",
+            "source_sha256": "017e4afcbc15dc6ff31dd5ed5247bb7749d6af0094bde2d0446f3315f5f4e95f",
+            "body_sha256": "447ed432d4a9eeb760e95dbd2b0c7ecf22e06048437858eec9f6a526ca493d86"
+          },
+          "hu": {
+            "path": "translation/86-independent-regulatory-authorities.md",
+            "source_sha256": "55344e9a445746670b0522c0969ea5f97269a990f9d13cc02fd2820a7bed38f0",
+            "body_sha256": "761086b0044baea8660c6af320623a9f440b3d229a5b6b4dcb1e87edde3da169"
           }
         }
       ]
@@ -3811,6 +4691,22 @@
             "path": "translation/88-declaration-of-states-of-exception.md",
             "source_sha256": "7326ad9047ea2750b00f27e68f0cf17cdf367989f98c9afc4966d7d60ecd6bf0",
             "body_sha256": "e55d0873cd21dc2b4a2e06136997e02ed5382d891eda1feca261eed99952afe2"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/88-declaration-of-states-of-exception.md",
+            "source_sha256": "6eb47afebb4b0ecf14c6f282496c8cc1e424c30f5dbdb2e0e5e46ee619e31f78",
+            "body_sha256": "984fa948c71c5ac4bccd4e5979ec6fac9cc2e2abb5932fb6fffd025b71a80c59"
+          },
+          "hu": {
+            "path": "translation/88-declaration-of-states-of-exception.md",
+            "source_sha256": "e8057b0b57595ba8325d275a6dbc560e6b03b1617e833351aed4788f488f0038",
+            "body_sha256": "b21f099ab0ab08b31e5a9b4bc269f70d5f0470f90a739b1a25699caff37afba1"
           }
         }
       ]
@@ -3916,6 +4812,22 @@
             "source_sha256": "97d5726e97e1d8157345326aeec5f9052e1843e6a4ab829779b5e4540d2547e3",
             "body_sha256": "863eb5093aefe8c61b3656e766972d9a736820cb629dc363f2c2652b08d59cbf"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "53f42513d628a4ffcf4008718e7f15c8f84a5f52ce864c14d2944e016908bf85",
+            "body_sha256": "bc4ef630e6840ce7c231fd0d6891bbe3c84b0e8d127094f32d9eadafc3b15842"
+          },
+          "hu": {
+            "path": "translation/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "533e6813ae83758cb8b69b473ff91e77d6b8e372b99249048c451ffa07512e61",
+            "body_sha256": "dfc98eb97c2ea27a85767f825e2c0f70ca56fd7abef335e246bde73a929fdb4a"
+          }
         }
       ]
     },
@@ -3983,6 +4895,22 @@
             "path": "translation/91-termination-of-states-of-exception.md",
             "source_sha256": "355eb3d9ce8b256741ad9673f7cb616f978738b84f68afb39e75897be1abaa60",
             "body_sha256": "6737f161515b35086ec7d31b99b7156df99bbc85811d879c9c17bf6e46a9ccfd"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/91-termination-of-states-of-exception.md",
+            "source_sha256": "c067bef7236ec6b225adfe820871744f4cf000ffa6bca85465f87221f92f9d98",
+            "body_sha256": "fbd268702ebb3de654728102424c3738c3035bd2ef54c722b1aa16277f9c3258"
+          },
+          "hu": {
+            "path": "translation/91-termination-of-states-of-exception.md",
+            "source_sha256": "872fd631ca5ff007ff53a38de954b9fe84c6a146d57e95e8bce99ab3b76260a9",
+            "body_sha256": "028e470d2a575e0f09f3c5bbe9de7e782f60ab89099dbaf27834fa6fbd964a88"
           }
         }
       ]
@@ -4164,6 +5092,22 @@
             "source_sha256": "583b52aa8ef9d2fecdd882ddbc0df621ba790afaab740001ee5f0d20d706047f",
             "body_sha256": "ef4b4b1e295592d9fa929ba50546e4a3502fd6b449fa86d84f749ad0e403b989"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/96-amendment-procedure.md",
+            "source_sha256": "03a85e522e6f8902b1f75a8f955fce404e50304e33974b6fbd4b2e4aeb1e886c",
+            "body_sha256": "a17212f1307a77ee6c4e539de793b25f237d75a0a6e461cc31fca116f0fa22a5"
+          },
+          "hu": {
+            "path": "translation/96-amendment-procedure.md",
+            "source_sha256": "a279e793f13700cf49a051b215610f343ea950eb461ff514d16d93460feca5d9",
+            "body_sha256": "2323441d76d5de2e9c33441b07c99c5f81cfdbea114010c66d4592817889e0cb"
+          }
         }
       ]
     },
@@ -4199,6 +5143,22 @@
             "path": "translation/97-material-limits-on-amendment.md",
             "source_sha256": "9087fc4b02b953fafa6c007e48748ef7c41c972fe9412806afdfd73c9ac59300",
             "body_sha256": "30c94db0057a741bec5d3724012ee255d38963b46bdb6722cc3c9bc001881fad"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/97-material-limits-on-amendment.md",
+            "source_sha256": "6e6acf148b2cd529bc1e3cdfb459533812c5cd8cb0e2516cf715a383be1a74a6",
+            "body_sha256": "7290b6bf86de3ced07c4424b1f63e6a5712acb731187f5944ac790e48c61117d"
+          },
+          "hu": {
+            "path": "translation/97-material-limits-on-amendment.md",
+            "source_sha256": "78547f1d239ce64203e687f9197332c26c05f696cebd7219c7a9cfbd652f707c",
+            "body_sha256": "821f692595cad69051d9add8588bce72dbaf550d7d4056498a0bd619bc1dd614"
           }
         }
       ]
@@ -4272,6 +5232,22 @@
             "source_sha256": "a32727635f4ca930d9b30648796e0b126b29279f9330963f048712b86747b26b",
             "body_sha256": "7e3e2765cc8637cf14f3f16175d055b8f99450bd420cec0eee5f6e7b0c9661e5"
           }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 round, drafted for owner review: English and Hungarian paragraphs written together, paragraph markers mirrored, Hungarian offices lower-cased. Peer anchors in DECISIONS 2026-11-11. No independent legal or native review.",
+          "en": {
+            "path": "articles/99-continuity-of-legislation.md",
+            "source_sha256": "8dab2d111db6eff056a61419d5d1cfaea675c6f01ed0889eb9ed6182e299a919",
+            "body_sha256": "3583ec9d9aa2f229c0ff4123218656b35a73cdb1060cf1935f930c387b5a035c"
+          },
+          "hu": {
+            "path": "translation/99-continuity-of-legislation.md",
+            "source_sha256": "c295e9d5a796d218a9c1e7cf34bb2aa7b6fa0468023c8b109aba6bffe151bf36",
+            "body_sha256": "39b84296acda9ebfa90a5a8b191f36a8495e21dfc0629aa201e2fda50d5cf9f9"
+          }
         }
       ]
     },
@@ -4343,6 +5319,22 @@
             "path": "translation/101-transitional-measures.md",
             "source_sha256": "a5b722cdd9a762d1a6050f57d1f29145c312568faea802012215e7f015b8664f",
             "body_sha256": "d09b483ee1f4da88d314f9c1518e89bbd3084859b00a8a245cad7de60cfcf656"
+          }
+        },
+        {
+          "recorded_at": "2026-11-11T14:18:30+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "Hungarian orthography only: offices and \"állam\" lower-cased by script (owner decision 2026-11-10); leftovers and sentence-initial capitals checked by search. Article 29: Part title in metadata only. English body unchanged.",
+          "en": {
+            "path": "articles/101-transitional-measures.md",
+            "source_sha256": "07f28e339f6c1e7dc361692018981dab7ddd6b4eb8de631b417e59ccb35b27b6",
+            "body_sha256": "a97aa4f80cf59b3cbc9de9eebd2a0ae9777e21c8f228fff9cc73cdadf15d16e0"
+          },
+          "hu": {
+            "path": "translation/101-transitional-measures.md",
+            "source_sha256": "7a3b2e7bda29a06dfb73509ce29280aac5c3f05a7312b225459a5868829ae7e3",
+            "body_sha256": "853b534a6c7a8a182922e007967b599bc53d64e17d03679d7687aecca60040b7"
           }
         }
       ]

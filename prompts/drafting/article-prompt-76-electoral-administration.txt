@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 76: Electoral administration and constituency delimitation** of the proposed Hungarian constitution.
 
-This article belongs to Part XI — Elections and Direct Democracy. Current file status: **draft-v3**
+This article belongs to Part XI — Elections and Direct Democracy. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Independent National Election and Boundary Commissions administer votes and draw population-equal, territorially coherent constituencies. Cardinal law secures their independence. Changes to the Article 38 electoral system, including boundaries, apply only at elections at least one year after promulgation; an earlier poll uses prior rules. The same applies to local electoral-law changes. Only a published Constitutional Court decision may authorize earlier application strictly necessary to remedy an established constitutional violation while preserving free and fair elections.
+> (1) Elections and referenda are administered by an independent National Election Commission. Its composition guarantees its independence from political authorities, as set out in a cardinal Act. (2) Where the electoral system uses constituencies, their boundaries are drawn by an independent Boundary Commission established under the same cardinal Act. (3) Constituencies are drawn, and seats are allotted among them, on the basis of equality of the population represented and of territorial coherence. (4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act. (5) The same one-year rule applies to changes in laws regulating local elections. (6) Only the Constitutional Court may authorize an earlier application strictly necessary to remedy an established constitutional violation. Its published decision shall explain the necessity and ensure that the remedy preserves free and fair elections.
 
 ### Drafting instructions
 
@@ -74,7 +74,7 @@ hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
 references_articles: [38]
 referenced_by_articles: [43]
-status: draft-v3
+status: draft-v4
 ---
 ```
 

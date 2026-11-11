@@ -22,7 +22,7 @@ translation_status: hu-v3
 
 (1) Magyarország hivatalos nyelve a magyar.
 
-(2) Az Állam elismeri és védi a Magyarországon élő nemzetiségek nyelveit.
+(2) Az állam elismeri és védi a Magyarországon élő nemzetiségek nyelveit.
 Használatuk törvényben meghatározott feltételek szerint biztosított.
 
 (3) Magyarország elismeri és támogatja a magyar jelnyelvet.

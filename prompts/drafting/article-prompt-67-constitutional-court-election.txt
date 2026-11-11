@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 67: Election and term of justices** of the proposed Hungarian constitution.
 
-This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v3**
+This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part IX — The Constitutional Court. Current file statu
     - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/86-*.md` (Article 86)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -45,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Justices are elected by the National Assembly by a two-thirds majority, from candidates put forward by a nominating body in which judges elected by their peers form the majority, for a non-renewable term of nine years. One-third of the Court is renewed every three years. Justices must be jurists of high standing. The regular nine-year term attaches to the seat, with replacements serving only the unexpired portion; neither delay nor continued service moves the three-year renewal dates. After term expiry, a justice continues until the successor takes office unless the justice resigns or is lawfully removed. The three-fifths threshold applies one year after term expiry or an earlier vacancy, regardless of continued service, until a successor takes office. Nominations precede term expiry or follow an earlier vacancy within thirty days; votes follow within thirty days and recur after unsuccessful votes. There is no further threshold reduction.
+> (1) The justices of the Constitutional Court are elected by the National Assembly by a majority of two-thirds of all its members, as provided in Article 86. (2) The National Assembly elects each justice from among the candidates put forward, for that office, by a nominating body in which judges elected by their peers form the majority. It may not elect a person who has not been so nominated. The nomination process is set out in law. (3) A justice may not be re-elected. The regular term attached to each seat is nine years. A justice elected during that term serves its unexpired portion. (4) The terms of one- third of the seats expire every three years. A delayed election or continued service by an incumbent does not change the renewal dates. (5) Only a jurist of high standing may be elected as a justice.
 
 ### Drafting instructions
 
@@ -66,9 +66,9 @@ primary_sources:
     why: qualified majority requirement
 hungarian_baseline_used: partial
 durability: 9-year term is the EU norm (43% EUw; the 12-year shell was a 2011 HU innovation at 5%); the 2/3, staggering, and gate are uncoded load-bearing safeguards (topic 07)
-references_articles: []
+references_articles: [86]
 referenced_by_articles: [101]
-status: draft-v3
+status: draft-v4
 ---
 ```
 

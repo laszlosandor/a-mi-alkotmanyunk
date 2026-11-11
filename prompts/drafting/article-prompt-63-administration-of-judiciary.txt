@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 63: Administration of the judiciary** of the proposed Hungarian constitution.
 
-This article belongs to Part VIII — The Judiciary. Current file status: **draft-v3**
+This article belongs to Part VIII — The Judiciary. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part VIII — The Judiciary. Current file status: **draf
     - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/86-*.md` (Article 86)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -45,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The administration of the judiciary is conducted by a National Council of the Judiciary, composed of judges elected by their peers and additional members elected by the National Assembly by a qualified majority. The Council appoints judges and decides on their assignment, discipline, and promotion. Members' terms are fixed by law before election and cannot subsequently be extended. After term expiry, parliamentary members continue until their successors take office unless they resign or are lawfully removed. The three-fifths election threshold applies one year after term expiry or an earlier vacancy, regardless of continued service, until a successor takes office. Nominations precede term expiry or follow an earlier vacancy within thirty days; votes follow within thirty days and recur after unsuccessful votes. There is no further threshold reduction.
+> (1) The administration of the judiciary is conducted by the National Council of the Judiciary. (2) The Council consists of judges elected by their peers and of further members elected by the National Assembly. The National Assembly elects them by a majority of two-thirds of all its members, as provided in Article 86. The judges elected by their peers form the majority of the Council. (3) The Council appoints judges and decides on their assignment, promotion, and discipline. (4) The administration of the courts may not be concentrated in a single official.
 
 ### Drafting instructions
 
@@ -66,9 +66,9 @@ primary_sources:
     why: comparable autonomous body
 hungarian_baseline_used: partial
 durability: judicial council the topic's fastest riser (+91); reverses HU's 2011 abolition, rejoins the 63% EUw norm (topic 07)
-references_articles: []
+references_articles: [86]
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

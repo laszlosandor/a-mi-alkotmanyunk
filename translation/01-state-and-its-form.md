@@ -24,11 +24,11 @@ translated_from: draft-v2
 translation_status: hu-v3
 ---
 
-## 1. cikk — Az Állam és államformája
+## 1. cikk — Az állam és államformája
 
 (1) Magyarország független, demokratikus, parlamentáris köztársaság, amely a
 jogállamiságon és az ember sérthetetlen méltóságán alapul.
 
-(2) Az Állam egyetlen ideológiához és egyetlen valláshoz sem kötődik.
+(2) Az állam egyetlen ideológiához és egyetlen valláshoz sem kötődik.
 
 (3) Magyarország egységes és oszthatatlan állam.

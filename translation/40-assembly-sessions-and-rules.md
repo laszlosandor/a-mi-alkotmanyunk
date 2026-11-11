@@ -23,7 +23,7 @@ translation_status: hu-v3
 (1) Az Országgyűlés rendes ülésszakait házszabálya szerint tartja.
 Rendkívüli ülésszakra az Alkotmányban és a házszabályban meghatározott
 esetekben hívható össze. A képviselők egyötödének kérelmére az Országgyűlés
-Elnöke tizenöt napon belül rendkívüli ülésszakot hív össze.
+elnöke tizenöt napon belül rendkívüli ülésszakot hív össze.
 
 (2) Az Országgyűlés ülései nyilvánosak. Zárt ülés csak a házszabályban
 meghatározott esetekben, az összes képviselő kétharmadának szavazatával
@@ -38,14 +38,14 @@ jelen van.
 kivéve, ha az Alkotmány vagy sarkalatos törvény (43. cikk) nagyobb többséget
 kíván meg.
 
-(6) A Köztársasági Elnök az általános választást követő harminc napon belülre
+(6) A köztársasági elnök az általános választást követő harminc napon belülre
 összehívja az alakuló ülést. Ha korábbi ülés összehívására nem kerül sor,
 az Országgyűlés a szavazást követő harmincadik napon külön összehívás nélkül
 összeül. Elnökének megválasztásáig a jelenlévő legidősebb képviselő vezeti
 az ülést.
 
-(7) Az Országgyűlés tagjai közül megválasztja Elnökét és alelnökeit.
+(7) Az Országgyűlés tagjai közül megválasztja elnökét és alelnökeit.
 A házszabály előre meghatározza, milyen sorrendben helyettesítik az
-alelnökök a feladatát ellátni nem tudó Elnököt. E helyettesítési rend
-akkor is alkalmazandó, ha az Elnök alkotmányos határidőre nem teljesíti
+alelnökök a feladatát ellátni nem tudó elnököt. E helyettesítési rend
+akkor is alkalmazandó, ha az elnök alkotmányos határidőre nem teljesíti
 valamely kötelezettségét.

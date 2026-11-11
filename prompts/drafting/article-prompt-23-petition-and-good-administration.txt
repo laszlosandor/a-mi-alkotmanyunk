@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 23: Right of petition and right to good administration** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -47,7 +47,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Every person has the right to address petitions to public authorities and to receive a reasoned reply within a reasonable time. Every person has the right to have their affairs handled by public authorities impartially, fairly, and within a reasonable time.
+> (1) Every person has the right to address petitions or complaints to public authorities and to receive a reasoned reply within a reasonable time. (2) Every person has the right to have their affairs handled by public authorities impartially, fairly, and within a reasonable time. Authorities give reasons for their decisions. (3) The State compensates damage unlawfully caused in the exercise of public authority, as set out in law.
 
 ### Drafting instructions
 
@@ -70,7 +70,7 @@ hungarian_baseline_used: partial
 durability: PETITION 79% EUw; good administration uncoded (EU CFR 41 register) (topics 02/14)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

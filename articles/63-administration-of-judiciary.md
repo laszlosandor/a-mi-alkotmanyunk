@@ -11,9 +11,9 @@ primary_sources:
     why: comparable autonomous body
 hungarian_baseline_used: partial
 durability: judicial council the topic's fastest riser (+91); reverses HU's 2011 abolition, rejoins the 63% EUw norm (topic 07)
-references_articles: []
+references_articles: [86]
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 63 — Administration of the judiciary
@@ -22,24 +22,12 @@ status: draft-v3
 the Judiciary.
 
 (2) The Council consists of judges elected by their peers and of further members
-elected by a majority of two-thirds of all the members of the National Assembly.
-The judges elected by their peers form the majority of the Council. The law
-fixes members' terms in advance; a term may not be extended after election.
+elected by the National Assembly. The National Assembly elects them by a
+majority of two-thirds of all its members, as provided in Article 86. The judges
+elected by their peers form the majority of the Council.
 
 (3) The Council appoints judges and decides on their assignment, promotion, and
 discipline.
 
 (4) The administration of the courts may not be concentrated in a single
 official.
-
-(5) A member elected by the National Assembly whose term expires continues in
-office until a successor takes office, unless resigning or lawfully removed. If
-no successor is elected within one year after the term expires or an earlier
-vacancy arises, election requires a majority of three-fifths of all the members
-of the National Assembly until a successor takes office. Continued service by
-the incumbent does not postpone that one-year period.
-
-(6) The law provides for nominations before the term expires, or within thirty
-days of an earlier vacancy, and for votes at intervals of at most thirty days
-until a successor is elected. The required majority may not be reduced below
-three-fifths.

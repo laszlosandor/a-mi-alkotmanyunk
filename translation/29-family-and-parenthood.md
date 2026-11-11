@@ -1,7 +1,7 @@
 ---
 article: 29
 title: Protection of marriage, family, and parenthood
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 primary_sources:
   - country: DE
     article: 6
@@ -20,7 +20,7 @@ translation_status: hu-v3
 
 ## 29. cikk — A házasság, a család és a szülőség védelme
 
-(1) A házasság és a család az Állam védelmét élvezi.
+(1) A házasság és a család az állam védelmét élvezi.
 
 (2) Védelemben részesül a szülők joga és kötelessége, hogy gyermekeiket
 neveljék és róluk gondoskodjanak. E kérdésekben a gyermek mindenek felett álló

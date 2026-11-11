@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 31: Rights of persons with disabilities and the elderly** of the proposed Hungarian constitution.
 
-This article belongs to Part III — Social, Economic, and Cultural Rights. Current file status: **draft-v2**
+This article belongs to Part III — Social, Economic, and Cultural Rights and Objectives of the State. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The State shall promote the autonomy, social participation, and inclusion of persons with disabilities and the elderly, and shall ensure conditions appropriate to their dignity.
+> (1) Persons with disabilities have the right to live independently and to take part in the life of the community. Law ensures accessibility and reasonable accommodation. (2) Older persons have the right to lead a life of dignity and independence and to take part in social and cultural life. (3) It is an objective of the State to promote the autonomy, social participation, and inclusion of persons with disabilities and of older persons.
 
 ### Drafting instructions
 
@@ -59,7 +59,7 @@ frontmatter (filled in by you):
 ---
 article: 31
 title: Rights of persons with disabilities and the elderly
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 primary_sources:
   - country: PT
     article: 71-72
@@ -71,7 +71,7 @@ hungarian_baseline_used: full
 durability: Mainstream state-duty register; CRPD framing uncoded (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

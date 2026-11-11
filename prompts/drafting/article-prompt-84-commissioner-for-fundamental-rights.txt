@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 84: The Commissioner for Fundamental Rights** of the proposed Hungarian constitution.
 
-This article belongs to Part XIII — Independent Oversight Bodies. Current file status: **draft-v3**
+This article belongs to Part XIII — Independent Oversight Bodies. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part XIII — Independent Oversight Bodies. Current file
     - `research/topics/ombudsman-and-oversight-bodies-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/86-*.md` (Article 86)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -46,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The Commissioner for Fundamental Rights protects the fundamental rights of persons and investigates complaints against public authorities; any person may apply to the Commissioner. The Commissioner is elected by the National Assembly by a two-thirds majority for a non-renewable term of six years, is independent in the exercise of the mandate, reports annually, and may apply to the Constitutional Court (the law may not impose prior conditions). The Commissioner continues after term expiry until the successor takes office, unless the Commissioner resigns or is lawfully removed. The three-fifths threshold applies one year after term expiry or an earlier vacancy, regardless of continued service, until a successor takes office. Law provides timely nominations and independent continuity during absence or vacancy; the Assembly votes within thirty days of nomination and every thirty days after an unsuccessful vote. There is no further threshold reduction.
+> (1) The Commissioner for Fundamental Rights protects the fundamental rights of persons and investigates complaints against public authorities. Any person may apply to the Commissioner. (2) The Commissioner is elected by a majority of two- thirds of all the members of the National Assembly, as provided in Article 86. The term is six years and may not be renewed. (3) The Commissioner is independent in the exercise of the mandate and reports annually to the National Assembly. (4) The Commissioner may apply to the Constitutional Court, under the conditions set out in law. The law may not subject the application to prior conditions.
 
 ### Drafting instructions
 
@@ -67,9 +67,9 @@ primary_sources:
     why: ombudsman as guarantor of fundamental rights
 hungarian_baseline_used: full
 durability: OMBUDS 55% EUw (a floor), net +38, zero genuine peer repeals (topic 14)
-references_articles: []
+references_articles: [86]
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

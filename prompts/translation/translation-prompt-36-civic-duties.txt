@@ -1,8 +1,8 @@
-# Translation brief — Article 36: Civic duties
+# Translation brief — Article 36: Fundamental duties
 
 ## Task
 
-Translate **Article 36 (Civic duties)** into Hungarian, producing
+Translate **Article 36 (Fundamental duties)** into Hungarian, producing
 `translation/36-civic-duties.md`.
 
 ### Required reading (in this order)
@@ -12,14 +12,14 @@ Translate **Article 36 (Civic duties)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 36")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/36-civic-duties.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
-`feat(translation-36): translate Civic duties`.
+`feat(translation-36): translate Fundamental duties`.
 
 ### Discipline
 
@@ -36,23 +36,23 @@ English structure exactly (same paragraphs, same items). Commit:
 | English | Hungarian |
 |---|---|
 | Hungary | Magyarország |
-| the State | az Állam |
+| the State | az állam |
 | the People | a nemzet |
 | this Constitution | ez az Alkotmány |
 | the Republic | a Köztársaság |
 | the Government | a Kormány |
 | the National Assembly | az Országgyűlés |
-| the President of the Republic | a Köztársasági Elnök |
-| the Prime Minister | a Miniszterelnök |
+| the President of the Republic | a köztársasági elnök |
+| the Prime Minister | a miniszterelnök |
 | Minister | miniszter |
 | the Constitutional Court | az Alkotmánybíróság |
 | justice | alkotmánybíró |
 | the Curia | a Kúria |
-| the Public Prosecution Service | az Ügyészség |
-| the Prosecutor General | a Legfőbb Ügyész |
+| the Public Prosecution Service | az ügyészség |
+| the Prosecutor General | a legfőbb ügyész |
 | the National Bank of Hungary | a Magyar Nemzeti Bank |
 | the State Audit Office | az Állami Számvevőszék |
-| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the Commissioner for Fundamental Rights | az alapvető jogok biztosa |
 | the National Council of the Judiciary | az Országos Bírói Tanács |
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
@@ -66,9 +66,9 @@ English structure exactly (same paragraphs, same items). Commit:
 | referendum | népszavazás |
 | legislative initiative | törvénykezdeményezés |
 | local self-government | helyi önkormányzat |
-| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| Speaker of the National Assembly | az Országgyűlés elnöke |
 | nationalities living in Hungary | a Magyarországon élő nemzetiségek |
-| municipality | település |
+| municipality | község vagy város; önkormányzata a községi vagy városi önkormányzat |
 | county | megye |
 | Boundary Commission | Választókerületi Bizottság |
 | registered voter | választópolgár |
@@ -76,6 +76,8 @@ English structure exactly (same paragraphs, same items). Commit:
 | general election | általános választás |
 | national assets | nemzeti vagyon |
 | promulgation | kihirdetés |
+| objective of the State | államcél |
+| nominating body | jelölőtestület |
 | proclamation | kihirdetési nyilatkozat |
 
 ---
@@ -85,7 +87,7 @@ English structure exactly (same paragraphs, same items). Commit:
 ````markdown
 ---
 article: 36
-title: Civic duties
+title: Fundamental duties
 part: IV — Duties and Citizenship
 primary_sources:
   - country: IT
@@ -94,20 +96,23 @@ primary_sources:
   - country: PL
     article: 82-86
     why: loyalty, defence, taxes, environment in compact form
+  - country: PL
+    article: "82, 83"
+    why: "loyalty is the citizen's duty; everyone observes the law"
 hungarian_baseline_used: full
 durability: MILSERV 69% EUw; ability-to-pay framing understated by coding (HU=96 is that framing); BUILDSOC residue dropped (topic 16)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
-## Article 36 — Civic duties
+## Article 36 — Fundamental duties
 
-(1) Every person in Hungary owes loyalty to this Constitution and to the laws of
+(1) Every person in Hungary shall observe this Constitution and the laws of
 Hungary.
 
-(2) Citizens have the duty to contribute to public burdens according to their
-ability.
+(2) Every person contributes to public burdens according to their ability, as
+set out in law.
 
 (3) Citizens have the duty to defend Hungary, under conditions set out in law.
 ````

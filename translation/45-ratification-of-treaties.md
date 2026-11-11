@@ -20,7 +20,7 @@ translation_status: hu-v3
 
 ## 45. cikk — A nemzetközi szerződések megerősítése
 
-(1) A Köztársasági Elnök képviseli Magyarországot a nemzetközi
+(1) A köztársasági elnök képviseli Magyarországot a nemzetközi
 kapcsolatokban, és nemzetközi szerződéseket köt.
 
 (2) A nemzetközi szerződés az Országgyűlés megerősítését igényli, ha alapvető

@@ -16,9 +16,9 @@ hungarian_baseline_used: partial
 durability: "Election postponement and recovery periods are uncoded design choices; the Polish recovery model is narrowed by necessity, territorial scope, review and a latest voting date (topic 10)."
 references_articles: [88]
 referenced_by_articles: [38, 43, 47]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v3
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v4
 ---
 
 ## 91. cikk — A különleges jogrend megszüntetése
@@ -29,42 +29,19 @@ Országgyűlés döntésével, vagy ha az azt indokoló feltételek már nem ál
 (2) A különleges jogrend kizárólag az Országgyűlésnek a 88. cikk (2)
 bekezdése szerinti új kihirdetésével hosszabbítható meg.
 
-(3) A kihirdetés önmagában nem halaszt el választást vagy népszavazást.
-Az Országgyűlés az általa kihirdetett vagy megerősített különleges jogrend
-idején elhalaszthatja a szabadon és tisztességesen meg nem tartható választást
-vagy népszavazást. A halasztáshoz az összes képviselő kétharmadának szavazata
-szükséges, a Nemzeti Választási Bizottság nyilvános értékelésének előzetes
-bekérésével. A döntés megindokolja, miért nem elegendő a szavazás lebonyolítását
-átalakítani, és megjelöli az érintett területet és időtartamot.
+(3) A különleges jogrend önmagában nem halaszt el választást vagy
+népszavazást. Az Országgyűlés az összes képviselő kétharmadának szavazatával
+elhalaszthatja azt a szavazást, amely szabadon és tisztességesen nem tartható
+meg.
 
-(4) Helyi választás és helyi népszavazás csak az érintett területen halasztható el.
-Általános választás vagy országos népszavazás csak akkor halasztható el, ha
-annak egésze szabadon és tisztességesen nem tartható meg. A halasztás megszűnik,
-amint indokai megszűnnek, akkor is, ha máshol a különleges jogrend fennmarad.
+(4) A halasztás az érintett területre korlátozódik, és megszűnik, amint
+indokai megszűnnek. Az Alkotmánybíróság a halasztást a közzétételétől
+számított öt napon belül felülvizsgálja.
 
-(5) A (3) bekezdés szerinti halasztás megszűnését követően kilencven nap
-áll rendelkezésre a szabad választási felkészülésre. Az elhalasztott választást
-vagy népszavazást e kilencven nap után, a halasztás megszűnésétől számított
-százhúsz napon belül tartják meg. A Nemzeti Választási Bizottság öt napon belül
-kitűzi és közzéteszi az időpontot. Csak az érintett választott tisztségek
-megbízatása hosszabbodik meg, az utódok hivatalba lépéséig.
+(5) Az elhalasztott szavazást a halasztás megszűnésétől számított százhúsz
+napon belül megtartják. A megbízatások csak az utódok hivatalba lépéséig
+hosszabbodnak meg.
 
-(6) Ideiglenes különleges jogrend idején a Nemzeti Választási Bizottság
-legfeljebb tizenöt nappal elhalaszthatja a szavazást, ha közvetlen veszély
-miatt az biztonságosan nem tartható meg. A döntés közzéteszi az indokokat, a
-halasztást az érintett szavazásra korlátozza, és tizenöt napon belüli új
-időpontot tűz ki. A halasztás lényegében azonos okból nem hosszabbítható meg,
-és nem indítja el az (5) bekezdés szerinti kilencvennapos időszakot.
-
-(7) Az Alkotmánybíróság a (3) vagy (6) bekezdés szerinti döntést a
-közzétételtől számított öt napon belül hivatalból felülvizsgálja. A döntést
-felfüggesztheti, és elrendelheti a szabad és tisztességes szavazáshoz szükséges
-intézkedéseket. A halasztás megsemmisítésekor a határozattól számított hatvan
-napon belüli szavazást biztosító ütemezést állapít meg, az (5) bekezdés
-szerinti kilencvennapos időszak alkalmazása nélkül. A (6) és (7) bekezdés
-esetén az érintett megbízatások csak az így megállapított ütemezés szerint
-megválasztott utódok hivatalba lépéséig maradnak fenn.
-
-(8) A különleges jogrend idején hozott intézkedések annak megszűnésével
+(6) A különleges jogrend idején hozott intézkedések annak megszűnésével
 hatályukat vesztik, kivéve, ha azokat törvény kifejezetten fenntartja.
 E törvényre az általános alkotmányos korlátok vonatkoznak.

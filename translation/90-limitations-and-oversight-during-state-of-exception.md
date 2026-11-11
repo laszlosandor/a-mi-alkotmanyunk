@@ -33,7 +33,7 @@ szükségességét, területi hatályát, időtartamát és az alkotmányos elj�
 betartását. Ugyanez a felülvizsgálat vonatkozik a meghosszabbításra és az
 országgyűlési megerősítésre.
 
-(5) Az országgyűlési képviselők egyötöde, az Alapvető Jogok Biztosa vagy a
+(5) Az országgyűlési képviselők egyötöde, az alapvető jogok biztosa vagy a
 Nemzeti Választási Bizottság a körülmények változásakor újabb felülvizsgálatot
 kezdeményezhet. Az Alkotmánybíróság öt napon belül dönt. A döntésig a
 kihirdetést vagy annak joghatásait felfüggesztheti.

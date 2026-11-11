@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 65: The legal profession** of the proposed Hungarian constitution.
 
-This article belongs to Part VIII — The Judiciary. Current file status: **draft-v1**
+This article belongs to Part VIII — The Judiciary. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -47,7 +47,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The legal profession is independent. Lawyers and bar associations operate on the basis of self-regulation under conditions set by law.
+> (1) The legal profession is independent. (2) Lawyers and their bar associations regulate themselves under the conditions set by law, for the protection of the public interest.
 
 ### Drafting instructions
 
@@ -70,7 +70,7 @@ hungarian_baseline_used: partial
 durability: uncoded — CCP has no variable for the legal profession (topics 07/16)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 

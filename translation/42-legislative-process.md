@@ -13,9 +13,9 @@ hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: [43, 68, 78]
 referenced_by_articles: [50, 96]
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v3
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v4
 ---
 
 ## 42. cikk — A törvényalkotás
@@ -33,53 +33,30 @@ translation_status: hu-v3
 (2) A törvényeket az Országgyűlés fogadja el. A sarkalatos törvény
 elfogadásáról a 43. cikk rendelkezik.
 
-(3) Az Országgyűlés Elnöke az elfogadástól számított öt napon belül aláírja
-az elfogadott szöveget, nyilvánosan közzéteszi, és megküldi a Köztársasági
-Elnöknek. A közzététel és a megküldés napja azonos.
+(3) Az Országgyűlés elnöke az elfogadástól számított öt napon belül aláírja a
+törvényt, és megküldi a köztársasági elnöknek.
 
-(4) A Köztársasági Elnök a megküldéstől számított tizenöt napon belül
-aláírja és kihirdeti a törvényt. E határidőn belül ehelyett, ugyanazon
-törvény tekintetében egyszer:
+(4) A köztársasági elnök a megküldéstől számított tizenöt napon belül aláírja
+és kihirdeti a törvényt. E határidőn belül ehelyett, ugyanazon törvény
+tekintetében egyszer:
 
 (a) a törvényt indokolt kifogásaival visszaküldheti az Országgyűlésnek; vagy
 
 (b) a törvényt a 68. cikk szerint megküldheti az Alkotmánybíróságnak az
 Alkotmánnyal való összhangjának vizsgálatára.
 
-(5) Az összes országgyűlési képviselő egyharmada a törvényt a (3) bekezdés
-szerinti közzétételt követő öt napon belül az Alkotmánybíróság elé
-utalhatja. E jog minden elfogadott vagy újra elfogadott szövegre kiterjed,
-a visszaküldött törvényre is. E határidő lejárta előtt a törvény nem
-hirdethető ki.
+(5) Az Alkotmánybíróság az indítványról harminc napon belül dönt. A törvény
+nem hirdethető ki, amíg az eljárás tart, és akkor sem, ha az Alkotmánybíróság
+valamely rendelkezését alkotmányellenesnek találja.
 
-(6) Az Alkotmánybíróság az indítvány benyújtásától számított harminc napon
-belül dönt, és határozatát közzéteszi. Amíg bármely indítvány elbírálása
-folyamatban van, a törvény nem küldhető vissza és nem hirdethető ki; a
-Köztársasági Elnök kihirdetési határideje nyugszik. Az Alkotmánybíróság
-határidejének lejárta nem teszi lehetővé a kihirdetést.
+(6) A visszaküldött törvényt az Országgyűlés az elfogadásához szükséges
+többséggel újra elfogadhatja. A törvényt módosíthatja is, hogy orvosolja az
+Alkotmánybíróság által megállapított hibákat.
 
-(7) Ha az Alkotmánybíróság bármely rendelkezést alkotmányellenesnek talál,
-a törvény nem hirdethető ki. Az Országgyűlés elállhat a törvénytől, vagy
-újratárgyalhatja az Alkotmánybíróság által megállapított hibák orvoslására.
+(7) Az Országgyűlés által újra elfogadott, illetve az Alkotmánybíróság által az
+Alkotmánnyal összhangban állónak talált törvényt a köztársasági elnök öt napon
+belül aláírja és kihirdeti.
 
-(8) Ha a Köztársasági Elnök visszaküldi a törvényt, az Országgyűlés az (5)
-bekezdés szerinti ötnapos határidő és minden folyamatban lévő vizsgálat
-lezárulta után tárgyalhatja újra. Az újabb elfogadáshoz a (2) bekezdés szerinti
-többség, valamint a (3) bekezdés szerinti újabb közzététel és megküldés
-szükséges. Az újra elfogadott törvényt a Köztársasági Elnök nem küldheti
-vissza; újabb elnöki indítvány kizárólag a szöveg változásaira vagy az újabb
-elfogadás eljárására vonatkozhat, és a (9) bekezdés szerinti kihirdetési
-határidőn belül nyújtható be. Ugyanezek a szabályok irányadók az
-alkotmányellenesség megállapítását követő újabb elfogadásra is.
-
-(9) Ha a törvényt újra elfogadták, vagy a rá vonatkozó minden indítványt
-alkotmányellenesség megállapítása nélkül elbíráltak, a Köztársasági Elnök
-az (5) bekezdés szerinti határidő lejártától vagy az utolsó határozat
-közzétételétől — amelyik későbbi — számított öt napon belül aláírja és
-kihirdeti a törvényt. A vizsgálat előtt visszaküldött törvényt a (8) bekezdés
-szerint újra el kell fogadni.
-
-(10) Ha a Köztársasági Elnök az e cikk szerinti bármely kihirdetési határidőt
-elmulasztja, az Országgyűlés Elnöke öt napon belül aláírja és kihirdeti a
-törvényt. Folyamatban lévő vizsgálat idején vagy alkotmányellenesnek talált
-szöveg esetén törvény nem hirdethető ki.
+(8) Ha a köztársasági elnök az e cikkben megállapított határidőn belül nem
+hirdeti ki a törvényt, az Országgyűlés elnöke öt napon belül aláírja és
+kihirdeti.

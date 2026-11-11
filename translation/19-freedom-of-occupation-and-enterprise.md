@@ -9,13 +9,22 @@ primary_sources:
   - country: IT
     article: 41
     why: free economic initiative subject to social purpose
+  - country: HU
+    article: "M(2) (2011 Fundamental Law); 9 (1989 Constitution)"
+    why: "fair economic competition, action against abuse of a dominant position, consumer rights"
+  - country: SK
+    article: "55(2)"
+    why: "the State protects and promotes economic competition"
+  - country: LT
+    article: "46"
+    why: "the law prohibits monopolisation and protects fair competition and the consumer"
 hungarian_baseline_used: partial
 durability: Mainstream; forced-labour bar ~0 post-1990 repeals (topics 02/03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 19. cikk — A foglalkozás és a vállalkozás szabadsága
@@ -24,3 +33,6 @@ translation_status: hu-v3
 tevékenységet folytatni, a törvényben meghatározott feltételek szerint.
 
 (2) A kényszermunka tilos.
+
+(3) Az állam védi a tisztességes gazdasági versenyt és a fogyasztók jogait, és
+fellép a gazdasági erőfölénnyel való visszaélés ellen.

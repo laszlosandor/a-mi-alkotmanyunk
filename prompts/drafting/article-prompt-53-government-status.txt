@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 53: Status and composition of the Government** of the proposed Hungarian constitution.
 
-This article belongs to Part VII — The Government. Current file status: **draft-v2**
+This article belongs to Part VII — The Government. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The Government conducts the executive functions of the State. The Government consists of the Prime Minister and Ministers.
+> (1) The Government is the general organ of executive power. It exercises every executive function that this Constitution or a law does not assign to another body. (2) The Government consists of the Prime Minister and the Ministers. (3) The Prime Minister heads the Government; the Ministers head the ministries.
 
 ### Drafting instructions
 
@@ -71,7 +71,7 @@ hungarian_baseline_used: full
 durability: dual-executive parliamentary structure 92% EUw (topics 04/06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

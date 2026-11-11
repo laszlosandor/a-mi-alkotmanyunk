@@ -1820,3 +1820,163 @@ Executed all four phases of `research/RESEARCH-UPDATE-PLAN.md` (`research/review
 2. **Article 66(3) — Peer election of the President of the Constitutional Court and procedural autonomy (`articles/66-constitutional-court-status.md`, `translation/66-constitutional-court-status.md`).** Added paragraph `(3)`: `"The justices of the Constitutional Court shall elect the President of the Constitutional Court from among their members. Within the framework of law, the Constitutional Court shall adopt its own rules of procedure."` (`"Az Alkotmánybíróság elnökét az alkotmánybírák maguk közül választják. Az Alkotmánybíróság a törvény keretei között maga állapítja meg ügyrendjét."`). Peer and baseline anchors: Germany's December 2024 amendment to Art. 93(4) Basic Law (`Geschäftsordnungsautonomie`), Spain Art. 160, Italy Art. 135(5), Slovenia Art. 163(3), Portugal Art. 222(4), and Hungary's 1989 Act XXXII of 1989 § 6 (restoring peer election of the Court's President in place of the 2011 Alaptörvény's parliamentary election of the Court President, which concentrated case-allocation and agenda control in a politically chosen president); empirical reinforcement: Constitute *Courts* Data Story and Liu, Lu, Peng, & Wang (NBER WP 30432).
 3. **Article 79(1) — Public accounting obligation for every body managing public funds or public property (`articles/79-public-finance-principles.md`, `translation/79-public-finance-principles.md`).** Added to `79(1)`: `"Every body managing public funds or public property shall account publicly for its management."` (`"A közpénzekkel vagy a köztulajdonnal gazdálkodó minden szervezet köteles a nyilvánosság előtt elszámolni gazdálkodásával."`). Peer and baseline anchors: Hungarian baseline Art. 39(2) core rule combined with Finland § 12(2) and Poland Art. 61(1), paired with Article 14(5) and Article 83(1) (State Audit Office jurisdiction over public funds and public property) and reinforced by Ferraz & Finan (NBER WP 34198, Sept 2025).
 4. **Articles 52(3) and 80(2) — Residual signpost cleanup identified by `scripts/compare_constitution_corpus.py`.** Made `52(3)` self-contained (`"If the Constitutional Court establishes the violation or offence, it shall remove the President from office"`, matching DE Art. 61(2) and LT Art. 74 without a circular signpost to Art. 68) and simplified `80(2)` from `"under the procedure set out in Article 44"` to `"by law"` / `"törvénnyel"`.
+
+## 2026-11-11 — November round: owner decisions of 10 November 2026
+
+Drafted for owner review on branch `round-2026-11`; not yet published. Basis:
+the 9 November audit (`research/reviews/round-audit-2026-11-09.md`) and the
+owner's ten rulings of 10 November. Peer quotations were read from the offline
+Constitute corpus (`scripts/peer_corpus.py`); Hungarian 1989 references are from
+memory and need checking against the text. No article was added, removed or
+renumbered: public URLs are keyed to article numbers, so every change sits
+inside an existing article.
+
+**New working rule (three gates).** A text change needs (1) a peer anchor: two
+of the top-15 weighted peers, or one plus a Hungarian baseline text; (2) the
+PLAN §5 evidence standard where an empirical claim is made; (3) likelihood: the
+failure it addresses has occurred in Hungary since 1990 or in a peer. After each
+batch the prevalence scan is also run in reverse (what peers have and the draft
+lacks).
+
+1. **Restorations and one-sentence fixes (owner: yes).**
+   - **10(4)–(5)** no deprivation of liberty for inability to meet a contractual
+     obligation (SK 17(2), EE 20, CZ Charter 8(2)); compensation for unlawful
+     detention (SI 30).
+   - **11(1)** "communications" for "correspondence" in English (the Hungarian
+     already read "kapcsolattartás"); good reputation added (PT 26(1); both
+     Hungarian baselines).
+   - **16(3)–(5)** negative freedom of association (PT 46(3), LT 35, CY 21(2));
+     political parties: role, internal democracy, no direct exercise of public
+     power, public accounts, statutory limits on party and campaign finance
+     (DE 21(1), PL 11(2), PT 51(6); Hungary 1989 § 3).
+   - **18(3)** restrictions equivalent to expropriation are compensated
+     (CH 26(2), NL 14(3), SE IG 2:15).
+   - **19(3)** fair competition, consumers, abuse of economic power
+     (Hungary 2011 M(2) and 1989 § 9; SK 55(2), LT 46).
+   - **20** every judgment states its reasons (IT 111, ES 120(3), NL 121);
+     appeal against conviction; a general remedy against judicial and
+     administrative decisions (Hungary 1989 § 57(5), 2011 XXVIII(7)).
+   - **21(4)** *ne bis in idem* (EU Charter 50; Hungary 2011 XXVIII(6)). The
+     October alignment report had wrongly recorded this as already present.
+   - **23(2)–(3)** authorities give reasons; State liability for unlawful
+     damage (EU Charter 41; Hungary 2011 XXIV).
+   - **24(1)** the permitted aims of a limitation are now named (rights of
+     others, national security, public safety and order, public health, the
+     environment, or another value protected by the Constitution), following
+     PL 31(3). "Public morals" was left out as the aim most open to abuse.
+     **24(5)** legal persons (Hungary 2011 I(4), EE 9).
+   - **25** equal opportunity of admission to State higher education according
+     to ability (NO 109, FI 16, MT 11) replaces "access rests on ability";
+     parents' choice, freedom to found schools, State supervision (PL 48(1);
+     DE 7 from memory); freedom of the arts and of teaching; the State does not
+     decide scientific truth (Hungary 2011 X(2), from the 1989 text).
+   - **30(3)** the child's views (FI 6, BE 22bis, NO 104).
+   - **36** everyone "observes" the Constitution and the laws; loyalty in peers
+     is a citizen's duty (IE 9(3), PL 82, IT 54). The duty to share public
+     burdens now binds "every person", matching Article 79(2).
+   - **58, 53(1)** residual competence of the Government (Hungary 2011 15(1),
+     FI 65, PL 146(2)); regulations that bind persons need a statutory
+     authorization stating content, purpose and scope (DE 80(1)); no suspension
+     of or dispensation from a law outside a state of exception (BE 108).
+   - **71(3)** local referendum (PL 170, SK 67(1), HR 128; both Hungarian
+     baselines). **72(1)** a municipality may comprise several settlements
+     (SI 139); the Hungarian no longer says "település" for the unit.
+   - **76(2)–(3)** the Boundary Commission applies only where constituencies
+     exist; equality also governs the allotment of seats among districts.
+   - **82(4)** appointment and removal of the Governor (SI 152, LT 126;
+     Hungary 2011 Art. 41).
+   - **99(2)** entry into force leaves the State's rights and obligations
+     untouched.
+   Beyond the owner's explicit list but inside notes marked "text" in the
+   audit: 12(4) statistics and research (PT 35(3), CH 65), 26(3) no compelled
+   treatment except by law (IT 32, SI 51, BG 52(4)), 46(3) evaluation of laws
+   and spending (SE IG 4:8, DE 91d, CH 170), 65(2) the public-interest purpose
+   of professional self-regulation (PL 17(1)), 73(1) planning expressly within
+   the limits of law. An experimentation clause (FR 37-1) was **not** drafted:
+   one peer of rank 23 fails gate 1; it goes to the debate list.
+
+2. **Sanctions (owner: budget dissolution yes; try devolution).**
+   - **44(3)** no budget within three months of the start of the financial
+     year: the President dissolves the Assembly (EE 119 mandatory; PL 225 and
+     HR 104 discretionary; Hungary 2011 used 31 March). Mandatory, because only
+     the majority can cause the failure.
+   - **86(4)–(7)** one set of common rules for four elections by the Assembly
+     (Constitutional Court justices, Assembly-elected members of the National
+     Council of the Judiciary, president of the State Audit Office,
+     Commissioner). Nomination and ranking by a body in which appointees of the
+     Assembly and the Government are a minority; holdover; **if no successor is
+     elected within six months, the first-ranked nominee is deemed elected**;
+     removal only for incapacity or serious misconduct established by a court.
+     This replaces the four holdover blocks and the three-fifths fallback in 63,
+     67, 83 and 84. Peer logic: Germany's 2024 amendment moves a stalled
+     election to the other electoral body; Estonia 79 moves a stalled
+     presidential election to a wider college. A single chamber has no second
+     body, so the choice passes to the nominating body. Six months is a
+     parameter for the owner. Dissolution was not used here: Greece withdrew it
+     for presidential elections in 2019 after a minority used it to force an
+     election.
+
+3. **Simplification under gate 3 (owner: yes, even at the cost of some
+   September safeguards).**
+   - **42** ten paragraphs to eight, 428 words to about 220. The one-third
+     referral before promulgation is gone: one fifth of the members can already
+     seek review of a promulgated law, and the Court can grant interim
+     protection (69(3), 69(5)). The publication standstill, the re-referral
+     rules and the readoption filing interval went with it.
+   - **48(6)** the oath fallback before the Constitutional Court is deleted.
+   - **54** the three-vote guarantee, the statutory shortening of the sixty
+     days, and the state-of-exception pause are deleted; 47(3) now says a
+     dissolution falling due during a state of exception takes place within
+     five days after it ends.
+   - **57** the optional fourteen-day dissolution window and the bar on
+     dissolution while a motion is pending are deleted. Dissolution now follows
+     only from 44(3) and 54(4), neither of which a Prime Minister can trigger,
+     so the bar protected nothing.
+   - **91** eight paragraphs to six; the Election Commission's fifteen-day
+     deferral and the ninety-day preparation period are left to the cardinal
+     Act; two-thirds, territorial limit and five-day Court review remain.
+   - **96(7)** follows the shorter Article 42.
+
+4. **Immunity (owner's ruling was phrased as a question).** 39(3) now requires
+   two thirds of the members voting, the present Hungarian threshold, in place
+   of five sixths. Caveat recorded for the owner: no voting threshold can both
+   stop a majority shielding its own members and stop it stripping opponents.
+   The two peer routes that can are narrowing inviolability to arrest and
+   coercive measures (IT 68, FR 26, SK) or moving the decision to a court
+   (CY 83). Listed as a debate question.
+
+5. **Part III: rights and objectives of the State (owner: make the split).**
+   Part III is retitled. Every article now states enforceable rights first and
+   then, in a sentence beginning "It is an objective of the State…" /
+   "Államcél…", what public authorities must work towards. Article 24(6)
+   defines the term: pursued within the means available, a guide to law-making
+   and interpretation, no individual claim except as law provides (CH 41(3)–(4),
+   ES 53(3), IE 45).
+   - **26** basic health care for everyone, with scope and conditions set by
+     law, and no bar on further care at one's own expense (PL 68(2), SI 51,
+     FI 19; the Einav–Finkelstein "universal basic coverage" design).
+   - **27** the "right to work" becomes an employment objective, as in Hungary
+     2011 XII; the liberty to choose an occupation stays in Article 19.
+     Employers' collective rights added (EU Charter 28).
+   - **28** a hard core (assistance indispensable for a life in dignity: FI 19,
+     CH 12), statutory benefits in five named contingencies, the institutions,
+     and an objective that also names housing and access to basic public
+     services (Hungary 2011 XXII; FI 19, NL 22).
+   - **25(6), 31(3), 32(3)** education, culture and science; disability and old
+     age; environment and heritage, as objectives. 31(1)–(2) now give persons
+     with disabilities and older persons rights in the EU Charter's terms.
+
+6. **Hungarian orthography (owner: yes).** Offices and "állam" are lower-case
+   throughout (köztársasági elnök, miniszterelnök, az Országgyűlés elnöke,
+   legfőbb ügyész, ügyészség, alapvető jogok biztosa); named bodies keep their
+   capitals. STYLE-HU §4 and the GLOSSARY convention are changed accordingly.
+   Wording: 28 uses "társadalombiztosítás és szociális ellátórendszer"; 64(1)
+   "közvádló… képviseli a vádat" for "büntetőigény"; "nyugszik" is gone with
+   the paragraphs that used it; "népakarat" is used in 16(4) as an established
+   compound.
+
+**Left for debate, not drafted:** experimentation clause; purpose-of-the-State
+and border clauses; a general equal-opportunity clause; rehabilitation as the
+aim of punishment; prior review of treaties; incompatibilities of members;
+right to silence and to an interpreter; exclusion of unlawfully obtained
+evidence; free development of personality.

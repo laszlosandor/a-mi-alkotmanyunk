@@ -27,5 +27,5 @@ irányultsága, faja, bőrszíne, nemzeti vagy társadalmi származása, nyelve,
 vallása, politikai vagy más véleménye, vagyoni helyzete, születése, életkora,
 fogyatékossága vagy egyéb helyzete alapján.
 
-(3) A nők és a férfiak egyenjogúak. Az Állam előmozdítja egyenlőségük
+(3) A nők és a férfiak egyenjogúak. Az állam előmozdítja egyenlőségük
 tényleges megvalósulását.

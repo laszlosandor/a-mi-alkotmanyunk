@@ -15,30 +15,35 @@ hand.*
 
 | Source | Cited by (articles) | Count |
 |--------|---------------------|------:|
-| Germany (DE) | Preamble, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, … | 79 |
-| Spain (ES) | 1, 5, 100, 101, 12, 18, 27, 31, 34, 38, 42, 43, … | 35 |
-| Portugal (PT) | 9, 101, 12, 16, 22, 25, 26, 28, 30, 31, 59, 63, … | 27 |
-| Poland (PL) | Preamble, 2, 3, 4, 6, 100, 101, 17, 29, 33, 36, 37, … | 26 |
-| Italy (IT) | 19, 26, 27, 35, 36, 39, 41, 48, 49, 50, 51, 52, … | 23 |
-| Finland (FI) | 5, 7, 8, 10, 11, 15, 30, 48, 94 | 9 |
-| Austria (AT) | 72, 78, 81, 83 | 4 |
+| Germany (DE) | Preamble, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, … | 83 |
+| Spain (ES) | 1, 5, 100, 101, 12, 18, 24, 27, 31, 34, 38, 42, … | 36 |
+| Poland (PL) | Preamble, 2, 3, 4, 6, 100, 101, 16, 17, 24, 25, 26, … | 35 |
+| Portugal (PT) | 9, 101, 11, 12, 12, 16, 16, 22, 25, 26, 28, 30, … | 30 |
+| Italy (IT) | 19, 20, 26, 26, 27, 35, 36, 39, 41, 48, 49, 50, … | 25 |
+| Hungary (1949/1989 and 2011 baselines) (HU) | 16, 19, 20, 21, 23, 24, 25, 27, 28, 43, 53, 66, … | 15 |
+| Finland (FI) | 5, 7, 8, 10, 11, 15, 25, 26, 28, 30, 30, 48, … | 14 |
+| Switzerland (CH) | 12, 18, 24, 28, 46, 77 | 6 |
+| Estonia (EE) | Preamble, 1, 10, 24, 44, 86 | 6 |
+| EU Charter of Fundamental Rights (EU CFR) | 21, 23, 23, 24, 27, 31 | 6 |
+| Austria (AT) | 58, 72, 78, 81, 83 | 5 |
 | European Convention on Human Rights (ECHR) | 17, 20, 21, 24 | 4 |
 | Ireland (IE) | 48, 76, 77, 96 | 4 |
-| Hungary (1949/1989 and 2011 baselines) (HU) | 43, 66, 77 | 3 |
+| Netherlands (NL) | 13, 18, 20, 56 | 4 |
+| Sweden (SE) | 14, 18, 46, 60 | 4 |
+| Slovenia (SI) | 10, 26, 72, 82 | 4 |
+| Slovakia (SK) | 1, 10, 19, 71 | 4 |
+| Belgium (BE) | 30, 58 | 2 |
 | Czech Republic (CZ) | Preamble, 88 | 2 |
-| Estonia (EE) | Preamble, 1 | 2 |
-| EU Charter of Fundamental Rights (EU CFR) | 23, 24 | 2 |
 | France (FR) | 4, 32 | 2 |
 | Greece (GR) | 54, 74 | 2 |
 | International Covenant on Civil and Political Rights (ICCPR) | 9, 24 | 2 |
-| Netherlands (NL) | 13, 56 | 2 |
-| Sweden (SE) | 14, 60 | 2 |
-| Switzerland (CH) | 77 | 1 |
+| Lithuania (LT) | 19, 82 | 2 |
 | EU General Data Protection Regulation (EU GDPR) | 85 | 1 |
 | Treaty on the Functioning of the European Union (EU TFEU) | 82 | 1 |
+| Croatia (HR) | 44 | 1 |
 | Japan (JP) | 73 | 1 |
+| Norway (NO) | 25 | 1 |
 | Romania (RO) | 83 | 1 |
-| Slovakia (SK) | 1 | 1 |
 
 ## Weighting methodology (summary)
 

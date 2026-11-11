@@ -16,13 +16,13 @@ hungarian_baseline_used: full
 durability: competences largely uncoded; boundary-consent and anti-targeting rest on the qualitative record (JP Art 95) (topic 08)
 references_articles: []
 referenced_by_articles: [101]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 73 — Powers and competences of local government
 
-(1) Local governments manage the local public affairs of their territory. These
-include local services, planning, local taxes within the limits of law, and
+(1) Local governments manage the local public affairs of their territory. Within
+the limits of law, these include local services, planning, and local taxes, and
 other matters conferred on them by law.
 
 (2) The boundaries of a local community may not be altered without consulting

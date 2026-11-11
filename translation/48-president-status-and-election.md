@@ -20,36 +20,31 @@ hungarian_baseline_used: full
 durability: indirect election Defensible minority (35% EUw among EU republics, trend-bucking, deliberate); 5-yr term ~75%; oath 93% EUw (topics 04/06)
 references_articles: []
 referenced_by_articles: [49, 101]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v3
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v4
 ---
 
-## 48. cikk — A Köztársasági Elnök jogállása és megválasztása
+## 48. cikk — A köztársasági elnök jogállása és megválasztása
 
-(1) A Köztársasági Elnök az államfő. A Köztársasági Elnök kifejezi a nemzet
+(1) A köztársasági elnök az államfő. A köztársasági elnök kifejezi a nemzet
 egységét, és az Alkotmány őre.
 
-(2) A Köztársasági Elnököt az Országgyűlés öt évre választja.
+(2) A köztársasági elnököt az Országgyűlés öt évre választja.
 
-(3) Az első két szavazás során az Országgyűlés a Köztársasági Elnököt az
+(3) Az első két szavazás során az Országgyűlés a köztársasági elnököt az
 összes képviselő kétharmadának szavazatával választja meg. A harmadik
 szavazástól az összes képviselő többsége elegendő. A sikertelen szavazást
-hét napon belül megismétlik, amíg a Köztársasági Elnököt meg nem választják.
+hét napon belül megismétlik, amíg a köztársasági elnököt meg nem választják.
 
-(4) Hivatalba lépése előtt a Köztársasági Elnök az Országgyűlés előtt esküt
+(4) Hivatalba lépése előtt a köztársasági elnök az Országgyűlés előtt esküt
 tesz. Az eskü szövegét törvény állapítja meg.
 
-(5) Az Országgyűlés Elnöke a választást a Köztársasági Elnök megbízatási
+(5) Az Országgyűlés elnöke a választást a köztársasági elnök megbízatási
 idejének lejártát megelőző hatvanadik és harmincadik nap között, korábbi
 megüresedés esetén pedig tizenöt napon belül megkezdi.
 
-(6) Az előző megbízatás lejárta előtt megválasztott Köztársasági Elnök a
-lejárat előtt esküt tesz, és az előző megbízatás megszűnésekor lép hivatalba.
-Megüresedés vagy késedelmes választás esetén a megválasztott Köztársasági Elnök
-hét napon belül esküt tesz és hivatalba lép. Ha az Országgyűlés az irányadó
-határidőn belül nem biztosít lehetőséget az eskütételre, a megválasztott
-Köztársasági Elnök további hét napon belül az Alkotmánybíróság előtt tesz
-esküt. Az eskütétel elmulasztása csak akkor teszi hatálytalanná a
-megválasztást, ha az eskütételre lehetőséget biztosítottak; ekkor tizenöt napon
-belül új választás kezdődik.
+(6) Az előző megbízatás lejárta előtt megválasztott köztársasági elnök az
+előző megbízatás megszűnésekor lép hivatalba. Megüresedés vagy késedelmes
+választás esetén a megválasztott köztársasági elnök a megválasztásától
+számított hét napon belül lép hivatalba.

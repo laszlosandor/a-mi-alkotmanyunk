@@ -9,13 +9,22 @@ primary_sources:
   - country: ES
     article: 108-114
     why: well-organized accountability mechanisms
+  - country: SE
+    article: "IG 4:8"
+    why: "each committee follows up and evaluates decisions of the Riksdag"
+  - country: DE
+    article: "91d"
+    why: "comparative studies of administrative performance, published"
+  - country: CH
+    article: "170"
+    why: "federal measures are evaluated with regard to their effectiveness"
 hungarian_baseline_used: partial
 durability: government accountability cluster EU-concentrated and durable (dismissable 88%, no-confidence 80%, interpellation 80% EUw) (topics 04/05)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v3
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v4
 ---
 
 ## 46. cikk — A végrehajtó hatalom ellenőrzése és felelőssége
@@ -25,3 +34,7 @@ translation_status: hu-v3
 (2) Az országgyűlési képviselők kérdést és interpellációt intézhetnek a
 Kormányhoz és tagjaihoz, akik a házszabályban meghatározott időn belül
 válaszolnak.
+
+(3) Az Országgyűlés gondoskodik a törvények és a közkiadások hatásának
+értékeléséről. Ebben az Állami Számvevőszék segíti; az értékelések
+nyilvánosak.

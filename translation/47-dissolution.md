@@ -11,11 +11,11 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline_used: partial
 durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
-references_articles: [57, 91]
-referenced_by_articles: [50, 54, 57]
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v3
+references_articles: [91]
+referenced_by_articles: [44, 50, 54]
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v4
 ---
 
 ## 47. cikk — A feloszlatás és a megbízatás megszűnése
@@ -23,15 +23,14 @@ translation_status: hu-v3
 (1) Az Országgyűlés megbízatása akkor szűnik meg, amikor a következő
 általános választáson megválasztott Országgyűlés alakuló ülését megtartja.
 
-(2) A Köztársasági Elnök az Országgyűlést csak az Alkotmányban meghatározott
+(2) A köztársasági elnök az Országgyűlést csak az Alkotmányban meghatározott
 esetekben oszlathatja fel.
 
-(3) Az Országgyűlés különleges jogrend idején nem oszlatható fel.
-A folyamatban lévő bizalmatlansági indítvány is kizárja a feloszlatást,
-az 57. cikkben meghatározott időre.
+(3) Az Országgyűlés különleges jogrend idején nem oszlatható fel. A különleges
+jogrend idején esedékessé vált feloszlatást a köztársasági elnök annak
+megszűnését követő öt napon belül rendeli el.
 
 (4) A Nemzeti Választási Bizottság a feloszlatást követő öt napon belül
 kitűzi és közzéteszi az általános választás időpontját. A szavazást a
-feloszlatást követő negyvenötödik és hatvanadik nap között kell
-megtartani, a 91. cikk figyelembevételével. A feloszlatás nem tolhatja
-ki az említett cikk alapján már rögzített választási határidőket.
+feloszlatást követő negyvenötödik és hatvanadik nap között kell megtartani,
+a 91. cikk figyelembevételével.

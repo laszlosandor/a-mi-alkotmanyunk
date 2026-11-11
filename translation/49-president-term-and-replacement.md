@@ -18,25 +18,25 @@ translated_from: draft-v2
 translation_status: hu-v3
 ---
 
-## 49. cikk — A Köztársasági Elnök megbízatási ideje és helyettesítése
+## 49. cikk — A köztársasági elnök megbízatási ideje és helyettesítése
 
-(1) A Köztársasági Elnök egy alkalommal újraválasztható.
+(1) A köztársasági elnök egy alkalommal újraválasztható.
 
 (2) Az ötéves megbízatás a 48. cikk szerinti hivatalba lépéssel kezdődik,
 és az öt év elteltével megszűnik. Az utód késedelmes megválasztása vagy
 eskütétele nem hosszabbítja meg a megbízatást.
 
-(3) Ha a tisztség megüresedik, az Országgyűlés Elnöke az utód hivatalba
-lépéséig gyakorolja a Köztársasági Elnök feladatait. Ugyanez érvényes a
+(3) Ha a tisztség megüresedik, az Országgyűlés elnöke az utód hivatalba
+lépéséig gyakorolja a köztársasági elnök feladatait. Ugyanez érvényes a
 megbízatás rendes lejárta után, ha az utód még nem lépett hivatalba.
 
 (4) Az 52. cikk szerint megállapított akadályoztatás vagy felfüggesztés
-idején az Országgyűlés Elnöke gyakorolja a Köztársasági Elnök feladatait.
+idején az Országgyűlés elnöke gyakorolja a köztársasági elnök feladatait.
 E helyettesítés a megállapítás hatályának megszűnéséig vagy az utód
 hivatalba lépéséig tart.
 
-(5) Amíg a Köztársasági Elnököt helyettesíti, az Országgyűlés Elnöke
-nem gyakorolja országgyűlési feladatait. Az Elnök feladatait a 40. cikk
-szerint kijelölt alelnök látja el. Ha az Elnök a Köztársasági Elnököt
-sem tudja helyettesíteni, a kijelölt alelnök helyettesíti az államfőt,
-és a soron következő alelnök látja el az Országgyűlés Elnökének feladatait.
+(5) Amíg a köztársasági elnököt helyettesíti, az Országgyűlés elnöke
+nem gyakorolja országgyűlési feladatait. Ezeket a 40. cikk szerint kijelölt
+alelnök látja el. Ha az Országgyűlés elnöke a köztársasági elnököt sem tudja
+helyettesíteni, a kijelölt alelnök helyettesíti az államfőt, és a soron
+következő alelnök látja el az Országgyűlés elnökének feladatait.

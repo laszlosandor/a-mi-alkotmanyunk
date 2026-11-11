@@ -9,13 +9,22 @@ primary_sources:
   - country: FI
     article: 7
     why: clear procedural protections
+  - country: SK
+    article: "17(2)"
+    why: "no deprivation of liberty for inability to fulfil a contractual obligation"
+  - country: EE
+    article: "20"
+    why: "same guarantee; also ECHR Protocol 4 Article 1"
+  - country: SI
+    article: "30"
+    why: "redress for unlawful deprivation of liberty"
 hungarian_baseline_used: full
 durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 10. cikk — A személyi szabadság és biztonság
@@ -28,3 +37,8 @@ meghatározott okokból és törvényben meghatározott eljárás alapján.
 (3) Akit szabadságától megfosztottak, jogosult arra, hogy ennek okairól
 haladéktalanul tájékoztassák, hogy a megfosztás jogszerűségét bíróság
 haladéktalanul felülvizsgálja, és hogy jogi segítségnyújtásban részesüljön.
+
+(4) Senki sem fosztható meg szabadságától pusztán azért, mert szerződéses
+kötelezettségét nem tudja teljesíteni.
+
+(5) Akit jogellenesen fosztottak meg szabadságától, kártérítésre jogosult.

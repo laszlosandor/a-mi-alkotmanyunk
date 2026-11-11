@@ -9,19 +9,32 @@ primary_sources:
   - country: ES
     article: 97
     why: direction of domestic and foreign policy and administration
+  - country: DE
+    article: "80(1)"
+    why: "the authorising law specifies the content, purpose and scope of the regulation-making power"
+  - country: BE
+    article: "108"
+    why: "regulations may never suspend the laws or dispense from their execution"
+  - country: AT
+    article: "18"
+    why: "the entire public administration is based on law"
 hungarian_baseline_used: full
 durability: coded government regulation Defensible minority (38% EUw, HU's own coding) (topic 06)
 references_articles: [87, 88]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 58 — Powers and duties of the Government
 
 (1) The Government directs domestic and foreign policy and the civil
-administration.
+administration, and ensures that the laws are carried out.
 
 (2) The Government directs the armed forces, subject to Articles 87 and 88.
 
-(3) The Government issues regulations within the limits set by law. A regulation
-may not conflict with a law.
+(3) The Government issues regulations to carry out the laws. A regulation that
+imposes duties on persons or limits their rights requires an authorization by
+law, which states its content, purpose, and scope.
+
+(4) A regulation may not conflict with a law. Outside a state of exception, it
+may neither suspend a law nor exempt any person from it.

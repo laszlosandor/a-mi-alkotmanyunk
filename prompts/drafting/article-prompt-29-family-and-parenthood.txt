@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 29: Protection of marriage, family, and parenthood** of the proposed Hungarian constitution.
 
-This article belongs to Part III — Social, Economic, and Cultural Rights. Current file status: **draft-v2**
+This article belongs to Part III — Social, Economic, and Cultural Rights and Objectives of the State. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -57,7 +57,7 @@ frontmatter (filled in by you):
 ---
 article: 29
 title: Protection of marriage, family, and parenthood
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 primary_sources:
   - country: DE
     article: 6

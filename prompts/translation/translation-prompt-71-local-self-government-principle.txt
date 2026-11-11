@@ -12,12 +12,12 @@ Translate **Article 71 (Principle of local self-government)** into Hungarian, pr
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 71")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/71-local-self-government-principle.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-71): translate Principle of local self-government`.
 
@@ -36,23 +36,23 @@ English structure exactly (same paragraphs, same items). Commit:
 | English | Hungarian |
 |---|---|
 | Hungary | Magyarország |
-| the State | az Állam |
+| the State | az állam |
 | the People | a nemzet |
 | this Constitution | ez az Alkotmány |
 | the Republic | a Köztársaság |
 | the Government | a Kormány |
 | the National Assembly | az Országgyűlés |
-| the President of the Republic | a Köztársasági Elnök |
-| the Prime Minister | a Miniszterelnök |
+| the President of the Republic | a köztársasági elnök |
+| the Prime Minister | a miniszterelnök |
 | Minister | miniszter |
 | the Constitutional Court | az Alkotmánybíróság |
 | justice | alkotmánybíró |
 | the Curia | a Kúria |
-| the Public Prosecution Service | az Ügyészség |
-| the Prosecutor General | a Legfőbb Ügyész |
+| the Public Prosecution Service | az ügyészség |
+| the Prosecutor General | a legfőbb ügyész |
 | the National Bank of Hungary | a Magyar Nemzeti Bank |
 | the State Audit Office | az Állami Számvevőszék |
-| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the Commissioner for Fundamental Rights | az alapvető jogok biztosa |
 | the National Council of the Judiciary | az Országos Bírói Tanács |
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
@@ -66,9 +66,9 @@ English structure exactly (same paragraphs, same items). Commit:
 | referendum | népszavazás |
 | legislative initiative | törvénykezdeményezés |
 | local self-government | helyi önkormányzat |
-| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| Speaker of the National Assembly | az Országgyűlés elnöke |
 | nationalities living in Hungary | a Magyarországon élő nemzetiségek |
-| municipality | település |
+| municipality | község vagy város; önkormányzata a községi vagy városi önkormányzat |
 | county | megye |
 | Boundary Commission | Választókerületi Bizottság |
 | registered voter | választópolgár |
@@ -76,6 +76,8 @@ English structure exactly (same paragraphs, same items). Commit:
 | general election | általános választás |
 | national assets | nemzeti vagyon |
 | promulgation | kihirdetés |
+| objective of the State | államcél |
+| nominating body | jelölőtestület |
 | proclamation | kihirdetési nyilatkozat |
 
 ---
@@ -97,11 +99,20 @@ primary_sources:
   - country: IT
     article: 118
     why: subsidiarity as the principle of competence assignment
+  - country: PL
+    article: "170"
+    why: "members of a self-governing community may decide matters concerning it by referendum"
+  - country: SK
+    article: "67(1)"
+    why: "territorial self-administration performed also by local referendum"
+  - country: HU
+    article: "XXIII(7), 31(2) (2011 Fundamental Law); 44 (1989 Constitution)"
+    why: "local referendum on matters within local government competence"
 hungarian_baseline_used: full
 durability: local-tier recognition 100% EUw with zero peer removals ever (topic 08)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 71 — Principle of local self-government
@@ -112,4 +123,7 @@ their affairs through elected councils, within the framework of law.
 (2) Public responsibilities are exercised, so far as practicable, by the level
 of government closest to the citizen at which they can be discharged
 effectively.
+
+(3) The voters of a local community may decide local public affairs by local
+referendum, as set out in law.
 ````

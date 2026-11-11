@@ -34,9 +34,9 @@ Országgyűlés az összes képviselő kétharmadának szavazatával dönt.
 (3) A kihirdetés megjelöli indokait, területi hatályát és időtartamát.
 Területi hatálya és időtartama nem haladhatja meg a veszély által indokolt mértéket.
 
-(4) Ha az Országgyűlés Elnöke igazolja, hogy az Országgyűlés nem tud időben
-összeülni, a Köztársasági Elnök ideiglenes különleges jogrendet hirdethet ki.
-Ha az Országgyűlés Elnöke a Köztársasági Elnök feladatait látja el,
+(4) Ha az Országgyűlés elnöke igazolja, hogy az Országgyűlés nem tud időben
+összeülni, a köztársasági elnök ideiglenes különleges jogrendet hirdethet ki.
+Ha az Országgyűlés elnöke a köztársasági elnök feladatait látja el,
 az igazolást a házszabály szerint előzetesen kijelölt országgyűlési alelnök adja.
 A kihirdetés hatályát veszti, ha az Országgyűlés tizenöt napon belül
 a (2) bekezdés szerint meg nem erősíti. E megerősítés nélkül lényegében

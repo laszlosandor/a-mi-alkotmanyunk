@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 24: General provisions on rights and their limitation** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v4**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -52,7 +52,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Fundamental rights may be limited only by generally applicable law, for a legitimate constitutional aim, where necessary and proportionate; their essential content remains protected. Rights reserved to citizens retain that scope. During a state of exception under Articles 88 and 89, the protected Article 7 dignity, Article 9 life and integrity protections, Article 13 freedoms and Article 21 legality guarantees may not be suspended or their ordinary safeguards relaxed. This distinguishes absolute prohibitions from permissible ordinary limitations; emergency declaration creates no lower standard.
+> (1) A fundamental right may be limited only by law. A limit may serve only the rights of others, national security, public safety and order, public health, the environment, or another value protected by this Constitution. A limitation is permitted only where it is necessary to achieve that aim and proportionate to it. A law limiting a fundamental right shall apply generally and not to a single case. (2) The essential content of a fundamental right may not be restricted. (3) Even during a state of exception under Articles 88 and 89, the following rights and principles may not be suspended, and their ordinary constitutional safeguards may not be relaxed: (a) human dignity (Article 7); (b) the right to life and to physical and mental integrity, and the prohibitions in Article 9; (c) freedom of thought, conscience, and religion (Article 13); and (d) the principle of legality in criminal matters (Article 21). (4) Some rights under this Constitution are reserved to Hungarian citizens. Such a right extends to nationals of other member states of the European Union, and to other foreigners, only as this Constitution or a treaty binding on Hungary expressly provides. (5) Fundamental rights and duties also apply to legal persons, to the extent that their nature permits. (6) Where this Constitution sets an objective of the State, public authorities pursue it within the means available. An objective guides the making and the interpretation of laws. It creates no individual claim, except as law provides.
 
 ### Drafting instructions
 
@@ -81,7 +81,7 @@ hungarian_baseline_used: partial
 durability: "uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)"
 references_articles: [7, 9, 13, 21, 88, 89]
 referenced_by_articles: [9, 13, 17, 89]
-status: draft-v4
+status: draft-v5
 ---
 ```
 

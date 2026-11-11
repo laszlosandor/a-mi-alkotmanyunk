@@ -1,7 +1,7 @@
 ---
 article: 31
 title: Rights of persons with disabilities and the elderly
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 primary_sources:
   - country: PT
     article: 71-72
@@ -9,16 +9,24 @@ primary_sources:
   - country: ES
     article: 49-50
     why: state action duty plus dignity guarantee
+  - country: EU CFR
+    article: "25, 26"
+    why: "the elderly: a life of dignity and independence; persons with disabilities: independence, integration, participation"
 hungarian_baseline_used: full
 durability: Mainstream state-duty register; CRPD framing uncoded (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 31 — Rights of persons with disabilities and the elderly
 
-(1) The State shall promote the autonomy, social participation, and inclusion of
-persons with disabilities and of the elderly.
+(1) Persons with disabilities have the right to live independently and to take
+part in the life of the community. Law ensures accessibility and reasonable
+accommodation.
 
-(2) The State shall ensure conditions appropriate to their dignity.
+(2) Older persons have the right to lead a life of dignity and independence and
+to take part in social and cultural life.
+
+(3) It is an objective of the State to promote the autonomy, social
+participation, and inclusion of persons with disabilities and of older persons.

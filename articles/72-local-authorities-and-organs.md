@@ -12,17 +12,20 @@ primary_sources:
   - country: AT
     article: 108
     why: capital with combined municipal and county-tier functions (Vienna model)
+  - country: SI
+    article: "139"
+    why: "a municipality comprises a settlement or several settlements bound by common needs and interests"
 hungarian_baseline_used: full
 durability: two-tier naming 53% EUw, durable where adopted (HU moves 0->1); Budapest status uncoded (topic 08)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 72 — Local authorities and their organs
 
 (1) Hungary is divided into municipalities and counties. The municipality is the
-basic unit of local self-government.
+basic unit of local self-government; it may comprise one settlement or several.
 
 (2) Each local community has a representative body elected by universal, equal,
 direct, and secret suffrage. The representative body is elected for a term of

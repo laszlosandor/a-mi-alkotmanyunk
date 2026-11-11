@@ -12,12 +12,12 @@ Translate **Article 16 (Freedom of association)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 16")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/16-freedom-of-association.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-16): translate Freedom of association`.
 
@@ -36,23 +36,23 @@ English structure exactly (same paragraphs, same items). Commit:
 | English | Hungarian |
 |---|---|
 | Hungary | Magyarország |
-| the State | az Állam |
+| the State | az állam |
 | the People | a nemzet |
 | this Constitution | ez az Alkotmány |
 | the Republic | a Köztársaság |
 | the Government | a Kormány |
 | the National Assembly | az Országgyűlés |
-| the President of the Republic | a Köztársasági Elnök |
-| the Prime Minister | a Miniszterelnök |
+| the President of the Republic | a köztársasági elnök |
+| the Prime Minister | a miniszterelnök |
 | Minister | miniszter |
 | the Constitutional Court | az Alkotmánybíróság |
 | justice | alkotmánybíró |
 | the Curia | a Kúria |
-| the Public Prosecution Service | az Ügyészség |
-| the Prosecutor General | a Legfőbb Ügyész |
+| the Public Prosecution Service | az ügyészség |
+| the Prosecutor General | a legfőbb ügyész |
 | the National Bank of Hungary | a Magyar Nemzeti Bank |
 | the State Audit Office | az Állami Számvevőszék |
-| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the Commissioner for Fundamental Rights | az alapvető jogok biztosa |
 | the National Council of the Judiciary | az Országos Bírói Tanács |
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
@@ -66,9 +66,9 @@ English structure exactly (same paragraphs, same items). Commit:
 | referendum | népszavazás |
 | legislative initiative | törvénykezdeményezés |
 | local self-government | helyi önkormányzat |
-| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| Speaker of the National Assembly | az Országgyűlés elnöke |
 | nationalities living in Hungary | a Magyarországon élő nemzetiségek |
-| municipality | település |
+| municipality | község vagy város; önkormányzata a községi vagy városi önkormányzat |
 | county | megye |
 | Boundary Commission | Választókerületi Bizottság |
 | registered voter | választópolgár |
@@ -76,6 +76,8 @@ English structure exactly (same paragraphs, same items). Commit:
 | general election | általános választás |
 | national assets | nemzeti vagyon |
 | promulgation | kihirdetés |
+| objective of the State | államcél |
+| nominating body | jelölőtestület |
 | proclamation | kihirdetési nyilatkozat |
 
 ---
@@ -94,11 +96,23 @@ primary_sources:
   - country: PT
     article: 46
     why: clear treatment of formation and dissolution
+  - country: DE
+    article: "21(1)"
+    why: "parties form the political will; internal democracy; public accounting for funds and assets"
+  - country: PL
+    article: "11(2)"
+    why: "the financing of political parties is open to public inspection"
+  - country: PT
+    article: "46(3), 51(6)"
+    why: "no one obliged to belong to an association; limits on and publicity of party financing"
+  - country: HU
+    article: "3 (1989 Constitution)"
+    why: "parties take part in forming the popular will and may not exercise public power directly"
 hungarian_baseline_used: full
 durability: ASSOC 88% EUw anchor-grade (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 16 — Freedom of association
@@ -109,4 +123,15 @@ political parties and trade unions, freely and without prior authorization.
 (2) Associations whose aims or activities are contrary to the criminal law or
 directed against the constitutional order are prohibited. An association may be
 dissolved only on those grounds and only by decision of a court.
+
+(3) No person may be compelled to join an association or to remain a member of
+one.
+
+(4) Political parties take part in forming and expressing the will of the
+People. Their internal organization conforms to democratic principles. They may
+not exercise public power directly.
+
+(5) Political parties account publicly for the sources and the use of their
+funds and for their assets. Law sets limits on the financing of parties and of
+election campaigns, and makes it public.
 ````

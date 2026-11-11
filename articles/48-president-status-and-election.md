@@ -20,7 +20,7 @@ hungarian_baseline_used: full
 durability: indirect election Defensible minority (35% EUw among EU republics, trend-bucking, deliberate); 5-yr term ~75%; oath 93% EUw (topics 04/06)
 references_articles: []
 referenced_by_articles: [49, 101]
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 48 — Status and election of the President of the Republic
@@ -41,11 +41,6 @@ National Assembly. The text of the oath is set out in law.
 (5) The Speaker begins the election between sixty and thirty days before the
 President's term expires, or within fifteen days of an earlier vacancy.
 
-(6) A President elected before the preceding term expires takes the oath before
-that expiry and assumes office when the preceding term ends. After a vacancy or
-delayed election, the President-elect takes the oath and assumes office within
-seven days of election. If the National Assembly does not provide an
-opportunity to take the oath within the applicable period, the President-elect
-takes the oath before the Constitutional Court within a further seven days.
-Failure to take the oath voids the election only where an opportunity was
-provided, and a new election begins within fifteen days.
+(6) A President elected before the preceding term expires assumes office when
+that term ends. After a vacancy or a delayed election, the President assumes
+office within seven days of election.

@@ -16,7 +16,7 @@ hungarian_baseline_used: partial
 durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
 references_articles: [38, 42, 43, 88, 97]
 referenced_by_articles: [69]
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 96 — Initiative and procedure for amendment
@@ -46,10 +46,10 @@ Where a referendum is required, the transmission period starts upon publication
 of the final referendum result establishing approval under paragraph (4).
 Otherwise it starts upon adoption in the second reading.
 
-(7) The President may not return an amendment to the National Assembly.
-The referral rights, filing periods, promulgation deadlines
-and Speaker's duty under Article 42 apply. Review concerns compliance with the
-constitutional procedure for amendment and with Article 97.
+(7) The President may not return an amendment to the National Assembly, but
+may refer it to the Constitutional Court. The deadlines and the Speaker's duty
+under Article 42 apply. Review concerns compliance with the constitutional
+procedure for amendment and with Article 97.
 
 (8) An amendment found to breach those requirements may not be promulgated.
 Any corrected proposal shall repeat the procedure in this Article, including

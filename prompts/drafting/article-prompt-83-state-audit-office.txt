@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 83: The State Audit Office** of the proposed Hungarian constitution.
 
-This article belongs to Part XII — Public Finances. Current file status: **draft-v4**
+This article belongs to Part XII — Public Finances. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part XII — Public Finances. Current file status: **dra
     - `research/topics/ombudsman-and-oversight-bodies-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/86-*.md` (Article 86)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -50,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The State Audit Office is the supreme financial and audit body of the National Assembly. Its president is elected by a two-thirds majority of the members of the National Assembly for a non-renewable term of nine years. After term expiry, the president continues until the successor takes office unless the president resigns or is lawfully removed. The three-fifths threshold applies one year after term expiry or an earlier vacancy, regardless of continued service, until a successor takes office. Law provides timely nominations and independent continuity during absence or vacancy; the Assembly votes within thirty days of nomination and every thirty days after an unsuccessful vote. There is no further threshold reduction.
+> (1) The State Audit Office is the supreme financial and audit body of the National Assembly. It audits the execution of the state budget and the management of public funds and national assets. (2) The Office reports to the National Assembly. Its reports are public. (3) The president of the State Audit Office is elected by a majority of two-thirds of all the members of the National Assembly, as provided in Article 86. The president's term is nine years and may not be renewed. (4) The president and auditors of the State Audit Office enjoy the independence of judges in the performance of their duties.
 
 ### Drafting instructions
 
@@ -77,9 +77,9 @@ primary_sources:
     why: Supreme Audit Office with clear mandate
 hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
-references_articles: []
+references_articles: [86]
 referenced_by_articles: []
-status: draft-v4
+status: draft-v5
 ---
 ```
 

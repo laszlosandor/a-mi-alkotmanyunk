@@ -1,7 +1,7 @@
 ---
 article: 31
 title: Rights of persons with disabilities and the elderly
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 primary_sources:
   - country: PT
     article: 71-72
@@ -9,18 +9,26 @@ primary_sources:
   - country: ES
     article: 49-50
     why: state action duty plus dignity guarantee
+  - country: EU CFR
+    article: "25, 26"
+    why: "the elderly: a life of dignity and independence; persons with disabilities: independence, integration, participation"
 hungarian_baseline_used: full
 durability: Mainstream state-duty register; CRPD framing uncoded (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 31. cikk — A fogyatékossággal élő személyek és az idősek jogai
 
-(1) Az Állam előmozdítja a fogyatékossággal élő személyek és az idősek
-önállóságát, társadalmi részvételét és befogadását.
+(1) A fogyatékossággal élő személyeknek joguk van az önálló életvitelhez és a
+közösség életében való részvételhez. Az akadálymentességet és az észszerű
+alkalmazkodást törvény biztosítja.
 
-(2) Az Állam méltóságuknak megfelelő feltételeket biztosít.
+(2) Az időseknek joguk van a méltó és önálló élethez, valamint a társadalmi és
+kulturális életben való részvételhez.
+
+(3) Államcél a fogyatékossággal élő személyek és az idősek önállóságának,
+társadalmi részvételének és befogadásának előmozdítása.

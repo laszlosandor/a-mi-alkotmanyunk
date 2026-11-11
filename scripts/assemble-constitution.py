@@ -51,10 +51,10 @@ a fordítás szabályai a `research/STYLE-HU.md` fájlban találhatók.*
 PARTS_HU = {
     "I — Foundational Provisions": "I. rész — Alapvető rendelkezések",
     "II — Fundamental Rights and Freedoms": "II. rész — Alapvető jogok és szabadságok",
-    "III — Social, Economic, and Cultural Rights": "III. rész — Szociális, gazdasági és kulturális jogok",
+    "III — Social, Economic, and Cultural Rights and Objectives of the State": "III. rész — Szociális, gazdasági és kulturális jogok és államcélok",
     "IV — Duties and Citizenship": "IV. rész — Kötelességek és állampolgárság",
     "V — The National Assembly": "V. rész — Az Országgyűlés",
-    "VI — The President of the Republic": "VI. rész — A Köztársasági Elnök",
+    "VI — The President of the Republic": "VI. rész — A köztársasági elnök",
     "VII — The Government": "VII. rész — A Kormány",
     "VIII — The Judiciary": "VIII. rész — Az igazságszolgáltatás",
     "IX — The Constitutional Court": "IX. rész — Az Alkotmánybíróság",

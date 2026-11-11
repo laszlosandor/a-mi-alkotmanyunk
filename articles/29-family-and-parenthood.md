@@ -1,7 +1,7 @@
 ---
 article: 29
 title: Protection of marriage, family, and parenthood
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 primary_sources:
   - country: DE
     article: 6

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 16: Freedom of association** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -46,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Every person has the right to form and join associations, including political parties and trade unions, freely and without prior authorization. Associations whose aims or means are contrary to the criminal law or to this Constitution may be dissolved only by judicial decision.
+> (1) Every person has the right to form and to join associations, including political parties and trade unions, freely and without prior authorization. (2) Associations whose aims or activities are contrary to the criminal law or directed against the constitutional order are prohibited. An association may be dissolved only on those grounds and only by decision of a court. (3) No person may be compelled to join an association or to remain a member of one. (4) Political parties take part in forming and expressing the will of the People. Their internal organization conforms to democratic principles. They may not exercise public power directly. (5) Political parties account publicly for the sources and the use of their funds and for their assets. Law sets limits on the financing of parties and of election campaigns, and makes it public.
 
 ### Drafting instructions
 
@@ -69,7 +69,7 @@ hungarian_baseline_used: full
 durability: ASSOC 88% EUw anchor-grade (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

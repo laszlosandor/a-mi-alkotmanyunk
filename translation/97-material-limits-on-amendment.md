@@ -29,7 +29,7 @@ lényeges tartalmukat érinti.
 
 (b) a jogállamiságra;
 
-(c) az Állam demokratikus és parlamentáris jellegére;
+(c) az állam demokratikus és parlamentáris jellegére;
 
 (d) az állami hatalmi ágak elválasztására; és
 

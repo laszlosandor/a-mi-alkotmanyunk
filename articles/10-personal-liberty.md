@@ -9,11 +9,20 @@ primary_sources:
   - country: FI
     article: 7
     why: clear procedural protections
+  - country: SK
+    article: "17(2)"
+    why: "no deprivation of liberty for inability to fulfil a contractual obligation"
+  - country: EE
+    article: "20"
+    why: "same guarantee; also ECHR Protocol 4 Article 1"
+  - country: SI
+    article: "30"
+    why: "redress for unlawful deprivation of liberty"
 hungarian_baseline_used: full
 durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 10 — Personal liberty and security
@@ -25,3 +34,8 @@ procedures established by law.
 
 (3) Anyone deprived of liberty has the right to be informed promptly of the
 reasons, to a prompt judicial review of its lawfulness, and to legal assistance.
+
+(4) No person may be deprived of liberty merely because of inability to fulfil
+a contractual obligation.
+
+(5) Every person unlawfully deprived of liberty has the right to compensation.

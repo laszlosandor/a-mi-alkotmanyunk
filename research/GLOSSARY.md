@@ -12,23 +12,23 @@ are listed under "Hungarian rendering conventions" below.
 | Term | English definition | Hungarian | Appears in |
 |------|-------------------|-----------------|------------|
 | Hungary | The sovereign State whose constitution is set out in this document. | Magyarország | passim |
-| the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az Állam | passim |
-| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a nemzet | 2, 37 |
+| the State | Hungary acting in its sovereign capacity, including its institutions and authorities. | az állam | passim |
+| the People | The Hungarian citizens collectively, in whom sovereignty is vested. | a nemzet | 2, 16, 37 |
 | this Constitution | The present document, in force from the date of its entry into force. | ez az Alkotmány | passim |
 | the Republic | Hungary as a parliamentary republic; equivalent to "Hungary" but emphasizing its form. | a Köztársaság | 1, 48 |
 | the Government | The cabinet of ministers led by the Prime Minister; the executive branch in its collective capacity. | a Kormány | passim |
 | the National Assembly | The unicameral parliament of Hungary. | az Országgyűlés | passim |
-| the President of the Republic | The head of state of Hungary. | a Köztársasági Elnök | passim |
-| the Prime Minister | The head of the Government. | a Miniszterelnök | passim |
+| the President of the Republic | The head of state of Hungary. | a köztársasági elnök | passim |
+| the Prime Minister | The head of the Government. | a miniszterelnök | passim |
 | Minister | A member of the Government heading a ministry. | miniszter | 53, 55, 56 |
 | the Constitutional Court | The supreme body of constitutional interpretation. | az Alkotmánybíróság | passim |
 | justice | A member of the Constitutional Court; distinguished from a judge of the ordinary courts. | alkotmánybíró | 66, 67, 70 |
 | the Curia | The supreme judicial body of the ordinary court system. | a Kúria | 61 |
-| the Public Prosecution Service | The body exercising state prosecution authority. | az Ügyészség | 64 |
-| the Prosecutor General | The head of the Public Prosecution Service. | a Legfőbb Ügyész | 64 |
+| the Public Prosecution Service | The body exercising state prosecution authority. | az ügyészség | 64 |
+| the Prosecutor General | The head of the Public Prosecution Service. | a legfőbb ügyész | 64 |
 | the National Bank of Hungary | The central bank of the State. | a Magyar Nemzeti Bank | 82 |
 | the State Audit Office | The supreme financial and audit body. | az Állami Számvevőszék | 83 |
-| the Commissioner for Fundamental Rights | The constitutional ombudsman. | az Alapvető Jogok Biztosa | 84 |
+| the Commissioner for Fundamental Rights | The constitutional ombudsman. | az alapvető jogok biztosa | 84 |
 | the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 62, 63, 64 |
 | the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 76 |
 | Hungarian citizen | A natural person holding Hungarian citizenship. | magyar állampolgár | passim |
@@ -42,16 +42,18 @@ are listed under "Hungarian rendering conventions" below.
 | referendum | A direct vote of the People on a question of public importance, conducted under Article 77. | népszavazás | 77 |
 | legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 78 |
 | local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 71, 72 |
-| Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés Elnöke | 40, 42, 49, 88 |
+| Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés elnöke | 40, 42, 49, 88 |
 | nationalities living in Hungary | Communities of Hungarian citizens identifying with a non-Hungarian national or ethnic community recognised under this Constitution and the law. | a Magyarországon élő nemzetiségek | 5, 85 |
-| municipality | The basic unit of local self-government in Hungary. | település | 72 |
+| municipality | The basic unit of local self-government in Hungary; it may comprise one settlement or several. | község vagy város; önkormányzata a községi vagy városi önkormányzat | 72 |
 | county | The intermediate tier of local self-government in Hungary, between the municipality and the State. | megye | 72 |
 | Boundary Commission | The independent body responsible for the drawing of constituency boundaries. | Választókerületi Bizottság | 76 |
 | registered voter | A Hungarian citizen entered in the electoral register under law. | választópolgár | 77, 78 |
 | political group | A group of members of the National Assembly formed under its rules of procedure. | képviselőcsoport | 41 |
-| general election | The election of all the members of the National Assembly under Article 38. | általános választás | 38, 40, 47, 54, 91 |
+| general election | The election of all the members of the National Assembly under Article 38. | általános választás | 38, 40, 47, 54 |
 | national assets | The property of the State and of local governments, as defined by law. | nemzeti vagyon | 83 |
-| promulgation | The official signing and publication of an adopted law or amendment, under Article 42. | kihirdetés | 42, 76, 98 |
+| promulgation | The official signing and publication of an adopted law or amendment, under Article 42. | kihirdetés | 76, 98 |
+| objective of the State | A binding aim that public authorities pursue within the means available; it guides legislation and interpretation and creates no individual claim except as law provides (Article 24(6)). | államcél | 24, 25, 26, 27, 28, 31, 32 |
+| nominating body | The body designated by law that proposes and ranks candidates for an independent office elected by the National Assembly. | jelölőtestület | 67, 86 |
 | proclamation | The instrument by which the adoption of this Constitution is declared, setting its entry into force (Article 98). | kihirdetési nyilatkozat | 98 |
 
 ## Notes on terminology
@@ -94,12 +96,14 @@ are listed under "Hungarian rendering conventions" below.
 - **"Alkotmány", not "Alaptörvény".** This document replaces the 2011
   Alaptörvény and returns to the 1989 register; "Alaptörvény" appears only
   when naming the 2011 document itself (e.g. in Article 98's repeal clause).
-- **Unique constitutional organs and offices are capitalised** (az
-  Országgyűlés, a Kormány, a Köztársasági Elnök, a Miniszterelnök, az
-  Alkotmánybíróság, a Kúria, az Országgyűlés Elnöke, a Legfőbb Ügyész…).
-  The reference texts lowercase office names ("köztársasági elnök"); the
-  capitals are a deliberate defined-term convention (STYLE-HU §4) so that
-  GLOSSARY terms are visible in the Hungarian text.
+- **Named bodies are capitalised; offices and "állam" are not** (owner
+  decision 2026-11-10, superseding the 2026-06-10 defined-term convention).
+  Capital: az Országgyűlés, a Kormány, az Alkotmánybíróság, a Kúria, az
+  Országos Bírói Tanács, az Állami Számvevőszék, a Magyar Nemzeti Bank, a
+  Nemzeti Választási Bizottság. Lower case, as in both reference texts and
+  Hungarian orthography: a köztársasági elnök, a miniszterelnök, az
+  Országgyűlés elnöke, a legfőbb ügyész, az ügyészség, az alapvető jogok
+  biztosa, az állam. The capitals had marked the text as a translation.
 - **"megye", not "vármegye".** The 2022 renaming to "vármegye" is exactly
   the politicised-register move PLAN §6b(3) resolves in favour of the 1989
   vocabulary.

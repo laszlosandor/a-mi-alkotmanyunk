@@ -15,23 +15,24 @@ references_articles: [62]
 referenced_by_articles: []
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
-## 64. cikk — Az Ügyészség
+## 64. cikk — Az ügyészség
 
-(1) Az Ügyészség érvényesíti az Állam büntetőigényét. A törvényben
-meghatározott eljárásokban képviseli a közérdeket.
+(1) Az ügyészség a közvádló: üldözi a bűncselekményeket, és képviseli a vádat
+a bíróság előtt. A törvényben meghatározott eljárásokban a közérdeket
+képviseli.
 
-(2) Az Ügyészséget a Legfőbb Ügyész vezeti.
+(2) Az ügyészséget a legfőbb ügyész vezeti.
 
-(3) A Legfőbb Ügyészt az Országos Bírói Tanács jelölése alapján nevezik ki, az
+(3) A legfőbb ügyészt az Országos Bírói Tanács jelölése alapján nevezik ki, az
 Országgyűlés megerősítésével.
 
-(4) A Legfőbb Ügyész megbízatása kilenc évre szól, és nem újítható meg.
+(4) A legfőbb ügyész megbízatása kilenc évre szól, és nem újítható meg.
 
-(5) A Legfőbb Ügyész megbízatásának lejárta előtt csak azon okokból és azon
+(5) A legfőbb ügyész megbízatásának lejárta előtt csak azon okokból és azon
 eljárás szerint mozdítható el, amelyeket a 62. cikk (3) bekezdése a bírákra
 megállapít.
 
-(6) Az Ügyészség feladatait csak a törvénynek alávetve látja el.
+(6) Az ügyészség feladatai ellátásában csak a törvénynek van alárendelve.

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 30: Rights of the child** of the proposed Hungarian constitution.
 
-This article belongs to Part III — Social, Economic, and Cultural Rights. Current file status: **draft-v2**
+This article belongs to Part III — Social, Economic, and Cultural Rights and Objectives of the State. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Every child has the right to the care and protection necessary for their well-being. The best interests of the child shall be a primary consideration in all actions concerning children, whether undertaken by public authorities or by private institutions.
+> (1) Every child has the right to the care and protection necessary for their well-being. (2) In all actions concerning children, whether by public authorities or by private institutions, the best interests of the child shall be a primary consideration. (3) Every child has the right to express their views on matters that concern them. Those views are given due weight according to the child's age and maturity.
 
 ### Drafting instructions
 
@@ -59,7 +59,7 @@ frontmatter (filled in by you):
 ---
 article: 30
 title: Rights of the child
-part: III — Social, Economic, and Cultural Rights
+part: III — Social, Economic, and Cultural Rights and Objectives of the State
 primary_sources:
   - country: FI
     article: 6(3)
@@ -71,7 +71,7 @@ hungarian_baseline_used: full
 durability: Mainstream child-protection cluster; best-interests standard uncoded (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

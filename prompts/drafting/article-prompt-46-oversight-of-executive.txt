@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 46: Oversight and accountability of the executive** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -49,7 +49,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The Government is collectively responsible to the National Assembly. Members of the Government may be questioned by members of the National Assembly and must respond. Further oversight, including the vote of no confidence, is set out in Article 57; the Government exercises its powers under Article 58 subject to this accountability.
+> (1) The Government is collectively responsible to the National Assembly. (2) Members of the National Assembly may address questions and interpellations to the Government and to its members, who shall reply within the time the rules of procedure set. (3) The National Assembly shall ensure that the effects of laws and of public spending are evaluated. The State Audit Office assists it, and the evaluations are public.
 
 ### Drafting instructions
 
@@ -72,7 +72,7 @@ hungarian_baseline_used: partial
 durability: government accountability cluster EU-concentrated and durable (dismissable 88%, no-confidence 80%, interpellation 80% EUw) (topics 04/05)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

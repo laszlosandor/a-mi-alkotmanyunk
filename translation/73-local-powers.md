@@ -16,16 +16,16 @@ hungarian_baseline_used: full
 durability: competences largely uncoded; boundary-consent and anti-targeting rest on the qualitative record (JP Art 95) (topic 08)
 references_articles: []
 referenced_by_articles: [101]
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 73. cikk — A helyi önkormányzatok feladat- és hatáskörei
 
 (1) A helyi önkormányzatok intézik területük helyi közügyeit. Ezek közé
-tartoznak a helyi közszolgáltatások, a tervezés, a törvény keretei között a
-helyi adók, valamint a törvény által rájuk ruházott más ügyek.
+tartoznak – a törvény keretei között – a helyi közszolgáltatások, a tervezés
+és a helyi adók, valamint a törvény által rájuk ruházott más ügyek.
 
 (2) A helyi közösség határai az érintett közösség véleményének kikérése
 nélkül nem változtathatók meg.

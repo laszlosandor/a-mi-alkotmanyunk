@@ -16,45 +16,29 @@ hungarian_baseline_used: full
 durability: multi-body investiture 88% EUw; formation window and caretaker clause uncoded (topic 06)
 references_articles: [47, 57]
 referenced_by_articles: [57]
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v3
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v4
 ---
 
 ## 54. cikk — A Kormány megalakulása
 
 (1) A kormányalakítás az általános választást követő alakuló ülésen,
-a Miniszterelnök tisztségének más okból történő megüresedésekor vagy az
-57. cikk szerint kezdődik. A Köztársasági Elnök hét napon belül jelöltet
+a miniszterelnök tisztségének más okból történő megüresedésekor vagy az
+57. cikk szerint kezdődik. A köztársasági elnök hét napon belül jelöltet
 javasol az Országgyűlésnek.
 
-(2) Az Országgyűlés Elnöke a jelöléstől számított hét napon belül
+(2) Az Országgyűlés elnöke a jelöléstől számított hét napon belül
 szavazást tart. A jelöltet az összes képviselő többségének szavazatával
 választják meg; megválasztásával hivatalba lép.
 
-(3) Sikertelen szavazás után a Köztársasági Elnök hét napon belül jelöltet
-javasol, és a (2) bekezdést ismét alkalmazni kell. Az első sikertelen szavazás
-vagy az elnöki jelölési határidő elmulasztása után az összes képviselő
-egyötöde is állíthat jelöltet. Az Országgyűlés Elnöke a kormányalakítási
-időszak alatt legalább három szavazási lehetőséget biztosít.
+(3) Sikertelen szavazás után a köztársasági elnök hét napon belül jelöltet
+javasol. Ettől kezdve az összes képviselő egyötöde is állíthat jelöltet.
 
 (4) Ha a kormányalakítás kezdetétől számított hatvan napon belül nem
-választanak Miniszterelnököt, a Köztársasági Elnök öt napon belül feloszlatja
-az Országgyűlést, kivéve, ha a feloszlatás előtt megválasztották a
-Miniszterelnököt. A kormányalakítás kezdete előtt hatályba lépett törvény ezt
-az időszakot rövidítheti, de negyvenöt napnál rövidebbre nem. Elmaradt
-jelölés, visszavont jelöltség vagy elmaradt szavazás az időszakot nem indítja
-újra és nem hosszabbítja meg.
+választanak miniszterelnököt, a köztársasági elnök öt napon belül, a 47. cikk
+keretei között feloszlatja az Országgyűlést.
 
-(5) Különleges jogrend idején a kormányalakítási időszak csak addig nyugszik,
-amíg a veszély megakadályozza az Országgyűlés összeülését, a feloszlatási
-kötelezettség pedig a különleges jogrend egész ideje alatt nyugszik. A 47. cikk
-szerinti további tilalmak is alkalmazandók. A már beállt feloszlatási
-kötelezettséget a tilalom megszűnésétől számított öt napon belül teljesíteni
-kell, kivéve, ha megválasztották a Miniszterelnököt.
-
-(6) A távozó Kormány az új Miniszterelnök hivatalba lépéséig csak az
-igazgatás rendes ügyeit intézi. A távozó miniszterek e feladatokat
-utódjuk kinevezéséig továbbra is ellátják. Törvény előre kijelöli azt
-a minisztert, aki az ügyvezető miniszterelnöki feladatokat ellátja, ha
-a Miniszterelnök nem tud eljárni.
+(5) A távozó Kormány az új miniszterelnök hivatalba lépéséig csak az
+igazgatás rendes ügyeit intézi. Törvény előre kijelöli azt a minisztert, aki
+a miniszterelnököt akadályoztatása esetén helyettesíti.

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 58: Powers and duties of the Government** of the proposed Hungarian constitution.
 
-This article belongs to Part VII — The Government. Current file status: **draft-v1**
+This article belongs to Part VII — The Government. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -47,7 +47,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The Government directs domestic and foreign policy, civil administration, and the armed forces (subject to Articles 87 and 88). It issues regulations within the limits set by law.
+> (1) The Government directs domestic and foreign policy and the civil administration, and ensures that the laws are carried out. (2) The Government directs the armed forces, subject to Articles 87 and 88. (3) The Government issues regulations to carry out the laws. A regulation that imposes duties on persons or limits their rights requires an authorization by law, which states its content, purpose, and scope. (4) A regulation may not conflict with a law. Outside a state of exception, it may neither suspend a law nor exempt any person from it.
 
 ### Drafting instructions
 
@@ -70,7 +70,7 @@ hungarian_baseline_used: full
 durability: coded government regulation Defensible minority (38% EUw, HU's own coding) (topic 06)
 references_articles: [87, 88]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 

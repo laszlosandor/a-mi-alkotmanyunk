@@ -16,7 +16,7 @@ hungarian_baseline_used: partial
 durability: "Election postponement and recovery periods are uncoded design choices; the Polish recovery model is narrowed by necessity, territorial scope, review and a latest voting date (topic 10)."
 references_articles: [88]
 referenced_by_articles: [38, 43, 47]
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 91 — Termination of states of exception
@@ -28,40 +28,18 @@ cease.
 (2) A state of exception may be prolonged only by a new declaration of the
 National Assembly under Article 88(2).
 
-(3) A declaration does not by itself postpone an election or referendum.
-During a state of exception it has declared or confirmed, the National Assembly
-may postpone elections or referendums that cannot be free and fair.
-Postponement requires two-thirds of all its members, after seeking a public
-assessment from the National Election Commission. The decision states why
-adapted voting arrangements would be insufficient, and specifies the affected
-territory and duration.
+(3) A state of exception does not by itself postpone an election or a
+referendum. The National Assembly may postpone a vote that cannot be free and
+fair, by a majority of two-thirds of all its members.
 
-(4) Local elections and local referendums may be postponed only in the affected
-territory. A general election or national referendum may be postponed only if
-its free and fair conduct as a whole is impossible. A postponement ends as
-soon as its grounds cease, even if the state of exception continues elsewhere.
+(4) A postponement is limited to the affected territory and ends as soon as its
+grounds cease. The Constitutional Court reviews it within five days of its
+publication.
 
-(5) After a postponement under paragraph (3) ends, ninety days are allowed for
-free electoral preparation. The postponed election or referendum takes place
-after those ninety days and within one hundred and twenty days of that end.
-The National Election Commission sets and publishes the date within five days.
-Only the affected electoral terms are extended, until the successors take office.
+(5) The postponed vote is held within one hundred and twenty days after the
+postponement ends. Terms of office are extended only until the successors take
+office.
 
-(6) During a temporary state of exception, the National Election Commission may
-defer polling for at most fifteen days where immediate danger prevents safe
-voting. The decision publishes reasons, confines the deferral to the affected
-polling, and fixes a new polling date within fifteen days. It may not be
-renewed on substantially the same grounds and does not trigger the ninety-day
-period in paragraph (5).
-
-(7) The Constitutional Court automatically reviews any decision under
-paragraph (3) or (6) within five days of publication. It may suspend the
-decision and order measures needed for a free and fair vote. If it annuls a
-postponement, it sets a timetable for voting within sixty days of judgment,
-without the ninety-day period in paragraph (5). Under paragraphs (6) and (7),
-affected mandates continue only until successors take office under the
-resulting timetable.
-
-(8) Measures taken during a state of exception cease to have effect on its
+(6) Measures taken during a state of exception cease to have effect on its
 termination, unless specifically continued by law. Such a law remains subject
 to the ordinary constitutional limits.

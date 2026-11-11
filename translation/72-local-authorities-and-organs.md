@@ -12,19 +12,23 @@ primary_sources:
   - country: AT
     article: 108
     why: capital with combined municipal and county-tier functions (Vienna model)
+  - country: SI
+    article: "139"
+    why: "a municipality comprises a settlement or several settlements bound by common needs and interests"
 hungarian_baseline_used: full
 durability: two-tier naming 53% EUw, durable where adopted (HU moves 0->1); Budapest status uncoded (topic 08)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 72. cikk — A helyi önkormányzatok és szerveik
 
-(1) Magyarország településekre és megyékre tagozódik. A település a helyi
-önkormányzás alapegysége.
+(1) Magyarország területe községekre, városokra és megyékre tagozódik. A
+helyi önkormányzás alapegysége a községi vagy városi önkormányzat, amely egy
+vagy több településre terjedhet ki.
 
 (2) Minden helyi közösségnek általános és egyenlő választójog alapján,
 közvetlen és titkos szavazással választott képviselő-testülete van. A
@@ -33,5 +37,5 @@ képviselő-testületet öt évre választják.
 (3) Minden helyi közösségnek törvényben meghatározott módon választott
 polgármestere vagy közgyűlési elnöke van.
 
-(4) A főváros, Budapest, olyan település, amely a megye feladatait is
-ellátja. Kerületi tagozódását törvény határozza meg.
+(4) A főváros, Budapest önkormányzata a megye feladatait is ellátja. A főváros
+kerületi tagozódását törvény határozza meg.

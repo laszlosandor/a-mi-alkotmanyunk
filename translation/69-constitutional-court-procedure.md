@@ -25,7 +25,7 @@ translation_status: hu-v3
 
 (2) Panasszal élhet az is, akinek alapvető jogát törvény egyedi döntés nélkül, közvetlenül sérti. Az (1) és (2) bekezdés szerinti panasz feltétele a rendelkezésre álló és hatékony rendes jogorvoslatok kimerítése.
 
-(3) A törvény alkotmányosságának vizsgálatát kérheti az összes országgyűlési képviselő egyötöde, a Köztársasági Elnök, a Kormány vagy az Alapvető Jogok Biztosa. Az Alkotmány módosítását is megtámadhatják, ha az nem felel meg a 96. és 97. cikknek.
+(3) A törvény alkotmányosságának vizsgálatát kérheti az összes országgyűlési képviselő egyötöde, a köztársasági elnök, a Kormány vagy az alapvető jogok biztosa. Az Alkotmány módosítását is megtámadhatják, ha az nem felel meg a 96. és 97. cikknek.
 
 (4) Ha a bíróság az ügy eldöntéséhez alkalmazandó törvényt alkotmányellenesnek tartja, az érvényességétől függő döntés meghozatala előtt az Alkotmánybírósághoz fordul. E kötelezettség nem korlátozza a bíróságnak a 99. cikkből vagy az európai uniós jogból eredő hatáskörét.
 

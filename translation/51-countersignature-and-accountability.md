@@ -20,12 +20,12 @@ translation_status: hu-v3
 
 ## 51. cikk — Az ellenjegyzés és a felelősség
 
-(1) A Köztársasági Elnök intézkedése csak a Miniszterelnök vagy a felelős
+(1) A köztársasági elnök intézkedése csak a miniszterelnök vagy a felelős
 miniszter ellenjegyzésével érvényes.
 
-(2) Nem kell ellenjegyzés a Köztársasági Elnök következő intézkedéseihez:
+(2) Nem kell ellenjegyzés a köztársasági elnök következő intézkedéseihez:
 
-(a) a Miniszterelnök személyére tett javaslat;
+(a) a miniszterelnök személyére tett javaslat;
 
 (b) az Országgyűlés feloszlatása;
 
@@ -38,5 +38,5 @@ alkotmánymódosítás megküldése az Alkotmánybíróságnak;
 
 (f) az Országgyűléshez intézett beszéd.
 
-(3) Az ellenjegyzéssel a Miniszterelnök vagy a felelős miniszter az
+(3) Az ellenjegyzéssel a miniszterelnök vagy a felelős miniszter az
 intézkedésért felelősséget vállal az Országgyűlés előtt.

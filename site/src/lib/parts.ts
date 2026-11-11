@@ -4,10 +4,10 @@
 export const PART_HU: Record<string, string> = {
   I: 'Alapvető rendelkezések',
   II: 'Alapvető jogok és szabadságok',
-  III: 'Szociális, gazdasági és kulturális jogok',
+  III: 'Szociális, gazdasági és kulturális jogok és államcélok',
   IV: 'Kötelességek és állampolgárság',
   V: 'Az Országgyűlés',
-  VI: 'A Köztársasági Elnök',
+  VI: 'A köztársasági elnök',
   VII: 'A Kormány',
   VIII: 'Az igazságszolgáltatás',
   IX: 'Az Alkotmánybíróság',

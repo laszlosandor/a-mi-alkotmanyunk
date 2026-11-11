@@ -20,7 +20,7 @@ translation_status: hu-v3
 
 ## 7. cikk — Az emberi méltóság
 
-(1) Az emberi méltóság sérthetetlen. Az Állam tiszteletben tartja és védi.
+(1) Az emberi méltóság sérthetetlen. Az állam tiszteletben tartja és védi.
 
 (2) Az Alkotmányban foglalt valamennyi alapvető jog az emberi méltóságból
 ered.

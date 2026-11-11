@@ -28,8 +28,8 @@ megváltoztatását.
 közösségben, istentisztelet, tanítás, gyakorlás és szertartás útján
 kinyilvánítani.
 
-(3) Az Állam világnézetileg semleges, és nem létesít államvallást. A vallási
-közösségek az Államtól elválasztva, egyenlő jogokkal és a törvény keretei között
+(3) Az állam világnézetileg semleges, és nem létesít államvallást. A vallási
+közösségek az államtól elválasztva, egyenlő jogokkal és a törvény keretei között
 szabadon működnek.
 
 (4) A jogszabályi kötelezettség teljesítésének lelkiismereti okból történő megtagadásához való jog törvényben meghatározott feltételek szerint elismert.

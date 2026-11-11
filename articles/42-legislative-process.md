@@ -13,7 +13,7 @@ hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: [43, 68, 78]
 referenced_by_articles: [50, 96]
-status: draft-v5
+status: draft-v6
 ---
 
 ## Article 42 — Legislative process
@@ -32,47 +32,28 @@ status: draft-v5
 provided in Article 43.
 
 (3) Within five days of adoption, the Speaker of the National Assembly signs the
-adopted text, makes it publicly available, and transmits it to the President.
-Publication and transmission take place on the same day.
+law and transmits it to the President of the Republic.
 
-(4) The President of the Republic signs and promulgates the law within fifteen
-days of transmission. Within that period the President may instead, once for
-the same law:
+(4) The President signs and promulgates the law within fifteen days of
+transmission. Within that period the President may instead, once for the same
+law:
 
 (a) return the law to the National Assembly with reasoned objections; or
 
 (b) refer the law to the Constitutional Court, under Article 68, to examine its
 conformity with this Constitution.
 
-(5) One-third of all the members of the National Assembly may refer the law to
-the Constitutional Court within the five days following publication under
-paragraph (3). This right applies to every adopted or readopted text, including
-a returned law. No law may be promulgated before that period expires.
+(5) The Constitutional Court decides the referral within thirty days. The law
+may not be promulgated while the referral is pending, or if the Court finds a
+provision unconstitutional.
 
-(6) The Court decides each referral and publishes its decision within thirty
-days of filing. While any referral is pending, the law may neither be returned
-nor promulgated, and the President's promulgation deadline is suspended. Expiry of
-the Court's deadline does not permit promulgation.
+(6) The National Assembly may readopt a returned law by the majority required
+for its adoption. It may also amend a law to remedy the defects that the Court
+has identified.
 
-(7) If the Court finds any provision unconstitutional, the law may not be
-promulgated. The National Assembly may abandon the law or reconsider it to
-remedy the defects identified by the Court.
+(7) The President signs and promulgates within five days a law that the National
+Assembly has readopted, or that the Court has found consistent with this
+Constitution.
 
-(8) When the President returns a law, the National Assembly may reconsider it
-after the five-day period in paragraph (5) and any pending review have
-concluded. Readoption requires the majority in paragraph (2) and fresh
-publication and transmission under paragraph (3). The President may not return
-a readopted law; any further presidential referral may concern only changes to
-the text or the readoption procedure, and shall be filed before the
-promulgation deadline in paragraph (9). The same rules govern readoption after
-a finding of unconstitutionality.
-
-(9) Where a law is readopted, or all referrals are decided without a finding of
-unconstitutionality, the President signs and promulgates the law within five
-days after the period in paragraph (5) expires or the last decision is
-published, whichever is later. A law returned before review still requires
-readoption under paragraph (8).
-
-(10) If the President fails to promulgate a law within any deadline under this
-Article, the Speaker signs and promulgates it within five days. No law may be
-promulgated while review is pending or after a finding of unconstitutionality.
+(8) If the President does not promulgate a law within a deadline set by this
+Article, the Speaker signs and promulgates it within five days.

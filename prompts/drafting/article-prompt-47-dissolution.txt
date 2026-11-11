@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 47: Dissolution and end of term** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,6 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/the-executive-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/57-*.md` (Article 57)
     - `articles/91-*.md` (Article 91)
 
 ### Primary source constitutions (per SKELETON.md)
@@ -48,7 +47,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The outgoing Assembly's term ends when its successor first sits. Dissolution is allowed only on constitutional grounds, never during a state of exception, and subject to Article 57's bounded pending-motion protection. The National Election Commission sets the date within five days of dissolution; polling is 45–60 days after dissolution, subject to Article 91. Dissolution cannot extend an already fixed Article 91 timetable.
+> (1) The term of the National Assembly ends when the National Assembly elected at the next general election holds its first sitting. (2) The President of the Republic may dissolve the National Assembly only in the cases set out in this Constitution. (3) The National Assembly may not be dissolved during a state of exception. A dissolution that falls due during a state of exception takes place within five days after it ends. (4) Within five days of dissolution, the National Election Commission sets and publishes the date of the general election. Polling takes place between forty-five and sixty days after dissolution, subject to Article 91.
 
 ### Drafting instructions
 
@@ -69,9 +68,9 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline_used: partial
 durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
-references_articles: [57, 91]
-referenced_by_articles: [50, 54, 57]
-status: draft-v3
+references_articles: [91]
+referenced_by_articles: [44, 50, 54]
+status: draft-v4
 ---
 ```
 

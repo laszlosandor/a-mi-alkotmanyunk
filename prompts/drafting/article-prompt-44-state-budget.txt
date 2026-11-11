@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 44: Adoption of the state budget** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v2**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/public-finances-and-fiscal-rules-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    (none — this article references no others)
+    - `articles/47-*.md` (Article 47)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The National Assembly adopts the state budget annually on the proposal of the Government. If the budget is not adopted by the start of the financial year, expenditures continue under the previous budget, scaled monthly, until a new budget is adopted.
+> (1) The National Assembly adopts the state budget each year, on the proposal of the Government. (2) If the state budget is not adopted before the start of the financial year, expenditure continues on the basis of the previous budget. That expenditure is scaled to each month, until a new budget is adopted. (3) If the state budget is not adopted within three months of the start of the financial year, the President of the Republic dissolves the National Assembly, subject to Article 47.
 
 ### Drafting instructions
 
@@ -69,9 +69,9 @@ primary_sources:
     why: clear procedure plus deadlines
 hungarian_baseline_used: full
 durability: special budget process 92% EUw (topics 05/13)
-references_articles: []
+references_articles: [47]
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

@@ -12,12 +12,12 @@ Translate **Article 57 (Constructive vote of no confidence)** into Hungarian, pr
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 57")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/57-constructive-no-confidence.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-57): translate Constructive vote of no confidence`.
 
@@ -36,23 +36,23 @@ English structure exactly (same paragraphs, same items). Commit:
 | English | Hungarian |
 |---|---|
 | Hungary | Magyarország |
-| the State | az Állam |
+| the State | az állam |
 | the People | a nemzet |
 | this Constitution | ez az Alkotmány |
 | the Republic | a Köztársaság |
 | the Government | a Kormány |
 | the National Assembly | az Országgyűlés |
-| the President of the Republic | a Köztársasági Elnök |
-| the Prime Minister | a Miniszterelnök |
+| the President of the Republic | a köztársasági elnök |
+| the Prime Minister | a miniszterelnök |
 | Minister | miniszter |
 | the Constitutional Court | az Alkotmánybíróság |
 | justice | alkotmánybíró |
 | the Curia | a Kúria |
-| the Public Prosecution Service | az Ügyészség |
-| the Prosecutor General | a Legfőbb Ügyész |
+| the Public Prosecution Service | az ügyészség |
+| the Prosecutor General | a legfőbb ügyész |
 | the National Bank of Hungary | a Magyar Nemzeti Bank |
 | the State Audit Office | az Állami Számvevőszék |
-| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the Commissioner for Fundamental Rights | az alapvető jogok biztosa |
 | the National Council of the Judiciary | az Országos Bírói Tanács |
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
@@ -66,9 +66,9 @@ English structure exactly (same paragraphs, same items). Commit:
 | referendum | népszavazás |
 | legislative initiative | törvénykezdeményezés |
 | local self-government | helyi önkormányzat |
-| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| Speaker of the National Assembly | az Országgyűlés elnöke |
 | nationalities living in Hungary | a Magyarországon élő nemzetiségek |
-| municipality | település |
+| municipality | község vagy város; önkormányzata a községi vagy városi önkormányzat |
 | county | megye |
 | Boundary Commission | Választókerületi Bizottság |
 | registered voter | választópolgár |
@@ -76,6 +76,8 @@ English structure exactly (same paragraphs, same items). Commit:
 | general election | általános választás |
 | national assets | nemzeti vagyon |
 | promulgation | kihirdetés |
+| objective of the State | államcél |
+| nominating body | jelölőtestület |
 | proclamation | kihirdetési nyilatkozat |
 
 ---
@@ -99,9 +101,9 @@ primary_sources:
     why: widely-spreading-and-durable adoption of the constructive mechanism
 hungarian_baseline_used: full
 durability: no-confidence ground 80% EUw; the constructive variant uncoded — DE Art 67 track record governs (topics 04/06)
-references_articles: [47, 54]
-referenced_by_articles: [47, 54]
-status: draft-v2
+references_articles: [54]
+referenced_by_articles: [54]
+status: draft-v3
 ---
 
 ## Article 57 — Constructive vote of no confidence
@@ -113,23 +115,12 @@ the previous Prime Minister's mandate ends and the successor takes office.
 (2) A motion of no confidence names a candidate for successor, and requires the
 support of at least one-fifth of all the members of the National Assembly.
 The Speaker holds the vote no earlier than forty-eight hours and no later than
-seven days after filing. The motion remains pending until the vote or its
-withdrawal, subject to paragraph (5).
+seven days after filing.
 
 (3) The Prime Minister may ask the National Assembly for a vote of confidence.
 The Speaker holds it within seven days, with at least forty-eight hours' notice.
 Confidence requires a majority of all the members.
 
-(4) Upon refusal of confidence, the Government continues as a caretaker and the
-formation period under Article 54 begins. If the National Assembly does not
-elect a successor within fourteen days, the President may dissolve the National
-Assembly within the next seven days, subject to Article 47; otherwise the
-formation procedure under Article 54 continues. A further refusal of confidence
-during an existing formation period does not restart that period or reopen the
-dissolution window.
-
-(5) Under Article 47, a pending motion of no confidence bars dissolution until
-voted on or withdrawn, for at most seven days from when a valid motion and a
-ground for dissolution first coexist. Subsequent motions do not extend or
-restart that bar.
+(4) Upon refusal of confidence, the Government continues as a caretaker and
+government formation begins under Article 54.
 ````

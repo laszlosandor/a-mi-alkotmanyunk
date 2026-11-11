@@ -15,21 +15,38 @@ primary_sources:
   - country: ICCPR
     article: 4(2), 18
     why: ordinary manifestation limits coexist with non-derogation in emergencies
+  - country: PL
+    article: "31(3)"
+    why: "limits only by statute and only for listed aims, never touching the essence"
+  - country: HU
+    article: "I(4) (2011 Fundamental Law)"
+    why: "rights and duties extend to legal entities where their nature allows"
+  - country: EE
+    article: "9"
+    why: "rights, freedoms and duties extend to legal persons"
+  - country: CH
+    article: "41(3)-(4)"
+    why: "objectives pursued within available resources; no direct right to State benefits"
+  - country: ES
+    article: "53(3)"
+    why: "guiding principles inform legislation and practice and are invoked through implementing laws"
 hungarian_baseline_used: partial
 durability: "uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)"
 references_articles: [7, 9, 13, 21, 88, 89]
 referenced_by_articles: [9, 13, 17, 89]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v3
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v4
 ---
 
 ## 24. cikk — Az alapvető jogok és korlátozásuk általános szabályai
 
-(1) Alapvető jog kizárólag törvényben és kizárólag az Alkotmány által elismert
-legitim cél érdekében korlátozható. Korlátozásnak csak annyiban van helye,
-amennyiben az e cél eléréséhez szükséges és azzal arányos. Az alapvető jogot
-korlátozó törvény általánosan, nem pedig egyedi esetre szól.
+(1) Alapvető jog kizárólag törvényben korlátozható. A korlátozás kizárólag
+mások jogainak, a nemzetbiztonságnak, a közbiztonságnak és a közrendnek, a
+közegészségnek, a környezetnek vagy az Alkotmány által védett más értéknek a
+védelmét szolgálhatja. Korlátozásnak csak annyiban van helye, amennyiben az e
+cél eléréséhez szükséges és azzal arányos. Az alapvető jogot korlátozó törvény
+általánosan, nem pedig egyedi esetre szól.
 
 (2) Alapvető jog lényeges tartalma nem korlátozható.
 
@@ -50,3 +67,11 @@ továbbá a 9. cikkben foglalt tilalmak;
 illetik meg. Az ilyen jog az Európai Unió más tagállamainak állampolgáraira
 és más külföldiekre csak annyiban terjed ki, amennyiben az Alkotmány vagy
 Magyarországot kötelező nemzetközi szerződés kifejezetten így rendelkezik.
+
+(5) Az alapvető jogok és kötelességek a jogi személyekre is vonatkoznak, ha
+természetüknél fogva rájuk is alkalmazhatók.
+
+(6) Ahol az Alkotmány államcélt határoz meg, a közhatalmi szervek azt a
+rendelkezésre álló eszközök keretei között követik. Az államcél irányt ad a
+törvényalkotásnak és a jogszabályok értelmezésének. Egyéni igény belőle csak a
+törvényben meghatározottak szerint fakad.

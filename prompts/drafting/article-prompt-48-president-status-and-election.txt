@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 48: Status and election of the President of the Republic** of the proposed Hungarian constitution.
 
-This article belongs to Part VI — The President of the Republic. Current file status: **draft-v4**
+This article belongs to Part VI — The President of the Republic. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -50,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The indirectly elected President represents civic unity and guards the Constitution. Five-year term; two-thirds of all MPs in the first two ballots, then a majority of all, repeated within seven days. Begin the election 60–30 days before expiry; first vacancy ballot within fifteen days. The President-elect takes the oath before Parliament before normal succession or within seven days after a vacancy/delayed election. A withheld ceremony cannot nullify an election: the Constitutional Court provides an opportunity to receive the oath within seven additional days. Taking office cannot precede the oath. Failure to use an available oath opportunity voids the election; a new first ballot follows within fifteen days. Article 49 governs expiry and replacement.
+> (1) The President of the Republic is the head of state. The President represents the unity of the nation and is the guardian of this Constitution. (2) The President is elected by the National Assembly for a term of five years. (3) Election requires a majority of two-thirds of all the members of the National Assembly in the first two ballots. From the third ballot, a majority of all the members suffices. Unsuccessful ballots are repeated within seven days until a President is elected. (4) Before assuming office, the President takes the oath of office before the National Assembly. The text of the oath is set out in law. (5) The Speaker begins the election between sixty and thirty days before the President's term expires, or within fifteen days of an earlier vacancy. (6) A President elected before the preceding term expires assumes office when that term ends. After a vacancy or a delayed election, the President assumes office within seven days of election.
 
 ### Drafting instructions
 
@@ -79,7 +79,7 @@ hungarian_baseline_used: full
 durability: indirect election Defensible minority (35% EUw among EU republics, trend-bucking, deliberate); 5-yr term ~75%; oath 93% EUw (topics 04/06)
 references_articles: []
 referenced_by_articles: [49, 101]
-status: draft-v4
+status: draft-v5
 ---
 ```
 

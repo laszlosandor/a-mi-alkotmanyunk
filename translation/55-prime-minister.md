@@ -18,14 +18,14 @@ translated_from: draft-v2
 translation_status: hu-v3
 ---
 
-## 55. cikk — A Miniszterelnök
+## 55. cikk — A miniszterelnök
 
-(1) A Miniszterelnök irányítja a Kormány munkáját, és politikai felelősséget
+(1) A miniszterelnök irányítja a Kormány munkáját, és politikai felelősséget
 visel annak politikájáért.
 
-(2) A Miniszterelnök meghatározza a Kormány politikájának általános
+(2) A miniszterelnök meghatározza a Kormány politikájának általános
 irányvonalát. Ezen irányvonal keretei között minden miniszter önálló
 felelősséggel vezeti minisztériuma ügyeit.
 
-(3) A Miniszterelnök kinevezi és felmenti a minisztereket, és javaslatot
+(3) A miniszterelnök kinevezi és felmenti a minisztereket, és javaslatot
 tehet a minisztériumok rendjének megváltoztatására.

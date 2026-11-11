@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 71: Principle of local self-government** of the proposed Hungarian constitution.
 
-This article belongs to Part X — Local Self-Government. Current file status: **draft-v2**
+This article belongs to Part X — Local Self-Government. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -47,7 +47,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Local communities have the right of self-government. They administer their affairs through elected councils within the framework of law. Public responsibilities are exercised, so far as practicable, by the level of government closest to the citizen at which they can be discharged effectively.
+> (1) Local communities have the right of local self-government. They administer their affairs through elected councils, within the framework of law. (2) Public responsibilities are exercised, so far as practicable, by the level of government closest to the citizen at which they can be discharged effectively. (3) The voters of a local community may decide local public affairs by local referendum, as set out in law.
 
 ### Drafting instructions
 
@@ -73,7 +73,7 @@ hungarian_baseline_used: full
 durability: local-tier recognition 100% EUw with zero peer removals ever (topic 08)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

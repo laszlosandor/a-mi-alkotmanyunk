@@ -17,11 +17,11 @@ primary_sources:
     why: Supreme Audit Office with clear mandate
 hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
-references_articles: []
+references_articles: [86]
 referenced_by_articles: []
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v3
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v4
 ---
 
 ## 83. cikk — Az Állami Számvevőszék
@@ -33,22 +33,8 @@ közpénzekkel és a nemzeti vagyonnal való gazdálkodást.
 (2) A Számvevőszék az Országgyűlésnek számol be. Jelentései nyilvánosak.
 
 (3) Az Állami Számvevőszék elnökét az Országgyűlés az összes képviselő
-kétharmadának szavazatával választja meg. Az elnök megbízatása kilenc évre
-szól, és nem újítható meg.
+kétharmadának szavazatával, a 86. cikk szerint választja meg. Az elnök
+megbízatása kilenc évre szól, és nem újítható meg.
 
 (4) Az Állami Számvevőszék elnökét és számvevőit feladataik ellátásában a
 bírákéval azonos függetlenség illeti meg.
-
-(5) Az elnök a megbízatási ideje lejárta után az utód hivatalba lépéséig
-hivatalban marad, kivéve, ha lemond vagy jogszerűen felmentik. Ha a megbízatás
-lejártától vagy a korábbi megüresedéstől számított egy éven belül nem
-választanak utódot, az utód hivatalba lépéséig a megválasztáshoz az összes
-országgyűlési képviselő háromötödének szavazata szükséges. Az elnök hivatalban
-maradása nem halasztja el az egyéves időszakot.
-
-(6) A törvény biztosítja a jelölést a megbízatás lejárta előtt, korábbi
-megüresedés esetén pedig harminc napon belül, valamint a legfeljebb
-harmincnaponként megismételt szavazást az utód megválasztásáig. A szükséges
-többség háromötöd alá nem csökkenthető. A törvény távollét vagy megüresedés
-esetére biztosítja a feladatok folyamatos ellátását, a függetlenség csorbítása
-és a választási szabályok megváltoztatása nélkül.

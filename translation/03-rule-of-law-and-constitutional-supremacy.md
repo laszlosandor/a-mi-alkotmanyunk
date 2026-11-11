@@ -26,7 +26,7 @@ translation_status: hu-v3
 hatalmi ágak gyakorolják, amelyek egymást ellenőrzik és ellensúlyozzák.
 
 (3) Az Alkotmány a törvényhozó, a végrehajtó és a bírói hatalom szerveire és
-az Állam minden más szervére kötelező; e szervek az Alkotmányban rájuk
+az állam minden más szervére kötelező; e szervek az Alkotmányban rájuk
 ruházott hatáskörök keretei között járnak el.
 
 (4) Az Alkotmánnyal ellentétes törvény vagy más jogi aktus hatálytalan.

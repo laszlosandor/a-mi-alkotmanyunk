@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 42: Legislative process** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v5**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v6**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Legislation may be initiated by the Government, any member, a committee, or citizens under Article 78. Adoption uses the ordinary or Article 43 cardinal-Act majority. Within five days the Speaker signs, publishes and transmits the adopted text; publication and transmission occur together. The initial presidential period is fifteen days from transmission, with one reasoned return or referral to the Constitutional Court under Article 68. One-third of all members has five days after each publication, including readoption, to refer the text; no early promulgation. The Court decides and publishes within thirty days of each filing; pending review bars return and promulgation, without deemed approval on expiry. An unconstitutional text cannot be promulgated and may be abandoned or corrected. A returned law awaits the filing interval and any review, then may be readopted by the applicable original majority. Readoption repeats public transmission and the minority window; no second political return, with presidential referral limited to changes or the readoption procedure. The President promulgates within five days after the readoption filing interval or Court clearance, as applicable; Court clearance does not bypass an already required readoption. The Speaker completes promulgation within five days of any missed presidential deadline. Budget and treaty references remain Articles 44 and 45; presidential power is linked to Article 50.
+> (1) A law may be initiated by: (a) the Government; (b) any member of the National Assembly; (c) a committee of the National Assembly; or (d) citizens, under the conditions set out in Article 78. (2) Laws are adopted by the National Assembly. A cardinal Act is adopted as provided in Article 43. (3) Within five days of adoption, the Speaker of the National Assembly signs the law and transmits it to the President of the Republic. (4) The President signs and promulgates the law within fifteen days of transmission. Within that period the President may instead, once for the same law: (a) return the law to the National Assembly with reasoned objections; or (b) refer the law to the Constitutional Court, under Article 68, to examine its conformity with this Constitution. (5) The Constitutional Court decides the referral within thirty days. The law may not be promulgated while the referral is pending, or if the Court finds a provision unconstitutional. (6) The National Assembly may readopt a returned law by the majority required for its adoption. It may also amend a law to remedy the defects that the Court has identified. (7) The President signs and promulgates within five days a law that the National Assembly has readopted, or that the Court has found consistent with this Constitution. (8) If the President does not promulgate a law within a deadline set by this Article, the Speaker signs and promulgates it within five days.
 
 ### Drafting instructions
 
@@ -71,7 +71,7 @@ hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: [43, 68, 78]
 referenced_by_articles: [50, 96]
-status: draft-v5
+status: draft-v6
 ---
 ```
 

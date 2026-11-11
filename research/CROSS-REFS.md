@@ -106,19 +106,24 @@ mechanically derived from those `cross_refs_out` values.
 | 41 | 43 | inquiry powers set out in a cardinal Act (definition pointer) |
 | 42 | 43, 68, 78 | citizens' initiative, cardinal-Act adoption, and Constitutional Court referral |
 | 43 | 38, 41, 69, 76, 81, 85, 86, 88, 89, 90, 91, 94 | closed (exhaustive) list of cardinal-Act subjects |
+| 44 | 47 | budget-failure dissolution subject to the emergency bar |
 | 45 | 94 | competence-transfer treaties subject to the EU clause |
-| 47 | 57, 91 | bounded pending no-confidence motions and emergency electoral timetable |
+| 47 | 91 | electoral timetable subject to emergency postponement |
 | 49 | 40, 48, 52 | Speaker succession, taking office and Court-determined incapacity |
 | 50 | 42, 45, 47, 51, 88 | presidential powers linked to promulgation, treaties, dissolution, countersignature, and emergency |
 | 52 | 49 | interim presidential replacement during incapacity proceedings |
-| 54 | 47, 57 | dissolution bars and constructive no-confidence trigger |
-| 57 | 47, 54 | dissolution and caretaker/formation procedure |
+| 54 | 47, 57 | dissolution after sixty days subject to the emergency bar; formation after a lost confidence vote |
+| 57 | 54 | refusal of confidence opens government formation |
 | 58 | 87, 88 | Government directs the armed forces, subject to the defence and emergency articles |
+| 63 | 86 | Assembly-elected Council members follow the common rules for independent offices |
 | 64 | 62 | Prosecutor General removable only on the grounds and procedure of Article 62(3) |
+| 67 | 86 | election of justices follows the common rules for independent offices |
 | 68 | 69 | constitutional complaints brought under Article 69 |
 | 69 | 96, 97, 99 | amendment review and ordinary courts retained powers |
 | 76 | 38 | electoral-system cycle floor coupling |
 | 77 | 97 | referendum may not concern the subjects Article 97 protects |
+| 83 | 86 | election of the president of the State Audit Office follows the common rules |
+| 84 | 86 | election of the Commissioner follows the common rules |
 | 89 | 24, 88 | ordinary limitations, non-derogation, and emergency legal basis |
 | 91 | 88 | parliamentary renewal threshold |
 | 93 | 94 | separate European Union effects |
@@ -142,13 +147,13 @@ Derived mechanically from the authoritative outbound references.
 | 42 | 50, 96 |
 | 43 | 38, 40, 41, 42, 96 |
 | 45 | 50 |
-| 47 | 50, 54, 57 |
+| 47 | 44, 50, 54 |
 | 48 | 49, 101 |
 | 49 | 52 |
 | 51 | 50 |
 | 52 | 49 |
 | 54 | 57 |
-| 57 | 47, 54 |
+| 57 | 54 |
 | 62 | 64 |
 | 66 | 101 |
 | 67 | 101 |
@@ -160,7 +165,7 @@ Derived mechanically from the authoritative outbound references.
 | 78 | 42 |
 | 81 | 43, 101 |
 | 85 | 43 |
-| 86 | 43 |
+| 86 | 43, 63, 67, 83, 84 |
 | 87 | 58 |
 | 88 | 24, 43, 50, 58, 89, 91, 96, 101 |
 | 89 | 24, 43 |
@@ -174,8 +179,10 @@ Derived mechanically from the authoritative outbound references.
 ## Coupled procedures to review together
 
 - 24/89: ordinary limits, absolute prohibitions and non-derogation.
-- 38/40/47/54/57/91: regular elections, first sitting, dissolution,
-  formation, confidence and exceptional postponement.
+- 38/40/44/47/54/57/91: regular elections, first sitting, dissolution
+  (budget failure, failed formation), confidence and exceptional postponement.
+- 63/67/83/84/86: common rules for independent offices (nomination, holdover,
+  devolution to the first-ranked nominee after six months, removal).
 - 42/51/69/96/97: promulgation, review access and amendment constraints.
 - 48/49/52/88: presidential succession, incapacity and emergency certification.
 - 43: exhaustive cardinal-Act subjects; no new cardinal subject by implication.
@@ -184,4 +191,4 @@ Derived mechanically from the authoritative outbound references.
 
 ## Units without explicit outbound article references
 
-Preamble, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 39, 44, 46, 48, 51, 53, 55, 56, 59, 60, 61, 62, 63, 65, 66, 67, 70, 71, 72, 73, 74, 75, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 90, 92, 94, 95, 97, 98, 99, 100.
+Preamble, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 39, 46, 48, 51, 53, 55, 56, 59, 60, 61, 62, 65, 66, 70, 71, 72, 73, 74, 75, 78, 79, 80, 81, 82, 85, 86, 87, 88, 90, 92, 94, 95, 97, 98, 99, 100.

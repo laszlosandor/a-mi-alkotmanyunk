@@ -12,12 +12,12 @@ Translate **Article 84 (The Commissioner for Fundamental Rights)** into Hungaria
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 84")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v3)
+5. The English original, embedded below (status: draft-v4)
 
 ### Output
 
 `translation/84-commissioner-for-fundamental-rights.md` — frontmatter copied from the original plus
-`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v4` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-84): translate The Commissioner for Fundamental Rights`.
 
@@ -36,23 +36,23 @@ English structure exactly (same paragraphs, same items). Commit:
 | English | Hungarian |
 |---|---|
 | Hungary | Magyarország |
-| the State | az Állam |
+| the State | az állam |
 | the People | a nemzet |
 | this Constitution | ez az Alkotmány |
 | the Republic | a Köztársaság |
 | the Government | a Kormány |
 | the National Assembly | az Országgyűlés |
-| the President of the Republic | a Köztársasági Elnök |
-| the Prime Minister | a Miniszterelnök |
+| the President of the Republic | a köztársasági elnök |
+| the Prime Minister | a miniszterelnök |
 | Minister | miniszter |
 | the Constitutional Court | az Alkotmánybíróság |
 | justice | alkotmánybíró |
 | the Curia | a Kúria |
-| the Public Prosecution Service | az Ügyészség |
-| the Prosecutor General | a Legfőbb Ügyész |
+| the Public Prosecution Service | az ügyészség |
+| the Prosecutor General | a legfőbb ügyész |
 | the National Bank of Hungary | a Magyar Nemzeti Bank |
 | the State Audit Office | az Állami Számvevőszék |
-| the Commissioner for Fundamental Rights | az Alapvető Jogok Biztosa |
+| the Commissioner for Fundamental Rights | az alapvető jogok biztosa |
 | the National Council of the Judiciary | az Országos Bírói Tanács |
 | the National Election Commission | a Nemzeti Választási Bizottság |
 | Hungarian citizen | magyar állampolgár |
@@ -66,9 +66,9 @@ English structure exactly (same paragraphs, same items). Commit:
 | referendum | népszavazás |
 | legislative initiative | törvénykezdeményezés |
 | local self-government | helyi önkormányzat |
-| Speaker of the National Assembly | az Országgyűlés Elnöke |
+| Speaker of the National Assembly | az Országgyűlés elnöke |
 | nationalities living in Hungary | a Magyarországon élő nemzetiségek |
-| municipality | település |
+| municipality | község vagy város; önkormányzata a községi vagy városi önkormányzat |
 | county | megye |
 | Boundary Commission | Választókerületi Bizottság |
 | registered voter | választópolgár |
@@ -76,6 +76,8 @@ English structure exactly (same paragraphs, same items). Commit:
 | general election | általános választás |
 | national assets | nemzeti vagyon |
 | promulgation | kihirdetés |
+| objective of the State | államcél |
+| nominating body | jelölőtestület |
 | proclamation | kihirdetési nyilatkozat |
 
 ---
@@ -96,9 +98,9 @@ primary_sources:
     why: ombudsman as guarantor of fundamental rights
 hungarian_baseline_used: full
 durability: OMBUDS 55% EUw (a floor), net +38, zero genuine peer repeals (topic 14)
-references_articles: []
+references_articles: [86]
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 84 — The Commissioner for Fundamental Rights
@@ -108,25 +110,12 @@ persons and investigates complaints against public authorities. Any person may
 apply to the Commissioner.
 
 (2) The Commissioner is elected by a majority of two-thirds of all the members
-of the National Assembly, for a non-renewable term of six years.
+of the National Assembly, as provided in Article 86. The term is six years and
+may not be renewed.
 
 (3) The Commissioner is independent in the exercise of the mandate and reports
 annually to the National Assembly.
 
 (4) The Commissioner may apply to the Constitutional Court, under the conditions
 set out in law. The law may not subject the application to prior conditions.
-
-(5) The Commissioner whose term expires continues in office until a successor
-takes office, unless resigning or lawfully removed. If no successor is elected
-within one year after the term expires or an earlier vacancy arises, election
-requires a majority of three-fifths of all the members of the National Assembly
-until a successor takes office. Continued service by the incumbent does not
-postpone that one-year period.
-
-(6) The law provides for nominations before the term expires, or within thirty
-days of an earlier vacancy, and for votes at intervals of at most thirty days
-until a successor is elected. The required majority may not be reduced below
-three-fifths. The law also ensures the continuity of the office's functions
-during absence or vacancy, without reducing its independence or altering the
-election rules.
 ````
