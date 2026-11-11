@@ -1,22 +1,26 @@
 # Az alkotmánytervezet közérthető kiadása
 
-*Ez a kísérő szöveg a közösségi alkotmánytervezet ([`alkotmany.md`](https://amialkotmanyunk.hu/alkotmany/)) megértését szolgálja. Nem a ma hatályos jogot írja le, hanem azt, hogyan működnének a tervezet szabályai. Nem része magának az Alkotmánynak: ha bármiben eltér tőle, a tervezet szövege az irányadó. Úgy íródott, hogy egy gondolkodó tizenhat éves is végigolvashassa.*
+*Ez a kísérő szöveg a közösségi alkotmánytervezet megértését szolgálja. Nem a ma hatályos jogot írja le, hanem azt, hogyan működnének a tervezet szabályai. Nem része magának az Alkotmánynak: ha bármiben eltér tőle, a tervezet szövege az irányadó. Igyekeztünk, hogy egy gondolkodó tizenhat éves is végigolvashassa.*
 
-Olvasás közben érdemes egyetlen kérdést szem előtt tartani: **világos a szabály, végrehajtható, és mi történne, ha valaki megpróbálná kijátszani?** Egyetlen pontos észrevétel is sokat ér — nem kell hozzá kész jogi szöveget vagy fordítást írnod.
+Olvasás közben érdemes három kérdést szem előtt tartani:
+1. Világos-e a szabály?
+2. Végrehajtható?
+3. Mi történne, ha valaki megpróbálná kijátszani?
+Egyetlen pontos észrevétel is sokat ér — nem kell hozzá kész jogi szöveget vagy fordítást írnod.
 
 ---
 
-## 1. Olvasási kulcs — hogyan érdemes ezt a szöveget olvasni?
+## 1. Olvasási mankó — hogyan érdemes ezt a szöveget olvasni?
 
 **Mi az Alkotmány szerepe?** Az ország alaptörvénye: minden más jogszabály és minden állami szerv — az Országgyűlés, a Kormány, a bíróságok — fölött áll (3. cikk). Amit az Alkotmány kimond, azt egyszerű törvénnyel nem lehet felülírni. Módosításának szigorú eljárása és tartalmi korlátai vannak (96–97. cikk).
 
-**Hogyan épül fel?** Egy Preambulum (ünnepélyes bevezető), majd 101 cikk tizenhét részben. Az első négy rész rólad szól: az állam alapjairól, a szabadságjogokról, a szociális jogokról és az állampolgárságról. A középső részek az intézmények munkamegosztását rendezik (Országgyűlés, Köztársasági Elnök, Kormány, bíróságok, Alkotmánybíróság, helyi önkormányzatok). A záró részek a választások, a közpénzek, a független ellenőrző szervek, a különleges jogrend, az európai és nemzetközi kapcsolatok, valamint az alkotmánymódosítás és az átmenet szabályait tartalmazzák.
+**Hogyan épül fel?** Egy Preambulum (ünnepélyes bevezető), majd 101 cikk tizenhét részben. Az első négy rész rólunk szól: az államunk alapjairól, a szabadságjogainkról, a szociális jogainkról és az állampolgárságunkról. A középső részek az intézmények munkamegosztását rendezik (Országgyűlés, Köztársasági Elnök, Kormány, bíróságok, Alkotmánybíróság, helyi önkormányzatok). A záró részek a választások, a közpénzek, a független ellenőrző szervek, a különleges jogrend, az európai és nemzetközi kapcsolatok, valamint az alkotmánymódosítás és az átmenet szabályait tartalmazzák.
 
 **Mi az a „sarkalatos törvény"?** Olyan törvény, amelynek elfogadásához és módosításához az összes országgyűlési képviselő kétharmadának szavazata kell (43. cikk). A tervezet egyik legfontosabb garanciája, hogy **zárt listát** ad — pontosan kilenc tárgykört —, és kimondja: más tárgykör nem tehető kétharmadossá. A lista bővítéséhez alkotmánymódosítás és ügydöntő népszavazás is kell (96. cikk). Így egyetlen kormánytöbbség sem betonozhatja be a napi szakpolitikáját kétharmados törvényekbe.
 
 **Mit jelent, ha a részleteket törvény határozza meg?** Azt, hogy a részletszabályokat az Országgyűlés rendes törvényben (a jelen lévő képviselők egyszerű többségével, határozatképes ülésen — 40. cikk) dolgozza ki, de a jog magja az Alkotmányban van, és azt törvény nem üresítheti ki (24. cikk). Ahol a tervezet minősített többséget kíván, azt mindig kifejezetten megjelöli.
 
-**Ki mit csinál?** Az Országgyűlés törvényt alkot és ellenőrzi a Kormányt; a Kormány irányítja a végrehajtó hatalmat; a Köztársasági Elnök őrködik az államszervezet demokratikus működése felett (kihirdet, egyszer visszaküldhet törvényt, vagy előzetes normakontrollt kérhet az Alkotmánybíróságtól); a bíróságok függetlenül ítélkeznek; az Alkotmánybíróság az Alkotmányt védi mindenkivel — az Országgyűléssel szemben is; az Alapvető Jogok Biztosához pedig bárki fordulhat, ha közhatalmi szerv eljárása alapjogát sérti vagy veszélyezteti.
+**Ki mit csinál?** Az Országgyűlés törvényt alkot és ellenőrzi a Kormányt; a Kormány irányítja a végrehajtó hatalmat; a Köztársasági Elnök őrködik az államszervezet demokratikus működése felett (kihirdet, egyszer visszaküldhet törvényt, vagy előzetes normakontrollt kérhet az Alkotmánybíróságtól); a bíróságok függetlenül ítélkeznek; az Alkotmánybíróság az Alkotmányt védi mindenkivel szemben, akár az Országgyűléssel szemben is; az Alapvető Jogok Biztosához pedig bárki fordulhat, ha közhatalmi szerv eljárása alapjogát sérti vagy veszélyezteti.
 
 **A legfontosabb számok a tervezetben**
 
