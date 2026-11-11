@@ -77,20 +77,25 @@ def fetch_constitutions(lang: str = "en", use_cache: bool = True) -> list:
     return data
 
 
+# Constitute `country_id` where it differs from the peer's short name.
+COUNTRY_IDS = {"Netherlands": "Netherlands_the", "Czech Republic": "Czech_Republic_the"}
+
+
 def resolve_peer_cons_ids(peers=None, lang: str = "en") -> dict:
-    """Resolve each country name to its latest in-force cons_id from the live index."""
+    """Resolve each country name to its latest in-force cons_id from the live index.
+
+    Matches the exact Constitute `country_id`. Substring matching on the long
+    country name resolved "Ireland" to the United Kingdom ("…and Northern Ireland").
+    """
     target_peers = peers or EU_PEERS
     constitutions = fetch_constitutions(lang=lang)
     resolved = {}
     for peer in target_peers:
-        matches = [
-            c for c in constitutions
-            if peer.lower() in str(c.get("country", "")).lower()
-            or peer.replace(" ", "_").lower() in str(c.get("id", "")).lower()
-        ]
+        country_id = COUNTRY_IDS.get(peer, peer.replace(" ", "_"))
+        matches = [c for c in constitutions if c.get("country_id") == country_id and not c.get("is_draft")]
         if matches:
             in_force = [m for m in matches if m.get("in_force") in (True, "true", 1, "1")]
-            chosen = (in_force or matches)[-1]
+            chosen = max(in_force or matches, key=lambda m: int(m.get("year_revised") or m.get("year_enacted") or 0))
             resolved[peer] = {
                 "cons_id": chosen.get("id"),
                 "country": chosen.get("country"),
