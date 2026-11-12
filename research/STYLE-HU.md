@@ -102,8 +102,8 @@ GLOSSARY "Hungarian" column status notes; commit per article
 
 ## 8. Közérthetőségi minimumok (kozerthetofogalmazas.hu nyomán; 2026-06-11)
 
-Kötelező a kísérő szövegekre: `kozertheto-kiadas.md`, README,
-CONTRIBUTING, a website teljes szövege, Issue-sablonok. Az
+Kötelező a kísérő szövegekre: a `tartalom/` mappa oldalai, a README, a
+honlap teljes szövege és az Issue-sablonok. Az
 alkotmányszövegre a §2–4 az úr; e lista ott annyiban él, amennyiben
 nem ütközik a normatív pontossággal (az igeközpontúság ott is jót tesz).
 

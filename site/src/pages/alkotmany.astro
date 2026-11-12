@@ -1,39 +1,35 @@
 ---
 import Base from '../layouts/Base.astro';
-import Spine from '../components/Spine.astro';
 import ArticleView from '../components/ArticleView.astro';
 import { getUnits } from '../lib/constitution';
 
 const units = await getUnits();
-// Preamble + the first two articles render eagerly (they can reach the
-// initial viewport); everything below defers layout until scrolled near.
+// The preamble and the first two articles can reach the first screen; everything
+// below defers layout until scrolled near.
 const EAGER = 3;
 ---
-<Base title="A teljes szöveg — A Mi Alkotmányunk" altPath="/en/constitution" showTocToggle={true} langUnits={true}>
-  <div class="layout">
-    <Spine units={units} />
-    <main id="szoveg" tabindex="-1" class="reader">
-      <div class="reader-inner">
-        <header class="page-head">
-          <p class="eyebrow">Nyilvános vitára szánt tervezet</p>
-          <h1>Az alkotmánytervezet teljes szövege</h1>
-        </header>
-        {units.map((u, i) => {
-          const prev = units[i - 1];
-          const newPart = !!u.roman && (!prev || prev.roman !== u.roman);
-          return (
-            <Fragment>
-              {newPart && (
-                <h2 class="part">
-                  <span class="roman">{u.roman}</span>
-                  <span class="name">{u.partHu}</span>
-                </h2>
-              )}
-              <ArticleView unit={u} defer={i >= EAGER} />
-            </Fragment>
-          );
-        })}
-      </div>
-    </main>
-  </div>
+<Base title="A teljes szöveg — A Mi Alkotmányunk" altPath="/en/constitution/" reader={true}>
+  <main id="szoveg" tabindex="-1" class="reader reader-full">
+    <div class="reader-inner">
+      <header class="page-head">
+        <h1>Az alkotmánytervezet teljes szövege</h1>
+        <p class="lede">Nyilvános vitára szánt tervezet. Minden cikk alatt a „Részletek” a cikk saját oldalára visz: ott találod az angol szöveget, a külföldi mintákat és a javaslatküldést.</p>
+      </header>
+      {units.map((u, i) => {
+        const prev = units[i - 1];
+        const newPart = !!u.roman && (!prev || prev.roman !== u.roman);
+        return (
+          <Fragment>
+            {newPart && (
+              <h2 class="part">
+                <span class="roman">{u.roman}</span>
+                <span class="name">{u.partHu}</span>
+              </h2>
+            )}
+            <ArticleView unit={u} defer={i >= EAGER} />
+          </Fragment>
+        );
+      })}
+    </div>
+  </main>
 </Base>

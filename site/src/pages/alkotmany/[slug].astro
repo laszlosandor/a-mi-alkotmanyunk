@@ -1,13 +1,12 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ArticleView from '../../components/ArticleView.astro';
+import Apparatus from '../../components/Apparatus.astro';
 import { getUnits } from '../../lib/constitution';
 
 export async function getStaticPaths() {
   const units = await getUnits();
-  return units
-    .filter((u) => !u.isPreamble)
-    .map((u) => ({ params: { slug: u.slug }, props: { slug: u.slug } }));
+  return units.filter((u) => !u.isPreamble).map((u) => ({ params: { slug: u.slug }, props: { slug: u.slug } }));
 }
 
 const { slug } = Astro.props as { slug: string };
@@ -16,38 +15,31 @@ const idx = units.findIndex((u) => u.slug === slug);
 const unit = units[idx];
 const prev = units[idx - 1];
 const next = units[idx + 1];
-
-const slugByN: Record<number, string> = {};
-for (const u of units) if (u.n != null) slugByN[u.n] = u.slug;
 ---
 <Base
   title={`${unit.numLabel}. cikk — ${unit.titleHu} · A Mi Alkotmányunk`}
   altPath={`/en/constitution/${unit.slug}/`}
-  description={`${unit.numLabel}. cikk — ${unit.titleHu}. A közösségi alkotmánytervezet szövege, forrásokkal.`}
-
+  description={`${unit.numLabel}. cikk — ${unit.titleHu}. A közösségi alkotmánytervezet szövege magyarul és angolul.`}
+  current={unit.n}
 >
   <main id="szoveg" tabindex="-1" class="reader single">
     <div class="reader-inner">
-      <nav class="crumbs" aria-label="Olvasási útvonal"><a href="/alkotmany">← A teljes szöveg</a></nav>
-      <div class="part">
-        <span class="roman">{unit.roman}</span>
-        <span class="name">{unit.partHu}</span>
+      <nav class="crumbs" aria-label="Hol járok?">
+        <a href={`/alkotmany/#cikk-${unit.n}`}>A teljes szöveg</a>
+        <span aria-hidden="true">/</span>
+        <span>{unit.roman}. rész: {unit.partHu}</span>
+      </nav>
+      <div data-pagefind-body data-pagefind-meta={`title:${unit.numLabel}. cikk — ${unit.titleHu}`}>
+        <ArticleView unit={unit} mode="single" />
       </div>
-      <div
-        data-pagefind-body
-        data-pagefind-meta={`title:${unit.numLabel}. cikk — ${unit.titleHu}`}
-      >
-        <ArticleView unit={unit} mode="single" slugByN={slugByN} />
-      </div>
+      <Apparatus unit={unit} units={units} />
       <nav class="pager" aria-label="Szomszédos cikkek">
         {prev ? (
-          <a rel="prev" href={prev.isPreamble ? '/alkotmany#preambulum' : `/alkotmany/${prev.slug}`}>
-            ← {prev.isPreamble ? 'Preambulum' : `${prev.numLabel}. cikk`}
+          <a rel="prev" href={prev.isPreamble ? '/alkotmany/#preambulum' : `/alkotmany/${prev.slug}/`}>
+            {prev.isPreamble ? 'Preambulum' : `${prev.numLabel}. cikk`}
           </a>
         ) : <span />}
-        {next && (
-          <a rel="next" href={`/alkotmany/${next.slug}`}>{next.numLabel}. cikk →</a>
-        )}
+        {next && <a rel="next" href={`/alkotmany/${next.slug}/`}>{next.numLabel}. cikk</a>}
       </nav>
     </div>
   </main>

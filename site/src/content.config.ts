@@ -39,11 +39,16 @@ const hu = defineCollection({
   }),
 });
 
-// Companion documents from the repo root, rendered as standalone pages
-// (kozertheto-kiadas.md has no frontmatter; keep the schema open).
-const docs = defineCollection({
-  loader: glob({ pattern: 'kozertheto-kiadas.md', base: '..' }),
-  schema: z.looseObject({}),
+// Auxiliary pages: plain Markdown in ../tartalom (Hungarian file names; English
+// under tartalom/en). Each file becomes a page at its own name.
+const pages = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: '../tartalom' }),
+  schema: z.object({
+    title: z.string(),
+    rovid: z.string(),
+    leiras: z.string(),
+    lang: z.enum(['hu', 'en']).default('hu'),
+  }),
 });
 
-export const collections = { en, hu, docs };
+export const collections = { en, hu, pages };

@@ -19,36 +19,60 @@ export function editUrl(path: string): string {
 }
 
 /**
- * Where a colophon country code should link (ARCHITECTURE §5): the source
- * constitution's page on the Constitute Project, or the official text for
- * the treaty-type sources. Slugs verified against constituteproject.org
- * (HTTP 200) on 2026-07-03. HU is deliberately unlinked: the frontmatter
- * cites the 1949/1989 baseline, and Constitute only carries the 2011
- * Fundamental Law — linking it would misattribute the source.
+ * Where a "see also" country code links: that constitution on the Constitute
+ * Project, or the official text for treaty-type sources. Ids are the in-force
+ * versions in Constitute's index (checked 2026-11-09 with
+ * scripts/peer_corpus.py). HU is deliberately unlinked: the frontmatter cites
+ * the 1989 text as well as the 2011 one, and Constitute carries only the latter.
  */
 const CONSTITUTE = (slug: string) =>
-  `https://www.constituteproject.org/constitution/${slug}`;
+  `https://www.constituteproject.org/constitution/${slug}?lang=en`;
 
 export const SOURCE_URLS: Record<string, string> = {
-  DE: CONSTITUTE('German_Federal_Republic_2014'),
-  ES: CONSTITUTE('Spain_2011'),
-  PT: CONSTITUTE('Portugal_2005'),
-  IT: CONSTITUTE('Italy_2020'),
-  PL: CONSTITUTE('Poland_2009'),
-  FI: CONSTITUTE('Finland_2011'),
   AT: CONSTITUTE('Austria_2013'),
-  IE: CONSTITUTE('Ireland_2019'),
-  NL: CONSTITUTE('Netherlands_2008'),
-  CZ: CONSTITUTE('Czech_Republic_2013'),
-  EE: CONSTITUTE('Estonia_2015'),
-  FR: CONSTITUTE('France_2008'),
-  GR: CONSTITUTE('Greece_2008'),
-  SE: CONSTITUTE('Sweden_2012'),
+  BE: CONSTITUTE('Belgium_2025'),
   CH: CONSTITUTE('Switzerland_2014'),
+  CZ: CONSTITUTE('Czech_Republic_2013'),
+  DE: CONSTITUTE('German_Federal_Republic_2014'),
+  EE: CONSTITUTE('Estonia_2015'),
+  ES: CONSTITUTE('Spain_2011'),
+  FI: CONSTITUTE('Finland_2018'),
+  FR: CONSTITUTE('France_2024'),
+  GR: CONSTITUTE('Greece_2019'),
+  HR: CONSTITUTE('Croatia_2013'),
+  IE: CONSTITUTE('Ireland_2019'),
+  IT: CONSTITUTE('Italy_2020'),
   JP: CONSTITUTE('Japan_1946'),
+  LT: CONSTITUTE('Lithuania_2022'),
+  NL: CONSTITUTE('Netherlands_2008'),
+  NO: CONSTITUTE('Norway_2016'),
+  PL: CONSTITUTE('Poland_2009'),
+  PT: CONSTITUTE('Portugal_2005'),
   RO: CONSTITUTE('Romania_2003'),
+  SE: CONSTITUTE('Sweden_2012'),
+  SI: CONSTITUTE('Slovenia_2021'),
   SK: CONSTITUTE('Slovakia_2017'),
   ECHR: 'https://www.echr.coe.int/european-convention-on-human-rights',
   'EU CFR': 'https://eur-lex.europa.eu/legal-content/HU/TXT/?uri=CELEX:12012P/TXT',
   'EU GDPR': 'https://eur-lex.europa.eu/eli/reg/2016/679/oj/hun',
+};
+
+/** Reader-facing names for the source codes used in article frontmatter. */
+export const SOURCE_NAMES: Record<string, { hu: string; en: string }> = {
+  AT: { hu: 'Ausztria', en: 'Austria' }, BE: { hu: 'Belgium', en: 'Belgium' },
+  CH: { hu: 'Svájc', en: 'Switzerland' }, CZ: { hu: 'Csehország', en: 'Czech Republic' },
+  DE: { hu: 'Németország', en: 'Germany' }, EE: { hu: 'Észtország', en: 'Estonia' },
+  ES: { hu: 'Spanyolország', en: 'Spain' }, FI: { hu: 'Finnország', en: 'Finland' },
+  FR: { hu: 'Franciaország', en: 'France' }, GR: { hu: 'Görögország', en: 'Greece' },
+  HR: { hu: 'Horvátország', en: 'Croatia' }, HU: { hu: 'Magyarország', en: 'Hungary' },
+  IE: { hu: 'Írország', en: 'Ireland' }, IT: { hu: 'Olaszország', en: 'Italy' },
+  JP: { hu: 'Japán', en: 'Japan' }, LT: { hu: 'Litvánia', en: 'Lithuania' },
+  NL: { hu: 'Hollandia', en: 'Netherlands' }, NO: { hu: 'Norvégia', en: 'Norway' },
+  PL: { hu: 'Lengyelország', en: 'Poland' }, PT: { hu: 'Portugália', en: 'Portugal' },
+  RO: { hu: 'Románia', en: 'Romania' }, SE: { hu: 'Svédország', en: 'Sweden' },
+  SI: { hu: 'Szlovénia', en: 'Slovenia' }, SK: { hu: 'Szlovákia', en: 'Slovakia' },
+  ECHR: { hu: 'Emberi Jogok Európai Egyezménye', en: 'European Convention on Human Rights' },
+  ICCPR: { hu: 'Polgári és Politikai Jogok Nemzetközi Egyezségokmánya', en: 'ICCPR' },
+  'EU CFR': { hu: 'az Európai Unió Alapjogi Chartája', en: 'EU Charter of Fundamental Rights' },
+  'EU GDPR': { hu: 'az Európai Unió adatvédelmi rendelete', en: 'EU GDPR' },
 };

@@ -1,7 +1,6 @@
-# Cloudflare Pages headers (public/_headers ships verbatim into dist/).
+# Response headers, shipped verbatim with the built site.
 
-# Agent discovery (RFC 8288): machine-readable pointers on the homepage.
-# No api-catalog/service-doc relations — the site has no API.
+# Machine-readable pointers on the homepage (RFC 8288).
 /
   Link: </modszertan/>; rel="describedby"; type="text/html", </kereses/>; rel="search"; type="text/html"
 
@@ -11,8 +10,14 @@
 /pagefind/*
   Cache-Control: public, max-age=3600
 
+# The enforced policy forbids framing and plugins and cannot break the page.
+# The report-only policy is the one to tighten into enforcement once the browser
+# console shows no violations: scripts and styles from this origin and inline,
+# Turnstile on the proposal form, nothing else.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'; object-src 'none'; base-uri 'self'
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://challenges.cloudflare.com; form-action 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'

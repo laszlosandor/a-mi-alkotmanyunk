@@ -113,7 +113,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding-top: 4rem; }
+html { scroll-padding-top: 5.5rem; }
 body {
   margin: 0; background: var(--paper); color: var(--ink);
   font-family: var(--font-serif); font-size: var(--step-0);
@@ -130,7 +130,7 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
    otherwise "Keresés" (an <a class="btn">) renders visibly larger than its
    sibling buttons. The normalization serves the long-form text; the sans
    UI chrome opts out. */
-.btn, .eyebrow, .crumbs, .spine, .colophon, .foot, .pager, .part .name,
+.btn, .eyebrow, .crumbs, .spine, .drawer, .apparatus, .details, .foot, .pager, .part .name,
 .search-box, .hero-continue { font-size-adjust: none; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
@@ -181,41 +181,49 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 .btn.primary:hover { background: var(--accent); color: var(--accent-ink); }
 
 /* ---------- layout: spine + reader ---------- */
-.layout { display: grid; grid-template-columns: 1fr; }
-@media (min-width: 74rem) {
-  /* the spine column grows with the viewport (≈15.5rem → 19rem): long
-     Hungarian titles stay unhyphenated, so they need room to wrap well */
-  .layout { grid-template-columns: clamp(15rem, 5.5rem + 13.5vw, 19rem) minmax(0, 1fr); column-gap: var(--space-6); }
-  .toc-toggle { display: none; }
-}
-
-.spine {
+/* ---------- shell: one header, one retractable sidebar, one footer ---------- */
+.brand { display: flex; align-items: baseline; gap: var(--space-3); }
+.shell { display: grid; grid-template-columns: minmax(0, 1fr); }
+.shell-main { min-inline-size: 0; }
+.drawer {
   font-family: var(--font-sans); font-size: var(--step--1);
-  padding: var(--space-4) var(--space-4) var(--space-6);
+  padding: var(--space-4) var(--space-4) var(--space-5);
   border-bottom: 1px solid var(--rule);
 }
 @media (min-width: 74rem) {
-  .spine {
+  /* the sidebar column grows with the viewport (≈15.5rem → 19rem): long
+     Hungarian titles stay unhyphenated, so they need room to wrap well */
+  html:not(.drawer-closed) .shell {
+    grid-template-columns: clamp(15rem, 5.5rem + 13.5vw, 19rem) minmax(0, 1fr); column-gap: var(--space-6);
+  }
+  .drawer {
     position: sticky; top: 3.6rem; align-self: start;
     max-block-size: calc(100vh - 3.6rem); overflow-y: auto;
     border-bottom: 0; border-inline-end: 1px solid var(--rule);
   }
+  html.drawer-closed .drawer { display: none; }
 }
-/* Mobile: the spine is a drawer, closed by default *when JS is available*
-   (the toggle needs JS). Hiding via CSS + the .js root class keeps the first
-   paint stable — no layout shift — while no-JS readers simply get the full
-   index inline above the text. */
+/* Narrow screens: the sidebar is a panel above the text, closed by default
+   when scripts run (the toggle needs them). Without scripts it is simply
+   shown, so the contents stay reachable and nothing shifts after load. */
 @media (max-width: 73.999rem) {
-  html.js .spine:not(.open) { display: none; }
+  html.js .drawer:not(.open) { display: none; }
 }
-/* JS-only controls stay out of the way for no-JS readers. */
-html:not(.js) .toc-toggle,
-html:not(.js) .lang-all,
-html:not(.js) .colophon .lang { display: none; }
-.spine .part-label {
-  text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.7rem;
-  color: var(--ink-muted); margin: var(--space-4) 0 var(--space-2);
+html:not(.js) .drawer-toggle, html:not(.js) .textlang { display: none; }
+
+.drawer-nav { display: grid; gap: 0.1em; padding-bottom: var(--space-3); margin-bottom: var(--space-3); border-bottom: 1px solid var(--rule); }
+.drawer-nav a { text-decoration: none; color: var(--ink); padding: 0.3em 0; font-weight: 500; }
+.drawer-nav a:hover, .drawer-nav a[aria-current] { color: var(--accent); }
+
+.spine details { margin: 0; }
+.spine summary {
+  cursor: pointer; padding: 0.45em 0; color: var(--ink-muted); list-style-position: outside;
+  margin-inline-start: 1em; font-variant-numeric: tabular-nums;
 }
+.spine summary:hover { color: var(--accent); }
+.spine summary .part-name { display: block; color: var(--ink); font-weight: 500; }
+.spine details[open] > summary { margin-bottom: var(--space-1); }
+.spine .spine-preamble { font-weight: 500; color: var(--ink); }
 .spine a {
   display: flex; gap: 0.6em; text-decoration: none; color: var(--ink-muted);
   padding: 0.22em 0.6em; border-inline-start: 2px solid transparent; margin-inline-start: -0.6em;
@@ -225,8 +233,8 @@ html:not(.js) .colophon .lang { display: none; }
 }
 .spine a .lead { color: var(--ink); opacity: 0.7; font-variant-numeric: tabular-nums; min-inline-size: 2.4em; }
 .spine a:hover { color: var(--accent); }
-.spine a.current { color: var(--accent); border-inline-start-color: var(--accent); font-weight: 600; }
-.spine a.current .lead { color: var(--accent); opacity: 1; }
+.spine a.current, .spine a[aria-current] { color: var(--accent); border-inline-start-color: var(--accent); font-weight: 600; }
+.spine a.current .lead, .spine a[aria-current] .lead { color: var(--accent); opacity: 1; }
 
 /* ---------- reader ---------- */
 .reader { padding: 0 var(--space-4) var(--space-6); }
@@ -260,7 +268,7 @@ html:not(.js) .colophon .lang { display: none; }
 .part .name { display: block; font-family: var(--font-sans); font-size: var(--step--1); letter-spacing: 0.14em;
   text-transform: uppercase; color: var(--ink-muted); margin-top: var(--space-3); }
 
-/* Article — hanging numeral, full contrast, inline colophon */
+/* Article — hanging numeral, full contrast */
 .doc-article { margin: var(--space-6) auto 0; max-inline-size: calc(var(--measure) + 5rem); }
 .doc-article .grid { display: grid; grid-template-columns: 1fr; gap: var(--space-1) var(--space-4); }
 @media (min-width: 40rem) {
@@ -295,23 +303,48 @@ html:not(.js) .colophon .lang { display: none; }
    size once rendered. Content stays findable and in the a11y tree. */
 .cv-auto { content-visibility: auto; contain-intrinsic-size: auto none auto 40rem; }
 
-.colophon {
-  margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--rule);
-  font-family: var(--font-sans); font-size: var(--step--1); color: var(--ink-muted);
-  display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); align-items: baseline;
-}
-.colophon .grp { display: inline-flex; flex-wrap: wrap; gap: 0.5em; align-items: baseline; }
-.colophon .k { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.7rem; }
-.colophon .cc { font-variant: small-caps; letter-spacing: 0.05em; font-weight: 600; color: var(--ink); }
-.colophon a.ref, .colophon a.src {
-  color: var(--ink-muted); text-decoration: none; border-bottom: 1px solid var(--rule);
-  /* invisible hit-area extension: ≥24px touch target without layout change */
-  padding: 0.45em 0.2em; margin: -0.45em -0.2em; position: relative; z-index: 1;
-}
-.colophon a.ref:hover, .colophon a.src:hover { color: var(--accent); border-color: var(--accent); }
-.colophon a.src:hover .cc { color: var(--accent); }
+/* one quiet link from an article in the full text to its own page */
+.details { margin: var(--space-2) 0 0; font-family: var(--font-sans); font-size: var(--step--1); }
+.details a { color: var(--ink-muted); text-underline-offset: 0.2em; }
+.details a:hover { color: var(--accent); }
 
-/* the "suggest a change" action under a single article's colophon */
+/* article page: the language of this article's body */
+.textlang {
+  display: inline-flex; align-items: center; gap: 0.5em; margin: 0 0 var(--space-4);
+  font-family: var(--font-sans); font-size: var(--step--1); color: var(--ink-muted);
+}
+.textlang button {
+  font: inherit; color: var(--ink-muted); background: transparent; cursor: pointer;
+  border: 1px solid var(--rule); border-radius: var(--radius); padding: 0.25em 0.7em; min-block-size: 2rem;
+}
+.textlang button:hover { color: var(--accent); border-color: var(--accent); }
+.textlang button[aria-pressed="true"] { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+
+/* article page: what stands behind the text */
+.apparatus {
+  max-inline-size: var(--measure); margin: var(--space-6) auto 0; padding-top: var(--space-4);
+  border-top: 1px solid var(--rule); font-family: var(--font-sans); font-size: var(--step--1);
+}
+.apparatus h2 { font-family: var(--font-sans); font-size: var(--step-0); font-weight: 600; margin: var(--space-5) 0 var(--space-2); }
+.apparatus .app-block:first-child h2 { margin-top: 0; }
+.apparatus ul { margin: 0 0 var(--space-3); padding-inline-start: 1.2em; }
+.apparatus li { margin-bottom: var(--space-1); }
+.apparatus .app-note, .apparatus .app-version, .apparatus .why { color: var(--ink-muted); }
+.apparatus .app-note { margin: 0 0 var(--space-3); max-inline-size: 36rem; }
+.apparatus .app-version { margin-top: var(--space-5); }
+
+/* references to other articles: links made at build time from plain text */
+a.cikk-ref { color: inherit; text-decoration-color: var(--rule); text-decoration-thickness: 1px; }
+a.cikk-ref:hover, a.cikk-ref:focus-visible { color: var(--accent); text-decoration-color: currentColor; }
+.elonezet {
+  inset: auto; margin: 0.4rem 0; position-area: block-end span-inline-end; position-try-fallbacks: flip-block, flip-inline;
+  max-inline-size: min(26rem, calc(100vw - 2rem)); padding: var(--space-3) var(--space-4);
+  background: var(--paper-raised); color: var(--ink); border: 1px solid var(--rule); border-radius: var(--radius);
+  font-family: var(--font-sans); font-size: var(--step--1); line-height: 1.45;
+}
+.elonezet strong { display: block; }
+.elonezet p { margin: var(--space-2) 0 0; color: var(--ink-muted); }
+
 .suggest { margin-top: var(--space-4); }
 
 /* participation page: a form entry = button + one explaining line */
@@ -338,10 +371,6 @@ html:not(.js) .colophon .lang { display: none; }
   --pagefind-ui-font: var(--font-sans);
 }
 .search-box mark { background: transparent; color: var(--accent); font-weight: 600; }
-.colophon .status { margin-inline-start: auto; font-variant-numeric: tabular-nums; display: inline-flex; gap: 0.5em; align-items: baseline; }
-.colophon .lang { background: transparent; border: 1px solid var(--rule); border-radius: var(--radius);
-  color: var(--ink-muted); font-family: var(--font-sans); font-size: var(--step--1); cursor: pointer; padding: 0.05em 0.5em; }
-.colophon .lang:hover { color: var(--accent); border-color: var(--accent); }
 
 .pager { display: flex; justify-content: space-between; gap: var(--space-3); margin-top: var(--space-6);
   padding-top: var(--space-4); border-top: 1px solid var(--rule); font-family: var(--font-sans); font-size: var(--step--1); }
@@ -404,8 +433,8 @@ html:not(.js) .colophon .lang { display: none; }
 }
 
 /* Shared controls preserve their native semantics and comfortable targets. */
-.btn, .colophon .lang { min-block-size: 2rem; padding-block: 0.4em; }
-@media (pointer: coarse) { .btn, .colophon .lang { min-block-size: 3rem; } }
+.btn { min-block-size: 2rem; padding-block: 0.4em; }
+@media (pointer: coarse) { .btn, .textlang button { min-block-size: 3rem; } }
 [hidden] { display: none !important; }
 .intro p { max-inline-size: var(--measure); }
 .search-help { margin-block-start: var(--space-4); }
@@ -413,3 +442,10 @@ html:not(.js) .colophon .lang { display: none; }
 .part { font-weight: 400; }
 .doc-article .article-heading { scroll-margin-block-start: 6rem; }
 main:focus, .doc-article:focus, .preamble:focus { outline: none; }
+
+/* ---------- November 2026: shared shell additions ---------- */
+.page-head .lede { font-family: var(--font-sans); font-size: var(--step--1); color: var(--ink-muted); margin: var(--space-3) 0 0; max-inline-size: 36rem; }
+.preamble-title { font-family: var(--font-sans); font-size: var(--step--1); font-weight: 600; color: var(--ink-muted); margin: 0 0 var(--space-4); }
+.crumbs { display: flex; flex-wrap: wrap; gap: 0.5em; color: var(--ink-muted); }
+.foot-nav ul { list-style: none; margin: 0 0 var(--space-2); padding: 0; display: flex; flex-wrap: wrap; gap: 0.2em 1.2em; }
+.foot p { margin: 0; }

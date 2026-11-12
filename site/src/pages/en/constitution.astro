@@ -1,6 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Spine from '../../components/Spine.astro';
 import ArticleView from '../../components/ArticleView.astro';
 import { getUnits } from '../../lib/constitution';
 
@@ -9,36 +8,32 @@ const EAGER = 3;
 ---
 <Base
   title="The full text — Our Constitution"
-  description="The complete draft constitution for Hungary in English: preamble and 101 articles, with sources under every article."
+  description="The complete draft constitution for Hungary in English: a preamble and 101 articles."
   lang="en"
-  altPath="/alkotmany"
-  showTocToggle={true}
-  langUnits={true}
+  altPath="/alkotmany/"
+  reader={true}
 >
-  <div class="layout">
-    <Spine units={units} primary="en" />
-    <main id="szoveg" tabindex="-1" class="reader">
-      <div class="reader-inner">
-        <header class="page-head">
-          <p class="eyebrow">Public discussion draft</p>
-          <h1>The complete draft constitution</h1>
-        </header>
-        {units.map((u, i) => {
-          const prev = units[i - 1];
-          const newPart = !!u.roman && (!prev || prev.roman !== u.roman);
-          return (
-            <Fragment>
-              {newPart && (
-                <h2 class="part">
-                  <span class="roman">{u.roman}</span>
-                  <span class="name">{u.partEn}</span>
-                </h2>
-              )}
-              <ArticleView unit={u} defer={i >= EAGER} primary="en" />
-            </Fragment>
-          );
-        })}
-      </div>
-    </main>
-  </div>
+  <main id="szoveg" tabindex="-1" class="reader reader-full">
+    <div class="reader-inner">
+      <header class="page-head">
+        <h1>The complete draft constitution</h1>
+        <p class="lede">A public discussion draft. “Details” under each article opens its own page, with the Hungarian text, the foreign models and a way to propose a change.</p>
+      </header>
+      {units.map((u, i) => {
+        const prev = units[i - 1];
+        const newPart = !!u.roman && (!prev || prev.roman !== u.roman);
+        return (
+          <Fragment>
+            {newPart && (
+              <h2 class="part">
+                <span class="roman">{u.roman}</span>
+                <span class="name">{u.partEn}</span>
+              </h2>
+            )}
+            <ArticleView unit={u} defer={i >= EAGER} primary="en" />
+          </Fragment>
+        );
+      })}
+    </div>
+  </main>
 </Base>

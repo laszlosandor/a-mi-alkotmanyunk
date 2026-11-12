@@ -1,22 +1,20 @@
 ---
 import { render } from 'astro:content';
 import type { Unit } from '../lib/constitution';
-import Colophon from './Colophon.astro';
 
 interface Props {
   unit: Unit;
-  /** Defer layout/paint until scrolled near (long-reader hygiene). Never set
-   *  this on units inside the initial viewport. */
+  /** Defer layout and paint until scrolled near. Never set this on units in the initial viewport. */
   defer?: boolean;
+  /** 'reader' = one unit of the full text: the page's language only, and one link to the details.
+   *  'single' = the article's own page: both languages, with a switch for the body. */
   mode?: 'reader' | 'single';
-  slugByN?: Record<number, string>;
-  /** Which language layer shows first; the other stays one toggle away. */
+  /** Language of the page. */
   primary?: 'hu' | 'en';
 }
-const { unit, defer = false, mode = 'reader', slugByN, primary = 'hu' } = Astro.props;
+const { unit, defer = false, mode = 'reader', primary = 'hu' } = Astro.props;
 
-const huEntry = unit.hu;
-const { Content: HuContent } = await render(huEntry);
+const { Content: HuContent } = await render(unit.hu);
 const { Content: EnContent } = await render(unit.en);
 
 const Heading = mode === 'single' ? 'h1' : 'h3';
@@ -24,28 +22,41 @@ const anchor = unit.isPreamble ? 'preambulum' : `cikk-${unit.n}`;
 const heading = primary === 'hu'
   ? `${unit.numLabel}. cikk — ${unit.titleHu}`
   : `Article ${unit.numLabel} — ${unit.titleEn}`;
+const detailHref = `${primary === 'hu' ? '/alkotmany' : '/en/constitution'}/${unit.slug}/`;
+const t = primary === 'hu'
+  ? { details: 'Részletek', detailsLabel: `Részletek: ${unit.numLabel}. cikk`, text: 'Szöveg', group: 'A cikk szövegének nyelve' }
+  : { details: 'Details', detailsLabel: `Details: Article ${unit.numLabel}`, text: 'Text', group: 'Language of the article text' };
 ---
 
 {unit.isPreamble ? (
-  <section class="preamble" id={anchor} data-showing={primary} tabindex="-1">
-    <h2 class="eyebrow">{primary === 'hu' ? 'Preambulum' : 'Preamble'}</h2>
-    <div class="preamble-hero hu-body" lang="hu" data-pagefind-ignore={primary === 'en' ? 'all' : undefined}><HuContent /></div>
-    <div class="preamble-hero en-body" lang="en" data-pagefind-ignore={primary === 'hu' ? 'all' : undefined}><EnContent /></div>
-    <div data-pagefind-ignore="all">
-      <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
-    </div>
+  <section class="preamble" id={anchor} tabindex="-1">
+    <h2 class="preamble-title">{primary === 'hu' ? 'Preambulum' : 'Preamble'}</h2>
+    <div class="preamble-hero" lang={primary}>{primary === 'hu' ? <HuContent /> : <EnContent />}</div>
   </section>
+) : mode === 'reader' ? (
+  <article class:list={['doc-article', { 'cv-auto': defer }]} id={anchor} tabindex="-1">
+    <div class="grid">
+      <div class="figure" aria-hidden="true">{unit.numLabel}</div>
+      <div class="col2">
+        <Heading class="article-heading">{heading}</Heading>
+        <div class="doc-body" lang={primary}>{primary === 'hu' ? <HuContent /> : <EnContent />}</div>
+        <p class="details"><a href={detailHref} aria-label={t.detailsLabel}>{t.details}</a></p>
+      </div>
+    </div>
+  </article>
 ) : (
-  <article class:list={['doc-article', { 'cv-auto': defer }]} id={anchor} data-showing={primary} tabindex="-1">
+  <article class="doc-article" id={anchor} data-showing={primary} tabindex="-1">
     <div class="grid">
       <div class="figure" aria-hidden="true" data-pagefind-ignore="all">{unit.numLabel}</div>
       <div class="col2">
         <Heading class="article-heading">{heading}</Heading>
+        <div class="textlang" role="group" aria-label={t.group} data-pagefind-ignore="all">
+          <span>{t.text}:</span>
+          <button type="button" data-set="hu" aria-pressed={primary === 'hu' ? 'true' : 'false'} lang="hu">HU</button>
+          <button type="button" data-set="en" aria-pressed={primary === 'en' ? 'true' : 'false'} lang="en">EN</button>
+        </div>
         <div class="doc-body hu-body" lang="hu" data-pagefind-ignore={primary === 'en' ? 'all' : undefined}><HuContent /></div>
         <div class="doc-body en-body" lang="en" data-pagefind-ignore={primary === 'hu' ? 'all' : undefined}><EnContent /></div>
-        <div data-pagefind-ignore="all">
-          <Colophon unit={unit} mode={mode} slugByN={slugByN} primary={primary} />
-        </div>
       </div>
     </div>
   </article>

@@ -2,7 +2,6 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { getUnits } from '../../lib/constitution';
-import { REPO_URL } from '../../lib/site';
 
 const units = await getUnits();
 const preamble = units.find((u) => u.isPreamble)!;
@@ -21,7 +20,7 @@ const articleCount = units.filter((u) => !u.isPreamble).length;
         <h1 class="eyebrow">Preamble</h1>
         <div class="preamble-hero" lang="en"><Preamble /></div>
         <p class="hero-continue">
-          <a href="/en/constitution#cikk-1">Keep reading: Article 1 →</a>
+          <a href="/en/constitution/#cikk-1">Keep reading: Article 1</a>
         </p>
       </section>
 
@@ -36,15 +35,13 @@ const articleCount = units.filter((u) => !u.isPreamble).length;
         <p>
           Grounded in Hungary's 1989–90 democratic constitutional tradition and weighted comparative models from
           stable European democracies, the draft was researched, written and translated with AI assistance under human direction.
-          László Sándor edits the maintained text. Every article links its comparative sources, and the public decision log
-          records the reasoning behind each institutional choice.
+          László Sándor edits the maintained text. Each article page lists the European constitutions it points to,
+          and the public decision log records the reasons for each decision.
         </p>
         <div class="cta">
-          <a class="btn primary" href="/en/constitution">Read the full text</a>
-          <a class="btn" href="/en/methodology">Methodology</a>
-          <a class="btn" href="/reszvetel" lang="hu">Contribute (HU)</a>
-          <a class="btn" href="/">Magyarul</a>
-          <a class="btn" href={REPO_URL}>The project on GitHub</a>
+          <a class="btn primary" href="/en/constitution/">Read the full text</a>
+          <a class="btn" href="/en/methodology/">Methodology</a>
+          <a class="btn" href="/reszvetel/" lang="hu">Take part (in Hungarian)</a>
         </div>
       </section>
     </div>

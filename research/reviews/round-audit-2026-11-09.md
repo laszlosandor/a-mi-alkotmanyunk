@@ -59,7 +59,7 @@ Three things explain it, and none of them is a decision anyone took:
 - **Constitute tags its texts unevenly.** Sweden has 275 tagged sections,
   Ireland 43, Denmark 14. A topic-key query therefore returns Swedish,
   Croatian and Slovenian text readily and Irish or Danish text rarely. Anyone
-  relying on `sectionstopicsearch` alone under-consults exactly the top of your
+  relying on `sectionstopicsearch` alone under-consults exactly the top of the
   ranking.
 
 On Portugal specifically: it is rank 13, cited in 27 units. Most of those

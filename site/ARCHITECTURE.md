@@ -1,6 +1,6 @@
 # Public website architecture
 
-Current implementation, refreshed for the media launch in September 2026.
+Current implementation; shell and content model revised in November 2026.
 `DESIGN-SYSTEM.md` governs appearance; `README.md` governs operation. The
 older Tekercs and Tailwind concepts are superseded by this document.
 
@@ -23,12 +23,12 @@ from endorsements and proofs of effectiveness.
   generated files. No runtime framework, server rendering, account system,
   or database is needed for reading and search.
 - Token CSS and self-hosted Literata/Inter fonts. No Tailwind or React.
-- Content-layer `glob()` loaders read `../articles`, `../translation`,
-  and the plain-language companion directly. A missing or orphaned
+- Content-layer `glob()` loaders read `../articles`, `../translation`
+  and `../tartalom` directly. A missing or orphaned
   language counterpart fails the build instead of silently substituting
   English in a Hungarian page.
-- An explicit `unified()` processor preserves the two presentation-only
-  remark plugins. `compressHTML: true` preserves prose spacing through
+- An explicit `unified()` processor runs three remark plugins: heading
+  stripping, article-reference linking and Hungarian typography, in that order. `compressHTML: true` preserves prose spacing through
   the Astro 7 migration.
 - Stable Hungarian slugs come from the checked-in `slugs-hu.json` crosswalk.
   The same slugs identify counterpart English article pages. Existing
@@ -45,53 +45,58 @@ reader controls. Elena's light-DOM model fits the architecture, but the
 current controls do not need its reactive component machinery. A future
 interactive review widget can be evaluated independently of the static reader.
 
-## Reader and navigation
+## One shell, quiet text (November 2026)
 
-The Kódex reader keeps all primary text at full contrast. A left contents
-spine, hanging article numbers, semantic Part headings, and a quiet
-colophon support long reading. IntersectionObserver updates the current
-contents link; it never controls the visibility of constitutional text.
+Every page uses the same header, retractable sidebar and footer
+(`src/layouts/Base.astro`). The header has four things: the sidebar toggle, the
+wordmark, search, and one link to the same page in the other language (or to
+the other language's home page where no counterpart exists). There is no
+in-place "all in English" toggle.
 
-Every page has a single h1. In full readers, Parts are h2 and articles h3;
-the preamble is h2. Standalone article headings are h1. Article targets
-accept programmatic focus after a mobile contents selection.
+The sidebar holds the site's pages and the contents of the constitution, one
+collapsible group per Part (`src/components/Toc.astro`). On wide screens it is
+a column that can be collapsed, and the choice is remembered; on narrow screens
+it is a panel that opens above the text. Without scripts it is simply shown.
 
-The top language link navigates to the complete counterpart page, including
-its headings, contents, search, and navigation. A per-article control
-explicitly compares only the body text, keeping the page's surrounding
-language unchanged. Alternate page links work without JavaScript; script
-controls appear only once their handlers have loaded. Without JavaScript,
-the complete primary text and contents remain readable. Search always
-links to the full text for browser Find.
+**The full text** (`/alkotmany/`, `/en/constitution/`) shows each article in
+the page's language only, with one link, "Részletek" / "Details", to the
+article's own page. Sources, versions, the other language and suggestion
+buttons are not in the scroll.
 
-Cross-document view transitions are decorative and reduced-motion aware.
-The full reader uses `content-visibility: auto` below its first entries;
-no scroll-driven fading or polyfill is shipped.
+**The article page** carries the apparatus (`src/components/Apparatus.astro`):
+"Szöveg: HU | EN" swaps this article's body in place; "Lásd még" lists the
+foreign provisions the frontmatter points to, linked to that constitution on
+Constitute; then related articles, the way to propose a change, and the
+version. The label is "Lásd még", not "Források", until the provenance
+rebuild has verified each entry word for word.
+
+**Auxiliary pages are Markdown.** Every file in `../tartalom/` (Hungarian file
+names; English under `tartalom/en/`) becomes a page at its own name through
+`src/pages/[page].astro`. Frontmatter: `title`, `rovid`, `leiras`, optional
+`lang`. No auxiliary copy lives in `.astro` files.
+
+**References are linked at build time.** `src/lib/remark-article-refs.mjs`
+turns "43. cikk", "a 24. cikk (3) bekezdése", "88–91. cikk", "Article 47" and
+"Articles 87 and 88" into links, in the constitution and in `tartalom/` alike,
+so the Markdown stays plain. A foreign provision is written as a Markdown link
+to that constitution, which the plugin leaves alone. Each link has a `title`
+(the tooltip everywhere) and `interestfor`; where the browser supports
+interest invokers, one shared `popover="hint"` shows the target's title and
+opening words from `/cikkek.json` or `/en/articles.json`. In the full text the
+links are rewritten to same-page anchors.
+
+Every page has a single h1. In the full text, Parts are h2 and articles h3.
+Article targets accept programmatic focus. The full text uses
+`content-visibility: auto` below its first entries.
 
 ## Participation and privacy
 
-GitHub Issue Forms are primary: visible public discussion, focused fields,
-and prefilled article numbers. Reader colophons link to a clause's own page
-and suggestion form. Direct Markdown edits are the advanced path.
-
-The account-free fallback is a native Hungarian `/javaslat/` page. Tally is
-not used. `PUBLIC_FEEDBACK_ENABLED` and a public Turnstile site key enable it
-only after delivery and language verification. A same-origin Pages Function
-forwards to a private Worker through a service binding. The recipient, sender
-and verification secret live only in private server configuration. No visitor
-account or database is added. The reading/search site remains static.
-
-The form asks for the clause, proposal and reason, optional reply contact, and
-separate publication/credit choices. Validation, pending, error and acceptance
-messages are Hungarian even in an English browser. Turnstile explicitly uses
-`hu` and loads after an intentional send attempt. Consent and publication are
-separate; private handling is the default. No tracking code is added.
-
-See [the feedback runbook](../workers/feedback/README.md) for the uncompleted
-account setup, delivery checks, private binding restriction, retention/deletion
-procedure and narrow permission exception needed for any DNS/security changes.
-Until those checks pass, the fallback link is hidden and `/javaslat/` explains
-in Hungarian that sending is not yet available.
+Each article page offers the site's own Hungarian form (`/javaslat/`, when
+`PUBLIC_FEEDBACK_ENABLED` is set) and the prefilled GitHub issue form. The
+form is served by a same-origin function that forwards to the private feedback
+Worker through a service binding; the recipient, sender and verification
+secret live only in private server configuration. See
+[the feedback runbook](../workers/feedback/README.md). No tracking code is used.
 
 ## Quality gates and remaining verification
 

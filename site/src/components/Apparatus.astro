@@ -1,0 +1,79 @@
+---
+import type { Unit } from '../lib/constitution';
+import { REPO_URL, SOURCE_NAMES, SOURCE_URLS, javaslatUrl } from '../lib/site';
+import { FEEDBACK_FORM_URL } from '../lib/feedback';
+
+/** Everything about an article that is not its text: models, related articles,
+ *  version and the way to propose a change. Shown only on the article's own page. */
+interface Props {
+  unit: Unit;
+  units: Unit[];
+  primary?: 'hu' | 'en';
+}
+const { unit, units, primary = 'hu' } = Astro.props;
+const hu = primary === 'hu';
+const base = hu ? '/alkotmany/' : '/en/constitution/';
+const byN = new Map(units.filter((u) => u.n != null).map((u) => [u.n as number, u]));
+const related = [...new Set([...unit.refsOut, ...unit.refsIn])].sort((a, b) => a - b)
+  .map((n) => byN.get(n)).filter((u): u is Unit => !!u);
+const sourceName = (code: string) => SOURCE_NAMES[code]?.[primary] ?? code;
+---
+<section class="apparatus" data-pagefind-ignore="all">
+  {unit.sources.length > 0 && (
+    <div class="app-block">
+      <h2>{hu ? 'Lásd még' : 'See also'}</h2>
+      <p class="app-note">
+        {hu
+          ? 'Más alkotmányok szabályai, amelyekre a cikk kidolgozása hivatkozik. A hivatkozások szó szerinti ellenőrzése folyamatban van; a kattintás a teljes külföldi szöveghez visz, angolul.'
+          : 'Provisions of other constitutions that the drafting of this article points to. Word-for-word verification is in progress; each link opens the full foreign text in English.'}
+      </p>
+      <ul>
+        {unit.sources.map((s) => {
+          const code = String(s.country);
+          const url = s.url ?? SOURCE_URLS[code];
+          const where = s.article != null ? `, ${s.article}` : '';
+          return (
+            <li>
+              {url ? <a href={url}>{sourceName(code)}{where}</a> : <span>{sourceName(code)}{where}</span>}
+              {!hu && s.why && <span class="why"> — {s.why}</span>}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  )}
+  {related.length > 0 && (
+    <div class="app-block">
+      <h2>{hu ? 'Kapcsolódó cikkek' : 'Related articles'}</h2>
+      <ul>
+        {related.map((r) => (
+          <li><a href={`${base}${r.slug}/`}>{hu ? `${r.n}. cikk — ${r.titleHu}` : `Article ${r.n} — ${r.titleEn}`}</a></li>
+        ))}
+      </ul>
+    </div>
+  )}
+  <div class="app-block">
+    <h2>{hu ? 'Javaslat ehhez a cikkhez' : 'Propose a change'}</h2>
+    <p class="suggest">
+      {FEEDBACK_FORM_URL && (
+        <a class="btn primary" href={`${FEEDBACK_FORM_URL}?cikk=${unit.numLabel}`} lang="hu">
+          {hu ? 'Javaslat küldése' : 'Send a proposal (in Hungarian)'}
+        </a>
+      )}
+      <a class:list={['btn', { primary: !FEEDBACK_FORM_URL }]} href={javaslatUrl(unit.numLabel, unit.titleHu)}>
+        {hu ? 'Nyilvános javaslat a GitHubon' : 'Public proposal on GitHub'}
+      </a>
+    </p>
+    <p class="app-note">
+      {hu
+        ? <Fragment>Nem kell kész szöveget írnod. <a href="/reszvetel/">Így szólhatsz hozzá.</a></Fragment>
+        : <Fragment>Proposals are handled in Hungarian. <a href="/reszvetel/" lang="hu">How to take part.</a></Fragment>}
+    </p>
+  </div>
+  <p class="app-version">
+    {hu ? 'Változat' : 'Version'}: {unit.statusHu ?? ''}{unit.statusEn ? `, ${unit.statusEn}` : ''}.
+    <a href={`${REPO_URL}/commits/main/${hu ? 'translation' : 'articles'}/${unit.fileId}.md`}>
+      {hu ? 'A cikk változásai' : 'History of this article'}
+    </a>
+  </p>
+</section>

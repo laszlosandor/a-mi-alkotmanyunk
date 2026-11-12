@@ -35,7 +35,7 @@ export function commentBody(units, repo, serverUrl = 'https://github.com') {
     'Magyarul vagy angolul is bátran tehetsz javaslatot; nem kell lefordítanod a másik nyelvre. ' +
     'A szerkesztő az elfogadott módosítás után összehangolja a két szöveg jogi tartalmát, ' +
     'és rögzíti, melyik szövegváltozatot ellenőrizte.\n\n' +
-    `Részletek: [hozzájárulási útmutató](${serverUrl}/${repo}/blob/main/CONTRIBUTING.md).`;
+    'Részletek: [így szólhatsz hozzá](https://amialkotmanyunk.hu/reszvetel/).';
 }
 
 export async function syncGuard({ api, repo, pr, serverUrl }) {

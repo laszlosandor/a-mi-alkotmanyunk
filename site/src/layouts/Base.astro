@@ -1,30 +1,54 @@
 ---
 import '../styles/global.css';
 import { REPO_URL } from '../lib/site';
+import { getUnits } from '../lib/constitution';
+import Toc from '../components/Toc.astro';
 
 interface Props {
   title: string;
   description?: string;
-  showTocToggle?: boolean;
   lang?: 'hu' | 'en';
-  /** Path of this page's counterpart in the other language, for hreflang. */
+  /** This page in the other language. Without it the language link goes to the other home page. */
   altPath?: string;
-  /** Page renders bilingual units the global in-place toggle can flip. */
-  langUnits?: boolean;
+  /** Article shown on this page; its Part opens in the contents. */
+  current?: number | null;
+  /** The one-page reader: contents links stay on the page and follow the scroll. */
+  reader?: boolean;
 }
 const {
   title,
   description = 'Közösségi alkotmánytervezet — nyilvános, javítható, a tiéd is.',
-  showTocToggle = false,
   lang = 'hu',
   altPath,
-  langUnits = false,
+  current = null,
+  reader = false,
 } = Astro.props;
 
+const units = await getUnits();
 const pagePath = Astro.url.pathname.replace(/\/+$/, '') + '/';
 const canonical = new URL(pagePath, Astro.site);
 const altLang = lang === 'hu' ? 'en' : 'hu';
 const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
+const langHref = altPath ?? (lang === 'hu' ? '/en/' : '/');
+
+const nav = lang === 'hu'
+  ? [
+      { href: '/alkotmany/', label: 'A teljes szöveg' },
+      { href: '/kozerthetoen/', label: 'Közérthetően' },
+      { href: '/vitakerdesek/', label: 'Vitakérdések' },
+      { href: '/reszvetel/', label: 'Részvétel' },
+      { href: '/modszertan/', label: 'Módszertan' },
+      { href: '/kereses/', label: 'Keresés' },
+    ]
+  : [
+      { href: '/en/constitution/', label: 'The full text' },
+      { href: '/en/methodology/', label: 'Methodology' },
+      { href: '/en/search/', label: 'Search' },
+      { href: '/reszvetel/', label: 'Take part (in Hungarian)', lang: 'hu' },
+    ];
+const t = lang === 'hu'
+  ? { skip: 'Ugrás a szöveghez', menu: 'Menü', search: 'Keresés', other: 'English', pages: 'Oldalak' }
+  : { skip: 'Skip to the text', menu: 'Menu', search: 'Search', other: 'Magyarul', pages: 'Pages' };
 ---
 
 <!doctype html>
@@ -56,154 +80,173 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="a mi alkotmányunk — közösségi alkotmánytervezet" />
     <meta name="twitter:card" content="summary_large_image" />
-
+    <script is:inline>
+      // Before first paint: mark that scripts run, and restore a collapsed sidebar.
+      document.documentElement.classList.add('js');
+      try { if (localStorage.getItem('drawer') === 'closed') document.documentElement.classList.add('drawer-closed'); } catch (e) {}
+    </script>
   </head>
   <body>
-    <a class="skip" href="#szoveg">{lang === 'hu' ? 'Ugrás a szöveghez' : 'Skip to the text'}</a>
+    <a class="skip" href="#szoveg">{t.skip}</a>
     <header class="topbar">
-      <a class="wordmark" href={lang === 'hu' ? '/' : '/en/'}>a <span class="mi">mi</span> alkotmányunk</a>
+      <div class="brand">
+        <button class="btn drawer-toggle" id="drawer-toggle" type="button" aria-expanded="false" aria-controls="drawer">{t.menu}</button>
+        <a class="wordmark" href={lang === 'hu' ? '/' : '/en/'}>a <span class="mi">mi</span> alkotmányunk</a>
+      </div>
       <div class="actions">
-        <a class="btn" href={lang === 'hu' ? '/kereses/' : '/en/search/'}>{lang === 'hu' ? 'Keresés' : 'Search'}</a>
-        {showTocToggle && (
-          <button class="btn toc-toggle" id="toc-toggle" type="button" aria-expanded="false" aria-controls="spine">
-            {lang === 'hu' ? 'Tartalom' : 'Contents'}
-          </button>
-        )}
-        {langUnits && (
-          <button
-            class="btn lang-all"
-            id="global-en"
-            type="button"
-            data-label-en={lang === 'hu' ? 'Mind angolul' : 'All in English'}
-            data-label-hu={lang === 'hu' ? 'Mind magyarul' : 'All in Hungarian'}
-          >
-            {lang === 'hu' ? 'Mind angolul' : 'All in Hungarian'}
-          </button>
-        )}
-        {altPath && <a class="btn" href={altPath} lang={altLang} hreflang={altLang}>{lang === 'hu' ? 'In English' : 'Magyarul'}</a>}
+        <a class="btn" href={lang === 'hu' ? '/kereses/' : '/en/search/'}>{t.search}</a>
+        <a class="btn" href={langHref} lang={altLang} hreflang={altLang}>{t.other}</a>
       </div>
     </header>
 
-    <slot />
+    <div class="shell">
+      <aside class="drawer" id="drawer">
+        <nav class="drawer-nav" aria-label={t.pages}>
+          {nav.map((item) => (
+            <a href={item.href} lang={item.lang} aria-current={pagePath === item.href ? 'page' : undefined}>{item.label}</a>
+          ))}
+        </nav>
+        <Toc units={units} primary={lang} current={current} reader={reader} />
+      </aside>
 
-    <footer class="foot">
-      {lang === 'hu' ? (
-        <Fragment>
-          <nav class="foot-nav" aria-label="Oldalak">
-            <a href="/alkotmany">A teljes szöveg</a> ·
-            <a href="/kozerthetoen">Közérthetően</a> ·
-            <a href="/modszertan">Módszertan</a> ·
-            <a href="/reszvetel">Részvétel</a> ·
-            <a href="/kereses">Keresés</a> ·
-            <a href="/en/">Angolul</a>
+      <div class="shell-main">
+        <slot />
+
+        <footer class="foot">
+          <nav class="foot-nav" aria-label={t.pages}>
+            <ul>
+              {nav.map((item) => <li><a href={item.href} lang={item.lang}>{item.label}</a></li>)}
+            </ul>
           </nav>
-          <span>
-            Az első nyilvános tervezetet mesterséges intelligencia (Claude Code, majd OpenAI Codex)
-            kutatta, írta és fordította, emberi irányítással. A tervezet felelős szerkesztője Sándor László.
-            A szöveg és a változások nyilvánosan követhetők <a href={REPO_URL}>a GitHubon</a>.
-            Nyilvános vitára szánt tervezet — olvasd el, tedd jobbá.
-          </span>
-          <span>
-            Szabadon másolható és továbbfejleszthető: a szövegre a
-            <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu">CC BY-SA 4.0</a>,
-            a honlap kódjára az <a href="https://opensource.org/license/mit">MIT</a>,
-            az idézett külföldi alkotmányokra a
-            <a href="https://creativecommons.org/licenses/by-nc/3.0/deed.hu">CC BY-NC 3.0</a>
-            licenc vonatkozik.
-          </span>
-        </Fragment>
-      ) : (
-        <Fragment>
-          <nav class="foot-nav" aria-label="Pages">
-            <a href="/en/constitution/">The full text</a> ·
-            <a href="/en/methodology/">Methodology</a> ·
-            <a href="/en/search/">Search</a> ·
-            <a href="/reszvetel/" lang="hu">Részvétel</a> ·
-            <a href="/">Magyarul</a>
-          </nav>
-          <span>
-            The initial public draft was researched, written and translated with AI assistance
-            (Claude Code and OpenAI Codex) under human direction. László Sándor is the editor of the maintained text.
-            The text and its revision history are public <a href={REPO_URL}>on GitHub</a>.
-            This is a public discussion draft — read it, make it better.
-          </span>
-          <span>
-            Free to copy and build on: the text under
-            <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>,
-            the site code under <a href="https://opensource.org/license/mit">MIT</a>,
-            the quoted foreign constitutions under
-            <a href="https://creativecommons.org/licenses/by-nc/3.0/">CC BY-NC 3.0</a>.
-          </span>
-        </Fragment>
-      )}
-    </footer>
+          {lang === 'hu' ? (
+            <Fragment>
+              <p>
+                Az első nyilvános tervezetet mesterséges intelligencia kutatta, írta és fordította, emberi
+                irányítással. A tervezet felelős szerkesztője Sándor László. A szöveg minden változása
+                nyilvánosan követhető <a href={REPO_URL}>a GitHubon</a>.
+              </p>
+              <p>
+                Szabadon másolható és továbbfejleszthető: a szövegre a
+                <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu">CC BY-SA 4.0</a>,
+                a honlap kódjára az <a href="https://opensource.org/license/mit">MIT</a>,
+                az idézett külföldi alkotmányokra a
+                <a href="https://creativecommons.org/licenses/by-nc/3.0/deed.hu">CC BY-NC 3.0</a>
+                licenc vonatkozik.
+              </p>
+            </Fragment>
+          ) : (
+            <Fragment>
+              <p>
+                The first public draft was researched, written and translated with AI assistance under human
+                direction. László Sándor is the editor of the maintained text. Every change to the text is
+                public <a href={REPO_URL}>on GitHub</a>.
+              </p>
+              <p>
+                Free to copy and build on: the text under
+                <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>,
+                the site code under <a href="https://opensource.org/license/mit">MIT</a>,
+                the quoted foreign constitutions under
+                <a href="https://creativecommons.org/licenses/by-nc/3.0/">CC BY-NC 3.0</a>.
+              </p>
+            </Fragment>
+          )}
+        </footer>
+      </div>
+    </div>
+
+    <div id="cikk-elonezet" class="elonezet" popover="hint"></div>
 
     <script>
-      // Enhance only after this script has loaded. The alternate-language
-      // page links remain usable if JavaScript is unavailable.
-      document.documentElement.classList.add('js');
-      const pageLang = document.documentElement.lang;
-      const showings = Array.from(document.querySelectorAll<HTMLElement>('[data-showing]'));
-      const globalBtn = document.getElementById('global-en') as HTMLButtonElement | null;
+      const root = document.documentElement;
 
-      function setUnitLang(scope: HTMLElement, target: 'hu' | 'en') {
-        scope.dataset.showing = target;
-        const button = scope.querySelector<HTMLButtonElement>('.lang');
-        if (button) {
-          const next = target === 'hu' ? 'EN' : 'HU';
-          button.textContent = pageLang === 'hu' ? `Szöveg: ${next}` : `Text: ${next}`;
-          button.setAttribute('aria-label', pageLang === 'hu'
-            ? `Szöveg: ${next} — csak e cikk szövegének nyelve`
-            : `Text: ${next} — language of this article body only`);
-        }
-      }
-
-      showings.forEach((scope) => {
-        const button = scope.querySelector<HTMLButtonElement>('.lang');
-        button?.addEventListener('click', () => {
-          const target = scope.dataset.showing === 'hu' ? 'en' : 'hu';
-          setUnitLang(scope, target);
+      // Sidebar: a column that can be collapsed on wide screens, a panel that
+      // opens above the text on narrow ones. Without scripts it is simply shown.
+      const drawer = document.getElementById('drawer');
+      const toggle = document.getElementById('drawer-toggle');
+      const wide = window.matchMedia('(min-width: 74rem)');
+      if (drawer && toggle) {
+        const isOpen = () => (wide.matches ? !root.classList.contains('drawer-closed') : drawer.classList.contains('open'));
+        const sync = () => toggle.setAttribute('aria-expanded', String(isOpen()));
+        toggle.addEventListener('click', () => {
+          if (wide.matches) {
+            const closed = root.classList.toggle('drawer-closed');
+            try { localStorage.setItem('drawer', closed ? 'closed' : 'open'); } catch (e) { /* private mode */ }
+          } else {
+            drawer.classList.toggle('open');
+          }
+          sync();
         });
-      });
-
-      if (globalBtn) {
-        if (showings.length === 0) {
-          globalBtn.hidden = true;
-        } else {
-          let allEn = showings.every((s) => s.dataset.showing === 'en');
-          globalBtn.addEventListener('click', () => {
-            allEn = !allEn;
-            const target = allEn ? 'en' : 'hu';
-            showings.forEach((s) => setUnitLang(s, target));
-            globalBtn.textContent = allEn ? globalBtn.dataset.labelHu! : globalBtn.dataset.labelEn!;
-          });
-        }
-      }
-
-      // Mobile drawer: CSS hides .spine:not(.open) under 74rem when html.js —
-      // here we only flip the class and the button state.
-      const spine = document.getElementById('spine');
-      const tocToggle = document.getElementById('toc-toggle');
-      if (spine && tocToggle) {
-        const wide = window.matchMedia('(min-width: 74rem)');
-        tocToggle.addEventListener('click', () => {
-          const open = spine.classList.toggle('open');
-          tocToggle.setAttribute('aria-expanded', String(open));
-        });
-        spine.addEventListener('keydown', (e) => {
-          if (e.key === 'Escape' && !wide.matches) {
-            spine.classList.remove('open');
-            tocToggle.setAttribute('aria-expanded', 'false');
-            tocToggle.focus();
+        wide.addEventListener('change', sync);
+        // Article pages: bring the current article into view inside the sidebar.
+        if (wide.matches) drawer.querySelector('.spine [aria-current="page"]')?.scrollIntoView({ block: 'center' });
+        drawer.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !wide.matches && drawer.classList.contains('open')) {
+            drawer.classList.remove('open');
+            sync();
+            toggle.focus();
           }
         });
-        spine.addEventListener('click', (e) => {
+        drawer.addEventListener('click', (e) => {
           const link = (e.target as HTMLElement).closest('a');
           if (link && !wide.matches) {
-            spine.classList.remove('open');
-            tocToggle.setAttribute('aria-expanded', 'false');
-            document.getElementById(link.hash.slice(1))?.focus({ preventScroll: true });
+            drawer.classList.remove('open');
+            sync();
+            if (link.hash) document.getElementById(link.hash.slice(1))?.focus({ preventScroll: true });
           }
+        });
+        sync();
+      }
+
+      // Article page: "Szöveg: HU | EN" swaps the body of this article only.
+      document.querySelectorAll<HTMLElement>('[data-showing]').forEach((scope) => {
+        const buttons = scope.querySelectorAll<HTMLButtonElement>('.textlang button');
+        const show = (target: string) => {
+          scope.dataset.showing = target;
+          buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.set === target)));
+        };
+        buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.set!)));
+      });
+
+      // Full reader: references stay inside the scroll.
+      const fullReader = document.querySelector('.reader-full');
+      if (fullReader) {
+        fullReader.querySelectorAll<HTMLAnchorElement>('a.cikk-ref').forEach((a) => {
+          if (document.getElementById('cikk-' + a.dataset.cikk)) a.setAttribute('href', '#cikk-' + a.dataset.cikk);
+        });
+      }
+
+      // Reference previews where interest invokers exist; elsewhere the link's
+      // title is the tooltip and the link simply navigates.
+      const hint = document.getElementById('cikk-elonezet');
+      if (hint && 'interestForElement' in HTMLAnchorElement.prototype) {
+        type Preview = Record<string, { t: string; x: string }>;
+        const cache: Record<string, Promise<Preview>> = {};
+        let last: HTMLAnchorElement | null = null;
+        document.querySelectorAll<HTMLAnchorElement>('a.cikk-ref[title]').forEach((a) => {
+          a.dataset.title = a.title;
+          a.removeAttribute('title');
+        });
+        const remember = (e: Event) => {
+          const a = (e.target as Element | null)?.closest?.('a.cikk-ref');
+          if (a) last = a as HTMLAnchorElement;
+        };
+        document.addEventListener('pointerover', remember);
+        document.addEventListener('focusin', remember);
+        hint.addEventListener('beforetoggle', (e) => {
+          if ((e as ToggleEvent).newState !== 'open' || !last) return;
+          const link = last;
+          const heading = document.createElement('strong');
+          heading.textContent = link.dataset.title ?? '';
+          hint.replaceChildren(heading);
+          const url = new URL(link.href).pathname.startsWith('/en/') ? '/en/articles.json' : '/cikkek.json';
+          cache[url] ??= fetch(url).then((r) => r.json());
+          cache[url].then((data) => {
+            const item = data[link.dataset.cikk ?? ''];
+            if (!item || last !== link) return;
+            const text = document.createElement('p');
+            text.textContent = item.x;
+            hint.replaceChildren(heading, text);
+          }).catch(() => { /* the heading alone is enough */ });
         });
       }
 
@@ -212,60 +255,59 @@ const altUrl = altPath ? new URL(altPath, Astro.site) : undefined;
       // modifier chords, or pages with nothing to page through.
       const pagerPrev = document.querySelector<HTMLAnchorElement>('.pager a[rel="prev"]');
       const pagerNext = document.querySelector<HTMLAnchorElement>('.pager a[rel="next"]');
-      const unitEls = Array.from(document.querySelectorAll<HTMLElement>('[id^="cikk-"], #preambulum'));
+      const unitEls = Array.from(document.querySelectorAll<HTMLElement>('.reader-full [id^="cikk-"], .reader-full #preambulum'));
       if (pagerPrev || pagerNext || unitEls.length > 1) {
-        const topPad = 64; // matches html { scroll-padding-top: 4rem }
+        const topPad = 88; // matches html { scroll-padding-top: 5.5rem }
         document.addEventListener('keydown', (e) => {
           if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
           if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.defaultPrevented) return;
-          const t = e.target as HTMLElement | null;
-          if (e.isComposing || (t && t.closest('input, textarea, select, button, a, summary, [contenteditable], [role=tab]'))) return;
+          const target = e.target as HTMLElement | null;
+          if (e.isComposing || (target && target.closest('input, textarea, select, button, a, summary, [contenteditable], [role=tab]'))) return;
           const fwd = e.key === 'ArrowRight';
           if (pagerPrev || pagerNext) {
             const link = fwd ? pagerNext : pagerPrev;
             if (link) { e.preventDefault(); link.click(); }
           } else {
-            const target = fwd
+            const next = fwd
               ? unitEls.find((el) => el.getBoundingClientRect().top > topPad + 2)
               : [...unitEls].reverse().find((el) => el.getBoundingClientRect().top < topPad - 2);
-            if (target) {
+            if (next) {
               e.preventDefault();
-              target.scrollIntoView();
-              history.replaceState(null, '', '#' + target.id);
+              next.scrollIntoView();
+              history.replaceState(null, '', '#' + next.id);
             }
           }
         });
       }
 
-      // Scroll-spy: highlight the article in the focus band, for eyes
-      // (.current) and assistive tech (aria-current) alike.
-      if (spine) {
+      // Scroll-spy in the full reader: mark the article in the focus band for
+      // eyes (.current) and assistive technology (aria-current) alike.
+      const spine = document.getElementById('spine');
+      if (spine && unitEls.length > 1) {
         const links: Record<string, HTMLElement> = {};
         spine.querySelectorAll('a').forEach((a) => {
-          const href = a.getAttribute('href') || '';
-          links[href.slice(1)] = a;
+          const hash = (a.getAttribute('href') || '').split('#')[1];
+          if (hash) links[hash] = a;
         });
         let current: HTMLElement | null = null;
         const io = new IntersectionObserver(
           (entries) => {
             entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                if (current) {
-                  current.classList.remove('current');
-                  current.removeAttribute('aria-current');
-                }
-                const link = links[entry.target.id];
-                if (link) {
-                  link.classList.add('current');
-                  link.setAttribute('aria-current', 'location');
-                  current = link;
-                }
+              if (!entry.isIntersecting) return;
+              current?.classList.remove('current');
+              current?.removeAttribute('aria-current');
+              const link = links[entry.target.id];
+              if (link) {
+                link.classList.add('current');
+                link.setAttribute('aria-current', 'location');
+                current = link;
+                if (wide.matches) link.scrollIntoView({ block: 'nearest' });
               }
             });
           },
           { rootMargin: '-20% 0px -70% 0px', threshold: 0 }
         );
-        document.querySelectorAll('[id^="cikk-"], #preambulum').forEach((s) => io.observe(s));
+        unitEls.forEach((el) => io.observe(el));
       }
     </script>
   </body>

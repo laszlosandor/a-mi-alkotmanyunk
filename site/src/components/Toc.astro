@@ -1,0 +1,42 @@
+---
+import type { Unit } from '../lib/constitution';
+interface Props {
+  units: Unit[];
+  /** Language of the labels. */
+  primary?: 'hu' | 'en';
+  /** Article shown on the page; its Part starts open. */
+  current?: number | null;
+  /** In the one-page reader links stay on the page and every Part is open. */
+  reader?: boolean;
+}
+const { units, primary = 'hu', current = null, reader = false } = Astro.props;
+const base = primary === 'hu' ? '/alkotmany/' : '/en/constitution/';
+
+const parts: { roman: string; name: string; units: Unit[] }[] = [];
+for (const u of units) {
+  if (u.isPreamble) continue;
+  const last = parts[parts.length - 1];
+  if (last && last.roman === u.roman) last.units.push(u);
+  else parts.push({ roman: u.roman, name: primary === 'hu' ? u.partHu : u.partEn, units: [u] });
+}
+const href = (u: Unit) => (reader ? `#cikk-${u.n}` : `${base}${u.slug}/`);
+---
+<nav class="spine" id="spine" aria-label={primary === 'hu' ? 'Tartalom' : 'Contents'}>
+  <a class="spine-preamble" href={reader ? '#preambulum' : `${base}#preambulum`}>
+    {primary === 'hu' ? 'Preambulum' : 'Preamble'}
+  </a>
+  {parts.map((part) => (
+    <details open={reader || part.units.some((u) => u.n === current)}>
+      <summary>
+        {primary === 'hu' ? `${part.roman}. rész` : `Part ${part.roman}`}
+        <span class="part-name">{part.name}</span>
+      </summary>
+      {part.units.map((u) => (
+        <a href={href(u)} aria-current={!reader && u.n === current ? 'page' : undefined}>
+          <span class="lead">{u.n}.</span>
+          <span>{primary === 'hu' ? u.titleHu : u.titleEn}</span>
+        </a>
+      ))}
+    </details>
+  ))}
+</nav>

@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+/** Every Hungarian Markdown file in ../tartalom becomes a page at its own name. */
+export async function getStaticPaths() {
+  const pages = await getCollection('pages', (p) => p.data.lang === 'hu');
+  return pages.map((entry) => ({ params: { page: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const ALT: Record<string, string> = { modszertan: '/en/methodology/' };
+---
+<Base title={`${entry.data.rovid} — A Mi Alkotmányunk`} description={entry.data.leiras} altPath={ALT[entry.id]}>
+  <main id="szoveg" tabindex="-1" class="reader">
+    <div class="reader-inner">
+      <header class="page-head"><h1>{entry.data.title}</h1></header>
+      <div class="prose" lang="hu" data-pagefind-body data-pagefind-meta={`title:${entry.data.rovid}`}>
+        <Content />
+      </div>
+    </div>
+  </main>
+</Base>
