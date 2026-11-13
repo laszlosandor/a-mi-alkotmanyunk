@@ -17,6 +17,10 @@ Commands
   matrix [--min N]          topic x peer presence, weighted EU-26 prevalence
   topic KEY [KEY ...]       print the sections tagged with a topic
   search REGEX              regex search over the cached texts
+  resolve [--csv PATH]      look up every source cited in article frontmatter
+  gaps [--min N]            yes/no CCP features common among the EU peers
+                            (the reverse check: what peers have, to compare
+                            by hand with what the draft has)
 """
 import argparse
 import csv
@@ -267,6 +271,96 @@ def cmd_search(pool, args):
             print("    … {} more matches in {}".format(len(hits) - args.max, peer["code"]))
 
 
+LABEL = re.compile(r"^(?:ARTICLE|Article|Art\.?|Section|Sec\.?|§)?\s*\.?\s*([0-9]+[a-zA-Z]?|[IVXLC]+|[A-Z])\b")
+
+
+def cited_sources():
+    """Yield (article, country, provision) for every primary_sources entry in articles/."""
+    for path in sorted((ROOT / "articles").glob("*.md")):
+        front = path.read_text(encoding="utf-8").split("---", 2)[1]
+        article = re.search(r"^article:\s*(.+)$", front, re.M).group(1).strip()
+        for match in re.finditer(r"-\s*country:\s*[\"']?([A-Za-z ]+?)[\"']?\s*\n\s*article:\s*(.*)", front):
+            yield article, match.group(1).strip(), match.group(2).strip().strip("\"'")
+
+
+def cmd_resolve(pool, args):
+    """Find each cited provision in the offline corpus. Resolution is mechanical:
+    it shows that the provision exists and what it says, not that the draft follows it."""
+    by_code = {p["code"]: p for p in pool}
+    cache, rows = {}, []
+    for article, country, provision in cited_sources():
+        row = {"article": article, "country": country, "provision": provision,
+               "status": "not in offline corpus", "where": "", "excerpt": ""}
+        peer = by_code.get(country)
+        token = re.match(r"\s*([0-9]+[a-z]?|[IVXLC]+|[A-Z])\b", provision)
+        if peer and token and not (country == "HU" and "1989" in provision):
+            if country not in cache:
+                cache[country] = load_sections(peer["cons_id"])
+            nodes = cache[country]
+            hit = next((i for i, node in enumerate(nodes)
+                        if (m := LABEL.match(marker(node))) and m.group(1).lower() == token.group(1).lower()), None)
+            if hit is None:
+                row["status"] = "not found"
+            else:
+                row.update(status="found", where="{} > {}".format(peer["cons_id"], breadcrumb(nodes, hit) or marker(nodes[hit])),
+                           excerpt=clip(full_text(nodes, hit), 200))
+        elif peer:
+            row["status"] = "no article number" if not token else "1989 text not in corpus"
+        rows.append(row)
+    counts = {}
+    for row in rows:
+        counts[row["status"]] = counts.get(row["status"], 0) + 1
+    if args.csv:
+        with open(args.csv, "w", newline="", encoding="utf-8") as handle:
+            writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+            writer.writeheader()
+            writer.writerows(rows)
+    print("{} cited sources: {}".format(len(rows), ", ".join("{} {}".format(v, k) for k, v in sorted(counts.items(), key=lambda kv: -kv[1]))))
+    cited = {}
+    for row in rows:
+        cited.setdefault(row["country"], set()).add(row["article"])
+    never = [p["code"] for p in pool if p["status"] == "EU" and p["code"] not in cited]
+    print("EU peers never cited: {}".format(" ".join(never) or "none"))
+
+
+def cmd_gaps(pool, args):
+    """Reverse prevalence scan over CCP v5 (2023 rows): yes/no variables coded 'yes' in many EU peers."""
+    csv.field_size_limit(10 ** 9)
+    data = ROOT / "data/characteristics/ccpcnc_v5.csv"
+    codebook = ROOT / "research/raw/codebook_v5.txt"
+    if not data.exists() or not codebook.exists():
+        raise SystemExit("Needs data/characteristics/ccpcnc_v5.csv and research/raw/codebook_v5.txt (not redistributable).")
+    text = codebook.read_text(encoding="utf-8", errors="replace")
+    questions = {}
+    for match in re.finditer(r"v\d+\.\s*\[([A-Z0-9_]+)\]\s*[–-]\s*(.*?)(?=\n\d+\.\s)", text, re.S):
+        if re.match(r"\n1\.\s*Yes", text[match.end():match.end() + 60]):
+            questions[match.group(1).lower()] = " ".join(match.group(2).split())
+    names = {"IE": "Ireland", "MT": "Malta", "AT": "Austria", "DE": "Germany", "LU": "Luxembourg", "FI": "Finland",
+             "SI": "Slovenia", "SK": "Slovak Republic", "SE": "Sweden", "DK": "Denmark", "GR": "Greece", "ES": "Spain",
+             "PT": "Portugal", "PL": "Poland", "NL": "Netherlands", "LT": "Lithuania", "EE": "Estonia",
+             "CZ": "Czech Republic", "LV": "Latvia", "CY": "Cyprus", "HR": "Croatia", "RO": "Romania", "FR": "France",
+             "IT": "Italy", "BG": "Bulgaria", "BE": "Belgium", "HU": "Hungary"}
+    by_name = {name: code for code, name in names.items()}
+    rows = {}
+    with data.open(encoding="utf-8", errors="replace", newline="") as handle:
+        reader = csv.reader(handle)
+        header = [c.lower() for c in next(reader)]
+        country, year = header.index("country"), header.index("year")
+        for raw in reader:
+            if raw[year].split(".")[0] == "2023" and raw[country] in by_name:
+                rows[by_name[raw[country]]] = dict(zip(header, raw))
+    eu = [p for p in pool if p["status"] == "EU" and p["code"] in rows]
+    total = sum(p["weight"] for p in eu)
+    out = []
+    for var, question in questions.items():
+        yes = [p for p in eu if rows[p["code"]].get(var, "").split(".")[0] == "1"]
+        if len(yes) >= args.min:
+            out.append((len(yes), 100 * sum(p["weight"] for p in yes) / total, var,
+                        rows.get("HU", {}).get(var, "").split(".")[0], question))
+    for n, weighted, var, hungary, question in sorted(out, reverse=True):
+        print("{:>2}/{} {:5.1f}%  {:10} HU2023={:2}  {}".format(n, len(eu), weighted, var, hungary or "-", question[:100]))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -280,13 +374,18 @@ def main():
     p_topic.add_argument("keys", nargs="+")
     p_search = sub.add_parser("search")
     p_search.add_argument("regex")
+    p_resolve = sub.add_parser("resolve")
+    p_resolve.add_argument("--csv", help="also write one row per cited source to this path")
+    p_gaps = sub.add_parser("gaps")
+    p_gaps.add_argument("--min", type=int, default=9, help="minimum number of EU peers coded yes")
     for sub_parser in (p_topic, p_search):
         sub_parser.add_argument("--pool", default="all", help="eu | all | comma-separated codes (default: all)")
         sub_parser.add_argument("--max", type=int, default=3, help="sections shown per constitution")
         sub_parser.add_argument("--chars", type=int, default=600, help="characters per section; 0 = no limit")
     args = parser.parse_args()
     pool = load_pool()
-    {"sync": cmd_sync, "peers": cmd_peers, "matrix": cmd_matrix, "topic": cmd_topic, "search": cmd_search}[args.cmd](pool, args)
+    {"sync": cmd_sync, "peers": cmd_peers, "matrix": cmd_matrix, "topic": cmd_topic, "search": cmd_search,
+     "resolve": cmd_resolve, "gaps": cmd_gaps}[args.cmd](pool, args)
     return 0
 
 
