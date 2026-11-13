@@ -25,17 +25,17 @@ hungarian_baseline_used: full
 durability: Mainstream by first-pass; subjective-right coding understates the duty register (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 26. cikk — Az egészség védelméhez való jog
 
 (1) Mindenkinek joga van egészsége védelméhez.
 
-(2) Mindenki hozzáfér az alapvető egészségügyi ellátáshoz, amelynek körét és
-feltételeit törvény határozza meg. E biztosíték nem zárja ki, hogy bárki a
+(2) Mindenkinek joga van az alapvető egészségügyi ellátáshoz, amelynek körét
+és feltételeit törvény határozza meg. E biztosíték nem zárja ki, hogy bárki a
 saját költségén további ellátást vegyen igénybe.
 
 (3) Senki sem kötelezhető orvosi kezelésre, kivéve a törvényben meghatározott

@@ -15,7 +15,7 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-10-21)
+## Project status (as of 2026-11-13)
 
 - **Milestone:** a media discussion release; no deadline. László Sándor has
   final editorial authority. English is the initial baseline; Hungarian-only
@@ -35,21 +35,34 @@ scaffolding first; do not improvise.
   polish tightened statutory bloat in Articles 42, 48, 54, 57, 63, 67, 83, 84
   and 91 while preserving all anti-capture safeguards. They have bounded
   scenario/adversarial review, not external legal certification.
+- **November 2026 round:** drafted on branch `round-2026-11` for owner review;
+  not merged or deployed. It follows the audit in
+  `research/reviews/round-audit-2026-11-09.md` and the owner's rulings recorded
+  in DECISIONS (2026-11-11): baseline restorations, budget dissolution, common
+  rules and devolution for independent offices (Article 86), shorter procedure
+  (42, 47, 48, 54, 57, 91), Part III as rights and objectives of the State.
+  Three gates apply to any text change: a peer anchor, the evidence standard,
+  and likelihood of the failure addressed. No article is ever renumbered:
+  public URLs are keyed to article numbers.
 - **Numbering:** current articles, translations, scaffolding, masters, companion
   and prompts use 1–101. Historical research/reviews/decisions keep their original
   numbering: pre-consolidation 42a became 43 and old 43–100 became 44–101.
   `scripts/renumber-42a.py` records the mapping.
-- **Hungarian:** complete, with hu-v2/hu-v3 statuses. Exact paired source/body
+- **Hungarian:** complete, with hu-vN statuses. Offices and "állam" are
+  lower-case (owner decision 2026-11-10; STYLE-HU §4). Exact paired source/body
   versions are tracked in `research/bilingual-revisions.json`; draft labels are
   not version identities. Record a new review only after inspecting the changed
   pair. Native constitutional-law proofreading remains pending; no hu-final claim.
-- **Website:** live on https://amialkotmanyunk.hu/ on Cloudflare Pages:
-  Astro 7.3.2, Node 24, 214 generated HTML pages (including `/en/methodology/`),
-  Hungarian and English search, standalone English counterparts, Preamble-first
-  landing layout, global and per-article language toggles, and self-hosted fonts.
-  Follow `site/ARCHITECTURE.md`, `site/DESIGN-SYSTEM.md` and `site/README.md`,
-  and use modern-web-guidance before HTML/CSS/client-side changes. Stable
-  Hungarian slugs live in `site/src/lib/slugs-hu.json`; never rewrite them.
+- **Website:** live on https://amialkotmanyunk.hu/ on Cloudflare Pages (Astro 7,
+  Node 24). On the round branch: one shell (header, retractable sidebar, footer)
+  on every page, a quiet full text with one "Részletek" link per article,
+  article pages carrying "Lásd még", the HU/EN text switch and suggestion
+  buttons, article references linked at build time, auxiliary pages rendered
+  from `tartalom/`. Hosting on Workers static assets is prepared
+  (`site/wrangler.jsonc`), not cut over. Follow `site/ARCHITECTURE.md`,
+  `site/DESIGN-SYSTEM.md` and `site/README.md`, and use modern-web-guidance
+  before HTML/CSS/client-side changes. Stable Hungarian slugs live in
+  `site/src/lib/slugs-hu.json`; never rewrite them. `www` redirects to the apex.
 - **Suggestions:** GitHub is primary. The native, entirely Hungarian `/javaslat/`
   fallback and private Worker `ami-alkotmanyunk-feedback` (with restricted
   `send_email.destination_address`, Turnstile widget, Worker secrets and Pages
@@ -68,11 +81,11 @@ scaffolding first; do not improvise.
 
 ```
 README.md                          Hungarian-language landing page (repo root)
-CONTRIBUTING.md                    Hungarian contributor guide (GitHub web UI)
 SOURCES.md                         Attribution for all consulted constitutions
 constitution.md                    Master document assembling all articles (English)
 alkotmany.md                       Hungarian master document (assemble-constitution.py --hu)
-kozertheto-kiadas.md               Plain-language Hungarian companion (non-binding civic edition)
+tartalom/                          Auxiliary pages as Markdown, Hungarian file names (kozerthetoen,
+                                   reszvetel, vitakerdesek, szerkesztes, modszertan; en/ for English)
 
 articles/                          Drafted articles (English), one file per article
 translation/                       Hungarian translations mirroring articles/ (hu-v2/hu-v3)
@@ -115,11 +128,14 @@ scripts/
   generate-sources.py              Regenerates SOURCES.md from article frontmatter
   assemble-constitution.py         Regenerates constitution.md from articles/
   check-cross-refs.py              Mechanical consistency checker (run after any edit)
+  check-companion-refs.py          Checks that tartalom/ cites only provisions that exist
+  peer_corpus.py                   Offline peer corpus: sync, search, topic, resolve, gaps
+  constitute_client.py             Constitute API and XML dumps (peers resolved by exact id)
   verify-pass2-claims.py           Re-derives the load-bearing pass-2 statistics
   renumber-42a.py                  One-off 2026-06-11 consolidation (kept as the mapping record)
   strip-history.sh                 Pre-public git history strip (executed 2026-06-11)
 
-site/                              Public website — Astro 7 / Node 24; 213 local HTML pages
+site/                              Public website — Astro 7 / Node 24
   ARCHITECTURE.md                  Engineering design (stack, reader, participation)
   DESIGN-SYSTEM.md                 Visual authority (tokens, type, motion, voice)
   README.md                        How the scaffold works; deliberate deviations
@@ -167,8 +183,7 @@ with the Hungarian column of GLOSSARY.md driving terminology.
 
 - Plain prose over legalese; dignified-but-modern register. See
   `research/STYLE.md` for the full guide; read it before drafting.
-- Companion and site copy (kozertheto-kiadas, README, CONTRIBUTING,
-  website, issue forms) additionally follow STYLE-HU §8 (plain-language
+- Companion and site copy (`tartalom/`, README, website, issue forms) additionally follow STYLE-HU §8 (plain-language
   minimums); the constitutional register itself follows STYLE-HU §2–4.
 - Prefer provisions with long track records in stable democracies. Apply
   the four-bucket provision-durability classification from `PLAN.md` §3b.
@@ -244,8 +259,9 @@ revision session, without exception:
 3. Updates GLOSSARY (new defined terms), DECISIONS (non-obvious choices),
    CROSS-REFS (if outbound refs shifted), and HANDOFF (status); keeps
    SKELETON summaries and edges in sync with any approved text change.
-4. Runs `scripts/check-cross-refs.py` and `scripts/assemble-constitution.py`
-   before declaring completion.
+4. Runs `scripts/check-cross-refs.py`, `scripts/check-companion-refs.py` and
+   `scripts/assemble-constitution.py` (also with `--hu`) before declaring
+   completion.
 5. Commits with `feat(article-NN): draft <title>` (first draft) or
    `fix(article-NN): <change>` (revision).
 

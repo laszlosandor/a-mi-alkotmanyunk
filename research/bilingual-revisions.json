@@ -1340,6 +1340,22 @@
             "source_sha256": "8403f03779800b695ab7274f33a8aceef14b1cb9bb6ac0797f4d2ad1fe63496e",
             "body_sha256": "cf14dfd22631a6c417e5749b1f78f1c63da39bf8c943e4aee9ddc999581bc0ea"
           }
+        },
+        {
+          "recorded_at": "2026-11-13T13:31:18+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "26(2) worded as a right of access in both languages; 50(1)(d) aligned with the mandatory dissolution cases in Articles 44 and 54. Paired edit, markers mirrored.",
+          "en": {
+            "path": "articles/26-right-to-health.md",
+            "source_sha256": "314ca80a2eb12ef10e024b9d59a212fdaed887096a328adbfd9e7b2c9e95d848",
+            "body_sha256": "dfe14a0db899950fc4e751c07bcc7cff5b7a3faee3a688fb713b7ca0aaf01915"
+          },
+          "hu": {
+            "path": "translation/26-right-to-health.md",
+            "source_sha256": "4186a7223954673cffad68810dcb5a5b2577964f2138bc37fcbdca60c4a3f49f",
+            "body_sha256": "f22aab08db92f8d53078bb687f3c27be196bfe3548b03c77a054c4aa046879a1"
+          }
         }
       ]
     },
@@ -2603,6 +2619,22 @@
             "path": "translation/50-president-powers.md",
             "source_sha256": "34af9607b65de5ced0f49f8d7029e44f1a7f3d17796144326c1cb5a6d0233a76",
             "body_sha256": "2d758f5038a4b62c61379e41db10bea76a7344ed79f73f718d1020b33274d638"
+          }
+        },
+        {
+          "recorded_at": "2026-11-13T13:31:18+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "26(2) worded as a right of access in both languages; 50(1)(d) aligned with the mandatory dissolution cases in Articles 44 and 54. Paired edit, markers mirrored.",
+          "en": {
+            "path": "articles/50-president-powers.md",
+            "source_sha256": "95501a86528b8688329d394c593863d1db563e9d3e8af14d7a96d1812e9fe21b",
+            "body_sha256": "0f37a39e2a5d25a0c568cc167f7b452117c17a9bc0e63dfa96476362ea494897"
+          },
+          "hu": {
+            "path": "translation/50-president-powers.md",
+            "source_sha256": "ebdbbb2682674348139348caaccdd1d006e2506b2cf9fb425d0b4c16da5bbbed",
+            "body_sha256": "0eb709add21b6931539346026b29f6ede1fe765f893408df40b076e0b7a9c12e"
           }
         }
       ]

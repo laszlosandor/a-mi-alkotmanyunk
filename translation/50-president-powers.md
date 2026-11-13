@@ -13,9 +13,9 @@ hungarian_baseline_used: full
 durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
 references_articles: [42, 45, 47, 51, 88]
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 50. cikk — A köztársasági elnök hatáskörei és feladatai
@@ -30,7 +30,8 @@ szerint nemzetközi szerződéseket köt;
 
 (c) megbízza és fogadja a diplomáciai képviselőket;
 
-(d) a 47. cikkben meghatározott esetekben feloszlathatja az Országgyűlést;
+(d) az Alkotmányban meghatározott esetekben, a 47. cikk szerint feloszlatja
+az Országgyűlést;
 
 (e) rendkívüli ülésszakra hívja össze az Országgyűlést;
 

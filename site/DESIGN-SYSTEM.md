@@ -230,3 +230,21 @@ Pagefind Component UI with the same tokens and no modal. Interactive targets
 have comfortable padding; coarse-pointer targets have a 3rem minimum height.
 Site copy names the responsible editor and distinguishes machine-assisted
 checks from independent review. Private feedback addresses are never shown.
+
+## November 2026 alignment
+
+The identity is unchanged: paper, deep green, Literata and Inter, the "mi"
+wordmark. What changed is where things sit, so that rule 3 ("the apparatus
+whispers") holds on every page.
+
+- One shell: header (sidebar toggle, wordmark, search, one language link), a
+  retractable sidebar (site pages, then contents by Part), and one footer.
+- The full text carries only the text and one quiet "Részletek" link per
+  article. The apparatus (models under "Lásd még", related articles, the
+  "Szöveg: HU | EN" switch, suggestion buttons, version) is on the article page.
+- No label above a page heading, no chains of mid-dot separated items, no
+  arrows appended to link text. A list is a list; a sentence is a sentence.
+- Article references are links in the text colour with a hairline underline;
+  the accent appears on hover and focus. Where supported, a hint popover shows
+  the target's title and opening words.
+- The language of a body is switched with two-letter codes, not flags.

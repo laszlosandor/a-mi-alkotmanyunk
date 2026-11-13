@@ -25,15 +25,15 @@ hungarian_baseline_used: full
 durability: Mainstream by first-pass; subjective-right coding understates the duty register (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 26 — Right to health protection
 
 (1) Every person has the right to the protection of their health.
 
-(2) Every person has access to basic health care, whose scope and conditions are
-set out in law. This guarantee does not exclude further care at a person's own
+(2) Every person has the right of access to basic health care, whose scope and
+conditions are set out in law. This guarantee does not exclude further care at a person's own
 expense.
 
 (3) No person may be compelled to undergo medical treatment, except in the cases

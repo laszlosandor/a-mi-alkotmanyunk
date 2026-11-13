@@ -445,8 +445,8 @@ mindenkinek hozzáférhető legyen.
 
 (1) Mindenkinek joga van egészsége védelméhez.
 
-(2) Mindenki hozzáfér az alapvető egészségügyi ellátáshoz, amelynek körét és
-feltételeit törvény határozza meg. E biztosíték nem zárja ki, hogy bárki a
+(2) Mindenkinek joga van az alapvető egészségügyi ellátáshoz, amelynek körét
+és feltételeit törvény határozza meg. E biztosíték nem zárja ki, hogy bárki a
 saját költségén további ellátást vegyen igénybe.
 
 (3) Senki sem kötelezhető orvosi kezelésre, kivéve a törvényben meghatározott
@@ -880,7 +880,8 @@ szerint nemzetközi szerződéseket köt;
 
 (c) megbízza és fogadja a diplomáciai képviselőket;
 
-(d) a 47. cikkben meghatározott esetekben feloszlathatja az Országgyűlést;
+(d) az Alkotmányban meghatározott esetekben, a 47. cikk szerint feloszlatja
+az Országgyűlést;
 
 (e) rendkívüli ülésszakra hívja össze az Országgyűlést;
 

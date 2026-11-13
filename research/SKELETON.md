@@ -741,11 +741,11 @@ cross_refs_in: []
 ```
 
 (1) Every person has the right to the protection of their health. (2) Every
-person has access to basic health care, whose scope and conditions are set out
-in law. This guarantee does not exclude further care at a person's own expense.
-(3) No person may be compelled to undergo medical treatment, except in the cases
-set out in law. (4) It is an objective of the State to protect public health and
-to promote healthy living conditions.
+person has the right of access to basic health care, whose scope and conditions
+are set out in law. This guarantee does not exclude further care at a person's
+own expense. (3) No person may be compelled to undergo medical treatment, except
+in the cases set out in law. (4) It is an objective of the State to protect
+public health and to promote healthy living conditions.
 
 ```yaml
 id: 27
@@ -1406,11 +1406,16 @@ cross_refs_out: [42, 45, 47, 51, 88]
 cross_refs_in: []
 ```
 
-The President promulgates laws; concludes treaties (subject to Article 45);
-accredits and receives diplomatic representatives; awards state honours;
-exercises the power of pardon under conditions set by law; convenes the
-National Assembly in extraordinary session; and exercises further powers set
-out in this Constitution.
+(1) The President of the Republic: (a) promulgates laws, and may return or refer
+them, as provided in Article 42; (b) represents Hungary in international
+relations and concludes treaties, as provided in Article 45; (c) accredits and
+receives diplomatic representatives; (d) dissolves the National Assembly in the
+cases set out in this Constitution, as provided in Article 47; (e) convenes the
+National Assembly in extraordinary session; (f) exercises the power of pardon in
+individual cases, under conditions set out in law; (g) awards state honours; and
+(h) exercises the further powers conferred by this Constitution, including those
+in a state of exception under Article 88. (2) The acts of the President require
+countersignature as provided in Article 51.
 
 ```yaml
 id: 51

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 50: Powers and duties of the President** of the proposed Hungarian constitution.
 
-This article belongs to Part VI — The President of the Republic. Current file status: **draft-v1**
+This article belongs to Part VI — The President of the Republic. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -52,7 +52,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The President promulgates laws; concludes treaties (subject to Article 45); accredits and receives diplomatic representatives; awards state honours; exercises the power of pardon under conditions set by law; convenes the National Assembly in extraordinary session; and exercises further powers set out in this Constitution.
+> (1) The President of the Republic: (a) promulgates laws, and may return or refer them, as provided in Article 42; (b) represents Hungary in international relations and concludes treaties, as provided in Article 45; (c) accredits and receives diplomatic representatives; (d) dissolves the National Assembly in the cases set out in this Constitution, as provided in Article 47; (e) convenes the National Assembly in extraordinary session; (f) exercises the power of pardon in individual cases, under conditions set out in law; (g) awards state honours; and (h) exercises the further powers conferred by this Constitution, including those in a state of exception under Article 88. (2) The acts of the President require countersignature as provided in Article 51.
 
 ### Drafting instructions
 
@@ -75,7 +75,7 @@ hungarian_baseline_used: full
 durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
 references_articles: [42, 45, 47, 51, 88]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 

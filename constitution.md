@@ -436,8 +436,8 @@ all.
 
 (1) Every person has the right to the protection of their health.
 
-(2) Every person has access to basic health care, whose scope and conditions are
-set out in law. This guarantee does not exclude further care at a person's own
+(2) Every person has the right of access to basic health care, whose scope and
+conditions are set out in law. This guarantee does not exclude further care at a person's own
 expense.
 
 (3) No person may be compelled to undergo medical treatment, except in the cases
@@ -852,7 +852,8 @@ provided in Article 45;
 
 (c) accredits and receives diplomatic representatives;
 
-(d) may dissolve the National Assembly in the cases set out in Article 47;
+(d) dissolves the National Assembly in the cases set out in this Constitution,
+as provided in Article 47;
 
 (e) convenes the National Assembly in extraordinary session;
 

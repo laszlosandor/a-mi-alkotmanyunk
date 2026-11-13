@@ -13,7 +13,7 @@ hungarian_baseline_used: full
 durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
 references_articles: [42, 45, 47, 51, 88]
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 50 — Powers and duties of the President
@@ -27,7 +27,8 @@ provided in Article 45;
 
 (c) accredits and receives diplomatic representatives;
 
-(d) may dissolve the National Assembly in the cases set out in Article 47;
+(d) dissolves the National Assembly in the cases set out in this Constitution,
+as provided in Article 47;
 
 (e) convenes the National Assembly in extraordinary session;
 
