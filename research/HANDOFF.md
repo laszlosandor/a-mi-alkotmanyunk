@@ -96,11 +96,11 @@ originless placeholder) and HSTS is at one week.
 2. Hosting cutover to the Worker after the merge (`site/README.md`).
 3. Provenance, second tranche: read each "found" entry against its draft
    article and re-rank the sources; then the site label can return to sources.
-4. Update `CLAUDE.md` and `AGENTS.md` (file names, page counts, status) to
-   match this round; they still describe October.
-5. Native constitutional-law review and Hungarian legal-prose proofreading
+4. Native constitutional-law review and Hungarian legal-prose proofreading
    remain scheduled by the owner; retain `hu-vN` statuses until completed.
-6. Raise HSTS to a month, then a year; tighten the report-only CSP.
+5. Raise HSTS to a month, then a year; tighten the report-only CSP.
+6. The Hungarian text was revised article by article where it changed; a full
+   read of all 102 units against the 1989 wording is still to be done.
 
 ## Later milestone / standing constraints
 
