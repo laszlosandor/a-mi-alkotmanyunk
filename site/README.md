@@ -95,23 +95,44 @@ Pages `FEEDBACK` service binding to the private Worker. Do not enable production
 mail for untrusted pull-request previews. No recipient or server secret belongs
 in a `PUBLIC_` variable. Without the flag, no broken fallback link appears.
 
-## Deploying on Cloudflare Pages
+## Hosting: Pages today, Workers prepared
 
-The existing project uses root `site`, command `npm run build`, output
-`dist`. Set `NODE_VERSION=24` before deploying this migration. Do not create
-another project or change DNS for a dependency update.
+The domain is still served by the Cloudflare Pages project `a-mi-alkotmanyunk`
+(root `site`, command `npm run build`, output `dist`, `NODE_VERSION=24`), which
+builds on every push to `main`. `functions/api/javaslat.js` is its function.
 
-Deploy fresh CI output. During September local verification, duplicate
-`index 2.html` / `index 3.html` files appeared in the project's generated
-directory after building. A clean build outside the project passed the same
-213-page/search checks. Do not upload stale local output; inspect the actual
-file set when using a direct deployment instead of the clean Pages build.
+The move to Workers static assets is prepared and verified locally, not yet
+live. `wrangler.jsonc` describes a Worker, `ami-alkotmanyunk-site`, that serves
+`dist/` and runs `worker/index.js` only for `/api/*`, with the same service
+binding to the private feedback Worker. Because this folder now has a Wrangler
+configuration, use Wrangler here, not `cf`. Checked on 2026-11-12 with
+`wrangler deploy --dry-run` and `wrangler dev`: pages 200, `/alkotmany` →
+`/alkotmany/`, unknown paths 404 with the Hungarian page, `_headers` applied,
+`GET /api/javaslat` 405.
 
-`public/_headers` carries cache and security headers. Confirm the deployed
-preview serves real 404 responses, routes and language alternates, search
-bundles, sitemap and robots. A local preview does not validate edge headers,
-Cloudflare analytics settings or provider notifications. Historical July
-Lighthouse scores are not current verification.
+Cutover, once this configuration is on `main`:
+
+1. In the Cloudflare dashboard create the Worker from this repository (Workers
+   Builds): root directory `site`, build command `npm run build`, deploy
+   command `npx wrangler deploy`. Set the build variables `NODE_VERSION=24`,
+   `PUBLIC_FEEDBACK_ENABLED=true` and `PUBLIC_TURNSTILE_SITE_KEY` (the same
+   public values the Pages project has).
+2. Open the Worker's preview URL and repeat the checks above, plus one real
+   proposal through `/javaslat/`.
+3. Add the route `amialkotmanyunk.hu/*` to the Worker. A route takes effect at
+   once and is undone by deleting it; the Pages project stays as the fallback.
+4. After a quiet week, replace the route with a custom domain on the Worker,
+   remove the domain from the Pages project, turn off its builds, and delete
+   `functions/`.
+
+The zone already redirects `www` to the apex (a redirect rule), so the move
+does not touch `www`. HSTS is at one week; raise it to a month and then a year
+when nothing has broken.
+
+Deploy fresh CI output only. In a synced local folder `dist/` collects
+duplicate "index 2.html" files; build outside it when checking locally.
+
+`public/_headers` carries cache and security headers on both platforms.
 
 The six self-hosted font slices include Hungarian ő/ű/Ő/Ű. Their total cold
 cache footprint is approximately 400 KB; fonts remain cached across pages.

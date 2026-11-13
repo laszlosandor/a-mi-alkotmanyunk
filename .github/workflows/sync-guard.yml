@@ -31,6 +31,8 @@ jobs:
         run: python -m unittest discover -s scripts/tests -v
       - name: Cross-reference, complete master, and bilingual revision checks
         run: python scripts/check-cross-refs.py
+      - name: Companion pages cite only provisions that exist
+        run: python scripts/check-companion-refs.py
 
   site-build:
     if: github.event_name != 'pull_request_target'

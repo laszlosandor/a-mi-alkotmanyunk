@@ -1,0 +1,23 @@
+{
+  // The site on Workers static assets (prepared November 2026; the domain is
+  // still served by the Pages project until the cutover in README.md).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ami-alkotmanyunk-site",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-11",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // dist/404.html is served with status 404 for unknown paths.
+    "not_found_handling": "404-page",
+    // /alkotmany redirects to /alkotmany/, matching Astro's trailingSlash: 'always'.
+    "html_handling": "auto-trailing-slash",
+    // Only the proposal endpoint runs code; everything else is a file.
+    "run_worker_first": ["/api/*"]
+  },
+  // The private feedback Worker; it has no public route of its own.
+  "services": [{ "binding": "FEEDBACK", "service": "ami-alkotmanyunk-feedback" }],
+  "workers_dev": false,
+  "preview_urls": true,
+  "observability": { "enabled": true }
+}
