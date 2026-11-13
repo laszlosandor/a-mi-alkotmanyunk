@@ -1,6 +1,6 @@
 # HANDOFF
 
-Current state and next actions, updated **2026-10-26**. Historical records live
+Current state and next actions, updated **2026-11-12**. Historical records live
 in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS.md).
 
 ## Release state
@@ -68,10 +68,39 @@ output.
   service binding + `NODE_VERSION=24` + `PUBLIC_FEEDBACK_ENABLED=true` wired on
   `a-mi-alkotmanyunk` via `workers/feedback/scripts/provision.mjs`.
 
+## November 2026 round — on branch `round-2026-11`, awaiting owner review
+
+Not merged, not pushed, not deployed. Live changes made on Cloudflare only:
+`www` redirects to the apex (zone redirect rule; the `www` record is an
+originless placeholder) and HSTS is at one week.
+
+- Audit: `research/reviews/round-audit-2026-11-09.md`. Owner rulings of
+  10 November and what was drafted: `research/DECISIONS.md`, entry 2026-11-11.
+- Text: 43 paired article drafts (restorations, budget dissolution, devolution
+  for stalled appointments in Article 86, shorter 42/47/48/54/57/91, Part III
+  as rights and objectives of the State, immunity at two thirds). Hungarian
+  offices and "állam" are lower-case. All eleven checker layers clean.
+- Auxiliary pages are Markdown in `tartalom/` (Hungarian file names); the
+  root `CONTRIBUTING.md`, `VITAKERDESEK.md`, `SZERKESZTES.md` and
+  `kozertheto-kiadas.md` are gone. `scripts/check-companion-refs.py` guards
+  the companion's citations.
+- Site: one shell, quiet full text, article pages with "Lásd még", linked
+  references with previews. See `site/ARCHITECTURE.md`.
+- Hosting on Workers is prepared (`site/wrangler.jsonc`, `site/worker/`), not
+  cut over; steps in `site/README.md`.
+- Provenance, first tranche: `research/reviews/source-resolution-2026-11.md`.
+
 ## Next actions
 
-1. Native constitutional-law review and Hungarian legal-prose proofreading
-   remain scheduled by the owner; retain `hu-v2`/`hu-v3` until completed.
+1. Owner review of the branch (`git diff main..round-2026-11`), then merge.
+2. Hosting cutover to the Worker after the merge (`site/README.md`).
+3. Provenance, second tranche: read each "found" entry against its draft
+   article and re-rank the sources; then the site label can return to sources.
+4. Update `CLAUDE.md` and `AGENTS.md` (file names, page counts, status) to
+   match this round; they still describe October.
+5. Native constitutional-law review and Hungarian legal-prose proofreading
+   remain scheduled by the owner; retain `hu-vN` statuses until completed.
+6. Raise HSTS to a month, then a year; tighten the report-only CSP.
 
 ## Later milestone / standing constraints
 
@@ -79,7 +108,7 @@ output.
   laws are a separate milestone. Article 101 does not authorize adoption.
 - Preserve documented policy choices unless explicitly reopened: indirect
   President, parliamentary prosecutor, closed cardinal-Act list, eternity core;
-  no Joint Committee or blanket numerical emergency cap. See VITAKERDESEK.md.
+  no Joint Committee or blanket numerical emergency cap. See `tartalom/vitakerdesek.md`.
 - Historical numbering and research remain historical. The local chronology
   CSV is absent; no new longitudinal durability certification is claimed.
 - Do not redistribute restricted datasets/PDFs or ignored private materials.
