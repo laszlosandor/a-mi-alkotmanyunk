@@ -35,15 +35,14 @@ scaffolding first; do not improvise.
   polish tightened statutory bloat in Articles 42, 48, 54, 57, 63, 67, 83, 84
   and 91 while preserving all anti-capture safeguards. They have bounded
   scenario/adversarial review, not external legal certification.
-- **November 2026 round:** drafted on branch `round-2026-11` for owner review;
-  not merged or deployed. It follows the audit in
-  `research/reviews/round-audit-2026-11-09.md` and the owner's rulings recorded
-  in DECISIONS (2026-11-11): baseline restorations, budget dissolution, common
-  rules and devolution for independent offices (Article 86), shorter procedure
-  (42, 47, 48, 54, 57, 91), Part III as rights and objectives of the State.
-  Three gates apply to any text change: a peer anchor, the evidence standard,
-  and likelihood of the failure addressed. No article is ever renumbered:
-  public URLs are keyed to article numbers.
+- **November 2026 round:** merged to `main` and live since 13 November. It
+  follows the audit in `research/reviews/round-audit-2026-11-09.md` and the
+  owner's rulings recorded in DECISIONS (2026-11-11): baseline restorations,
+  budget dissolution, common rules and devolution for independent offices
+  (Article 86), shorter procedure (42, 47, 48, 54, 57, 91), Part III as rights
+  and objectives of the State. Three gates apply to any text change: a peer
+  anchor, the evidence standard, and likelihood of the failure addressed. No
+  article is ever renumbered: public URLs are keyed to article numbers.
 - **Numbering:** current articles, translations, scaffolding, masters, companion
   and prompts use 1–101. Historical research/reviews/decisions keep their original
   numbering: pre-consolidation 42a became 43 and old 43–100 became 44–101.
@@ -53,13 +52,14 @@ scaffolding first; do not improvise.
   versions are tracked in `research/bilingual-revisions.json`; draft labels are
   not version identities. Record a new review only after inspecting the changed
   pair. Native constitutional-law proofreading remains pending; no hu-final claim.
-- **Website:** live on https://amialkotmanyunk.hu/ on Cloudflare Pages (Astro 7,
-  Node 24). On the round branch: one shell (header, retractable sidebar, footer)
-  on every page, a quiet full text with one "Részletek" link per article,
-  article pages carrying "Lásd még", the HU/EN text switch and suggestion
-  buttons, article references linked at build time, auxiliary pages rendered
-  from `tartalom/`. Hosting on Workers static assets is prepared
-  (`site/wrangler.jsonc`), not cut over. Follow `site/ARCHITECTURE.md`,
+- **Website:** live on https://amialkotmanyunk.hu/ (Astro 7, Node 24), served
+  since 16 November 2026 by the Worker `ami-alkotmanyunk-site` with static
+  assets (`site/wrangler.jsonc`; use Wrangler in `site/`). One shell on every
+  page, a quiet full text with one "Részletek" link per article, article pages
+  with "Lásd még", the HU/EN text switch and suggestion buttons, article
+  references linked at build time, auxiliary pages rendered from `tartalom/`.
+  Until the repository is connected to the Worker in the dashboard, a push does
+  not deploy: see `site/README.md`. Follow `site/ARCHITECTURE.md`,
   `site/DESIGN-SYSTEM.md` and `site/README.md`, and use modern-web-guidance
   before HTML/CSS/client-side changes. Stable Hungarian slugs live in
   `site/src/lib/slugs-hu.json`; never rewrite them. `www` redirects to the apex.

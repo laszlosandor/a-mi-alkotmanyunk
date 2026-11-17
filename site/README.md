@@ -95,42 +95,46 @@ Pages `FEEDBACK` service binding to the private Worker. Do not enable production
 mail for untrusted pull-request previews. No recipient or server secret belongs
 in a `PUBLIC_` variable. Without the flag, no broken fallback link appears.
 
-## Hosting: Pages today, Workers prepared
+## Hosting: a Worker with static assets
 
-The domain is still served by the Cloudflare Pages project `a-mi-alkotmanyunk`
-(root `site`, command `npm run build`, output `dist`, `NODE_VERSION=24`), which
-builds on every push to `main`. `functions/api/javaslat.js` is its function.
+Since 16 November 2026 the domain is served by the Worker
+`ami-alkotmanyunk-site` (`wrangler.jsonc`): it serves `dist/` as static assets
+and runs `worker/index.js` only for `/api/*`, which forwards the proposal form
+to the private feedback Worker through a service binding. The route
+`amialkotmanyunk.hu/*` is declared in `wrangler.jsonc`. Because this folder has
+a Wrangler configuration, use Wrangler here, not `cf`.
 
-The move to Workers static assets is prepared and verified locally, not yet
-live. `wrangler.jsonc` describes a Worker, `ami-alkotmanyunk-site`, that serves
-`dist/` and runs `worker/index.js` only for `/api/*`, with the same service
-binding to the private feedback Worker. Because this folder now has a Wrangler
-configuration, use Wrangler here, not `cf`. Checked on 2026-11-12 with
-`wrangler deploy --dry-run` and `wrangler dev`: pages 200, `/alkotmany` →
-`/alkotmany/`, unknown paths 404 with the Hungarian page, `_headers` applied,
-`GET /api/javaslat` 405.
+**Deploying.** Until the repository is connected to the Worker (below), a push
+to `main` does not update the live site. Deploy by hand from a clean checkout
+outside any synced folder:
 
-Cutover, once this configuration is on `main`:
+```sh
+cd site && npm ci
+npm run build          # needs the two public build variables, see below
+npx wrangler deploy
+```
 
-1. In the Cloudflare dashboard create the Worker from this repository (Workers
-   Builds): root directory `site`, build command `npm run build`, deploy
-   command `npx wrangler deploy`. Set the build variables `NODE_VERSION=24`,
-   `PUBLIC_FEEDBACK_ENABLED=true` and `PUBLIC_TURNSTILE_SITE_KEY` (the same
-   public values the Pages project has).
-2. Open the Worker's preview URL and repeat the checks above, plus one real
-   proposal through `/javaslat/`.
-3. Add the route `amialkotmanyunk.hu/*` to the Worker. A route takes effect at
-   once and is undone by deleting it; the Pages project stays as the fallback.
-4. After a quiet week, replace the route with a custom domain on the Worker,
-   remove the domain from the Pages project, turn off its builds, and delete
-   `functions/`.
+The build needs `PUBLIC_FEEDBACK_ENABLED=true` and `PUBLIC_TURNSTILE_SITE_KEY`
+(the public widget key that is visible in the page source of `/javaslat/`).
+Locally they live in the ignored file `site/.env.production`.
 
-The zone already redirects `www` to the apex (a redirect rule), so the move
-does not touch `www`. HSTS is at one week; raise it to a month and then a year
-when nothing has broken.
+**Connecting the repository (once, in the dashboard; it creates the build
+token that the API cannot create for us):** Workers & Pages →
+`ami-alkotmanyunk-site` → Settings → Builds → Connect → GitHub →
+`laszlosandor/a-mi-alkotmanyunk`, branch `main`, root directory `site`, build
+command `npm run build`, deploy command `npx wrangler deploy`. Under Build
+variables add `NODE_VERSION=24`, `PUBLIC_FEEDBACK_ENABLED=true` and
+`PUBLIC_TURNSTILE_SITE_KEY`. From then on every push to `main` deploys.
 
-Deploy fresh CI output only. In a synced local folder `dist/` collects
-duplicate "index 2.html" files; build outside it when checking locally.
+**Fallback.** The Pages project `a-mi-alkotmanyunk` still builds on every push
+and is still attached to the domain behind the route. Deleting the route
+(`npx wrangler triggers deploy` after removing `routes`, or in the dashboard)
+returns the domain to Pages at once. When the Worker has run without trouble,
+replace the route with a custom domain on the Worker, remove the domain from
+the Pages project, turn off its builds and delete `functions/`.
+
+The zone redirects `www` to the apex with a redirect rule, independent of the
+hosting. HSTS is at one week; raise it to a month and then a year.
 
 `public/_headers` carries cache and security headers on both platforms.
 
