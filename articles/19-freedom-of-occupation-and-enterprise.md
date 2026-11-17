@@ -4,11 +4,11 @@ title: Freedom of occupation and enterprise
 part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
-    article: 12
-    why: freedom of occupation; prohibition of forced labour
+    article: "12"
+    why: "freedom of occupation; prohibition of forced labour"
   - country: IT
-    article: 41
-    why: free economic initiative subject to social purpose
+    article: "41"
+    why: "free economic initiative subject to social purpose"
   - country: HU
     article: "M(2) (2011 Fundamental Law); 9 (1989 Constitution)"
     why: "fair economic competition, action against abuse of a dominant position, consumer rights"
@@ -18,6 +18,19 @@ primary_sources:
   - country: LT
     article: "46"
     why: "the law prohibits monopolisation and protects fair competition and the consumer"
+  - country: DK
+    article: "74"
+    why: "restraints on free and equal access to trade that are not based on the public welfare are abolished by statute"
+  - country: FI
+    article: "18"
+    why: "the right to earn a livelihood by the employment, occupation or commercial activity of one's choice"
+  - country: SI
+    article: "74"
+    why: "free economic initiative; unfair competition and unlawful restriction of competition are prohibited"
+  - country: LU
+    article: "35 (2023 text)"
+    why: "freedom of commerce and industry"
+    url: "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701"
 hungarian_baseline_used: partial
 durability: Mainstream; forced-labour bar ~0 post-1990 repeals (topics 02/03)
 references_articles: []

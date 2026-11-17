@@ -4,14 +4,14 @@ title: Principle of local self-government
 part: X — Local Self-Government
 primary_sources:
   - country: DE
-    article: 28(2)
-    why: municipal self-government as constitutional guarantee
+    article: "28(2)"
+    why: "municipal self-government as constitutional guarantee"
   - country: ES
-    article: 137, 140
-    why: territorial self-government plus autonomy
+    article: "137, 140"
+    why: "territorial self-government plus autonomy"
   - country: IT
-    article: 118
-    why: subsidiarity as the principle of competence assignment
+    article: "118"
+    why: "subsidiarity as the principle of competence assignment"
   - country: PL
     article: "170"
     why: "members of a self-governing community may decide matters concerning it by referendum"
@@ -21,6 +21,25 @@ primary_sources:
   - country: HU
     article: "XXIII(7), 31(2) (2011 Fundamental Law); 44 (1989 Constitution)"
     why: "local referendum on matters within local government competence"
+  - country: DK
+    article: "82"
+    why: "the right of municipalities to manage their own affairs independently, under State supervision, is laid down by statute"
+  - country: FI
+    article: "121"
+    why: "municipalities are administered on the basis of the self-government of their residents"
+  - country: AT
+    article: "116, 118"
+    why: "every municipality is a self-administering territorial body with its own sphere of competence"
+  - country: SE
+    article: "IG 14:2-3"
+    why: "local authorities manage local matters on the principle of local self-government; restrictions go no further than necessary"
+  - country: IE
+    article: "28A"
+    why: "local government as a forum for the democratic representation of local communities"
+  - country: LU
+    article: "121 (2023 text)"
+    why: "communal autonomy"
+    url: "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701"
 hungarian_baseline_used: full
 durability: local-tier recognition 100% EUw with zero peer removals ever (topic 08)
 references_articles: []

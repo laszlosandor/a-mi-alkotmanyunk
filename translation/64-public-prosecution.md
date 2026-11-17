@@ -4,11 +4,29 @@ title: The Public Prosecution Service
 part: VIII — The Judiciary
 primary_sources:
   - country: IT
-    article: 107(4)
-    why: prosecutor independence within autonomous order
+    article: "107(4)"
+    why: "prosecutor independence within autonomous order"
   - country: PT
-    article: 219-220
-    why: detailed autonomous prosecution
+    article: "219-220"
+    why: "detailed autonomous prosecution"
+  - country: BG
+    article: "126, 127, 129"
+    why: "structure and functions of the prosecution; the Prosecutor General appointed for a single seven-year term on the Council's proposal"
+  - country: HU
+    article: "29 (2011 Fundamental Law)"
+    why: "the Prosecutor General is elected for nine years by two-thirds of the members"
+  - country: ES
+    article: "124"
+    why: "the State Prosecutor is appointed after consulting the General Council of the Judiciary; legality and impartiality"
+  - country: AT
+    article: "90a"
+    why: "public prosecutors are organs of the judiciary"
+  - country: MT
+    article: "91"
+    why: "the Attorney General is not subject to direction and is removable only as a judge is"
+  - country: SI
+    article: "135"
+    why: "State Prosecutors file and present criminal charges"
 hungarian_baseline_used: partial
 durability: NA-elected prosecutor was an 11% EUw minority — relocated to the council route; 9-yr non-renewable insulation (topic 07)
 references_articles: [62]

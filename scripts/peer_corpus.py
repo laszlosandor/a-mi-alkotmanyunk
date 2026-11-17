@@ -18,6 +18,8 @@ Commands
   topic KEY [KEY ...]       print the sections tagged with a topic
   search REGEX              regex search over the cached texts
   resolve [--csv PATH]      look up every source cited in article frontmatter
+  read RANGE                print each draft article beside the text of every
+                            provision it cites (the source-reading tool)
   gaps [--min N]            yes/no CCP features common among the EU peers
                             (the reverse check: what peers have, to compare
                             by hand with what the draft has)
@@ -271,16 +273,140 @@ def cmd_search(pool, args):
             print("    … {} more matches in {}".format(len(hits) - args.max, peer["code"]))
 
 
-LABEL = re.compile(r"^(?:ARTICLE|Article|Art\.?|Section|Sec\.?|§)?\s*\.?\s*([0-9]+[a-zA-Z]?|[IVXLC]+|[A-Z])\b")
+LABEL = re.compile(r"^(?:ARTICLE|Article|Art\.?|Section|Sec\.?|§)?\s*\.?\s*([0-9]+(?:-[0-9]+)?(?:bis|ter|quater|[a-zA-Z])?|[IVXLC]+|[A-Z])\b")
+HYPHENATED = re.compile(r"^(\d+-\d)\b(?!\d)")   # French numbering: 47-2, 72-2, 88-1
+EXPLICIT = re.compile(r"^(?:ARTICLE|Article|Art\.?|Section|Sec\.?|§)\s*\.?\s*[0-9IVXLCA-Z]")
+COMMENT = re.compile(r"\s*\((?=[^)]*[A-Za-z]{3})[^)]*\)")
+ITEM = re.compile(r"^(?:Art(?:icles?|\.)?\s*)?(?:(?P<chapter>\d+):)?(?P<art>\d+(?:[a-z]{1,3}|[A-Z])?|[IVXLC]+|[A-Z])\b"
+                  r"(?:\((?P<para>\d+[a-z]?)\))?(?:\s*[-–]\s*(?:\(\d+[a-z]?\)|(?P<to>\d+)[a-z]?\b))?")
+
+
+def depth(nodes, index):
+    count, cursor = 0, nodes[index]["parent"]
+    while cursor is not None:
+        count, cursor = count + 1, nodes[cursor]["parent"]
+    return count
+
+
+def descendants(nodes, index):
+    for child in nodes[index]["children"]:
+        yield child
+        yield from descendants(nodes, child)
+
+
+def find_article(nodes, token, scope=None, para=None):
+    """Index of the article-level node labelled `token`, or None.
+
+    A bare '3' labels both Article 3 and every third paragraph, so an explicit
+    'Article/Section/§' prefix wins, then a heading, then the shallowest node,
+    then document order. `para` breaks ties between same-named articles
+    (Hungary has an Article I in two parts) by preferring one that has it."""
+    candidates = []
+    pool_indices = descendants(nodes, scope) if scope is not None else range(len(nodes))
+    for index in pool_indices:
+        label = marker(nodes[index])
+        match = LABEL.match(label)
+        if match and match.group(1).lower() == token.lower():
+            rank = 0 if EXPLICIT.match(label) else (1 if nodes[index]["heading"] else 2)
+            has_para = para is not None and find_paragraph(nodes, index, para) is not None
+            candidates.append(((rank, 0 if (para is None or has_para) else 1, depth(nodes, index), index), index))
+    if not candidates:
+        return None
+    best = min(candidates)
+    return best[1]
+
+
+def find_paragraph(nodes, article, para):
+    for index in descendants(nodes, article):
+        if re.fullmatch(r"\(?{}\)?[.°]?".format(re.escape(para)), nodes[index]["number"] or ""):
+            return index
+    return None
+
+
+def provision_items(provision, hyphenated=False):
+    """Split a frontmatter `article:` value into (chapter, article, paragraph) items.
+    '2(2), 104' -> two items; '110-115' -> six; 'IG 2:15' -> chapter 2, article 15.
+    With `hyphenated`, '47-2' is one French article, not a range."""
+    text = COMMENT.sub("", provision).replace("§", " ").strip()
+    text = re.sub(r"^(?:IG|RF|Instrument of Government|Basic Law|Constitution)\s+", "", text)
+    items = []
+    for piece in re.split(r"\s*(?:,|;|\band\b)\s*", text):
+        special = HYPHENATED.match(piece.strip()) if hyphenated else None
+        if special:
+            items.append((None, special.group(1), None))
+            continue
+        match = ITEM.match(piece.strip())
+        if not match:
+            continue
+        first, last = match.group("art"), match.group("to")
+        if last and first.isdigit() and 0 < int(last) - int(first) <= 8:
+            items.extend((match.group("chapter"), str(n), None) for n in range(int(first), int(last) + 1))
+        else:
+            items.append((match.group("chapter"), first, match.group("para")))
+    return items
+
+
+def locate(nodes, code, item):
+    """(article index, paragraph index or None) for one provision item."""
+    chapter, token, para = item
+    scope = None
+    if chapter:
+        scope = next((i for i, node in enumerate(nodes)
+                      if re.match(r"Chapter {}\b".format(chapter), marker(node))), None)
+        if scope is None:
+            return None, None
+    elif code == "HU" and re.fullmatch(r"[IVX]+", token):
+        # Article I exists twice in the Fundamental Law: letter I and Roman one.
+        scope = next((i for i, node in enumerate(nodes) if marker(node).upper().startswith("FREEDOM AND")), None)
+    article = find_article(nodes, token, scope, para)
+    if article is None:
+        return None, None
+    return article, (find_paragraph(nodes, article, para) if para else None)
 
 
 def cited_sources():
-    """Yield (article, country, provision) for every primary_sources entry in articles/."""
+    """Yield (article, country, provision, why) for every primary_sources entry in articles/."""
     for path in sorted((ROOT / "articles").glob("*.md")):
         front = path.read_text(encoding="utf-8").split("---", 2)[1]
         article = re.search(r"^article:\s*(.+)$", front, re.M).group(1).strip()
-        for match in re.finditer(r"-\s*country:\s*[\"']?([A-Za-z ]+?)[\"']?\s*\n\s*article:\s*(.*)", front):
-            yield article, match.group(1).strip(), match.group(2).strip().strip("\"'")
+        for match in re.finditer(r"-\s*country:\s*[\"']?([A-Za-z ]+?)[\"']?\s*\n\s*article:\s*(.*)(?:\n\s*why:\s*(.*))?", front):
+            yield (article, match.group(1).strip(), match.group(2).strip().strip("\"'"),
+                   (match.group(3) or "").strip().strip("\"'"))
+
+
+def resolve_source(pool_by_code, cache, country, provision):
+    """Return (status, [(label, text)]) for one cited source."""
+    peer = pool_by_code.get(country)
+    if not peer:
+        return "not in offline corpus", []
+    if country == "HU" and "1989" in provision and "2011" not in provision:
+        return "1989 text not in corpus", []
+    if re.match(r"\s*(?:[A-Z][a-z]+ ){1,3}(?:Act|Provisions?|Charter|Protocol)\b", provision):
+        return "separate act or unnumbered part", []
+    later = [int(year) for year in re.findall(r"\b(20[0-9]{2})\b", provision)]
+    if country != "HU" and later and max(later) > int(peer.get("revised") or 0):
+        return "newer than offline text", []
+    # A Hungarian entry may pair the 2011 text with a 1989 one after a semicolon.
+    segments = [seg for seg in provision.split(";") if not (country == "HU" and "1989" in seg)]
+    dropped = len(segments) < len(provision.split(";"))
+    items = [item for seg in segments for item in provision_items(seg, hyphenated=(country == "FR"))]
+    if not items:
+        return "no article number", []
+    if country not in cache:
+        cache[country] = load_sections(peer["cons_id"])
+    nodes, found = cache[country], []
+    for item in items:
+        article, paragraph = locate(nodes, country, item)
+        if article is None:
+            continue
+        label = (breadcrumb(nodes, article) or marker(nodes[article])).split(" > ")[-1]
+        if paragraph is not None:
+            found.append(("{} ({})".format(label, item[2]), nodes[paragraph]["text"] or full_text(nodes, paragraph)))
+        else:
+            found.append((label, full_text(nodes, article)))
+    if not found:
+        return "not found", []
+    return ("found" if len(found) == len(items) and not dropped else "partly found"), found
 
 
 def cmd_resolve(pool, args):
@@ -288,25 +414,11 @@ def cmd_resolve(pool, args):
     it shows that the provision exists and what it says, not that the draft follows it."""
     by_code = {p["code"]: p for p in pool}
     cache, rows = {}, []
-    for article, country, provision in cited_sources():
-        row = {"article": article, "country": country, "provision": provision,
-               "status": "not in offline corpus", "where": "", "excerpt": ""}
-        peer = by_code.get(country)
-        token = re.match(r"\s*([0-9]+[a-z]?|[IVXLC]+|[A-Z])\b", provision)
-        if peer and token and not (country == "HU" and "1989" in provision):
-            if country not in cache:
-                cache[country] = load_sections(peer["cons_id"])
-            nodes = cache[country]
-            hit = next((i for i, node in enumerate(nodes)
-                        if (m := LABEL.match(marker(node))) and m.group(1).lower() == token.group(1).lower()), None)
-            if hit is None:
-                row["status"] = "not found"
-            else:
-                row.update(status="found", where="{} > {}".format(peer["cons_id"], breadcrumb(nodes, hit) or marker(nodes[hit])),
-                           excerpt=clip(full_text(nodes, hit), 200))
-        elif peer:
-            row["status"] = "no article number" if not token else "1989 text not in corpus"
-        rows.append(row)
+    for article, country, provision, why in cited_sources():
+        status, found = resolve_source(by_code, cache, country, provision)
+        rows.append({"article": article, "country": country, "provision": provision, "status": status,
+                     "where": "; ".join(label for label, _ in found),
+                     "excerpt": clip(" ‖ ".join(text for _, text in found), 240)})
     counts = {}
     for row in rows:
         counts[row["status"]] = counts.get(row["status"], 0) + 1
@@ -319,8 +431,39 @@ def cmd_resolve(pool, args):
     cited = {}
     for row in rows:
         cited.setdefault(row["country"], set()).add(row["article"])
+    print("Draft articles citing each EU peer: {}".format(
+        " ".join("{}:{}".format(p["code"], len(cited.get(p["code"], ()))) for p in pool if p["status"] == "EU")))
     never = [p["code"] for p in pool if p["status"] == "EU" and p["code"] not in cited]
     print("EU peers never cited: {}".format(" ".join(never) or "none"))
+
+
+def article_number(value):
+    return 0 if value == "Preamble" else int(value)
+
+
+def cmd_read(pool, args):
+    """Print each draft article beside the text of every provision it cites."""
+    by_code = {p["code"]: p for p in pool}
+    low, _, high = args.range.partition("-")
+    low, high = int(low), int(high or low)
+    cache, sources = {}, {}
+    for article, country, provision, why in cited_sources():
+        sources.setdefault(article, []).append((country, provision, why))
+    for path in sorted((ROOT / "articles").glob("*.md")):
+        _, front, body = path.read_text(encoding="utf-8").split("---", 2)
+        article = re.search(r"^article:\s*(.+)$", front, re.M).group(1).strip()
+        if not low <= article_number(article) <= high:
+            continue
+        title = re.search(r"^title:\s*(.+)$", front, re.M).group(1).strip()
+        print("\n" + "=" * 8 + " {} — {}".format(article, title))
+        if not args.no_body:
+            print(clip(" ".join(body.split()), args.body))
+        for country, provision, why in sources.get(article, []):
+            status, found = resolve_source(by_code, cache, country, provision)
+            print("-- {} {} [{}] why: {}".format(country, provision, status, why))
+            share = max(160, args.chars // max(1, len(found)))
+            for label, text in found:
+                print("   {}: {}".format(label, clip(text, share)))
 
 
 def cmd_gaps(pool, args):
@@ -376,6 +519,11 @@ def main():
     p_search.add_argument("regex")
     p_resolve = sub.add_parser("resolve")
     p_resolve.add_argument("--csv", help="also write one row per cited source to this path")
+    p_read = sub.add_parser("read")
+    p_read.add_argument("range", help="draft article or range, e.g. 7 or 7-23 (0 is the Preamble)")
+    p_read.add_argument("--chars", type=int, default=600, help="characters per cited source")
+    p_read.add_argument("--body", type=int, default=0, help="clip the draft body; 0 = whole body")
+    p_read.add_argument("--no-body", action="store_true", help="omit the draft body")
     p_gaps = sub.add_parser("gaps")
     p_gaps.add_argument("--min", type=int, default=9, help="minimum number of EU peers coded yes")
     for sub_parser in (p_topic, p_search):
@@ -385,7 +533,7 @@ def main():
     args = parser.parse_args()
     pool = load_pool()
     {"sync": cmd_sync, "peers": cmd_peers, "matrix": cmd_matrix, "topic": cmd_topic, "search": cmd_search,
-     "resolve": cmd_resolve, "gaps": cmd_gaps}[args.cmd](pool, args)
+     "resolve": cmd_resolve, "read": cmd_read, "gaps": cmd_gaps}[args.cmd](pool, args)
     return 0
 
 

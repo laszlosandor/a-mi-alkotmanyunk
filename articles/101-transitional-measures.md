@@ -3,15 +3,12 @@ article: 101
 title: Transitional measures
 part: XVII — Final and Transitional Provisions
 primary_sources:
-  - country: PT
-    article: "290–296 (2005 revision)"
-    why: "general transition structure; does not supply the draft exact deadlines or institutional renewal scheme"
   - country: ES
-    article: Transitional Provision 9
-    why: staggered first appointments to the Constitutional Court
+    article: "Transitional Provision 9"
+    why: "staggered first appointments to the Constitutional Court"
   - country: PL
-    article: 236-243
-    why: institutional bridging plus deadlines
+    article: "236, 238, 239"
+    why: "implementing bills within two years; terms of office completed; transitional effect of Tribunal judgments"
 hungarian_baseline_used: partial
 durability: the TRANPROV flip-trigger resolved as designed obsolescence — the separate-Act vehicle is the migration target; sunset clause Austria-58-backed (topic 15)
 references_articles: [38, 48, 66, 67, 73, 81, 88]

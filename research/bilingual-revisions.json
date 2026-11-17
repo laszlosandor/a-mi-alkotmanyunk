@@ -20,6 +20,22 @@
             "source_sha256": "28380fdf312f3c9a14e2e33f7afc2b47ac77cfe0f95e25e38d12258498bbdbb1",
             "body_sha256": "631c35dcbc1985576f2356ab68ea38ed483369f40ff6c78fee937243a62a1db0"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/00-preamble.md",
+            "source_sha256": "ec2a030d38bac84a63f7df2de957ffec15d8ae52096b1afd938cb555a91b06ac",
+            "body_sha256": "2baeab17addbb7da3d6f4596a8d2be0c1b36b33f8674b61ec54adec80e4c34e4"
+          },
+          "hu": {
+            "path": "translation/00-preamble.md",
+            "source_sha256": "1067f9d69463fc3f1cac59382238e0857c5435b8d1c4291a9f456d7184cd2893",
+            "body_sha256": "631c35dcbc1985576f2356ab68ea38ed483369f40ff6c78fee937243a62a1db0"
+          }
         }
       ]
     },
@@ -70,6 +86,22 @@
           "hu": {
             "path": "translation/01-state-and-its-form.md",
             "source_sha256": "6dee2607138e193fc1ab1cd71c3c5ba7d9dba0722f8b402b597820e17cfdd8ca",
+            "body_sha256": "b47649be03b5190314d328bc8960b0c09adb033ba83621af186ec3938b7daeae"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/01-state-and-its-form.md",
+            "source_sha256": "17ca0c53a62ef24a809f14a90a05aae00b14ff5f383f758a14ed9afd69a5e24d",
+            "body_sha256": "dadd3d1d5cbaade6ecdb21d172b58a161b18cc4584ccf42f06cbc0c5e22c44ff"
+          },
+          "hu": {
+            "path": "translation/01-state-and-its-form.md",
+            "source_sha256": "13c1d98c8b02228ffc5b3274a49f0109deeeb03b43ca7f618cc86653108952c3",
             "body_sha256": "b47649be03b5190314d328bc8960b0c09adb033ba83621af186ec3938b7daeae"
           }
         }
@@ -124,6 +156,22 @@
             "source_sha256": "88ef03838ad082768fc2b7c5978bc90d5849cba1bfb90d1f6bbd7c71b5d25c22",
             "body_sha256": "cfbd2ea68d119b941a14e181f285a3001a4975502012324fa19159824967a67f"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/02-sovereignty.md",
+            "source_sha256": "f6bec2220a5b468f98d28dc274762e790be243bb788cfefe10160eec73fdb103",
+            "body_sha256": "f58699d4eec113000190cbbadf9cbe222c815ca8717c3fd212b7dc4271d7df80"
+          },
+          "hu": {
+            "path": "translation/02-sovereignty.md",
+            "source_sha256": "6a2e49b77fbc68916df0810b862affb05e48ad8dddbb037233d7d9fd220d8abb",
+            "body_sha256": "cfbd2ea68d119b941a14e181f285a3001a4975502012324fa19159824967a67f"
+          }
         }
       ]
     },
@@ -176,6 +224,22 @@
             "source_sha256": "756d7d24265326777d6d0969f12ee7e6789c6055aa2c149742267ff105070abe",
             "body_sha256": "ce396be3d424e217da1df3385bab3fb30255bc94010f91d432679a84f6160686"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "dcb010a12a17a3aeac1a330763e75fa09d2f4d795e899607dfe190305cb6d441",
+            "body_sha256": "b3cd5c54490d9db2370ee00183944c7ddd4788c20b0af0ab3f0e20098f909f16"
+          },
+          "hu": {
+            "path": "translation/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "ad91f57ba76fabce86f09f97e00c3b6d6563d0b355d2d5f6c63e0aeff28b01e0",
+            "body_sha256": "ce396be3d424e217da1df3385bab3fb30255bc94010f91d432679a84f6160686"
+          }
         }
       ]
     },
@@ -210,6 +274,22 @@
           "hu": {
             "path": "translation/04-national-symbols-and-capital.md",
             "source_sha256": "eb428ead5ea774acdc21bbb3e388c286502da4786151a453db09dd6243448304",
+            "body_sha256": "8bbe183b5f5c9a5506f4e922d4887e6cd55b5d31b4214a05f728753c410bfe58"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/04-national-symbols-and-capital.md",
+            "source_sha256": "3dca68f091bd9fab9676a4bfdff27bfdcb164430eeceb2bd56b9361e542d761a",
+            "body_sha256": "dcb180484a2b851ab7d7fda20b172032c39c21f7c607cdb957a8d1aa4770813a"
+          },
+          "hu": {
+            "path": "translation/04-national-symbols-and-capital.md",
+            "source_sha256": "40429a45ad33f19622c9cab20a2f8a7ca2a4ead801136250474d60053888fdb1",
             "body_sha256": "8bbe183b5f5c9a5506f4e922d4887e6cd55b5d31b4214a05f728753c410bfe58"
           }
         }
@@ -264,6 +344,22 @@
             "source_sha256": "ff85171f816e0f6698c06b2ead05cd5e267468bca9aadf3f3ebb2abd75f53f89",
             "body_sha256": "288bc3bf19b763e26899081ca9d4dde49169cdbd8688553262edfe694e04ed74"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/05-official-language.md",
+            "source_sha256": "d774bf181d55f277ca0b2ac5e0fc0af48ce566330008fdc1cc3ea958b1aa9f02",
+            "body_sha256": "b29cf40334d5c1220ca5e7e6a70d96bf2240341476a41090c5ca0352844b5c97"
+          },
+          "hu": {
+            "path": "translation/05-official-language.md",
+            "source_sha256": "2c0506a172273ba805b217314c0c4c1bd0f792e96a2515d2598bc14e3c14c09e",
+            "body_sha256": "288bc3bf19b763e26899081ca9d4dde49169cdbd8688553262edfe694e04ed74"
+          }
         }
       ]
     },
@@ -314,6 +410,22 @@
           "hu": {
             "path": "translation/06-citizenship-principles.md",
             "source_sha256": "5a257970d636fdaa969011243eb59f57f4f585924b9f9623de86ffcbf82d4ea5",
+            "body_sha256": "db0d22346a556ab058c85d33eeafd5551ed10e835075e7d8efdd8677c5aa665e"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/06-citizenship-principles.md",
+            "source_sha256": "a739195b6a23e46d181019b406d854f0e75b374cac2a91036d86c0ac548c3b32",
+            "body_sha256": "6cd74b73c1bf522cf3082f591e0ad7b534832b86fd6414b0b0ac61ac25a26b85"
+          },
+          "hu": {
+            "path": "translation/06-citizenship-principles.md",
+            "source_sha256": "4d1edf6802464fc19409699f42af42550b248a74c8ab004f61d536e60bd23ee3",
             "body_sha256": "db0d22346a556ab058c85d33eeafd5551ed10e835075e7d8efdd8677c5aa665e"
           }
         }
@@ -368,6 +480,22 @@
             "source_sha256": "eaf9527f3206f51e703df2ee726f8f373bf1eac8266b976e6273ac7bba7aa913",
             "body_sha256": "e669fbd0c55db71cbe98822a4dffbde4cac3b9e1acad94ea4c7191afffc2fb20"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/07-human-dignity.md",
+            "source_sha256": "eea023fca38a60f43f38f8b50f4a56660ba6870dfd087bab2afe349c09dcdf7a",
+            "body_sha256": "af37cdf9f0cb125dc8e1b793aeb678f67f7b1dfb15a313a4f9f759577362e5ab"
+          },
+          "hu": {
+            "path": "translation/07-human-dignity.md",
+            "source_sha256": "e9118780936ee574a4bad8bb5483997e053b42c05153b60bdcf723c3426adbc4",
+            "body_sha256": "e669fbd0c55db71cbe98822a4dffbde4cac3b9e1acad94ea4c7191afffc2fb20"
+          }
         }
       ]
     },
@@ -420,6 +548,22 @@
             "source_sha256": "5364b2d23d41280cb34c4ef19b0a2971e2b33708056e404ab4970ced9032d50c",
             "body_sha256": "ef5a312b45ad3e1d77dccea47f10f570517334cfbb634524edc189dd2d910b81"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/08-equality-and-non-discrimination.md",
+            "source_sha256": "b611f57456265b880313c55b1d7cdf25cee213b33a34bb6cf17acf9f47cf08e4",
+            "body_sha256": "079af77cefaa003225b0ef36ea2b2cac57c16bc579402cf99fbec1d46cc47138"
+          },
+          "hu": {
+            "path": "translation/08-equality-and-non-discrimination.md",
+            "source_sha256": "309f1096ab0168271f74c0af04b82da0e78d88d70f187a8966be7fce3d6095ec",
+            "body_sha256": "ef5a312b45ad3e1d77dccea47f10f570517334cfbb634524edc189dd2d910b81"
+          }
         }
       ]
     },
@@ -454,6 +598,22 @@
           "hu": {
             "path": "translation/09-right-to-life.md",
             "source_sha256": "474c04869a9d90fffb7a9f058229ad8df6746d5621aaabe2fe38b5fadb176e6c",
+            "body_sha256": "6f272b152e85d6d5f3ac691847ca6de20f8c095eddfda315867cd2bfaa23252e"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/09-right-to-life.md",
+            "source_sha256": "c31b43d4b2ff702df333775e50ec6fdd8e9661b662f53c711f7c45ea7ac43ff5",
+            "body_sha256": "5160ffa4ba896c15b35d5781015c662db2246f1a5c91d1228543e9842a03c183"
+          },
+          "hu": {
+            "path": "translation/09-right-to-life.md",
+            "source_sha256": "d7beb0b4a2d96fb9216d04d1890e085cb402ea6831dfe2414a8e0ea63a5d734e",
             "body_sha256": "6f272b152e85d6d5f3ac691847ca6de20f8c095eddfda315867cd2bfaa23252e"
           }
         }
@@ -508,6 +668,22 @@
             "source_sha256": "eb80b6d4637ba111ef13020fe5b04a739eace4bb27818d66017ea1620ba180a0",
             "body_sha256": "bdcd535844c386f2aa93839962a2ab7cf3830b08f2a58862c5601d4338df6769"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/10-personal-liberty.md",
+            "source_sha256": "580fc8c425153904edaaba0101b61f9f6a27929ab75dedbddc16c7cc4c0d5d9f",
+            "body_sha256": "ca7e167ba124cb5d99753991764a42677ab3df5bccd617dd4636cc2da77f975d"
+          },
+          "hu": {
+            "path": "translation/10-personal-liberty.md",
+            "source_sha256": "997c1d8efe1ed25ff1646e5d70011c72e5846c55fd25d1319d5883e4f7a46567",
+            "body_sha256": "bdcd535844c386f2aa93839962a2ab7cf3830b08f2a58862c5601d4338df6769"
+          }
         }
       ]
     },
@@ -560,6 +736,22 @@
             "source_sha256": "26c5c4a2662a77ff724358f6e58547042db7ff1716b8f6d59b9bf8d86f0bd1ff",
             "body_sha256": "d420b5d2f55d7d878e243b705cb01903289c02bff6975d044e7f5e4b9be1849d"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/11-privacy-and-correspondence.md",
+            "source_sha256": "afd5087e3daf7cbbab925dbc228b54277945047b71a8e6fb37d2eb5dae5ed02b",
+            "body_sha256": "48dca3b1868138ba3bc7d33d88b0bef03f52e84d104f577ca4e1c9ed6e1415b6"
+          },
+          "hu": {
+            "path": "translation/11-privacy-and-correspondence.md",
+            "source_sha256": "d358b53158af0fbc58bcfdc26119f5962a4bef393ce4d12b3d4faa84d470580a",
+            "body_sha256": "d420b5d2f55d7d878e243b705cb01903289c02bff6975d044e7f5e4b9be1849d"
+          }
         }
       ]
     },
@@ -610,6 +802,22 @@
           "hu": {
             "path": "translation/12-data-protection.md",
             "source_sha256": "441c85ff27ba7b46153afc7ea87dbc509e86ef523bfc73e0cf274fcbf0749fde",
+            "body_sha256": "0e04ca1e4b81c5e12c661e61cac20095a7134a178bcaa16ba1aedc2aa29fe702"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/12-data-protection.md",
+            "source_sha256": "9fd6e3fa80932c8bc20e0eb00796e1eb846dd42b2d5b0d96623494c32210d501",
+            "body_sha256": "558721f9889ded6b4838745d5bde2d88bd7a54b8ce12a1243ca8c9a0408c65b4"
+          },
+          "hu": {
+            "path": "translation/12-data-protection.md",
+            "source_sha256": "805be4a42fc062c66f63fc1d6290eca9561876b53a0c01f6e3868c6914140804",
             "body_sha256": "0e04ca1e4b81c5e12c661e61cac20095a7134a178bcaa16ba1aedc2aa29fe702"
           }
         }
@@ -680,6 +888,22 @@
             "source_sha256": "9283419fbf6293c08a44d88c0f97866686e25b1d8be23dd2d7d5a698a401712e",
             "body_sha256": "a2093258c13a1410106517195e07feccbf567521f04f649b1f53f6a718d70001"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "b647737c20a5d1fce2938379e5a4362dcdc24d84947a7c4bb3c171e007a99c91",
+            "body_sha256": "b5428bc0bac61b22cd42f93ac6dc58ffad7e6394e377c8fd4fd6e28d89596cd3"
+          },
+          "hu": {
+            "path": "translation/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "4a51f29719db8c3d4aa8b1b9be95bdf88fc1ed1996e7c02bb83e9875c150f273",
+            "body_sha256": "a2093258c13a1410106517195e07feccbf567521f04f649b1f53f6a718d70001"
+          }
         }
       ]
     },
@@ -732,6 +956,22 @@
             "source_sha256": "3b1be046beaba00a691f86766acd6c470433c33ff078aaa3018bbd2fca2be412",
             "body_sha256": "665c2c3b507d7664bd7894e29fd71c22d7a6c80c82dbeda6547272e074e8cc3b"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/14-freedom-of-expression-and-media.md",
+            "source_sha256": "ad65ec442c013316883b5d80dde5a4d3ef90a0e9225c7744d0c75d1c25bf781a",
+            "body_sha256": "2f704fe9cb3ca8ce629fe79020a4095bec6fa675dce8b5a34a8a382348a515a6"
+          },
+          "hu": {
+            "path": "translation/14-freedom-of-expression-and-media.md",
+            "source_sha256": "767db6f52dd27f747091b1c0d333ee43d4f4a6ad41c519e056e995e5fb05b024",
+            "body_sha256": "665c2c3b507d7664bd7894e29fd71c22d7a6c80c82dbeda6547272e074e8cc3b"
+          }
         }
       ]
     },
@@ -766,6 +1006,22 @@
           "hu": {
             "path": "translation/15-freedom-of-assembly.md",
             "source_sha256": "0c2e46f1cec134dab9579b08baca466cfed2e10b986a5e2a0d2d5a2ece04204a",
+            "body_sha256": "eae3a08bd4528ea55c011dab542a678d59ec12b020eda2bf681da77c545c8b12"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/15-freedom-of-assembly.md",
+            "source_sha256": "1f4becdb86530cad3d2d52813dc12f71eef0d9c026689c53193fd91e2040a0c3",
+            "body_sha256": "a8ad48c1bf0129f342689598cfebc71013d8f4c00b0d14411a86a7c82d2642ec"
+          },
+          "hu": {
+            "path": "translation/15-freedom-of-assembly.md",
+            "source_sha256": "f7408ba6e89c3a69a88ea5e5dd16435b4ba117303d449273df4174fe1ba1e48f",
             "body_sha256": "eae3a08bd4528ea55c011dab542a678d59ec12b020eda2bf681da77c545c8b12"
           }
         }
@@ -820,6 +1076,22 @@
             "source_sha256": "1062486d5d1e027cdc9e6fa29ba0c34565e641e9da43b4026fd07f2c5099ef27",
             "body_sha256": "d1a05e30f63923decb78b0121b79487c6001c8d5e4fef381904e922c4f0fccf8"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/16-freedom-of-association.md",
+            "source_sha256": "b7283250bc7f0ea63d3969131897f60b0bc576f07a2d17b1bea110faf31572b3",
+            "body_sha256": "68cb8debe620cb0e30264350d3b5576273e6538c7dfb16eaeea7a51773ed6990"
+          },
+          "hu": {
+            "path": "translation/16-freedom-of-association.md",
+            "source_sha256": "7ea9a78d5b13bb1e86e226c24dcf9e7728f94d1f681e806a619fe4bb0fe3f0e0",
+            "body_sha256": "d1a05e30f63923decb78b0121b79487c6001c8d5e4fef381904e922c4f0fccf8"
+          }
         }
       ]
     },
@@ -854,6 +1126,22 @@
           "hu": {
             "path": "translation/17-freedom-of-movement.md",
             "source_sha256": "3bbbef083eada4908e8cdbc2b003cceeaf03284044a66082509a8f10f84dff4d",
+            "body_sha256": "e72346c0191fddeca73b6bc655ab5b01302856f0bceea4ed1545cfacd573b069"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/17-freedom-of-movement.md",
+            "source_sha256": "8564a56fcab05a8f7c5157ee4e992c62a92be5800297c81768b620695d85cbbd",
+            "body_sha256": "ac45f96184131688d3330a26281ee4c63908f0f24d0d2ef27cda1c4bea4973ce"
+          },
+          "hu": {
+            "path": "translation/17-freedom-of-movement.md",
+            "source_sha256": "9a5800681473064dc35ffc3f58c790eae6a460b2343f20621182ab8512c15216",
             "body_sha256": "e72346c0191fddeca73b6bc655ab5b01302856f0bceea4ed1545cfacd573b069"
           }
         }
@@ -924,6 +1212,22 @@
             "source_sha256": "dc98f4705a9ea60214a60c47b41583ee5a9dc253e669181244aec941fc970238",
             "body_sha256": "6a9f372acc76147727d691609879f69fcbdf91515f24f9f634550304049d0fb8"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/18-right-to-property.md",
+            "source_sha256": "2b481c2a052fe486ef0d490d7dff4b9e60a544ea992800a38bfece9cad075ec2",
+            "body_sha256": "54f6baa36a59d50ad2c00f528bc6bc33f5c7ee84c7bc6dcf2d7c16ef216dff0c"
+          },
+          "hu": {
+            "path": "translation/18-right-to-property.md",
+            "source_sha256": "e58ce423126dc96bd0887db36a6e20653cf5dbee9ece253934ba917807c286c4",
+            "body_sha256": "6a9f372acc76147727d691609879f69fcbdf91515f24f9f634550304049d0fb8"
+          }
         }
       ]
     },
@@ -974,6 +1278,22 @@
           "hu": {
             "path": "translation/19-freedom-of-occupation-and-enterprise.md",
             "source_sha256": "1acea11b7f0fbf4fec5a7c6bcd1b22762d25475a3bee25f264a991a05f447ec9",
+            "body_sha256": "7bc96b40f10a147aa0834633db98081f815571bccacc49de1f963bc62a8d78d3"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "d13562e7a0880511a7c915938b8f92b7d3397eaf4cba3f78fc9482f392e6e653",
+            "body_sha256": "762ae931e1d715d2f491ddc2f023d74b7eb2632128b3441fc16e1c9a727a79cf"
+          },
+          "hu": {
+            "path": "translation/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "1f44edf46c4b28957baa733ffed6c8032f4e094380b5fff22f48ed57cae96114",
             "body_sha256": "7bc96b40f10a147aa0834633db98081f815571bccacc49de1f963bc62a8d78d3"
           }
         }
@@ -1044,6 +1364,22 @@
             "source_sha256": "db891d7dd44657fe5c045bceea0d9d7e6649b51666112abed974e9e207f7d2ad",
             "body_sha256": "3f851ea340cacaa8fd4292c869e4ebf71850e1ff0c3a0eae297b1af305bb0c00"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/20-fair-trial.md",
+            "source_sha256": "20328f9d8c60a9c061952df35ca71af03d60bb33a5cc28c880e1b76c28891114",
+            "body_sha256": "d143dbc24a8f3f6cb2b6731b2079353ed5c359423abc92440c9939c081951f41"
+          },
+          "hu": {
+            "path": "translation/20-fair-trial.md",
+            "source_sha256": "378d9748cdd511c503542c58167aab54b1d221ebbd9e92f32bf4daee50e73776",
+            "body_sha256": "3f851ea340cacaa8fd4292c869e4ebf71850e1ff0c3a0eae297b1af305bb0c00"
+          }
         }
       ]
     },
@@ -1096,6 +1432,22 @@
             "source_sha256": "08d5b1733a3041e3cf1a15c3867574513547dfd057d012ad5024655b1f1ebbbf",
             "body_sha256": "b17273ade4242b495668b89a78e2bbb886ee59444a839b01c1b8973360acc4d6"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/21-legality-in-criminal-matters.md",
+            "source_sha256": "5fd3aa26bac9fa89773066ab5af03314523f1bc4853add17731dbb2da3f57bf7",
+            "body_sha256": "aec45456f33d23407b100a033b6de05ede933dcce21e39993c76e3588e658652"
+          },
+          "hu": {
+            "path": "translation/21-legality-in-criminal-matters.md",
+            "source_sha256": "740f7123eb835790d4363a347438c1f4b9988615ee10e46478b9051018268826",
+            "body_sha256": "b17273ade4242b495668b89a78e2bbb886ee59444a839b01c1b8973360acc4d6"
+          }
         }
       ]
     },
@@ -1130,6 +1482,22 @@
           "hu": {
             "path": "translation/22-political-rights.md",
             "source_sha256": "fea6450a465bb1b7fe62e77ff03a447e741d05d04f1cd06514a89c4ed6e2d67e",
+            "body_sha256": "65ae4703196fad2d35cf4e2f4754b3761f6c173b42f871a235d2825e9b4ea189"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/22-political-rights.md",
+            "source_sha256": "05cae77500e1f879991b620e77bfb42fb6ae91aba1cc75bfa1ef32cd92712886",
+            "body_sha256": "50ff31ce056357a4cd73ae7377c1ccd470456cb765e7cbbd0c8e0c0c1fc1b49a"
+          },
+          "hu": {
+            "path": "translation/22-political-rights.md",
+            "source_sha256": "8a6fb1d14cf71cd396a4b3f315b5af050a99b4bd609cbfbca5cd7d6cedd0dd67",
             "body_sha256": "65ae4703196fad2d35cf4e2f4754b3761f6c173b42f871a235d2825e9b4ea189"
           }
         }
@@ -1182,6 +1550,22 @@
           "hu": {
             "path": "translation/23-petition-and-good-administration.md",
             "source_sha256": "32e3f1c4c3e2235d465a7db6b90bb8efcc69fa3b4c0cf3cb193ad0fe31df9bd5",
+            "body_sha256": "2c3038969d1d057befe0d352725b3b3cf375fda9ff65afd19a66b3c7c9823832"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/23-petition-and-good-administration.md",
+            "source_sha256": "511f3392d5a21be5f5b1e917939d7b39802ac188ed3e1f2fe88c3edd022fdaa0",
+            "body_sha256": "55fe46ac0760fb4c875cc44b7ca8cb2e5916fe3cfef515e37a2e1eae559384cd"
+          },
+          "hu": {
+            "path": "translation/23-petition-and-good-administration.md",
+            "source_sha256": "6192a1c8170f0152b3769bf20f023d9ac37257d625643807afd5ab72173a8b9b",
             "body_sha256": "2c3038969d1d057befe0d352725b3b3cf375fda9ff65afd19a66b3c7c9823832"
           }
         }
@@ -1252,6 +1636,22 @@
             "source_sha256": "e7913f455558b7a5c67660aebc0b252bd9354c8abde5e9307fce0032d855b307",
             "body_sha256": "67bfd4c7a2240ecb7f967dfa24b3d84a88925e9578dc4e981d3e49aec08e849d"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/24-general-limitations.md",
+            "source_sha256": "618165da780b5b22b58627c96eb1d1094158b0887933721de2addd531cf5686f",
+            "body_sha256": "633b387f90fa9fd4a5e1e6eff01ee5f31ce23b2425fc55c34afb974eddb5ffd8"
+          },
+          "hu": {
+            "path": "translation/24-general-limitations.md",
+            "source_sha256": "e13e24216daeb07f75938969988f799399b160cd0542643839755d3931c483e7",
+            "body_sha256": "67bfd4c7a2240ecb7f967dfa24b3d84a88925e9578dc4e981d3e49aec08e849d"
+          }
         }
       ]
     },
@@ -1286,6 +1686,22 @@
           "hu": {
             "path": "translation/25-right-to-education.md",
             "source_sha256": "458437c466f13418622999e25d96ee2d9b418190cf9e3c5b151357e537b55b3b",
+            "body_sha256": "518afb06a521fae75d8820f5daf631d8a36f50e643fe2e914444b05a5846d42f"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/25-right-to-education.md",
+            "source_sha256": "1f9e623685df08c10ae7beb5bebb40d7bb9388536d3c8136e8af23122ac3197a",
+            "body_sha256": "8f812a6e059762b0fcb22187dab3da20929c024a3041d45ab751d7788915bc89"
+          },
+          "hu": {
+            "path": "translation/25-right-to-education.md",
+            "source_sha256": "d95b8107111c82211fce40ef3aabe539a251b9916692c5bd54e6b521e1e91ec9",
             "body_sha256": "518afb06a521fae75d8820f5daf631d8a36f50e643fe2e914444b05a5846d42f"
           }
         }
@@ -1356,6 +1772,22 @@
             "source_sha256": "4186a7223954673cffad68810dcb5a5b2577964f2138bc37fcbdca60c4a3f49f",
             "body_sha256": "f22aab08db92f8d53078bb687f3c27be196bfe3548b03c77a054c4aa046879a1"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/26-right-to-health.md",
+            "source_sha256": "feff2d06e5fa4bc7a0d6c0dcaa07c06ae5ebe3742899cf32712345b6156a7ee7",
+            "body_sha256": "dfe14a0db899950fc4e751c07bcc7cff5b7a3faee3a688fb713b7ca0aaf01915"
+          },
+          "hu": {
+            "path": "translation/26-right-to-health.md",
+            "source_sha256": "9aeedf7053cf27e52b8e2d70b5e632bd18cbde4ef19506342a99a07471f94c9c",
+            "body_sha256": "f22aab08db92f8d53078bb687f3c27be196bfe3548b03c77a054c4aa046879a1"
+          }
         }
       ]
     },
@@ -1424,6 +1856,22 @@
             "source_sha256": "bc8cd44ba4652b9d0685be3328d08682bf7ee3363079e809784633f1e0445825",
             "body_sha256": "930698a6dfc76ef4a4c19b089412d4b15dce4ac636ab88b07c65a3e35d11cc17"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/27-right-to-work.md",
+            "source_sha256": "6575756708c0cbf0842d55e845610147e7921ab3a890da5af3e6a0344488cb34",
+            "body_sha256": "b451e5dcea1e7299078d767abfff978462bc150a7e7bb73e9b82d7087cb471f2"
+          },
+          "hu": {
+            "path": "translation/27-right-to-work.md",
+            "source_sha256": "73d701e63ea784bcf26d8afac342fafdf640b0d89153eae7decc1fcdedd8aaf5",
+            "body_sha256": "930698a6dfc76ef4a4c19b089412d4b15dce4ac636ab88b07c65a3e35d11cc17"
+          }
         }
       ]
     },
@@ -1474,6 +1922,22 @@
           "hu": {
             "path": "translation/28-right-to-social-security.md",
             "source_sha256": "bfbfcfa499ca8680a6b29f244edd748071af8b68592020052074657e7d41f958",
+            "body_sha256": "1835ecd2ed9aba700ef9d8bb0deb8512a2e26fce656ac62cf6dda47e9ed80339"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/28-right-to-social-security.md",
+            "source_sha256": "4269bc27afa573e824ff6be97900a0707894379cc3f1e02656fc488d1c15a60b",
+            "body_sha256": "653ae5cec9182d7bcea3313608070329bb3e52d80396af03e269b90c11269d6a"
+          },
+          "hu": {
+            "path": "translation/28-right-to-social-security.md",
+            "source_sha256": "06f4dacd52a60fe337e11dd78360b81dc53ae7c3be2887adae55e034fe36905b",
             "body_sha256": "1835ecd2ed9aba700ef9d8bb0deb8512a2e26fce656ac62cf6dda47e9ed80339"
           }
         }
@@ -1544,6 +2008,22 @@
             "source_sha256": "ecb877346c33351fecd50aa9ac21b5507c2c04e18a0658f9ce64a433093ba002",
             "body_sha256": "f7c1ec1549a73b062ee378045fb043b9575feb7b98c535795db8a7489b9a8b5e"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/29-family-and-parenthood.md",
+            "source_sha256": "cd2dbfe0a2d89a19e05cd1720f9a1daafafcee202eb19317fa06f3b4331e23ea",
+            "body_sha256": "96abb1f2f0f4867da12876ba8b54153bf9ade7234e259a9b7aa6cf93b8a5e59d"
+          },
+          "hu": {
+            "path": "translation/29-family-and-parenthood.md",
+            "source_sha256": "f323b6fb55023217456499aee78efd40cb6dde57a8bd0e275097d405d9ef81c8",
+            "body_sha256": "f7c1ec1549a73b062ee378045fb043b9575feb7b98c535795db8a7489b9a8b5e"
+          }
         }
       ]
     },
@@ -1594,6 +2074,22 @@
           "hu": {
             "path": "translation/30-rights-of-the-child.md",
             "source_sha256": "eb5f1f73f3ff8cdb6f2d868b51648fe3c3b0de4acf2bdba0bd23df4f0ae6ef3f",
+            "body_sha256": "96cd3b02db6a45e4fce296d449f1398df785cface5ed8459fe7633b6d9ed6651"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/30-rights-of-the-child.md",
+            "source_sha256": "b87b5bdbaec7a5d073c8530121831f109e7bf579a5ccae705cd783ab8e5c1cb9",
+            "body_sha256": "d502f43a254890726f95256bc2bb36a5dcb7f3e84c9031ff280935951addc0dd"
+          },
+          "hu": {
+            "path": "translation/30-rights-of-the-child.md",
+            "source_sha256": "56b650e915e72e7a5e96696584ddc48ca2504940a7d5ca44f83424b066ae4bb3",
             "body_sha256": "96cd3b02db6a45e4fce296d449f1398df785cface5ed8459fe7633b6d9ed6651"
           }
         }
@@ -1648,6 +2144,22 @@
             "source_sha256": "a38008bc5029edc9a1dfeec9aede12a8a3157483fa0a1b2c198eb4778e0fd3b6",
             "body_sha256": "23b81afb720cf6a2918cb22c69f2572a81a5aeea903b3f3e062c6cfdbaef9dae"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "10adf1aa31574264744ea008e182a1703e4d854878133528598176b15f9435ce",
+            "body_sha256": "1815da83882268adfa4d9d440705cd2728b40618d9f375ccbfb938402455b518"
+          },
+          "hu": {
+            "path": "translation/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "3a1aafaf8e760b46e6dafcdbd2072e9eead55e9583e289c04e5d2ba1a0722066",
+            "body_sha256": "23b81afb720cf6a2918cb22c69f2572a81a5aeea903b3f3e062c6cfdbaef9dae"
+          }
         }
       ]
     },
@@ -1684,6 +2196,22 @@
             "source_sha256": "a0019002d81f8be89bbfd72703ed344598c033f5c87924558493aeddd1d1a335",
             "body_sha256": "49d706ae171babfeb52cf93f812d22575b1808d39dc4886e8d2baa05fe47e32c"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/32-environment.md",
+            "source_sha256": "6319b74aa0198b9962c3ede69517831bbe02a48b50058dbabf2d96d08b926324",
+            "body_sha256": "66307507ef808b44e520b8556e0a00435c468a6e5a5d9ed1ae419f126b3af5f3"
+          },
+          "hu": {
+            "path": "translation/32-environment.md",
+            "source_sha256": "f73be22ea163ea911ceb46562445f7de4bf4bfddc649e49bf854bd392577a198",
+            "body_sha256": "49d706ae171babfeb52cf93f812d22575b1808d39dc4886e8d2baa05fe47e32c"
+          }
         }
       ]
     },
@@ -1718,6 +2246,22 @@
           "hu": {
             "path": "translation/33-acquisition-and-loss-of-citizenship.md",
             "source_sha256": "6ad2219af6a8e6f2789ac645e37384ed5654ccda3e8282ab0557e9bbeb0d5b12",
+            "body_sha256": "7572fbd19a7081f98cacfb41a278d6eed2b6f44eb8e9d8adb3b3594e59e1ec3e"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/33-acquisition-and-loss-of-citizenship.md",
+            "source_sha256": "a5d01671507c08597cc7b3e000d9be3db30392adf16082e327129326ed7dfec5",
+            "body_sha256": "61e5ac83bb4c560d6c47b0affb63b4f83a866530870cb576bbbc9600b3b7f2ea"
+          },
+          "hu": {
+            "path": "translation/33-acquisition-and-loss-of-citizenship.md",
+            "source_sha256": "da859efb9fc6ac17568051094e2ef78981b4082c9b2417e5fb9dd2c85ac5c37d",
             "body_sha256": "7572fbd19a7081f98cacfb41a278d6eed2b6f44eb8e9d8adb3b3594e59e1ec3e"
           }
         }
@@ -1772,6 +2316,22 @@
             "source_sha256": "d67d0f0983f07f9c77b35fd8b2b679c41467eaad8ab78429d95975eb2c6e808c",
             "body_sha256": "854c7c6f2ab97f88f50ccfe35e29ecb2f2f6c9fba2999b42e4e446c964490399"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/34-foreigners-and-stateless-persons.md",
+            "source_sha256": "7f3269be446dfa4c8b53f18987cb478bc6b0f01418bf0a6f62d7c64826d0ce00",
+            "body_sha256": "2d26a091b8497fb7d9f42758bb51bc8585655ba7cfe6e896d5402af6fef77f33"
+          },
+          "hu": {
+            "path": "translation/34-foreigners-and-stateless-persons.md",
+            "source_sha256": "8ea5bedc2f3668df0d05f70d6d91af995a81717f162b8865d1ad9242ad6874e6",
+            "body_sha256": "854c7c6f2ab97f88f50ccfe35e29ecb2f2f6c9fba2999b42e4e446c964490399"
+          }
         }
       ]
     },
@@ -1806,6 +2366,22 @@
           "hu": {
             "path": "translation/35-right-of-asylum.md",
             "source_sha256": "11441c203014f84dd3d4427479bc90f10da1bfce6b3223dd3a90f498f2e4865c",
+            "body_sha256": "b6f68f28bd1f34e0a7d65f1972d4d421843b597a90d6a44ac00fc59047c7cfc1"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/35-right-of-asylum.md",
+            "source_sha256": "e18c158551d8a98f213d9f6e8af41e3bb4c9b2fe5f642f9284432554c038dae8",
+            "body_sha256": "78113660dd642414e1413de3e8dfcd51c9a2a769e1325c1cbb07274a7171fe48"
+          },
+          "hu": {
+            "path": "translation/35-right-of-asylum.md",
+            "source_sha256": "e75c64726130f6809b0817c786f82119433dd46a18cde8ccc709038d4b62b306",
             "body_sha256": "b6f68f28bd1f34e0a7d65f1972d4d421843b597a90d6a44ac00fc59047c7cfc1"
           }
         }
@@ -1844,6 +2420,22 @@
             "source_sha256": "e1b15e62cf81a7cfec954a648241c678c5011e6dfb895647ad3e57f009eabc78",
             "body_sha256": "df2951c5e7d73c9aa4fe84f4a72f32b493d2f3b28e849d024612730c6be12487"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/36-civic-duties.md",
+            "source_sha256": "0b7168cbf5833537fd27d51a17e60462391e684872227423b3bc33eae63a643f",
+            "body_sha256": "4c0c4354bf018aea3c2f4cda6b88cc5fff50778021b4c24b101edf100203b302"
+          },
+          "hu": {
+            "path": "translation/36-civic-duties.md",
+            "source_sha256": "ae959f3535e0d4a013ff5496f459c8902ebcf53381e205e411622f7ebe895638",
+            "body_sha256": "df2951c5e7d73c9aa4fe84f4a72f32b493d2f3b28e849d024612730c6be12487"
+          }
         }
       ]
     },
@@ -1878,6 +2470,22 @@
           "hu": {
             "path": "translation/37-assembly-status-and-composition.md",
             "source_sha256": "8ace0112f06df343ef09190a118fa4caa22448edea7305b0886493bd2c1bcb0b",
+            "body_sha256": "fcf0f0fa80eaf08b13fad988d6e9bb417f70bd6c6595f4e8a58f27ff6ea7d764"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/37-assembly-status-and-composition.md",
+            "source_sha256": "4256fa2e080adc3f7d9c952c803bc9413b51475710338d92f982420af92d959b",
+            "body_sha256": "c581a5b81ec5be2a22e9cf66bab5257b5f4274cb64ea7c6b0751a0c9dae9d335"
+          },
+          "hu": {
+            "path": "translation/37-assembly-status-and-composition.md",
+            "source_sha256": "d9021f41ce6ee19d3950f4f378bbbbb839df552c9a50931c2041c3a8acb2c3b7",
             "body_sha256": "fcf0f0fa80eaf08b13fad988d6e9bb417f70bd6c6595f4e8a58f27ff6ea7d764"
           }
         }
@@ -1932,6 +2540,22 @@
             "source_sha256": "42ea65d96e2300abd12c1194ccd2e40bfa327a20971edc083ab8a137923ff77a",
             "body_sha256": "b77966eba3475b1d757291fd4304aef62eedd8e97fbc4887626c1b1f5dcc1aed"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/38-assembly-election-and-term.md",
+            "source_sha256": "79cbbe9bca55dd2c738251c846fbee350f2089bf3b54cec874466aced2052d3e",
+            "body_sha256": "e4c61a5ab300658a0f45d751ce1c046be41a4cb0fce3efd8b1fab181eae1d68c"
+          },
+          "hu": {
+            "path": "translation/38-assembly-election-and-term.md",
+            "source_sha256": "91df506d9717e08f5ca4a1f56d4eb79fa3b96af42687a987b415c55cd4dfb524",
+            "body_sha256": "b77966eba3475b1d757291fd4304aef62eedd8e97fbc4887626c1b1f5dcc1aed"
+          }
         }
       ]
     },
@@ -1982,6 +2606,22 @@
           "hu": {
             "path": "translation/39-status-of-members.md",
             "source_sha256": "537a0c808ac55751a070a491bc2e3c29575840d85f19b6060f2029f3141349d4",
+            "body_sha256": "0a676e42b50a606f069967a87e457a5b04331f28cc6c9e7ed4d551d4e678bae8"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/39-status-of-members.md",
+            "source_sha256": "3af0d2b4ce4dd22faf5bc6eecc1e468a32b61f88a2557912ce0083075746c23d",
+            "body_sha256": "0987b621d32ad83f324b5a04b2921f2c15aaa62d6eaee5b0af27f69d0cbb11c3"
+          },
+          "hu": {
+            "path": "translation/39-status-of-members.md",
+            "source_sha256": "f12ecd4626bd16b85c7c754c428c0ed92c76e54749f9a0acc8256091177c4969",
             "body_sha256": "0a676e42b50a606f069967a87e457a5b04331f28cc6c9e7ed4d551d4e678bae8"
           }
         }
@@ -2036,6 +2676,22 @@
             "source_sha256": "54cb24ef5ab6ba9ddbc7845d634df212d32c064f8a95fce91c65776ab4211ce0",
             "body_sha256": "a3386911a34514283a21439fd049cd01b18fce3ed5821010669c7592c05b06d6"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/40-assembly-sessions-and-rules.md",
+            "source_sha256": "5c5f6490f907b053bb1b206c3470fc4c13bf4b45a34d6bb62f7913d444f9f497",
+            "body_sha256": "37b0ae001334318822028fcf1d30c2ac42f82977555a4961aeb82221bdd3a2bc"
+          },
+          "hu": {
+            "path": "translation/40-assembly-sessions-and-rules.md",
+            "source_sha256": "1e396bbb15ea48c77dbb1b6ff84e8d8a7cca724fbd52ba805efb6f670d8fcd1f",
+            "body_sha256": "a3386911a34514283a21439fd049cd01b18fce3ed5821010669c7592c05b06d6"
+          }
         }
       ]
     },
@@ -2054,6 +2710,22 @@
           "hu": {
             "path": "translation/41-committees-and-inquiry.md",
             "source_sha256": "b571207ded34b442ac731c7ff419b3292f431215a9d36d86e473ad174772121a",
+            "body_sha256": "d30c95b25b507d3b9729a5fbf0cf04a1bdf2f7f4bd72112638bfb02f1cd37879"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/41-committees-and-inquiry.md",
+            "source_sha256": "3224e40a0a5b91b8292853ae2f7ef44e4ed7b52e321b754ed40ae67b11e3b040",
+            "body_sha256": "40d184254b3d409d380b7a9cbf25c09fb1961bece246c46c78c8e5626f23d72a"
+          },
+          "hu": {
+            "path": "translation/41-committees-and-inquiry.md",
+            "source_sha256": "5b1c6f0c443349783cfe039e7a07042bd5aa87bdf57bb43dfd05008fbeb943c7",
             "body_sha256": "d30c95b25b507d3b9729a5fbf0cf04a1bdf2f7f4bd72112638bfb02f1cd37879"
           }
         }
@@ -2156,6 +2828,22 @@
             "source_sha256": "2d9ee75db2215be1a2baf8d39eb48d2b61a2db543a4a4409d687c14c236411bd",
             "body_sha256": "9928ddcc77a162c31915246f31d38fe6609469bd6036251aa1d225d7bee5fa3f"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "a3726eeb92211cbc7cf0b4768f2e23e5f8a5e801b62bb90dfbdaf3642f6c612c",
+            "body_sha256": "ddf2fca31ce05f7151e010d2aca78c43149467d64369f06f302d6f83bb617200"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "5fd48934aaf78e2f643f5000bf8c896183d289cc038116a3c1694822b13f27e7",
+            "body_sha256": "9928ddcc77a162c31915246f31d38fe6609469bd6036251aa1d225d7bee5fa3f"
+          }
         }
       ]
     },
@@ -2174,6 +2862,22 @@
           "hu": {
             "path": "translation/43-cardinal-acts.md",
             "source_sha256": "8ddc49b310ec328fdba21bf5c2a456cc83153589b035801e6379c4b931d5edf8",
+            "body_sha256": "0d8e6a6bc22bb19d885b848a8dcd68a1bad093b737c1691c0761afc871fe7eae"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/43-cardinal-acts.md",
+            "source_sha256": "cf1c0dbb431c4278ba202eee3657ef6594e10df6119017b3e08c56f650e41e6a",
+            "body_sha256": "4912d280cad73cc0c5d13eea4d2f971de875675d674f7df4e0109bfd0eeebd21"
+          },
+          "hu": {
+            "path": "translation/43-cardinal-acts.md",
+            "source_sha256": "26c4a927aeda795d277a27382e481b8935b3110a48a2b3228193a2dbb6276da3",
             "body_sha256": "0d8e6a6bc22bb19d885b848a8dcd68a1bad093b737c1691c0761afc871fe7eae"
           }
         }
@@ -2244,6 +2948,22 @@
             "source_sha256": "82bb495b03ed638e741b9daf18e8544c3a18b83b18d2365d1f660f6f1b55ddf6",
             "body_sha256": "a38698bf2b76b746a6423d14d798e11c886464cb485ea9fef9706f19a5de7c3d"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/44-state-budget.md",
+            "source_sha256": "7f705da84275f061a72ab527ba054b89b504705b7ef29ced884988abe9ec2b93",
+            "body_sha256": "cf2c97ebae9d5c27aacba1082b496112124acd74f132d085274d12967c7874b3"
+          },
+          "hu": {
+            "path": "translation/44-state-budget.md",
+            "source_sha256": "47130eb91d052ed6fb5d587d9b2566386ddf3d3ae7c4cfe47f0d66d5d13f4130",
+            "body_sha256": "a38698bf2b76b746a6423d14d798e11c886464cb485ea9fef9706f19a5de7c3d"
+          }
         }
       ]
     },
@@ -2296,6 +3016,22 @@
             "source_sha256": "352fddc778cb8a7ea486f9d8703316dbde151f860dbdca78c2d11b6535ecaf92",
             "body_sha256": "bb822aa0c6fde9188b79e28596310d00aa75d3891c0ac41d852fbed9d6238ccb"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/45-ratification-of-treaties.md",
+            "source_sha256": "7846e52adf00101b8bd23cd40d54207b5c147163ccd1bf3bd7a1da16df0d1267",
+            "body_sha256": "58f041ab83f11c79412cad4fcbca2d73683086752386af3594a6f740d4d71568"
+          },
+          "hu": {
+            "path": "translation/45-ratification-of-treaties.md",
+            "source_sha256": "293894c3174a10e680bad06911562d6399f93c719acd0fec6a0e489ffe61195c",
+            "body_sha256": "bb822aa0c6fde9188b79e28596310d00aa75d3891c0ac41d852fbed9d6238ccb"
+          }
         }
       ]
     },
@@ -2346,6 +3082,22 @@
           "hu": {
             "path": "translation/46-oversight-of-executive.md",
             "source_sha256": "0b8dcbfc6d86dffba622b2c241fba5e9398adf834ec5acac94ce30fb51e39c02",
+            "body_sha256": "eb9426b7917a2bf3a8abdbff0c938e8355ac08ca80c596a32e19e9534c760005"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/46-oversight-of-executive.md",
+            "source_sha256": "79ffdc20d2a7b664c37f8e42c0650d1e398098ecc7a8cb5662f229992eeb81be",
+            "body_sha256": "d0bbebf1ed9371623841aed4ee7689fdbea624f199b29d0504d165d2a7f9bbad"
+          },
+          "hu": {
+            "path": "translation/46-oversight-of-executive.md",
+            "source_sha256": "3ce23546f03707d437452fc7d87458c9dcee8af485dd9cbda4c1a6aa7d834121",
             "body_sha256": "eb9426b7917a2bf3a8abdbff0c938e8355ac08ca80c596a32e19e9534c760005"
           }
         }
@@ -2414,6 +3166,22 @@
           "hu": {
             "path": "translation/47-dissolution.md",
             "source_sha256": "d3e5bdc139559f6bd58c8f7f2ddab57061648af871525b6438c521422b3bc7f4",
+            "body_sha256": "224c023ab4d657c087d69eee6a163dff0ab58d5d5bcdd7026693f6a8c44bce79"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/47-dissolution.md",
+            "source_sha256": "aa95691bc6693ab29192187aabb0fa4da90274ff8fd7fbd00dde6ed515218868",
+            "body_sha256": "b80ab8929ad8dd46ce76231fa34f9b0a02f934fa810413c21b9a67c9c0dd8817"
+          },
+          "hu": {
+            "path": "translation/47-dissolution.md",
+            "source_sha256": "4b3eafb3c4ff69f597f0fa8e4c03a54dac91f43041ce45bceb41aaf3f6456406",
             "body_sha256": "224c023ab4d657c087d69eee6a163dff0ab58d5d5bcdd7026693f6a8c44bce79"
           }
         }
@@ -2500,6 +3268,22 @@
             "source_sha256": "eb806446da1a282051aa872c9afcedbf7eceb30a09f0ca0028e17c03dabad91c",
             "body_sha256": "8a809f37739e1df41f82e9d672ea1394345388545266a82f62030cdcd7b7022b"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/48-president-status-and-election.md",
+            "source_sha256": "c6f78f8bfb0c5b8a0d0bd7a252065e6b4194919ecb61da05ae1b13e4b10c0139",
+            "body_sha256": "e94b9523410b14a3b503b3e8516e141b38912ec6109b3c312e774cbcfa1a4677"
+          },
+          "hu": {
+            "path": "translation/48-president-status-and-election.md",
+            "source_sha256": "5d1bb80611895afdc90ccc240de3b720bbf6b39c5dea6dc87530d48006424c1a",
+            "body_sha256": "8a809f37739e1df41f82e9d672ea1394345388545266a82f62030cdcd7b7022b"
+          }
         }
       ]
     },
@@ -2566,6 +3350,22 @@
           "hu": {
             "path": "translation/49-president-term-and-replacement.md",
             "source_sha256": "1e9932f74ee652717c32a1041cc029658cf6cb8bed1003d6bb0c146390afb4ac",
+            "body_sha256": "20ced48e6ea73eb3940598754c0caa4e8daf5e8bca9ba4840d6875f1047d5a71"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/49-president-term-and-replacement.md",
+            "source_sha256": "fa46c00df86a9bf266feb31849157748951cabdad9d5de29ae3606ab94a5eb1c",
+            "body_sha256": "a2dfb1373333fc665a9e38e08ecad8a044f605c8edaa6b79012d4699f31ace34"
+          },
+          "hu": {
+            "path": "translation/49-president-term-and-replacement.md",
+            "source_sha256": "0ed8f46c096149f91154117274130427a9283eccc5ee236045247fb2cb3aa96b",
             "body_sha256": "20ced48e6ea73eb3940598754c0caa4e8daf5e8bca9ba4840d6875f1047d5a71"
           }
         }
@@ -2636,6 +3436,22 @@
             "source_sha256": "ebdbbb2682674348139348caaccdd1d006e2506b2cf9fb425d0b4c16da5bbbed",
             "body_sha256": "0eb709add21b6931539346026b29f6ede1fe765f893408df40b076e0b7a9c12e"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/50-president-powers.md",
+            "source_sha256": "bf043def1b030d536200828d09f3532983cbef42b783eba9b96bdbf42745f971",
+            "body_sha256": "0f37a39e2a5d25a0c568cc167f7b452117c17a9bc0e63dfa96476362ea494897"
+          },
+          "hu": {
+            "path": "translation/50-president-powers.md",
+            "source_sha256": "dc43241258d5292a74837311c3fa610a58afca07fc1cc4aa9138c08efa74a033",
+            "body_sha256": "0eb709add21b6931539346026b29f6ede1fe765f893408df40b076e0b7a9c12e"
+          }
         }
       ]
     },
@@ -2686,6 +3502,22 @@
           "hu": {
             "path": "translation/51-countersignature-and-accountability.md",
             "source_sha256": "a67f2ae0d097447c4c1d21fa0c6ec0c62e5b11bc5f490e64dbfee7f12b8c41c0",
+            "body_sha256": "70cfd07080e90e652b58884e3b093206f7b5a53b85dfaf5693f1808035217227"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/51-countersignature-and-accountability.md",
+            "source_sha256": "1057b0eec0b40b1769b0882e0aad86282c2f14ef0cd38dd9425e3d722185aa14",
+            "body_sha256": "bb50f9bb641372d10b6ce3295394d486ccd754fa616d7b6203966aeb3997e1ac"
+          },
+          "hu": {
+            "path": "translation/51-countersignature-and-accountability.md",
+            "source_sha256": "77b37a383ce216076cb044104ac84c528b9d8e9524a8b91a331352b8bd1fef3c",
             "body_sha256": "70cfd07080e90e652b58884e3b093206f7b5a53b85dfaf5693f1808035217227"
           }
         }
@@ -2756,6 +3588,22 @@
             "source_sha256": "682576ab80a54c5c3a403502ffb60087d4ef30cfadba805bf1acb83e903df441",
             "body_sha256": "2a7ddbe1289b8a8747c7d25f00d64b77e2d3dd3e06ee4267b151345c3db8118b"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/52-removal-and-incapacity.md",
+            "source_sha256": "925ca673d2de9a00965b92776fa727c76c0c9e9699d6e1ba57266fee13158689",
+            "body_sha256": "156c2dfabc4c9c4b5079912c4fae1154948e478ca0790044b9044bbef01085c3"
+          },
+          "hu": {
+            "path": "translation/52-removal-and-incapacity.md",
+            "source_sha256": "0035a79218969c4358154f6a2d3b5eb9327a7f2c3acd988a20064ec5aab0bb25",
+            "body_sha256": "2a7ddbe1289b8a8747c7d25f00d64b77e2d3dd3e06ee4267b151345c3db8118b"
+          }
         }
       ]
     },
@@ -2806,6 +3654,22 @@
           "hu": {
             "path": "translation/53-government-status.md",
             "source_sha256": "de1c97bf193430283c9d09d2eead67abdddf1306b60f7bf3ab7af926f197000a",
+            "body_sha256": "1c1fcf2cfb23cc5df89e84451f0b677c22518201432526bd4c1996a62b495e6a"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/53-government-status.md",
+            "source_sha256": "4d6674f3d06e23528a1e8c7168022015af3d7fc359cbaad2c937e0f24e69c591",
+            "body_sha256": "bec469ee4cae788f95b4a184c8ff94ac3a4fee19ff26e2ceaa4f8244acfd8a0c"
+          },
+          "hu": {
+            "path": "translation/53-government-status.md",
+            "source_sha256": "cbde011457507db9f537c41da090caab4d95caccb164276cf46d3bfe31984883",
             "body_sha256": "1c1fcf2cfb23cc5df89e84451f0b677c22518201432526bd4c1996a62b495e6a"
           }
         }
@@ -2892,6 +3756,22 @@
             "source_sha256": "22946b2019ced821e4bfd811c0df7647f4a20de747a969d23f382870f5f7f863",
             "body_sha256": "cd1ae7b75765d41a20f014a0014fac3d67a6d11a225c87738cf19b56a47fbd83"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/54-government-formation.md",
+            "source_sha256": "49aeeafd5fb7c3884908ee01340b55a2c8669d747ccb30e663df5bce4bdabebd",
+            "body_sha256": "0faefe4bb5b4ea7f0af6eacf817e211edf8ec107d3ed1741e4ce56c3a744325b"
+          },
+          "hu": {
+            "path": "translation/54-government-formation.md",
+            "source_sha256": "d7f1108b4a567173ecfc8079aca2df823371c80c573c089015ebdfc2b066edae",
+            "body_sha256": "cd1ae7b75765d41a20f014a0014fac3d67a6d11a225c87738cf19b56a47fbd83"
+          }
         }
       ]
     },
@@ -2944,6 +3824,22 @@
             "source_sha256": "7ee8682672dbb3c538983f2672f36855d9bbee3a5f34ef62b56ca1b11204f11d",
             "body_sha256": "76f9bce26a668545d334685d8ba0a06b7c0d4e5ca971ee8bd4aacbaecb776f30"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/55-prime-minister.md",
+            "source_sha256": "e2408bdee645692c05fe1e92c2b0aa64123895ea810491d7f06221ab33c32a67",
+            "body_sha256": "e78b15999acb1604a8758831ea972a537b04c85070aa50023e3f4cde09051143"
+          },
+          "hu": {
+            "path": "translation/55-prime-minister.md",
+            "source_sha256": "04d315cd5a8f0d00497980cb15409c041f3ccab7bc500733678b98e903ae57e6",
+            "body_sha256": "76f9bce26a668545d334685d8ba0a06b7c0d4e5ca971ee8bd4aacbaecb776f30"
+          }
         }
       ]
     },
@@ -2978,6 +3874,22 @@
           "hu": {
             "path": "translation/56-ministers.md",
             "source_sha256": "901054341bd4b9d917c2483abb2ce86ff2fbf4d81567d566b8521afa935d7de9",
+            "body_sha256": "d1368d43f64eafac45cd8127ac5ef1b8503fe116ad2db8844f84f79fbbfa6d35"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/56-ministers.md",
+            "source_sha256": "cd41b956498be0e913adbbed92767a29264f9158735c2528b8f34f604c7d6612",
+            "body_sha256": "d9ce56b09df26e8b5d224025ec258b4766abf816c222d7f56de8c76e3c08d905"
+          },
+          "hu": {
+            "path": "translation/56-ministers.md",
+            "source_sha256": "1f8d8cf2494c25c6134edcc91057611dfde63f61a60e27f7a91252b2d983fa49",
             "body_sha256": "d1368d43f64eafac45cd8127ac5ef1b8503fe116ad2db8844f84f79fbbfa6d35"
           }
         }
@@ -3064,6 +3976,22 @@
             "source_sha256": "2aa322e637449e269d6a7131451af34bbecd618fdba7443112ac5d56d1c2cc5f",
             "body_sha256": "ea9a531a05b97bf5683487562ab8338bc403d304a8d70c06e0e80762f79b0090"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/57-constructive-no-confidence.md",
+            "source_sha256": "f7d359fe06c0e627c3532b75fab4e0cc28a1a065ad1abaa66affe886d4355e11",
+            "body_sha256": "784dd47374cc5f27be952ea79c53853c6d387e42173d6551cb841ca1f5b8afff"
+          },
+          "hu": {
+            "path": "translation/57-constructive-no-confidence.md",
+            "source_sha256": "fcbc0f9d8c90c5080f69d0b990dda88ace97d495d4774dee9b70b50f0daad16b",
+            "body_sha256": "ea9a531a05b97bf5683487562ab8338bc403d304a8d70c06e0e80762f79b0090"
+          }
         }
       ]
     },
@@ -3116,6 +4044,22 @@
             "source_sha256": "369048948f57e97e340c9ff9bc79f35873608e67d252e3726f1efa4836c4b1f6",
             "body_sha256": "6a47558b5d1ece5eef1e55d4be9d97a09716107979b3ec8b86030b7d77c9712b"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/58-government-powers.md",
+            "source_sha256": "1571d76a39471249f5f522be95cc3a3f01e2d4d5576e248b9a18de966e55a236",
+            "body_sha256": "afd5418008bab5c7c1c581d40355a8a6117fcc8308f7869aa69935e21ea41bea"
+          },
+          "hu": {
+            "path": "translation/58-government-powers.md",
+            "source_sha256": "c2738d66e1577fb2cf80a7b7efe373a1c17a51a36acac35a43f319f39fd24cd4",
+            "body_sha256": "6a47558b5d1ece5eef1e55d4be9d97a09716107979b3ec8b86030b7d77c9712b"
+          }
         }
       ]
     },
@@ -3150,6 +4094,22 @@
           "hu": {
             "path": "translation/59-civil-service.md",
             "source_sha256": "64a72e172d551555b0aad762e9319a776f1c401575862aedcd74c33d0afabb83",
+            "body_sha256": "3e6f047039991ee534461b6102a2c136b5e4dbddc5e75ea56fd304252c0f9180"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/59-civil-service.md",
+            "source_sha256": "1554616e4ba33378bf1a85e4c8bcfa34fd235e6efd30c0b1b4ac6af75c0d2e55",
+            "body_sha256": "d92a09145efe87db66bcb4629e1a41f1765f04de906748339e82bb8d3b2f4304"
+          },
+          "hu": {
+            "path": "translation/59-civil-service.md",
+            "source_sha256": "91c7f94355a3d6541bd097e782b368182c2e922958a39ad2a8fc17e4de315c13",
             "body_sha256": "3e6f047039991ee534461b6102a2c136b5e4dbddc5e75ea56fd304252c0f9180"
           }
         }
@@ -3188,6 +4148,22 @@
             "source_sha256": "fbfbdf363585243ac076b8eabc7f69ee9ccb408c3fd5d7035593dd19ba0c29fe",
             "body_sha256": "04ba341801a19d5932856b4367f71a9f496e3f170c4e1c8dc819a0970c39c1cd"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/60-judicial-power.md",
+            "source_sha256": "5dc9ff7fc8bf73c8a6d6143b8aff81ae3f31542de1e20746dac2865101ed46d4",
+            "body_sha256": "f84d2f9340e245be4b984c1d911f575875d0095ebb2ee6e5db88054554f9e715"
+          },
+          "hu": {
+            "path": "translation/60-judicial-power.md",
+            "source_sha256": "4a38758aace6e29c20bca0b1fb01868807ba85631615273f936bc8c878ddf1a3",
+            "body_sha256": "04ba341801a19d5932856b4367f71a9f496e3f170c4e1c8dc819a0970c39c1cd"
+          }
         }
       ]
     },
@@ -3224,6 +4200,22 @@
             "source_sha256": "97a831b41cce755bca7ded19f88c9f97cc3d6066ee6983411a4a942e1f006a8a",
             "body_sha256": "54effbe64b31726adddbc9eb861cd2dbcf0a93d85ec9b118b2d8ceabff78eb9f"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/61-court-structure.md",
+            "source_sha256": "7d281e26f60cd6f6505153837a052a9810e9f0b7d3ac922dd1343008826ac853",
+            "body_sha256": "f1e368f85d0852e82cba2eeb47ff296b7419997f85ba4ed927db75bc72dc9e1a"
+          },
+          "hu": {
+            "path": "translation/61-court-structure.md",
+            "source_sha256": "8c2dd62b134f9a369b8ed6c2c400a18edad8bfdd1da8a59b5dfee1ddf83d2854",
+            "body_sha256": "54effbe64b31726adddbc9eb861cd2dbcf0a93d85ec9b118b2d8ceabff78eb9f"
+          }
         }
       ]
     },
@@ -3258,6 +4250,22 @@
           "hu": {
             "path": "translation/62-status-of-judges.md",
             "source_sha256": "b3dc5559f04ae42fa456e11f6491fca978aed504213affa4bbcc9b5ead78eb22",
+            "body_sha256": "5b1f4f7417abcb4e78d07c72d636f2aae80d4019b902aa77e150b5565298a5a3"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/62-status-of-judges.md",
+            "source_sha256": "ee89fea6623269d0a1377aad3a702c9a44ae09e884a2bf22a7a55a363873e9e6",
+            "body_sha256": "13500bf2f3c263941b9fcaddc202395515b496c7ca808ea53ae991dc0460fb73"
+          },
+          "hu": {
+            "path": "translation/62-status-of-judges.md",
+            "source_sha256": "91c674207bd8079221ac1657e6154c198f58cc6166c2cb75445a62522ae1531e",
             "body_sha256": "5b1f4f7417abcb4e78d07c72d636f2aae80d4019b902aa77e150b5565298a5a3"
           }
         }
@@ -3344,6 +4352,22 @@
             "source_sha256": "4a21eef1d1b218dc0dcf9689677cfbd2f14088f90a20082c6292c31cd0ee46ea",
             "body_sha256": "f5f109be01bf0cc1dfcf9d5f05196887555ef995d58fafd6ce05d55fb7b2822e"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/63-administration-of-judiciary.md",
+            "source_sha256": "6e47c4a77a96189ed36d30ce3d0ea575bbea9b522fa5725fc15e2fe7156621b7",
+            "body_sha256": "766d43bc7c04564bdf8296858f8919ccd467f5fed3997759bdfa8ae11fff696f"
+          },
+          "hu": {
+            "path": "translation/63-administration-of-judiciary.md",
+            "source_sha256": "badb8e972b4f7f4fcd0bf2bf97a8214158a96d78774fdadec7790ad479daefcc",
+            "body_sha256": "f5f109be01bf0cc1dfcf9d5f05196887555ef995d58fafd6ce05d55fb7b2822e"
+          }
         }
       ]
     },
@@ -3396,6 +4420,22 @@
             "source_sha256": "297478733c24adb61ed39fc0bce2b74e3f10b61db50a4c2505dd833a005a247d",
             "body_sha256": "538934742dfc81be7ca1456abbaec798922829930661199dc22a68ca0c9bb881"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/64-public-prosecution.md",
+            "source_sha256": "aea5fef84e7c68f2d45c4351eb1e8746aca18d0f751d9071d0108ad48b3997f8",
+            "body_sha256": "1fe01749bbbc163c8318242d741854fddc2d44d3fec9580ff4b1672222f1d416"
+          },
+          "hu": {
+            "path": "translation/64-public-prosecution.md",
+            "source_sha256": "e5ca824d804f4add4bf02831ca35082a615c94f86c3e5bf3e642004f0a5e682e",
+            "body_sha256": "538934742dfc81be7ca1456abbaec798922829930661199dc22a68ca0c9bb881"
+          }
         }
       ]
     },
@@ -3446,6 +4486,22 @@
           "hu": {
             "path": "translation/65-legal-profession.md",
             "source_sha256": "7124555e45ef589efee7e6a3c041955e20492a30088cda83c68fe9d69fb447ca",
+            "body_sha256": "247a1c7d323098ca1416dc349f6929e327162f073033c85e9aa06a24fc5158b4"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/65-legal-profession.md",
+            "source_sha256": "97b3ca0d41899536001acd1f0f6606359db4aade6e2af7c4eaefad8265fcebbc",
+            "body_sha256": "417e71ed28fa1fefec3af5d00831ea67f48a903fe92868843b7234a7f8de3780"
+          },
+          "hu": {
+            "path": "translation/65-legal-profession.md",
+            "source_sha256": "8665c55bfb32da461ad42d2a68e7819612fa47a5ef5413d3eb3c259808f59860",
             "body_sha256": "247a1c7d323098ca1416dc349f6929e327162f073033c85e9aa06a24fc5158b4"
           }
         }
@@ -3514,6 +4570,22 @@
           "hu": {
             "path": "translation/66-constitutional-court-status.md",
             "source_sha256": "bf9cb9547a88ea2264eab471f417e41d3f2979b6711edb646162dd6e2ea8364f",
+            "body_sha256": "05c3508bbaf8d7ee800b69ca04076e6eb2e4c0596190d68a7c310780b6b6bb38"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/66-constitutional-court-status.md",
+            "source_sha256": "3197d90ca5cef833d570a6928a845279a2d37ac61e113417a16f40c71b51311f",
+            "body_sha256": "e1c3571541641ffa2ef505fcf18df3aeb51a17120de347264d0abc074ca44526"
+          },
+          "hu": {
+            "path": "translation/66-constitutional-court-status.md",
+            "source_sha256": "e44700c005a23c2cf87194f3a09bec9c42484af273df88499790405e4c66ab04",
             "body_sha256": "05c3508bbaf8d7ee800b69ca04076e6eb2e4c0596190d68a7c310780b6b6bb38"
           }
         }
@@ -3616,6 +4688,22 @@
             "source_sha256": "9b1cd38d7e5ce668dea1cc92e1810cd6066037be464d6604bb179ea71534b50d",
             "body_sha256": "76d66e9e71ef5fa8d27ad5404d1740ee48c06d04dca05ca031260b00e69d3fe5"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/67-constitutional-court-election.md",
+            "source_sha256": "517caadd272e2878d25c2379324c5d9b84279a74d9eaae87d2421f523c34d98f",
+            "body_sha256": "0d71e1e3bb2ebbc57a5f29bdd01aab3775a9d4ef926e19dabd5a676f8700f937"
+          },
+          "hu": {
+            "path": "translation/67-constitutional-court-election.md",
+            "source_sha256": "0ccd4e1b805a03708733e2ea10245687ad8e8296cecc3f1459b5f02297003be4",
+            "body_sha256": "76d66e9e71ef5fa8d27ad5404d1740ee48c06d04dca05ca031260b00e69d3fe5"
+          }
         }
       ]
     },
@@ -3684,6 +4772,22 @@
             "source_sha256": "dc4fe6a111b736852b70b26f9cfa895dc78b28330ddb816495885332182f5768",
             "body_sha256": "685938a1c2616b457cb0333a10b07cd560396ff55fa458835ecf79041c849caf"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "35a1fdcdc31db5f7a7da3ef9d737212626384ab3415d16aed8f3f1f88afaf6b2",
+            "body_sha256": "4d89c9d6442473a05cc704d582465221ad22fc4114191c60a788b5727d56c1e6"
+          },
+          "hu": {
+            "path": "translation/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "3e1b82da1a9bbed22c03546c083ac63842c113ed333e904d8c7761ff3e49561b",
+            "body_sha256": "685938a1c2616b457cb0333a10b07cd560396ff55fa458835ecf79041c849caf"
+          }
         }
       ]
     },
@@ -3734,6 +4838,22 @@
           "hu": {
             "path": "translation/69-constitutional-court-procedure.md",
             "source_sha256": "ce7e2af74bfc402b07c0ff5da0b68d1e3f1d9b7bf113d674d7de8264fa166e42",
+            "body_sha256": "122a6aff57af282411d303ecbff38f5c630a4ae3c80f827a8f93dac9df1331a0"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/69-constitutional-court-procedure.md",
+            "source_sha256": "1e1011a9c1bb01769a5768edad029ca91556ef6938dccf22370c1861e9b2c3f9",
+            "body_sha256": "597f6a8a80e2d1043c533bd07b1de511cff6ac3c4db50c2d4026269c20b97e41"
+          },
+          "hu": {
+            "path": "translation/69-constitutional-court-procedure.md",
+            "source_sha256": "65a882e516a146e1d30eb7626f07df3f663bd673fa1499b3bf82b1dc894fc854",
             "body_sha256": "122a6aff57af282411d303ecbff38f5c630a4ae3c80f827a8f93dac9df1331a0"
           }
         }
@@ -3788,6 +4908,22 @@
             "source_sha256": "c9db8605b6eeeb3ae38cc38694023aa7a7a5bb00fbf696477fb717286a483f44",
             "body_sha256": "1ce568c097a157d0009db6e363278209b9a1dab10c4bc507f63785a45c0d3a72"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/70-constitutional-court-decisions.md",
+            "source_sha256": "982f23f380d218710d1cc0106e8704dcba94512aeaf83a4884e5f3d7af1997b5",
+            "body_sha256": "7fb7f218e245dd937ecc6dba89993d56e23d7d93e05e0218617df6a5ace828c2"
+          },
+          "hu": {
+            "path": "translation/70-constitutional-court-decisions.md",
+            "source_sha256": "cd05d9d8c8e83e6528bcce5217257a7aee33fa856a29caeeeee48e3b99c010ff",
+            "body_sha256": "1ce568c097a157d0009db6e363278209b9a1dab10c4bc507f63785a45c0d3a72"
+          }
         }
       ]
     },
@@ -3838,6 +4974,22 @@
           "hu": {
             "path": "translation/71-local-self-government-principle.md",
             "source_sha256": "b24666cc6e55be20c6e9c7d8813fe9a5263728329786197b62c7fd0d917769d8",
+            "body_sha256": "0d2155e3996bdeb483b46eac291014f24c116265310aa9c3366cfe2009d58df0"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/71-local-self-government-principle.md",
+            "source_sha256": "67b29249ef91b4e078d856ac65b7a7494280be1c3969a58b4353640f9a2f246e",
+            "body_sha256": "1cf61756b94911e75e5681b9a89a682426364da32c0986430f3c0dff9f9a26fa"
+          },
+          "hu": {
+            "path": "translation/71-local-self-government-principle.md",
+            "source_sha256": "68ee669c0dbae53388815d5395f7bf5418fe4f333e649b0be5fa381cd159e898",
             "body_sha256": "0d2155e3996bdeb483b46eac291014f24c116265310aa9c3366cfe2009d58df0"
           }
         }
@@ -3892,6 +5044,22 @@
             "source_sha256": "4947719f0f83f4c138e0b80df1fb42927cdc1e3ec4b7417508692c793db481cc",
             "body_sha256": "bd1d44805476a2d9e62797c4a9860b91436d1a9647a55dc6fa3e215f043018ed"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/72-local-authorities-and-organs.md",
+            "source_sha256": "c64940d4cda9dc3ac82d19a832a1716e77ed2c174dbb1d343b6f027108afb489",
+            "body_sha256": "6860e35339e263f60b6fd08272c3f77eae0f4c8776a79dfc20f3211ed74974eb"
+          },
+          "hu": {
+            "path": "translation/72-local-authorities-and-organs.md",
+            "source_sha256": "2e0f421c016b85a33faef5d8d667f27a3c2b912ebc543badf9b1da33f8496ce8",
+            "body_sha256": "bd1d44805476a2d9e62797c4a9860b91436d1a9647a55dc6fa3e215f043018ed"
+          }
         }
       ]
     },
@@ -3944,6 +5112,22 @@
             "source_sha256": "589af359239c856d1f7864d55966da9e04a3b5d307966ac2d23e5856bfc21eed",
             "body_sha256": "bb943392fd71f3650d711b8da71e0e0b7697dab3a6e8310c16efb19468adb238"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/73-local-powers.md",
+            "source_sha256": "ca8c87b3f1ba2f974f0faab0f009bf165c08aeddc71e2aea6948f599b9c070dc",
+            "body_sha256": "bc7c29e8e36b4bbab80cae20a65c8db9989b921c79bba7755ef6efb6efe16742"
+          },
+          "hu": {
+            "path": "translation/73-local-powers.md",
+            "source_sha256": "4b3915452f1d65150bb718786da0a225f4e62bc4ee56237bda465268c938532a",
+            "body_sha256": "bb943392fd71f3650d711b8da71e0e0b7697dab3a6e8310c16efb19468adb238"
+          }
         }
       ]
     },
@@ -3980,6 +5164,22 @@
             "source_sha256": "d28cc96d1d068c3333c82d3c4012e53aa3984f90583174c35e28e3c2b67ba3b6",
             "body_sha256": "6569a70d812053f685173b0013142b348748fc6c24a04bc6bafc9eed134843ba"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/74-local-finances-and-supervision.md",
+            "source_sha256": "dd1d04be6502913ec507d5117213f8caa5ab61b56edebe5c3ab3062ed65144d9",
+            "body_sha256": "2059b4d78da740ca9b0e5814c0e46a9f541d9eea4f92ff680b39b645be61a5b8"
+          },
+          "hu": {
+            "path": "translation/74-local-finances-and-supervision.md",
+            "source_sha256": "a1b1985470b753a4589d58c0621e91cb1a96e252116443c068985029ea7bc5f3",
+            "body_sha256": "6569a70d812053f685173b0013142b348748fc6c24a04bc6bafc9eed134843ba"
+          }
         }
       ]
     },
@@ -4014,6 +5214,22 @@
           "hu": {
             "path": "translation/75-electoral-principles.md",
             "source_sha256": "ea23a7ecc4252ce53c5d72f76e2afce7947fa3acea80615d353516b958221a2c",
+            "body_sha256": "5c930e67ac081ec0eba9283d34d900f86482ecd9117e3254d7a3d7f113edb81c"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/75-electoral-principles.md",
+            "source_sha256": "4554a9603642f66c92763db42faf8d397b63d10be3afe139bd4d6b93c05c8e99",
+            "body_sha256": "2c63e14ebca5754acd5f9fc5dfddc32fbe2f3459314d9be5926bf11ee9440d7c"
+          },
+          "hu": {
+            "path": "translation/75-electoral-principles.md",
+            "source_sha256": "d7239265063c872b5be4991c97a227b400a1ccbcaf6a852e6271fc73806c7d00",
             "body_sha256": "5c930e67ac081ec0eba9283d34d900f86482ecd9117e3254d7a3d7f113edb81c"
           }
         }
@@ -4084,6 +5300,22 @@
             "source_sha256": "5bef52eab61bf03a64434f391c3f5f54548cc5828b1ca8375e1583fbf5d99e81",
             "body_sha256": "ef83184630b954f8939059700269bce458c020f7cec1a1f465a503b3a220c42d"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/76-electoral-administration.md",
+            "source_sha256": "9ab0ac800b9318cf9340c9fb7a3c11ad5682c8c5b0f76ba2100760d634e00778",
+            "body_sha256": "1e39ea098b6bb079c96ed1758b27d8606793747da68c552c7d611b349d622e59"
+          },
+          "hu": {
+            "path": "translation/76-electoral-administration.md",
+            "source_sha256": "d55e9bea7f70cca9d00f4e953f1ed8abdd9a0b7d122926e41c423d88f663c05e",
+            "body_sha256": "ef83184630b954f8939059700269bce458c020f7cec1a1f465a503b3a220c42d"
+          }
         }
       ]
     },
@@ -4136,6 +5368,22 @@
             "source_sha256": "73159b3cbbf5d7b2ffad4e86900a098f04362c067938988e87cb4417e1a7a6f2",
             "body_sha256": "507ec16b9c11a8e03e513cfa8310c83ea1faa14635de821719d452952df14161"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/77-referendum.md",
+            "source_sha256": "ed212beafdb58d0a3a324b0d05c6d3c0438678132d49a2643a4adf067639534b",
+            "body_sha256": "9b2ec57e77728cfc7e4d97fd170e5858aee69e2ffcecc0701dac2b7d8130ce92"
+          },
+          "hu": {
+            "path": "translation/77-referendum.md",
+            "source_sha256": "6e53999022df4b9f131a8ee6642eb2fb1ee2f4398fec5ffb995422e79608806e",
+            "body_sha256": "507ec16b9c11a8e03e513cfa8310c83ea1faa14635de821719d452952df14161"
+          }
         }
       ]
     },
@@ -4154,6 +5402,22 @@
           "hu": {
             "path": "translation/78-citizens-initiative.md",
             "source_sha256": "3b2ea4b2debee09f6e156dee4b8892086215636baf4ae3658f37b8ae559f6406",
+            "body_sha256": "22925457ecd89679ff93ab9eb187465608ea7e20af3cfa58a8b5bf7d1ed14ce9"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/78-citizens-initiative.md",
+            "source_sha256": "35396ce9df5d7b491f2ae7b1f53f2516b122503e362bd1739c9009e7f333c54b",
+            "body_sha256": "36003cfd14f6b4d561a0ff736f917370ef1804257770b1931aa39bbf83326851"
+          },
+          "hu": {
+            "path": "translation/78-citizens-initiative.md",
+            "source_sha256": "d89a410b30ed8209b56e1d00dae6978022e47bd371cea6b2fe4e512ba17cb627",
             "body_sha256": "22925457ecd89679ff93ab9eb187465608ea7e20af3cfa58a8b5bf7d1ed14ce9"
           }
         }
@@ -4208,6 +5472,22 @@
             "source_sha256": "f7594d24ef8472e5110336be9c9abe39caa7f6e32a47d5f7d20f20cca96abe10",
             "body_sha256": "c71a55a3250ed29f2d89d998e358bae7504f82688431e040735358ab7563676e"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/79-public-finance-principles.md",
+            "source_sha256": "b1f6ca90e168ebe70de37f2ddc78e244f481111f5d139f910f2c5ab59e05b5e5",
+            "body_sha256": "ff8024376e9823bb9ba5b24d38f40c81b9e12092b0d720d78f4356da8bbdba2f"
+          },
+          "hu": {
+            "path": "translation/79-public-finance-principles.md",
+            "source_sha256": "b3d47787fede11519e25be7efb8c79f3a80e8d582048931850916be861e7509e",
+            "body_sha256": "c71a55a3250ed29f2d89d998e358bae7504f82688431e040735358ab7563676e"
+          }
         }
       ]
     },
@@ -4260,6 +5540,22 @@
             "source_sha256": "aacfdf8087afe676c25c36bb20f87c097c3eca39539444c00b0afec7c98fe504",
             "body_sha256": "bdc88e7a56b92e4eda1db81882fb680318e51a14cc8fe7dd41a01719acb44b5b"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/80-state-budget-rules.md",
+            "source_sha256": "f11045672edd61994d9de1deb91775ba6d8d708c364603c20171c0bc93b9d96a",
+            "body_sha256": "3c8dfefb0a9ec58a5c04b08adecaf9123734fa84008206b179c8577aeba56805"
+          },
+          "hu": {
+            "path": "translation/80-state-budget-rules.md",
+            "source_sha256": "16b754b177db6f6732bd9b4a90902b6ad46059b2f8fdd5297931171aa325745d",
+            "body_sha256": "bdc88e7a56b92e4eda1db81882fb680318e51a14cc8fe7dd41a01719acb44b5b"
+          }
         }
       ]
     },
@@ -4310,6 +5606,22 @@
           "hu": {
             "path": "translation/81-public-debt.md",
             "source_sha256": "edb0084bebaf72b6012649a8e20769865e7bb31b33df90fb8193f38a9a983417",
+            "body_sha256": "efd735b220d89fec61dd5225b7333e43d9fc1c14bfdcb35e7e57b5c34be891dd"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/81-public-debt.md",
+            "source_sha256": "3edddd10bee3b1faaddb83a5f0ad5af8a8dab86d377c76f95cfad92b8ad07eb8",
+            "body_sha256": "2e75f5a910b1eba317660be2630af2e18a91002604b44c4344a14cf9673efd33"
+          },
+          "hu": {
+            "path": "translation/81-public-debt.md",
+            "source_sha256": "fa7cd1b4606087eeb50e153a91bf13d1998a3c8139a4b511e3b39bbfa4996620",
             "body_sha256": "efd735b220d89fec61dd5225b7333e43d9fc1c14bfdcb35e7e57b5c34be891dd"
           }
         }
@@ -4378,6 +5690,22 @@
           "hu": {
             "path": "translation/82-national-bank.md",
             "source_sha256": "2284bbfea77ea3c4f66a0300187b665aef8c0467f50e368b8aac4f11363d16f6",
+            "body_sha256": "ca11c5cb2741a6c7fbbcda51feb9fcfde3baa0e26ed5f1f2a88e27482e8e1e64"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/82-national-bank.md",
+            "source_sha256": "49d34eda85c124f0243e0b2476b0c99eb83a4dd590e4a34cc3f7f2fa99c81177",
+            "body_sha256": "e06dd5271a27107b94cf2242c14fa84fdf9c3bc141139db5a94b321dc5750ef6"
+          },
+          "hu": {
+            "path": "translation/82-national-bank.md",
+            "source_sha256": "c5ee9824af43b4087668da930ba25e6d9d81481eb2e754e331209dda426bab5a",
             "body_sha256": "ca11c5cb2741a6c7fbbcda51feb9fcfde3baa0e26ed5f1f2a88e27482e8e1e64"
           }
         }
@@ -4464,6 +5792,22 @@
             "source_sha256": "1b941ec00f959fe8c4c8789921f76ae11f739647aea613d76b01bd7d83f5a155",
             "body_sha256": "583b08cdbc66b81c33cbb0ad06a3b775b3989aa16bcf78cee3651d1309b7dd8b"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/83-state-audit-office.md",
+            "source_sha256": "2bb04bae432c308f4555f1c7eab156da259b2069f804cf3f365c4a588c4d7863",
+            "body_sha256": "ec40fb186898f495a3b164cd74ec41102f75864c47562b0b08eb96abb054bd63"
+          },
+          "hu": {
+            "path": "translation/83-state-audit-office.md",
+            "source_sha256": "207c6e4e46c4b3ef4e85004d4e4e8dd07bc747b37d80ad3b3ebde66c3ea03a59",
+            "body_sha256": "583b08cdbc66b81c33cbb0ad06a3b775b3989aa16bcf78cee3651d1309b7dd8b"
+          }
         }
       ]
     },
@@ -4548,6 +5892,22 @@
             "source_sha256": "ff369b420da2e1839f93e4f52bcc5e7886f62fd85949f4677d0acfb96a15f8b7",
             "body_sha256": "ac852199618b791551cdf8c67a673c3a943303ba60b059cdef9ab26a9d63bb94"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "00e8284046ddcea65950449a9a37d60f7bd8899fe414ee761d5e23b5a4507443",
+            "body_sha256": "362b5d760f0890331c9a555b0e7bd32e1fbb05e44386335c35607d90d3cca675"
+          },
+          "hu": {
+            "path": "translation/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "4404f4897c088cc37ee625248fcbe9d25b12e283f1538b45901c62ee225164f7",
+            "body_sha256": "ac852199618b791551cdf8c67a673c3a943303ba60b059cdef9ab26a9d63bb94"
+          }
         }
       ]
     },
@@ -4582,6 +5942,22 @@
           "hu": {
             "path": "translation/85-specialized-commissioners.md",
             "source_sha256": "32ae360a11d403fddfbe9fd3699603061e07cba18586fdfb0cb5f60e1b98e928",
+            "body_sha256": "ada3919f337a415ec35864bfedfbbdc2277b86b3549490663947be4131b4b51b"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/85-specialized-commissioners.md",
+            "source_sha256": "a7d0a4294627867e125c38c7fc495a06508da62b7a62af3fbc1a2f0de6eeb410",
+            "body_sha256": "bbe7e9754f4cf072e2ce01e59ca689fb7e96a7c98f7ab809cc68e45d8e256020"
+          },
+          "hu": {
+            "path": "translation/85-specialized-commissioners.md",
+            "source_sha256": "f0e4c2b3f7fe12de0b7eeb643875b0c7adceb27713f97a7e18fe7b3ee88ab184",
             "body_sha256": "ada3919f337a415ec35864bfedfbbdc2277b86b3549490663947be4131b4b51b"
           }
         }
@@ -4636,6 +6012,22 @@
             "source_sha256": "55344e9a445746670b0522c0969ea5f97269a990f9d13cc02fd2820a7bed38f0",
             "body_sha256": "761086b0044baea8660c6af320623a9f440b3d229a5b6b4dcb1e87edde3da169"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/86-independent-regulatory-authorities.md",
+            "source_sha256": "4ea71bec41cddbdb5dcabf297dbd72371f15280ab40db9c85c441f705855cf37",
+            "body_sha256": "447ed432d4a9eeb760e95dbd2b0c7ecf22e06048437858eec9f6a526ca493d86"
+          },
+          "hu": {
+            "path": "translation/86-independent-regulatory-authorities.md",
+            "source_sha256": "9e9a8c6bd0620130aaeeb2b303143bb252a304243b1e933e56d845cbdd3aa742",
+            "body_sha256": "761086b0044baea8660c6af320623a9f440b3d229a5b6b4dcb1e87edde3da169"
+          }
         }
       ]
     },
@@ -4670,6 +6062,22 @@
           "hu": {
             "path": "translation/87-armed-forces-and-defence.md",
             "source_sha256": "0a0d135f3614623ce547a9f600fd7d7ef48d57c9432a99a4e62980f9774042ac",
+            "body_sha256": "75e0a826921feac6391da470db6cdd2976033b473c6c7b2ee86466fd01464e83"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/87-armed-forces-and-defence.md",
+            "source_sha256": "52b6b835d8c519ae6f2dc420bddc06c81f95207dcd7ddc33cb77885593a76cc8",
+            "body_sha256": "3a176b5def2062db21974e1ea1b06c79a233384da1b1097cd6ebd7ac10806576"
+          },
+          "hu": {
+            "path": "translation/87-armed-forces-and-defence.md",
+            "source_sha256": "096f59b8db4e78f50f5529aecf124612e468f3d02909a42e1661655f9d9d6e17",
             "body_sha256": "75e0a826921feac6391da470db6cdd2976033b473c6c7b2ee86466fd01464e83"
           }
         }
@@ -4740,6 +6148,22 @@
             "source_sha256": "e8057b0b57595ba8325d275a6dbc560e6b03b1617e833351aed4788f488f0038",
             "body_sha256": "b21f099ab0ab08b31e5a9b4bc269f70d5f0470f90a739b1a25699caff37afba1"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/88-declaration-of-states-of-exception.md",
+            "source_sha256": "a75ce4cca3621998316645a4d8b53ee6f1ab571b0d017b6a68ffa685b05213e0",
+            "body_sha256": "984fa948c71c5ac4bccd4e5979ec6fac9cc2e2abb5932fb6fffd025b71a80c59"
+          },
+          "hu": {
+            "path": "translation/88-declaration-of-states-of-exception.md",
+            "source_sha256": "0e119df2bdc88be94bd57a5aa52ed7ba4266ea4f91330609c8a3c7e9e68d6f6e",
+            "body_sha256": "b21f099ab0ab08b31e5a9b4bc269f70d5f0470f90a739b1a25699caff37afba1"
+          }
         }
       ]
     },
@@ -4790,6 +6214,22 @@
           "hu": {
             "path": "translation/89-powers-during-state-of-exception.md",
             "source_sha256": "81dafe80c1e9c35345ce2f610f7f9e9e2e59c4692b7d332c2baa6fa680e53fdf",
+            "body_sha256": "83d1d6a9dc803f423be3d87e67d256b4346e5927cb66a405b5841dd9bcae4624"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/89-powers-during-state-of-exception.md",
+            "source_sha256": "1b27f08bc60b561a73eb188d90b95d92fa167f759eff86f0ec1aff5cfd596fd0",
+            "body_sha256": "7f3c4f01999d951eacbb15e1bfa26a240fa567e4eeae0aad998ec60c88ac49d5"
+          },
+          "hu": {
+            "path": "translation/89-powers-during-state-of-exception.md",
+            "source_sha256": "ccf1710bfcde0ecf674ff500716f1c75aa800060f3a3fb9beb9e2a4aed91c446",
             "body_sha256": "83d1d6a9dc803f423be3d87e67d256b4346e5927cb66a405b5841dd9bcae4624"
           }
         }
@@ -4858,6 +6298,22 @@
           "hu": {
             "path": "translation/90-limitations-and-oversight-during-state-of-exception.md",
             "source_sha256": "533e6813ae83758cb8b69b473ff91e77d6b8e372b99249048c451ffa07512e61",
+            "body_sha256": "dfc98eb97c2ea27a85767f825e2c0f70ca56fd7abef335e246bde73a929fdb4a"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "7cda7a5c18bcfb2262ad30f687eeb861c36a3accb4b58cbe3932e3d48eaa2a3c",
+            "body_sha256": "bc4ef630e6840ce7c231fd0d6891bbe3c84b0e8d127094f32d9eadafc3b15842"
+          },
+          "hu": {
+            "path": "translation/90-limitations-and-oversight-during-state-of-exception.md",
+            "source_sha256": "0c2964fa9d9aa266df99852da5a3c796810003f015c0457c31d2d9763833ea09",
             "body_sha256": "dfc98eb97c2ea27a85767f825e2c0f70ca56fd7abef335e246bde73a929fdb4a"
           }
         }
@@ -4944,6 +6400,22 @@
             "source_sha256": "872fd631ca5ff007ff53a38de954b9fe84c6a146d57e95e8bce99ab3b76260a9",
             "body_sha256": "028e470d2a575e0f09f3c5bbe9de7e782f60ab89099dbaf27834fa6fbd964a88"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/91-termination-of-states-of-exception.md",
+            "source_sha256": "cc0a638db74065e1f4c747f2e83e87d6ee37cbb96f353526804eb3105ea071d8",
+            "body_sha256": "fbd268702ebb3de654728102424c3738c3035bd2ef54c722b1aa16277f9c3258"
+          },
+          "hu": {
+            "path": "translation/91-termination-of-states-of-exception.md",
+            "source_sha256": "0a295c67c5b8ff14ae274bc214ce0fcb60c4d27da7a96e2affa5bde481c364d5",
+            "body_sha256": "028e470d2a575e0f09f3c5bbe9de7e782f60ab89099dbaf27834fa6fbd964a88"
+          }
         }
       ]
     },
@@ -4978,6 +6450,22 @@
           "hu": {
             "path": "translation/92-international-law-domestic-order.md",
             "source_sha256": "c2b4439d673bea48d019be538f78257c5e4305a24d7fe78f50726ea0dc355f31",
+            "body_sha256": "d23ae9a9c1af19441666f33ab9e0c0b449c8e8068829a49a606590aa002dbafb"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/92-international-law-domestic-order.md",
+            "source_sha256": "ab2d7646865f0411e347e3e053eca16840afa85ec2e03001328f2e5be4d97f18",
+            "body_sha256": "08d7f72a2696717898d798558cb99298b15325b4fa2290de879de8658092bf9e"
+          },
+          "hu": {
+            "path": "translation/92-international-law-domestic-order.md",
+            "source_sha256": "1a65b68c7fa0e548f04f9fd79c846fbf621b887d6be86f2acb8ee601da442c41",
             "body_sha256": "d23ae9a9c1af19441666f33ab9e0c0b449c8e8068829a49a606590aa002dbafb"
           }
         }
@@ -5032,6 +6520,22 @@
             "source_sha256": "363c477b180f9ccdae6a2df21ae3ff9a1f012b3d360d98813272e0c70871ea04",
             "body_sha256": "94c5aec135963c88b7a3943b51f1f481e4a6137c130817cf13e4e25ede91b70a"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/93-international-treaties.md",
+            "source_sha256": "f38ff61466bfa2a18926566e625652b2ea46c9d58b80914bf31951a9c5b55e29",
+            "body_sha256": "e27a8181191d25a54bbc8edeece53f2a89fd72c2210c22b72d4a231682525dbd"
+          },
+          "hu": {
+            "path": "translation/93-international-treaties.md",
+            "source_sha256": "bce168c6a2c5dffff8b20d313db38576cf87c4c9fca0ba139f422183e63e5d74",
+            "body_sha256": "94c5aec135963c88b7a3943b51f1f481e4a6137c130817cf13e4e25ede91b70a"
+          }
         }
       ]
     },
@@ -5068,6 +6572,22 @@
             "source_sha256": "e6551661c65f68e427efcff3be4a0e33cb7caa3b03a1bdba18bbab1e2dd11472",
             "body_sha256": "cb57c256758f61d9b473612b9109c2244368a3811f0cc7d91cc0e46e2d9e6e70"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/94-european-union-membership.md",
+            "source_sha256": "e0efa368ef180b5e8ed9725113b486f1e0a8895df3aacc5d757d5f1695ec472b",
+            "body_sha256": "c0e847fff90c41a19980a10308439b24f37d26067e14fdef7b7d6ae3581a47f9"
+          },
+          "hu": {
+            "path": "translation/94-european-union-membership.md",
+            "source_sha256": "d85943df44bd5b11961c226d71b2b7105599cf26e065de7c59708f4d546595a9",
+            "body_sha256": "cb57c256758f61d9b473612b9109c2244368a3811f0cc7d91cc0e46e2d9e6e70"
+          }
         }
       ]
     },
@@ -5086,6 +6606,22 @@
           "hu": {
             "path": "translation/95-international-cooperation.md",
             "source_sha256": "d05de747dd8d575c830416a918b931a12668494f8b68424aa14ceab4d6131365",
+            "body_sha256": "952e7cf779f4a01a8c8715238973f62d2028f91f27a43ff62892a6eee0315348"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/95-international-cooperation.md",
+            "source_sha256": "0066cba8fe70d367d995f75a5faee2e150ddf745733cc6e28c2934bc7237d70e",
+            "body_sha256": "85f919b3769e8a0eae02f6591d4b332ccbc44bae3d37ff2e3ea16c1ba7f7efe9"
+          },
+          "hu": {
+            "path": "translation/95-international-cooperation.md",
+            "source_sha256": "2f811622ec419999f41bce665cf35f83b1f89cdabd880d190ef8bf081d8ddd3b",
             "body_sha256": "952e7cf779f4a01a8c8715238973f62d2028f91f27a43ff62892a6eee0315348"
           }
         }
@@ -5140,6 +6676,22 @@
             "source_sha256": "a279e793f13700cf49a051b215610f343ea950eb461ff514d16d93460feca5d9",
             "body_sha256": "2323441d76d5de2e9c33441b07c99c5f81cfdbea114010c66d4592817889e0cb"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/96-amendment-procedure.md",
+            "source_sha256": "bfb47afcc6b439855c5e1db3e6d2399ef6330c449a782e364887b3d795e82e26",
+            "body_sha256": "a17212f1307a77ee6c4e539de793b25f237d75a0a6e461cc31fca116f0fa22a5"
+          },
+          "hu": {
+            "path": "translation/96-amendment-procedure.md",
+            "source_sha256": "754d06f41647e262a9c2cdf0340c5e133f648f22007da3f594664c0ac32b20a7",
+            "body_sha256": "2323441d76d5de2e9c33441b07c99c5f81cfdbea114010c66d4592817889e0cb"
+          }
         }
       ]
     },
@@ -5192,6 +6744,22 @@
             "source_sha256": "78547f1d239ce64203e687f9197332c26c05f696cebd7219c7a9cfbd652f707c",
             "body_sha256": "821f692595cad69051d9add8588bce72dbaf550d7d4056498a0bd619bc1dd614"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/97-material-limits-on-amendment.md",
+            "source_sha256": "a1370057c51dd7841abef00806aac7a3f44c2ed6fff50280b7ba09f1ad09f5d1",
+            "body_sha256": "7290b6bf86de3ced07c4424b1f63e6a5712acb731187f5944ac790e48c61117d"
+          },
+          "hu": {
+            "path": "translation/97-material-limits-on-amendment.md",
+            "source_sha256": "ff829377079f23dae10120a744348a2915da425cda97f428383a07d7df3e81eb",
+            "body_sha256": "821f692595cad69051d9add8588bce72dbaf550d7d4056498a0bd619bc1dd614"
+          }
         }
       ]
     },
@@ -5226,6 +6794,22 @@
           "hu": {
             "path": "translation/98-entry-into-force-and-repeal.md",
             "source_sha256": "357c12f47de80ae259253cebbc2569e683fe7668f014d4bd68b09d349a3d0370",
+            "body_sha256": "feaea24381571e36365319c775c03ee556188cde2ce5160d79162781d6964fb6"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/98-entry-into-force-and-repeal.md",
+            "source_sha256": "31ca66d9519fe547c81ae6f4c679d110f7aeb3b03e82f18bb5b33df5dbe696a1",
+            "body_sha256": "567bd643e4c5269f7e5ba10ff57e7050ebe319ba5732e4a6897e22438ce61a05"
+          },
+          "hu": {
+            "path": "translation/98-entry-into-force-and-repeal.md",
+            "source_sha256": "c411b5eed7e72eb696a80fe4886fd4a0f6de11531ab5d9b37db7463a22673d5c",
             "body_sha256": "feaea24381571e36365319c775c03ee556188cde2ce5160d79162781d6964fb6"
           }
         }
@@ -5280,6 +6864,22 @@
             "source_sha256": "c295e9d5a796d218a9c1e7cf34bb2aa7b6fa0468023c8b109aba6bffe151bf36",
             "body_sha256": "39b84296acda9ebfa90a5a8b191f36a8495e21dfc0629aa201e2fda50d5cf9f9"
           }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/99-continuity-of-legislation.md",
+            "source_sha256": "d00265366e180106cf93655d66ff6208fd60f9df3dea53e74355cbd2eb458c6b",
+            "body_sha256": "3583ec9d9aa2f229c0ff4123218656b35a73cdb1060cf1935f930c387b5a035c"
+          },
+          "hu": {
+            "path": "translation/99-continuity-of-legislation.md",
+            "source_sha256": "098a7277729578bdae1d359f7c8660080897c19300b5e5f474b331df77a803e9",
+            "body_sha256": "39b84296acda9ebfa90a5a8b191f36a8495e21dfc0629aa201e2fda50d5cf9f9"
+          }
         }
       ]
     },
@@ -5314,6 +6914,22 @@
           "hu": {
             "path": "translation/100-continuity-of-institutions.md",
             "source_sha256": "d6db0647be3fa345618cfb7bde0cd0951813230aeeeaf358d75dd54a73c855a2",
+            "body_sha256": "bf5e194fb90990e771e88bb54c2964802111110b4772519b6823034c11dc0fea"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/100-continuity-of-institutions.md",
+            "source_sha256": "3f15d593d47a605d6edf25ced4fd2e6946b4c781b3539f05872fc05198e73c7a",
+            "body_sha256": "075fa90a729a0ded3f2b545c92c92afd56ebde5ab7b2a16816c7a0f286a2a742"
+          },
+          "hu": {
+            "path": "translation/100-continuity-of-institutions.md",
+            "source_sha256": "99e9e8473b0b63cf727f7ba046de131d876dbfc07e8ee80cea0c85232bf25e38",
             "body_sha256": "bf5e194fb90990e771e88bb54c2964802111110b4772519b6823034c11dc0fea"
           }
         }
@@ -5366,6 +6982,22 @@
           "hu": {
             "path": "translation/101-transitional-measures.md",
             "source_sha256": "7a3b2e7bda29a06dfb73509ce29280aac5c3f05a7312b225459a5868829ae7e3",
+            "body_sha256": "853b534a6c7a8a182922e007967b599bc53d64e17d03679d7687aecca60040b7"
+          }
+        },
+        {
+          "recorded_at": "2026-11-17T23:31:22+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Claude Fable 5.2 (model-assisted; not native legal proofreading)",
+          "note": "November 2026 source reading: primary_sources frontmatter only. Each cited foreign provision was read against the draft article in the offline Constitute corpus; wrong, duplicate and over-broad entries repaired; top-ranked and previously uncited peers added. No body text changed.",
+          "en": {
+            "path": "articles/101-transitional-measures.md",
+            "source_sha256": "8a999cad09283d39b0b205890504d4a51ab3e01d6b15ffae0c7721f2f1f44218",
+            "body_sha256": "a97aa4f80cf59b3cbc9de9eebd2a0ae9777e21c8f228fff9cc73cdadf15d16e0"
+          },
+          "hu": {
+            "path": "translation/101-transitional-measures.md",
+            "source_sha256": "63964929c89fea64ee9c53ed3e2f92878f48ef38e370f116b97939793574c28a",
             "body_sha256": "853b534a6c7a8a182922e007967b599bc53d64e17d03679d7687aecca60040b7"
           }
         }

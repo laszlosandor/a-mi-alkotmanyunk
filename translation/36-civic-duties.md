@@ -4,14 +4,23 @@ title: Fundamental duties
 part: IV — Duties and Citizenship
 primary_sources:
   - country: IT
-    article: 52-54
-    why: balanced articulation of duties
+    article: "52-54"
+    why: "balanced articulation of duties"
   - country: PL
-    article: 82-86
-    why: loyalty, defence, taxes, environment in compact form
-  - country: PL
-    article: "82, 83"
-    why: "loyalty is the citizen's duty; everyone observes the law"
+    article: "83, 84, 85"
+    why: "everyone observes the law; public duties and taxes as specified by statute; the duty to defend the homeland"
+  - country: FI
+    article: "127"
+    why: "every citizen is obliged to take part in national defence, as provided by an Act"
+  - country: DK
+    article: "43, 81"
+    why: "no tax except by statute; every man able to bear arms contributes to the defence of his country"
+  - country: SI
+    article: "123"
+    why: "participation in national defence is compulsory as provided by law; conscientious objection"
+  - country: AT
+    article: "9a"
+    why: "comprehensive national defence; compulsory service with a civilian alternative"
 hungarian_baseline_used: full
 durability: MILSERV 69% EUw; ability-to-pay framing understated by coding (HU=96 is that framing); BUILDSOC residue dropped (topic 16)
 references_articles: []

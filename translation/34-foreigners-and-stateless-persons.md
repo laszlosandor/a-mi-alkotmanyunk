@@ -3,12 +3,21 @@ article: 34
 title: Foreigners and stateless persons
 part: IV — Duties and Citizenship
 primary_sources:
-  - country: DE
-    article: "16a"
-    why: "asylum background for the Article 35 cross-reference, not a source for a general residence right"
   - country: ES
-    article: 13
-    why: foreigners enjoy public freedoms under treaty and law
+    article: "13"
+    why: "foreigners enjoy public freedoms under treaty and law"
+  - country: SK
+    article: "52"
+    why: "foreigners enjoy the basic rights and freedoms unless these are expressly granted to citizens only"
+  - country: SI
+    article: "13"
+    why: "aliens enjoy all guaranteed rights except those the Constitution or law reserves to citizens"
+  - country: EE
+    article: "9"
+    why: "rights, freedoms and duties are equal for citizens, citizens of foreign states and stateless persons"
+  - country: EU CFR
+    article: "19(1)"
+    why: "collective expulsions are prohibited"
 hungarian_baseline_used: partial
 durability: protective default Mainstream; collective-expulsion ban is the ECHR P4-4 floor (topic 02)
 references_articles: []

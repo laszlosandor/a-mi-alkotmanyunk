@@ -31,19 +31,27 @@ const CONSTITUTE = (slug: string) =>
 export const SOURCE_URLS: Record<string, string> = {
   AT: CONSTITUTE('Austria_2013'),
   BE: CONSTITUTE('Belgium_2025'),
+  BG: CONSTITUTE('Bulgaria_2015'),
   CH: CONSTITUTE('Switzerland_2014'),
+  CY: CONSTITUTE('Cyprus_2013'),
   CZ: CONSTITUTE('Czech_Republic_2013'),
   DE: CONSTITUTE('German_Federal_Republic_2014'),
+  DK: CONSTITUTE('Denmark_1953'),
   EE: CONSTITUTE('Estonia_2015'),
   ES: CONSTITUTE('Spain_2011'),
   FI: CONSTITUTE('Finland_2018'),
   FR: CONSTITUTE('France_2024'),
   GR: CONSTITUTE('Greece_2019'),
   HR: CONSTITUTE('Croatia_2013'),
+  HU: CONSTITUTE('Hungary_2016'),
   IE: CONSTITUTE('Ireland_2019'),
   IT: CONSTITUTE('Italy_2020'),
   JP: CONSTITUTE('Japan_1946'),
   LT: CONSTITUTE('Lithuania_2022'),
+  // Constitute still carries the 2009 text; the 2023 constitution renumbered every article.
+  LU: 'https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701',
+  LV: CONSTITUTE('Latvia_2018'),
+  MT: CONSTITUTE('Malta_2016'),
   NL: CONSTITUTE('Netherlands_2008'),
   NO: CONSTITUTE('Norway_2016'),
   PL: CONSTITUTE('Poland_2009'),
@@ -55,11 +63,16 @@ export const SOURCE_URLS: Record<string, string> = {
   ECHR: 'https://www.echr.coe.int/european-convention-on-human-rights',
   'EU CFR': 'https://eur-lex.europa.eu/legal-content/HU/TXT/?uri=CELEX:12012P/TXT',
   'EU GDPR': 'https://eur-lex.europa.eu/eli/reg/2016/679/oj/hun',
+  'EU TFEU': 'https://eur-lex.europa.eu/legal-content/HU/TXT/?uri=CELEX:12016E/TXT',
+  ICCPR: 'https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights',
 };
 
 /** Reader-facing names for the source codes used in article frontmatter. */
 export const SOURCE_NAMES: Record<string, { hu: string; en: string }> = {
   AT: { hu: 'Ausztria', en: 'Austria' }, BE: { hu: 'Belgium', en: 'Belgium' },
+  BG: { hu: 'Bulgária', en: 'Bulgaria' }, CY: { hu: 'Ciprus', en: 'Cyprus' },
+  DK: { hu: 'Dánia', en: 'Denmark' }, LU: { hu: 'Luxemburg', en: 'Luxembourg' },
+  LV: { hu: 'Lettország', en: 'Latvia' }, MT: { hu: 'Málta', en: 'Malta' },
   CH: { hu: 'Svájc', en: 'Switzerland' }, CZ: { hu: 'Csehország', en: 'Czech Republic' },
   DE: { hu: 'Németország', en: 'Germany' }, EE: { hu: 'Észtország', en: 'Estonia' },
   ES: { hu: 'Spanyolország', en: 'Spain' }, FI: { hu: 'Finnország', en: 'Finland' },
@@ -75,4 +88,5 @@ export const SOURCE_NAMES: Record<string, { hu: string; en: string }> = {
   ICCPR: { hu: 'Polgári és Politikai Jogok Nemzetközi Egyezségokmánya', en: 'ICCPR' },
   'EU CFR': { hu: 'az Európai Unió Alapjogi Chartája', en: 'EU Charter of Fundamental Rights' },
   'EU GDPR': { hu: 'az Európai Unió adatvédelmi rendelete', en: 'EU GDPR' },
+  'EU TFEU': { hu: 'az Európai Unió működéséről szóló szerződés', en: 'Treaty on the Functioning of the EU' },
 };

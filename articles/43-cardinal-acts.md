@@ -4,14 +4,26 @@ title: Cardinal Acts
 part: V — The National Assembly
 primary_sources:
   - country: ES
-    article: 81
-    why: organic-law concept with a closed catalogue reserved by the Constitution itself
-  - country: DE
-    article: 79
-    why: distinction between ordinary and constitutional legislation; bounded supermajority entrenchment
+    article: "81"
+    why: "organic-law concept with a closed catalogue reserved by the Constitution itself"
   - country: HU
-    article: T (2011 Fundamental Law)
-    why: cardinal-Act concept retained per hungarian-baseline §6e, but narrowed to a closed list
+    article: "T (2011 Fundamental Law)"
+    why: "cardinal-Act concept retained per hungarian-baseline §6e, but narrowed to a closed list"
+  - country: SI
+    article: "80"
+    why: "the electoral system is regulated by a law passed by two-thirds of all deputies"
+  - country: AT
+    article: "44"
+    why: "constitutional laws and provisions need two-thirds with half the members present and are expressly designated"
+  - country: EE
+    article: "104"
+    why: "a closed list of laws that may be passed and amended only by a majority of the membership"
+  - country: FR
+    article: "46"
+    why: "organic laws are those the Constitution so designates, passed by a special procedure"
+  - country: LT
+    article: "69"
+    why: "constitutional laws are adopted by more than half of all the members and amended by three-fifths"
 hungarian_baseline_used: partial
 durability: SPECLEG_1 29% EUw durable (net +26, zero removals); the closed list itself uncodeable — rests on the Hungarian abuse record (topics 04/05)
 references_articles: [38, 41, 69, 76, 81, 85, 86, 88, 89, 90, 91, 94]

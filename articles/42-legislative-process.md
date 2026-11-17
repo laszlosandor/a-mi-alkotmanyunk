@@ -4,11 +4,26 @@ title: Legislative process
 part: V — The National Assembly
 primary_sources:
   - country: DE
-    article: 76-82
-    why: structured process with executive and legislative initiative
+    article: "76, 77, 82"
+    why: "initiative, adoption, certification and promulgation of laws"
   - country: ES
-    article: 87-91
-    why: clear initiative, procedure, and promulgation
+    article: "87-91"
+    why: "clear initiative, procedure, and promulgation"
+  - country: IE
+    article: "25, 26"
+    why: "the President signs and promulgates a Bill within days, and may first refer it to the Supreme Court"
+  - country: FI
+    article: "77, 78, 79"
+    why: "the President confirms an Act within three months and may seek a Supreme Court statement; an Act readopted enters into force without confirmation"
+  - country: PL
+    article: "122"
+    why: "the President signs within twenty-one days, and may first refer the bill to the Constitutional Tribunal or return it with reasons"
+  - country: SK
+    article: "87"
+    why: "initiative of committees, members and the Government; a returned law that is passed again is promulgated even without the President's signature"
+  - country: LT
+    article: "71, 72"
+    why: "the President signs or returns a law within ten days; if neither, the Speaker signs and promulgates it"
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: [43, 68, 78]

@@ -4,14 +4,26 @@ title: Freedom of movement and residence
 part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
-    article: 11
-    why: internal movement and residence; extension beyond German citizens is a drafting choice
+    article: "11"
+    why: "internal movement and residence; extension beyond German citizens is a drafting choice"
   - country: PL
-    article: 52
-    why: freedom of movement plus right to leave and return
+    article: "52"
+    why: "freedom of movement plus right to leave and return"
   - country: ECHR
-    article: Protocol 4 Articles 2, 3(2)
-    why: everyone may leave; citizens may not be deprived of entry
+    article: "Protocol 4 Articles 2, 3(2)"
+    why: "everyone may leave; citizens may not be deprived of entry"
+  - country: FI
+    article: "9"
+    why: "freedom of movement and residence; right to leave the country; citizens may not be prevented from entering"
+  - country: SI
+    article: "32"
+    why: "freedom of movement and choice of residence; right to leave and to return"
+  - country: SE
+    article: "IG 2:8"
+    why: "freedom of movement within the Realm and freedom to depart"
+  - country: MT
+    article: "44"
+    why: "protection of freedom of movement"
 hungarian_baseline_used: full
 durability: Mainstream movement and residence framework (topic 02); exit and entry safeguards follow ECHR Protocol 4
 references_articles: [24]

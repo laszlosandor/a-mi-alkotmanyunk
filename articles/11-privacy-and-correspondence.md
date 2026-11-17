@@ -4,14 +4,26 @@ title: Privacy of person, home, and communications
 part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
-    article: 10, 13
-    why: secrecy of correspondence; inviolability of the home
+    article: "10, 13"
+    why: "secrecy of correspondence; inviolability of the home"
   - country: FI
-    article: 10
-    why: integrated treatment of privacy, communications, and the home
+    article: "10"
+    why: "integrated treatment of privacy, communications, and the home"
   - country: PT
     article: "26(1)"
     why: "good name and reputation among the personal rights"
+  - country: DK
+    article: "72"
+    why: "the dwelling is inviolable; search, seizure and examination of correspondence need a judicial order unless a statute provides an exception"
+  - country: SI
+    article: "35, 36, 37"
+    why: "privacy and personality rights; inviolability of dwellings; privacy of correspondence, limited only by court order"
+  - country: SK
+    article: "19, 21, 22"
+    why: "protection of dignity, honour and private and family life; inviolability of the home; secrecy of communications"
+  - country: MT
+    article: "38"
+    why: "protection for the privacy of home and property"
 hungarian_baseline_used: full
 durability: PRIVACY 84% EUw anchor-grade (topic 02)
 references_articles: []

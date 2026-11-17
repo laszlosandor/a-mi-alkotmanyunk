@@ -15,35 +15,41 @@ hand.*
 
 | Source | Cited by (articles) | Count |
 |--------|---------------------|------:|
-| Germany (DE) | Preamble, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, … | 83 |
-| Spain (ES) | 1, 5, 100, 101, 12, 18, 24, 27, 31, 34, 38, 42, … | 36 |
-| Poland (PL) | Preamble, 2, 3, 4, 6, 100, 101, 16, 17, 24, 25, 26, … | 35 |
-| Portugal (PT) | 9, 101, 11, 12, 12, 16, 16, 22, 25, 26, 28, 30, … | 30 |
-| Italy (IT) | 19, 20, 26, 26, 27, 35, 36, 39, 41, 48, 49, 50, … | 25 |
-| Hungary (1949/1989 and 2011 baselines) (HU) | 16, 19, 20, 21, 23, 24, 25, 27, 28, 43, 53, 66, … | 15 |
-| Finland (FI) | 5, 7, 8, 10, 11, 15, 25, 26, 28, 30, 30, 48, … | 14 |
+| Germany (DE) | Preamble, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, … | 87 |
+| Slovenia (SI) | 2, 5, 10, 11, 12, 13, 14, 16, 17, 19, 20, 21, … | 64 |
+| Poland (PL) | Preamble, 2, 3, 4, 6, 7, 100, 101, 16, 17, 23, 24, … | 61 |
+| Finland (FI) | 3, 5, 6, 7, 8, 9, 10, 11, 14, 15, 17, 18, … | 57 |
+| Slovakia (SK) | 1, 2, 3, 4, 6, 7, 10, 100, 11, 13, 14, 16, … | 47 |
+| Austria (AT) | 1, 4, 5, 8, 9, 31, 36, 38, 39, 40, 41, 43, … | 45 |
+| Spain (ES) | 1, 5, 100, 101, 12, 15, 18, 24, 27, 31, 34, 38, … | 44 |
+| Ireland (IE) | 1, 5, 8, 9, 10, 13, 16, 18, 21, 22, 24, 25, … | 39 |
+| Denmark (DK) | 8, 10, 11, 13, 14, 15, 16, 18, 19, 22, 25, 27, … | 38 |
+| Hungary (1949/1989 and 2011 baselines) (HU) | 12, 16, 19, 20, 21, 23, 24, 25, 27, 28, 43, 48, … | 36 |
+| Portugal (PT) | 9, 11, 12, 12, 14, 16, 16, 22, 25, 26, 28, 30, … | 34 |
+| Italy (IT) | 15, 19, 20, 26, 27, 35, 36, 39, 41, 48, 49, 50, … | 30 |
+| Latvia (LV) | 1, 2, 4, 7, 8, 13, 15, 16, 23, 24, 25, 26, … | 30 |
+| Malta (MT) | 1, 4, 5, 8, 10, 11, 15, 17, 18, 20, 24, 25, … | 27 |
+| Sweden (SE) | 2, 9, 14, 17, 18, 24, 33, 39, 44, 46, 46, 53, … | 27 |
+| Estonia (EE) | Preamble, 1, 6, 10, 24, 29, 33, 34, 43, 44, 48, 49, … | 25 |
+| Luxembourg (LU) | 1, 7, 12, 19, 24, 24, 26, 28, 32, 63, 71, 78, … | 15 |
+| Lithuania (LT) | 3, 19, 42, 43, 66, 67, 69, 70, 78, 82, 91 | 11 |
+| Bulgaria (BG) | 2, 3, 24, 54, 63, 64, 65, 67, 93 | 9 |
+| EU Charter of Fundamental Rights (EU CFR) | 12, 21, 23, 24, 27, 31, 34, 35, 85 | 9 |
+| Netherlands (NL) | 13, 18, 20, 26, 28, 56, 87, 93, 95 | 9 |
+| Czech Republic (CZ) | Preamble, 51, 68, 70, 82, 88, 93, 97 | 8 |
+| France (FR) | 4, 32, 43, 46, 74, 89, 90, 97 | 8 |
+| Greece (GR) | 12, 48, 54, 74, 85, 86, 88, 97 | 8 |
 | Switzerland (CH) | 12, 18, 24, 28, 46, 77 | 6 |
-| Estonia (EE) | Preamble, 1, 10, 24, 44, 86 | 6 |
-| EU Charter of Fundamental Rights (EU CFR) | 21, 23, 23, 24, 27, 31 | 6 |
-| Austria (AT) | 58, 72, 78, 81, 83 | 5 |
 | European Convention on Human Rights (ECHR) | 17, 20, 21, 24 | 4 |
-| Ireland (IE) | 48, 76, 77, 96 | 4 |
-| Netherlands (NL) | 13, 18, 20, 56 | 4 |
-| Sweden (SE) | 14, 18, 46, 60 | 4 |
-| Slovenia (SI) | 10, 26, 72, 82 | 4 |
-| Slovakia (SK) | 1, 10, 19, 71 | 4 |
-| Belgium (BE) | 30, 58 | 2 |
-| Czech Republic (CZ) | Preamble, 88 | 2 |
-| France (FR) | 4, 32 | 2 |
-| Greece (GR) | 54, 74 | 2 |
+| Croatia (HR) | 44, 65, 67, 86 | 4 |
+| Belgium (BE) | 30, 57, 58 | 3 |
+| CY (CY) | 9, 20, 21 | 3 |
 | International Covenant on Civil and Political Rights (ICCPR) | 9, 24 | 2 |
-| Lithuania (LT) | 19, 82 | 2 |
+| Romania (RO) | 83, 97 | 2 |
 | EU General Data Protection Regulation (EU GDPR) | 85 | 1 |
 | Treaty on the Functioning of the European Union (EU TFEU) | 82 | 1 |
-| Croatia (HR) | 44 | 1 |
 | Japan (JP) | 73 | 1 |
 | Norway (NO) | 25 | 1 |
-| Romania (RO) | 83 | 1 |
 
 ## Weighting methodology (summary)
 

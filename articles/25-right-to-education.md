@@ -4,11 +4,11 @@ title: Right to education
 part: III — Social, Economic, and Cultural Rights and Objectives of the State
 primary_sources:
   - country: DE
-    article: 7
-    why: parental rights, school system, religious instruction
+    article: "7"
+    why: "parental rights, school system, religious instruction"
   - country: PT
-    article: 73-77
-    why: comprehensive but not prescriptive
+    article: "73-77"
+    why: "comprehensive but not prescriptive"
   - country: NO
     article: "109"
     why: "equal opportunities to higher education on the basis of qualifications"
@@ -21,6 +21,21 @@ primary_sources:
   - country: HU
     article: "X(2) (2011 Fundamental Law); 70/G (1989 Constitution)"
     why: "the State does not decide questions of scientific truth"
+  - country: IE
+    article: "42"
+    why: "parents are the primary educators; the State provides for free primary education"
+  - country: MT
+    article: "10, 11"
+    why: "primary education is compulsory and free in State schools; capable students may attain the highest grades"
+  - country: DK
+    article: "76"
+    why: "free primary instruction for all children of school age; parents may educate their own children"
+  - country: SI
+    article: "57, 59"
+    why: "compulsory primary education financed from public funds; freedom of science and the arts"
+  - country: LV
+    article: "112"
+    why: "everyone has the right to education; primary and secondary education are free; primary education is compulsory"
 hungarian_baseline_used: full
 durability: EDUCATE 96% EUw anchor-grade, near-immovable (topic 03)
 references_articles: []

@@ -24,8 +24,8 @@ const sourceName = (code: string) => SOURCE_NAMES[code]?.[primary] ?? code;
       <h2>{hu ? 'Lásd még' : 'See also'}</h2>
       <p class="app-note">
         {hu
-          ? 'Más alkotmányok szabályai, amelyekre a cikk kidolgozása hivatkozik. A hivatkozások szó szerinti ellenőrzése folyamatban van; a kattintás a teljes külföldi szöveghez visz, angolul.'
-          : 'Provisions of other constitutions that the drafting of this article points to. Word-for-word verification is in progress; each link opens the full foreign text in English.'}
+          ? 'Más alkotmányok rendelkezései ugyanerről a kérdésről. 2026 novemberében mindegyiket összevetettük a cikk szövegével. A hivatkozás a teljes külföldi szöveghez visz, többnyire angolul.'
+          : 'Provisions of other constitutions on the same question. Each was read against this article in November 2026. A link opens the full foreign text, mostly in English.'}
       </p>
       <ul>
         {unit.sources.map((s) => {

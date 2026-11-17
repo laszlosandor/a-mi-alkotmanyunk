@@ -4,14 +4,42 @@ title: Initiative and procedure for amendment
 part: XVI — Amendment of the Constitution
 primary_sources:
   - country: DE
-    article: 79(1)-(2)
-    why: clear procedure with super-majority; coupling to eternity clause
+    article: "79(1)-(2)"
+    why: "clear procedure with super-majority; coupling to eternity clause"
   - country: ES
-    article: 167-168
-    why: tiered procedures (selective referendum for core or total revision)
+    article: "167-168"
+    why: "tiered procedures (selective referendum for core or total revision)"
   - country: IE
-    article: 46-47
-    why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
+    article: "46-47"
+    why: "mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file"
+  - country: AT
+    article: "44"
+    why: "two-thirds majority; a total revision is submitted to referendum, a partial one if a third of the members demand it"
+  - country: DK
+    article: "88"
+    why: "a new election, a second passage and a referendum won by a majority amounting to forty per cent of the electorate"
+  - country: FI
+    article: "73"
+    why: "a proposal is left in abeyance until after elections and then adopted by two-thirds"
+  - country: SE
+    article: "IG 8:14-16"
+    why: "two identical decisions with an election between them; referendum on the motion of one-tenth and the vote of one-third"
+  - country: MT
+    article: "66"
+    why: "listed provisions amended only by two-thirds, some also by referendum"
+  - country: LU
+    article: "131 (2023 text)"
+    why: "two successive votes at least three months apart, by two-thirds; a referendum may replace the second vote"
+    url: "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701"
+  - country: LV
+    article: "76, 77"
+    why: "two-thirds in three readings; the core articles amended only by referendum"
+  - country: EE
+    article: "161, 162"
+    why: "no amendment during a state of emergency or war; chapters I and XV amended only by referendum"
+  - country: HU
+    article: "S, 24 (2011 Fundamental Law)"
+    why: "amendment by two-thirds of the members; the Constitutional Court may review the procedure of an amendment"
 hungarian_baseline_used: partial
 durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
 references_articles: [38, 42, 43, 88, 97]

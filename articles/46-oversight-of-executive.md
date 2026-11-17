@@ -4,11 +4,11 @@ title: Oversight and accountability of the executive
 part: V — The National Assembly
 primary_sources:
   - country: DE
-    article: 43, 67, 68
-    why: questioning, no-confidence, confidence vote
+    article: "43, 67, 68"
+    why: "questioning, no-confidence, confidence vote"
   - country: ES
-    article: 108-114
-    why: well-organized accountability mechanisms
+    article: "108-114"
+    why: "well-organized accountability mechanisms"
   - country: SE
     article: "IG 4:8"
     why: "each committee follows up and evaluates decisions of the Riksdag"
@@ -18,6 +18,24 @@ primary_sources:
   - country: CH
     article: "170"
     why: "federal measures are evaluated with regard to their effectiveness"
+  - country: FR
+    article: "24, 47-2"
+    why: "Parliament evaluates public policies; the Court of Accounts assists Parliament in that evaluation"
+  - country: DK
+    article: "53"
+    why: "a member may, with the consent of the Folketing, raise any public matter and request statements from ministers"
+  - country: FI
+    article: "43, 44, 47"
+    why: "interpellations by twenty Representatives; Government statements; Parliament's right to receive information"
+  - country: SE
+    article: "IG 13:1, 13:5"
+    why: "the Committee on the Constitution examines ministers' performance; interpellations and questions to ministers"
+  - country: MT
+    article: "79"
+    why: "the Cabinet is collectively responsible to Parliament"
+  - country: AT
+    article: "52"
+    why: "the National Council examines the conduct of the Government and questions its members"
 hungarian_baseline_used: partial
 durability: government accountability cluster EU-concentrated and durable (dismissable 88%, no-confidence 80%, interpellation 80% EUw) (topics 04/05)
 references_articles: []

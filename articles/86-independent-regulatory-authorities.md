@@ -7,11 +7,30 @@ primary_sources:
     article: "39"
     why: "independent media-regulation model; extension to other regulatory fields and the draft composition rule are adaptations"
   - country: DE
-    article: "93(2) (as amended 2024)"
-    why: "if one electoral body fails to elect a Constitutional Court judge in time, the other may; the draft adapts the idea to a single chamber"
+    article: "93(2)–(3) (as amended 2024)"
+    why: "if one electoral body fails to elect a judge in time the other may; judges stay in office until a successor is appointed; the draft adapts both to a single chamber"
+    url: "https://www.gesetze-im-internet.de/gg/art_93.html"
   - country: EE
     article: "79"
     why: "election passes to a wider electoral body when the Riigikogu cannot elect the President"
+  - country: GR
+    article: "101A"
+    why: "independent authorities with fixed tenure and personal and functional independence, chosen by a parliamentary supermajority"
+  - country: AT
+    article: "20"
+    why: "bodies may be exempted by law from instructions for regulatory, supervisory and media functions, with proper oversight"
+  - country: HU
+    article: "23 (2011 Fundamental Law)"
+    why: "autonomous regulatory organs are established by cardinal Act"
+  - country: SE
+    article: "IG 12:2"
+    why: "no public authority, the Riksdag included, may determine how an administrative authority decides a particular case"
+  - country: MT
+    article: "118, 119"
+    why: "a Broadcasting Authority whose members are independent of direction"
+  - country: HR
+    article: "122"
+    why: "the term of a Constitutional Court judge is extended, for at most six months, until a successor takes office"
 hungarian_baseline_used: partial
 durability: MEDCOM 16% EUw below-bar but durable where adopted; kept permissive with an anti-capture composition rule, deliberate (topics 14/16)
 references_articles: []

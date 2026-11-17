@@ -7,11 +7,23 @@ primary_sources:
     article: "2"
     why: "symbols, language and motto; the capital is supplied by the other cited models"
   - country: DE
-    article: 22
-    why: short, factual treatment of capital and flag
+    article: "22"
+    why: "short, factual treatment of capital and flag"
   - country: PL
-    article: 28-29
-    why: emblem, colours, anthem, capital in parallel articles
+    article: "28-29"
+    why: "emblem, colours, anthem, capital in parallel articles"
+  - country: MT
+    article: "3, 4"
+    why: "the national flag and the national anthem"
+  - country: LV
+    article: "4"
+    why: "the official language and the national flag"
+  - country: SK
+    article: "8, 9, 10"
+    why: "state symbols and the capital"
+  - country: AT
+    article: "5, 8a"
+    why: "the federal capital; the colours, flag and coat of arms"
 hungarian_baseline_used: full
 durability: state symbols the most within-system-durable pattern (never repealed in a living system); holidays uncoded (topic 16)
 references_articles: []

@@ -4,11 +4,26 @@ title: Freedom of thought, conscience, and religion
 part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
-    article: 4
-    why: classic formulation; separation of religion from coercion
+    article: "4"
+    why: "classic formulation; separation of religion from coercion"
   - country: NL
-    article: 6
-    why: parallel treatment of religious and non-religious convictions
+    article: "6"
+    why: "parallel treatment of religious and non-religious convictions"
+  - country: SI
+    article: "7, 41"
+    why: "the State and religious communities are separate and the communities have equal rights; freedom of conscience"
+  - country: SK
+    article: "24"
+    why: "freedom of thought, conscience and religion; churches administer their own affairs"
+  - country: LV
+    article: "99"
+    why: "freedom of thought, conscience and religion; the church is separate from the State"
+  - country: IE
+    article: "44.2"
+    why: "freedom of conscience and free profession of religion; the State endows no religion"
+  - country: DK
+    article: "67"
+    why: "citizens may form congregations for worship according to their convictions"
 hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
 references_articles: [24]

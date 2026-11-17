@@ -4,11 +4,29 @@ title: Removal and incapacity of the President
 part: VI — The President of the Republic
 primary_sources:
   - country: DE
-    article: 61
-    why: high threshold for impeachment via Constitutional Court
+    article: "61"
+    why: "high threshold for impeachment via Constitutional Court"
   - country: IT
-    article: 90
-    why: criminal liability only for treason or against the Constitution
+    article: "90"
+    why: "criminal liability only for treason or against the Constitution"
+  - country: HU
+    article: "13 (2011 Fundamental Law)"
+    why: "impeachment initiated by two-thirds of the members and decided by the Constitutional Court"
+  - country: IE
+    article: "12"
+    why: "permanent incapacity established by the Supreme Court; impeachment for stated misbehaviour by two-thirds"
+  - country: SI
+    article: "109"
+    why: "impeachment before the Constitutional Court, which decides by two-thirds of all its judges"
+  - country: SK
+    article: "107"
+    why: "prosecution for wilful breach of the Constitution or treason, initiated by three-fifths and decided by the Constitutional Court"
+  - country: PL
+    article: "131, 145"
+    why: "the Constitutional Tribunal determines incapacity; indictment by a two-thirds resolution"
+  - country: AT
+    article: "142"
+    why: "the Constitutional Court pronounces on suits against the President for contravention of the Constitution"
 hungarian_baseline_used: partial
 durability: CC-tried removal matches the durable EU-republic model cell-for-cell (zero peer removals, net +10) (topic 06)
 references_articles: [49]

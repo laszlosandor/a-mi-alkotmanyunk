@@ -4,20 +4,29 @@ title: Powers and duties of the Government
 part: VII — The Government
 primary_sources:
   - country: DE
-    article: 80
-    why: regulatory authority delegated by law
+    article: "80"
+    why: "regulations only on a statutory authorisation that states their content, purpose and scope"
   - country: ES
-    article: 97
-    why: direction of domestic and foreign policy and administration
-  - country: DE
-    article: "80(1)"
-    why: "the authorising law specifies the content, purpose and scope of the regulation-making power"
+    article: "97"
+    why: "direction of domestic and foreign policy and administration"
   - country: BE
     article: "108"
     why: "regulations may never suspend the laws or dispense from their execution"
   - country: AT
     article: "18"
     why: "the entire public administration is based on law"
+  - country: FI
+    article: "80"
+    why: "decrees only on authorisation in the Constitution or an Act; the rights and obligations of individuals are governed by Acts"
+  - country: PL
+    article: "92"
+    why: "regulations are issued on a specific statutory authorisation that defines the organ, the scope and the guidelines"
+  - country: SK
+    article: "120"
+    why: "the Government may issue regulations to implement a law and within its limits"
+  - country: SI
+    article: "153"
+    why: "regulations must conform to the Constitution and to laws"
 hungarian_baseline_used: full
 durability: coded government regulation Defensible minority (38% EUw, HU's own coding) (topic 06)
 references_articles: [87, 88]

@@ -4,11 +4,14 @@ title: Continuity of institutions and officeholders
 part: XVII — Final and Transitional Provisions
 primary_sources:
   - country: ES
-    article: Transitional Provision 8
-    why: continuity of sitting chambers and government; the general incumbent guarantee is an adaptation
+    article: "Transitional Provision 8"
+    why: "continuity of sitting chambers and government; the general incumbent guarantee is an adaptation"
   - country: PL
-    article: 238(1)
-    why: existing constitutional officeholders complete their terms under the prior term rules
+    article: "238(1)"
+    why: "existing constitutional officeholders complete their terms under the prior term rules"
+  - country: SK
+    article: "154"
+    why: "the existing Assembly, Government, President and courts continue as bodies under the Constitution"
 hungarian_baseline_used: partial
 durability: officeholder bridging uncoded; continuity-over-renewal chosen deliberately (topic 15)
 references_articles: []

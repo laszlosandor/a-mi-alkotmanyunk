@@ -4,11 +4,20 @@ title: Limitations and oversight during a state of exception
 part: XIV — National Defence and Emergency Powers
 primary_sources:
   - country: DE
-    article: 115g
-    why: Constitutional Court continues to function
+    article: "115g"
+    why: "Constitutional Court continues to function"
   - country: PT
-    article: 19
-    why: limits on exceptional powers and preservation of courts; automatic five-day review is a Hungarian adaptation
+    article: "19"
+    why: "limits on exceptional powers and preservation of courts; automatic five-day review is a Hungarian adaptation"
+  - country: SK
+    article: "129"
+    why: "the Constitutional Court decides whether a declared state of emergency conformed to the Constitution"
+  - country: FR
+    article: "16"
+    why: "the Constitutional Council reviews the conditions after thirty days on referral, and of its own motion after sixty"
+  - country: ES
+    article: "116"
+    why: "the functioning of the constitutional powers may not be interrupted; the Government and its agents remain liable"
 hungarian_baseline_used: partial
 durability: judicial review during emergency uncoded — deliberately ahead of the pool (topic 10)
 references_articles: []
