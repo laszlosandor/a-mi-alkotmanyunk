@@ -15,7 +15,7 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-11-13)
+## Project status (as of 2026-11-17)
 
 - **Milestone:** a media discussion release; no deadline. László Sándor has
   final editorial authority. English is the initial baseline; Hungarian-only
@@ -43,6 +43,17 @@ scaffolding first; do not improvise.
   and objectives of the State. Three gates apply to any text change: a peer
   anchor, the evidence standard, and likelihood of the failure addressed. No
   article is ever renumbered: public URLs are keyed to article numbers.
+- **Sources, alignment, evidence (17 November 2026, branch `round-2026-11b`):**
+  every cited foreign provision was read beside its article and the lists were
+  repaired and widened to all 26 EU peers (`research/reviews/source-resolution-2026-11.md`;
+  `scripts/peer_corpus.py read`). Alignment is measured in both directions on
+  the CCP questionnaire (`scripts/peer_alignment.py`,
+  `research/reviews/peer-alignment-2026-11.md`, with the draft's coding in
+  `draft-ccp-coding-2026-11.csv`); the October corpus-alignment report is
+  superseded. `research/reviews/empirical-alignment-2026-11.md` grades the
+  evidence behind the main choices. Feature counts cannot show whether
+  safeguards work: the 2011 text scores like the draft. Claim evidence only
+  where that review grades it.
 - **Numbering:** current articles, translations, scaffolding, masters, companion
   and prompts use 1–101. Historical research/reviews/decisions keep their original
   numbering: pre-consolidation 42a became 43 and old 43–100 became 44–101.

@@ -1,6 +1,6 @@
 # HANDOFF
 
-Current state and next actions, updated **2026-11-12**. Historical records live
+Current state and next actions, updated **2026-11-17**. Historical records live
 in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS.md).
 
 ## Release state
@@ -68,39 +68,90 @@ output.
   service binding + `NODE_VERSION=24` + `PUBLIC_FEEDBACK_ENABLED=true` wired on
   `a-mi-alkotmanyunk` via `workers/feedback/scripts/provision.mjs`.
 
-## November 2026 round — on branch `round-2026-11`, awaiting owner review
+## November 2026 round — merged and live
 
-Not merged, not pushed, not deployed. Live changes made on Cloudflare only:
-`www` redirects to the apex (zone redirect rule; the `www` record is an
-originless placeholder) and HSTS is at one week.
+Merged to `main` and pushed on 13 November. Since 16 November the domain is
+served by the Worker `ami-alkotmanyunk-site`; the Pages project stays behind
+the route as a fallback (`site/README.md`). `www` redirects to the apex and
+HSTS is at one week.
 
 - Audit: `research/reviews/round-audit-2026-11-09.md`. Owner rulings of
   10 November and what was drafted: `research/DECISIONS.md`, entry 2026-11-11.
-- Text: 43 paired article drafts (restorations, budget dissolution, devolution
-  for stalled appointments in Article 86, shorter 42/47/48/54/57/91, Part III
-  as rights and objectives of the State, immunity at two thirds). Hungarian
-  offices and "állam" are lower-case. All eleven checker layers clean.
-- Auxiliary pages are Markdown in `tartalom/` (Hungarian file names); the
-  root `CONTRIBUTING.md`, `VITAKERDESEK.md`, `SZERKESZTES.md` and
-  `kozertheto-kiadas.md` are gone. `scripts/check-companion-refs.py` guards
-  the companion's citations.
+- Text: 43 paired article drafts. Auxiliary pages are Markdown in `tartalom/`.
 - Site: one shell, quiet full text, article pages with "Lásd még", linked
   references with previews. See `site/ARCHITECTURE.md`.
-- Hosting on Workers is prepared (`site/wrangler.jsonc`, `site/worker/`), not
-  cut over; steps in `site/README.md`.
-- Provenance, first tranche: `research/reviews/source-resolution-2026-11.md`.
+
+## Session of 17 November 2026 — on branch `round-2026-11b`, not merged
+
+Research and source metadata only. No article body changed.
+
+- **Sources read.** Every cited foreign provision was read beside its article
+  (`python3 scripts/peer_corpus.py read 0-101`). 6 entries removed, 16 ranges
+  narrowed, 5 provisions corrected, 6 duplicates merged, 505 entries added
+  after checking each against the corpus. All 26 EU peers are now cited
+  (Denmark 38 units, Malta 27, Ireland 38, Austria 44). Report and limits:
+  `research/reviews/source-resolution-2026-11.md`.
+- **Alignment recomputed in both directions.** `scripts/peer_alignment.py`
+  compares the draft, coded on the CCP questionnaire
+  (`research/reviews/draft-ccp-coding-2026-11.csv`), with the 26 peers. The
+  draft agrees with the weighted peers 68.0%, the median peer with the others
+  67.9%. Report, with seven candidate additions:
+  `research/reviews/peer-alignment-2026-11.md`. The October report is marked
+  superseded.
+- **Evidence checked.** `research/reviews/empirical-alignment-2026-11.md`
+  grades the evidence behind each main choice and corrects two wrong paper
+  numbers in the October synthesis.
+- **Hungarian full read not started.** Tool and plan below.
 
 ## Next actions
 
-1. Owner review of the branch (`git diff main..round-2026-11`), then merge.
-2. Hosting cutover to the Worker after the merge (`site/README.md`).
-3. Provenance, second tranche: read each "found" entry against its draft
-   article and re-rank the sources; then the site label can return to sources.
-4. Native constitutional-law review and Hungarian legal-prose proofreading
+1. **Owner: review and publish the branch.** `git diff main..round-2026-11b`,
+   then `git switch main && git merge --ff-only round-2026-11b && git push`.
+   A push does not deploy yet: from a clean checkout outside any synced folder
+   run `cd site && npm ci && npm run build && npx wrangler deploy` (the build
+   needs the two public variables in `site/.env.production`).
+2. **Owner, once, in the Cloudflare dashboard:** connect the repository to the
+   Worker so that pushes deploy (steps in `site/README.md`).
+3. **Owner rulings on seven candidate additions** (`peer-alignment-2026-11.md`,
+   "Candidates for the owner's ruling"). Recommended: review of treaties before
+   ratification (Article 68), rights of the nationalities (Article 5), loss of
+   mandate and incompatibility (Article 39). To consider: an interpreter and
+   the right to silence (20), limits on child employment (30). Also confirm
+   that the Prime Minister, not the head of state, appoints ministers (55(3)).
+   Draft only after the ruling, under the three gates, with a DECISIONS entry.
+4. **Owner ruling on two lines for the debate page:** the evidence against a
+   high immunity threshold (39(3)) and the cost of excluding budget questions
+   from referendums (77(3)). Both are in `empirical-alignment-2026-11.md`.
+5. **Hungarian full read of all 102 units.**
+   - Reading aid: `python3 scripts/hu_review.py 0-24` prints each English
+     paragraph beside the Hungarian one and flags long sentences and words
+     STYLE-HU asks us to avoid; `--flags` lists only the flags, `--summary`
+     gives one line per unit.
+   - Batches: 0–24, 25–36, 37–59, 60–70, 71–86, 87–101. One commit per batch,
+     `fix(article-NN,…): Hungarian read`.
+   - For each batch: read the pairs; revise for STYLE-HU §2–4; where the 1989
+     Constitution has a counterpart, compare the wording (it is the reference
+     register; the pre-1989 register is only a negative filter). The 1989 text
+     is not in the repository: save Act XX of 1949 as in force in 2011 from
+     njt.hu under the ignored `research/raw/` first.
+   - Keep paragraph markers mirrored, then record the changed pairs with
+     `scripts/bilingual_revisions.py record --article … --reviewer … --note …`,
+     keep `tartalom/kozerthetoen.md` in step, run the three checks and both
+     assemblies.
+   - Where to start, from `hu_review.py --flags`: 8(2) (a 32-word sentence);
+     "amennyiben" in 24(1), 24(4) and 99(1); "illetve" in 42(7) and 51(d);
+     "tekintetében" in 42(4); "állami szervek" in 68(1)(d); "hatályosulnak" in
+     94(2). The flags are few because earlier passes fixed vocabulary. The read
+     itself is about rhythm and idiom, which no script sees.
+6. **Sources, later.** Add Luxembourg's 2023 text and Malta's post-2020 text to
+   the corpus when Constitute carries them; order each article's entries by
+   closeness (they are still in historical order, oldest first).
+7. Raise HSTS to a month, then a year; tighten the report-only CSP; retire the
+   Pages project after the Worker has run quietly.
+8. Native constitutional-law review and Hungarian legal-prose proofreading
    remain scheduled by the owner; retain `hu-vN` statuses until completed.
-5. Raise HSTS to a month, then a year; tighten the report-only CSP.
-6. The Hungarian text was revised article by article where it changed; a full
-   read of all 102 units against the 1989 wording is still to be done.
+9. When a text change alters an answer on the CCP questionnaire, update
+   `draft-ccp-coding-2026-11.csv` and re-run `scripts/peer_alignment.py`.
 
 ## Later milestone / standing constraints
 

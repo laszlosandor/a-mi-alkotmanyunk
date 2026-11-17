@@ -1,5 +1,10 @@
 # Empirical Social Science Synthesis — Reverse-Chronological NBER & Credibility-Revolution Harvest (2020–2026)
 
+> **Read with `empirical-alignment-2026-11.md` (17 November 2026).** Two of the
+> working-paper numbers below are wrong (w31252 should be w31271; w24579 is by
+> Agan, Freedman and Owens), and several papers are cited for more than they
+> show. The clauses this file supports stand on their peer anchors.
+
 **Created:** 2026-10-26  
 **Scope:** Track 3 of `research/RESEARCH-UPDATE-PLAN.md` — Systematic reverse-chronological survey of NBER working groups, Summer Institute sessions, and conference series across **Political Economy (`POL`)**, **Economics of Culture and Institutions (`ECI`)**, **Development of the American Economy (`DAE`)**, **Public Economics (`PE`)**, **Law and Economics (`LE`)**, and **Economics of Crime (`CRI`)**.  
 **Methodological filter:** `research/PLAN.md` §5 (Credibility-Revolution causal identification hierarchy + April 2026 *Nature* meta-science calibration: Brodeur et al., Miske et al., Szászi et al., Tyner et al.).
