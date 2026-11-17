@@ -42,7 +42,8 @@ def load(folder):
         _, front, body = text.split("---", 2)
         number = re.search(r"^article:\s*(.+)$", front, re.M).group(1).strip()
         key = 0 if number == "Preamble" else int(number)
-        status = re.search(r"^(?:translation_status|status):\s*(.+)$", front, re.M)
+        status = (re.search(r"^translation_status:\s*(.+)$", front, re.M)
+                  or re.search(r"^status:\s*(.+)$", front, re.M))
         paragraphs = []          # the files are hard-wrapped: rebuild logical paragraphs
         fresh = True
         for line in body.splitlines():
