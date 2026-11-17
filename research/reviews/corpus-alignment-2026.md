@@ -1,5 +1,10 @@
 # Corpus & Concept Alignment Report — Concept Integration, Sartori Cross-Walk & CCP v5
 
+> **Superseded on 17 November 2026** by `peer-alignment-2026-11.md`. The 47
+> indicators below were all coded as present in the draft, so this report could
+> not show what the draft lacks, and it describes the October text. Kept as a
+> historical record only.
+
 **Generated:** 2026-10-26 via `scripts/compare_constitution_corpus.py`  
 **Methodology:** Concept Integration Lab (`conceptintegration/constitution_comparison` thematic & segment alignment) + Sartori Network (`sartori.network`) cross-ontology mapping + local CCP Characteristics v5 (`ccpcnc_v5.csv`, 2023 in-force cross-section).
 
