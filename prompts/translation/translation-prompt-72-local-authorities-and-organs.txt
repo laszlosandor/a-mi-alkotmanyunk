@@ -91,17 +91,32 @@ title: Local authorities and their organs
 part: X — Local Self-Government
 primary_sources:
   - country: PL
-    article: 164-165
-    why: tiered local government with elected councils
+    article: "164-165"
+    why: "tiered local government with elected councils"
   - country: PT
-    article: 235-243
-    why: detailed but flexible local structure
+    article: "235, 239"
+    why: "local authorities with an elected assembly and an executive answerable to it"
   - country: AT
-    article: 108
-    why: capital with combined municipal and county-tier functions (Vienna model)
+    article: "108"
+    why: "capital with combined municipal and county-tier functions (Vienna model)"
   - country: SI
     article: "139"
     why: "a municipality comprises a settlement or several settlements bound by common needs and interests"
+  - country: AT
+    article: "117"
+    why: "the municipal council is elected by equal, direct, personal, free and secret proportional suffrage; the mayor"
+  - country: IE
+    article: "28A"
+    why: "directly elected local authorities; elections at least every five years"
+  - country: SK
+    article: "69"
+    why: "the municipal council and the mayor are elected by universal, equal, direct and secret vote"
+  - country: EE
+    article: "156"
+    why: "local councils are elected in free elections by general, uniform, direct and secret ballot"
+  - country: HU
+    article: "35 (2011 Fundamental Law)"
+    why: "local representatives and mayors are elected for five years"
 hungarian_baseline_used: full
 durability: two-tier naming 53% EUw, durable where adopted (HU moves 0->1); Budapest status uncoded (topic 08)
 references_articles: []

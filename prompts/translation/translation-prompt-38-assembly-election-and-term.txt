@@ -91,11 +91,32 @@ title: Election and term of the National Assembly
 part: V — The National Assembly
 primary_sources:
   - country: DE
-    article: 38, 39
-    why: universal suffrage; fixed term
+    article: "38, 39"
+    why: "universal suffrage; fixed term"
   - country: ES
-    article: 68
-    why: constitutional electoral requirements with statutory detail; the Hungarian cardinal-Act reservation is an adaptation
+    article: "68"
+    why: "constitutional electoral requirements with statutory detail; the Hungarian cardinal-Act reservation is an adaptation"
+  - country: DK
+    article: "31"
+    why: "general, direct and secret ballot; proportional representation to secure equal representation of opinions"
+  - country: AT
+    article: "26"
+    why: "equal, direct, personal, free and secret suffrage on the principles of proportional representation"
+  - country: IE
+    article: "16.2"
+    why: "proportional representation by the single transferable vote"
+  - country: FI
+    article: "25"
+    why: "direct, proportional and secret vote, with equal suffrage"
+  - country: SI
+    article: "80"
+    why: "proportional representation with a four-per-cent threshold; seats for the Italian and Hungarian communities"
+  - country: LV
+    article: "6"
+    why: "general, equal, direct and secret elections by proportional representation"
+  - country: MT
+    article: "56"
+    why: "proportional representation by the single transferable vote"
 hungarian_baseline_used: full
 durability: 4-year term 69% EUw post-1990 convergence point; PR floor Defensible minority, deliberate (topics 05/09)
 references_articles: [40, 43, 75, 91]

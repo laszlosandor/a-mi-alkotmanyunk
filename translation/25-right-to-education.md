@@ -19,8 +19,12 @@ primary_sources:
     article: "48(1)"
     why: "parents' right to rear their children according to their convictions"
   - country: HU
-    article: "X(2) (2011 Fundamental Law); 70/G (1989 Constitution)"
+    article: "X(2) (2011 Fundamental Law)"
     why: "the State does not decide questions of scientific truth"
+  - country: HU
+    article: "70/G(2) (1989 Constitution)"
+    why: "only those engaged in science may decide matters of scientific truth"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
   - country: IE
     article: "42"
     why: "parents are the primary educators; the State provides for free primary education"

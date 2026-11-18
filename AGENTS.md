@@ -44,8 +44,8 @@ scaffolding first; do not improvise.
   anchor, the evidence standard, and likelihood of the failure addressed. No
   article is ever renumbered: public URLs are keyed to article numbers.
 - **Sources, alignment, evidence (17 November 2026, branch `round-2026-11b`):**
-  every cited foreign provision was read beside its article and the lists were
-  repaired and widened to all 26 EU peers (`research/reviews/source-resolution-2026-11.md`;
+  the citation audit recorded the provisions it could verify and its coverage
+  limits. The source lists were widened to all 26 EU peers (`research/reviews/source-resolution-2026-11.md`;
   `scripts/peer_corpus.py read`). Alignment is measured in both directions on
   the CCP questionnaire (`scripts/peer_alignment.py`,
   `research/reviews/peer-alignment-2026-11.md`, with the draft's coding in

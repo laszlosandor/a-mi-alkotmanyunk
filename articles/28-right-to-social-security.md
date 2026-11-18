@@ -16,8 +16,12 @@ primary_sources:
     article: "12, 41"
     why: "assistance when in need; social objectives create no direct right to State benefits"
   - country: HU
-    article: "XIX, XXII (2011 Fundamental Law); 70/E (1989 Constitution)"
+    article: "XIX, XXII (2011 Fundamental Law)"
     why: "social insurance and social institutions; housing and access to public services as aims"
+  - country: HU
+    article: "70/E(1), 70/E(2) (1989 Constitution)"
+    why: "social security through social insurance and social institutions"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
   - country: DK
     article: "75"
     why: "public assistance for any person unable to support himself or his dependants"

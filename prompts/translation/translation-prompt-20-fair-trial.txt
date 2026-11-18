@@ -91,11 +91,11 @@ title: Right to a fair trial and effective remedy
 part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
-    article: 19(4), 103
-    why: effective remedy plus procedural guarantees
+    article: "19(4), 103"
+    why: "effective remedy plus procedural guarantees"
   - country: ECHR
-    article: 6, 13
-    why: convention-aligned wording for predictable interpretation
+    article: "6, 13"
+    why: "convention-aligned wording for predictable interpretation"
   - country: IT
     article: "111"
     why: "all judicial decisions include a statement of reasons"
@@ -103,8 +103,27 @@ primary_sources:
     article: "121"
     why: "judgments specify the grounds on which they are based"
   - country: HU
-    article: "XXVIII(7) (2011 Fundamental Law); 57(5) (1989 Constitution)"
+    article: "XXVIII(7) (2011 Fundamental Law)"
     why: "right to seek a remedy against judicial and administrative decisions"
+  - country: HU
+    article: "57(5) (1989 Constitution)"
+    why: "a remedy against judicial or administrative decisions that infringe a right or legitimate interest"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
+  - country: MT
+    article: "39"
+    why: "a fair hearing within a reasonable time by an independent and impartial court established by law"
+  - country: SI
+    article: "23, 25"
+    why: "judicial protection by an independent, impartial court constituted by law; right to legal remedies"
+  - country: FI
+    article: "21"
+    why: "a case is dealt with without undue delay by a competent court; reasoned decision and right of appeal"
+  - country: SK
+    article: "46, 47"
+    why: "judicial protection of rights; right to legal assistance from the outset of proceedings"
+  - country: CY
+    article: "30"
+    why: "a fair and public hearing within a reasonable time by an independent, impartial and competent court established by law"
 hungarian_baseline_used: full
 durability: Mainstream + durable criminal-procedure cluster (topic 02)
 references_articles: []

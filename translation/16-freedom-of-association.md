@@ -21,6 +21,7 @@ primary_sources:
   - country: HU
     article: "3 (1989 Constitution)"
     why: "parties take part in forming the popular will and may not exercise public power directly"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
   - country: DK
     article: "78"
     why: "associations for any lawful purpose without previous permission; dissolved only by judgment, never by government measure"

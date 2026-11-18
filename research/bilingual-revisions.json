@@ -1092,6 +1092,22 @@
             "source_sha256": "7ea9a78d5b13bb1e86e226c24dcf9e7728f94d1f681e806a619fe4bb0fe3f0e0",
             "body_sha256": "d1a05e30f63923decb78b0121b79487c6001c8d5e4fef381904e922c4f0fccf8"
           }
+        },
+        {
+          "recorded_at": "2026-11-18T20:01:44+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex",
+          "note": "Checked the historical Hungarian citations against Act XX of 1949 as consolidated in December 2011 and compared the paired source entries. Bodies unchanged.",
+          "en": {
+            "path": "articles/16-freedom-of-association.md",
+            "source_sha256": "75090a56c27c66d239769d71e6206de2e4fa2ec8174b8d8a30bcd75382124e6d",
+            "body_sha256": "68cb8debe620cb0e30264350d3b5576273e6538c7dfb16eaeea7a51773ed6990"
+          },
+          "hu": {
+            "path": "translation/16-freedom-of-association.md",
+            "source_sha256": "59a18146ade9e27bbf12d0053fb0f4d14166d9287b984093db51bf7c132a4245",
+            "body_sha256": "d1a05e30f63923decb78b0121b79487c6001c8d5e4fef381904e922c4f0fccf8"
+          }
         }
       ]
     },
@@ -1296,6 +1312,22 @@
             "source_sha256": "1f44edf46c4b28957baa733ffed6c8032f4e094380b5fff22f48ed57cae96114",
             "body_sha256": "7bc96b40f10a147aa0834633db98081f815571bccacc49de1f963bc62a8d78d3"
           }
+        },
+        {
+          "recorded_at": "2026-11-18T20:01:44+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex",
+          "note": "Checked the historical Hungarian citations against Act XX of 1949 as consolidated in December 2011 and compared the paired source entries. Bodies unchanged.",
+          "en": {
+            "path": "articles/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "b0c799d58c8cdbd5625b539f62690899e882bafe7c59baafd2955fef9ac1200a",
+            "body_sha256": "762ae931e1d715d2f491ddc2f023d74b7eb2632128b3441fc16e1c9a727a79cf"
+          },
+          "hu": {
+            "path": "translation/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "952c6148afe49759bffd2457cd9ec0984592127a2411b769e14f8d57756b9ab1",
+            "body_sha256": "7bc96b40f10a147aa0834633db98081f815571bccacc49de1f963bc62a8d78d3"
+          }
         }
       ]
     },
@@ -1378,6 +1410,22 @@
           "hu": {
             "path": "translation/20-fair-trial.md",
             "source_sha256": "378d9748cdd511c503542c58167aab54b1d221ebbd9e92f32bf4daee50e73776",
+            "body_sha256": "3f851ea340cacaa8fd4292c869e4ebf71850e1ff0c3a0eae297b1af305bb0c00"
+          }
+        },
+        {
+          "recorded_at": "2026-11-18T20:01:44+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex",
+          "note": "Checked the historical Hungarian citations against Act XX of 1949 as consolidated in December 2011 and compared the paired source entries. Bodies unchanged.",
+          "en": {
+            "path": "articles/20-fair-trial.md",
+            "source_sha256": "2aafa52eb8e7067f8e11bcf8aeee5fff7ae6b35d45eb53a6a081732b3b3b79dc",
+            "body_sha256": "d143dbc24a8f3f6cb2b6731b2079353ed5c359423abc92440c9939c081951f41"
+          },
+          "hu": {
+            "path": "translation/20-fair-trial.md",
+            "source_sha256": "fe71f1bfef07ac27a92e4aa91185c005214e2b6bfcaf8710791eee822bba24b5",
             "body_sha256": "3f851ea340cacaa8fd4292c869e4ebf71850e1ff0c3a0eae297b1af305bb0c00"
           }
         }
@@ -1704,6 +1752,22 @@
             "source_sha256": "d95b8107111c82211fce40ef3aabe539a251b9916692c5bd54e6b521e1e91ec9",
             "body_sha256": "518afb06a521fae75d8820f5daf631d8a36f50e643fe2e914444b05a5846d42f"
           }
+        },
+        {
+          "recorded_at": "2026-11-18T20:01:44+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex",
+          "note": "Checked the historical Hungarian citations against Act XX of 1949 as consolidated in December 2011 and compared the paired source entries. Bodies unchanged.",
+          "en": {
+            "path": "articles/25-right-to-education.md",
+            "source_sha256": "356e6ddfef305c108192c92adec9323174d6e5383916a83415b1e60829435f74",
+            "body_sha256": "8f812a6e059762b0fcb22187dab3da20929c024a3041d45ab751d7788915bc89"
+          },
+          "hu": {
+            "path": "translation/25-right-to-education.md",
+            "source_sha256": "e0558f3514ee84b8526801f893b57080ac85aab66d0802742f79dc0163801396",
+            "body_sha256": "518afb06a521fae75d8820f5daf631d8a36f50e643fe2e914444b05a5846d42f"
+          }
         }
       ]
     },
@@ -1938,6 +2002,22 @@
           "hu": {
             "path": "translation/28-right-to-social-security.md",
             "source_sha256": "06f4dacd52a60fe337e11dd78360b81dc53ae7c3be2887adae55e034fe36905b",
+            "body_sha256": "1835ecd2ed9aba700ef9d8bb0deb8512a2e26fce656ac62cf6dda47e9ed80339"
+          }
+        },
+        {
+          "recorded_at": "2026-11-18T20:01:44+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex",
+          "note": "Checked the historical Hungarian citations against Act XX of 1949 as consolidated in December 2011 and compared the paired source entries. Bodies unchanged.",
+          "en": {
+            "path": "articles/28-right-to-social-security.md",
+            "source_sha256": "4c4ba98cb975e0a2fa039cbf7d750ded0ba20b280789a9ca22afcd07a77f579f",
+            "body_sha256": "653ae5cec9182d7bcea3313608070329bb3e52d80396af03e269b90c11269d6a"
+          },
+          "hu": {
+            "path": "translation/28-right-to-social-security.md",
+            "source_sha256": "c950416e17b2197208344e56d78096e10f270af58a7f4c3e88605b34c2f9927d",
             "body_sha256": "1835ecd2ed9aba700ef9d8bb0deb8512a2e26fce656ac62cf6dda47e9ed80339"
           }
         }
@@ -4990,6 +5070,22 @@
           "hu": {
             "path": "translation/71-local-self-government-principle.md",
             "source_sha256": "68ee669c0dbae53388815d5395f7bf5418fe4f333e649b0be5fa381cd159e898",
+            "body_sha256": "0d2155e3996bdeb483b46eac291014f24c116265310aa9c3366cfe2009d58df0"
+          }
+        },
+        {
+          "recorded_at": "2026-11-18T20:01:44+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex",
+          "note": "Checked the historical Hungarian citations against Act XX of 1949 as consolidated in December 2011 and compared the paired source entries. Bodies unchanged.",
+          "en": {
+            "path": "articles/71-local-self-government-principle.md",
+            "source_sha256": "d220d3f5a1af05ee353a84e9f2bae4cf6d8b5ced26f786b82cae0f04a12e3420",
+            "body_sha256": "1cf61756b94911e75e5681b9a89a682426364da32c0986430f3c0dff9f9a26fa"
+          },
+          "hu": {
+            "path": "translation/71-local-self-government-principle.md",
+            "source_sha256": "b3905e9db33726a4977e00ca1eb9f37876c1db1b614673ec8c611c9f66a02cef",
             "body_sha256": "0d2155e3996bdeb483b46eac291014f24c116265310aa9c3366cfe2009d58df0"
           }
         }

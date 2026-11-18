@@ -10,8 +10,12 @@ primary_sources:
     article: "41"
     why: "free economic initiative subject to social purpose"
   - country: HU
-    article: "M(2) (2011 Fundamental Law); 9 (1989 Constitution)"
+    article: "M(2) (2011 Fundamental Law)"
     why: "fair economic competition, action against abuse of a dominant position, consumer rights"
+  - country: HU
+    article: "9(2) (1989 Constitution)"
+    why: "recognises the right to enterprise and the freedom of economic competition"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
   - country: SK
     article: "55(2)"
     why: "the State protects and promotes economic competition"

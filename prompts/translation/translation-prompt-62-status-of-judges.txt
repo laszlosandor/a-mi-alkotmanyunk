@@ -91,11 +91,29 @@ title: Status of judges
 part: VIII — The Judiciary
 primary_sources:
   - country: DE
-    article: 97-98
-    why: classic guarantees of tenure and immovability
+    article: "97-98"
+    why: "classic guarantees of tenure and immovability"
   - country: IT
-    article: 105-107
-    why: detailed protections by self-governing body
+    article: "105-107"
+    why: "detailed protections by self-governing body"
+  - country: AT
+    article: "88"
+    why: "a retirement age set by law; removal, transfer or retirement only in the cases and forms prescribed by law and by judicial decision"
+  - country: DK
+    article: "64"
+    why: "judges may be dismissed only by judgment and may not be transferred against their will"
+  - country: FI
+    article: "103"
+    why: "no suspension except by a court judgment; no transfer without consent"
+  - country: SE
+    article: "IG 11:7"
+    why: "a permanent judge may be removed only for crime or gross neglect, or on reaching retirement age"
+  - country: PL
+    article: "178, 180"
+    why: "judges belong to no political party; they are irremovable, and removal or transfer needs a court judgment"
+  - country: HU
+    article: "26 (2011 Fundamental Law)"
+    why: "judges may not be members of political parties or engage in political activities"
 hungarian_baseline_used: full
 durability: retirement-age-by-law the EU plurality (58% EUw); the phase-in rule uncoded — anti-C-286/12 device (topic 07)
 references_articles: []

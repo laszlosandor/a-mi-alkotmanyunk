@@ -29,8 +29,8 @@ subject. The defects were of four kinds, all repaired.
 
 The larger defect was breadth. Germany was cited in 80 units; six EU peers were
 never cited, and four of the ten highest-ranked peers were cited in five units
-or fewer. The reading therefore added 505 entries, each checked against the
-corpus text before it was written to a file.
+or fewer. The reading added 505 entries. The checks outside the corpus, including
+Luxembourg’s table of contents, are described below.
 
 | Peer (rank) | Units citing it before | After |
 |---|---:|---:|
@@ -48,10 +48,10 @@ corpus text before it was written to a file.
 | Cyprus (20) | 0 | 3 |
 | Bulgaria (25) | 0 | 9 |
 
-Every one of the 26 EU peers is now cited. The register holds 796 entries:
+Every one of the 26 EU peers is now cited. On 17 November the register held 796 entries:
 740 found in the corpus, 7 partly found (a range of which one article did not
-resolve, or a Hungarian entry that also names the 1989 text), and 49 that the
-corpus cannot hold (see the limits below).
+resolve, or a Hungarian entry that also names the 1989 text), and 49 outside the
+corpus (see the limits below).
 
 ## Anchors the draft had not cited
 
@@ -106,7 +106,7 @@ proof of the contrary.
 ## Limits
 
 - Luxembourg is cited to the constitution in force since 1 July 2023. The
-  corpus has only the 2009 text, whose numbering no longer applies. Article
+  corpus has only the 2009 text, whose numbering no longer applies. On 17 November article
   numbers and subjects were confirmed against the article-by-article table of
   contents of a published commentary, not against the full text; each entry
   links to the official consolidated text.
@@ -125,3 +125,18 @@ proof of the contrary.
 The excerpts in the CSV are short quotations from the Constitute Project's
 English texts (Comparative Constitutions Project, CC BY-NC 3.0). The cached
 full texts stay out of the repository.
+
+## Follow-up on 18 November
+
+The French text in the Chamber of Deputies’ trilingual edition was checked for
+all 15 Luxembourg citations in 14 draft articles. The cited provisions are
+Articles 1–2, 12, 31, 34–35, 37–43, 48, 79, 107, 118, 121 and 131. Article 48
+requires a two-thirds law to extend a crisis beyond ten days and limits the
+extension to three months. Article 107 gives the judicial council the power
+to propose appointments. The CSV continues to identify these references as
+newer than the offline corpus. [Chamber text, French, Luxembourgish and German](https://cet.lu/wp-content/uploads/2023/08/Constitution-2023.pdf)
+
+The article pages now distinguish Hungary’s earlier Constitution from the
+Fundamental Law even when both support one provision. The historical references
+for Articles 16, 19, 20, 25, 28 and 71 were checked against the official
+December 2011 consolidation. [Earlier Hungarian Constitution](https://njt.jog.gov.hu/jogszabaly/1949-20-00-00)

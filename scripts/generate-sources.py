@@ -45,7 +45,7 @@ hand.*
 
 ## Primary sources cited in the draft
 
-| Source | Cited by (articles) | Count |
+| Source | Cited by (articles) | Citations |
 |--------|---------------------|------:|
 """
 
@@ -74,7 +74,8 @@ def main():
     rows = []
     for code, arts in sorted(cited.items(), key=lambda kv: (-len(kv[1]), kv[0])):
         name = NAMES.get(code, code)
-        shown = ", ".join(arts[:12]) + (", …" if len(arts) > 12 else "")
+        units = list(dict.fromkeys(arts))
+        shown = ", ".join(units[:12]) + (", …" if len(units) > 12 else "")
         rows.append(f"| {name} ({code}) | {shown} | {len(arts)} |")
 
     OUT.write_text(HEADER + "\n".join(rows) + "\n" + FOOTER, encoding="utf-8")

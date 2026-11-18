@@ -22,8 +22,8 @@ export function editUrl(path: string): string {
  * Where a "see also" country code links: that constitution on the Constitute
  * Project, or the official text for treaty-type sources. Ids are the in-force
  * versions in Constitute's index (checked 2026-11-09 with
- * scripts/peer_corpus.py). HU is deliberately unlinked: the frontmatter cites
- * the 1989 text as well as the 2011 one, and Constitute carries only the latter.
+ * scripts/peer_corpus.py). HU defaults to the Fundamental Law. Citations to
+ * the earlier Hungarian Constitution carry their own official source URL.
  */
 const CONSTITUTE = (slug: string) =>
   `https://www.constituteproject.org/constitution/${slug}?lang=en`;

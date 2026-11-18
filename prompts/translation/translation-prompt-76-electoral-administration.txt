@@ -99,7 +99,19 @@ primary_sources:
   - country: IE
     article: "Electoral Reform Act 2022 §§30(3), 56–59"
     why: "statutory independent constituency recommendations adapted into a separate constitutional boundary body"
-    url: https://revisedacts.lawreform.ie/eli/2022/act/30/revised/en/html
+    url: "https://revisedacts.lawreform.ie/eli/2022/act/30/revised/en/html"
+  - country: MT
+    article: "60, 61"
+    why: "an Electoral Commission subject to no direction or control; boundaries reviewed for near-equal electorates"
+  - country: IE
+    article: "16.2"
+    why: "the ratio of members to population is the same throughout the country as far as practicable; constituencies are revised at least every twelve years"
+  - country: AT
+    article: "141"
+    why: "the Constitutional Court pronounces on challenges to elections"
+  - country: SE
+    article: "IG 3:12"
+    why: "appeals against elections are decided by an Election Review Board chaired by a judge"
 hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
 references_articles: [38]

@@ -91,15 +91,12 @@ title: The National Bank of Hungary
 part: XII — Public Finances
 primary_sources:
   - country: DE
-    article: 88
-    why: central bank with statutory mandate
-  - country: ES
-    article: "149(1)(11)"
-    why: "state competence over monetary and credit matters; does not itself establish central-bank independence"
+    article: "88"
+    why: "central bank with statutory mandate"
   - country: EU TFEU
     article: "123, 130"
     why: "monetary-financing prohibition and central-bank independence; read with applicable Union-law exceptions"
-    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E/TXT
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E/TXT"
   - country: SI
     article: "152"
     why: "the governor of the central bank is appointed by the National Assembly"
@@ -109,6 +106,21 @@ primary_sources:
   - country: HU
     article: "41 (2011 Fundamental Law)"
     why: "the Governor appointed by the President of the Republic for six years"
+  - country: SE
+    article: "IG 9:13"
+    why: "no public authority may determine how the Riksbank decides in matters of monetary policy"
+  - country: SK
+    article: "56"
+    why: "the National Bank of Slovakia is an independent central bank"
+  - country: PL
+    article: "227"
+    why: "the central bank is responsible for the value of the currency; its President is appointed for six years"
+  - country: CZ
+    article: "98"
+    why: "the primary purpose of the central bank is price stability; interventions only on the basis of law"
+  - country: FI
+    article: "91"
+    why: "the Bank of Finland operates under the guarantee and supervision of Parliament"
 hungarian_baseline_used: full
 durability: BANK 50% EUw and the most durable fiscal cell (net +52, zero removals ever) (topics 13/14)
 references_articles: []

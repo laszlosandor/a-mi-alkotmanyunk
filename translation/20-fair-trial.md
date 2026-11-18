@@ -16,8 +16,12 @@ primary_sources:
     article: "121"
     why: "judgments specify the grounds on which they are based"
   - country: HU
-    article: "XXVIII(7) (2011 Fundamental Law); 57(5) (1989 Constitution)"
+    article: "XXVIII(7) (2011 Fundamental Law)"
     why: "right to seek a remedy against judicial and administrative decisions"
+  - country: HU
+    article: "57(5) (1989 Constitution)"
+    why: "a remedy against judicial or administrative decisions that infringe a right or legitimate interest"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
   - country: MT
     article: "39"
     why: "a fair hearing within a reasonable time by an independent and impartial court established by law"

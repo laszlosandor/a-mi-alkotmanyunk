@@ -91,11 +91,26 @@ title: Sessions, quorum, and rules of procedure
 part: V — The National Assembly
 primary_sources:
   - country: DE
-    article: 39, 40
-    why: short, functional treatment
+    article: "39, 40"
+    why: "short, functional treatment"
   - country: PL
-    article: 109-112
-    why: parallel articles on quorum, presiding, rules of procedure
+    article: "109-112"
+    why: "parallel articles on quorum, presiding, rules of procedure"
+  - country: DK
+    article: "35, 48, 49, 50"
+    why: "the Folketing meets by right after an election, lays down its own rules, sits in public and needs more than half its members to decide"
+  - country: SK
+    article: "82, 84"
+    why: "the Speaker convenes a session at the request of one-fifth of the members; quorum of more than half"
+  - country: FI
+    article: "34, 50, 52"
+    why: "the Speaker is elected by Parliament; plenary sessions are public; Parliament adopts its Rules of Procedure"
+  - country: AT
+    article: "31, 32"
+    why: "quorum and majority for decisions; sittings are public"
+  - country: LV
+    article: "12, 22, 23"
+    why: "the first sitting after an election; sittings are public; quorum of at least half the members"
 hungarian_baseline_used: full
 durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
 references_articles: [43]

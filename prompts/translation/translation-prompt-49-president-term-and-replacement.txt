@@ -91,11 +91,29 @@ title: Term and replacement of the President
 part: VI — The President of the Republic
 primary_sources:
   - country: DE
-    article: 54(2), 57
-    why: term limit and acting president
+    article: "54(2), 57"
+    why: "term limit and acting president"
   - country: IT
-    article: 86
-    why: continuity through acting president
+    article: "86"
+    why: "continuity through acting president"
+  - country: IE
+    article: "12"
+    why: "a seven-year term; a President is eligible for re-election once only"
+  - country: AT
+    article: "60"
+    why: "a six-year term; re-election for the immediately following term is admissible once only"
+  - country: HU
+    article: "14 (2011 Fundamental Law)"
+    why: "the Speaker exercises the President's powers during incapacity or vacancy and does not act as a Member meanwhile"
+  - country: EE
+    article: "83"
+    why: "the President of the Riigikogu acts as President, with the parliamentary mandate suspended"
+  - country: LV
+    article: "52"
+    why: "the Chairperson of the Saeima assumes the duties of the President"
+  - country: PL
+    article: "131"
+    why: "the Marshal of the Sejm temporarily discharges the duties of the President"
 hungarian_baseline_used: full
 durability: two-term cap 81% of EU republics; no peer weakened a term limit post-1990 (topic 06)
 references_articles: [40, 48, 52]

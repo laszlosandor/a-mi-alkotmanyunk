@@ -19,8 +19,12 @@ primary_sources:
     article: "67(1)"
     why: "territorial self-administration performed also by local referendum"
   - country: HU
-    article: "XXIII(7), 31(2) (2011 Fundamental Law); 44 (1989 Constitution)"
+    article: "XXIII(7), 31(2) (2011 Fundamental Law)"
     why: "local referendum on matters within local government competence"
+  - country: HU
+    article: "44(1) (1989 Constitution)"
+    why: "voters exercise local self-government through an elected council or a local referendum"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
   - country: DK
     article: "82"
     why: "the right of municipalities to manage their own affairs independently, under State supervision, is laid down by statute"

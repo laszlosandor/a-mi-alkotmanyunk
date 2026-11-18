@@ -91,14 +91,33 @@ title: Declaration of states of exception
 part: XIV — National Defence and Emergency Powers
 primary_sources:
   - country: ES
-    article: 116
-    why: three-tier emergency structure, adapted with a parliamentary two-thirds requirement
+    article: "116"
+    why: "three-tier emergency structure, adapted with a parliamentary two-thirds requirement"
   - country: DE
-    article: 80a, 115a, 115c-115k
-    why: graduated parliamentary safeguards; the Joint Committee mechanism is not borrowed
+    article: "115a"
+    why: "a state of defence is determined by two-thirds of the votes cast, which must include a majority of the members"
   - country: CZ
-    article: Constitutional Act 110/1998, Art. 5
-    why: declaration must state grounds, territory, and duration (specificity rule)
+    article: "Constitutional Act 110/1998, Art. 5"
+    why: "declaration must state grounds, territory, and duration (specificity rule)"
+  - country: PL
+    article: "228, 230, 232"
+    why: "three extraordinary measures: martial law, a state of emergency and a state of natural disaster; proportionate and under statute"
+  - country: SI
+    article: "92"
+    why: "the Assembly declares a state of emergency; if it cannot convene, the President decides and submits the decision for confirmation"
+  - country: GR
+    article: "48"
+    why: "a state of siege by a three-fifths resolution for fifteen days; extensions by a new resolution"
+  - country: EE
+    article: "129"
+    why: "a state of emergency is declared by the Riigikogu by a majority of its membership, for up to three months"
+  - country: LU
+    article: "48 (2023 text)"
+    why: "crisis measures lapse after ten days unless a two-thirds law extends them, for at most three months"
+    url: "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701"
+  - country: MT
+    article: "47"
+    why: "a public emergency by proclamation communicated to the House, or by a resolution of two-thirds of all its members"
 hungarian_baseline_used: partial
 durability: EM 81% EUw; legislative involvement 60% EUw / 76% of EU regimes; the flat 2/3 threshold is stricter than any coded peer, deliberate (topic 10)
 references_articles: []

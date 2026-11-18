@@ -93,10 +93,25 @@ primary_sources:
   - country: DE
     article: "93(5), 94(1)(4a), 100(1) (post-2024 Basic Law)"
     why: "complaint procedure, individual complaint and judicial referral; the draft standing and interim-relief guarantees are adaptations"
-    url: https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html
+    url: "https://www.gesetze-im-internet.de/gg/art_94.html"
   - country: ES
-    article: 162-163
-    why: standing rules and referral by ordinary judges
+    article: "162-163"
+    why: "standing rules and referral by ordinary judges"
+  - country: SK
+    article: "127, 130, 144"
+    why: "complaints after other remedies; standing for one-fifth of the members, the President, the Government, courts and the ombudsman; courts refer a law they consider unconstitutional"
+  - country: SI
+    article: "160, 161, 162"
+    why: "complaint after exhausting remedies; suspension of a contested act pending decision; standing for anyone with a legal interest"
+  - country: LT
+    article: "106, 110"
+    why: "standing for one-fifth of the members, courts, the President and the Government; a judge suspends the case and applies to the Court"
+  - country: AT
+    article: "140"
+    why: "review on application by courts, one-third of the members or persons directly affected"
+  - country: PL
+    article: "79, 191, 193"
+    why: "constitutional complaint; listed applicants including deputies and the Commissioner; courts may refer questions of law"
 hungarian_baseline_used: full
 durability: individual complaint is a coding gap (best proxy 27% EUw; AMPARO misses the Verfassungsbeschwerde); standing floor uncoded (topic 07)
 references_articles: [96, 97, 99]

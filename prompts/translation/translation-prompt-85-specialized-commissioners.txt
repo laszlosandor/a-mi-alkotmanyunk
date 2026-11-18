@@ -91,11 +91,20 @@ title: Specialized commissioners
 part: XIII — Independent Oversight Bodies
 primary_sources:
   - country: PL
-    article: Commissioner for Children's Rights (Art. 72)
-    why: independent body with focused mandate
+    article: "72"
+    why: "the Commissioner for Children's Rights; competence and appointment set by statute"
   - country: EU GDPR
-    article: 51 et seq.
-    why: structural independence for data protection
+    article: "51 et seq."
+    why: "structural independence for data protection"
+  - country: HU
+    article: "30 (2011 Fundamental Law)"
+    why: "deputies of the Commissioner protect the interests of future generations and the rights of nationalities"
+  - country: GR
+    article: "9A"
+    why: "an independent authority ensures the protection of personal data"
+  - country: EU CFR
+    article: "8(3)"
+    why: "compliance with data-protection rules is subject to control by an independent authority"
 hungarian_baseline_used: partial
 durability: specialised commissioners uncoded; a separate HR commission is 0% EUw — the unified architecture is the EU-correct one (topic 14)
 references_articles: []
