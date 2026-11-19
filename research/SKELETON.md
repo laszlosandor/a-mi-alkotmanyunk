@@ -159,7 +159,7 @@ is set out in law.
 ```yaml
 id: 5
 slug: official-language
-title: Official and recognized languages
+title: Languages and nationalities
 part: I — Foundational Provisions
 topics: [preamble-and-state-identity, fundamental-rights-and-freedoms]
 primary_sources:
@@ -169,6 +169,12 @@ primary_sources:
   - country: ES
     article: 3
     why: official language plus recognition of regional languages
+  - country: SI
+    article: "64"
+    why: education in the national communities' languages and self-government
+  - country: HU
+    article: "XXIX(1), XXIX(2) (2011 Fundamental Law)"
+    why: individual nationality rights and local and national self-governments
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
@@ -177,8 +183,10 @@ cross_refs_in: []
 
 Hungarian is the official language. The State recognizes and protects the
 languages of nationalities living in Hungary and guarantees their use under
-conditions set by law. Hungary supports Hungarian Sign Language as a recognized
-language.
+conditions set by law. Hungary supports Hungarian Sign Language. Members of
+the nationalities have the right to preserve their identity, maintain their
+culture and receive education in their mother tongue. Their communities may
+establish local and national self-governments.
 
 ```yaml
 id: 6
@@ -388,7 +396,16 @@ primary_sources:
     why: speech, press, broadcasting, art and scholarship in one article
   - country: SE
     article: Freedom of Press Act / Fundamental Law on Freedom of Expression
-    why: gold standard for media pluralism and protection of sources
+    why: freedom of the press and protection of sources
+  - country: GR
+    article: 14(9)
+    why: limits on concentration of control across media
+  - country: PT
+    article: 38(4), 38(6)
+    why: limits on concentration and independence of public media where provided
+  - country: LT
+    article: 44
+    why: prohibition of public and private media monopolies
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
@@ -398,8 +415,10 @@ cross_refs_in: []
 Every person has the right to freely express opinions in speech, writing,
 image, or any other form. The freedom and pluralism of the press are
 guaranteed. There shall be no prior censorship. The protection of journalistic
-sources is guaranteed by law. Public broadcasting shall serve the public
-interest and operate independently of political control. Every person has the
+sources is guaranteed by law. The law prevents concentrations of media
+ownership or control that threaten pluralism. It may provide for public-service
+media, which serve the public interest and have operational and editorial
+independence. Every person has the
 right of access to data of public interest held by public authorities or
 relating to the use of public funds and public property, subject to limits set
 by law.
@@ -545,6 +564,9 @@ primary_sources:
   - country: ECHR
     article: 6, 13
     why: convention-aligned wording for predictable interpretation
+  - country: SK
+    article: "47, 50(4)"
+    why: right to an interpreter and right of the accused to refuse to testify
 hungarian_baseline: yes
 length: long
 cross_refs_out: []
@@ -554,7 +576,9 @@ cross_refs_in: []
 (1) Every person has the right of access to a court and to a fair and public
 hearing within a reasonable time. The court shall be an independent and
 impartial tribunal established by law. Every judgment states its reasons. (2)
-Every person charged with a criminal offence has the right: (a) to be informed
+Suspects and accused persons have the right to remain silent and to a free
+interpreter if they cannot understand or speak the language of the proceedings.
+Every person charged with a criminal offence also has the right: (a) to be informed
 promptly of the charge; (b) to legal assistance, including free legal assistance
 where the interests of justice so require; (c) to examine witnesses; and (d) to
 appeal against a conviction to a higher court. (3) Every person has the right to
@@ -837,7 +861,10 @@ primary_sources:
     why: child treated as an individual with own rights
   - country: PT
     article: 69
-    why: detailed protection including against exploitation
+    why: protection of children and prohibition on employment of school-age children
+  - country: EU CFR
+    article: "32"
+    why: school-leaving age, limited exceptions and protection at work
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
@@ -849,7 +876,9 @@ well-being. (2) In all actions concerning children, whether by public
 authorities or by private institutions, the best interests of the child shall be
 a primary consideration. (3) Every child has the right to express their views on
 matters that concern them. Those views are given due weight according to the
-child's age and maturity.
+child's age and maturity. (4) Employment below the minimum school-leaving age
+is permitted only in exceptional cases set by law. Work that endangers a
+child's health or development or interferes with education is prohibited.
 
 ```yaml
 id: 31
@@ -1064,11 +1093,18 @@ part: V — The National Assembly
 topics: [the-legislature]
 primary_sources:
   - country: DE
-    article: 46-48
-    why: classic treatment of immunity and prohibition of impedance
+    article: "41, 46-48"
+    why: parliamentary decision on loss of seat with appeal to the Constitutional Court; immunity and protection against obstruction
   - country: IT
     article: 67-69
     why: free mandate plus immunity plus remuneration
+  - country: FI
+    article: 27
+    why: certain judicial offices are incompatible with a seat
+  - country: HU
+    article: "20(5), 20/A (1989 Constitution)"
+    why: judges and prosecutors cannot serve as members; incompatibility and early termination
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
@@ -1082,7 +1118,12 @@ proceedings may be brought against a member only with the consent of the
 National Assembly, unless the member is caught in the act of committing an
 offence. (3) The National Assembly may give that consent only by a majority of
 two-thirds of the members voting. (4) No person may be prevented from accepting
-or exercising the mandate of a member.
+or exercising the mandate of a member. Judges and prosecutors cannot serve as
+members. Law defines other incompatible offices, activities and interests. A
+mandate ends with the term, on resignation or death. The Assembly may declare
+a vacancy only on grounds fixed by law before election, including loss of
+eligibility or unresolved incompatibility. Two-thirds of those present must
+agree. The member may appeal directly to the Constitutional Court.
 
 ```yaml
 id: 40
@@ -1430,6 +1471,9 @@ primary_sources:
   - country: IT
     article: 89
     why: countersignature requirement with named exceptions
+  - country: PL
+    article: "133, 144"
+    why: treaty referral by the President and the exemption of court referrals from countersignature
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
@@ -1438,9 +1482,9 @@ cross_refs_in: [50]
 
 Presidential acts require the Prime Minister's or responsible Minister's
 countersignature, except proposing a Prime Minister, dissolution, signing and
-promulgating laws or constitutional amendments, returning laws or referring laws
-or amendments to the Constitutional Court, extraordinary sessions, and addresses
-to the National Assembly. Countersigning ministers answer for the act to the
+promulgating laws or constitutional amendments, returning laws, referring laws,
+amendments or treaties to the Constitutional Court, extraordinary sessions,
+and addresses to the National Assembly. Countersigning ministers answer for the act to the
 National Assembly. The President does not appoint the Prime Minister.
 
 ```yaml
@@ -1548,7 +1592,16 @@ primary_sources:
   - country: ES
     article: 98(2)
     why: directs and coordinates government activity
-hungarian_baseline: yes
+  - country: SE
+    article: IG 6:1, 6:8
+    why: the Prime Minister appoints and dismisses the other ministers
+  - country: AT
+    article: 72(1)
+    why: oath before the President, adapted as an optional ceremony
+  - country: HU
+    article: 16(7), 16(9) (2011 Fundamental Law)
+    why: ministers take office on appointment or the named date, independently of the oath
+hungarian_baseline: partial
 length: short
 cross_refs_out: []
 cross_refs_in: []
@@ -1556,7 +1609,9 @@ cross_refs_in: []
 
 The Prime Minister directs the work of the Government and bears political
 responsibility for its policy. The Prime Minister appoints and dismisses
-Ministers and may propose changes in the structure of ministries.
+Ministers and may propose changes in the structure of ministries. Ministers
+take office on appointment or a later date specified in the appointment.
+They may take their oath before the President of the Republic.
 
 ```yaml
 id: 56
@@ -1903,6 +1958,12 @@ primary_sources:
   - country: ES
     article: 161-162
     why: clear list of competences and standing
+  - country: SK
+    article: "125a"
+    why: prior treaty referral by the President or Government; adverse ruling bars ratification
+  - country: CZ
+    article: "87(2), 89(3)"
+    why: ratification waits for judgment and for removal of any constitutional conflict
 hungarian_baseline: yes
 length: long
 cross_refs_out: [69]
@@ -1913,7 +1974,9 @@ The Constitutional Court rules on the conformity of laws and other legal
 acts with this Constitution; on individual constitutional complaints; on
 disputes between state organs over their constitutional powers; on the
 constitutionality of political parties; and on other matters expressly
-conferred upon it by this Constitution.
+conferred upon it by this Constitution. Before Hungary consents to be bound
+by a treaty, the President or Government may refer it to the Court. Consent
+waits for judgment and for removal of any constitutional conflict it finds.
 
 ```yaml
 id: 69

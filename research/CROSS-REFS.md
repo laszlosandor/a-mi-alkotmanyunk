@@ -176,7 +176,15 @@ Derived mechanically from the authoritative outbound references.
 | 97 | 69, 77, 96 |
 | 99 | 69 |
 
+The [18 November review](reviews/cross-refs-2026-11-18.md) checked the eight
+revised articles and their procedural counterparts. The numbered edges are
+unchanged.
+
 ## Coupled procedures to review together
+
+- 39/68/69/70: direct appeal from loss of a seat, interim relief and the effect of judgment.
+- 45/50/51/68/93: treaty approval, independent presidential referral, and the stay before consent.
+- 51/54/55/56: appointment, optional oath and responsibility to the Assembly.
 
 - 24/89: ordinary limits, absolute prohibitions and non-derogation.
 - 38/40/44/47/54/57/91: regular elections, first sitting, dissolution

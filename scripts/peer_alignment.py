@@ -96,7 +96,9 @@ def build_items(coding, header, rows):
     for entry in coding:
         var, kind, value = entry["variable"], entry["kind"], entry["value"].strip()
         if kind == "yn":
-            if var not in header or value == "99":
+            # Score the shared binary questionnaire only where the draft gives
+            # a binary answer. CCP codes sociocultural autonomy as 96 (other).
+            if var not in header or value not in {"1", "2"}:
                 continue
             items.append((var, kind, var, entry))
             draft[var] = 1 if value == "1" else 0

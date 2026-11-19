@@ -97,7 +97,7 @@ ruházott hatáskörök keretei között járnak el.
 és az ünnepekre vonatkozó további szabályokat törvény állapítja meg.
 
 
-### 5. cikk — A hivatalos nyelv és az elismert nyelvek
+### 5. cikk — Nyelvek és nemzetiségek
 
 (1) Magyarország hivatalos nyelve a magyar.
 
@@ -107,6 +107,10 @@ Használatuk törvényben meghatározott feltételek szerint biztosított.
 (3) Magyarország elismeri és támogatja a magyar jelnyelvet.
 
 (4) A nyelv nem lehet hátrányos megkülönböztetés alapja.
+
+(5) A Magyarországon élő nemzetiségek tagjainak joguk van önazonosságuk
+megőrzéséhez, kultúrájuk ápolásához és az anyanyelvükön folyó oktatáshoz.
+A nemzetiségek helyi és országos nemzetiségi önkormányzatokat hozhatnak létre.
 
 
 ### 6. cikk — Az állampolgárság alapelvei
@@ -232,8 +236,10 @@ cenzúra tilos.
 
 (3) Az újságírói források védelmét törvény biztosítja.
 
-(4) A közszolgálati médiaszolgáltatás a közérdeket szolgálja, és politikai
-irányítástól függetlenül működik.
+(4) A törvény megakadályozza, hogy a médiatulajdon vagy a média irányítása a
+sokszínűséget veszélyeztető mértékben összpontosuljon. Közszolgálati média
+fenntartásáról törvény rendelkezhet. A közszolgálati média a közérdeket
+szolgálja, működésében és szerkesztői döntéseiben független.
 
 (5) Mindenkinek joga van a közhatalmi szervek kezelésében lévő, valamint a
 közpénzek és a köztulajdon felhasználására vonatkozó közérdekű adatok
@@ -315,7 +321,9 @@ tisztességes és nyilvános tárgyaláson, észszerű időn belül bírálják 
 eljáró bíróság törvény által felállított, független és pártatlan. A bíróság
 minden ítéletét megindokolja.
 
-(2) Minden bűncselekménnyel vádolt személynek joga van:
+(2) Akit bűncselekménnyel gyanúsítanak vagy vádolnak, nem köteles vallomást
+tenni. Ha az eljárás nyelvét nem érti vagy nem beszéli, joga van ingyenes
+tolmácsoláshoz. A vádlottnak joga van továbbá:
 
 (a) a vádról való haladéktalan tájékoztatáshoz;
 
@@ -514,6 +522,11 @@ szempont.
 nyilvánítson. Véleményét életkorának és érettségének megfelelően veszik
 figyelembe.
 
+(4) A tankötelezettség felső korhatára alatt gyermek csak törvényben
+meghatározott kivételes esetben foglalkoztatható. Gyermek nem foglalkoztatható olyan
+munkában, amely veszélyezteti egészségét vagy fejlődését, vagy
+akadályozza tanulását.
+
 
 ### 31. cikk — A fogyatékossággal élő személyek és az idősek jogai
 
@@ -634,6 +647,18 @@ szavazatával adhatja meg.
 
 (4) Senki sem akadályozható meg abban, hogy képviselői megbízatást vállaljon
 vagy gyakoroljon.
+
+(5) A képviselő nem lehet bíró vagy ügyész. A képviselői megbízatással
+összeférhetetlen további tisztségeket, tevékenységeket és érdekeltségeket
+törvény határozza meg.
+
+(6) A képviselő megbízatása megszűnik az Országgyűlés megbízatásának végén,
+továbbá a képviselő lemondásával vagy halálával. Az Országgyűlés a megbízatás
+elvesztését csak a képviselő megválasztása előtt törvényben meghatározott okból
+mondhatja ki. Ilyen ok a választhatóság elvesztése vagy a meg nem szüntetett
+összeférhetetlenség. A döntéshez a jelen lévő képviselők kétharmadának szavazata
+szükséges. Az érintett képviselő a döntést közvetlenül az Alkotmánybíróság előtt
+támadhatja meg.
 
 
 ### 40. cikk — Az ülésezés, a határozatképesség és a házszabály
@@ -910,8 +935,8 @@ miniszter ellenjegyzésével érvényes.
 
 (c) törvény vagy alkotmánymódosítás aláírása és kihirdetése;
 
-(d) a törvény visszaküldése az Országgyűlésnek, illetve törvény vagy
-alkotmánymódosítás megküldése az Alkotmánybíróságnak;
+(d) törvény visszaküldése az Országgyűlésnek vagy törvény, alkotmánymódosítás
+vagy nemzetközi szerződés alkotmánybírósági vizsgálatának kezdeményezése;
 
 (e) az Országgyűlés rendkívüli ülésszakra való összehívása; és
 
@@ -1003,6 +1028,9 @@ felelősséggel vezeti minisztériuma ügyeit.
 
 (3) A miniszterelnök kinevezi és felmenti a minisztereket, és javaslatot
 tehet a minisztériumok rendjének megváltoztatására.
+
+(4) A miniszter a kinevezésével vagy a kinevezésben megjelölt későbbi napon
+lép hivatalba. A miniszter a köztársasági elnök előtt hivatali esküt tehet.
 
 
 ### 56. cikk — A miniszterek és a minisztériumok
@@ -1214,6 +1242,12 @@ szerint benyújtott egyéni alkotmányjogi panaszokról;
 (2) Törvény az Alkotmánybíróságra további hatásköröket ruházhat. Az
 Alkotmánybíróságnak az Alkotmányban biztosított hatáskörei törvénnyel nem
 vonhatók el és nem szűkíthetők.
+
+(3) A nemzetközi szerződés kötelező hatályának elismerése előtt a köztársasági
+elnök vagy a Kormány kérheti, hogy az Alkotmánybíróság vizsgálja meg a szerződés
+alkotmányosságát. A vizsgálat alatt és az Alkotmánybíróság által megállapított
+ellentét megszüntetéséig Magyarország nem ismerheti el a szerződés kötelező
+hatályát.
 
 
 ### 69. cikk — Az Alkotmánybíróság eljárása és az Alkotmánybírósághoz fordulás

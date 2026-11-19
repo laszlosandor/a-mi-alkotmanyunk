@@ -22,13 +22,13 @@ primary_sources:
     article: "62, 63"
     why: "an enumerated list of acts without countersignature; other decisions are countersigned and the Government answers for them"
   - country: PL
-    article: "144"
-    why: "official acts require the Prime Minister's signature, with an enumerated list of exceptions"
+    article: "133, 144"
+    why: "the President may refer a treaty to the Constitutional Tribunal; applications to the Tribunal are exempt from countersignature"
 hungarian_baseline_used: full
 durability: countersignature uncoded (zero codebook hits); first-pass governs (topics 04/06)
 references_articles: []
 referenced_by_articles: [50]
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 51 — Countersignature and accountability
@@ -44,8 +44,8 @@ of the Prime Minister or of the responsible Minister.
 
 (c) signing and promulgating a law or an amendment to this Constitution;
 
-(d) returning a law to the National Assembly, or referring a law or an
-amendment to this Constitution to the Constitutional Court;
+(d) returning a law to the National Assembly, or referring a law, an amendment
+to this Constitution or an international treaty to the Constitutional Court;
 
 (e) convening the National Assembly in extraordinary session; and
 

@@ -1,4 +1,4 @@
-# Drafting brief — Article 5: Official and recognized languages
+# Drafting brief — Article 5: Languages and nationalities
 
 This brief serves a targeted draft or re-draft of one article. For batch
 work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
@@ -7,9 +7,9 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 ## Task
 
-Draft **Article 5: Official and recognized languages** of the proposed Hungarian constitution.
+Draft **Article 5: Languages and nationalities** of the proposed Hungarian constitution.
 
-This article belongs to Part I — Foundational Provisions. Current file status: **draft-v2**
+This article belongs to Part I — Foundational Provisions. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -38,6 +38,8 @@ This article belongs to Part I — Foundational Provisions. Current file status:
 
 - FI, Article 17: official languages plus protection of minority languages
 - ES, Article 3: official language plus recognition of regional languages
+- SI, Article 64: education in the national communities' languages and self-government
+- HU, Article XXIX(1), XXIX(2) (2011 Fundamental Law): individual nationality rights and local and national self-governments
 
 ### Hungarian baseline use
 
@@ -48,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Hungarian is the official language. The State recognizes and protects the languages of nationalities living in Hungary and guarantees their use under conditions set by law. Hungary supports Hungarian Sign Language as a recognized language.
+> Hungarian is the official language. The State recognizes and protects the languages of nationalities living in Hungary and guarantees their use under conditions set by law. Hungary supports Hungarian Sign Language. Members of the nationalities have the right to preserve their identity, maintain their culture and receive education in their mother tongue. Their communities may establish local and national self-governments.
 
 ### Drafting instructions
 
@@ -58,7 +60,7 @@ frontmatter (filled in by you):
 ```yaml
 ---
 article: 5
-title: Official and recognized languages
+title: Languages and nationalities
 part: I — Foundational Provisions
 primary_sources:
   - country: FI
@@ -67,11 +69,17 @@ primary_sources:
   - country: ES
     article: 3
     why: official language plus recognition of regional languages
+  - country: SI
+    article: 64
+    why: education in the national communities' languages and self-government
+  - country: HU
+    article: XXIX(1), XXIX(2) (2011 Fundamental Law)
+    why: individual nationality rights and local and national self-governments
 hungarian_baseline_used: full
 durability: LANGPROT fastest-spreading identity provision (+40 since 1990); sign language uncoded (topic 01)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 
@@ -102,7 +110,7 @@ After writing the article and before declaring completion:
 5. **Run** `scripts/check-cross-refs.py` and
    `scripts/assemble-constitution.py`; both must pass.
 
-Commit a first draft with `feat(article-5): draft Official and recognized languages`; commit a
+Commit a first draft with `feat(article-5): draft Languages and nationalities`; commit a
 revision with `fix(article-5): <short summary of the change>`.
 
 ### Self-review pass
@@ -120,4 +128,4 @@ Before declaring done, re-read the article and verify:
 
 - Primary output file: `articles/05-official-language.md`
 - Updates: `research/GLOSSARY.md`, `research/DECISIONS.md`, `research/CROSS-REFS.md`, `research/HANDOFF.md` as needed
-- Confirm completion by printing: "Article 5 complete: Official and recognized languages"
+- Confirm completion by printing: "Article 5 complete: Languages and nationalities"

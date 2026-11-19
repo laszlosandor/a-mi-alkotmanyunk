@@ -15,7 +15,7 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-11-17)
+## Project status (as of 2026-11-18)
 
 - **Milestone:** a media discussion release; no deadline. László Sándor has
   final editorial authority. English is the initial baseline; Hungarian-only
@@ -58,6 +58,10 @@ scaffolding first; do not improvise.
   and prompts use 1–101. Historical research/reviews/decisions keep their original
   numbering: pre-consolidation 42a became 43 and old 43–100 became 44–101.
   `scripts/renumber-42a.py` records the mapping.
+- **November 18 discussion text:** owner rulings implemented in Articles 5, 14,
+  20, 30, 39, 51, 55 and 68. Read the 18 November DECISIONS entry and current
+  handoff before reopening those choices. The feature comparison now covers 336
+  items, with 67.7% weighted agreement. Hungarian review is ongoing.
 - **Hungarian:** complete, with hu-vN statuses. Offices and "állam" are
   lower-case (owner decision 2026-11-10; STYLE-HU §4). Exact paired source/body
   versions are tracked in `research/bilingual-revisions.json`; draft labels are

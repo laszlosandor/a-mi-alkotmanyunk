@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 51: Countersignature and accountability** of the proposed Hungarian constitution.
 
-This article belongs to Part VI — The President of the Republic. Current file status: **draft-v2**
+This article belongs to Part VI — The President of the Republic. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -38,6 +38,7 @@ This article belongs to Part VI — The President of the Republic. Current file 
 
 - DE, Article 58: countersignature rule with enumerated exceptions
 - IT, Article 89: countersignature requirement with named exceptions
+- PL, Article 133, 144: treaty referral by the President and the exemption of court referrals from countersignature
 
 ### Hungarian baseline use
 
@@ -48,7 +49,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Presidential acts require the Prime Minister's or responsible Minister's countersignature, except proposing a Prime Minister, dissolution, signing and promulgating laws or constitutional amendments, returning laws or referring laws or amendments to the Constitutional Court, extraordinary sessions, and addresses to the National Assembly. Countersigning ministers answer for the act to the National Assembly. The President does not appoint the Prime Minister.
+> Presidential acts require the Prime Minister's or responsible Minister's countersignature, except proposing a Prime Minister, dissolution, signing and promulgating laws or constitutional amendments, returning laws, referring laws, amendments or treaties to the Constitutional Court, extraordinary sessions, and addresses to the National Assembly. Countersigning ministers answer for the act to the National Assembly. The President does not appoint the Prime Minister.
 
 ### Drafting instructions
 
@@ -67,11 +68,14 @@ primary_sources:
   - country: IT
     article: 89
     why: countersignature requirement with named exceptions
+  - country: PL
+    article: 133, 144
+    why: treaty referral by the President and the exemption of court referrals from countersignature
 hungarian_baseline_used: full
 durability: countersignature uncoded (zero codebook hits); first-pass governs (topics 04/06)
 references_articles: []
 referenced_by_articles: [50]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

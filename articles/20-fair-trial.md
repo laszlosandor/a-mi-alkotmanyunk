@@ -24,7 +24,7 @@ primary_sources:
     url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
   - country: MT
     article: "39"
-    why: "a fair hearing within a reasonable time by an independent and impartial court established by law"
+    why: "a fair hearing before an independent and impartial court, a free interpreter and protection against compelled testimony at trial"
   - country: SI
     article: "23, 25"
     why: "judicial protection by an independent, impartial court constituted by law; right to legal remedies"
@@ -32,8 +32,8 @@ primary_sources:
     article: "21"
     why: "a case is dealt with without undue delay by a competent court; reasoned decision and right of appeal"
   - country: SK
-    article: "46, 47"
-    why: "judicial protection of rights; right to legal assistance from the outset of proceedings"
+    article: "46, 47, 50(4)"
+    why: "judicial protection, legal assistance from the outset, an interpreter and the right of the accused to refuse to testify"
   - country: CY
     article: "30"
     why: "a fair and public hearing within a reasonable time by an independent, impartial and competent court established by law"
@@ -41,7 +41,7 @@ hungarian_baseline_used: full
 durability: Mainstream + durable criminal-procedure cluster (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 20 — Right to a fair trial and effective remedy
@@ -50,7 +50,10 @@ status: draft-v3
 hearing within a reasonable time. The court shall be an independent and impartial
 tribunal established by law. Every judgment states its reasons.
 
-(2) Every person charged with a criminal offence has the right:
+(2) Anyone suspected of or charged with a criminal offence has the right to
+remain silent. If they cannot understand or speak the language of the
+proceedings, they have the right to an interpreter free of charge. Every
+person charged with a criminal offence also has the right:
 
 (a) to be informed promptly of the charge;
 

@@ -360,6 +360,22 @@
             "source_sha256": "2c0506a172273ba805b217314c0c4c1bd0f792e96a2515d2598bc14e3c14c09e",
             "body_sha256": "288bc3bf19b763e26899081ca9d4dde49169cdbd8688553262edfe694e04ed74"
           }
+        },
+        {
+          "recorded_at": "2026-11-18T20:10:52+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Read the amended English and Hungarian articles side by side, including grounds, standing, timing, safeguards and optional ceremonial acts. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/05-official-language.md",
+            "source_sha256": "530d53f498740d65b8f0e670331e25f8257c3768e09d229a8e8adfab4eb75919",
+            "body_sha256": "fbfad30fa310e7e537c0b1b95bc297c10a9309f2db8454dfe00522ccc011226f"
+          },
+          "hu": {
+            "path": "translation/05-official-language.md",
+            "source_sha256": "ac98647ac799aab801f644e41ff48e28b03ca198a0952fc524b75fc34d890d8e",
+            "body_sha256": "f6163b9d299a1f5954277505328ddd9bd17dc68e4df5f71f5a67ded341f90974"
+          }
         }
       ]
     },
@@ -972,6 +988,22 @@
             "source_sha256": "767db6f52dd27f747091b1c0d333ee43d4f4a6ad41c519e056e995e5fb05b024",
             "body_sha256": "665c2c3b507d7664bd7894e29fd71c22d7a6c80c82dbeda6547272e074e8cc3b"
           }
+        },
+        {
+          "recorded_at": "2026-11-18T20:10:52+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Read the amended English and Hungarian articles side by side, including grounds, standing, timing, safeguards and optional ceremonial acts. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/14-freedom-of-expression-and-media.md",
+            "source_sha256": "d42a992d8c798e4b11e1ea74289b7c55dcc7214e50720109a613750a2a0732be",
+            "body_sha256": "26b632d5b2cd138dbbc62d363a0c092e4bbe1a9395269881ad11b8ac47d1cff0"
+          },
+          "hu": {
+            "path": "translation/14-freedom-of-expression-and-media.md",
+            "source_sha256": "509a0b2ddf72ba9555b97845ee4598540dc233fda6ae5a7421eb1856d582d25a",
+            "body_sha256": "7c47137da8cfa321639ed6e69abc69defe0b4fcc03ecfaa2e02ab250816b460b"
+          }
         }
       ]
     },
@@ -1427,6 +1459,22 @@
             "path": "translation/20-fair-trial.md",
             "source_sha256": "fe71f1bfef07ac27a92e4aa91185c005214e2b6bfcaf8710791eee822bba24b5",
             "body_sha256": "3f851ea340cacaa8fd4292c869e4ebf71850e1ff0c3a0eae297b1af305bb0c00"
+          }
+        },
+        {
+          "recorded_at": "2026-11-18T20:10:52+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Read the amended English and Hungarian articles side by side, including grounds, standing, timing, safeguards and optional ceremonial acts. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/20-fair-trial.md",
+            "source_sha256": "6ddae70f4a9292523656656ea91d465636e59864a45ea8d70ac8269ed612b124",
+            "body_sha256": "d88f46b37479f31a8fb78982ddae30f9c51a43898847e5a97841b5cc466163a7"
+          },
+          "hu": {
+            "path": "translation/20-fair-trial.md",
+            "source_sha256": "5d8c7b13eee5553b0ca2103e4f7033733089775a2204c93eaaee6d5089ed2d4e",
+            "body_sha256": "024469965719a6be7fc27dd66459d49317d9642858b68ebf428e397bb5b3a7da"
           }
         }
       ]
@@ -2172,6 +2220,22 @@
             "source_sha256": "56b650e915e72e7a5e96696584ddc48ca2504940a7d5ca44f83424b066ae4bb3",
             "body_sha256": "96cd3b02db6a45e4fce296d449f1398df785cface5ed8459fe7633b6d9ed6651"
           }
+        },
+        {
+          "recorded_at": "2026-11-18T20:10:52+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Read the amended English and Hungarian articles side by side, including grounds, standing, timing, safeguards and optional ceremonial acts. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/30-rights-of-the-child.md",
+            "source_sha256": "50ace52cee9636a8e856071494b1510007f269f2d5d1420c4296dd3deede8d39",
+            "body_sha256": "62f521abc85d5bc10e8165ee54b2f40a023ef2a6e65d387c16dac526b6e9155f"
+          },
+          "hu": {
+            "path": "translation/30-rights-of-the-child.md",
+            "source_sha256": "d86725fd47e6848fe94ad6373a9c9910b04f985ac9c80fb7f40bd35352487de0",
+            "body_sha256": "91332a69afdf950777138aaa4e290f22f18680eb5d48f1fe961fd03a0c5ae263"
+          }
         }
       ]
     },
@@ -2703,6 +2767,22 @@
             "path": "translation/39-status-of-members.md",
             "source_sha256": "f12ecd4626bd16b85c7c754c428c0ed92c76e54749f9a0acc8256091177c4969",
             "body_sha256": "0a676e42b50a606f069967a87e457a5b04331f28cc6c9e7ed4d551d4e678bae8"
+          }
+        },
+        {
+          "recorded_at": "2026-11-18T20:10:52+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Read the amended English and Hungarian articles side by side, including grounds, standing, timing, safeguards and optional ceremonial acts. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/39-status-of-members.md",
+            "source_sha256": "532c425477669b413ef1112f02c8e89630bf19abc391f61070d910a5928985ba",
+            "body_sha256": "ed092dbc0c058d2a90c0653b1ceb1b6d6c1dd077c083e518852c15a5e7b25aaf"
+          },
+          "hu": {
+            "path": "translation/39-status-of-members.md",
+            "source_sha256": "9a9e03f294eed48aba70f09c7f8159a7df929907ede43b963dc1fd37beab5964",
+            "body_sha256": "7f6f94c5cccdc4f633eff91885c4711903dd5bb4a0c8f45ffcc1492c019c5987"
           }
         }
       ]
@@ -3600,6 +3680,22 @@
             "source_sha256": "77b37a383ce216076cb044104ac84c528b9d8e9524a8b91a331352b8bd1fef3c",
             "body_sha256": "70cfd07080e90e652b58884e3b093206f7b5a53b85dfaf5693f1808035217227"
           }
+        },
+        {
+          "recorded_at": "2026-11-18T20:10:52+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Read the amended English and Hungarian articles side by side, including grounds, standing, timing, safeguards and optional ceremonial acts. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/51-countersignature-and-accountability.md",
+            "source_sha256": "3dfbae0001463ca068ee800086c19d4c4b4b500fe6774b066a879c668713e204",
+            "body_sha256": "4745a6f83afe707d455de7cbcbbdf5675d684cba3e97b136f285b9df219ae9ed"
+          },
+          "hu": {
+            "path": "translation/51-countersignature-and-accountability.md",
+            "source_sha256": "705380d476a377820c133464881b4abd1e4a2c9a4c60629aae2b486c0f11e9c9",
+            "body_sha256": "d899ece9462aa945f4742c8c080d8e81c71e49079cf8786ec77de9311003e962"
+          }
         }
       ]
     },
@@ -3919,6 +4015,22 @@
             "path": "translation/55-prime-minister.md",
             "source_sha256": "04d315cd5a8f0d00497980cb15409c041f3ccab7bc500733678b98e903ae57e6",
             "body_sha256": "76f9bce26a668545d334685d8ba0a06b7c0d4e5ca971ee8bd4aacbaecb776f30"
+          }
+        },
+        {
+          "recorded_at": "2026-11-18T20:10:52+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Read the amended English and Hungarian articles side by side, including grounds, standing, timing, safeguards and optional ceremonial acts. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/55-prime-minister.md",
+            "source_sha256": "e2cb1d7849b71d28d9fcfa9d1ebb448b12f5c567b09ce8761ac18565b38ac8f6",
+            "body_sha256": "095c8ee0faa2c0a2c99136675811512e50cf18d6044e0c1a8b4b373c2850550a"
+          },
+          "hu": {
+            "path": "translation/55-prime-minister.md",
+            "source_sha256": "5f2ee4a2d5f4ca9b8a92c80fd8a0dd3a9036f211cc0999c48b12263cfe543c5d",
+            "body_sha256": "77f48d39af8ab16655c6e61f2858dbe8eb4c6f92007a8f6d579c5992062af3f2"
           }
         }
       ]
@@ -4867,6 +4979,22 @@
             "path": "translation/68-constitutional-court-jurisdiction.md",
             "source_sha256": "3e1b82da1a9bbed22c03546c083ac63842c113ed333e904d8c7761ff3e49561b",
             "body_sha256": "685938a1c2616b457cb0333a10b07cd560396ff55fa458835ecf79041c849caf"
+          }
+        },
+        {
+          "recorded_at": "2026-11-18T20:10:52+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Read the amended English and Hungarian articles side by side, including grounds, standing, timing, safeguards and optional ceremonial acts. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "f05cd2b272a74337ee2e5c5c9372bf6e30572add1d650002125ddcbafd9cbad3",
+            "body_sha256": "8211547edd66eddc53789f78d508aef494f1b7a31fe8ee7c74e6dcef52799b82"
+          },
+          "hu": {
+            "path": "translation/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "488465892227884fa5ec20ac23aed19af844f929cf96b300f0c1de8d05ee099c",
+            "body_sha256": "af417ae47d2941544b7a497a19892c7daca8f720ab1d5659c2450b742ce5b159"
           }
         }
       ]

@@ -16,8 +16,14 @@ primary_sources:
     article: "12"
     why: "freedom of expression without prior prevention; documents of the authorities are public"
   - country: PT
-    article: "38"
-    why: "freedom of the press; protection of journalists' sources; independence of public-sector media"
+    article: "38(2), 38(4), 38(6)"
+    why: "journalistic sources, limits on media concentration and independence of public media; Portugal separately requires a public radio and television service"
+  - country: GR
+    article: "14(9)"
+    why: "safeguards against concentration of control across media to preserve pluralism"
+  - country: LT
+    article: "44"
+    why: "neither the State nor political parties, private organisations or individuals may monopolise the media"
   - country: SK
     article: "26"
     why: "freedom of expression and the right to information; censorship is banned"
@@ -28,7 +34,7 @@ hungarian_baseline_used: partial
 durability: EXPRESS 88% EUw; no-censorship improves the HU baseline; pluralism wording ahead of the coded field, deliberate; INFOACC fastest-spreading (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 14 — Freedom of expression and freedom of the media
@@ -41,8 +47,10 @@ guaranteed. There shall be no prior censorship.
 
 (3) The protection of journalistic sources is guaranteed by law.
 
-(4) Public-service broadcasting serves the public interest and operates
-independently of political control.
+(4) The law shall prevent concentrations of media ownership or control that
+threaten pluralism. The law may provide for public-service media. Such media
+serve the public interest and are independent in their operations and editorial
+decisions.
 
 (5) Every person has the right of access to data of public interest held by public
 authorities or relating to the use of public funds and public property, subject

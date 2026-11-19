@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 30: Rights of the child** of the proposed Hungarian constitution.
 
-This article belongs to Part III — Social, Economic, and Cultural Rights and Objectives of the State. Current file status: **draft-v3**
+This article belongs to Part III — Social, Economic, and Cultural Rights and Objectives of the State. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -37,7 +37,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights and O
 ### Primary source constitutions (per SKELETON.md)
 
 - FI, Article 6(3): child treated as an individual with own rights
-- PT, Article 69: detailed protection including against exploitation
+- PT, Article 69: protection of children and prohibition on employment of school-age children
+- EU CFR, Article 32: school-leaving age, limited exceptions and protection at work
 
 ### Hungarian baseline use
 
@@ -48,7 +49,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) Every child has the right to the care and protection necessary for their well-being. (2) In all actions concerning children, whether by public authorities or by private institutions, the best interests of the child shall be a primary consideration. (3) Every child has the right to express their views on matters that concern them. Those views are given due weight according to the child's age and maturity.
+> (1) Every child has the right to the care and protection necessary for their well-being. (2) In all actions concerning children, whether by public authorities or by private institutions, the best interests of the child shall be a primary consideration. (3) Every child has the right to express their views on matters that concern them. Those views are given due weight according to the child's age and maturity. (4) Employment below the minimum school-leaving age is permitted only in exceptional cases set by law. Work that endangers a child's health or development or interferes with education is prohibited.
 
 ### Drafting instructions
 
@@ -66,12 +67,15 @@ primary_sources:
     why: child treated as an individual with own rights
   - country: PT
     article: 69
-    why: detailed protection including against exploitation
+    why: protection of children and prohibition on employment of school-age children
+  - country: EU CFR
+    article: 32
+    why: school-leaving age, limited exceptions and protection at work
 hungarian_baseline_used: full
 durability: Mainstream child-protection cluster; best-interests standard uncoded (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

@@ -10,8 +10,8 @@ primary_sources:
     article: "98(2)"
     why: "directs and coordinates government activity"
   - country: SE
-    article: "IG 6:1"
-    why: "the Government consists of the Prime Minister and other ministers, whom the Prime Minister appoints"
+    article: "IG 6:1, 6:8"
+    why: "the Prime Minister appoints and dismisses the other ministers"
   - country: FI
     article: "66"
     why: "the Prime Minister directs the activities of the Government and oversees its work"
@@ -19,16 +19,16 @@ primary_sources:
     article: "28"
     why: "the Taoiseach is head of the Government and may require a member's resignation"
   - country: AT
-    article: "70"
-    why: "ministers are appointed and dismissed on the Chancellor's recommendation"
+    article: "70, 72(1)"
+    why: "ministers are appointed and dismissed on the Chancellor's recommendation and sworn in by the President; Austria requires the oath before taking office"
   - country: HU
-    article: "18 (2011 Fundamental Law)"
-    why: "the Prime Minister defines the general policy of the Government"
-hungarian_baseline_used: full
+    article: "16(7), 16(9), 18(1) (2011 Fundamental Law)"
+    why: "ministers take office on appointment or on the specified date and swear before the Assembly; the Prime Minister defines government policy"
+hungarian_baseline_used: partial
 durability: Richtlinienkompetenz uncoded; first-pass-recommended formulation (topic 06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 55 — The Prime Minister
@@ -42,3 +42,7 @@ ministry on their own responsibility.
 
 (3) The Prime Minister appoints and dismisses the Ministers, and may propose
 changes in the structure of the ministries.
+
+(4) Ministers take office on appointment or on a later date specified in the
+appointment. They may take the oath of office before the President of the
+Republic.

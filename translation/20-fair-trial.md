@@ -24,7 +24,7 @@ primary_sources:
     url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
   - country: MT
     article: "39"
-    why: "a fair hearing within a reasonable time by an independent and impartial court established by law"
+    why: "a fair hearing before an independent and impartial court, a free interpreter and protection against compelled testimony at trial"
   - country: SI
     article: "23, 25"
     why: "judicial protection by an independent, impartial court constituted by law; right to legal remedies"
@@ -32,8 +32,8 @@ primary_sources:
     article: "21"
     why: "a case is dealt with without undue delay by a competent court; reasoned decision and right of appeal"
   - country: SK
-    article: "46, 47"
-    why: "judicial protection of rights; right to legal assistance from the outset of proceedings"
+    article: "46, 47, 50(4)"
+    why: "judicial protection, legal assistance from the outset, an interpreter and the right of the accused to refuse to testify"
   - country: CY
     article: "30"
     why: "a fair and public hearing within a reasonable time by an independent, impartial and competent court established by law"
@@ -41,9 +41,9 @@ hungarian_baseline_used: full
 durability: Mainstream + durable criminal-procedure cluster (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 20. cikk — A tisztességes eljáráshoz és a hatékony jogorvoslathoz való jog
@@ -53,7 +53,9 @@ tisztességes és nyilvános tárgyaláson, észszerű időn belül bírálják 
 eljáró bíróság törvény által felállított, független és pártatlan. A bíróság
 minden ítéletét megindokolja.
 
-(2) Minden bűncselekménnyel vádolt személynek joga van:
+(2) Akit bűncselekménnyel gyanúsítanak vagy vádolnak, nem köteles vallomást
+tenni. Ha az eljárás nyelvét nem érti vagy nem beszéli, joga van ingyenes
+tolmácsoláshoz. A vádlottnak joga van továbbá:
 
 (a) a vádról való haladéktalan tájékoztatáshoz;
 

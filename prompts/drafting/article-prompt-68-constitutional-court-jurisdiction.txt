@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 68: Jurisdiction of the Constitutional Court** of the proposed Hungarian constitution.
 
-This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v2**
+This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -36,6 +36,8 @@ This article belongs to Part IX — The Constitutional Court. Current file statu
 
 - DE, Article 94(1)–(3) (post-2024 Basic Law): enumerated jurisdiction and statutory additions
 - ES, Article 161-162: clear list of competences and standing
+- SK, Article 125a: prior treaty referral by the President or Government; adverse ruling bars ratification
+- CZ, Article 87(2), 89(3): ratification waits for judgment and for removal of any constitutional conflict
 
 ### Hungarian baseline use
 
@@ -46,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The Constitutional Court rules on the conformity of laws and other legal acts with this Constitution; on individual constitutional complaints; on disputes between state organs over their constitutional powers; on the constitutionality of political parties; and on other matters expressly conferred upon it by this Constitution.
+> The Constitutional Court rules on the conformity of laws and other legal acts with this Constitution; on individual constitutional complaints; on disputes between state organs over their constitutional powers; on the constitutionality of political parties; and on other matters expressly conferred upon it by this Constitution. Before Hungary consents to be bound by a treaty, the President or Government may refer it to the Court. Consent waits for judgment and for removal of any constitutional conflict it finds.
 
 ### Drafting instructions
 
@@ -65,11 +67,17 @@ primary_sources:
   - country: ES
     article: 161-162
     why: clear list of competences and standing
+  - country: SK
+    article: 125a
+    why: prior treaty referral by the President or Government; adverse ruling bars ratification
+  - country: CZ
+    article: 87(2), 89(3)
+    why: ratification waits for judgment and for removal of any constitutional conflict
 hungarian_baseline_used: full
 durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
 references_articles: [69]
 referenced_by_articles: [42]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

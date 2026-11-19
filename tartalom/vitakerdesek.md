@@ -71,9 +71,7 @@ Ezekre más európai alkotmányokban van példa. A tervezetbe azért nem került
 - **Az államhatár.** A [finn alkotmány](https://www.constituteproject.org/constitution/Finland_2018) szerint a határt csak az országgyűlés hozzájárulásával lehet megváltoztatni. A tervezet csak annyit mond, hogy az ország egységes és oszthatatlan (1. cikk).
 - **Esélyegyenlőség.** Az [olasz](https://www.constituteproject.org/constitution/Italy_2020) és a [spanyol alkotmány](https://www.constituteproject.org/constitution/Spain_2011) az állam feladatává teszi, hogy elhárítsa a szabadság és az egyenlőség tényleges akadályait. A tervezet ezt csak a nők és a férfiak egyenlőségére mondja ki (8. cikk).
 - **A büntetés célja.** Az [olasz](https://www.constituteproject.org/constitution/Italy_2020) és a [spanyol alkotmány](https://www.constituteproject.org/constitution/Spain_2011) szerint a büntetés célja az elítélt visszavezetése a társadalomba.
-- **Nemzetközi szerződések előzetes vizsgálata.** A [lengyel](https://www.constituteproject.org/constitution/Poland_2009) és a [cseh alkotmány](https://www.constituteproject.org/constitution/Czech_Republic_2013) megengedi, hogy az alkotmánybíróság a megerősítés előtt megvizsgálja a szerződést.
-- **A védelem további jogai.** Több alkotmány kimondja a hallgatás jogát, a tolmácshoz való jogot és azt, hogy jogellenesen szerzett bizonyíték nem használható fel.
-- **A képviselők összeférhetetlensége.** A tervezet nem mondja meg, milyen tisztséget vagy üzleti érdekeltséget nem viselhet egy képviselő.
+- **A jogellenesen szerzett bizonyíték.** Mondja-e ki az Alkotmány, hogy a bíróság az ilyen bizonyítékot nem használhatja fel?
 
 ## Hogyan lesz egy vitaanyagból alkotmány?
 

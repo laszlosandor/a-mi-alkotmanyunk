@@ -1,4 +1,4 @@
-# Alignment with the peers, measured in both directions (17 November 2026)
+# Alignment with the peers, measured in both directions (18 November 2026)
 
 This review replaces `corpus-alignment-2026.md` (October). That file scored 47
 features that were all coded as present in the draft, so it could show only
@@ -12,64 +12,63 @@ much as the reverse.
 - One row per compared item: `peer-alignment-2026-11.csv`
 - Recompute: `python3 scripts/peer_alignment.py --lists --csv research/reviews/peer-alignment-2026-11.csv`
 
-## Result in four sentences
+## November 18 results
 
-On 337 items the draft agrees with the weighted EU peers 68.0 per cent of the
-time. The median peer agrees with the other 25 peers 67.9 per cent of the time,
-and the range among peers is 63.7 to 71.5, so the draft is as typical of the
-group as its middle member: 13 of the 26 peers are less typical. Where the
-draft departs from the majority answer, it does so 72 times by having something
-most peers lack and 18 times by lacking something most peers have. Against the
-ten highest-ranked peers the same asymmetry is 747 to 209.
+Across 336 scored items, weighted agreement with the 26 EU peers is 67.7%.
+The median peer agrees with the other 25 on 67.9% (range 63.8–71.5%).
+The draft includes 77 features absent from the weighted majority and omits 17
+that the majority includes. On 17 November the figures were 68.0%, 72 and 18.
 
 ## What was compared
 
-| | |
-|---|---|
-| Peers | The 26 EU members, weighted as in `country-weights.md` |
-| Peer data | CCP Characteristics v5, the 2023 row of each country |
-| Questions | 190 yes/no questions that at least one peer answers yes, 18 single-answer questions (how the head of state is chosen, term lengths, amendment majority), 25 multiple-answer questions (who may challenge a law, who proposes an amendment, grounds of equality) |
-| Items | 337, after each option of a multiple-answer question becomes its own yes/no item and options nobody has are dropped |
-| Draft | Coded by hand from the text of 17 November 2026; six questions that cannot apply (second chamber, indigenous groups) are left out |
+The comparison uses the 2023 CCP Characteristics v5 row for each of the 26
+other EU member states, weighted as in `country-weights.md`. Each yes/no
+question and each single-answer question contributes one item. Each substantive
+option on a multiple-answer question is scored separately if it appears in
+the draft or in the comparison data. The 336 items come from 226 questions.
+A country contributes to a pairwise comparison only where both answers can
+be scored.
+
+Treaty review, mandate loss, interpretation, silence and child employment now
+have explicit constitutional text. Treaty review also changes the Court's
+list of powers. CCP v5 codes sociocultural autonomy for domestic communities
+as “other” (SELFDET, 96). Article 5(5) now fits that definition. This analysis
+uses the same binary questionnaire for all benchmarks and omits this item
+from each. The narrower radio question still scores zero because Article 14
+covers media of all kinds. State operation of media is outside this selected
+questionnaire. The two coding files linked above contain the current values.
 
 ## Two benchmarks from the same data
 
 | Weighted mean agreement with the 26 peers | All peers | Top ten |
 |---|---:|---:|
-| Draft | 68.0% | 66.0% |
+| Draft | 67.7% | 65.5% |
 | 2011 Fundamental Law | 68.3% | 66.6% |
-| A peer with the other 25 (median; range) | 67.9% (63.7–71.5) | |
+| A peer with the other 25 (median; range) | 67.9% (63.8–71.5) | |
 
 | Answer equals the weighted majority answer | |
 |---|---:|
-| Draft | 71.8% |
+| Draft | 70.5% |
 | 2011 Fundamental Law | 75.4% |
-| A peer against the rest (median; range) | 75.1% (68.4–83.4) |
+| A peer against the rest (median; range) | 75.1% (68.6–83.3) |
 
-The draft is inside the peers' own spread on both measures: at the median on
-the first, in the lower third on the second. The second is lower because the
-draft says yes more often than the majority does.
-
-The Fundamental Law of 2011 scores the same as the draft. This is the most
-important limit of the exercise. A count of features cannot see what went wrong
-in Hungary after 2010: the same offices and rights are listed in a text that
-allowed one majority to fill every office. Alignment of this kind is a
-necessary check that the draft is not eccentric. It is no evidence that the
-safeguards work.
+Both Hungarian texts fall within the range of the peers. The similarity of
+the two scores illustrates how little the presence of an institution tells us
+about its independence, appointments or practical operation.
 
 ## By block
 
 | Block | Items | Draft | 2011 text | Median peer with the others |
 |---|---:|---:|---:|---:|
-| General provisions and amendment | 36 | 70.0% | 66.2% | 67.0% |
+| General and amendment | 36 | 70.0% | 66.2% | 67.0% |
 | Executive | 52 | 70.4% | 74.5% | 71.7% |
 | Emergency | 11 | 68.3% | 50.4% | 68.7% |
-| Legislature | 21 | 76.3% | 74.5% | 68.6% |
-| Courts and constitutional review | 57 | 68.0% | 71.6% | 69.5% |
+| Legislature | 21 | 76.2% | 74.5% | 68.6% |
+| Courts and review | 57 | 67.2% | 71.6% | 69.5% |
 | Territory, parties, elections | 19 | 73.2% | 74.7% | 76.7% |
-| Independent bodies, international law | 18 | 71.6% | 67.5% | 75.1% |
-| Duties and criminal procedure | 29 | 65.4% | 57.8% | 62.4% |
-| Citizenship and rights | 93 | 63.6% | 66.1% | 64.5% |
+| Independent bodies, international law | 18 | 74.4% | 67.5% | 75.1% |
+| Duties and criminal procedure | 29 | 63.1% | 57.8% | 62.4% |
+| Citizenship and rights | 92 | 62.9% | 66.1% | 64.6% |
 
 No block is more than four points from the median peer. The largest gain over
 the 2011 text is in the emergency chapter, where the Fundamental Law is the
@@ -79,65 +78,52 @@ outlier and the draft is not.
 
 | Rank | Peer | Draft | 2011 text | The peer with the other peers |
 |---:|---|---:|---:|---:|
-| 1 | IE | 53.5% | 56.4% | 63.9% |
-| 2 | MT | 65.9% | 64.8% | 66.7% |
-| 3 | AT | 60.3% | 62.6% | 66.1% |
-| 4 | DE | 69.4% | 73.6% | 67.7% |
-| 5 | LU | 62.8% | 61.7% | 70.0% |
-| 6 | FI | 70.0% | 72.3% | 71.5% |
-| 7 | SI | 79.0% | 75.8% | 69.7% |
-| 8 | SK | 76.9% | 76.7% | 69.6% |
-| 9 | SE | 65.8% | 66.1% | 68.7% |
-| 10 | DK | 58.2% | 57.2% | 67.7% |
-| 11 | GR | 68.8% | 69.0% | 66.5% |
-| 12 | ES | 65.2% | 66.8% | 66.4% |
+| 1 | IE | 52.3% | 56.4% | 63.9% |
+| 2 | MT | 66.8% | 64.8% | 66.6% |
+| 3 | AT | 59.5% | 62.6% | 66.1% |
+| 4 | DE | 68.0% | 73.6% | 67.7% |
+| 5 | LU | 61.3% | 61.7% | 70.0% |
+| 6 | FI | 69.6% | 72.3% | 71.5% |
+| 7 | SI | 79.6% | 75.8% | 69.8% |
+| 8 | SK | 78.1% | 76.7% | 69.8% |
+| 9 | SE | 64.6% | 66.1% | 68.7% |
+| 10 | DK | 57.0% | 57.2% | 67.7% |
+| 11 | GR | 68.3% | 69.0% | 66.4% |
+| 12 | ES | 64.4% | 66.8% | 66.4% |
 | 13 | PT | 73.0% | 74.2% | 65.8% |
 | 14 | PL | 76.7% | 76.3% | 69.2% |
-| 15 | NL | 59.3% | 58.6% | 68.1% |
-| 16 | LT | 76.4% | 76.2% | 69.3% |
-| 17 | EE | 71.0% | 73.2% | 68.7% |
-| 18 | CZ | 71.8% | 71.7% | 69.4% |
-| 19 | LV | 70.3% | 67.1% | 70.9% |
-| 20 | CY | 65.2% | 65.9% | 67.2% |
-| 21 | HR | 77.6% | 79.5% | 68.5% |
-| 22 | RO | 73.1% | 72.6% | 67.5% |
-| 23 | FR | 56.7% | 58.4% | 63.7% |
-| 24 | IT | 69.1% | 68.7% | 67.2% |
-| 25 | BG | 75.2% | 74.3% | 68.1% |
-| 26 | BE | 60.3% | 59.1% | 66.6% |
+| 15 | NL | 57.9% | 58.6% | 68.1% |
+| 16 | LT | 78.2% | 76.2% | 69.4% |
+| 17 | EE | 71.9% | 73.2% | 68.9% |
+| 18 | CZ | 72.4% | 71.7% | 69.4% |
+| 19 | LV | 68.6% | 67.1% | 70.9% |
+| 20 | CY | 64.8% | 65.9% | 67.2% |
+| 21 | HR | 77.8% | 79.5% | 68.5% |
+| 22 | RO | 73.0% | 72.6% | 67.5% |
+| 23 | FR | 56.2% | 58.4% | 63.8% |
+| 24 | IT | 68.8% | 68.7% | 67.2% |
+| 25 | BG | 75.8% | 74.3% | 68.1% |
+| 26 | BE | 58.5% | 59.1% | 66.6% |
 
-The draft is closest to Slovenia, Croatia, Slovakia, Poland and Lithuania: it
-reads as a constitution of the generation written after 1989. It is furthest
-from Ireland, France, Denmark, the Netherlands, Austria and Belgium. Those are
-the oldest and tersest texts in the pool, and they are also the peers that
-agree least with everyone else.
-
-The distance from the top-ranked peers runs almost entirely one way. Counting
-yes/no items only:
+Slovenia and Croatia are among the closest peers on the questionnaire.
+Shorter constitutional texts, including Denmark's and Ireland's, leave more
+features outside the written constitution. Below are counts of differing
+binary items, including the options on multiple-answer questions.
 
 | Top-ten peer | Only the draft has it | Only the peer has it |
 |---|---:|---:|
-| IE | 97 | 36 |
-| MT | 77 | 21 |
-| AT | 92 | 20 |
-| DE | 55 | 27 |
-| LU | 93 | 9 |
-| FI | 69 | 17 |
-| SI | 37 | 24 |
-| SK | 41 | 27 |
-| SE | 79 | 15 |
-| DK | 107 | 13 |
+| IE | 101 | 35 |
+| MT | 78 | 17 |
+| AT | 96 | 18 |
+| DE | 59 | 27 |
+| LU | 97 | 9 |
+| FI | 72 | 15 |
+| SI | 39 | 20 |
+| SK | 42 | 22 |
+| SE | 83 | 14 |
+| DK | 111 | 12 |
 
-Denmark's 1953 text has 13 features the draft lacks and lacks 107 that the
-draft has. A low agreement score with Ireland, Denmark or Austria therefore
-does not mean the draft ignores them. It means their constitutions are short,
-and much of what they protect lives in statute, in the European Convention
-(which has constitutional rank in Austria) and in practice. The weighting
-ranks countries by how well they are governed, not by how complete their
-constitutional text is. Both facts are worth keeping in view when the ranking
-is used: for those peers the borrowed wording matters more than the feature
-count, and the source reading (`source-resolution-2026-11.md`) is the better
-record of what was taken from them.
+Across the top ten, the draft alone has a feature in 778 comparisons and the peer alone in 189. Source-by-source comparisons are in the [source review](source-resolution-2026-11.md).
 
 ## What peers have and the draft lacks
 
@@ -147,57 +133,23 @@ ten, have it.
 
 | Feature (CCP item) | Peers with it | Top ten | Draft | Assessment |
 |---|---:|---:|---|---|
-| Treaties can be reviewed for constitutionality (`treatrvw`) | 13 of 13 answering | all answering | Silent; listed on the debate page | **Recommended.** Hungarian law already allows prior review. See candidate 1 below. |
-| The head of state formally dismisses ministers (`cabdiss_1`) and appoints them (`cabappr_1`) | 70% and 50% | 7 and 5 | The Prime Minister appoints and dismisses (55(3)) | Deliberate. Sweden IG 6:1 is the anchor; the choice removes a presidential veto over the cabinet. Worth an owner's confirmation, because it departs from the Hungarian baseline as well. |
-| Rules on removing a member of parliament or on incompatibility (`remleg`) | 12 of 25 | 5 of 9 | Silent; listed on the debate page | **Recommended.** See candidate 3. |
+| The head of state formally dismisses ministers (`cabdiss_1`) and appoints them (`cabappr_1`) | 70% and 50% | 7 and 5 | The Prime Minister appoints and dismisses (55(3)) | Deliberate. Sweden IG 6:1 is the anchor; the choice removes a presidential veto over the cabinet. The owner confirmed this on 18 November. |
 | A deputy head of government (`depexec`) | 59% | 6 | A law designates the acting Minister (54(5)) | No change. The function is covered. |
 | Decree power of the head of state or of government (`hosdec`, `hogdec`) | 70%, 56% | 4 and 4 answering | Regulations are issued by the Government (58(3)) | No change. The draft's rule is the stricter one. |
 | Tax and finance bills as a special class (`specleg_3`, `specleg_4`) | 42%, 38% | 6 and 5 | Taxes only by law (79(2)); new spending names its resources (79(3)); excluded from referendum (77(3)) | No change. |
 | Ownership of natural resources (`resrce`) | 50% | 5 | Silent | Left to law. Not a likely failure. |
-| Radio or television named (`radio`) | 51% | 5 | Public-service broadcasting (14(4)) | Coding artefact. |
+| Radio or television named (`radio`) | 51% | 5 | Pluralism across media and optional public-service media (14(4)) | Media-neutral wording. |
 
-CCP's questions are coarse, so the mechanical list was checked against the
-full reading of the peer texts done for the source register. That reading adds
-four omissions that no CCP item captures cleanly.
+### Decisions on the seven candidates of 17 November
 
-### Candidates for the owner's ruling
-
-None of these has been drafted. Each could be placed in an existing article,
-so no article would be renumbered.
-
-1. **Review of a treaty before ratification.** Poland 133(2) and 188, Slovenia
-   160(2), Slovakia 125a, Czech Republic 87(2), Spain 95(2), France 54,
-   Bulgaria 149; Hungarian law already has it. One line in Article 68(1), with
-   standing for the President and the Government. Gates: peer anchor met;
-   likelihood met (conflicts between treaty and constitution reached the
-   Hungarian Constitutional Court more than once).
-2. **Rights of the nationalities.** The draft protects their languages (5(2)),
-   their participation in the Assembly (38(3)) and allows a commissioner (85).
-   It has no sentence on preserving identity and culture, on education in the
-   mother tongue, or on self-government. Finland 17(3), Slovenia 64, Slovakia
-   34, Austria 8(2), Poland 35, Latvia 114, Lithuania 37 and 45, Croatia 15 and
-   Romania 6 have one; so did the 1989 Constitution (68) and so does the 2011
-   text (XXIX). This is the only place where the draft falls short of both the
-   peers and the Hungarian baseline. A paragraph in Article 5 would close it.
-3. **Loss of mandate and incompatibility of members.** Malta 54–55, Finland
-   27–28, Slovakia 77, Sweden, Denmark 30 and 33, Germany 41, Austria 141,
-   Slovenia 82; Hungarian baseline (1989: 20/A; 2011: 4). A paragraph in
-   Article 39, with the decision reviewable by the Constitutional Court.
-4. **Two rights of the defence: an interpreter and the right to remain
-   silent.** Nine peers each. Both bind Hungary already through Article 6 of
-   the European Convention. A clause in Article 20(2).
-5. **Limits on the employment of children.** Seven peers, the EU Charter (32),
-   and the 2011 text (XVIII). One sentence in Article 30.
-6. **Changing the borders only by treaty approved by the Assembly.** Finland
-   4, Denmark 19, Luxembourg 6, Slovakia 3, Estonia 122, Lithuania 10. Listed
-   on the debate page. Low likelihood.
-7. **Extradition of citizens.** Germany 16(2), Finland 9(3), Slovakia 23(4),
-   Poland 55, Estonia 36, Latvia 98 forbid it except under a treaty or Union
-   law. The draft forbids expulsion (33(3)) and is silent on extradition; the
-   source note on Article 6 records that this was left out on purpose.
-
-My recommendation is to take 1, 2 and 3, to consider 4 and 5 as short
-additions, and to leave 6 and 7.
+The owner accepted five proposals. Articles 68(3) and 51(2)(d) now allow
+treaty review before consent, Article 5(5) protects the rights of nationalities,
+Article 39(5)–(6) governs incompatibilities and loss of a seat, Article 20(2)
+protects silence and interpretation, and Article 30(4) limits child employment.
+The owner left border changes and extradition of citizens outside this revision.
+For the peer provisions and Hungarian cases behind these decisions, see the
+[18 November decision log](../DECISIONS.md#2026-11-18--owner-rulings-on-the-november-comparison-media-and-ministers)
+and the [17 November comparison before the revisions](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/40b8020/research/reviews/peer-alignment-2026-11.md).
 
 ## What the draft has and few peers do
 

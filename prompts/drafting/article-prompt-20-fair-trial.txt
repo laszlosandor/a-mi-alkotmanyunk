@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 20: Right to a fair trial and effective remedy** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -38,6 +38,7 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
 
 - DE, Article 19(4), 103: effective remedy plus procedural guarantees
 - ECHR, Article 6, 13: convention-aligned wording for predictable interpretation
+- SK, Article 47, 50(4): right to an interpreter and right of the accused to refuse to testify
 
 ### Hungarian baseline use
 
@@ -48,7 +49,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) Every person has the right of access to a court and to a fair and public hearing within a reasonable time. The court shall be an independent and impartial tribunal established by law. Every judgment states its reasons. (2) Every person charged with a criminal offence has the right: (a) to be informed promptly of the charge; (b) to legal assistance, including free legal assistance where the interests of justice so require; (c) to examine witnesses; and (d) to appeal against a conviction to a higher court. (3) Every person has the right to an effective remedy before a court against a decision of a court or of a public authority that infringes their rights.
+> (1) Every person has the right of access to a court and to a fair and public hearing within a reasonable time. The court shall be an independent and impartial tribunal established by law. Every judgment states its reasons. (2) Suspects and accused persons have the right to remain silent and to a free interpreter if they cannot understand or speak the language of the proceedings. Every person charged with a criminal offence also has the right: (a) to be informed promptly of the charge; (b) to legal assistance, including free legal assistance where the interests of justice so require; (c) to examine witnesses; and (d) to appeal against a conviction to a higher court. (3) Every person has the right to an effective remedy before a court against a decision of a court or of a public authority that infringes their rights.
 
 ### Drafting instructions
 
@@ -67,11 +68,14 @@ primary_sources:
   - country: ECHR
     article: 6, 13
     why: convention-aligned wording for predictable interpretation
+  - country: SK
+    article: 47, 50(4)
+    why: right to an interpreter and right of the accused to refuse to testify
 hungarian_baseline_used: full
 durability: Mainstream + durable criminal-procedure cluster (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

@@ -98,7 +98,7 @@ law.
 on the symbols and holidays are set out in law.
 
 
-### Article 5 — Official and recognized languages
+### Article 5 — Languages and nationalities
 
 (1) The official language of Hungary is Hungarian.
 
@@ -108,6 +108,10 @@ in Hungary. Their use is guaranteed under conditions set by law.
 (3) Hungary recognizes and supports Hungarian Sign Language.
 
 (4) Language may not be a ground of discrimination.
+
+(5) Members of the nationalities living in Hungary have the right to preserve
+their identity, maintain their culture and receive education in their mother
+tongue. These nationalities may establish local and national self-governments.
 
 
 ### Article 6 — Citizenship: basic principles
@@ -227,8 +231,10 @@ guaranteed. There shall be no prior censorship.
 
 (3) The protection of journalistic sources is guaranteed by law.
 
-(4) Public-service broadcasting serves the public interest and operates
-independently of political control.
+(4) The law shall prevent concentrations of media ownership or control that
+threaten pluralism. The law may provide for public-service media. Such media
+serve the public interest and are independent in their operations and editorial
+decisions.
 
 (5) Every person has the right of access to data of public interest held by public
 authorities or relating to the use of public funds and public property, subject
@@ -309,7 +315,10 @@ acts against the abuse of economic power.
 hearing within a reasonable time. The court shall be an independent and impartial
 tribunal established by law. Every judgment states its reasons.
 
-(2) Every person charged with a criminal offence has the right:
+(2) Anyone suspected of or charged with a criminal offence has the right to
+remain silent. If they cannot understand or speak the language of the
+proceedings, they have the right to an interpreter free of charge. Every
+person charged with a criminal offence also has the right:
 
 (a) to be informed promptly of the charge;
 
@@ -501,6 +510,10 @@ institutions, the best interests of the child shall be a primary consideration.
 them. Those views are given due weight according to the child's age and
 maturity.
 
+(4) Below the minimum school-leaving age, children may be employed only in
+exceptional cases set by law. No child may be employed in work that endangers
+their health or development or interferes with their education.
+
 
 ### Article 31 — Rights of persons with disabilities and the elderly
 
@@ -618,6 +631,16 @@ two-thirds of the members voting.
 
 (4) No person may be prevented from accepting or exercising the mandate of a
 member.
+
+(5) A member may not serve as a judge or prosecutor. Law specifies other
+offices, activities and interests incompatible with membership.
+
+(6) A member’s mandate ends with the term of the National Assembly, on
+resignation or on death. The National Assembly may declare a member’s seat
+vacant only on grounds set by law before the member’s election. These include
+loss of eligibility or failure to resolve an incompatibility. The decision
+requires the votes of two-thirds of the members present. The member concerned
+may appeal directly to the Constitutional Court.
 
 
 ### Article 40 — Sessions, quorum, and rules of procedure
@@ -881,8 +904,8 @@ of the Prime Minister or of the responsible Minister.
 
 (c) signing and promulgating a law or an amendment to this Constitution;
 
-(d) returning a law to the National Assembly, or referring a law or an
-amendment to this Constitution to the Constitutional Court;
+(d) returning a law to the National Assembly, or referring a law, an amendment
+to this Constitution or an international treaty to the Constitutional Court;
 
 (e) convening the National Assembly in extraordinary session; and
 
@@ -969,6 +992,10 @@ ministry on their own responsibility.
 
 (3) The Prime Minister appoints and dismisses the Ministers, and may propose
 changes in the structure of the ministries.
+
+(4) Ministers take office on appointment or on a later date specified in the
+appointment. They may take the oath of office before the President of the
+Republic.
 
 
 ### Article 56 — Ministers and ministries
@@ -1172,6 +1199,11 @@ and
 (2) Law may confer further powers on the Constitutional Court. The powers
 conferred on the Court by this Constitution may not be withdrawn or curtailed by
 law.
+
+(3) Before Hungary consents to be bound by a treaty, the President of the
+Republic or the Government may ask the Court to examine its constitutionality.
+Hungary may not give that consent while review is pending or while a conflict
+found by the Court persists.
 
 
 ### Article 69 — Procedure and access to the Constitutional Court

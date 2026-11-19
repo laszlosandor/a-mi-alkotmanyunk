@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 39: Status of members of the National Assembly** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v2**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -34,8 +34,10 @@ This article belongs to Part V — The National Assembly. Current file status: *
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 46-48: classic treatment of immunity and prohibition of impedance
+- DE, Article 41, 46-48: parliamentary decision on loss of seat with appeal to the Constitutional Court; immunity and protection against obstruction
 - IT, Article 67-69: free mandate plus immunity plus remuneration
+- FI, Article 27: certain judicial offices are incompatible with a seat
+- HU, Article 20(5), 20/A (1989 Constitution): judges and prosecutors cannot serve as members; incompatibility and early termination
 
 ### Hungarian baseline use
 
@@ -46,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) A member of the National Assembly may not be held liable before any court or authority for a vote cast or an opinion expressed in the exercise of the mandate. This immunity continues after the mandate has ended. (2) Criminal proceedings may be brought against a member only with the consent of the National Assembly, unless the member is caught in the act of committing an offence. (3) The National Assembly may give that consent only by a majority of two-thirds of the members voting. (4) No person may be prevented from accepting or exercising the mandate of a member.
+> (1) A member of the National Assembly may not be held liable before any court or authority for a vote cast or an opinion expressed in the exercise of the mandate. This immunity continues after the mandate has ended. (2) Criminal proceedings may be brought against a member only with the consent of the National Assembly, unless the member is caught in the act of committing an offence. (3) The National Assembly may give that consent only by a majority of two-thirds of the members voting. (4) No person may be prevented from accepting or exercising the mandate of a member. Judges and prosecutors cannot serve as members. Law defines other incompatible offices, activities and interests. A mandate ends with the term, on resignation or death. The Assembly may declare a vacancy only on grounds fixed by law before election, including loss of eligibility or unresolved incompatibility. Two-thirds of those present must agree. The member may appeal directly to the Constitutional Court.
 
 ### Drafting instructions
 
@@ -60,16 +62,22 @@ title: Status of members of the National Assembly
 part: V — The National Assembly
 primary_sources:
   - country: DE
-    article: 46-48
-    why: classic treatment of immunity and prohibition of impedance
+    article: 41, 46-48
+    why: parliamentary decision on loss of seat with appeal to the Constitutional Court; immunity and protection against obstruction
   - country: IT
     article: 67-69
     why: free mandate plus immunity plus remuneration
+  - country: FI
+    article: 27
+    why: certain judicial offices are incompatible with a seat
+  - country: HU
+    article: 20(5), 20/A (1989 Constitution)
+    why: judges and prosecutors cannot serve as members; incompatibility and early termination
 hungarian_baseline_used: full
-durability: IMMUNITY=2 100% EUw (HU alone coded absolute); 5/6 waiver threshold uncoded safeguard (topic 05)
+durability: IMMUNITY=2 100% EUw (HU alone coded absolute); waiver threshold uncoded (topic 05)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 
