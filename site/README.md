@@ -1,7 +1,7 @@
 # site/ — A Mi Alkotmányunk
 
-Static Astro 7 website for the public discussion draft, hosted on
-Cloudflare Pages at <https://amialkotmanyunk.hu/>. It renders the repository's
+Static Astro 7 website for the public discussion draft, served by a Cloudflare
+Worker with static assets at <https://amialkotmanyunk.hu/>. It renders the repository's
 English and Hungarian Markdown in place, without copying or maintaining a
 second content source. See `ARCHITECTURE.md` for behavior and
 `DESIGN-SYSTEM.md` for visual rules.
@@ -118,13 +118,24 @@ The build needs `PUBLIC_FEEDBACK_ENABLED=true` and `PUBLIC_TURNSTILE_SITE_KEY`
 (the public widget key that is visible in the page source of `/javaslat/`).
 Locally they live in the ignored file `site/.env.production`.
 
-**Connecting the repository (once, in the dashboard; it creates the build
-token that the API cannot create for us):** Workers & Pages →
-`ami-alkotmanyunk-site` → Settings → Builds → Connect → GitHub →
-`laszlosandor/a-mi-alkotmanyunk`, branch `main`, root directory `site`, build
-command `npm run build`, deploy command `npx wrangler deploy`. Under Build
-variables add `NODE_VERSION=24`, `PUBLIC_FEEDBACK_ENABLED=true` and
-`PUBLIC_TURNSTILE_SITE_KEY`. From then on every push to `main` deploys.
+**Connecting the repository for automatic deployment**
+
+1. Open **Workers & Pages → ami-alkotmanyunk-site → Settings → Builds** on
+   Cloudflare. In **Git repository**, open the connection flow and choose
+   GitHub. GitHub's app installation page controls repository access. Once
+   the app has access, return to the Cloudflare tab and select the existing
+   account and the repository `laszlosandor/a-mi-alkotmanyunk`.
+2. In the Worker's build settings, choose production branch `main` and root
+   directory `site`. Enter `npm run build` for the build command and
+   `npx wrangler deploy` for the deploy command. Select or create the
+   Workers Builds token when prompted.
+3. Under **Build variables and secrets**, enter `NODE_VERSION=24`,
+   `PUBLIC_FEEDBACK_ENABLED=true` and the `PUBLIC_TURNSTILE_SITE_KEY`
+   from the ignored `site/.env.production`. Astro uses the latter two while
+   generating the site. Confirm the Worker builds the intended commit on a
+   push to `main`.
+
+[Cloudflare’s instructions for an existing Worker](https://developers.cloudflare.com/workers/ci-cd/builds/#connect-an-existing-worker)
 
 **Fallback.** The Pages project `a-mi-alkotmanyunk` still builds on every push
 and is still attached to the domain behind the route. Deleting the route
