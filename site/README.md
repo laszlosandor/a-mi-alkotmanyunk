@@ -121,10 +121,14 @@ Locally they live in the ignored file `site/.env.production`.
 **Connecting the repository for automatic deployment**
 
 1. Open **Workers & Pages → ami-alkotmanyunk-site → Settings → Builds** on
-   Cloudflare. In **Git repository**, open the connection flow and choose
-   GitHub. GitHub's app installation page controls repository access. Once
-   the app has access, return to the Cloudflare tab and select the existing
-   account and the repository `laszlosandor/a-mi-alkotmanyunk`.
+   Cloudflare. Under **Git repository**, choose **Connect**. If that row only
+   offers **GitHub**, **GitLab** and **Origin**, and **GitHub** keeps taking
+   you to the already-installed app, open **Workers & Pages → Create
+   application → Connect GitHub**. Once Cloudflare shows the repository list
+   for your GitHub user, return directly to the existing Worker's **Settings
+   → Builds**. Its **Connect** button now opens the repository form. Choose
+   `laszlosandor/a-mi-alkotmanyunk`. The new-application flow is needed only
+   to authorize your GitHub user. [Cloudflare's GitHub authorization change](https://developers.cloudflare.com/changelog/post/2026-11-10-user-scoped-github-repositories/)
 2. In the Worker's build settings, choose production branch `main` and root
    directory `site`. Enter `npm run build` for the build command and
    `npx wrangler deploy` for the deploy command. Select or create the
