@@ -15,6 +15,7 @@ interface Props {
   current?: number | null;
   /** The one-page reader: contents links stay on the page and follow the scroll. */
   reader?: boolean;
+  notFound?: boolean;
 }
 const {
   title,
@@ -23,6 +24,7 @@ const {
   altPath,
   current = null,
   reader = false,
+  notFound = false,
 } = Astro.props;
 
 const units = await getUnits();
@@ -68,13 +70,13 @@ const t = lang === 'hu'
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f5" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161813" />
-    <link rel="canonical" href={canonical} />
+    {notFound ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     {altUrl && <link rel="alternate" hreflang={altLang} href={altUrl} />}
     {altUrl && <link rel="alternate" hreflang={lang} href={canonical} />}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content={canonical} />
+    {!notFound && <meta property="og:url" content={canonical} />}
     <meta property="og:locale" content={lang === 'hu' ? 'hu_HU' : 'en_GB'} />
     <meta property="og:image" content={new URL('/og.png', Astro.site)} />
     <meta property="og:image:width" content="1200" />
