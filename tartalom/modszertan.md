@@ -4,35 +4,60 @@ rovid: Módszertan
 leiras: Milyen mintákból, milyen adatokból és milyen ellenőrzésekkel készült a tervezet, és mi vár még ellenőrzésre.
 ---
 
-Ez a tervezet nem a semmiből indult, és nem egy párt programjából. Kiindulópontja a magyar alkotmányos hagyomány demokratikus rétege, mindenekelőtt az 1989–90-ben kialakított köztársasági berendezkedés. Mércéje pedig az, ahogyan a hozzánk hasonló, stabil európai demokráciák védik a jogállamot és korlátozzák a hatalommal való visszaélést. Nem akar újat kitalálni: bevált megoldásokat keres, és megmondja, honnan vette őket.
+A tervezet az 1989–90-ben kialakított magyar köztársaság intézményeiből indul ki. Az egyes szabályokhoz azt vizsgáltuk, milyen megoldásokat választottak a hozzánk közel álló európai demokráciák, és mit tanulhatunk a hazai tapasztalatokból.
 
-## Kiktől tanultunk?
+## Mely országok példáit néztük meg először?
 
-A kutatási tervben a demokratikus országok alkotmányait hat szempont szerint rangsoroltuk: a demokrácia minősége (28%), a Magyarországgal való társadalmi kapcsolatok sűrűsége (20%), a kulturális közelség (18%), a gazdasági fejlettség (15%), a vallási szerkezet közelsége (12%) és az alkotmány kora (7%). Az európai uniós tagállamok teljes súllyal szerepelnek, a többi demokrácia 0,65-szörös szorzóval, mert az uniós joggal való összhang a tervezet alapfeltétele. Ezek szerkesztői döntések, nem mérési eredmények. Azt határozzák meg, kinek a szövegét nézzük meg először.
+A rangsor a demokrácia minőségét (28%), a Magyarországhoz fűződő társadalmi kapcsolatok sűrűségét (20%), a kulturális közelséget (18%), a gazdasági fejlettséget (15%), a vallási összetétel hasonlóságát (12%) és az alkotmány elfogadásának időpontját (7%) veszi figyelembe. Az utolsó szempont szerint az újabb alkotmány kap valamivel nagyobb súlyt. Az uniós tagságot külön figyelembe vettük, mert a tervezetnek illeszkednie kell az uniós joghoz.
 
-A rangsor élén Írország, Málta, Ausztria, Németország, Luxemburg, Finnország, Szlovénia és Szlovákia áll. A 2026. novemberi felülvizsgálat kimutatta, hogy az első változat ettől eltért: a cikkek alatt felsorolt minták négyötöde öt országból, a német, a spanyol, a portugál, a lengyel és az olasz alkotmányból származott. Ezt most javítjuk. Amíg egy hivatkozást nem ellenőriztünk szó szerint a forrásszövegen, a cikk oldalán „Lásd még” címke alatt áll, nem forrásként.
+Az első 26 helyen Magyarország uniós társai állnak. A sorrend a kutatást segíti: egy-egy kérdésben távolabb is találhatunk jó példát. A népszavazás szabályainál például Svájcot is megnéztük.
+
+1. Írország
+2. Málta
+3. Ausztria
+4. Németország
+5. Luxemburg
+6. Finnország
+7. Szlovénia
+8. Szlovákia
+9. Svédország
+10. Dánia
+11. Görögország
+12. Spanyolország
+13. Portugália
+14. Lengyelország
+15. Hollandia
+16. Litvánia
+17. Észtország
+18. Csehország
+19. Lettország
+20. Ciprus
+21. Horvátország
+22. Románia
+23. Franciaország
+24. Olaszország
+25. Bulgária
+26. Belgium
+
+A [teljes rangsorból](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) a pontszámok és az adatforrások is megismerhetők.
 
 ## Miért két nyelven?
 
-A tervezet angolul készült, és magyarul is teljes. Angolul azért, mert a minták angol fordításban vethetők össze egymással, és mert a kutatáshoz használt nyelvi modellek angolul dolgoznak a legpontosabban. A két szöveg egyenrangú. Aki magyarul javasol, annak nem kell fordítania: az elfogadott változtatást mi vezetjük át a másik nyelvre. A cikkek oldalán megnézheted, melyik külföldi szabályra hivatkozunk, és egy kattintással elolvashatod azt az alkotmányt.
+A külföldi alkotmányokat angol fordításban vetettük össze, ezért az első munkaszöveg is angolul készült. A magyar és az angol változat a vitában egyenrangú. A kettőt cikkenként egyeztetjük. Bármelyikhez hozzászólhatsz magyarul, és az elfogadott javaslat mindkét szövegbe bekerül. A cikkek saját oldalán a „Lásd még” alatt a kapcsolódó hazai és külföldi rendelkezéseket találod.
 
-## Milyen adatokra épül?
+## Mire jók az adatok?
 
-A külföldi alkotmányok szövegét a [Constitute Project](https://www.constituteproject.org) gyűjteményéből olvassuk. Azt, hogy egy megoldás hány országban van meg, a [Comparative Constitutions Project](https://comparativeconstitutionsproject.org) kódolt adataiból számoljuk. Mindkettő szabadon használható, nem kereskedelmi célra (CC BY-NC 3.0).
+A [Constitute Project](https://www.constituteproject.org/) gyűjteményében elolvasható, hogyan fogalmaz egy-egy alkotmány. A [Comparative Constitutions Project](https://comparativeconstitutionsproject.org/) adatbázisa azt is megmutatja, mely szövegek rendelkeznek ugyanarról a kérdésről. Az összehasonlításhoz használt adatok a forrás feltüntetésével, nem kereskedelmi célra használhatók (CC BY-NC 3.0).
 
-Az adatokkal óvatosan bánunk. Abból, hogy egy szabály sok alkotmányban szerepel, még nem következik, hogy jól működik, és abból sem, hogy nálunk jól működne. Egy alkotmány fennmaradása sem bizonyítja minden cikkének beválását. Ahol a háttérkutatás gazdasági vagy társadalmi hatásra hivatkozik, ott oksági módszerű vizsgálatokat keresünk, és egyetlen tanulmányra nem építünk.
+A gyakoriság és a beválás két külön kérdés. Az elsőhöz országokat számolhatunk össze. A másodikhoz az adott intézmény működését kell vizsgálni. Ha egy szabálynak gazdasági vagy társadalmi hatást tulajdonítunk, olyan kutatásokat keresünk, amelyek a hatását más tényezőktől is el tudják különíteni.
 
-Három kérdést teszünk fel minden változtatás előtt. Megvan-e a megoldás legalább két, a rangsor elején álló alkotmányban, vagy egyben és a magyar hagyományban? Ha hatásról állítunk valamit, megbízható-e a bizonyíték? És olyan hibát előz-e meg, amely Magyarországon vagy egy hasonló országban már előfordult?
+Minden módosításnál megkérdezzük, van-e rá példa két, a rangsor elején álló országban, vagy egy ilyen országban és a magyar alkotmányos hagyományban. Megnézzük azt is, előfordult-e már a kivédeni kívánt helyzet Magyarországon vagy egy hasonló országban, és mire alapozható a javaslattól várt hatás.
 
-## Hogyan készült, és mi vár még ellenőrzésre?
+## Hogyan ellenőrizzük a tervezetet?
 
-Két kutatási kör után hat hullámban készült el az angol munkaszöveg és a mondatról mondatra egyeztetett magyar változat. A teljes tervezetet ezután hét szerepből támadtuk meg: alkotmányjogász, hatalmát bebetonozni akaró kormány, ellenzéki vezető, hétköznapi állampolgár, a Velencei Bizottság mércéje, közgazdász és történész szemével. Az így talált hibák egy részét túl részletes eljárási szabályokkal javítottuk. A 2026. novemberi körben ezeket egyszerűsítettük, és visszatettünk több olyan szabályt, amely a magyar alkotmányos hagyományban és a hasonló országokban megvan, de a tervezetből kimaradt.
+Két kutatási kör után a tervezetet hét nézőpontból olvastuk végig. Más kérdése van egy jogorvoslatot kereső polgárnak, egy alkotmányjogásznak vagy egy közgazdásznak. Azt is kipróbáltuk, mit tudna kezdeni a szöveggel egy hatalmát megőrizni akaró kormány.
 
-A kutatást, a szövegezést, a fordítást és a belső próbákat mesterséges intelligencia segítette, emberi irányítással: Claude Code, OpenAI Codex és Google Antigravity. A gépi ellenőrzés a belső összhangot, a kereszthivatkozásokat és a két nyelv illeszkedését vizsgálja. Nem pótolja a független alkotmányjogi véleményt, az uniós joggal való összhang vizsgálatát és az anyanyelvi jogi lektorálást. Ezek még előttünk állnak, és a nyilvános vitában is számítunk rájuk.
-
-## És a nemzet eredete?
-
-A Preambulum nem állít semmit a származásról és a vallásról, és ez szándékos. Az alkotmányozó alany a polgárok közössége: mindenki, aki az országot otthonának mondja. Egy modern alkotmány nem természettudományos eredményekre alapozza a politikai közösség összetartozását.
+A kutatást, a szövegezést, a fordítást és a belső próbákat emberi irányítással a Claude Code, az OpenAI Codex és a Google Antigravity segítette. Automatikusan ellenőrizzük például, hogy létezik-e minden hivatkozott cikk. A független alkotmányjogi és uniós jogi vizsgálat, valamint a magyar szöveg jogi lektorálása még előttünk áll.
 
 ## Ki felel a szövegért?
 

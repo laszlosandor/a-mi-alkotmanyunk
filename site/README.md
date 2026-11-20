@@ -135,7 +135,14 @@ Locally they live in the ignored file `site/.env.production`.
    generating the site. Confirm the Worker builds the intended commit on a
    push to `main`.
 
-[Cloudflare’s instructions for an existing Worker](https://developers.cloudflare.com/workers/ci-cd/builds/#connect-an-existing-worker)
+The Worker's **Settings → Builds** page owns the build commands. The GitHub
+installation page only chooses which repositories the app can access. If the
+dashboard connection is unavailable, Cloudflare also supports configuration
+through its Builds API with a user token scoped to **Workers Builds
+Configuration → Edit**. That permission is separate from deploying a Worker.
+A repository connection also needs a Cloudflare build token selected for
+deployments. [Cloudflare’s connection instructions](https://developers.cloudflare.com/workers/ci-cd/builds/#connect-an-existing-worker)
+and [Builds API permissions](https://developers.cloudflare.com/workers/ci-cd/builds/api-reference/#create-an-api-token).
 
 **Fallback.** The Pages project `a-mi-alkotmanyunk` still builds on every push
 and is still attached to the domain behind the route. Deleting the route
@@ -149,11 +156,14 @@ hosting. HSTS is at one week; raise it to a month and then a year.
 
 `public/_headers` carries cache and security headers on both platforms.
 
-The six self-hosted font slices include Hungarian ő/ű/Ő/Ű. Their total cold
-cache footprint is approximately 400 KB; fonts remain cached across pages.
-Font subsetting is an optional future optimization, subject to glyph and
-layout checks. The prior 200 KB font-inclusive budget was not met and is not
-claimed here.
+The regular and italic Hungarian double-acute subsets in `src/assets/fonts/`
+contain Ő, ő, Ű and ű. They inherit the licenses in `public/fonts/`. Other
+extended Latin characters use the original slices. To regenerate a subset,
+run FontTools `pyftsubset` on the corresponding `*-latin-ext.woff2` with
+`--unicodes=U+0150-0151,U+0170-0171 --layout-features='*' --name-IDs='*' --flavor=woff2`
+and its `--output-file` path. Astro fingerprints the output, the reader script
+and the shared stylesheet. A fresh Chrome visit to Hungarian Article 3 loaded
+190,452 bytes of fonts in the November 19 audit.
 
 Optional Cloudflare agent discovery features are outside this deployment's
 requirements. No paid plan, DNS change, security change or new backend is

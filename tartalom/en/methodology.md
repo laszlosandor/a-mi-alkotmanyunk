@@ -5,35 +5,60 @@ leiras: The models, data and checks behind the draft, and what still awaits revi
 lang: en
 ---
 
-This draft did not start from nothing, and it did not start from a party programme. Its baseline is the democratic layer of Hungary's constitutional tradition, above all the republican order built in 1989–90. Its yardstick is how stable European democracies like Hungary protect the rule of law and limit the abuse of power. It does not try to invent: it looks for solutions that have worked, and says where it found them.
+The draft starts with the institutions of the Hungarian republic established in 1989–90. For each provision we ask how comparable European democracies handle the question and what experience in Hungary can tell us.
 
-## Whom did we learn from?
+## Which countries do we consult first?
 
-The research plan ranks democratic constitutions on six criteria: quality of democracy (28%), density of social ties with Hungary (20%), cultural proximity (18%), economic development (15%), proximity of religious composition (12%) and the age of the constitution (7%). EU member states carry full weight and other democracies a 0.65 multiplier, because compatibility with EU law is a hard constraint. These are editorial choices, not measurements. They decide whose text we read first.
+The ranking weighs democratic quality (28%), social ties with Hungary (20%), cultural proximity (18%), economic development (15%), similarity in religious composition (12%) and the date a constitution was adopted (7%). The last factor gives more recent constitutions slightly more weight. We also give EU members priority because the draft must work within EU law.
 
-Ireland, Malta, Austria, Germany, Luxembourg, Finland, Slovenia and Slovakia lead the ranking. The November 2026 review found that the first version had drifted from it: four fifths of the models listed under the articles came from five constitutions, the German, Spanish, Portuguese, Polish and Italian. This is being corrected. Until a reference has been checked word for word against the source, the article page lists it under "See also", not as a source.
+Hungary’s 26 EU peers occupy the first 26 places. The order guides our reading. A particular question may take us further afield. For referendums, for example, we also consulted Switzerland.
+
+1. Ireland
+2. Malta
+3. Austria
+4. Germany
+5. Luxembourg
+6. Finland
+7. Slovenia
+8. Slovakia
+9. Sweden
+10. Denmark
+11. Greece
+12. Spain
+13. Portugal
+14. Poland
+15. Netherlands
+16. Lithuania
+17. Estonia
+18. Czechia
+19. Latvia
+20. Cyprus
+21. Croatia
+22. Romania
+23. France
+24. Italy
+25. Bulgaria
+26. Belgium
+
+The [full ranking](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) gives the scores and data sources.
 
 ## Why two languages?
 
-The draft was written in English and is complete in Hungarian. English, because the models can be compared with one another in English translation, and because the language models used for the research work most accurately in English. The two texts have equal standing. A proposal in Hungarian needs no translation; we carry accepted changes into the other language. On each article page you can see which foreign provision we point to and open that constitution in one click.
+We compared foreign constitutions in English translation and wrote the first working text in English. The Hungarian and English texts have equal standing in the discussion. We check them article by article. Readers can comment on either version in Hungarian. We carry accepted changes into both. The “See also” section on each article page points to related Hungarian and foreign provisions.
 
-## What data does it rest on?
+## What can the data tell us?
 
-Foreign constitutional texts are read from the [Constitute Project](https://www.constituteproject.org). How many countries have a given solution is computed from the coded data of the [Comparative Constitutions Project](https://comparativeconstitutionsproject.org). Both are free for non-commercial use (CC BY-NC 3.0).
+The [Constitute Project](https://www.constituteproject.org/) lets readers look up the wording of individual constitutions. The [Comparative Constitutions Project](https://comparativeconstitutionsproject.org/) records which texts make provision for the same question. The comparative data can be used for non-commercial purposes with attribution (CC BY-NC 3.0).
 
-We treat the data with caution. That a rule appears in many constitutions does not show that it works, or that it would work in Hungary. The survival of a constitution does not prove each of its articles. Where the background research cites economic or social effects, we look for studies with a causal design and do not rely on a single paper.
+Frequency and effectiveness call for different evidence. For the first question we can count countries. For the second we need to examine how the institution works. When attributing an economic or social effect to a rule, we look for studies that can distinguish the effect of the rule from that of other factors.
 
-Three questions come before any change. Is the solution found in at least two of the top-ranked constitutions, or in one of them and in Hungary's own tradition? If we claim an effect, is the evidence reliable? And does it prevent a failure that has already occurred in Hungary or in a comparable country?
+For each change, we ask whether two highly ranked peers use the provision, or whether one does and Hungary has a precedent of its own. We ask whether the problem it addresses has arisen in Hungary or a comparable country and what evidence supports any claim about its effects.
 
-## How was it made, and what still awaits review?
+## How do we check the draft?
 
-After two rounds of research, the English working text and a sentence-by-sentence Hungarian version were drafted in six waves. The full draft was then attacked from seven roles: a constitutional lawyer, a government bent on entrenching itself, an opposition leader, an ordinary citizen, the Venice Commission's standards, an economist and a historian. Some of the flaws found were repaired with procedure that was too detailed. The November 2026 round simplified those rules and restored several provisions that Hungary's constitutional tradition and comparable countries share but the draft had dropped.
+After two rounds of research we examined the draft from seven perspectives. A citizen seeking a remedy, a constitutional lawyer and an economist each have different questions. We also tried reading the text as a government determined to hold on to power.
 
-Research, drafting, translation and internal testing were assisted by AI under human direction: Claude Code, OpenAI Codex and Google Antigravity. Automated checks cover internal consistency, cross-references and the fit between the two languages. They do not replace independent constitutional-law review, review for compatibility with EU law, or native legal proofreading. Those are still ahead, and we count on the public discussion for them too.
-
-## And the origin of the nation?
-
-The Preamble makes no claim about descent or religion, by design. The constituent subject is the community of citizens: everyone who calls the country home. A modern constitution does not rest political belonging on findings of natural science.
+Claude Code, OpenAI Codex and Google Antigravity assisted with research, drafting, translation and internal testing under human direction. Automated checks include verifying that each internal reference leads to an existing article. Independent constitutional and EU-law review and native Hungarian legal proofreading are still ahead.
 
 ## Who is responsible for the text?
 

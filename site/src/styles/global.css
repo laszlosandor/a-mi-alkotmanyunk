@@ -57,6 +57,24 @@
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
+/* The two double-accented vowels occur on nearly every Hungarian page.
+   Prefer the four-glyph subsets for them; other extended letters use the full slices. */
+@font-face {
+  font-family: "Literata"; font-style: normal; font-weight: 200 900; font-display: swap;
+  src: url('../assets/fonts/literata-var-double-acute.woff2') format('woff2');
+  unicode-range: U+0150-0151, U+0170-0171;
+}
+@font-face {
+  font-family: "Literata"; font-style: italic; font-weight: 200 900; font-display: swap;
+  src: url('../assets/fonts/literata-var-italic-double-acute.woff2') format('woff2');
+  unicode-range: U+0150-0151, U+0170-0171;
+}
+@font-face {
+  font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('../assets/fonts/inter-var-double-acute.woff2') format('woff2');
+  unicode-range: U+0150-0151, U+0170-0171;
+}
+
 :root {
   --paper:        #faf9f5;
   --paper-raised: #f3f1e9;
@@ -384,11 +402,16 @@ a.cikk-ref:hover, a.cikk-ref:focus-visible { color: var(--accent); text-decorati
 .page-cta { max-inline-size: var(--measure); margin: var(--space-6) auto 0; }
 
 .prose { max-inline-size: var(--measure); margin-inline: auto; }
-.prose h2 { font-size: var(--step-1); font-weight: 600; line-height: var(--leading-tight);
+.prose h2 { font-size: var(--step-2); font-weight: 600; line-height: var(--leading-tight);
   margin: var(--space-6) 0 var(--space-3); text-wrap: balance; }
-.prose h3 { font-size: var(--step-0); font-weight: 600; margin: var(--space-5) 0 var(--space-3); }
+.prose h3 { font-size: var(--step-1); font-weight: 600; line-height: var(--leading-tight);
+  margin: var(--space-5) 0 var(--space-3); text-wrap: balance; }
 .prose p, .prose li { margin: 0 0 var(--space-3); }
 .prose ul, .prose ol { padding-inline-start: 1.4em; margin: 0 0 var(--space-4); }
+@media (min-width: 38rem) {
+  .peer-ranking ol { columns: 2; column-gap: var(--space-6); }
+  .peer-ranking ol li { break-inside: avoid; }
+}
 .prose li { margin-bottom: var(--space-2); }
 .prose hr { border: 0; border-top: 1px solid var(--rule); margin: var(--space-6) auto; }
 .prose code { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;

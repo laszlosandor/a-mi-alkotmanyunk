@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import doubleAcuteFont from '../assets/fonts/literata-var-double-acute.woff2';
 import { REPO_URL } from '../lib/site';
 import { getUnits } from '../lib/constitution';
 import Toc from '../components/Toc.astro';
@@ -62,7 +63,7 @@ const t = lang === 'hu'
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href="/fonts/literata-var-latin.woff2" as="font" type="font/woff2" crossorigin />
     {lang === 'hu' && (
-      <link rel="preload" href="/fonts/literata-var-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
+      <link rel="preload" href={doubleAcuteFont} as="font" type="font/woff2" crossorigin />
     )}
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f5" />
@@ -80,6 +81,9 @@ const t = lang === 'hu'
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="a mi alkotmányunk — közösségi alkotmánytervezet" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline type="speculationrules">
+      {"prefetch":[{"where":{"selector_matches":".details a, .pager a:not([href*='#'])"},"eagerness":"moderate"}]}
+    </script>
     <script is:inline>
       // Before first paint: mark that scripts run, and restore a collapsed sidebar.
       document.documentElement.classList.add('js');

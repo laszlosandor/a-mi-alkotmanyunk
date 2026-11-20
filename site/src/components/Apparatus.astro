@@ -17,6 +17,27 @@ const byN = new Map(units.filter((u) => u.n != null).map((u) => [u.n as number, 
 const related = [...new Set([...unit.refsOut, ...unit.refsIn])].sort((a, b) => a - b)
   .map((n) => byN.get(n)).filter((u): u is Unit => !!u);
 const sourceName = (code: string) => SOURCE_NAMES[code]?.[primary] ?? code;
+function sourceLabel(code: string, article?: string | number) {
+  if (article == null) return sourceName(code);
+  if (hu && code === 'HU' && article === 'Treaty Procedure Act (Act L of 2005), §§5–8') {
+    return 'A nemzetközi szerződésekkel kapcsolatos eljárásról szóló 2005. évi L. törvény, 5–8. §';
+  }
+  const baseline = hu && code === 'HU' && String(article).match(/^(.+) \((1989 Constitution|2011 Fundamental Law)\)$/);
+  if (!baseline) return `${sourceName(code)}, ${article}`;
+  const previous = baseline[2] === '1989 Constitution';
+  const title = previous ? 'A Magyar Köztársaság Alkotmánya (1989)' : 'Magyarország Alaptörvénye (2011)';
+  const provisions = baseline[1].split(', ').map((ref) => {
+    const match = ref.match(/^([^()]+)(?:\((\d+)\))?(?:\(([a-z])\))?$/);
+    if (!match) return ref;
+    const [, number, paragraph, point] = match;
+    // Foundation articles cited here carry letters. The rights chapter uses Roman numerals.
+    let unit = '. cikk';
+    if (previous) unit = '. §';
+    else if (['E', 'M', 'Q', 'S', 'T'].includes(number)) unit = ') cikk';
+    return number + unit + (paragraph ? ` (${paragraph}) bekezdés` : '') + (point ? ` ${point}) pont` : '');
+  });
+  return `${title}, ${provisions.join(', ')}`;
+}
 ---
 <section class="apparatus" data-pagefind-ignore="all">
   {unit.sources.length > 0 && (
@@ -34,10 +55,10 @@ const sourceName = (code: string) => SOURCE_NAMES[code]?.[primary] ?? code;
         {unit.sources.map((s) => {
           const code = String(s.country);
           const url = s.url ?? SOURCE_URLS[code];
-          const where = s.article != null ? `, ${s.article}` : '';
+          const label = sourceLabel(code, s.article);
           return (
             <li>
-              {url ? <a href={url}>{sourceName(code)}{where}</a> : <span>{sourceName(code)}{where}</span>}
+              {url ? <a href={url}>{label}</a> : <span>{label}</span>}
               {!hu && s.why && <span class="why"> — {s.why}</span>}
             </li>
           );
@@ -69,7 +90,7 @@ const sourceName = (code: string) => SOURCE_NAMES[code]?.[primary] ?? code;
     </p>
     <p class="app-note">
       {hu
-        ? <Fragment>Nem kell kész szöveget írnod. <a href="/reszvetel/">Így szólhatsz hozzá.</a></Fragment>
+        ? <Fragment>Egy kérdéssel vagy egy példával is segíthetsz. <a href="/reszvetel/">Így szólhatsz hozzá.</a></Fragment>
         : <Fragment>Proposals are handled in Hungarian. <a href="/reszvetel/" lang="hu">How to take part.</a></Fragment>}
     </p>
   </div>

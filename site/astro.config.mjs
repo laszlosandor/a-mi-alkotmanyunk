@@ -6,7 +6,7 @@ import remarkArticleRefs from './src/lib/remark-article-refs.mjs';
 import remarkHuTypography from './src/lib/remark-hu-typography.mjs';
 import sitemap from './src/lib/sitemap.mjs';
 
-// The public site for "A Mi Alkotmányunk". Static output on Cloudflare Pages.
+// The public site for "A Mi Alkotmányunk". Cloudflare Workers Static Assets.
 // Content is loaded straight from the repo's ../articles and ../translation
 // via the content-layer glob loader (see src/content.config.ts) — no copy step.
 export default defineConfig({
@@ -15,10 +15,10 @@ export default defineConfig({
   // Preserve spaces around inline links in prose across the Astro 7 migration.
   compressHTML: true,
   integrations: [sitemap()],
+  vite: { build: { assetsInlineLimit: 0 } },
   build: {
-    // one small global stylesheet → inline it and save the render-blocking
-    // round trip (the fonts are preloaded; text paints in the fallback)
-    inlineStylesheets: 'always',
+    // Readers moving between articles reuse the same fingerprinted stylesheet.
+    inlineStylesheets: 'never',
   },
   markdown: {
     // Article bodies begin with a `## N. cikk — Title` heading that we render

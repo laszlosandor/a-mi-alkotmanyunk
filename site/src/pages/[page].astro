@@ -15,7 +15,7 @@ const ALT: Record<string, string> = { modszertan: '/en/methodology/' };
   <main id="szoveg" tabindex="-1" class="reader">
     <div class="reader-inner">
       <header class="page-head"><h1>{entry.data.title}</h1></header>
-      <div class="prose" lang="hu" data-pagefind-body data-pagefind-meta={`title:${entry.data.rovid}`}>
+      <div class:list={['prose', { 'peer-ranking': entry.id === 'modszertan' }]} lang="hu" data-pagefind-body data-pagefind-meta={`title:${entry.data.rovid}`}>
         <Content />
       </div>
     </div>

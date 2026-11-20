@@ -1,6 +1,6 @@
 # HANDOFF
 
-Current state and next actions, updated **2026-11-18**. Historical records live
+Current state and next actions, updated **2026-11-20**. Historical records live
 in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS.md).
 
 ## Release state
@@ -111,47 +111,26 @@ cover nationalities, criminal defence and child employment. Articles 39, 51 and
 optional public media and appointments by the Prime Minister. The source
 register has 811 entries. Earlier Hungarian constitutional citations now have
 their own links, and the Luxembourg citations were checked against the 2023 text.
-The current CCP comparison uses 336 items and gives 67.7% weighted agreement.
+The 18 November CCP comparison used 336 items and gave 67.7% weighted agreement.
 See the 18 November DECISIONS entry and the consistency and cross-reference
 reviews in `research/reviews/`.
 
+## November 19 Hungarian read and site audit
+
+All 102 bilingual units received a line-by-line reading. The [consistency review](reviews/consistency-2026-11-19.md) and [reference audit](reviews/cross-refs-2026-11-19.md) cover the resulting changes. The revised discussion text includes the selection-by-lot option, population per seat, municipal targeting, treaty procedures and clearer rights language. The [CCP comparison](reviews/peer-alignment-2026-11.md) gives 67.4% weighted agreement on 336 items. The [reader audit](reviews/site-audit-2026-11-19.md) records mobile and desktop checks, article payloads and scope.
+
 ## Next actions
 
-1. **Owner review.** The Hungarian draft and companion are ready for the owner's
-   read. Record specific corrections against the article and paragraph. Native
-   constitutional-law proofreading is still pending.
-2. **Cloudflare automatic builds.** The GitHub app is installed. The remaining
-   setup is on the production Worker's build connection. Use the production
-   branch, commands and build variables in `site/README.md`. The manual
-   Wrangler release path remains available.
-3. **Hungarian full read of all 102 units.**
-   - Reading aid: `python3 scripts/hu_review.py 0-24` prints each English
-     paragraph beside the Hungarian one and flags long sentences and words
-     STYLE-HU asks us to avoid; `--flags` lists only the flags, `--summary`
-     gives one line per unit.
-   - Batches: 0–24, 25–36, 37–59, 60–70, 71–86, 87–101. One commit per batch,
-     `fix(article-NN,…): Hungarian read`.
-   - For each batch: read the pairs; revise for STYLE-HU §2–4; where the 1989
-     Constitution has a counterpart, compare the wording (it is the reference
-     register; the pre-1989 register is only a negative filter). The NJT consolidation of 2 December 2011 is available locally in
-     ignored `research/raw/1949-XX-2011-12-02.html`.
-   - Keep paragraph markers mirrored, then record the changed pairs with
-     `scripts/bilingual_revisions.py record --article … --reviewer … --note …`,
-     keep `tartalom/kozerthetoen.md` in step, run the three checks and both
-     assemblies.
-   - Where to start, from `hu_review.py --flags`: 8(2) (a 32-word sentence);
-     "amennyiben" in 24(1), 24(4) and 99(1); "illetve" in 42(7);
-     "tekintetében" in 42(4); "állami szervek" in 68(1)(d); "hatályosulnak" in
-     94(2). The flags are few because earlier passes fixed vocabulary. The read
-     itself is about rhythm and idiom, which no script sees.
-4. **Sources, later.** Add Luxembourg's 2023 text and Malta's post-2020 text to
+1. **Owner and legal review.** Collect further article-specific comments from Hungarian readers. Independent native constitutional-law proofreading is pending.
+2. **Automatic deployment.** The site Worker accepts manual deployments with Wrangler. Its Builds API returned HTTP 403 for the available Wrangler identity. The Worker settings page requires an authenticated dashboard session to complete the Git connection. See `site/README.md`.
+3. **Sources, later.** Add Luxembourg's 2023 text and Malta's post-2020 text to
    the corpus when Constitute carries them; order each article's entries by
    closeness (they are still in historical order, oldest first).
-5. Raise HSTS to a month, then a year; tighten the report-only CSP; retire the
+4. Raise HSTS to a month, then a year; tighten the report-only CSP; retire the
    Pages project after the Worker has run quietly.
-6. Native constitutional-law review and Hungarian legal-prose proofreading
+5. Native constitutional-law review and Hungarian legal-prose proofreading
    remain scheduled by the owner; retain `hu-vN` statuses until completed.
-7. When a text change alters an answer on the CCP questionnaire, update
+6. When a text change alters an answer on the CCP questionnaire, update
    `draft-ccp-coding-2026-11.csv` and re-run `scripts/peer_alignment.py`.
 
 ## Later milestone / standing constraints
