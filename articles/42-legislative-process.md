@@ -26,9 +26,9 @@ primary_sources:
     why: "the President signs or returns a law within ten days; if neither, the Speaker signs and promulgates it"
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
-references_articles: [43, 68, 78]
+references_articles: [43, 78]
 referenced_by_articles: [50, 96]
-status: draft-v6
+status: draft-v7
 ---
 
 ## Article 42 — Legislative process
@@ -55,7 +55,7 @@ law:
 
 (a) return the law to the National Assembly with reasoned objections; or
 
-(b) refer the law to the Constitutional Court, under Article 68, to examine its
+(b) refer the law to the Constitutional Court to examine its
 conformity with this Constitution.
 
 (5) The Constitutional Court decides the referral within thirty days. The law

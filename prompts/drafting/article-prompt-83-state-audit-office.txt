@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 83: The State Audit Office** of the proposed Hungarian constitution.
 
-This article belongs to Part XII — Public Finances. Current file status: **draft-v5**
+This article belongs to Part XII — Public Finances. Current file status: **draft-v6**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -50,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) The State Audit Office is the supreme financial and audit body of the National Assembly. It audits the execution of the state budget and the management of public funds and national assets. (2) The Office reports to the National Assembly. Its reports are public. (3) The president of the State Audit Office is elected by a majority of two-thirds of all the members of the National Assembly, as provided in Article 86. The president's term is nine years and may not be renewed. (4) The president and auditors of the State Audit Office enjoy the independence of judges in the performance of their duties.
+> (1) The State Audit Office is the National Assembly's highest authority for auditing public finances. It audits the execution of the state budget and the management of public funds and national assets. (2) The Office reports to the National Assembly. Its reports are public. (3) The president of the State Audit Office is elected by a majority of two-thirds of all the members of the National Assembly, as provided in Article 86. The president's term is nine years and may not be renewed. (4) The president and auditors of the State Audit Office enjoy the independence of judges in the performance of their duties.
 
 ### Drafting instructions
 
@@ -79,7 +79,7 @@ hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
 references_articles: [86]
 referenced_by_articles: []
-status: draft-v5
+status: draft-v6
 ---
 ```
 

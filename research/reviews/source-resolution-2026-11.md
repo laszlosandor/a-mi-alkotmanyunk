@@ -140,3 +140,7 @@ The article pages now distinguish Hungary’s earlier Constitution from the
 Fundamental Law even when both support one provision. The historical references
 for Articles 16, 19, 20, 25, 28 and 71 were checked against the official
 December 2011 consolidation. [Earlier Hungarian Constitution](https://njt.jog.gov.hu/jogszabaly/1949-20-00-00)
+
+## Follow-up on 19 November
+
+The current register has 818 entries. The additions cover selection by lot, treaty procedure, municipal legislation and population per seat. The Belgian German-speaking Community's citizens' dialogue decree and Hungary's treaty procedure statute have separate primary-source links. The corpus lookup identifies both as legislation outside the constitutional text. The [decision record](../DECISIONS.md) explains the use and limits of these sources.

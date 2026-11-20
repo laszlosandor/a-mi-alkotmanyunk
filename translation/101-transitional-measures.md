@@ -13,9 +13,9 @@ hungarian_baseline_used: partial
 durability: the TRANPROV flip-trigger resolved as designed obsolescence — the separate-Act vehicle is the migration target; sunset clause Austria-58-backed (topic 15)
 references_articles: [38, 48, 66, 67, 73, 81, 88]
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v2
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v3
 ---
 
 ## 101. cikk — Átmeneti intézkedések
@@ -27,15 +27,15 @@ megkívánt többséggel fogadják el.
 
 (2) Az átmeneti alkotmányerejű törvény rendelkezik különösen:
 
-(a) az Alkotmánybíróság lépcsőzetes első kinevezéseiről (66. és 67. cikk);
+(a) az első alkotmánybírák lépcsőzetes megválasztásáról (66. és 67. cikk);
 
 (b) a köztársasági elnöknek az Alkotmány szerinti első megválasztásáról
 (48. cikk);
 
 (c) az Országgyűlés első általános választásáról (38. cikk); és
 
-(d) az egyetlen, név szerint meghatározott helyi közösségre irányuló hatályos
-törvények átvezetéséről (73. cikk).
+(d) a tartalmuk szerint egyetlen helyi közösségre irányuló hatályos törvényi
+rendelkezések átmeneti alkalmazásáról (73. cikk).
 
 (3) E törvény rendelkezik az e napon hatályos sarkalatos törvények
 felülvizsgálatáról is, az Alkotmánnyal való összhangjuk szempontjából. A 81.

@@ -30,17 +30,17 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 8. cikk — A törvény előtti egyenlőség és a hátrányos megkülönböztetés tilalma
 
 (1) A törvény előtt mindenki egyenlő.
 
-(2) Senki sem különböztethető meg hátrányosan neme, nemi identitása, szexuális
-irányultsága, faja, bőrszíne, nemzeti vagy társadalmi származása, nyelve,
-vallása, politikai vagy más véleménye, vagyoni helyzete, születése, életkora,
-fogyatékossága vagy egyéb helyzete alapján.
+(2) Tilos a hátrányos megkülönböztetés nem, nemi identitás, szexuális irányultság,
+faj, bőrszín, nemzeti vagy társadalmi származás, nyelv, vallás, politikai vagy más
+vélemény, vagyoni helyzet, születés, életkor, fogyatékosság vagy egyéb helyzet
+alapján.
 
 (3) A nők és a férfiak egyenjogúak. Az állam előmozdítja egyenlőségük
 tényleges megvalósulását.

@@ -40,13 +40,13 @@ hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
 references_articles: [86]
 referenced_by_articles: []
-status: draft-v5
+status: draft-v6
 ---
 
 ## Article 83 — The State Audit Office
 
-(1) The State Audit Office is the supreme financial and audit body of the
-National Assembly. It audits the execution of the state budget and the
+(1) The State Audit Office is the National Assembly's highest authority for
+auditing public finances. It audits the execution of the state budget and the
 management of public funds and national assets.
 
 (2) The Office reports to the National Assembly. Its reports are public.

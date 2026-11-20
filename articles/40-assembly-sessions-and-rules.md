@@ -26,9 +26,9 @@ primary_sources:
     why: "the first sitting after an election; sittings are public; quorum of at least half the members"
 hungarian_baseline_used: full
 durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
-references_articles: [43]
+references_articles: []
 referenced_by_articles: [38, 49]
-status: draft-v5
+status: draft-v6
 ---
 
 ## Article 40 — Sessions, quorum, and rules of procedure
@@ -49,7 +49,7 @@ of all the members.
 members is present.
 
 (5) The National Assembly takes its decisions by a majority of the votes cast,
-unless this Constitution or a cardinal Act (Article 43) requires a higher
+unless this Constitution or a cardinal Act requires a higher
 majority.
 
 (6) The President of the Republic convenes the first sitting within thirty days

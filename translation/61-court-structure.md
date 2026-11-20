@@ -36,7 +36,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v2
+translation_status: hu-v3
 ---
 
 ## 61. cikk — A bíróságok és a bírósági szervezet
@@ -46,8 +46,7 @@ bíróságokból áll.
 
 (2) A Kúria a rendes bírósági szervezet legfőbb bírói szerve.
 
-(3) Meghatározott ügycsoportokra külön bíróságot, ideértve a közigazgatási
-bíráskodást, törvény csak az (1) bekezdés szerinti szervezeten belül hozhat
-létre.
+(3) Meghatározott ügycsoportokra, így közigazgatási ügyekre is, törvény csak
+az (1) bekezdés szerinti bírósági szervezeten belül hozhat létre különbíróságot.
 
 (4) Rendkívüli bíróság nem hozható létre.

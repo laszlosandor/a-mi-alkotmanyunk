@@ -46,7 +46,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 25. cikk — Az oktatáshoz való jog
@@ -58,10 +58,10 @@ translation_status: hu-v3
 (3) Az állam által fenntartott felsőoktatásban mindenkinek képességei szerint
 egyenlő esélye van a felvételre.
 
-(4) A szülőknek joguk van megválasztani a gyermeküknek adandó nevelést és
-oktatást. Iskola a törvényben meghatározott feltételek szerint szabadon
-alapítható. Az állam minden iskolában ellenőrzi a törvényben előírt
-követelmények teljesülését.
+(4) A szülőknek joguk van megválasztani gyermekük nevelésének és oktatásának
+módját. Iskola a törvényben meghatározott feltételek szerint szabadon alapítható.
+Az állam minden iskolában ellenőrzi a törvényben előírt követelmények
+teljesülését.
 
 (5) A tudomány, a művészet és a tanítás szabadsága biztosított. Tudományos
 igazság kérdésében az állam nem dönthet; a tudományos kutatások értékelésére

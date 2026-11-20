@@ -381,7 +381,7 @@ def resolve_source(pool_by_code, cache, country, provision):
         return "not in offline corpus", []
     if country == "HU" and "1989" in provision and "2011" not in provision:
         return "1989 text not in corpus", []
-    if re.match(r"\s*(?:[A-Z][a-z]+ ){1,3}(?:Act|Provisions?|Charter|Protocol)\b", provision):
+    if provision.startswith("Decree of ") or re.match(r"\s*(?:[A-Z][a-z]+ ){1,3}(?:Act|Provisions?|Charter|Protocol)\b", provision):
         return "separate act or unnumbered part", []
     later = [int(year) for year in re.findall(r"\b(20[0-9]{2})\b", provision)]
     if country != "HU" and later and max(later) > int(peer.get("revised") or 0):

@@ -5,7 +5,7 @@ part: X — Local Self-Government
 primary_sources:
   - country: DE
     article: "28(2)"
-    why: "open competence within law plus enumerated tasks"
+    why: "local autonomy; the Constitutional Court requires objective grounds for differential treatment of municipalities (2 BvF 1/15, para 213)"
   - country: PT
     article: "235, 237, 241"
     why: "decentralised responsibilities set by law; local regulatory power"
@@ -27,11 +27,15 @@ primary_sources:
   - country: PL
     article: "166"
     why: "public duties serving the needs of a self-governing community are performed as its own tasks"
+  - country: HU
+    article: "43(1) (1989 Constitution)"
+    why: "local governments have equal fundamental rights while their duties may differ"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
 hungarian_baseline_used: full
 durability: competences largely uncoded; boundary-consent and anti-targeting rest on the qualitative record (JP Art 95) (topic 08)
 references_articles: []
 referenced_by_articles: [101]
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 73 — Powers and competences of local government
@@ -43,5 +47,7 @@ other matters conferred on them by law.
 (2) The boundaries of a local community may not be altered without consulting
 the community concerned.
 
-(3) A law directed at a single named local community has no effect without the
-consent of that community.
+(3) A statutory provision directed in substance at a single local community
+applies only with that community’s consent. Differences in the treatment of
+local communities must rest on objective grounds relevant to the purpose of the
+law.

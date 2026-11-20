@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 45: Ratification of international treaties** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -36,8 +36,10 @@ This article belongs to Part V — The National Assembly. Current file status: *
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 59: explicit roles for executive negotiation and legislative consent
+- DE, Article 59: the President concludes treaties; specified categories require legislative consent
 - ES, Article 93-96: treaty hierarchy and procedure clearly set out
+- HU, Article 30/A(1)(b) (1989 Constitution): presidential conclusion of treaties with prior parliamentary consent for legislative matters
+- HU, Article Treaty Procedure Act (Act L of 2005), §§5–8: the Government directs negotiations; the President normally gives consent to parliamentary treaties and the foreign minister to others
 
 ### Hungarian baseline use
 
@@ -48,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The President of the Republic represents Hungary in international relations and concludes international treaties. Treaties affecting fundamental rights, state finances, or matters reserved to legislation require ratification by the National Assembly. A treaty transferring competences to the European Union is subject to Article 94.
+> The Government directs treaty negotiations. The President of the Republic represents Hungary in international relations and, on the Government’s proposal, concludes treaties requiring parliamentary approval. Law governs the conclusion of other treaties. The National Assembly’s prior approval is required before Hungary consents to be bound by a treaty affecting fundamental rights, committing public funds or concerning a matter reserved to legislation. A treaty transferring competences to the European Union is subject to Article 94.
 
 ### Drafting instructions
 
@@ -63,15 +65,21 @@ part: V — The National Assembly
 primary_sources:
   - country: DE
     article: 59
-    why: explicit roles for executive negotiation and legislative consent
+    why: the President concludes treaties; specified categories require legislative consent
   - country: ES
     article: 93-96
     why: treaty hierarchy and procedure clearly set out
+  - country: HU
+    article: 30/A(1)(b) (1989 Constitution)
+    why: presidential conclusion of treaties with prior parliamentary consent for legislative matters
+  - country: HU
+    article: Treaty Procedure Act (Act L of 2005), §§5–8
+    why: the Government directs negotiations; the President normally gives consent to parliamentary treaties and the foreign minister to others
 hungarian_baseline_used: full
 durability: HEADFORN 83% / TREATINI_1 64% / TREATAP_4 70% EUw; one peer repeal (NL 2002) noted, below the bar (topics 05/12)
 references_articles: [94]
 referenced_by_articles: [50]
-status: draft-v3
+status: draft-v4
 ---
 ```
 

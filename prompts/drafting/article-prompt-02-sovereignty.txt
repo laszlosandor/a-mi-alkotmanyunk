@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 2: Sovereignty and source of authority** of the proposed Hungarian constitution.
 
-This article belongs to Part I — Foundational Provisions. Current file status: **draft-v3**
+This article belongs to Part I — Foundational Provisions. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -38,6 +38,10 @@ This article belongs to Part I — Foundational Provisions. Current file status:
 
 - DE, Article 20(2): all state authority emanates from the people
 - PL, Article 4: supreme power vested in the Nation; exercised directly or through representatives
+- ES, Article 125: citizens may participate in justice through juries as provided by law
+- GR, Article 86(4): judges are drawn by lot for the special court trying ministers
+- BE, Article Decree of 25 February 2019 on the permanent citizens' dialogue, Art. 3(2): the German-speaking Community uses selection by lot for citizen participation
+- HU, Article 46(2) (1989 Constitution): lay members participate in adjudication as provided by law
 
 ### Hungarian baseline use
 
@@ -48,7 +52,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Sovereignty belongs to the People, expressly defined as Hungarian citizens collectively. Sovereignty is exercised directly through referendum under Article 77 and indirectly through elected representatives. No body or person may appropriate sovereign authority.
+> Sovereignty belongs to the People, expressly defined as Hungarian citizens collectively. Sovereignty is exercised directly through referendum under Article 77 and indirectly through elected representatives. No body or person may appropriate sovereign authority. Where this Constitution leaves the method of selection open, law may provide for selection by lot for public offices, seats on public bodies or jury service.
 
 ### Drafting instructions
 
@@ -67,11 +71,23 @@ primary_sources:
   - country: PL
     article: 4
     why: supreme power vested in the Nation; exercised directly or through representatives
+  - country: ES
+    article: 125
+    why: citizens may participate in justice through juries as provided by law
+  - country: GR
+    article: 86(4)
+    why: judges are drawn by lot for the special court trying ministers
+  - country: BE
+    article: Decree of 25 February 2019 on the permanent citizens' dialogue, Art. 3(2)
+    why: the German-speaking Community uses selection by lot for citizen participation
+  - country: HU
+    article: 46(2) (1989 Constitution)
+    why: lay members participate in adjudication as provided by law
 hungarian_baseline_used: full
 durability: Mainstream; popular sovereignty coding gap — anti-appropriation limb uncoded (topic 01)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

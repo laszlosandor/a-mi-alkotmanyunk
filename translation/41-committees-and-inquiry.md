@@ -23,11 +23,11 @@ primary_sources:
     why: "committees of inquiry; courts and all other authorities must comply with their requests for evidence"
 hungarian_baseline_used: partial
 durability: INVEXE 62% EUw — a move to the EU norm HU lacked; minority trigger DE Art 44 import (topic 05)
-references_articles: [43]
+references_articles: []
 referenced_by_articles: [43]
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v2
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v3
 ---
 
 ## 41. cikk — A bizottságok és a vizsgálati jog
@@ -37,7 +37,7 @@ helyek a képviselőcsoportok Országgyűlésen belüli arányát tükrözik.
 
 (2) Az Országgyűlés vizsgálóbizottságot állíthat fel. A vizsgálóbizottság
 jogosult tájékoztatást, iratokat és tanúvallomást megkövetelni, a sarkalatos
-törvényben (43. cikk) meghatározottak szerint.
+törvényben meghatározottak szerint.
 
 (3) A képviselők egynegyedének kérelmére az Országgyűlés vizsgálóbizottságot
 állít fel.

@@ -37,7 +37,7 @@ hungarian_baseline_used: full
 durability: OMBUDS 55% EUw (a floor), net +38, zero genuine peer repeals (topic 14)
 references_articles: [86]
 referenced_by_articles: []
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 84 — The Commissioner for Fundamental Rights
@@ -53,5 +53,5 @@ may not be renewed.
 (3) The Commissioner is independent in the exercise of the mandate and reports
 annually to the National Assembly.
 
-(4) The Commissioner may apply to the Constitutional Court, under the conditions
-set out in law. The law may not subject the application to prior conditions.
+(4) The Commissioner may apply directly to the Constitutional Court. The law
+governs the procedure and may not subject the application to prior conditions.

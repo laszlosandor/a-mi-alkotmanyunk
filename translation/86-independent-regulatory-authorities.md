@@ -37,7 +37,7 @@ references_articles: []
 referenced_by_articles: [43, 63, 67, 83, 84]
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 86. cikk — A független hatóságok és tisztségek
@@ -66,14 +66,14 @@ megválasztja:
 
 (5) Az Országgyűlés csak olyan jelöltet választhat meg, akit a törvényben
 kijelölt jelölőtestület javasolt. A jelölőtestületben többségben vannak azok,
-akiket nem az Országgyűlés vagy a Kormány választott vagy nevezett ki. A
+akiket sem az Országgyűlés, sem a Kormány nem választott meg vagy nevezett ki. A
 testület rangsorolja jelöltjeit, és javaslatát a megbízatás lejárta előtt,
 korábbi megüresedés esetén harminc napon belül teszi meg.
 
 (6) A tisztség betöltője megbízatásának lejárta után az utód hivatalba lépéséig
 hivatalban marad. Ha az Országgyűlés a megbízatás lejártától vagy a korábbi
 megüresedéstől számított hat hónapon belül nem választ utódot, a jelölőtestület
-által első helyre rangsorolt jelöltet megválasztottnak kell tekinteni.
+rangsorában első helyen álló jelöltet megválasztottnak kell tekinteni.
 
 (7) A megbízatás nem hosszabbítható meg. Lejárta előtt a tisztség betöltője
 csak akkor mozdítható el, ha bíróság megállapította alkalmatlanná válását vagy

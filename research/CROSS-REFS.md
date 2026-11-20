@@ -102,15 +102,13 @@ mechanically derived from those `cross_refs_out` values.
 | 24 | 7, 9, 13, 21, 88, 89 | non-derogable rights enumeration; emergency framework limits |
 | 35 | 9 | non-refoulement (no return to risk of treatment contrary to Article 9) |
 | 38 | 40, 43, 75, 91 | election timetable, first sitting, cardinal rules and emergency postponement |
-| 40 | 43 | higher-majority carve-out points to the cardinal-Act definition |
-| 41 | 43 | inquiry powers set out in a cardinal Act (definition pointer) |
-| 42 | 43, 68, 78 | citizens' initiative, cardinal-Act adoption, and Constitutional Court referral |
+| 42 | 43, 78 | citizens' initiative and cardinal-Act adoption |
 | 43 | 38, 41, 69, 76, 81, 85, 86, 88, 89, 90, 91, 94 | closed (exhaustive) list of cardinal-Act subjects |
 | 44 | 47 | budget-failure dissolution subject to the emergency bar |
 | 45 | 94 | competence-transfer treaties subject to the EU clause |
 | 47 | 91 | electoral timetable subject to emergency postponement |
 | 49 | 40, 48, 52 | Speaker succession, taking office and Court-determined incapacity |
-| 50 | 42, 45, 47, 51, 88 | presidential powers linked to promulgation, treaties, dissolution, countersignature, and emergency |
+| 50 | 42, 45, 47, 51 | presidential powers subject to promulgation, treaty, dissolution and countersignature rules |
 | 52 | 49 | interim presidential replacement during incapacity proceedings |
 | 54 | 47, 57 | dissolution after sixty days subject to the emergency bar; formation after a lost confidence vote |
 | 57 | 54 | refusal of confidence opens government formation |
@@ -145,7 +143,7 @@ Derived mechanically from the authoritative outbound references.
 | 40 | 38, 49 |
 | 41 | 43 |
 | 42 | 50, 96 |
-| 43 | 38, 40, 41, 42, 96 |
+| 43 | 38, 42, 96 |
 | 45 | 50 |
 | 47 | 44, 50, 54 |
 | 48 | 49, 101 |
@@ -157,7 +155,6 @@ Derived mechanically from the authoritative outbound references.
 | 62 | 64 |
 | 66 | 101 |
 | 67 | 101 |
-| 68 | 42 |
 | 69 | 43, 68 |
 | 73 | 101 |
 | 75 | 38 |
@@ -167,7 +164,7 @@ Derived mechanically from the authoritative outbound references.
 | 85 | 43 |
 | 86 | 43, 63, 67, 83, 84 |
 | 87 | 58 |
-| 88 | 24, 43, 50, 58, 89, 91, 96, 101 |
+| 88 | 24, 43, 58, 89, 91, 96, 101 |
 | 89 | 24, 43 |
 | 90 | 43 |
 | 91 | 38, 43, 47 |
@@ -179,6 +176,8 @@ Derived mechanically from the authoritative outbound references.
 The [18 November review](reviews/cross-refs-2026-11-18.md) checked the eight
 revised articles and their procedural counterparts. The numbered edges are
 unchanged.
+
+The [19 November review](reviews/cross-refs-2026-11-19.md) checked each explicit dependency against its function and removed four illustrative or repeated pointers.
 
 ## Coupled procedures to review together
 
@@ -199,4 +198,4 @@ unchanged.
 
 ## Units without explicit outbound article references
 
-Preamble, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 39, 46, 48, 51, 53, 55, 56, 59, 60, 61, 62, 65, 66, 70, 71, 72, 73, 74, 75, 78, 79, 80, 81, 82, 85, 86, 87, 88, 90, 92, 94, 95, 97, 98, 99, 100.
+Preamble, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 39, 40, 41, 46, 48, 51, 53, 55, 56, 59, 60, 61, 62, 65, 66, 70, 71, 72, 73, 74, 75, 78, 79, 80, 81, 82, 85, 86, 87, 88, 90, 92, 94, 95, 97, 98, 99, 100.

@@ -42,7 +42,7 @@ references_articles: []
 referenced_by_articles: [43, 45, 93]
 status: draft-v1
 translated_from: draft-v1
-translation_status: hu-v2
+translation_status: hu-v3
 ---
 
 ## 94. cikk — Az európai uniós tagság
@@ -51,7 +51,7 @@ translation_status: hu-v2
 meghatározott hatáskörök közös gyakorlása céljából vesz részt.
 
 (2) A Szerződések és az Európai Unió joga Magyarországon a bennük
-foglaltaknak megfelelően hatályosulnak.
+foglaltak szerint érvényesülnek.
 
 (3) Az Országgyűlés az európai uniós ügyekben a sarkalatos törvényben
 meghatározottak szerint vesz részt.

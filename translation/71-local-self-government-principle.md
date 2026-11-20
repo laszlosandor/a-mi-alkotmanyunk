@@ -50,7 +50,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 71. cikk — A helyi önkormányzás elve
@@ -58,8 +58,8 @@ translation_status: hu-v4
 (1) A helyi közösségeket megilleti a helyi önkormányzás joga. Ügyeiket
 választott testületeik útján, a törvény keretei között intézik.
 
-(2) A közfeladatokat, amennyire lehetséges, az állampolgárokhoz legközelebbi
-olyan kormányzati szint gyakorolja, amelyen azok hatékonyan elláthatók.
+(2) A közfeladatokat lehetőség szerint az állampolgárokhoz legközelebbi
+olyan kormányzati szinten kell ellátni, ahol ez hatékonyan megoldható.
 
 (3) A helyi közösség választópolgárai a helyi közügyekben helyi
 népszavazással is dönthetnek, a törvényben meghatározottak szerint.

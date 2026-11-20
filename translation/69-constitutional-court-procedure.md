@@ -31,7 +31,7 @@ references_articles: [96, 97, 99]
 referenced_by_articles: [43, 68]
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 69. cikk — Az Alkotmánybíróság eljárása és az Alkotmánybírósághoz fordulás
@@ -42,7 +42,10 @@ translation_status: hu-v3
 
 (3) A törvény alkotmányosságának vizsgálatát kérheti az összes országgyűlési képviselő egyötöde, a köztársasági elnök, a Kormány vagy az alapvető jogok biztosa. Az Alkotmány módosítását is megtámadhatják, ha az nem felel meg a 96. és 97. cikknek.
 
-(4) Ha a bíróság az ügy eldöntéséhez alkalmazandó törvényt alkotmányellenesnek tartja, az érvényességétől függő döntés meghozatala előtt az Alkotmánybírósághoz fordul. E kötelezettség nem korlátozza a bíróságnak a 99. cikkből vagy az európai uniós jogból eredő hatáskörét.
+(4) Ha az ügy eldöntése olyan törvény érvényességétől függ, amelyet a bíróság
+alkotmányellenesnek tart, a bíróság döntése előtt az Alkotmánybírósághoz fordul.
+E kötelezettség nem korlátozza a bíróságnak a 99. cikkből vagy az európai uniós
+jogból eredő hatáskörét.
 
 (5) Az Alkotmánybíróság a folyamatban lévő eljárás alatt a súlyos és helyrehozhatatlan sérelem megelőzéséhez szükséges ideiglenes jogvédelmet nyújthat. Más bíróságok ideiglenes jogvédelmi hatásköre fennmarad.
 

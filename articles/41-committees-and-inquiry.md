@@ -23,9 +23,9 @@ primary_sources:
     why: "committees of inquiry; courts and all other authorities must comply with their requests for evidence"
 hungarian_baseline_used: partial
 durability: INVEXE 62% EUw — a move to the EU norm HU lacked; minority trigger DE Art 44 import (topic 05)
-references_articles: [43]
+references_articles: []
 referenced_by_articles: [43]
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 41 — Committees and powers of inquiry
@@ -36,7 +36,7 @@ National Assembly.
 
 (2) The National Assembly may set up committees of inquiry. A committee of inquiry
 has the right to require information, documents, and the testimony of witnesses,
-as set out in a cardinal Act (Article 43).
+as set out in a cardinal Act.
 
 (3) A committee of inquiry shall be established at the request of one-quarter of
 the members of the National Assembly.

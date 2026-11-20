@@ -28,7 +28,7 @@ hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
 references_articles: [24]
 referenced_by_articles: [24]
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 13 — Freedom of thought, conscience, and religion
@@ -43,8 +43,8 @@ community with others, in worship, teaching, practice, and observance.
 a state religion. Religious communities are separate from the State, have equal
 rights, and operate freely under law.
 
-(4) The right of conscientious objection is recognized under conditions set out in
-law.
+(4) Every person has the right to conscientious objection. Law sets the conditions
+for exercising this right.
 
 (5) The freedom to manifest a religion or belief may be limited only as provided in
 Article 24. The freedom of thought, conscience, and religion itself may not be

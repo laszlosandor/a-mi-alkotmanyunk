@@ -37,9 +37,9 @@ hungarian_baseline_used: full
 durability: OMBUDS 55% EUw (a floor), net +38, zero genuine peer repeals (topic 14)
 references_articles: [86]
 referenced_by_articles: []
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v4
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v5
 ---
 
 ## 84. cikk — Az alapvető jogok biztosa
@@ -55,6 +55,5 @@ meg.
 (3) A biztos megbízatása gyakorlásában független, és évente beszámol az
 Országgyűlésnek.
 
-(4) A biztos az Alkotmánybírósághoz fordulhat, a törvényben meghatározott
-feltételek szerint. A törvény az indítványt nem kötheti előzetes
-feltételekhez.
+(4) A biztos közvetlenül az Alkotmánybírósághoz fordulhat. Az eljárást törvény
+szabályozza. A törvény az indítvány benyújtását nem kötheti előzetes feltételhez.

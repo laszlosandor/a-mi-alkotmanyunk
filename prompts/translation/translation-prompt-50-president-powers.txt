@@ -12,12 +12,12 @@ Translate **Article 50 (Powers and duties of the President)** into Hungarian, pr
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 50")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/50-president-powers.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-50): translate Powers and duties of the President`.
 
@@ -113,9 +113,9 @@ primary_sources:
     why: "the enumerated powers of the President of the Republic"
 hungarian_baseline_used: full
 durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
-references_articles: [42, 45, 47, 51, 88]
+references_articles: [42, 45, 47, 51]
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 50 — Powers and duties of the President
@@ -139,8 +139,7 @@ law;
 
 (g) awards state honours; and
 
-(h) exercises the further powers conferred by this Constitution, including those in
-a state of exception under Article 88.
+(h) exercises the further powers conferred by this Constitution.
 
 (2) The acts of the President require countersignature as provided in Article 51.
 ````

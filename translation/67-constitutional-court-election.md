@@ -34,7 +34,7 @@ references_articles: [86]
 referenced_by_articles: [101]
 status: draft-v4
 translated_from: draft-v4
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 67. cikk — Az alkotmánybírák megválasztása és megbízatási ideje
@@ -42,11 +42,10 @@ translation_status: hu-v4
 (1) Az alkotmánybírákat az Országgyűlés választja, az összes képviselő
 kétharmadának szavazatával, a 86. cikk szerint.
 
-(2) Az Országgyűlés minden alkotmánybírót azok közül a jelöltek közül választ
-meg, akiket erre a tisztségre olyan jelölőtestület állít, amelyben a bírák
-által maguk közül választott bírák alkotják a többséget. Az Országgyűlés nem
-választhat meg olyan személyt, akit nem így jelöltek. A jelölési eljárást
-törvény határozza meg.
+(2) Az egyes alkotmánybírói helyekre jelölőtestület állít jelölteket. A testület
+tagjainak többségét a bírák maguk közül választják. Az Országgyűlés csak a
+testület által az adott helyre jelölt személyt választhatja meg. A jelölési
+eljárást törvény határozza meg.
 
 (3) Az alkotmánybíró nem választható újra. Az alkotmánybírói helyhez tartozó
 rendes megbízatási idő kilenc év. Az időközben megválasztott alkotmánybíró a

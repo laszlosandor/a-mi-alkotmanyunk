@@ -33,7 +33,7 @@ references_articles: [49]
 referenced_by_articles: [49]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 52. cikk — A köztársasági elnök tisztségétől való megfosztása és akadályoztatása
@@ -45,8 +45,8 @@ meg.
 határozatával indítható meg. Az eljárás csak az Alkotmány súlyos megsértése
 vagy súlyos bűncselekmény elkövetése miatt indítható meg.
 
-(3) Az eljárás ideje alatt az Alkotmánybíróság a köztársasági elnököt
-tisztségéből felfüggesztheti. Ha az Alkotmánybíróság megállapítja az
+(3) Az eljárás idejére az Alkotmánybíróság felfüggesztheti a köztársasági elnök
+tisztségének gyakorlását. Ha az Alkotmánybíróság megállapítja az
 alkotmánysértést vagy a bűncselekmény elkövetését, a köztársasági elnököt
 megfosztja tisztségétől.
 
@@ -63,7 +63,7 @@ a 49. cikk szerint. A köztársasági elnök politikai vagy alkotmányos
 
 (6) Az Alkotmánybíróság a fennálló akadályoztatást legalább harmincnaponként
 és a köztársasági elnök visszatérésre irányuló kérelmére is felülvizsgálja.
-Ha az akadályoztatás a tisztség betöltése alatt megszűnik, a Köztársasági
+Ha az akadályoztatás a tisztség betöltése alatt megszűnik, a köztársasági
 elnök haladéktalanul újra ellátja feladatait, kivéve, ha más okból
 felfüggesztették. Ha az Alkotmánybíróság az akadályoztatást véglegesnek
 találja, a tisztség megüresedik.

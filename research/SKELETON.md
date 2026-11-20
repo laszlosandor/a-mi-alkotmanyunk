@@ -98,13 +98,27 @@ primary_sources:
   - country: PL
     article: 4
     why: supreme power vested in the Nation; exercised directly or through representatives
+  - country: ES
+    article: "125"
+    why: "citizens may participate in justice through juries as provided by law"
+  - country: GR
+    article: "86(4)"
+    why: "judges are drawn by lot for the special court trying ministers"
+  - country: BE
+    article: "Decree of 25 February 2019 on the permanent citizens' dialogue, Art. 3(2)"
+    why: "the German-speaking Community uses selection by lot for citizen participation"
+    url: "https://www.buergerdialog.be/fileadmin/user_upload/20190225_Buergerdialog-Dekret_DT.pdf"
+  - country: HU
+    article: "46(2) (1989 Constitution)"
+    why: "lay members participate in adjudication as provided by law"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
 cross_refs_in: []
 ```
 
-Sovereignty belongs to the People, expressly defined as Hungarian citizens collectively. Sovereignty is exercised directly through referendum under Article 77 and indirectly through elected representatives. No body or person may appropriate sovereign authority.
+Sovereignty belongs to the People, expressly defined as Hungarian citizens collectively. Sovereignty is exercised directly through referendum under Article 77 and indirectly through elected representatives. No body or person may appropriate sovereign authority. Where this Constitution leaves the method of selection open, law may provide for selection by lot for public offices, seats on public bodies or jury service.
 
 ```yaml
 id: 3
@@ -1140,7 +1154,7 @@ primary_sources:
     why: parallel articles on quorum, presiding, rules of procedure
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [43]
+cross_refs_out: []
 cross_refs_in: [38, 49]
 ```
 
@@ -1167,14 +1181,14 @@ primary_sources:
     why: inquiry committees mirror parliamentary composition
 hungarian_baseline: partial
 length: short
-cross_refs_out: [43]
+cross_refs_out: []
 cross_refs_in: [43]
 ```
 
 The National Assembly may establish standing and ad hoc committees, with seats
 reflecting the proportions of the political groups. It may
 appoint committees of inquiry, which have the right to demand information,
-documents, and testimony as set out in a cardinal Act (Article 43). A committee of inquiry
+documents, and testimony as set out in a cardinal Act. A committee of inquiry
 shall be established at the request of one-quarter of the members.
 
 ```yaml
@@ -1192,7 +1206,7 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline: yes
 length: long
-cross_refs_out: [43, 68, 78]
+cross_refs_out: [43, 78]
 cross_refs_in: [50, 96]
 ```
 
@@ -1205,7 +1219,7 @@ transmits it to the President of the Republic. (4) The President signs and
 promulgates the law within fifteen days of transmission. Within that period the
 President may instead, once for the same law: (a) return the law to the National
 Assembly with reasoned objections; or (b) refer the law to the Constitutional
-Court, under Article 68, to examine its conformity with this Constitution. (5)
+Court to examine its conformity with this Constitution. (5)
 The Constitutional Court decides the referral within thirty days. The law may
 not be promulgated while the referral is pending, or if the Court finds a
 provision unconstitutional. (6) The National Assembly may readopt a returned law
@@ -1235,7 +1249,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [38, 41, 69, 76, 81, 85, 86, 88, 89, 90, 91, 94]
-cross_refs_in: [38, 40, 41, 42, 96]
+cross_refs_in: [38, 42, 96]
 ```
 
 A cardinal Act is a law adopted by a two-thirds majority of all members of
@@ -1287,21 +1301,31 @@ topics: [the-legislature, eu-integration-and-international-law]
 primary_sources:
   - country: DE
     article: 59
-    why: explicit roles for executive negotiation and legislative consent
+    why: the President concludes treaties; specified categories require legislative consent
   - country: ES
     article: 93-96
     why: treaty hierarchy and procedure clearly set out
+  - country: HU
+    article: "30/A(1)(b) (1989 Constitution)"
+    why: "presidential conclusion of treaties with prior parliamentary consent for legislative matters"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
+  - country: HU
+    article: "Treaty Procedure Act (Act L of 2005), §§5–8"
+    why: "the Government directs negotiations; the President normally gives consent to parliamentary treaties and the foreign minister to others"
+    url: "https://njt.jog.gov.hu/jogszabaly/2005-50-00-00"
 hungarian_baseline: yes
 length: medium
 cross_refs_out: [94]
 cross_refs_in: [50]
 ```
 
-The President of the Republic represents Hungary in international relations
-and concludes international treaties. Treaties affecting fundamental rights,
-state finances, or matters reserved to legislation require ratification by
-the National Assembly. A treaty transferring competences to the European Union
-is subject to Article 94.
+The Government directs treaty negotiations. The President of the Republic
+represents Hungary in international relations and, on the Government’s proposal,
+concludes treaties requiring parliamentary approval. Law governs the conclusion
+of other treaties. The National Assembly’s prior approval is required before
+Hungary consents to be bound by a treaty affecting fundamental rights,
+committing public funds or concerning a matter reserved to legislation. A treaty
+transferring competences to the European Union is subject to Article 94.
 
 ```yaml
 id: 46
@@ -1443,7 +1467,7 @@ primary_sources:
     why: representative function plus specific powers
 hungarian_baseline: yes
 length: long
-cross_refs_out: [42, 45, 47, 51, 88]
+cross_refs_out: [42, 45, 47, 51]
 cross_refs_in: []
 ```
 
@@ -1454,8 +1478,7 @@ receives diplomatic representatives; (d) dissolves the National Assembly in the
 cases set out in this Constitution, as provided in Article 47; (e) convenes the
 National Assembly in extraordinary session; (f) exercises the power of pardon in
 individual cases, under conditions set out in law; (g) awards state honours; and
-(h) exercises the further powers conferred by this Constitution, including those
-in a state of exception under Article 88. (2) The acts of the President require
+(h) exercises the further powers conferred by this Constitution. (2) The acts of the President require
 countersignature as provided in Article 51.
 
 ```yaml
@@ -1967,7 +1990,7 @@ primary_sources:
 hungarian_baseline: yes
 length: long
 cross_refs_out: [69]
-cross_refs_in: [42]
+cross_refs_in: []
 ```
 
 The Constitutional Court rules on the conformity of laws and other legal
@@ -2099,13 +2122,17 @@ topics: [local-government]
 primary_sources:
   - country: DE
     article: 28(2)
-    why: open competence within law plus enumerated tasks
+    why: local autonomy; the Constitutional Court requires objective grounds for differential treatment of municipalities (2 BvF 1/15, para 213)
   - country: PT
     article: 235-243
     why: comprehensive local competences
   - country: JP
     article: 95
     why: a law aimed at a single community requires that community's consent (anti-targeting)
+  - country: HU
+    article: "43(1) (1989 Constitution)"
+    why: "local governments have equal fundamental rights while their duties may differ"
+    url: "https://njt.jog.gov.hu/jogszabaly/1949-20-00-00"
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
@@ -2115,9 +2142,9 @@ cross_refs_in: [101]
 (1) Local governments manage the local public affairs of their territory. Within
 the limits of law, these include local services, planning, and local taxes, and
 other matters conferred on them by law. (2) The boundaries of a local community
-may not be altered without consulting the community concerned. (3) A law
-directed at a single named local community has no effect without the consent of
-that community.
+may not be altered without consulting the community concerned. (3) A statutory provision directed in substance at a single local community applies
+only with that community’s consent. Differences in the treatment of local
+communities must rest on objective grounds relevant to the purpose of the law.
 
 ```yaml
 id: 74
@@ -2187,8 +2214,11 @@ primary_sources:
     why: "nomination, statutory procedure and judicial election-validity complaints; not an independent administration model"
   - country: IE
     article: "Electoral Reform Act 2022 §§30(3), 56–59"
-    why: "statutory independent constituency recommendations adapted into a separate constitutional boundary body"
+    why: "independent constituency recommendations, contiguous territory, population per seat and public reasons for proposed boundaries"
     url: https://revisedacts.lawreform.ie/eli/2022/act/30/revised/en/html
+  - country: IE
+    article: "16.2"
+    why: population per seat based on the latest census must be equal as far as practicable
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [38]
@@ -2199,9 +2229,12 @@ cross_refs_in: [43]
 Commission. Its composition guarantees its independence from political
 authorities, as set out in a cardinal Act. (2) Where the electoral system uses
 constituencies, their boundaries are drawn by an independent Boundary Commission
-established under the same cardinal Act. (3) Constituencies are drawn, and seats
-are allotted among them, on the basis of equality of the population represented
-and of territorial coherence. (4) Changes to the electoral system under Article
+established under the same cardinal Act. (3) Each constituency forms a contiguous territory. Boundaries and seats are
+allocated using the latest census. Within each tier of elections to the same
+body, the population per seat shall be as nearly equal as practicable across
+constituencies. The Boundary Commission publishes each constituency’s population
+per seat and explains deviations from the overall population per seat for that
+tier. (4) Changes to the electoral system under Article
 38, including constituency boundaries, apply only to elections held at least one
 year after their promulgation. If an earlier election is called, the previous
 rules apply to that election. Changes are adopted by cardinal Act. (5) The same
@@ -2412,8 +2445,8 @@ cross_refs_out: [86]
 cross_refs_in: []
 ```
 
-(1) The State Audit Office is the supreme financial and audit body of the
-National Assembly. It audits the execution of the state budget and the
+(1) The State Audit Office is the National Assembly's highest authority for
+auditing public finances. It audits the execution of the state budget and the
 management of public funds and national assets. (2) The Office reports to the
 National Assembly. Its reports are public. (3) The president of the State Audit
 Office is elected by a majority of two-thirds of all the members of the National
@@ -2450,9 +2483,8 @@ apply to the Commissioner. (2) The Commissioner is elected by a majority of two-
 thirds of all the members of the National Assembly, as provided in Article 86.
 The term is six years and may not be renewed. (3) The Commissioner is
 independent in the exercise of the mandate and reports annually to the National
-Assembly. (4) The Commissioner may apply to the Constitutional Court, under the
-conditions set out in law. The law may not subject the application to prior
-conditions.
+Assembly. (4) The Commissioner may apply directly to the Constitutional Court. The law
+governs the procedure and may not subject the application to prior conditions.
 
 ```yaml
 id: 85
@@ -2562,7 +2594,7 @@ primary_sources:
 hungarian_baseline: partial
 length: long
 cross_refs_out: []
-cross_refs_in: [24, 43, 50, 58, 89, 91, 96, 101]
+cross_refs_in: [24, 43, 58, 89, 91, 96, 101]
 ```
 
 The National Assembly declares a state of war, emergency, or natural disaster
@@ -2933,8 +2965,8 @@ the adoption of this Constitution. The transitional constitutional Act shall
 provide for the staggered first appointments to the Constitutional Court
 (Articles 66 and 67), the first election of the President under this
 Constitution (Article 48), the first general election of the National
-Assembly (Article 38), and the bridging of laws in force that are directed at
-a single named local community (Article 73). It shall also provide for the
+Assembly (Article 38), and the treatment during the transition of existing statutory provisions directed in
+substance at a single local community (Article 73). It shall also provide for the
 review, for conformity with this Constitution, of the cardinal Acts in force
 on that day; the cardinal Acts that Articles 81 and 88 require are confirmed
 or replaced before entry into force, and any Act not confirmed within the

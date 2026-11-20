@@ -11,7 +11,7 @@ primary_sources:
     why: "nomination, statutory procedure and judicial election-validity complaints; not an independent administration model"
   - country: IE
     article: "Electoral Reform Act 2022 §§30(3), 56–59"
-    why: "statutory independent constituency recommendations adapted into a separate constitutional boundary body"
+    why: "independent constituency recommendations, contiguous territory, population per seat and public reasons for proposed boundaries"
     url: "https://revisedacts.lawreform.ie/eli/2022/act/30/revised/en/html"
   - country: MT
     article: "60, 61"
@@ -29,9 +29,9 @@ hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
 references_articles: [38]
 referenced_by_articles: [43]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v4
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v5
 ---
 
 ## 76. cikk — A választási igazgatás és a választókerületek kialakítása
@@ -40,7 +40,12 @@ translation_status: hu-v4
 
 (2) Ha a választási rendszerben választókerületek vannak, határaikat az ugyanezen sarkalatos törvénnyel létrehozott független Választókerületi Bizottság állapítja meg.
 
-(3) A választókerületeket a képviselt népesség egyenlősége és a területi összefüggés alapján alakítják ki, és a mandátumokat is így osztják el közöttük.
+(3) Minden választókerület területe összefüggő. A választókerületek határait és
+mandátumaik számát a legutóbbi népszámlálás alapján kell meghatározni. Ugyanazon
+testület választásakor az egyes választási szinteken választókerületenként
+lehetőleg ugyanannyi lakos jusson egy mandátumra. A Választókerületi Bizottság
+közzéteszi, hogy választókerületenként hány lakos jut egy mandátumra, és
+megindokolja az adott választási szint összesített arányától való eltéréseket.
 
 (4) A 38. cikk szerinti választási rendszer módosításait, ideértve a választókerületek határait, csak a kihirdetésük után legalább egy évvel tartott választáson lehet alkalmazni. Ha ennél korábbi választást írnak ki, arra a korábbi szabályok vonatkoznak. A módosításokat sarkalatos törvényben fogadják el.
 

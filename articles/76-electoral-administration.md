@@ -11,7 +11,7 @@ primary_sources:
     why: "nomination, statutory procedure and judicial election-validity complaints; not an independent administration model"
   - country: IE
     article: "Electoral Reform Act 2022 §§30(3), 56–59"
-    why: "statutory independent constituency recommendations adapted into a separate constitutional boundary body"
+    why: "independent constituency recommendations, contiguous territory, population per seat and public reasons for proposed boundaries"
     url: "https://revisedacts.lawreform.ie/eli/2022/act/30/revised/en/html"
   - country: MT
     article: "60, 61"
@@ -29,7 +29,7 @@ hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
 references_articles: [38]
 referenced_by_articles: [43]
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 76 — Electoral administration and constituency delimitation
@@ -38,7 +38,12 @@ status: draft-v4
 
 (2) Where the electoral system uses constituencies, their boundaries are drawn by an independent Boundary Commission established under the same cardinal Act.
 
-(3) Constituencies are drawn, and seats are allotted among them, on the basis of equality of the population represented and of territorial coherence.
+(3) Each constituency forms a contiguous territory. Boundaries and seats are
+allocated using the latest census. Within each tier of elections to the same
+body, the population per seat shall be as nearly equal as practicable across
+constituencies. The Boundary Commission publishes each constituency’s population
+per seat and explains deviations from the overall population per seat for that
+tier.
 
 (4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act.
 

@@ -40,16 +40,16 @@ hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
 references_articles: [86]
 referenced_by_articles: []
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v4
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v5
 ---
 
 ## 83. cikk — Az Állami Számvevőszék
 
-(1) Az Állami Számvevőszék az Országgyűlés legfőbb pénzügyi és ellenőrző
-szerve. Ellenőrzi az állami költségvetés végrehajtását, valamint a
-közpénzekkel és a nemzeti vagyonnal való gazdálkodást.
+(1) Az Állami Számvevőszék az Országgyűlés legfőbb pénzügyi ellenőrző szerve.
+Ellenőrzi az állami költségvetés végrehajtását, valamint a közpénzekkel és a
+nemzeti vagyonnal való gazdálkodást.
 
 (2) A Számvevőszék az Országgyűlésnek számol be. Jelentései nyilvánosak.
 

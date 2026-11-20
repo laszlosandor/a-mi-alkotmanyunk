@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 42: Legislative process** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v6**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v7**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -31,7 +31,6 @@ This article belongs to Part V — The National Assembly. Current file status: *
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
     - `articles/43-*.md` (Article 43)
-    - `articles/68-*.md` (Article 68)
     - `articles/78-*.md` (Article 78)
 
 ### Primary source constitutions (per SKELETON.md)
@@ -48,7 +47,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) A law may be initiated by: (a) the Government; (b) any member of the National Assembly; (c) a committee of the National Assembly; or (d) citizens, under the conditions set out in Article 78. (2) Laws are adopted by the National Assembly. A cardinal Act is adopted as provided in Article 43. (3) Within five days of adoption, the Speaker of the National Assembly signs the law and transmits it to the President of the Republic. (4) The President signs and promulgates the law within fifteen days of transmission. Within that period the President may instead, once for the same law: (a) return the law to the National Assembly with reasoned objections; or (b) refer the law to the Constitutional Court, under Article 68, to examine its conformity with this Constitution. (5) The Constitutional Court decides the referral within thirty days. The law may not be promulgated while the referral is pending, or if the Court finds a provision unconstitutional. (6) The National Assembly may readopt a returned law by the majority required for its adoption. It may also amend a law to remedy the defects that the Court has identified. (7) The President signs and promulgates within five days a law that the National Assembly has readopted, or that the Court has found consistent with this Constitution. (8) If the President does not promulgate a law within a deadline set by this Article, the Speaker signs and promulgates it within five days.
+> (1) A law may be initiated by: (a) the Government; (b) any member of the National Assembly; (c) a committee of the National Assembly; or (d) citizens, under the conditions set out in Article 78. (2) Laws are adopted by the National Assembly. A cardinal Act is adopted as provided in Article 43. (3) Within five days of adoption, the Speaker of the National Assembly signs the law and transmits it to the President of the Republic. (4) The President signs and promulgates the law within fifteen days of transmission. Within that period the President may instead, once for the same law: (a) return the law to the National Assembly with reasoned objections; or (b) refer the law to the Constitutional Court to examine its conformity with this Constitution. (5) The Constitutional Court decides the referral within thirty days. The law may not be promulgated while the referral is pending, or if the Court finds a provision unconstitutional. (6) The National Assembly may readopt a returned law by the majority required for its adoption. It may also amend a law to remedy the defects that the Court has identified. (7) The President signs and promulgates within five days a law that the National Assembly has readopted, or that the Court has found consistent with this Constitution. (8) If the President does not promulgate a law within a deadline set by this Article, the Speaker signs and promulgates it within five days.
 
 ### Drafting instructions
 
@@ -69,9 +68,9 @@ primary_sources:
     why: clear initiative, procedure, and promulgation
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
-references_articles: [43, 68, 78]
+references_articles: [43, 78]
 referenced_by_articles: [50, 96]
-status: draft-v6
+status: draft-v7
 ---
 ```
 

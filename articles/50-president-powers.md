@@ -26,9 +26,9 @@ primary_sources:
     why: "the enumerated powers of the President of the Republic"
 hungarian_baseline_used: full
 durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
-references_articles: [42, 45, 47, 51, 88]
+references_articles: [42, 45, 47, 51]
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 50 — Powers and duties of the President
@@ -52,7 +52,6 @@ law;
 
 (g) awards state honours; and
 
-(h) exercises the further powers conferred by this Constitution, including those in
-a state of exception under Article 88.
+(h) exercises the further powers conferred by this Constitution.
 
 (2) The acts of the President require countersignature as provided in Article 51.

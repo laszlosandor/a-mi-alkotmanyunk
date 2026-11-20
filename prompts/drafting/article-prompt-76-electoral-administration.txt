@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 76: Electoral administration and constituency delimitation** of the proposed Hungarian constitution.
 
-This article belongs to Part XI — Elections and Direct Democracy. Current file status: **draft-v4**
+This article belongs to Part XI — Elections and Direct Democracy. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -38,7 +38,8 @@ This article belongs to Part XI — Elections and Direct Democracy. Current file
 
 - PT, Article 113(3)(c), (7): impartial public authorities and judicial electoral review; does not establish the draft commission
 - PL, Article 100–101: nomination, statutory procedure and judicial election-validity complaints; not an independent administration model
-- IE, Article Electoral Reform Act 2022 §§30(3), 56–59: statutory independent constituency recommendations adapted into a separate constitutional boundary body
+- IE, Article Electoral Reform Act 2022 §§30(3), 56–59: independent constituency recommendations, contiguous territory, population per seat and public reasons for proposed boundaries
+- IE, Article 16.2: population per seat based on the latest census must be equal as far as practicable
 
 ### Hungarian baseline use
 
@@ -48,7 +49,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> (1) Elections and referenda are administered by an independent National Election Commission. Its composition guarantees its independence from political authorities, as set out in a cardinal Act. (2) Where the electoral system uses constituencies, their boundaries are drawn by an independent Boundary Commission established under the same cardinal Act. (3) Constituencies are drawn, and seats are allotted among them, on the basis of equality of the population represented and of territorial coherence. (4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act. (5) The same one-year rule applies to changes in laws regulating local elections. (6) Only the Constitutional Court may authorize an earlier application strictly necessary to remedy an established constitutional violation. Its published decision shall explain the necessity and ensure that the remedy preserves free and fair elections.
+> (1) Elections and referenda are administered by an independent National Election Commission. Its composition guarantees its independence from political authorities, as set out in a cardinal Act. (2) Where the electoral system uses constituencies, their boundaries are drawn by an independent Boundary Commission established under the same cardinal Act. (3) Each constituency forms a contiguous territory. Boundaries and seats are allocated using the latest census. Within each tier of elections to the same body, the population per seat shall be as nearly equal as practicable across constituencies. The Boundary Commission publishes each constituency’s population per seat and explains deviations from the overall population per seat for that tier. (4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act. (5) The same one-year rule applies to changes in laws regulating local elections. (6) Only the Constitutional Court may authorize an earlier application strictly necessary to remedy an established constitutional violation. Its published decision shall explain the necessity and ensure that the remedy preserves free and fair elections.
 
 ### Drafting instructions
 
@@ -69,12 +70,15 @@ primary_sources:
     why: nomination, statutory procedure and judicial election-validity complaints; not an independent administration model
   - country: IE
     article: Electoral Reform Act 2022 §§30(3), 56–59
-    why: statutory independent constituency recommendations adapted into a separate constitutional boundary body
+    why: independent constituency recommendations, contiguous territory, population per seat and public reasons for proposed boundaries
+  - country: IE
+    article: 16.2
+    why: population per seat based on the latest census must be equal as far as practicable
 hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
 references_articles: [38]
 referenced_by_articles: [43]
-status: draft-v4
+status: draft-v5
 ---
 ```
 

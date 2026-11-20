@@ -43,17 +43,17 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 16. cikk — Az egyesülés szabadsága
 
-(1) Mindenkinek joga van szabadon és előzetes engedély nélkül szervezetet,
-köztük pártot és szakszervezetet, létrehozni és ahhoz csatlakozni.
+(1) Mindenki szabadon, előzetes engedély nélkül alakíthat szervezetet és
+csatlakozhat hozzá. Ez a jog a pártokra és a szakszervezetekre is kiterjed.
 
-(2) Tilos az olyan szervezet, amelynek célja vagy tevékenysége a büntető
-törvénybe ütközik, vagy az alkotmányos rend ellen irányul. Szervezetet
-feloszlatni kizárólag ezen okokból, bírósági határozattal lehet.
+(2) Tilos az olyan szervezet, amelynek célja vagy tevékenysége büntetőjogi
+tilalomba ütközik vagy az alkotmányos rend ellen irányul. Szervezetet csak ilyen
+okból és csak bíróság oszlathat fel.
 
 (3) Senki sem kényszeríthető arra, hogy szervezethez csatlakozzon vagy annak
 tagja maradjon.

@@ -33,14 +33,14 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v2
+translation_status: hu-v3
 ---
 
 ## 74. cikk — A helyi önkormányzatok pénzügyei és felügyelete
 
-(1) A helyi önkormányzatok saját bevételeikkel önállóan gazdálkodnak. A
-központi költségvetésből a feladataik ellátásához törvényben meghatározott
-szempontok szerint megállapított, elegendő támogatásban részesülnek.
+(1) A helyi önkormányzatok saját bevételeikkel önállóan gazdálkodnak. A központi
+költségvetésből feladataik ellátásához elegendő támogatást kapnak. A támogatás
+összegét törvényben meghatározott szempontok alapján kell megállapítani.
 
 (2) Ha törvény a helyi önkormányzatokra új feladatot ruház, az ellátásához
 szükséges forrásokat is biztosítja.

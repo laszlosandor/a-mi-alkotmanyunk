@@ -13,7 +13,7 @@ hungarian_baseline_used: partial
 durability: the TRANPROV flip-trigger resolved as designed obsolescence — the separate-Act vehicle is the migration target; sunset clause Austria-58-backed (topic 15)
 references_articles: [38, 48, 66, 67, 73, 81, 88]
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 101 — Transitional measures
@@ -33,8 +33,8 @@ and 67);
 
 (c) the first general election of the National Assembly (Article 38); and
 
-(d) the bridging of laws in force that are directed at a single named local
-community (Article 73).
+(d) the treatment during the transition of existing statutory provisions
+directed in substance at a single local community (Article 73).
 
 (3) The Act also provides for the review of the cardinal Acts in force on that
 day for their conformity with this Constitution. The cardinal Acts that

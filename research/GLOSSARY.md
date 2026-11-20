@@ -27,7 +27,7 @@ are listed under "Hungarian rendering conventions" below.
 | the Public Prosecution Service | The body exercising state prosecution authority. | az ügyészség | 64 |
 | the Prosecutor General | The head of the Public Prosecution Service. | a legfőbb ügyész | 64 |
 | the National Bank of Hungary | The central bank of the State. | a Magyar Nemzeti Bank | 82 |
-| the State Audit Office | The supreme financial and audit body. | az Állami Számvevőszék | 83 |
+| the State Audit Office | The National Assembly’s highest authority for auditing public finances. | az Állami Számvevőszék | 83 |
 | the Commissioner for Fundamental Rights | The constitutional ombudsman. | az alapvető jogok biztosa | 84 |
 | the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 62, 63, 64 |
 | the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 76 |

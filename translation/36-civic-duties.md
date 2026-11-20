@@ -27,7 +27,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 36. cikk — Az alapvető kötelességek
@@ -38,5 +38,5 @@ törvényeit.
 (2) Mindenki köteles teherbíró képességének megfelelően, a törvényben
 meghatározott módon hozzájárulni a közterhekhez.
 
-(3) Az állampolgárok kötelesek Magyarország védelmére, a törvényben
-meghatározott feltételek szerint.
+(3) Magyarország védelme minden állampolgár kötelessége a törvényben meghatározott
+feltételek szerint.

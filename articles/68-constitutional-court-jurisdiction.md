@@ -28,7 +28,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
 references_articles: [69]
-referenced_by_articles: [42]
+referenced_by_articles: []
 status: draft-v3
 ---
 

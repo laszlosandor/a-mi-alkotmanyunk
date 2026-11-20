@@ -65,6 +65,9 @@ the rule of law and on the inviolable dignity of the human person.
 
 (3) No body and no person may appropriate the exercise of sovereign authority.
 
+(4) Where this Constitution leaves the method of selection open, law may provide
+for selection by lot for public offices, seats on public bodies or jury service.
+
 
 ### Article 3 — Rule of law and constitutional supremacy
 
@@ -213,8 +216,8 @@ community with others, in worship, teaching, practice, and observance.
 a state religion. Religious communities are separate from the State, have equal
 rights, and operate freely under law.
 
-(4) The right of conscientious objection is recognized under conditions set out in
-law.
+(4) Every person has the right to conscientious objection. Law sets the conditions
+for exercising this right.
 
 (5) The freedom to manifest a religion or belief may be limited only as provided in
 Article 24. The freedom of thought, conscience, and religion itself may not be
@@ -661,7 +664,7 @@ of all the members.
 members is present.
 
 (5) The National Assembly takes its decisions by a majority of the votes cast,
-unless this Constitution or a cardinal Act (Article 43) requires a higher
+unless this Constitution or a cardinal Act requires a higher
 majority.
 
 (6) The President of the Republic convenes the first sitting within thirty days
@@ -683,7 +686,7 @@ National Assembly.
 
 (2) The National Assembly may set up committees of inquiry. A committee of inquiry
 has the right to require information, documents, and the testimony of witnesses,
-as set out in a cardinal Act (Article 43).
+as set out in a cardinal Act.
 
 (3) A committee of inquiry shall be established at the request of one-quarter of
 the members of the National Assembly.
@@ -713,7 +716,7 @@ law:
 
 (a) return the law to the National Assembly with reasoned objections; or
 
-(b) refer the law to the Constitutional Court, under Article 68, to examine its
+(b) refer the law to the Constitutional Court to examine its
 conformity with this Constitution.
 
 (5) The Constitutional Court decides the referral within thirty days. The law
@@ -778,13 +781,15 @@ subject to Article 47.
 
 ### Article 45 — Ratification of international treaties
 
-(1) The President of the Republic represents Hungary in international relations
-and concludes international treaties.
+(1) The Government directs treaty negotiations. The President of the Republic
+represents Hungary in international relations and, on the Government’s proposal,
+concludes treaties requiring parliamentary approval. Law governs the conclusion
+of other treaties.
 
-(2) A treaty requires ratification by the National Assembly if it affects
-fundamental rights, binds the public finances, or concerns a matter reserved to
-legislation. Hungary is bound by such a treaty only upon ratification. A treaty
-transferring competences to the European Union is subject to Article 94.
+(2) The National Assembly’s prior approval is required before Hungary consents to
+be bound by a treaty affecting fundamental rights, committing public funds or
+concerning a matter reserved to legislation. A treaty transferring competences to
+the European Union is subject to Article 94.
 
 
 ### Article 46 — Oversight and accountability of the executive
@@ -885,8 +890,7 @@ law;
 
 (g) awards state honours; and
 
-(h) exercises the further powers conferred by this Constitution, including those in
-a state of exception under Article 88.
+(h) exercises the further powers conferred by this Constitution.
 
 (2) The acts of the President require countersignature as provided in Article 51.
 
@@ -1275,8 +1279,10 @@ other matters conferred on them by law.
 (2) The boundaries of a local community may not be altered without consulting
 the community concerned.
 
-(3) A law directed at a single named local community has no effect without the
-consent of that community.
+(3) A statutory provision directed in substance at a single local community
+applies only with that community’s consent. Differences in the treatment of
+local communities must rest on objective grounds relevant to the purpose of the
+law.
 
 
 ### Article 74 — Local finances and supervision
@@ -1309,7 +1315,12 @@ Constitution and by law.
 
 (2) Where the electoral system uses constituencies, their boundaries are drawn by an independent Boundary Commission established under the same cardinal Act.
 
-(3) Constituencies are drawn, and seats are allotted among them, on the basis of equality of the population represented and of territorial coherence.
+(3) Each constituency forms a contiguous territory. Boundaries and seats are
+allocated using the latest census. Within each tier of elections to the same
+body, the population per seat shall be as nearly equal as practicable across
+constituencies. The Boundary Commission publishes each constituency’s population
+per seat and explains deviations from the overall population per seat for that
+tier.
 
 (4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act.
 
@@ -1396,8 +1407,8 @@ of the National Assembly.
 
 ### Article 83 — The State Audit Office
 
-(1) The State Audit Office is the supreme financial and audit body of the
-National Assembly. It audits the execution of the state budget and the
+(1) The State Audit Office is the National Assembly's highest authority for
+auditing public finances. It audits the execution of the state budget and the
 management of public funds and national assets.
 
 (2) The Office reports to the National Assembly. Its reports are public.
@@ -1426,8 +1437,8 @@ may not be renewed.
 (3) The Commissioner is independent in the exercise of the mandate and reports
 annually to the National Assembly.
 
-(4) The Commissioner may apply to the Constitutional Court, under the conditions
-set out in law. The law may not subject the application to prior conditions.
+(4) The Commissioner may apply directly to the Constitutional Court. The law
+governs the procedure and may not subject the application to prior conditions.
 
 
 ### Article 85 — Specialized commissioners
@@ -1728,8 +1739,8 @@ and 67);
 
 (c) the first general election of the National Assembly (Article 38); and
 
-(d) the bridging of laws in force that are directed at a single named local
-community (Article 73).
+(d) the treatment during the transition of existing statutory provisions
+directed in substance at a single local community (Article 73).
 
 (3) The Act also provides for the review of the cardinal Acts in force on that
 day for their conformity with this Constitution. The cardinal Acts that

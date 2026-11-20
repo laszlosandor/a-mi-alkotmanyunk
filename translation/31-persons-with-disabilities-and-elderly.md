@@ -30,14 +30,14 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 31. cikk — A fogyatékossággal élő személyek és az idősek jogai
 
 (1) A fogyatékossággal élő személyeknek joguk van az önálló életvitelhez és a
-közösség életében való részvételhez. Az akadálymentességet és az észszerű
-alkalmazkodást törvény biztosítja.
+közösség életében való részvételhez. Az akadálymentességet és az érintett személy
+egyéni szükségleteihez való észszerű alkalmazkodást törvény biztosítja.
 
 (2) Az időseknek joguk van a méltó és önálló élethez, valamint a társadalmi és
 kulturális életben való részvételhez.

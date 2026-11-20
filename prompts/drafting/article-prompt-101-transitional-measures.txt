@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 101: Transitional measures** of the proposed Hungarian constitution.
 
-This article belongs to Part XVII — Final and Transitional Provisions. Current file status: **draft-v2**
+This article belongs to Part XVII — Final and Transitional Provisions. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -52,7 +52,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Detailed transitional measures bridging the institutions, offices, and laws existing on the day this Constitution enters into force are set out in a transitional constitutional Act adopted with the same majority required for the adoption of this Constitution. The transitional constitutional Act shall provide for the staggered first appointments to the Constitutional Court (Articles 66 and 67), the first election of the President under this Constitution (Article 48), the first general election of the National Assembly (Article 38), and the bridging of laws in force that are directed at a single named local community (Article 73). It shall also provide for the review, for conformity with this Constitution, of the cardinal Acts in force on that day; the cardinal Acts that Articles 81 and 88 require are confirmed or replaced before entry into force, and any Act not confirmed within the period it fixes ceases to have effect.
+> Detailed transitional measures bridging the institutions, offices, and laws existing on the day this Constitution enters into force are set out in a transitional constitutional Act adopted with the same majority required for the adoption of this Constitution. The transitional constitutional Act shall provide for the staggered first appointments to the Constitutional Court (Articles 66 and 67), the first election of the President under this Constitution (Article 48), the first general election of the National Assembly (Article 38), and the treatment during the transition of existing statutory provisions directed in substance at a single local community (Article 73). It shall also provide for the review, for conformity with this Constitution, of the cardinal Acts in force on that day; the cardinal Acts that Articles 81 and 88 require are confirmed or replaced before entry into force, and any Act not confirmed within the period it fixes ceases to have effect.
 
 ### Drafting instructions
 
@@ -78,7 +78,7 @@ hungarian_baseline_used: partial
 durability: the TRANPROV flip-trigger resolved as designed obsolescence — the separate-Act vehicle is the migration target; sunset clause Austria-58-backed (topic 15)
 references_articles: [38, 48, 66, 67, 73, 81, 88]
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

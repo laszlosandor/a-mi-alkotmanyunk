@@ -26,11 +26,11 @@ primary_sources:
     why: "the President signs or returns a law within ten days; if neither, the Speaker signs and promulgates it"
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
-references_articles: [43, 68, 78]
+references_articles: [43, 78]
 referenced_by_articles: [50, 96]
-status: draft-v6
-translated_from: draft-v6
-translation_status: hu-v4
+status: draft-v7
+translated_from: draft-v7
+translation_status: hu-v5
 ---
 
 ## 42. cikk — A törvényalkotás
@@ -51,13 +51,13 @@ elfogadásáról a 43. cikk rendelkezik.
 (3) Az Országgyűlés elnöke az elfogadástól számított öt napon belül aláírja a
 törvényt, és megküldi a köztársasági elnöknek.
 
-(4) A köztársasági elnök a megküldéstől számított tizenöt napon belül aláírja
-és kihirdeti a törvényt. E határidőn belül ehelyett, ugyanazon törvény
-tekintetében egyszer:
+(4) A köztársasági elnök a megküldéstől számított tizenöt napon belül aláírja és
+kihirdeti a törvényt. E határidőn belül az aláírás és a kihirdetés helyett egy
+alkalommal:
 
 (a) a törvényt indokolt kifogásaival visszaküldheti az Országgyűlésnek; vagy
 
-(b) a törvényt a 68. cikk szerint megküldheti az Alkotmánybíróságnak az
+(b) a törvényt megküldheti az Alkotmánybíróságnak az
 Alkotmánnyal való összhangjának vizsgálatára.
 
 (5) Az Alkotmánybíróság az indítványról harminc napon belül dönt. A törvény
@@ -68,9 +68,9 @@ valamely rendelkezését alkotmányellenesnek találja.
 többséggel újra elfogadhatja. A törvényt módosíthatja is, hogy orvosolja az
 Alkotmánybíróság által megállapított hibákat.
 
-(7) Az Országgyűlés által újra elfogadott, illetve az Alkotmánybíróság által az
-Alkotmánnyal összhangban állónak talált törvényt a köztársasági elnök öt napon
-belül aláírja és kihirdeti.
+(7) Ha az Országgyűlés a törvényt újra elfogadja, vagy az Alkotmánybíróság
+megállapítja, hogy a törvény összhangban van az Alkotmánnyal, a köztársasági
+elnök öt napon belül aláírja és kihirdeti.
 
 (8) Ha a köztársasági elnök az e cikkben megállapított határidőn belül nem
 hirdeti ki a törvényt, az Országgyűlés elnöke öt napon belül aláírja és

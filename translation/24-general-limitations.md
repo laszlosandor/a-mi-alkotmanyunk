@@ -65,17 +65,17 @@ references_articles: [7, 9, 13, 21, 88, 89]
 referenced_by_articles: [9, 13, 17, 89]
 status: draft-v5
 translated_from: draft-v5
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 24. cikk — Az alapvető jogok és korlátozásuk általános szabályai
 
-(1) Alapvető jog kizárólag törvényben korlátozható. A korlátozás kizárólag
-mások jogainak, a nemzetbiztonságnak, a közbiztonságnak és a közrendnek, a
+(1) Alapvető jog kizárólag törvényben korlátozható. A korlátozás kizárólag mások
+jogainak, a nemzetbiztonságnak, a közbiztonságnak és a közrendnek, a
 közegészségnek, a környezetnek vagy az Alkotmány által védett más értéknek a
-védelmét szolgálhatja. Korlátozásnak csak annyiban van helye, amennyiben az e
-cél eléréséhez szükséges és azzal arányos. Az alapvető jogot korlátozó törvény
-általánosan, nem pedig egyedi esetre szól.
+védelmét szolgálhatja. A jog csak a cél eléréséhez szükséges és azzal arányos
+mértékben korlátozható. Az alapvető jogot korlátozó törvény általánosan, nem pedig
+egyedi esetre szól.
 
 (2) Alapvető jog lényeges tartalma nem korlátozható.
 
@@ -92,10 +92,10 @@ továbbá a 9. cikkben foglalt tilalmak;
 
 (d) a büntetőjogi törvényesség elve (21. cikk).
 
-(4) Az Alkotmányban foglalt egyes jogok kizárólag a magyar állampolgárokat
-illetik meg. Az ilyen jog az Európai Unió más tagállamainak állampolgáraira
-és más külföldiekre csak annyiban terjed ki, amennyiben az Alkotmány vagy
-Magyarországot kötelező nemzetközi szerződés kifejezetten így rendelkezik.
+(4) Az Alkotmányban foglalt egyes jogok kizárólag a magyar állampolgárokat illetik
+meg. Az ilyen jog más uniós tagállam állampolgárát és más külföldit csak abban a
+körben illeti meg, amelyet az Alkotmány vagy Magyarországot kötelező nemzetközi
+szerződés kifejezetten meghatároz.
 
 (5) Az alapvető jogok és kötelességek a jogi személyekre is vonatkoznak, ha
 természetüknél fogva rájuk is alkalmazhatók.

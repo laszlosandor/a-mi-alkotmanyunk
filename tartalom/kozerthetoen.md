@@ -1,20 +1,10 @@
 ---
 title: Az alkotmánytervezet közérthető kiadása
 rovid: Közérthetően
-leiras: A tervezet közérthető kísérője. Mi van benne, mit jelent, hová fordulhatsz. Nem jogi szöveg.
+leiras: Hogyan működnének a javasolt szabályok, és kihez fordulhatnál, ha megsértenék a jogaidat?
 ---
 
-*Ez a kísérő szöveg a közösségi alkotmánytervezet megértését szolgálja. Nem a ma hatályos jogot írja le, hanem azt, hogyan működnének a tervezet szabályai. Nem része magának az Alkotmánynak: ha bármiben eltér tőle, a tervezet szövege az irányadó. Igyekeztünk, hogy egy gondolkodó tizenhat éves is végigolvashassa.*
-
-Olvasás közben érdemes három kérdést szem előtt tartani:
-
-1. Világos-e a szabály?
-2. Végrehajtható?
-3. Mi történne, ha valaki megpróbálná kijátszani?
-
-Egyetlen pontos észrevétel is sokat ér. Nem kell hozzá kész jogi szöveget vagy fordítást írnod.
-
-## 1. Olvasási mankó
+## 1. Hogyan olvasd a tervezetet?
 
 **Mi az Alkotmány szerepe?** Az Alkotmány az ország legfőbb törvénye. Minden állami szerv fölött áll, az Országgyűlés, a Kormány és a bíróságok fölött is (3. cikk). Amit kimond, azt törvény nem írhatja felül. Megváltoztatni csak szigorú eljárásban lehet, és néhány alapelvét még úgy sem (96. és 97. cikk).
 
@@ -47,11 +37,11 @@ Egyetlen pontos észrevétel is sokat ér. Nem kell hozzá kész jogi szöveget 
 
 ## 2. Mi van benne, részről részre
 
-**Preambulum.** A polgárok közössége mondja ki benne a közös alapokat. Az ország mindenki otthona, aki itt él, és az összetartozás polgári kötelék, nem származás vagy vallás kérdése.
+**Preambulum.** A polgárok közössége mondja ki benne a közös alapokat. Magyarország mindazok közös otthona, akik itt élnek.
 
-**I. Alapvető rendelkezések (1–6. cikk).** Magyarország független, demokratikus, parlamentáris köztársaság. Az állam egyetlen ideológiához vagy valláshoz sem kötődik (1. cikk). A szuverenitás a nemzeté, és a nemzet a magyar állampolgárok összessége (2. cikk). Ez a rész szól a jelképekről, a fővárosról, a nemzeti ünnepekről, a magyar nyelvről és az állampolgárság alapjairól is. A nemzetiségek tagjai ápolhatják kultúrájukat, és joguk van az anyanyelvükön tanulni. Közösségeik saját önkormányzatot alakíthatnak (5. cikk).
+**I. Alapvető rendelkezések (1–6. cikk).** Magyarország független, demokratikus, parlamentáris köztársaság. Az állam egyetlen ideológiához vagy valláshoz sem kötődik (1. cikk). A szuverenitás arra a kérdésre válaszol, hogy végső soron kitől ered az országban a közhatalom. A magyar állampolgároktól együtt. A polgárok választott képviselőik útján és népszavazással döntenek. Ahol az Alkotmány nyitva hagyja a kiválasztás módját, törvény sorsolást is előírhat, például egy állampolgári testület tagjainak kiválasztására (2. cikk). Ez a rész szól a jelképekről, a fővárosról, a nemzeti ünnepekről, a magyar nyelvről és az állampolgárság alapjairól is. A nemzetiségek tagjai ápolhatják kultúrájukat, és joguk van az anyanyelvükön tanulni. Közösségeik saját önkormányzatot alakíthatnak (5. cikk).
 
-**II. Alapvető jogok és szabadságok (7–24. cikk).** Ez a rész az emberi méltósággal kezdődik, és a szabadságjogokat sorolja fel: a személyi szabadságot, a magánélet és a személyes adatok védelmét, a vallás, a szólás, a gyülekezés és az egyesülés szabadságát, a tulajdont és a tisztességes eljárást. A törvénynek védenie kell a média sokszínűségét akkor is, ha az állam nem tart fenn közmédiát. Ha van közmédia, annak függetlenül kell működnie (14. cikk). Újdonság, hogy a pártoknak nyilvánosan el kell számolniuk a pénzükkel, és közhatalmat közvetlenül nem gyakorolhatnak (16. cikk). Az állam védi a tisztességes versenyt és a fogyasztókat (19. cikk). A gyanúsított és a vádlott megtagadhatja a vallomástételt. Ha nem érti vagy nem beszéli az eljárás nyelvét, ingyen jár neki tolmács (20. cikk). Senkit sem lehet kétszer megbüntetni ugyanazért (21. cikk). A hatóságoknak meg kell indokolniuk a döntéseiket, és az állam megtéríti a jogellenesen okozott kárt (23. cikk).
+**II. Alapvető jogok és szabadságok (7–24. cikk).** Ez a rész az emberi méltósággal kezdődik, és a szabadságjogokat sorolja fel: a személyi szabadságot, a magánélet és a személyes adatok védelmét, a vallás, a szólás, a gyülekezés és az egyesülés szabadságát, a tulajdont és a tisztességes eljárást. A tulajdonhoz való jog védi például az otthonodat, ha az a tiéd. Ha közérdekből kisajátítják, azonnal méltányos kártalanítás jár. Ugyanez a szabály, ha névleg a tulajdonos maradsz, de egy korlátozás hatásában felér a kisajátítással (18. cikk). A törvénynek védenie kell a média sokszínűségét akkor is, ha az állam nem tart fenn közmédiát. Ha van közmédia, annak függetlenül kell működnie (14. cikk). A pártoknak nyilvánosan el kell számolniuk a pénzükkel, és közhatalmat közvetlenül nem gyakorolhatnak (16. cikk). Az állam védi a tisztességes versenyt és a fogyasztókat (19. cikk). A gyanúsított és a vádlott megtagadhatja a vallomástételt. Ha nem érti vagy nem beszéli az eljárás nyelvét, ingyen jár neki tolmács (20. cikk). Senkit sem lehet kétszer megbüntetni ugyanazért (21. cikk). A hatóságoknak meg kell indokolniuk a döntéseiket, és az állam megtéríti a jogellenesen okozott kárt (23. cikk).
 
 **III. Szociális, gazdasági és kulturális jogok és államcélok (25–32. cikk).** Ez a rész az oktatásról, az egészségről, a munkáról, a szociális biztonságról, a családról, a gyermekekről, a fogyatékossággal élőkről, az idősekről és a környezetről szól. Minden cikke előbb a jogokat mondja ki, utána az államcélokat. A 4. fejezet megmutatja, mit jelent ez a gyakorlatban.
 
@@ -67,9 +57,9 @@ Egyetlen pontos észrevétel is sokat ér. Nem kell hozzá kész jogi szöveget 
 
 **IX. Az Alkotmánybíróság (66–70. cikk).** A testületnek tizenöt tagja van. Az Országgyűlés kétharmaddal választja őket azok közül, akiket egy bírói többségű jelölőtestület javasol (67. cikk). Háromévente a helyek harmadának jár le a megbízatása, így a testület fokozatosan újul meg. Az elnökét az alkotmánybírák maguk közül választják (66. cikk). Az Alkotmánybíróság hatáskörét törvény nem szűkítheti (68. cikk), a döntése mindenkire kötelező (70. cikk).
 
-**X. A helyi önkormányzatok (71–74. cikk).** A közügyeket lehetőleg a polgárokhoz legközelebb kell intézni (71. cikk). A helyi közösség helyi népszavazással is dönthet a saját ügyeiben (71. cikk). Egy önkormányzat egy vagy több településre is kiterjedhet (72. cikk). Az állam csak azt ellenőrizheti, hogy az önkormányzat törvényesen működik-e, és ha új feladatot ad neki, pénzt is kell adnia hozzá (74. cikk).
+**X. A helyi önkormányzatok (71–74. cikk).** A közügyeket lehetőleg a polgárokhoz legközelebb kell intézni (71. cikk). A helyi közösség helyi népszavazással is dönthet a saját ügyeiben (71. cikk). Egy önkormányzat egy vagy több településre is kiterjedhet (72. cikk). Ha egy törvényi rendelkezés ténylegesen egyetlen helyi közösséget céloz, a beleegyezése kell hozzá. A közösségek eltérő kezelését a törvény céljával összefüggő, tárgyilagos oknak kell indokolnia (73. cikk). Az állam csak azt ellenőrizheti, hogy az önkormányzat törvényesen működik-e, és ha új feladatot ad neki, pénzt is kell adnia hozzá (74. cikk).
 
-**XI. Választások és közvetlen demokrácia (75–78. cikk).** A választásokat független bizottság bonyolítja le (76. cikk). A választási szabályok módosítását csak olyan választáson lehet alkalmazni, amelyet legalább egy évvel a kihirdetés után tartanak (76. cikk). Kétszázezer választópolgár kezdeményezésére népszavazást kell tartani (77. cikk).
+**XI. Választások és közvetlen demokrácia (75–78. cikk).** A választásokat független bizottság bonyolítja le. A körzethatárokat külön bizottság állapítja meg. Közzéteszi, hogy a legutóbbi népszámlálás szerint az egyes körzetekben hány lakos jut egy mandátumra, és megindokolja az eltéréseket (76. cikk). A választási szabályok módosítását csak olyan választáson lehet alkalmazni, amelyet legalább egy évvel a kihirdetés után tartanak (76. cikk). Kétszázezer választópolgár kezdeményezésére népszavazást kell tartani (77. cikk).
 
 **XII. A közpénzügyek (79–83. cikk).** Adót csak törvény vethet ki (79. cikk). Aki közpénzzel vagy köztulajdonnal gazdálkodik, annak nyilvánosan el kell számolnia vele (79. cikk). Az új kiadást teremtő törvénynek meg kell jelölnie a fedezetet (79. cikk). A Magyar Nemzeti Bank független, és nem finanszírozhatja az államot (82. cikk). Az Állami Számvevőszék jelentései nyilvánosak (83. cikk).
 
@@ -77,9 +67,9 @@ Egyetlen pontos észrevétel is sokat ér. Nem kell hozzá kész jogi szöveget 
 
 **XIV. Honvédelem és különleges jogrend (87–91. cikk).** A fegyveres erők polgári irányítás alatt állnak (87. cikk). Különleges jogrendet az Országgyűlés hirdethet ki, az összes képviselő kétharmadával, megjelölt okból, területre és időre (88. cikk). Közben az Országgyűlés ülésezik és nem oszlatható fel (89. cikk), a bíróságok és az Alkotmánybíróság pedig teljes hatáskörrel működnek (90. cikk). A választás ettől még nem marad el (91. cikk).
 
-**XV. Nemzetközi kapcsolatok és európai uniós tagság (92–95. cikk).** Magyarország jóhiszeműen teljesíti a nemzetközi kötelezettségeit (92. cikk). A köztársasági elnök vagy a Kormány előzetesen kérheti az Alkotmánybíróságtól egy nemzetközi szerződés vizsgálatát. Ha a szerződés sérti az Alkotmányt, Magyarország csak az ellentét feloldása után vállalhatja a kötelezettséget (68. cikk). A megerősített nemzetközi szerződés a vele ellentétes törvénnyel szemben elsőbbséget élvez (93. cikk). Magyarország az Európai Unió tagja; további hatáskörök átadásához az összes képviselő kétharmada kell (94. cikk).
+**XV. Nemzetközi kapcsolatok és európai uniós tagság (92–95. cikk).** Magyarország jóhiszeműen teljesíti a nemzetközi kötelezettségeit (92. cikk). A nemzetközi szerződésekről a Kormány tárgyal. Az országgyűlési jóváhagyást igénylő szerződéseket a Kormány javaslatára a köztársasági elnök köti meg (45. cikk). A köztársasági elnök vagy a Kormány előzetesen kérheti az Alkotmánybíróságtól egy nemzetközi szerződés vizsgálatát. Ha a szerződés sérti az Alkotmányt, Magyarország csak az ellentét feloldása után vállalhatja a kötelezettséget (68. cikk). A megerősített nemzetközi szerződés a vele ellentétes törvénnyel szemben elsőbbséget élvez (93. cikk). Magyarország az Európai Unió tagja; további hatáskörök átadásához az összes képviselő kétharmada kell (94. cikk).
 
-**XVI. Az Alkotmány módosítása (96–97. cikk).** A módosításhoz az összes képviselő kétharmada és két szavazás kell, amelyek között legalább hatvan nap telik el (96. cikk). Ha a módosítás a legfontosabb alapelveket, a módosítás szabályait vagy a sarkalatos törvények körét érinti, népszavazás is kell hozzá (96. cikk). Az emberi méltóság, a jogállamiság, a demokratikus és parlamentáris berendezkedés, a hatalommegosztás és az alkotmánybírósági felülvizsgálat lényegét pedig semmilyen módosítás nem csorbíthatja (97. cikk).
+**XVI. Az Alkotmány módosítása (96–97. cikk).** A módosításhoz az összes képviselő kétharmada és két szavazás kell, amelyek között legalább hatvan nap telik el (96. cikk). Népszavazás is kell, ha a módosítás az alkotmánymódosítás szabályait vagy az Országgyűlés megválasztásáról szóló 38. cikket érinti, illetve ha bővíti a sarkalatos törvények tárgyköreit. A védett alapelveket érintő módosításokról is szavazni kell, kivéve, ha erősítik a védelmet (96. és 97. cikk). Az emberi méltóság, a jogállamiság, a demokratikus és parlamentáris berendezkedés, a hatalommegosztás és az alkotmánybírósági felülvizsgálat lényegét pedig semmilyen módosítás nem csorbíthatja (97. cikk).
 
 **XVII. Záró és átmeneti rendelkezések (98–101. cikk).** Az új Alkotmány hatálybalépésével a 2011-es Alaptörvény hatályát veszti (98. cikk). A korábbi jogszabályok hatályban maradnak, ha nem ellentétesek az új Alkotmánnyal, és az állam meglévő jogai és kötelezettségei sem változnak (99. cikk). Az átmenet részleteit külön törvénynek kell rendeznie (101. cikk). A tervezet arról nem szól, hogyan lehet magát az új Alkotmányt elfogadni.
 
@@ -119,7 +109,7 @@ A III. rész minden cikke két dolgot választ szét.
 
 A népszavazás akkor érvényes, ha az egyik válasz megkapja az érvényes szavazatok többségét, és egyben az összes választópolgár legalább egyharmadát is (77. cikk).
 
-Tegyük fel, hogy nyolcmillió választópolgár van. Az egyharmad ekkor 2 666 667 szavazat.
+Tegyük fel, hogy nyolcmillió választópolgár szerepel az országos népszavazás névjegyzékében. Az egyharmad ekkor 2 666 667 szavazat.
 
 - Ha hárommillióan szavaznak érvényesen, és közülük 1,9 millióan igennel, az igen többségben van, de nem éri el az egyharmadot. A népszavazás érvénytelen.
 - Ha 5,6 millióan szavaznak érvényesen, és közülük hárommillióan igennel, az igen mindkét feltételt teljesíti. A népszavazás érvényes, és a döntése köti az Országgyűlést: ugyanabban a ciklusban nem változtathatja meg (77. cikk (5) bekezdés).

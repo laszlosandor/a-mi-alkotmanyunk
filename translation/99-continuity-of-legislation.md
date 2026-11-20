@@ -24,13 +24,13 @@ references_articles: []
 referenced_by_articles: [69]
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 99. cikk — A jogszabályok folytonossága
 
-(1) Az Alkotmány hatálybalépésének napján hatályos törvények és más jogi
-aktusok hatályban maradnak, amennyiben az Alkotmánnyal nem ellentétesek.
+(1) Az Alkotmány hatálybalépésekor hatályos törvények és más jogi aktusok
+az Alkotmánnyal összhangban álló részükben hatályban maradnak.
 
 (2) Az Alkotmány hatálybalépése nem érinti az állam jogait és
 kötelezettségeit, ideértve a nemzetközi szerződésekből eredő kötelezettségeit

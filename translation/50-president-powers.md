@@ -26,11 +26,11 @@ primary_sources:
     why: "the enumerated powers of the President of the Republic"
 hungarian_baseline_used: full
 durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
-references_articles: [42, 45, 47, 51, 88]
+references_articles: [42, 45, 47, 51]
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 50. cikk — A köztársasági elnök hatáskörei és feladatai
@@ -55,8 +55,7 @@ kegyelmezés jogát;
 
 (g) állami kitüntetéseket adományoz; és
 
-(h) gyakorolja az Alkotmányban ráruházott további hatásköröket, ideértve
-azokat, amelyek a 88. cikk szerint különleges jogrend idején illetik meg.
+(h) gyakorolja az Alkotmányban ráruházott további hatásköröket.
 
 (2) A köztársasági elnök intézkedései az 51. cikk szerint ellenjegyzéshez
 kötöttek.

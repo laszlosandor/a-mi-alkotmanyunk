@@ -36,7 +36,7 @@ references_articles: [47]
 referenced_by_articles: []
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 44. cikk — Az állami költségvetés elfogadása
@@ -44,9 +44,9 @@ translation_status: hu-v4
 (1) Az Országgyűlés az állami költségvetést évente, a Kormány javaslata
 alapján fogadja el.
 
-(2) Ha az állami költségvetést a költségvetési év kezdete előtt nem fogadják
-el, a kiadások teljesítése az előző költségvetés alapján folytatódik. E
-kiadások teljesítése havonta időarányos, az új költségvetés elfogadásáig.
+(2) Ha a költségvetési év kezdetéig az Országgyűlés nem fogadja el az állami
+költségvetést, az új költségvetés elfogadásáig a kiadásokat az előző
+költségvetés alapján, havonta időarányosan teljesítik.
 
 (3) Ha az Országgyűlés a költségvetési év kezdetétől számított három hónapon
 belül nem fogadja el az állami költségvetést, a köztársasági elnök a 47. cikk

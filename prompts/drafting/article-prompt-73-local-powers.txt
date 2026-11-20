@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 73: Powers and competences of local government** of the proposed Hungarian constitution.
 
-This article belongs to Part X — Local Self-Government. Current file status: **draft-v3**
+This article belongs to Part X — Local Self-Government. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -34,9 +34,10 @@ This article belongs to Part X — Local Self-Government. Current file status: *
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 28(2): open competence within law plus enumerated tasks
+- DE, Article 28(2): local autonomy; the Constitutional Court requires objective grounds for differential treatment of municipalities (2 BvF 1/15, para 213)
 - PT, Article 235-243: comprehensive local competences
 - JP, Article 95: a law aimed at a single community requires that community's consent (anti-targeting)
+- HU, Article 43(1) (1989 Constitution): local governments have equal fundamental rights while their duties may differ
 
 ### Hungarian baseline use
 
@@ -47,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) Local governments manage the local public affairs of their territory. Within the limits of law, these include local services, planning, and local taxes, and other matters conferred on them by law. (2) The boundaries of a local community may not be altered without consulting the community concerned. (3) A law directed at a single named local community has no effect without the consent of that community.
+> (1) Local governments manage the local public affairs of their territory. Within the limits of law, these include local services, planning, and local taxes, and other matters conferred on them by law. (2) The boundaries of a local community may not be altered without consulting the community concerned. (3) A statutory provision directed in substance at a single local community applies only with that community’s consent. Differences in the treatment of local communities must rest on objective grounds relevant to the purpose of the law.
 
 ### Drafting instructions
 
@@ -62,18 +63,21 @@ part: X — Local Self-Government
 primary_sources:
   - country: DE
     article: 28(2)
-    why: open competence within law plus enumerated tasks
+    why: local autonomy; the Constitutional Court requires objective grounds for differential treatment of municipalities (2 BvF 1/15, para 213)
   - country: PT
     article: 235-243
     why: comprehensive local competences
   - country: JP
     article: 95
     why: a law aimed at a single community requires that community's consent (anti-targeting)
+  - country: HU
+    article: 43(1) (1989 Constitution)
+    why: local governments have equal fundamental rights while their duties may differ
 hungarian_baseline_used: full
 durability: competences largely uncoded; boundary-consent and anti-targeting rest on the qualitative record (JP Art 95) (topic 08)
 references_articles: []
 referenced_by_articles: [101]
-status: draft-v3
+status: draft-v4
 ---
 ```
 

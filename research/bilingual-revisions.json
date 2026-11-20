@@ -172,6 +172,22 @@
             "source_sha256": "6a2e49b77fbc68916df0810b862affb05e48ad8dddbb037233d7d9fd220d8abb",
             "body_sha256": "cfbd2ea68d119b941a14e181f285a3001a4975502012324fa19159824967a67f"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/02-sovereignty.md",
+            "source_sha256": "8340233433d820b94f7b55ff15752b327f1f9e00a7994a36ca3303eae6a128e2",
+            "body_sha256": "1510679ec12468cfb4c2c41729bf0838cb991e302c89f307f8974c1a7ff503a6"
+          },
+          "hu": {
+            "path": "translation/02-sovereignty.md",
+            "source_sha256": "19b7012dc4df67fd4785ad7644a9464821c6276210529e42a231783baad83329",
+            "body_sha256": "8fadb178edc04d79fb974c5ced4d4481121e764dcb7da74cb0befe9d4782fa9d"
+          }
         }
       ]
     },
@@ -580,6 +596,22 @@
             "source_sha256": "309f1096ab0168271f74c0af04b82da0e78d88d70f187a8966be7fce3d6095ec",
             "body_sha256": "ef5a312b45ad3e1d77dccea47f10f570517334cfbb634524edc189dd2d910b81"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/08-equality-and-non-discrimination.md",
+            "source_sha256": "b611f57456265b880313c55b1d7cdf25cee213b33a34bb6cf17acf9f47cf08e4",
+            "body_sha256": "079af77cefaa003225b0ef36ea2b2cac57c16bc579402cf99fbec1d46cc47138"
+          },
+          "hu": {
+            "path": "translation/08-equality-and-non-discrimination.md",
+            "source_sha256": "36822fa1279fab1d25a23cd6a599a4495052215d5787c365149c9aba5c7490a8",
+            "body_sha256": "2665b12a9878d898e39d28d2e00025194d9a5a090da86d05cc5d4356a37ad5e5"
+          }
         }
       ]
     },
@@ -699,6 +731,22 @@
             "path": "translation/10-personal-liberty.md",
             "source_sha256": "997c1d8efe1ed25ff1646e5d70011c72e5846c55fd25d1319d5883e4f7a46567",
             "body_sha256": "bdcd535844c386f2aa93839962a2ab7cf3830b08f2a58862c5601d4338df6769"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/10-personal-liberty.md",
+            "source_sha256": "580fc8c425153904edaaba0101b61f9f6a27929ab75dedbddc16c7cc4c0d5d9f",
+            "body_sha256": "ca7e167ba124cb5d99753991764a42677ab3df5bccd617dd4636cc2da77f975d"
+          },
+          "hu": {
+            "path": "translation/10-personal-liberty.md",
+            "source_sha256": "da65ede12c4903a5de178106c5e5f3f3d05e30f0c4cf5484f3d5cae565292193",
+            "body_sha256": "51b40414b045ddeff333ccd4ee6c998fb1f1996336471cad6eb9e557d5bd51c1"
           }
         }
       ]
@@ -920,6 +968,22 @@
             "source_sha256": "4a51f29719db8c3d4aa8b1b9be95bdf88fc1ed1996e7c02bb83e9875c150f273",
             "body_sha256": "a2093258c13a1410106517195e07feccbf567521f04f649b1f53f6a718d70001"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "0a3453cf0fd2e633203cc6aa3630d49f013d01beb96ca42212c61bd393647bb3",
+            "body_sha256": "c58c2dd3ebf01f21b015675540575b77e11c820fc43370100e435099e88f9264"
+          },
+          "hu": {
+            "path": "translation/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "585e8e3ece651f516a3fad74e68880635e664bcaa04088e47a4211639ec1d7b0",
+            "body_sha256": "8b2861368316db3a8c0c1d1116e7b295bb62ab427012454a61978c8f602d56dc"
+          }
         }
       ]
     },
@@ -1139,6 +1203,22 @@
             "path": "translation/16-freedom-of-association.md",
             "source_sha256": "59a18146ade9e27bbf12d0053fb0f4d14166d9287b984093db51bf7c132a4245",
             "body_sha256": "d1a05e30f63923decb78b0121b79487c6001c8d5e4fef381904e922c4f0fccf8"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/16-freedom-of-association.md",
+            "source_sha256": "75090a56c27c66d239769d71e6206de2e4fa2ec8174b8d8a30bcd75382124e6d",
+            "body_sha256": "68cb8debe620cb0e30264350d3b5576273e6538c7dfb16eaeea7a51773ed6990"
+          },
+          "hu": {
+            "path": "translation/16-freedom-of-association.md",
+            "source_sha256": "86b61b0a7fa82c55d358bf83ecddb52cdc45d276df03589e68521c45c9f3862d",
+            "body_sha256": "e8a6c069de71b4011f44c9a180f0111a77e043a64ef749f109d095f89d60c1b3"
           }
         }
       ]
@@ -1748,6 +1828,22 @@
             "source_sha256": "e13e24216daeb07f75938969988f799399b160cd0542643839755d3931c483e7",
             "body_sha256": "67bfd4c7a2240ecb7f967dfa24b3d84a88925e9578dc4e981d3e49aec08e849d"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/24-general-limitations.md",
+            "source_sha256": "618165da780b5b22b58627c96eb1d1094158b0887933721de2addd531cf5686f",
+            "body_sha256": "633b387f90fa9fd4a5e1e6eff01ee5f31ce23b2425fc55c34afb974eddb5ffd8"
+          },
+          "hu": {
+            "path": "translation/24-general-limitations.md",
+            "source_sha256": "cc617621c61be7455d5eaee1adda9370adcf4f7af3cd6a25214bbe01a58309d4",
+            "body_sha256": "dbe8e6070e7c94d10771c67be7fe567965189900e37a378f2c9943b1d9a02449"
+          }
         }
       ]
     },
@@ -1815,6 +1911,22 @@
             "path": "translation/25-right-to-education.md",
             "source_sha256": "e0558f3514ee84b8526801f893b57080ac85aab66d0802742f79dc0163801396",
             "body_sha256": "518afb06a521fae75d8820f5daf631d8a36f50e643fe2e914444b05a5846d42f"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/25-right-to-education.md",
+            "source_sha256": "356e6ddfef305c108192c92adec9323174d6e5383916a83415b1e60829435f74",
+            "body_sha256": "8f812a6e059762b0fcb22187dab3da20929c024a3041d45ab751d7788915bc89"
+          },
+          "hu": {
+            "path": "translation/25-right-to-education.md",
+            "source_sha256": "88aae591495243f9e6cb780ef6632049a4454ed6ac3df1aa3a4c9749190ae4d4",
+            "body_sha256": "d31301e31ff3ecbe5db107a869e903f09999bba0cb6d77772916635965ff02a4"
           }
         }
       ]
@@ -2304,6 +2416,22 @@
             "source_sha256": "3a1aafaf8e760b46e6dafcdbd2072e9eead55e9583e289c04e5d2ba1a0722066",
             "body_sha256": "23b81afb720cf6a2918cb22c69f2572a81a5aeea903b3f3e062c6cfdbaef9dae"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "10adf1aa31574264744ea008e182a1703e4d854878133528598176b15f9435ce",
+            "body_sha256": "1815da83882268adfa4d9d440705cd2728b40618d9f375ccbfb938402455b518"
+          },
+          "hu": {
+            "path": "translation/31-persons-with-disabilities-and-elderly.md",
+            "source_sha256": "52b368075c2d658a4783e6549bcff9a046f5699d4918b00a93663b63eade9eb2",
+            "body_sha256": "20614313415640e087758b068d77a55968121dafd8db4adea771edbd3670a9f6"
+          }
         }
       ]
     },
@@ -2580,6 +2708,22 @@
             "source_sha256": "ae959f3535e0d4a013ff5496f459c8902ebcf53381e205e411622f7ebe895638",
             "body_sha256": "df2951c5e7d73c9aa4fe84f4a72f32b493d2f3b28e849d024612730c6be12487"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/36-civic-duties.md",
+            "source_sha256": "0b7168cbf5833537fd27d51a17e60462391e684872227423b3bc33eae63a643f",
+            "body_sha256": "4c0c4354bf018aea3c2f4cda6b88cc5fff50778021b4c24b101edf100203b302"
+          },
+          "hu": {
+            "path": "translation/36-civic-duties.md",
+            "source_sha256": "eba9237aec5e913be370d31bdf30a00e4b9286352adae61d8cc1d541ad01fca9",
+            "body_sha256": "28dbc1e21ddc4cabcafee779346b591b4fa6bdf5bb976fd42f42447075ead50b"
+          }
         }
       ]
     },
@@ -2852,6 +2996,22 @@
             "source_sha256": "1e396bbb15ea48c77dbb1b6ff84e8d8a7cca724fbd52ba805efb6f670d8fcd1f",
             "body_sha256": "a3386911a34514283a21439fd049cd01b18fce3ed5821010669c7592c05b06d6"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/40-assembly-sessions-and-rules.md",
+            "source_sha256": "78a6d85cc5bd4fa340023acfbe08e510764e854e56a9b4e4f3d88837fbba15d7",
+            "body_sha256": "0bf9e213cfe1df336bf8eaf638f5c3c5ff07854265c9adba48906e85e1b13f4d"
+          },
+          "hu": {
+            "path": "translation/40-assembly-sessions-and-rules.md",
+            "source_sha256": "6fa210d42d6a0bd886ea7688965f54ee335dd77c65a4b0660ee86a6a579723e9",
+            "body_sha256": "28deb4fe7d96a001fe835bf29c858df0661804904ca949a9ca53463d17f431ea"
+          }
         }
       ]
     },
@@ -2887,6 +3047,22 @@
             "path": "translation/41-committees-and-inquiry.md",
             "source_sha256": "5b1c6f0c443349783cfe039e7a07042bd5aa87bdf57bb43dfd05008fbeb943c7",
             "body_sha256": "d30c95b25b507d3b9729a5fbf0cf04a1bdf2f7f4bd72112638bfb02f1cd37879"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/41-committees-and-inquiry.md",
+            "source_sha256": "c8553f281334fa0b183647d9d05a743cf4323d69d1f49b3a3aeac3b54d207bde",
+            "body_sha256": "0919b176b2b751d597599690cbed870c3d7cbe3bd9fa5d5b44f9a57a98bf328a"
+          },
+          "hu": {
+            "path": "translation/41-committees-and-inquiry.md",
+            "source_sha256": "8b7ee25fc28459caf244188da11cae2a3801e16cb897a2871c2265d866cd3385",
+            "body_sha256": "c39359fd71d0471a00d96a15710780f35a23761206e2dee8ba1cc29835311c8d"
           }
         }
       ]
@@ -3004,6 +3180,22 @@
             "source_sha256": "5fd48934aaf78e2f643f5000bf8c896183d289cc038116a3c1694822b13f27e7",
             "body_sha256": "9928ddcc77a162c31915246f31d38fe6609469bd6036251aa1d225d7bee5fa3f"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "85faa19db993081c271becda5ad7cc97f9c5bb88482bd614ab90616d55201709",
+            "body_sha256": "a7351cfb2651db3e4b33bd3364f89fd949b68e9df5658a54181540437ad226af"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "1b571f7124f3420763b691cd7aa367b51cc861ef798aeadef22dabcc4c8e87e8",
+            "body_sha256": "bdc9cbdcf2a890b3e511e4fc21d57fe5e437e4fc3f1015403e9754b2547b70d7"
+          }
         }
       ]
     },
@@ -3038,6 +3230,22 @@
           "hu": {
             "path": "translation/43-cardinal-acts.md",
             "source_sha256": "26c4a927aeda795d277a27382e481b8935b3110a48a2b3228193a2dbb6276da3",
+            "body_sha256": "0d8e6a6bc22bb19d885b848a8dcd68a1bad093b737c1691c0761afc871fe7eae"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex",
+          "note": "Compared unchanged article bodies and reconciled inbound references after removal of redundant pointers.",
+          "en": {
+            "path": "articles/43-cardinal-acts.md",
+            "source_sha256": "46b1daba22adcb92e4f0d3fbc3b78a8dfb493165ed18777a335f8d5b4f1e7710",
+            "body_sha256": "4912d280cad73cc0c5d13eea4d2f971de875675d674f7df4e0109bfd0eeebd21"
+          },
+          "hu": {
+            "path": "translation/43-cardinal-acts.md",
+            "source_sha256": "cb298632dd7f27c30107ecfe88dd2fabc8ba67321f7be36f2d956bb33d629d62",
             "body_sha256": "0d8e6a6bc22bb19d885b848a8dcd68a1bad093b737c1691c0761afc871fe7eae"
           }
         }
@@ -3124,6 +3332,22 @@
             "source_sha256": "47130eb91d052ed6fb5d587d9b2566386ddf3d3ae7c4cfe47f0d66d5d13f4130",
             "body_sha256": "a38698bf2b76b746a6423d14d798e11c886464cb485ea9fef9706f19a5de7c3d"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/44-state-budget.md",
+            "source_sha256": "7f705da84275f061a72ab527ba054b89b504705b7ef29ced884988abe9ec2b93",
+            "body_sha256": "cf2c97ebae9d5c27aacba1082b496112124acd74f132d085274d12967c7874b3"
+          },
+          "hu": {
+            "path": "translation/44-state-budget.md",
+            "source_sha256": "d2f86e46773a14730dce444f85b134f75f72ad98e178f5786b4e4d38ec2f2216",
+            "body_sha256": "8c731e563f17416dd5751755d62c932b9fd03adbfebad829a6e7a98923525744"
+          }
         }
       ]
     },
@@ -3191,6 +3415,22 @@
             "path": "translation/45-ratification-of-treaties.md",
             "source_sha256": "293894c3174a10e680bad06911562d6399f93c719acd0fec6a0e489ffe61195c",
             "body_sha256": "bb822aa0c6fde9188b79e28596310d00aa75d3891c0ac41d852fbed9d6238ccb"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/45-ratification-of-treaties.md",
+            "source_sha256": "bf9b63b82035857c446b3cb185ddea9093ab38f7cd34652ed270c7708117853a",
+            "body_sha256": "0dd4134901fdd7db1dedacaffb0f2dc6c71970d3fffbf346425a2af731629586"
+          },
+          "hu": {
+            "path": "translation/45-ratification-of-treaties.md",
+            "source_sha256": "ace5cb9663ddf76ccf918563a2cbe291d82cd0cc34bc63839db9fcb31090e045",
+            "body_sha256": "8128c78dd6f4c8b16b3ae92cac5ad75de48ded7b5232e74baf2e81e305e4c0c2"
           }
         }
       ]
@@ -3612,6 +3852,22 @@
             "source_sha256": "dc43241258d5292a74837311c3fa610a58afca07fc1cc4aa9138c08efa74a033",
             "body_sha256": "0eb709add21b6931539346026b29f6ede1fe765f893408df40b076e0b7a9c12e"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/50-president-powers.md",
+            "source_sha256": "5e1e5731e626aff7b46926ecd196bc0b948e7840991e95f8d8807fe5ea634cca",
+            "body_sha256": "26631357bdb45b93cd65cf6924b0ada6e39c7352c4b163579f9ec94f5a3b78b4"
+          },
+          "hu": {
+            "path": "translation/50-president-powers.md",
+            "source_sha256": "fb527b3f765300d6dba4f737beae672d97a00c412ac61b0983a0383113ac45ea",
+            "body_sha256": "c780eb5d137351a4b6c56f30b0019447b162f3e5b25785882fb2956b2006d397"
+          }
         }
       ]
     },
@@ -3779,6 +4035,22 @@
             "path": "translation/52-removal-and-incapacity.md",
             "source_sha256": "0035a79218969c4358154f6a2d3b5eb9327a7f2c3acd988a20064ec5aab0bb25",
             "body_sha256": "2a7ddbe1289b8a8747c7d25f00d64b77e2d3dd3e06ee4267b151345c3db8118b"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/52-removal-and-incapacity.md",
+            "source_sha256": "925ca673d2de9a00965b92776fa727c76c0c9e9699d6e1ba57266fee13158689",
+            "body_sha256": "156c2dfabc4c9c4b5079912c4fae1154948e478ca0790044b9044bbef01085c3"
+          },
+          "hu": {
+            "path": "translation/52-removal-and-incapacity.md",
+            "source_sha256": "639ac9208204548f5679c12c7611c998329c1f3911121ef20a628921d39d5b97",
+            "body_sha256": "a88f34807c85937264900de654fd3c398415c7849d57e15e45db105137e8de99"
           }
         }
       ]
@@ -4356,6 +4628,22 @@
             "source_sha256": "4a38758aace6e29c20bca0b1fb01868807ba85631615273f936bc8c878ddf1a3",
             "body_sha256": "04ba341801a19d5932856b4367f71a9f496e3f170c4e1c8dc819a0970c39c1cd"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/60-judicial-power.md",
+            "source_sha256": "5dc9ff7fc8bf73c8a6d6143b8aff81ae3f31542de1e20746dac2865101ed46d4",
+            "body_sha256": "f84d2f9340e245be4b984c1d911f575875d0095ebb2ee6e5db88054554f9e715"
+          },
+          "hu": {
+            "path": "translation/60-judicial-power.md",
+            "source_sha256": "87225c99a76b690364050356514fa550dbcd671b6c4331da526136f8b9675505",
+            "body_sha256": "5e5d53c1ca4bd2076f5efbf815fb744fec264e07b393060191be71a9158cf66e"
+          }
         }
       ]
     },
@@ -4407,6 +4695,22 @@
             "path": "translation/61-court-structure.md",
             "source_sha256": "8c2dd62b134f9a369b8ed6c2c400a18edad8bfdd1da8a59b5dfee1ddf83d2854",
             "body_sha256": "54effbe64b31726adddbc9eb861cd2dbcf0a93d85ec9b118b2d8ceabff78eb9f"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/61-court-structure.md",
+            "source_sha256": "7d281e26f60cd6f6505153837a052a9810e9f0b7d3ac922dd1343008826ac853",
+            "body_sha256": "f1e368f85d0852e82cba2eeb47ff296b7419997f85ba4ed927db75bc72dc9e1a"
+          },
+          "hu": {
+            "path": "translation/61-court-structure.md",
+            "source_sha256": "ffa637b447ce30bd3c5a322f3155cd5898334b314f5ab94eeb6e63639ffad8b9",
+            "body_sha256": "215d6aac9a99db473c92cdaca7a52f091992b5dbaf3f10db7544d66a41f6ab8d"
           }
         }
       ]
@@ -4896,6 +5200,22 @@
             "source_sha256": "0ccd4e1b805a03708733e2ea10245687ad8e8296cecc3f1459b5f02297003be4",
             "body_sha256": "76d66e9e71ef5fa8d27ad5404d1740ee48c06d04dca05ca031260b00e69d3fe5"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/67-constitutional-court-election.md",
+            "source_sha256": "517caadd272e2878d25c2379324c5d9b84279a74d9eaae87d2421f523c34d98f",
+            "body_sha256": "0d71e1e3bb2ebbc57a5f29bdd01aab3775a9d4ef926e19dabd5a676f8700f937"
+          },
+          "hu": {
+            "path": "translation/67-constitutional-court-election.md",
+            "source_sha256": "1600cd224da4cf299e37fd46e0a2a83ab3fb76ee64c94954640fe283dd167ad8",
+            "body_sha256": "2c171e77311f07e5ff88c016f7c14065241d2868501707367067d4bb8836b001"
+          }
         }
       ]
     },
@@ -4996,6 +5316,22 @@
             "source_sha256": "488465892227884fa5ec20ac23aed19af844f929cf96b300f0c1de8d05ee099c",
             "body_sha256": "af417ae47d2941544b7a497a19892c7daca8f720ab1d5659c2450b742ce5b159"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Codex",
+          "note": "Compared unchanged article bodies and reconciled inbound references after removal of redundant pointers.",
+          "en": {
+            "path": "articles/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "e90e09521a70408d5baa24cf98937530f60a39e0b064745cbe38a667a69e4158",
+            "body_sha256": "8211547edd66eddc53789f78d508aef494f1b7a31fe8ee7c74e6dcef52799b82"
+          },
+          "hu": {
+            "path": "translation/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "79ec8d3a1ff2481dc4485d6802737cc2a9fd1440620cf079e1215548e34a6ed0",
+            "body_sha256": "af417ae47d2941544b7a497a19892c7daca8f720ab1d5659c2450b742ce5b159"
+          }
         }
       ]
     },
@@ -5063,6 +5399,22 @@
             "path": "translation/69-constitutional-court-procedure.md",
             "source_sha256": "65a882e516a146e1d30eb7626f07df3f663bd673fa1499b3bf82b1dc894fc854",
             "body_sha256": "122a6aff57af282411d303ecbff38f5c630a4ae3c80f827a8f93dac9df1331a0"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/69-constitutional-court-procedure.md",
+            "source_sha256": "1e1011a9c1bb01769a5768edad029ca91556ef6938dccf22370c1861e9b2c3f9",
+            "body_sha256": "597f6a8a80e2d1043c533bd07b1de511cff6ac3c4db50c2d4026269c20b97e41"
+          },
+          "hu": {
+            "path": "translation/69-constitutional-court-procedure.md",
+            "source_sha256": "dc3106d3c44d9b2793cfc657942a110854dd7fd8778bcf8c0e75d48ea570d373",
+            "body_sha256": "ee340c95c0f31e9120d6e4b9ac70fad7dc24460006e92be91872054ab63cb1cc"
           }
         }
       ]
@@ -5216,6 +5568,22 @@
             "source_sha256": "b3905e9db33726a4977e00ca1eb9f37876c1db1b614673ec8c611c9f66a02cef",
             "body_sha256": "0d2155e3996bdeb483b46eac291014f24c116265310aa9c3366cfe2009d58df0"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/71-local-self-government-principle.md",
+            "source_sha256": "d220d3f5a1af05ee353a84e9f2bae4cf6d8b5ced26f786b82cae0f04a12e3420",
+            "body_sha256": "1cf61756b94911e75e5681b9a89a682426364da32c0986430f3c0dff9f9a26fa"
+          },
+          "hu": {
+            "path": "translation/71-local-self-government-principle.md",
+            "source_sha256": "c89156f23c06e005dd79ac538dd440e7dd3d6fb0432f5d8484ea04cf1081fe7c",
+            "body_sha256": "5fe79e389b6997bbef3d33a45626cb5a3e4c4421ee30304e9bdac3c22737fe67"
+          }
         }
       ]
     },
@@ -5352,6 +5720,22 @@
             "source_sha256": "4b3915452f1d65150bb718786da0a225f4e62bc4ee56237bda465268c938532a",
             "body_sha256": "bb943392fd71f3650d711b8da71e0e0b7697dab3a6e8310c16efb19468adb238"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/73-local-powers.md",
+            "source_sha256": "2e0f4a9412d2eb58cfd8959f5cb5a771ac850bda54f9e8a8b1d279a3c8aa0388",
+            "body_sha256": "b6b8d50f728791ce7707245bcf644289045a19f32cd6ea2a0f42eaace6f5b52c"
+          },
+          "hu": {
+            "path": "translation/73-local-powers.md",
+            "source_sha256": "9cc4004354bb24764cea2f82d5e11aa24b870c5edee26aa81eed0e62624e87b2",
+            "body_sha256": "effdf99633c90a5418be856b803d40e8a3395e74f55e3c1d4310b934a4b49eb2"
+          }
         }
       ]
     },
@@ -5403,6 +5787,22 @@
             "path": "translation/74-local-finances-and-supervision.md",
             "source_sha256": "a1b1985470b753a4589d58c0621e91cb1a96e252116443c068985029ea7bc5f3",
             "body_sha256": "6569a70d812053f685173b0013142b348748fc6c24a04bc6bafc9eed134843ba"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/74-local-finances-and-supervision.md",
+            "source_sha256": "dd1d04be6502913ec507d5117213f8caa5ab61b56edebe5c3ab3062ed65144d9",
+            "body_sha256": "2059b4d78da740ca9b0e5814c0e46a9f541d9eea4f92ff680b39b645be61a5b8"
+          },
+          "hu": {
+            "path": "translation/74-local-finances-and-supervision.md",
+            "source_sha256": "01fc38430aa615c4d7002899c8e8045cb9db40cb28c368d693438b1f4e8e059e",
+            "body_sha256": "a943ace5af1fbba749366681685ec60ea0da5e2b2c5549d4cf705c4316047b84"
           }
         }
       ]
@@ -5539,6 +5939,22 @@
             "path": "translation/76-electoral-administration.md",
             "source_sha256": "d55e9bea7f70cca9d00f4e953f1ed8abdd9a0b7d122926e41c423d88f663c05e",
             "body_sha256": "ef83184630b954f8939059700269bce458c020f7cec1a1f465a503b3a220c42d"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/76-electoral-administration.md",
+            "source_sha256": "a0275c29ec236e864feb312dd0292200d13208c32a151ba5bdcad1f1d12df2c1",
+            "body_sha256": "18ca13cb725b7af2608c5eb039ca864f56e4559a4fed0195a23d19499c8ca88d"
+          },
+          "hu": {
+            "path": "translation/76-electoral-administration.md",
+            "source_sha256": "3fd86ee9ea52f9f21a87f0f08e6c02bd1570fee7a9763ee6d81c94028d649c28",
+            "body_sha256": "250951b248beaaeed511db35d6bfc88d8485f9b69e5e1fd835d0ae1c295b8a18"
           }
         }
       ]
@@ -5932,6 +6348,22 @@
             "source_sha256": "c5ee9824af43b4087668da930ba25e6d9d81481eb2e754e331209dda426bab5a",
             "body_sha256": "ca11c5cb2741a6c7fbbcda51feb9fcfde3baa0e26ed5f1f2a88e27482e8e1e64"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/82-national-bank.md",
+            "source_sha256": "49d34eda85c124f0243e0b2476b0c99eb83a4dd590e4a34cc3f7f2fa99c81177",
+            "body_sha256": "e06dd5271a27107b94cf2242c14fa84fdf9c3bc141139db5a94b321dc5750ef6"
+          },
+          "hu": {
+            "path": "translation/82-national-bank.md",
+            "source_sha256": "3f7da5572269b582f5e8db553d46d1b81746fe2702c29246f87453704ada1eaa",
+            "body_sha256": "17e76f852d82a98feb02d05220a293b25fd24ab93014afd7503e36b3329d91cf"
+          }
         }
       ]
     },
@@ -6032,6 +6464,22 @@
             "source_sha256": "207c6e4e46c4b3ef4e85004d4e4e8dd07bc747b37d80ad3b3ebde66c3ea03a59",
             "body_sha256": "583b08cdbc66b81c33cbb0ad06a3b775b3989aa16bcf78cee3651d1309b7dd8b"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/83-state-audit-office.md",
+            "source_sha256": "423b9bef5e673c64568353fa8b18bd9513127de2f7eaaef867fe307652680cef",
+            "body_sha256": "bdc1a56c08381f8edb14a61a02deaed56a94e85939c2fe8c32e0d54914464bb9"
+          },
+          "hu": {
+            "path": "translation/83-state-audit-office.md",
+            "source_sha256": "b5e7f7492b00a064e28a5d32f895ee10ea2d88a17ace758648a8ea9623c5c563",
+            "body_sha256": "d29733631d839e1187ad97218f00a14f6c3ea2072f3dac360a095ead774c2706"
+          }
         }
       ]
     },
@@ -6131,6 +6579,22 @@
             "path": "translation/84-commissioner-for-fundamental-rights.md",
             "source_sha256": "4404f4897c088cc37ee625248fcbe9d25b12e283f1538b45901c62ee225164f7",
             "body_sha256": "ac852199618b791551cdf8c67a673c3a943303ba60b059cdef9ab26a9d63bb94"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "2c4ca1f1f709ac31e8dd6aeda37e43ae90e58eae955e0947e21188f3132749fe",
+            "body_sha256": "ab95ddf1ac63a8886ccd0207128936bb108ffbc707efef240dacb776fa6ad290"
+          },
+          "hu": {
+            "path": "translation/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "7e553282838f94c73f86e6e05c665972b42d59b14cb8e7f3ebecb7abe4356f49",
+            "body_sha256": "96959f650d1c62fe2ae4ecd3a65bb2a0c75715fd553e91412343bc686df366f3"
           }
         }
       ]
@@ -6251,6 +6715,22 @@
             "path": "translation/86-independent-regulatory-authorities.md",
             "source_sha256": "9e9a8c6bd0620130aaeeb2b303143bb252a304243b1e933e56d845cbdd3aa742",
             "body_sha256": "761086b0044baea8660c6af320623a9f440b3d229a5b6b4dcb1e87edde3da169"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/86-independent-regulatory-authorities.md",
+            "source_sha256": "4ea71bec41cddbdb5dcabf297dbd72371f15280ab40db9c85c441f705855cf37",
+            "body_sha256": "447ed432d4a9eeb760e95dbd2b0c7ecf22e06048437858eec9f6a526ca493d86"
+          },
+          "hu": {
+            "path": "translation/86-independent-regulatory-authorities.md",
+            "source_sha256": "489ac61b95ca57f7462abfd10a1065c2af6841a57e30b85876c2d97444721d2f",
+            "body_sha256": "32ccaeb6c3abd33e59dea6e8b99905e961a203d7791c8be9d9b08eefa9695278"
           }
         }
       ]
@@ -6387,6 +6867,22 @@
             "path": "translation/88-declaration-of-states-of-exception.md",
             "source_sha256": "0e119df2bdc88be94bd57a5aa52ed7ba4266ea4f91330609c8a3c7e9e68d6f6e",
             "body_sha256": "b21f099ab0ab08b31e5a9b4bc269f70d5f0470f90a739b1a25699caff37afba1"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/88-declaration-of-states-of-exception.md",
+            "source_sha256": "7ff94c38804f9842f2a3d7d96ba813bf2b669d2b8dc2d72b443d5654b0533b75",
+            "body_sha256": "984fa948c71c5ac4bccd4e5979ec6fac9cc2e2abb5932fb6fffd025b71a80c59"
+          },
+          "hu": {
+            "path": "translation/88-declaration-of-states-of-exception.md",
+            "source_sha256": "24868c08391ec21ef56f2f901ba938bfe06fc16968df9381c963ef5ad1173260",
+            "body_sha256": "2b98b463c9c69d39a9e38fd49ba9e9f364e86ce7c2779e85df6c29cb1d9b39ea"
           }
         }
       ]
@@ -6760,6 +7256,22 @@
             "source_sha256": "bce168c6a2c5dffff8b20d313db38576cf87c4c9fca0ba139f422183e63e5d74",
             "body_sha256": "94c5aec135963c88b7a3943b51f1f481e4a6137c130817cf13e4e25ede91b70a"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/93-international-treaties.md",
+            "source_sha256": "f38ff61466bfa2a18926566e625652b2ea46c9d58b80914bf31951a9c5b55e29",
+            "body_sha256": "e27a8181191d25a54bbc8edeece53f2a89fd72c2210c22b72d4a231682525dbd"
+          },
+          "hu": {
+            "path": "translation/93-international-treaties.md",
+            "source_sha256": "85ab03038a03913257f0f083273211312d6a7dbbf1b16a7dd50e81c8ef829bf2",
+            "body_sha256": "d8a9865db4b6dc1b65e1099c1639906206886850553cd93f64424495de85ff6e"
+          }
         }
       ]
     },
@@ -6811,6 +7323,22 @@
             "path": "translation/94-european-union-membership.md",
             "source_sha256": "d85943df44bd5b11961c226d71b2b7105599cf26e065de7c59708f4d546595a9",
             "body_sha256": "cb57c256758f61d9b473612b9109c2244368a3811f0cc7d91cc0e46e2d9e6e70"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/94-european-union-membership.md",
+            "source_sha256": "e0efa368ef180b5e8ed9725113b486f1e0a8895df3aacc5d757d5f1695ec472b",
+            "body_sha256": "c0e847fff90c41a19980a10308439b24f37d26067e14fdef7b7d6ae3581a47f9"
+          },
+          "hu": {
+            "path": "translation/94-european-union-membership.md",
+            "source_sha256": "22a1f505cc2caa708ce239a8c800177643011ae238074aacf4a04fd467ba0c9a",
+            "body_sha256": "073b2d274060247b4e82ede5445f7baeff1b0232ecb7b4d8864050e2225d4b22"
           }
         }
       ]
@@ -7104,6 +7632,22 @@
             "source_sha256": "098a7277729578bdae1d359f7c8660080897c19300b5e5f474b331df77a803e9",
             "body_sha256": "39b84296acda9ebfa90a5a8b191f36a8495e21dfc0629aa201e2fda50d5cf9f9"
           }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/99-continuity-of-legislation.md",
+            "source_sha256": "d00265366e180106cf93655d66ff6208fd60f9df3dea53e74355cbd2eb458c6b",
+            "body_sha256": "3583ec9d9aa2f229c0ff4123218656b35a73cdb1060cf1935f930c387b5a035c"
+          },
+          "hu": {
+            "path": "translation/99-continuity-of-legislation.md",
+            "source_sha256": "284788d15376a780bd8e2102b3522a64105cfd9a73eb8ba1efeae80c24c16cb4",
+            "body_sha256": "b401eeeb1e1f7f646b4b439d49c75d7ad87af4774da510b39b20da38ee5918f5"
+          }
         }
       ]
     },
@@ -7223,6 +7767,22 @@
             "path": "translation/101-transitional-measures.md",
             "source_sha256": "63964929c89fea64ee9c53ed3e2f92878f48ef38e370f116b97939793574c28a",
             "body_sha256": "853b534a6c7a8a182922e007967b599bc53d64e17d03679d7687aecca60040b7"
+          }
+        },
+        {
+          "recorded_at": "2026-11-20T14:13:05+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "English and Hungarian bodies read together in the full November review. Checked clause scope, terminology, paragraph correspondence and the revised text against its peer references.",
+          "en": {
+            "path": "articles/101-transitional-measures.md",
+            "source_sha256": "92e808c5724ca7163e65f40ef975cd4f0d335d734cce499e1cea68110fcd99a6",
+            "body_sha256": "280a5e66800c39e3ead8dcb91543ea227d298f65b967bb8f9e4baf584062bc5c"
+          },
+          "hu": {
+            "path": "translation/101-transitional-measures.md",
+            "source_sha256": "12ab32de46a9030b78bb317f928cacc13e7acd3fcd4707afb9f63820ecceae70",
+            "body_sha256": "80838f493a657d459c603bb4af0bd08e688e0e6bab40f0b9a95861fbacad2d84"
           }
         }
       ]

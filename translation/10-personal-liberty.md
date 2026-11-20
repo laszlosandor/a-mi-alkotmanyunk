@@ -33,7 +33,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 10. cikk — A személyi szabadság és biztonság
@@ -43,9 +43,9 @@ translation_status: hu-v4
 (2) Senki sem fosztható meg szabadságától másként, mint törvényben
 meghatározott okokból és törvényben meghatározott eljárás alapján.
 
-(3) Akit szabadságától megfosztottak, jogosult arra, hogy ennek okairól
-haladéktalanul tájékoztassák, hogy a megfosztás jogszerűségét bíróság
-haladéktalanul felülvizsgálja, és hogy jogi segítségnyújtásban részesüljön.
+(3) Akit megfosztanak szabadságától, azt haladéktalanul tájékoztatni kell ennek
+okairól. Joga van jogi segítséghez és ahhoz, hogy szabadságelvonásának
+jogszerűségét bíróság haladéktalanul felülvizsgálja.
 
 (4) Senki sem fosztható meg szabadságától pusztán azért, mert szerződéses
 kötelezettségét nem tudja teljesíteni.

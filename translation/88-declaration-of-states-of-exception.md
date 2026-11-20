@@ -34,15 +34,15 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: EM 81% EUw; legislative involvement 60% EUw / 76% of EU regimes; the flat 2/3 threshold is stricter than any coded peer, deliberate (topic 10)
 references_articles: []
-referenced_by_articles: [24, 43, 50, 58, 89, 91, 96, 101]
+referenced_by_articles: [24, 43, 58, 89, 91, 96, 101]
 status: draft-v4
 translated_from: draft-v4
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 88. cikk — A különleges jogrend kihirdetése
 
-(1) A különleges jogrend: hadiállapot, szükségállapot vagy veszélyhelyzet.
+(1) A különleges jogrend három formája a hadiállapot, a szükségállapot és a veszélyhelyzet.
 Kihirdetésük feltételeit sarkalatos törvény határozza meg. Kihirdetésükhöz
 olyan súlyos veszély szükséges, amely a rendes jogi eszközökkel nem kezelhető
 megfelelően. A veszélyhelyzet természeti eseményből eredő veszélyre vonatkozik.
@@ -50,7 +50,8 @@ megfelelően. A veszélyhelyzet természeti eseményből eredő veszélyre vonat
 (2) A különleges jogrendet az Országgyűlés hirdeti ki. A kihirdetésről az
 Országgyűlés az összes képviselő kétharmadának szavazatával dönt.
 
-(3) A kihirdetés megjelöli indokait, területi hatályát és időtartamát.
+(3) Kihirdetésekor meg kell jelölni a különleges jogrend indokait, területi
+hatályát és időtartamát.
 Területi hatálya és időtartama nem haladhatja meg a veszély által indokolt mértéket.
 
 (4) Ha az Országgyűlés elnöke igazolja, hogy az Országgyűlés nem tud időben

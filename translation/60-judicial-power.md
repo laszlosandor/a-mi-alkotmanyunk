@@ -33,7 +33,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 60. cikk — A bírói hatalom és a bírói függetlenség
@@ -44,6 +44,5 @@ gyakorolják.
 (2) A bírák függetlenek, és csak az Alkotmánynak és a törvénynek vannak
 alárendelve. Ítélkezési tevékenységükben nem utasíthatók.
 
-(3) Egyetlen közhatalmi szerv sem határozhatja meg, hogy a bíróság egy egyedi
-ügyben hogyan döntsön. Bíróságon kívül más szerv nem határozhatja meg az
-ügyek bírák közötti elosztásának rendjét.
+(3) Közhatalmi szerv nem írhatja elő, hogyan döntsön a bíróság valamely ügyben.
+Az ügyek bírák közötti elosztásának rendjét csak bíróság határozhatja meg.

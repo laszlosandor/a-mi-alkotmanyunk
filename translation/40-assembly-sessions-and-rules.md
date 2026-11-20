@@ -26,11 +26,11 @@ primary_sources:
     why: "the first sitting after an election; sittings are public; quorum of at least half the members"
 hungarian_baseline_used: full
 durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
-references_articles: [43]
+references_articles: []
 referenced_by_articles: [38, 49]
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v3
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v4
 ---
 
 ## 40. cikk — Az ülésezés, a határozatképesség és a házszabály
@@ -50,7 +50,7 @@ tartható.
 jelen van.
 
 (5) Az Országgyűlés határozatait a leadott szavazatok többségével hozza,
-kivéve, ha az Alkotmány vagy sarkalatos törvény (43. cikk) nagyobb többséget
+kivéve, ha az Alkotmány vagy sarkalatos törvény nagyobb többséget
 kíván meg.
 
 (6) A köztársasági elnök az általános választást követő harminc napon belülre
