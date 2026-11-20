@@ -90,7 +90,7 @@ buildsoc,yn,buildsoc,24,0.078,0,0.0,0,1,,
 taxes,yn,taxes,25,0.255,0,0.0,1,,36(2),
 milserv,yn,milserv,25,0.716,1,0.688,1,,36(3),
 work,yn,work,26,0.072,0,0.0,0,1,,
-jury,yn,jury,23,0.35,0,0.338,0,,,
+jury,yn,jury,23,0.35,0,0.338,1,,2(4),CCP v509 counts a mention of jury service without a civil/criminal distinction as yes. Law may provide for selection by lot; jury trials are not required.
 vicright,yn,vicright,25,0.16,0,0.0,0,0,,
 evidence,yn,evidence,25,0.557,1,0.65,1,0,11(2),"searches and surveillance only by law and, where required, by judicial order"
 prerel,yn,prerel,25,0.271,0,0.191,0,0,,
@@ -207,11 +207,11 @@ challeg_4,multi,challeg,26,0.462,0,0.494,1,1,69,"President, Government, one-fift
 challeg_5,multi,challeg,26,0.231,0,0.205,0,0,69,"President, Government, one-fifth of members, complaint, courts; the Commissioner has no code"
 challeg_8,multi,challeg,26,0.268,0,0.301,1,1,69,"President, Government, one-fifth of members, complaint, courts; the Commissioner has no code"
 challeg_9,multi,challeg,26,0.384,0,0.401,1,1,69,"President, Government, one-fifth of members, complaint, courts; the Commissioner has no code"
-conpow_1,multi,conpow,26,0.414,0,0.303,0,0,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
-conpow_2,multi,conpow,26,0.411,0,0.398,1,1,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
-conpow_4,multi,conpow,26,0.34,0,0.295,1,0,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
-conpow_5,multi,conpow,26,0.074,0,0.096,1,1,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
-conpow_6,multi,conpow,26,0.304,0,0.2,1,0,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
+conpow_1,multi,conpow,20,0.547,1,0.503,0,0,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
+conpow_2,multi,conpow,20,0.543,1,0.661,1,1,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
+conpow_4,multi,conpow,20,0.449,0,0.49,1,0,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
+conpow_5,multi,conpow,20,0.098,0,0.159,1,1,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
+conpow_6,multi,conpow,20,0.401,0,0.332,1,0,"52,68(1)(e),68(3),90","removal of the President, parties, states of exception and treaties"
 interp_1,multi,interp,26,0.045,0,0.108,0,0,66(1),
 interp_2,multi,interp,26,0.757,1,0.602,1,1,66(1),
 interp_3,multi,interp,26,0.122,0,0.108,0,0,66(1),
@@ -230,28 +230,28 @@ amndappr_4,multi,amndappr,26,0.628,1,0.795,1,1,96(2)-(4),referendum for the prot
 amndappr_5,multi,amndappr,26,0.045,0,0.108,0,0,96(2)-(4),referendum for the protected core
 amndappr_6,multi,amndappr,26,0.285,0,0.0,0,0,96(2)-(4),referendum for the protected core
 amndappr_8,multi,amndappr,26,0.507,1,0.607,1,0,96(2)-(4),referendum for the protected core
-connom_1,multi,connom,26,0.329,0,0.201,0,0,67(2),a nominating body with a majority of judges elected by their peers
-connom_2,multi,connom,26,0.044,0,0.103,0,0,67(2),a nominating body with a majority of judges elected by their peers
-connom_3,multi,connom,26,0.039,0,0.0,0,0,67(2),a nominating body with a majority of judges elected by their peers
-connom_4,multi,connom,26,0.449,0,0.301,0,1,67(2),a nominating body with a majority of judges elected by their peers
-connom_5,multi,connom,26,0.226,0,0.205,0,0,67(2),a nominating body with a majority of judges elected by their peers
-connom_6,multi,connom,26,0.072,0,0.0,0,0,67(2),a nominating body with a majority of judges elected by their peers
-connom_7,multi,connom,26,0.113,0,0.1,1,0,67(2),a nominating body with a majority of judges elected by their peers
-conap_1,multi,conap,26,0.165,0,0.3,0,0,67(1),
-conap_4,multi,conap,26,0.149,0,0.097,1,0,67(1),
-conap_5,multi,conap,26,0.037,0,0.0,0,0,67(1),
+connom_1,multi,connom,20,0.434,0,0.334,0,0,67(2),a nominating body with a majority of judges elected by their peers
+connom_2,multi,connom,20,0.058,0,0.171,0,0,67(2),a nominating body with a majority of judges elected by their peers
+connom_3,multi,connom,20,0.051,0,0.0,0,0,67(2),a nominating body with a majority of judges elected by their peers
+connom_4,multi,connom,20,0.593,1,0.5,0,1,67(2),a nominating body with a majority of judges elected by their peers
+connom_5,multi,connom,20,0.299,0,0.34,0,0,67(2),a nominating body with a majority of judges elected by their peers
+connom_6,multi,connom,20,0.095,0,0.0,0,0,67(2),a nominating body with a majority of judges elected by their peers
+connom_7,multi,connom,20,0.149,0,0.167,1,0,67(2),a nominating body with a majority of judges elected by their peers
+conap_1,multi,conap,20,0.219,0,0.497,0,0,67(1),
+conap_4,multi,conap,20,0.197,0,0.161,1,0,67(1),
+conap_5,multi,conap,20,0.049,0,0.0,0,0,67(1),
 judcrts_1,multi,judcrts,26,0.727,1,0.692,1,1,"61(3),66",
 judcrts_2,multi,judcrts,26,0.757,1,0.602,1,1,"61(3),66",
 judcrts_4,multi,judcrts,26,0.419,0,0.31,0,0,"61(3),66",
 judcrts_5,multi,judcrts,26,0.153,0,0.1,0,0,"61(3),66",
 judcrts_7,multi,judcrts,26,0.113,0,0.102,0,1,"61(3),66",
 judcrts_9,multi,judcrts,26,0.073,0,0.0,0,0,"61(3),66",
-referenp_1,multi,referenp,26,0.266,0,0.103,0,1,77(1),plus two hundred thousand voters
-referenp_2,multi,referenp,26,0.078,0,0.0,0,0,77(1),plus two hundred thousand voters
-referenp_3,multi,referenp,26,0.663,1,0.794,1,1,77(1),plus two hundred thousand voters
-referenp_4,multi,referenp,26,0.119,0,0.205,0,0,77(1),plus two hundred thousand voters
-referenp_5,multi,referenp,26,0.034,0,0.0,0,0,77(1),plus two hundred thousand voters
-referenp_6,multi,referenp,26,0.073,0,0.0,1,1,77(1),plus two hundred thousand voters
+referenp_1,multi,referenp,22,0.313,0,0.115,0,1,77(1),plus two hundred thousand voters
+referenp_2,multi,referenp,22,0.091,0,0.0,0,0,77(1),plus two hundred thousand voters
+referenp_3,multi,referenp,22,0.781,1,0.886,1,1,77(1),plus two hundred thousand voters
+referenp_4,multi,referenp,22,0.141,0,0.228,0,0,77(1),plus two hundred thousand voters
+referenp_5,multi,referenp,22,0.039,0,0.0,0,0,77(1),plus two hundred thousand voters
+referenp_6,multi,referenp,22,0.086,0,0.0,1,1,77(1),plus two hundred thousand voters
 equalgr_1,multi,equalgr,26,0.879,1,0.798,1,1,8(2),
 equalgr_2,multi,equalgr,26,0.375,0,0.193,0,0,8(2),
 equalgr_3,multi,equalgr,26,0.426,0,0.497,1,1,8(2),
@@ -267,31 +267,31 @@ equalgr_12,multi,equalgr,26,0.435,0,0.193,1,1,8(2),
 equalgr_13,multi,equalgr,26,0.182,0,0.096,1,1,8(2),
 equalgr_15,multi,equalgr,26,0.306,0,0.297,0,0,8(2),
 equalgr_16,multi,equalgr,26,0.235,0,0.39,1,1,8(2),
-emappr_1,multi,emappr,26,0.082,0,0.104,0,1,88(2),
-emappr_2,multi,emappr,26,0.075,0,0.0,0,0,88(2),
-emappr_5,multi,emappr,26,0.455,0,0.197,1,0,88(2),
-emappr_7,multi,emappr,26,0.152,0,0.102,0,0,88(2),
-emcond_1,multi,emcond,26,0.574,1,0.406,1,1,88(1),
-emcond_2,multi,emcond,26,0.262,0,0.0,0,1,88(1),
-emcond_3,multi,emcond,26,0.226,0,0.0,1,1,88(1),
-emcond_4,multi,emcond,26,0.345,0,0.201,1,1,88(1),
-emcond_6,multi,emcond,26,0.158,0,0.104,0,1,88(1),
-hospdiss_2,multi,hospdiss,26,0.471,0,0.602,1,1,52(2),
-hospdiss_3,multi,hospdiss,26,0.08,0,0.102,0,0,52(2),
-hospdiss_4,multi,hospdiss,26,0.184,0,0.108,0,0,52(2),
-hospdiss_6,multi,hospdiss,26,0.037,0,0.0,0,0,52(2),
-hospdiss_9,multi,hospdiss,26,0.04,0,0.096,0,0,52(2),
-hosadiss_2,multi,hosadiss,26,0.186,0,0.096,0,0,52(1),
-hosadiss_4,multi,hosadiss,26,0.083,0,0.108,0,0,52(1),
-hosadiss_5,multi,hosadiss,26,0.118,0,0.199,0,0,52(1),
-hosadiss_7,multi,hosadiss,26,0.265,0,0.1,0,0,52(1),
-hosadiss_8,multi,hosadiss,26,0.262,0,0.295,1,1,52(1),
-hosadiss_9,multi,hosadiss,26,0.036,0,0.0,0,0,52(1),
-hosdcond_1,multi,hosdcond,26,0.08,0,0.103,0,0,"52(2),(4)",
-hosdcond_2,multi,hosdcond,26,0.404,0,0.51,1,1,"52(2),(4)",
-hosdcond_3,multi,hosdcond,26,0.254,0,0.1,0,0,"52(2),(4)",
-hosdcond_4,multi,hosdcond,26,0.3,0,0.199,1,1,"52(2),(4)",
-hosdcond_5,multi,hosdcond,26,0.225,0,0.2,1,0,"52(2),(4)",
+emappr_1,multi,emappr,21,0.102,0,0.15,0,1,88(2),
+emappr_2,multi,emappr,21,0.093,0,0.0,0,0,88(2),
+emappr_5,multi,emappr,21,0.566,1,0.284,1,0,88(2),
+emappr_7,multi,emappr,21,0.189,0,0.147,0,0,88(2),
+emcond_1,multi,emcond,21,0.713,1,0.585,1,1,88(1),
+emcond_2,multi,emcond,21,0.325,0,0.0,0,1,88(1),
+emcond_3,multi,emcond,21,0.28,0,0.0,1,1,88(1),
+emcond_4,multi,emcond,21,0.428,0,0.29,1,1,88(1),
+emcond_6,multi,emcond,21,0.197,0,0.15,0,1,88(1),
+hospdiss_2,multi,hospdiss,22,0.557,1,0.748,1,1,52(2),
+hospdiss_3,multi,hospdiss,22,0.095,0,0.126,0,0,52(2),
+hospdiss_4,multi,hospdiss,22,0.218,0,0.134,0,0,52(2),
+hospdiss_6,multi,hospdiss,22,0.044,0,0.0,0,0,52(2),
+hospdiss_9,multi,hospdiss,22,0.048,0,0.119,0,0,52(2),
+hosadiss_2,multi,hosadiss,22,0.219,0,0.119,0,0,52(1),
+hosadiss_4,multi,hosadiss,22,0.099,0,0.134,0,0,52(1),
+hosadiss_5,multi,hosadiss,22,0.139,0,0.248,0,0,52(1),
+hosadiss_7,multi,hosadiss,22,0.314,0,0.124,0,0,52(1),
+hosadiss_8,multi,hosadiss,22,0.309,0,0.366,1,1,52(1),
+hosadiss_9,multi,hosadiss,22,0.043,0,0.0,0,0,52(1),
+hosdcond_1,multi,hosdcond,22,0.094,0,0.128,0,0,"52(2),(4)",
+hosdcond_2,multi,hosdcond,22,0.477,0,0.634,1,1,"52(2),(4)",
+hosdcond_3,multi,hosdcond,22,0.3,0,0.124,0,0,"52(2),(4)",
+hosdcond_4,multi,hosdcond,22,0.355,0,0.247,1,1,"52(2),(4)",
+hosdcond_5,multi,hosdcond,22,0.266,0,0.248,1,0,"52(2),(4)",
 cabappt_1,multi,cabappt,26,0.3,0,0.195,0,0,55(3),
 cabappt_2,multi,cabappt,26,0.693,1,0.697,1,1,55(3),
 cabappt_3,multi,cabappt,26,0.045,0,0.108,0,0,55(3),
@@ -319,19 +319,19 @@ treatap_6,multi,treatap,26,0.182,0,0.0,0,0,45(2),
 intrght_1,multi,intrght,26,0.112,0,0.0,0,0,,
 intrght_2,multi,intrght,26,0.034,0,0.0,0,0,,
 intrght_4,multi,intrght,26,0.083,0,0.197,0,0,,
-jrempro_1,multi,jrempro,26,0.038,0,0.0,0,0,62(3),
-jrempro_3,multi,jrempro,26,0.039,0,0.0,0,0,62(3),
-jrempro_4,multi,jrempro,26,0.155,0,0.209,0,0,62(3),
-jrempro_5,multi,jrempro,26,0.045,0,0.108,0,0,62(3),
-jrempro_7,multi,jrempro,26,0.037,0,0.0,0,0,62(3),
-jrempro_8,multi,jrempro,26,0.304,0,0.297,1,0,62(3),
-jrempro_9,multi,jrempro,26,0.044,0,0.104,0,0,62(3),
-jremap_1,multi,jremap,26,0.235,0,0.308,0,0,62(3),decided by a court or the Council
-jremap_4,multi,jremap,26,0.159,0,0.201,0,0,62(3),decided by a court or the Council
-agnom_1,multi,agnom,26,0.154,0,0.1,0,1,64(3),
-agnom_2,multi,agnom,26,0.124,0,0.211,0,0,64(3),
-agnom_3,multi,agnom,26,0.157,0,0.096,0,0,64(3),
-agnom_4,multi,agnom,26,0.041,0,0.096,0,0,64(3),
-agnom_6,multi,agnom,26,0.071,0,0.0,1,0,64(3),
-agap_1,multi,agap,26,0.236,0,0.204,0,0,64(3),
-agap_4,multi,agap,26,0.072,0,0.0,1,1,64(3),
+jrempro_1,multi,jrempro,21,0.046,0,0.0,0,0,62(3),
+jrempro_3,multi,jrempro,21,0.048,0,0.0,0,0,62(3),
+jrempro_4,multi,jrempro,21,0.19,0,0.209,0,0,62(3),
+jrempro_5,multi,jrempro,21,0.056,0,0.108,0,0,62(3),
+jrempro_7,multi,jrempro,21,0.046,0,0.0,0,0,62(3),
+jrempro_8,multi,jrempro,21,0.372,0,0.297,1,0,62(3),
+jrempro_9,multi,jrempro,21,0.054,0,0.104,0,0,62(3),
+jremap_1,multi,jremap,21,0.288,0,0.308,0,0,62(3),decided by a court or the Council
+jremap_4,multi,jremap,21,0.194,0,0.201,0,0,62(3),decided by a court or the Council
+agnom_1,multi,agnom,18,0.222,0,0.166,0,1,64(3),
+agnom_2,multi,agnom,18,0.179,0,0.352,0,0,64(3),
+agnom_3,multi,agnom,18,0.228,0,0.159,0,0,64(3),
+agnom_4,multi,agnom,18,0.059,0,0.16,0,0,64(3),
+agnom_6,multi,agnom,18,0.103,0,0.0,1,0,64(3),
+agap_1,multi,agap,18,0.34,0,0.339,0,0,64(3),
+agap_4,multi,agap,18,0.104,0,0.0,1,1,64(3),

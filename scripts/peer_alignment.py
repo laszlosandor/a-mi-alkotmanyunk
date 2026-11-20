@@ -20,6 +20,7 @@ Usage
 """
 import argparse
 import csv
+import math
 import re
 import statistics
 from pathlib import Path
@@ -117,16 +118,20 @@ def build_items(coding, header, rows):
             columns = sorted((c for c in header if re.fullmatch(re.escape(var) + r"_\d+", c)),
                              key=lambda c: int(c.rsplit("_", 1)[1]))
             options = [c for c in columns if c.rsplit("_", 1)[1] not in SPECIAL]
+            skipped = {name for name, row in rows.items()
+                       if row.get(var + "_99") == "1" or row.get(var + "_97") == "1"}
             for column in options:
                 code = column.rsplit("_", 1)[1]
-                if code not in mine and not any(row.get(column) == "1" for row in rows.values()):
+                answers = {name: None if name in skipped else {"0": 0, "1": 1}.get(row.get(column))
+                           for name, row in rows.items()}
+                if code not in mine and 1 not in answers.values():
                     continue                      # nobody has it: carries no information
                 items.append((column, kind, var, entry))
                 draft[column] = 1 if code in mine else 0
-                for name, row in rows.items():
-                    skipped = (row.get(var + "_99") == "1" or row.get(var + "_97") == "1"
-                               or all(row.get(c, "") == "" for c in columns))
-                    table[name][column] = None if skipped else (1 if row.get(column) == "1" else 0)
+                # In the wide file an inapplicable question can put 99 in
+                # every option cell. Only literal 0 and 1 are observations.
+                for name, answer in answers.items():
+                    table[name][column] = answer
     return items, draft, table
 
 
@@ -142,7 +147,10 @@ def agreement(first, second, ids):
 
 
 def weighted_mean(values, weights):
-    return sum(v * w for v, w in zip(values, weights)) / sum(weights)
+    pairs = [(v, w) for v, w in zip(values, weights) if not math.isnan(v)]
+    if not pairs:
+        return float("nan")
+    return sum(v * w for v, w in pairs) / sum(w for _, w in pairs)
 
 
 def majority(table, peers, item, kind):
@@ -226,14 +234,15 @@ def main():
 
     for label, first, last in BLOCKS:
         low, high = place(first), place(last)
-        block = [item for item, _, var, _ in items if low <= place(item if item in position else var) <= high]
+        block = [item for item, _, var, _ in items if low <= place(var) <= high]
         if not block:
             continue
         def block_score(candidate, skip=None):
             chosen = [q for q in peers if q["name"] != skip]
             return weighted_mean([agreement(candidate, table[q["name"]], block)[0] for q in chosen],
                                  [q["weight"] for q in chosen])
-        own = statistics.median(block_score(table[q["name"]], skip=q["name"]) for q in peers)
+        peer_scores = [block_score(table[q["name"]], skip=q["name"]) for q in peers]
+        own = statistics.median(score for score in peer_scores if not math.isnan(score))
         print("  {:38} {:>3}  {:.1%}  {:.1%}  {:.1%}".format(label, len(block), block_score(draft), block_score(hungary), own))
 
     print("\nPeer by peer (rank, weight, draft, 2011 text, the peer with the other peers, items)")
