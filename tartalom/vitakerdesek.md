@@ -4,7 +4,7 @@ rovid: Vitakérdések
 leiras: A tervezet vitatható döntései, és néhány kérdés, amelyről a szöveg hallgat.
 ---
 
-Ugyanarra a kérdésre az európai alkotmányok sokszor más választ adnak. Melyik megoldást választanád Magyarországnak, és miért?
+Ugyanarra a kérdésre más-más választ adnak az egyes országok alkotmányai. Melyik megoldást választanád Magyarországnak, és miért?
 
 ## Döntések, amelyeket a tervezet meghozott
 

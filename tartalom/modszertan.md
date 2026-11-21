@@ -4,13 +4,13 @@ rovid: Módszertan
 leiras: Milyen mintákból, milyen adatokból és milyen ellenőrzésekkel készült a tervezet, és mi vár még ellenőrzésre.
 ---
 
-A tervezet az 1989–90-ben kialakított magyar köztársaság intézményeiből indul ki. Az egyes szabályokhoz azt vizsgáltuk, milyen megoldásokat választottak a hozzánk közel álló európai demokráciák, és mit tanulhatunk a hazai tapasztalatokból.
+A tervezet az 1989–90-ben kialakított magyar köztársaság intézményeiből indul ki. Az egyes szabályoknál összevetettük a hazai tapasztalatokat más demokráciák megoldásaival.
 
 ## Mely országok példáit néztük meg először?
 
 A rangsor a demokrácia minőségét (28%), a Magyarországhoz fűződő társadalmi kapcsolatok sűrűségét (20%), a kulturális közelséget (18%), a gazdasági fejlettséget (15%), a vallási összetétel hasonlóságát (12%) és az alkotmány elfogadásának időpontját (7%) veszi figyelembe. Az utolsó szempont szerint az újabb alkotmány kap valamivel nagyobb súlyt. Az uniós tagságot külön figyelembe vettük, mert a tervezetnek illeszkednie kell az uniós joghoz.
 
-Az első 26 helyen Magyarország uniós társai állnak. A sorrend a kutatást segíti: egy-egy kérdésben távolabb is találhatunk jó példát. A népszavazás szabályainál például Svájcot is megnéztük.
+Az első 26 helyen Magyarország uniós társai állnak. A sorrend abban segített, mely országok példáit nézzük meg először. A népszavazásnál a svájci szabályokat is megvizsgáltuk. A 73. cikk japán példát követ abban, hogy egyetlen településre szabott törvényhez az érintett közösség beleegyezése kell.
 
 1. Írország
 2. Málta
@@ -39,7 +39,7 @@ Az első 26 helyen Magyarország uniós társai állnak. A sorrend a kutatást s
 25. Bulgária
 26. Belgium
 
-A [teljes rangsorból](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) a pontszámok és az adatforrások is megismerhetők.
+A közzétett [rangsorban](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) az első ötven ország pontszámait és az adatforrásokat is megtalálod.
 
 ## Miért két nyelven?
 

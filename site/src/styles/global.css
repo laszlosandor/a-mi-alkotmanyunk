@@ -304,6 +304,36 @@ html:not(.js) .drawer-toggle, html:not(.js) .textlang { display: none; }
 .doc-article .article-heading { font-family: var(--font-serif); font-weight: 600; font-size: var(--step-1);
   line-height: var(--leading-tight); margin: 0 0 var(--space-4); text-wrap: balance; }
 
+/* On wide screens the heading's own number hangs beside the whole article.
+   Narrow screens and print use the ordinary, complete inline heading. */
+@media screen and (min-width: 40rem) {
+  .reader-full .doc-article {
+    position: relative;
+    max-inline-size: calc(var(--measure) + 6rem);
+    padding-inline-start: 6rem;
+  }
+  .article-marker {
+    position: absolute;
+    inset-inline: 0 auto;
+    inset-block-start: 50%;
+    transform: translateY(-50%);
+    inline-size: calc(6rem - var(--space-4));
+    text-align: end;
+    font-size: var(--step-3);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-muted);
+  }
+  .article-heading .inline-label {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
 /* rendered clause paragraphs (from Markdown): the "(1)"/"(a)" markers hang
    into the margin so clause starts stay scannable */
 .doc-body p { margin: 0 0 var(--space-3); padding-inline-start: 2.4em; text-indent: -2.4em; }

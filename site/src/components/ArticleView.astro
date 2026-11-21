@@ -17,11 +17,9 @@ const { unit, defer = false, mode = 'reader', primary = 'hu' } = Astro.props;
 const { Content: HuContent } = await render(unit.hu);
 const { Content: EnContent } = await render(unit.en);
 
-const Heading = mode === 'single' ? 'h1' : 'h3';
 const anchor = unit.isPreamble ? 'preambulum' : `cikk-${unit.n}`;
-const heading = primary === 'hu'
-  ? `${unit.numLabel}. cikk — ${unit.titleHu}`
-  : `Article ${unit.numLabel} — ${unit.titleEn}`;
+const title = primary === 'hu' ? unit.titleHu : unit.titleEn;
+const label = primary === 'hu' ? `${unit.numLabel}. cikk` : `Article ${unit.numLabel}`;
 const detailHref = `${primary === 'hu' ? '/alkotmany' : '/en/constitution'}/${unit.slug}/`;
 const t = primary === 'hu'
   ? { details: 'Részletek', detailsLabel: `Részletek: ${unit.numLabel}. cikk`, text: 'Szöveg', group: 'A cikk szövegének nyelve' }
@@ -35,21 +33,16 @@ const t = primary === 'hu'
   </section>
 ) : mode === 'reader' ? (
   <article class:list={['doc-article', { 'cv-auto': defer }]} id={anchor} tabindex="-1">
-    <div class="grid">
-      <div class="figure" aria-hidden="true">{unit.numLabel}</div>
-      <div class="col2">
-        <Heading class="article-heading">{heading}</Heading>
-        <div class="doc-body" lang={primary}>{primary === 'hu' ? <HuContent /> : <EnContent />}</div>
-        <p class="details"><a href={detailHref} aria-label={t.detailsLabel}>{t.details}</a></p>
-      </div>
-    </div>
+    <h3 class="article-heading"><span class="article-marker">{primary === 'en' && <span class="inline-label">Article </span>}{unit.numLabel}{primary === 'hu' && <span class="inline-label">. cikk</span>}</span><span class="inline-label"> — </span>{title}</h3>
+    <div class="doc-body" lang={primary}>{primary === 'hu' ? <HuContent /> : <EnContent />}</div>
+    <p class="details"><a href={detailHref} aria-label={t.detailsLabel}>{t.details}</a></p>
   </article>
 ) : (
   <article class="doc-article" id={anchor} data-showing={primary} tabindex="-1">
     <div class="grid">
       <div class="figure" aria-hidden="true" data-pagefind-ignore="all">{unit.numLabel}</div>
       <div class="col2">
-        <Heading class="article-heading">{heading}</Heading>
+        <h1 class="article-heading">{label} — {title}</h1>
         <div class="textlang" role="group" aria-label={t.group} data-pagefind-ignore="all">
           <span>{t.text}:</span>
           <button type="button" data-set="hu" aria-pressed={primary === 'hu' ? 'true' : 'false'} lang="hu">HU</button>

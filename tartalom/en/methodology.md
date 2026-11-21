@@ -5,13 +5,13 @@ leiras: The models, data and checks behind the draft, and what still awaits revi
 lang: en
 ---
 
-The draft starts with the institutions of the Hungarian republic established in 1989–90. For each provision we ask how comparable European democracies handle the question and what experience in Hungary can tell us.
+The draft starts with the institutions of the Hungarian republic established in 1989–90. For each provision we compared Hungary’s experience with approaches taken by other democracies.
 
 ## Which countries do we consult first?
 
 The ranking weighs democratic quality (28%), social ties with Hungary (20%), cultural proximity (18%), economic development (15%), similarity in religious composition (12%) and the date a constitution was adopted (7%). The last factor gives more recent constitutions slightly more weight. We also give EU members priority because the draft must work within EU law.
 
-Hungary’s 26 EU peers occupy the first 26 places. The order guides our reading. A particular question may take us further afield. For referendums, for example, we also consulted Switzerland.
+Hungary’s 26 EU peers occupy the first 26 places. The ranking guided which countries we read first. For referendums we also consulted Switzerland. Article 73 draws on Japan’s example in requiring a community’s consent to a law that singles it out.
 
 1. Ireland
 2. Malta
@@ -40,7 +40,7 @@ Hungary’s 26 EU peers occupy the first 26 places. The order guides our reading
 25. Bulgaria
 26. Belgium
 
-The [full ranking](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) gives the scores and data sources.
+The [published ranking](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) gives scores for the top 50 countries and lists the data sources.
 
 ## Why two languages?
 

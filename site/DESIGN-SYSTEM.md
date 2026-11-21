@@ -122,9 +122,11 @@ fills.
 
 Conventions:
 
-- Article headings (`43. cikk — A sarkalatos törvények`) in Literata
-  semibold at `--step-1`, the em-dash separator kept; no small-caps
-  titles — Hungarian title casing is sentence-style.
+- Article headings use Literata semibold at `--step-1` and Hungarian
+  sentence case. In the full reader, the article number sits halfway down
+  the left margin of its article on wide screens. On narrow screens and in
+  print the number runs into the title (`43. cikk — A sarkalatos törvények`).
+  The accessible heading includes the number and title at every width.
 - Paragraph numbers `(1) (2)` set as text, not list markers — they are
   part of the legal text and must be selectable/findable.
 - The rail uses Inter at `--step--1`, `--ink-muted`, letter-spaced

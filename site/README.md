@@ -104,9 +104,10 @@ to the private feedback Worker through a service binding. The route
 `amialkotmanyunk.hu/*` is declared in `wrangler.jsonc`. Because this folder has
 a Wrangler configuration, use Wrangler here, not `cf`.
 
-**Deploying.** Until the repository is connected to the Worker (below), a push
-to `main` does not update the live site. Deploy by hand from a clean checkout
-outside any synced folder:
+**Deploying.** Workers Builds is connected to this repository. On a push to
+`main`, look for the GitHub check **Workers Builds: ami-alkotmanyunk-site** on
+that commit. The Pages fallback reports its own check. For a manual recovery,
+deploy from a clean checkout outside any synced folder:
 
 ```sh
 cd site && npm ci
@@ -118,7 +119,7 @@ The build needs `PUBLIC_FEEDBACK_ENABLED=true` and `PUBLIC_TURNSTILE_SITE_KEY`
 (the public widget key that is visible in the page source of `/javaslat/`).
 Locally they live in the ignored file `site/.env.production`.
 
-**Connecting the repository for automatic deployment**
+**Restoring the repository connection**
 
 1. Open **Workers & Pages → ami-alkotmanyunk-site → Settings → Builds** on
    Cloudflare. Under **Git repository**, choose **Connect**. If that row only
