@@ -7,6 +7,13 @@ one drafting prompt per article.
 Each article is described by a YAML metadata block followed by a one-paragraph
 summary. The metadata block must appear in a fenced code block tagged `yaml`.
 
+The [20 November plan for the next drafting round](reviews/constitutional-depth-2026-11-20.md)
+extends the drafting agenda within the existing numbering. The first round
+covers citizenship by birth, redress and naturalisation (33 and 50), expression
+and access to information (14), entry into a trade or profession (19),
+proportionate criminal penalties (21) and timely parliamentary scrutiny of EU
+proposals (94). The article summaries below describe the public discussion text.
+
 When the skeleton changes, regenerate the article prompts:
 
 ```

@@ -125,6 +125,11 @@ Ten paired articles revise prior hearings, covert surveillance, parliamentary ov
 
 ## Next actions
 
+The [constitutional depth and word-budget review](reviews/constitutional-depth-2026-11-20.md)
+sets out the next editorial choices. Begin with Article 33 and test the
+proposed citizenship routes on families with different histories. The five
+first-round proposals together have a ceiling of 400 additional English words.
+
 1. **Owner and legal review.** Collect further article-specific comments from Hungarian readers. Independent native constitutional-law proofreading is pending.
 2. **Automatic deployment.** The site Worker is connected to GitHub. Verify its own Workers Builds check against the pushed commit and spot-check the apex and the proposal form. See `site/README.md`.
 3. **Sources, later.** Add Luxembourg's 2023 text and Malta's post-2020 text to
