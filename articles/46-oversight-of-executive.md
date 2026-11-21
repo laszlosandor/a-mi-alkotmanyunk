@@ -36,11 +36,20 @@ primary_sources:
   - country: AT
     article: "52"
     why: "the National Council examines the conduct of the Government and questions its members"
+  - country: DE
+    article: "45d"
+    why: "a parliamentary panel oversees federal intelligence activities"
+  - country: RO
+    article: "65(2)(h)"
+    why: "the chambers oversee the activities of the intelligence services"
+  - country: PT
+    article: "164(q)"
+    why: "Parliament sets the legal framework for the intelligence system and state secrecy"
 hungarian_baseline_used: partial
 durability: government accountability cluster EU-concentrated and durable (dismissable 88%, no-confidence 80%, interpellation 80% EUw) (topics 04/05)
 references_articles: []
 referenced_by_articles: []
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 46 — Oversight and accountability of the executive
@@ -54,3 +63,8 @@ procedure set.
 (3) The National Assembly shall ensure that the effects of laws and of public
 spending are evaluated. The State Audit Office assists it, and the evaluations
 are public.
+
+(4) A standing committee of the National Assembly oversees all intelligence
+activities conducted on behalf of the State. The law defines the powers of the
+bodies conducting them. The committee has access to the information it needs
+for oversight, including classified information, which it shall protect.

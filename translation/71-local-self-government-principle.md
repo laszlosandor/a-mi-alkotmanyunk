@@ -4,8 +4,8 @@ title: Principle of local self-government
 part: X — Local Self-Government
 primary_sources:
   - country: DE
-    article: "28(2)"
-    why: "municipal self-government as constitutional guarantee"
+    article: "28"
+    why: "municipal self-government through elected representatives or an assembly of local voters"
   - country: ES
     article: "137, 140"
     why: "territorial self-government plus autonomy"
@@ -48,15 +48,15 @@ hungarian_baseline_used: full
 durability: local-tier recognition 100% EUw with zero peer removals ever (topic 08)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v5
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v6
 ---
 
 ## 71. cikk — A helyi önkormányzás elve
 
 (1) A helyi közösségeket megilleti a helyi önkormányzás joga. Ügyeiket
-választott testületeik útján, a törvény keretei között intézik.
+a törvény keretei között választott testületeik útján vagy közvetlenül intézik.
 
 (2) A közfeladatokat lehetőség szerint az állampolgárokhoz legközelebbi
 olyan kormányzati szinten kell ellátni, ahol ez hatékonyan megoldható.

@@ -188,6 +188,11 @@ communications, and good reputation.
 (2) A search or a measure of surveillance may be authorized only by law and, where
 this Constitution or law so requires, by judicial order.
 
+(3) A public authority may covertly monitor a home or secretly access the
+contents of private communications only under a prior, reasoned court order for
+a specified period. Anyone may ask a court to examine whether they were unlawfully subjected
+to such surveillance.
+
 
 ### Article 12 — Protection of personal data
 
@@ -375,8 +380,9 @@ freely chosen representatives, including through referendum.
 authorities and to receive a reasoned reply within a reasonable time.
 
 (2) Every person has the right to have their affairs handled by public authorities
-impartially, fairly, and within a reasonable time. Authorities give reasons for
-their decisions.
+impartially, fairly, and within a reasonable time. Before making an individual administrative
+decision adverse to a person, the authority gives that person an opportunity to
+be heard. Authorities give reasons for their decisions.
 
 (3) The State compensates damage unlawfully caused in the exercise of public
 authority, as set out in law.
@@ -803,6 +809,11 @@ procedure set.
 (3) The National Assembly shall ensure that the effects of laws and of public
 spending are evaluated. The State Audit Office assists it, and the evaluations
 are public.
+
+(4) A standing committee of the National Assembly oversees all intelligence
+activities conducted on behalf of the State. The law defines the powers of the
+bodies conducting them. The committee has access to the information it needs
+for oversight, including classified information, which it shall protect.
 
 
 ### Article 47 — Dissolution and end of term
@@ -1244,7 +1255,7 @@ opinion is published with the decision.
 ### Article 71 — Principle of local self-government
 
 (1) Local communities have the right of local self-government. They administer
-their affairs through elected councils, within the framework of law.
+their affairs through elected councils or directly, within the framework of law.
 
 (2) Public responsibilities are exercised, so far as practicable, by the level
 of government closest to the citizen at which they can be discharged
@@ -1259,12 +1270,16 @@ referendum, as set out in law.
 (1) Hungary is divided into municipalities and counties. The municipality is the
 basic unit of local self-government; it may comprise one settlement or several.
 
-(2) Each local community has a representative body elected by universal, equal,
-direct, and secret suffrage. The representative body is elected for a term of
-five years.
+(2) A local community has an elected council or, in a small municipality, an
+assembly open to every local voter. The council is elected for five years by
+universal, equal, direct and secret suffrage. Where law permits, local voters may
+decide by referendum that the assembly will take the council’s place when its
+term ends.
 
-(3) Each local community has a mayor or a president of the council, elected as
-set out in law.
+(3) Each local community has a mayor or a council president. Law governs their
+election. Where law permits, a municipality may select its mayor by lot instead
+of election and may entrust particular decisions to residents selected by lot.
+Those selected by lot are accountable to the council or assembly of local voters.
 
 (4) The capital, Budapest, is a municipality that also performs the functions of
 a county. Its division into districts is set out in law.
@@ -1287,15 +1302,22 @@ law.
 
 ### Article 74 — Local finances and supervision
 
-(1) Local governments dispose of their own revenues. They receive transfers from
-the central budget sufficient, as determined under criteria set out in law, for
-the performance of their tasks.
+(1) Local governments dispose of their own revenues. Within statutory limits,
+they may levy local taxes and set their rates. They receive transfers from the
+central budget sufficient, under criteria set out in law, to perform their tasks.
 
 (2) Where a law confers a new task on local governments, it shall provide the
 resources required to perform it.
 
 (3) State supervision of local governments is limited to the verification of
-legality. It may not impede their initiative or freedom of action.
+legality. It may not impede their initiative or freedom of action. Local
+governments may seek judicial protection of their right to self-government.
+
+(4) Local governments cover operating expenditure from current revenues over a
+period of years. A local government with persistent operating deficits or unable
+to pay its debts shall adopt and implement a public recovery plan that maintains
+mandatory public services. The State may assume local debt or provide exceptional
+aid for its repayment only under such a plan.
 
 
 ## Part XI — Elections and Direct Democracy
@@ -1368,8 +1390,9 @@ months and shall reply with reasons.
 transparency, and sustainability. Every body managing public funds or public
 property shall account publicly for its management.
 
-(2) Taxes may be imposed only by law. Under the law, every person contributes to
-public expenditure according to ability.
+(2) Taxes may be imposed only by law or, for local taxes, by local ordinance
+within statutory limits. Under the law, every person contributes to public
+expenditure according to ability.
 
 (3) A law that creates or increases a public expenditure shall identify the
 resources to meet it, as verified under the procedure set out in law.
@@ -1382,6 +1405,10 @@ execution.
 
 (2) The National Assembly adopts the state budget and approves the final
 accounts by law. Detailed rules are set out in law.
+
+(3) An independent body assesses the forecasts underlying the draft budget and
+publishes its findings in time for parliamentary debate. The National Assembly
+may vote even if the body disagrees or its report is late.
 
 
 ### Article 81 — Public debt
@@ -1409,9 +1436,12 @@ of the National Assembly.
 
 (1) The State Audit Office is the National Assembly's highest authority for
 auditing public finances. It audits the execution of the state budget and the
-management of public funds and national assets.
+management of public funds and national assets. It examines whether publicly
+funded programmes achieve their aims and at what cost.
 
-(2) The Office reports to the National Assembly. Its reports are public.
+(2) The Office sets its audit priorities independently. Bodies subject to audit
+shall give it the information it needs to carry out its duties. It reports to
+the National Assembly and publishes its reports.
 
 (3) The president of the State Audit Office is elected by a majority of
 two-thirds of all the members of the National Assembly, as provided in
@@ -1487,6 +1517,10 @@ first by the nominating body is deemed elected.
 
 (7) A term may not be extended. Before it expires, the holder may be removed
 only for incapacity or serious misconduct, established by a court.
+
+(8) A change in the retirement age may not shorten a fixed term already under
+way in an independent public office. The same rule applies to a reorganisation
+if the functions of the office continue.
 
 
 ## Part XIV — National Defence and Emergency Powers

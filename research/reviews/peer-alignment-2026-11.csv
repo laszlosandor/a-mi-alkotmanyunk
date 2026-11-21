@@ -92,7 +92,7 @@ milserv,yn,milserv,25,0.716,1,0.688,1,,36(3),
 work,yn,work,26,0.072,0,0.0,0,1,,
 jury,yn,jury,23,0.35,0,0.338,1,,2(4),CCP v509 counts a mention of jury service without a civil/criminal distinction as yes. Law may provide for selection by lot; jury trials are not required.
 vicright,yn,vicright,25,0.16,0,0.0,0,0,,
-evidence,yn,evidence,25,0.557,1,0.65,1,0,11(2),"searches and surveillance only by law and, where required, by judicial order"
+evidence,yn,evidence,25,0.557,1,0.65,1,0,11(2)-(3),legal basis for searches and surveillance; covert monitoring of homes and covert access to private communications content require a court order
 prerel,yn,prerel,25,0.271,0,0.191,0,0,,
 habcorp,yn,habcorp,26,0.92,1,0.897,1,1,10(3),
 wolaw,yn,wolaw,26,0.773,1,0.793,1,0,21(1),

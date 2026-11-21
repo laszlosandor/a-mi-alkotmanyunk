@@ -64,6 +64,9 @@ scaffolding first; do not improvise.
   read covered all 102 units. See the dated consistency and site audits and the
   November 19 decisions on sortition, local laws, boundaries and treaties. The
   updated comparison gives 67.4% weighted agreement on 336 items.
+- **November 20 discussion text:** Articles 11, 23, 46, 71, 72, 74, 79, 80, 83 and
+  86 revise administrative and independent oversight, local powers and finances.
+  See the November 20 DECISIONS entry and the dated consistency and oversight reviews.
 - **Hungarian:** complete, with hu-vN statuses. Offices and "állam" are
   lower-case (owner decision 2026-11-10; STYLE-HU §4). Exact paired source/body
   versions are tracked in `research/bilingual-revisions.json`; draft labels are
@@ -75,8 +78,8 @@ scaffolding first; do not improvise.
   page, a quiet full text with one "Részletek" link per article, article pages
   with "Lásd még", the HU/EN text switch and suggestion buttons, article
   references linked at build time, auxiliary pages rendered from `tartalom/`.
-  Until the repository is connected to the Worker in the dashboard, a push does
-  not deploy: see `site/README.md`. Follow `site/ARCHITECTURE.md`,
+  Workers Builds is connected to `main`. Verify its commit-specific GitHub check
+  and the live site after a push (see `site/README.md`). Follow `site/ARCHITECTURE.md`,
   `site/DESIGN-SYSTEM.md` and `site/README.md`, and use modern-web-guidance
   before HTML/CSS/client-side changes. Stable Hungarian slugs live in
   `site/src/lib/slugs-hu.json`; never rewrite them. `www` redirects to the apex.

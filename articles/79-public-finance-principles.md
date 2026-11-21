@@ -23,7 +23,7 @@ primary_sources:
     why: "taxes and fees are levied by law or on the basis of a law"
   - country: ES
     article: "31, 133"
-    why: "everyone contributes according to economic capacity; taxes are established only by law"
+    why: "contributions reflect economic capacity; local authorities may establish and levy taxes under the Constitution and laws"
   - country: IT
     article: "53"
     why: "everyone contributes to public expenditure according to capacity"
@@ -34,7 +34,7 @@ hungarian_baseline_used: full
 durability: tax legality universal; ability-to-pay 25% EUw understated (HU=96 is that framing); funding-identification spreading (IT/HR/RO/LV) (topic 13)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 79 — Principles of public finance
@@ -43,8 +43,9 @@ status: draft-v3
 transparency, and sustainability. Every body managing public funds or public
 property shall account publicly for its management.
 
-(2) Taxes may be imposed only by law. Under the law, every person contributes to
-public expenditure according to ability.
+(2) Taxes may be imposed only by law or, for local taxes, by local ordinance
+within statutory limits. Under the law, every person contributes to public
+expenditure according to ability.
 
 (3) A law that creates or increases a public expenditure shall identify the
 resources to meet it, as verified under the procedure set out in law.

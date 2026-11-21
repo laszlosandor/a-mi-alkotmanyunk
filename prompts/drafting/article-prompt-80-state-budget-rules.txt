@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 80: The state budget** of the proposed Hungarian constitution.
 
-This article belongs to Part XII — Public Finances. Current file status: **draft-v1**
+This article belongs to Part XII — Public Finances. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -35,18 +35,19 @@ This article belongs to Part XII — Public Finances. Current file status: **dra
 ### Primary source constitutions (per SKELETON.md)
 
 - DE, Article 110, 114: detailed but flexible budget framework
-- PL, Article 219-225: clear annual budget cycle
+- PL, Article 219, 222, 226: the annual budget statute; the submission deadline; the report on implementation and its approval
+- IT, Article 81: each year the Houses pass a law approving the budget and the accounts submitted by the Government
+- IT, Article Constitutional Law 1/2012, Article 5(1)(f): independent analysis of public finances for Parliament, implemented by the Parliamentary Budget Office
 
 ### Hungarian baseline use
 
-Hungarian constitutional tradition has a workable provision
-on this topic. Adapt and modernize rather than starting from
-scratch. The baseline file documents what to keep and what
-to discard.
+Hungarian tradition partially informs this article. Take
+what is workable from the baseline; supplement with the
+primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The Government prepares the draft state budget and the final accounts. The National Assembly adopts the state budget and approves the final accounts by law. Detailed rules are set out in law.
+> (1) The Government prepares the draft state budget and the final accounts of its execution. (2) The National Assembly adopts the state budget and approves the final accounts by law. Detailed rules are set out in law. (3) An independent body assesses the forecasts underlying the draft budget and publishes its findings in time for parliamentary debate. The National Assembly may vote even if the body disagrees or its report is late.
 
 ### Drafting instructions
 
@@ -63,13 +64,19 @@ primary_sources:
     article: 110, 114
     why: detailed but flexible budget framework
   - country: PL
-    article: 219-225
-    why: clear annual budget cycle
-hungarian_baseline_used: full
+    article: 219, 222, 226
+    why: the annual budget statute; the submission deadline; the report on implementation and its approval
+  - country: IT
+    article: 81
+    why: each year the Houses pass a law approving the budget and the accounts submitted by the Government
+  - country: IT
+    article: Constitutional Law 1/2012, Article 5(1)(f)
+    why: independent analysis of public finances for Parliament, implemented by the Parliamentary Budget Office
+hungarian_baseline_used: partial
 durability: special budget process 92% EUw; mechanics ordinary law per the A1 downgrade (topic 13)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 

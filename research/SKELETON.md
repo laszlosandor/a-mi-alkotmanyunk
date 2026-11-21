@@ -334,12 +334,18 @@ part: II — Fundamental Rights and Freedoms
 topics: [fundamental-rights-and-freedoms]
 primary_sources:
   - country: DE
-    article: 10, 13
-    why: secrecy of correspondence; inviolability of the home
+    article: "10, 13"
+    why: "secrecy of correspondence; judicial orders for technical surveillance of a home, with exceptions defined in Article 13"
   - country: FI
-    article: 10
-    why: integrated treatment of privacy, communications, and the home
-hungarian_baseline: yes
+    article: "10"
+    why: "integrated treatment of privacy, communications, and the home"
+  - country: SI
+    article: "35, 36, 37"
+    why: "privacy and inviolability of dwellings; communications privacy may be limited for a specified time on a court order"
+  - country: IT
+    article: "15"
+    why: "restrictions on confidential communications require a reasoned act of the judicial authority"
+hungarian_baseline: partial
 length: medium
 cross_refs_out: []
 cross_refs_in: []
@@ -348,7 +354,10 @@ cross_refs_in: []
 (1) Every person has the right to respect for private and family life, home,
 communications, and good reputation. (2) A search or a measure of surveillance
 may be authorized only by law and, where this Constitution or law so requires,
-by judicial order.
+by judicial order. (3) A public authority may covertly monitor a home or
+secretly access the contents of private communications only under a prior,
+reasoned court order for a specified period. Anyone may ask a court to examine
+whether they were unlawfully subjected to such surveillance.
 
 ```yaml
 id: 12
@@ -661,11 +670,20 @@ part: II — Fundamental Rights and Freedoms
 topics: [fundamental-rights-and-freedoms, ombudsman-and-oversight-bodies]
 primary_sources:
   - country: DE
-    article: 17
-    why: classic right of petition
+    article: "17"
+    why: "classic right of petition"
   - country: EU CFR
-    article: 41
-    why: modern right to good administration
+    article: "41"
+    why: "prior hearing before an adverse individual measure; reasoned decisions and compensation in Union administration"
+  - country: GR
+    article: "20(2)"
+    why: "prior hearing before administrative action adverse to a person’s rights or interests"
+  - country: ES
+    article: "105(c)"
+    why: "administrative procedures safeguard a hearing for interested parties where appropriate"
+  - country: FI
+    article: "21, 118"
+    why: "a hearing and a reasoned decision among the legal safeguards; compensation for unlawful acts of officials"
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
@@ -675,9 +693,11 @@ cross_refs_in: []
 (1) Every person has the right to address petitions or complaints to public
 authorities and to receive a reasoned reply within a reasonable time. (2) Every
 person has the right to have their affairs handled by public authorities
-impartially, fairly, and within a reasonable time. Authorities give reasons for
-their decisions. (3) The State compensates damage unlawfully caused in the
-exercise of public authority, as set out in law.
+impartially, fairly, and within a reasonable time. Before making an individual
+administrative decision adverse to a person, the authority gives that person an
+opportunity to be heard. Authorities give reasons for their decisions. (3) The
+State compensates damage unlawfully caused in the exercise of public authority,
+as set out in law.
 
 ```yaml
 id: 24
@@ -1335,11 +1355,29 @@ part: V — The National Assembly
 topics: [the-legislature, the-executive, structure-of-government-separation-of-powers]
 primary_sources:
   - country: DE
-    article: 43, 67, 68
-    why: questioning, no-confidence, confidence vote
-  - country: ES
-    article: 108-114
-    why: well-organized accountability mechanisms
+    article: "43, 67, 68"
+    why: "questioning, no-confidence, confidence vote"
+  - country: DE
+    article: "91d"
+    why: "comparative studies of administrative performance, published"
+  - country: CH
+    article: "170"
+    why: "federal measures are evaluated with regard to their effectiveness"
+  - country: FR
+    article: "24, 47-2"
+    why: "Parliament evaluates public policies; the Court of Accounts assists Parliament in that evaluation"
+  - country: AT
+    article: "52"
+    why: "the National Council examines the conduct of the Government and questions its members"
+  - country: DE
+    article: "45d"
+    why: "a parliamentary panel oversees federal intelligence activities"
+  - country: RO
+    article: "65(2)(h)"
+    why: "the chambers oversee the activities of the intelligence services"
+  - country: PT
+    article: "164(q)"
+    why: "Parliament sets the legal framework for the intelligence system and state secrecy"
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
@@ -1351,7 +1389,11 @@ Members of the National Assembly may address questions and interpellations to
 the Government and to its members, who shall reply within the time the rules of
 procedure set. (3) The National Assembly shall ensure that the effects of laws
 and of public spending are evaluated. The State Audit Office assists it, and the
-evaluations are public.
+evaluations are public. (4) A standing committee of the National Assembly
+oversees all intelligence activities conducted on behalf of the State. The law
+defines the powers of the bodies conducting them. The committee has access to
+the information it needs for oversight, including classified information, which
+it shall protect.
 
 ```yaml
 id: 47
@@ -2061,14 +2103,14 @@ part: X — Local Self-Government
 topics: [local-government]
 primary_sources:
   - country: DE
-    article: 28(2)
-    why: municipal self-government as constitutional guarantee
+    article: "28"
+    why: "municipal self-government through elected representatives or an assembly of local voters"
   - country: ES
-    article: 137, 140
-    why: territorial self-government plus autonomy
+    article: "137, 140"
+    why: "territorial self-government plus autonomy"
   - country: IT
-    article: 118
-    why: subsidiarity as the principle of competence assignment
+    article: "118"
+    why: "subsidiarity as the principle of competence assignment"
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
@@ -2076,11 +2118,11 @@ cross_refs_in: []
 ```
 
 (1) Local communities have the right of local self-government. They administer
-their affairs through elected councils, within the framework of law. (2) Public
-responsibilities are exercised, so far as practicable, by the level of
-government closest to the citizen at which they can be discharged effectively.
-(3) The voters of a local community may decide local public affairs by local
-referendum, as set out in law.
+their affairs through elected councils or directly, within the framework of law.
+(2) Public responsibilities are exercised, so far as practicable, by the level
+of government closest to the citizen at which they can be discharged
+effectively. (3) The voters of a local community may decide local public affairs
+by local referendum, as set out in law.
 
 ```yaml
 id: 72
@@ -2090,15 +2132,25 @@ part: X — Local Self-Government
 topics: [local-government]
 primary_sources:
   - country: PL
-    article: 164-165
-    why: tiered local government with elected councils
+    article: "164, 169"
+    why: "tiered local government with elected councils"
   - country: PT
-    article: 235-243
-    why: detailed but flexible local structure
+    article: "239, 245"
+    why: "elected assembly and accountable executive; all registered electors may meet in place of the assembly in a very small parish"
+  - country: DE
+    article: "28(1)"
+    why: "a municipal assembly of voters may take the place of an elected council"
+  - country: ECLSG
+    article: "3(2)"
+    why: "elected councils, accountable executive organs and direct citizen participation"
+    url: "https://njt.jog.gov.hu/jogszabaly/1997-15-00-00"
   - country: AT
-    article: 108
-    why: capital with combined municipal and county-tier functions (Vienna model)
-hungarian_baseline: yes
+    article: "108"
+    why: "capital with combined municipal and county-tier functions (Vienna model)"
+  - country: AT
+    article: "117"
+    why: "the municipal council is elected by equal, direct, personal, free and secret proportional suffrage; the mayor"
+hungarian_baseline: partial
 length: medium
 cross_refs_out: []
 cross_refs_in: []
@@ -2106,12 +2158,17 @@ cross_refs_in: []
 
 (1) Hungary is divided into municipalities and counties. The municipality is the
 basic unit of local self-government; it may comprise one settlement or several.
-(2) Each local community has a representative body elected by universal, equal,
-direct, and secret suffrage. The representative body is elected for a term of
-five years. (3) Each local community has a mayor or a president of the council,
-elected as set out in law. (4) The capital, Budapest, is a municipality that
-also performs the functions of a county. Its division into districts is set out
-in law.
+(2) A local community has an elected council or, in a small municipality, an
+assembly open to every local voter. The council is elected for five years by
+universal, equal, direct and secret suffrage. Where law permits, local voters
+may decide by referendum that the assembly will take the council’s place when
+its term ends. (3) Each local community has a mayor or a council president. Law
+governs their election. Where law permits, a municipality may select its mayor
+by lot instead of election and may entrust particular decisions to residents
+selected by lot. Those selected by lot are accountable to the council or
+assembly of local voters. (4) The capital, Budapest, is a municipality that also
+performs the functions of a county. Its division into districts is set out in
+law.
 
 ```yaml
 id: 73
@@ -2154,24 +2211,46 @@ part: X — Local Self-Government
 topics: [local-government, public-finances-and-fiscal-rules]
 primary_sources:
   - country: PL
-    article: 167-168
-    why: adequate revenues and equalization
+    article: "165, 167-168"
+    why: "judicial protection of local self-government, revenue adequate to tasks, and power to set local taxes within statutory limits"
+  - country: ECLSG
+    article: "9(3), 11"
+    why: "a local share of revenues from charges or taxes with local rate discretion; judicial protection of local autonomy"
+    url: "https://njt.jog.gov.hu/jogszabaly/1997-15-00-00"
+  - country: IT
+    article: "119"
+    why: "local tax autonomy, balanced budgets and limits on borrowing and State guarantees"
+  - country: FI
+    article: "Local Government Act 410/2015, section 110"
+    why: "the municipal financial plan identifies measures to cover accumulated deficits over several years"
+    url: "https://www.finlex.fi/en/legislation/2015/410"
+  - country: HU
+    article: "32(1)(h) (2011 Fundamental Law)"
+    why: "local governments decide the types and rates of local taxes within statutory limits"
   - country: PT
-    article: 238-242
-    why: local resources plus state supervision limited to legality
+    article: "238, 242"
+    why: "local resources plus state supervision limited to legality"
   - country: GR
-    article: 102
-    why: supervision consists exclusively in review of legality and may not impede initiative
+    article: "102"
+    why: "supervision consists exclusively in review of legality and may not impede initiative"
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
 cross_refs_in: []
 ```
 
-Local governments dispose of their own revenues and receive transfers from
-the central budget sufficient, as determined under criteria set out in law,
-to perform their tasks. State supervision of local governments is limited to
-verification of legality.
+(1) Local governments dispose of their own revenues. Within statutory limits,
+they may levy local taxes and set their rates. They receive transfers from the
+central budget sufficient, under criteria set out in law, to perform their
+tasks. (2) Where a law confers a new task on local governments, it shall provide
+the resources required to perform it. (3) State supervision of local governments
+is limited to the verification of legality. It may not impede their initiative
+or freedom of action. Local governments may seek judicial protection of their
+right to self-government. (4) Local governments cover operating expenditure from
+current revenues over a period of years. A local government with persistent
+operating deficits or unable to pay its debts shall adopt and implement a public
+recovery plan that maintains mandatory public services. The State may assume
+local debt or provide exceptional aid for its repayment only under such a plan.
 
 ---
 
@@ -2315,26 +2394,30 @@ part: XII — Public Finances
 topics: [public-finances-and-fiscal-rules]
 primary_sources:
   - country: DE
-    article: 109
-    why: principles of budgetary autonomy plus stability obligations
-  - country: PT
-    article: 105-107
-    why: principles of taxation and budget
+    article: "109"
+    why: "principles of budgetary autonomy plus stability obligations"
   - country: IT
-    article: 81
-    why: a law creating new expenditure shall identify the resources to cover it
+    article: "81"
+    why: "a law creating new expenditure shall identify the resources to cover it"
+  - country: ES
+    article: "31, 133"
+    why: "contributions reflect economic capacity; local authorities may establish and levy taxes under the Constitution and laws"
+  - country: IT
+    article: "53"
+    why: "everyone contributes to public expenditure according to capacity"
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
 cross_refs_in: []
 ```
 
-Public revenues and expenditures rest on principles of legality, equity,
+(1) Public revenues and expenditures rest on the principles of legality, equity,
 transparency, and sustainability. Every body managing public funds or public
-property shall account publicly for its management. The principles of taxation
-are set by law, under which every person contributes according to ability. A
-law that creates or increases a public expenditure shall identify the resources
-to meet it, as verified under the procedure set out in law.
+property shall account publicly for its management. (2) Taxes may be imposed
+only by law or, for local taxes, by local ordinance within statutory limits.
+Under the law, every person contributes to public expenditure according to
+ability. (3) A law that creates or increases a public expenditure shall identify
+the resources to meet it, as verified under the procedure set out in law.
 
 ```yaml
 id: 80
@@ -2344,20 +2427,30 @@ part: XII — Public Finances
 topics: [public-finances-and-fiscal-rules]
 primary_sources:
   - country: DE
-    article: 110, 114
-    why: detailed but flexible budget framework
+    article: "110, 114"
+    why: "detailed but flexible budget framework"
   - country: PL
-    article: 219-225
-    why: clear annual budget cycle
-hungarian_baseline: yes
+    article: "219, 222, 226"
+    why: "the annual budget statute; the submission deadline; the report on implementation and its approval"
+  - country: IT
+    article: "81"
+    why: "each year the Houses pass a law approving the budget and the accounts submitted by the Government"
+  - country: IT
+    article: "Constitutional Law 1/2012, Article 5(1)(f)"
+    why: "independent analysis of public finances for Parliament, implemented by the Parliamentary Budget Office"
+    url: "https://en.camera.it/application/xmanager/projects/camera_eng/file/Costituzione_della_Repubblica_Italiana_INGLESE_intero_30_novembre_2022.pdf"
+hungarian_baseline: partial
 length: medium
 cross_refs_out: []
 cross_refs_in: []
 ```
 
-The Government prepares the draft state budget and the final accounts.
-The National Assembly adopts the state budget and approves the final accounts
-by law. Detailed rules are set out in law.
+(1) The Government prepares the draft state budget and the final accounts of its
+execution. (2) The National Assembly adopts the state budget and approves the
+final accounts by law. Detailed rules are set out in law. (3) An independent
+body assesses the forecasts underlying the draft budget and publishes its
+findings in time for parliamentary debate. The National Assembly may vote even
+if the body disagrees or its report is late.
 
 ```yaml
 id: 81
@@ -2427,18 +2520,24 @@ title: The State Audit Office
 part: XII — Public Finances
 topics: [public-finances-and-fiscal-rules, ombudsman-and-oversight-bodies]
 primary_sources:
-  - country: AT
-    article: 122
-    why: Rechnungshof — parliamentary election of a non-renewable presidency
   - country: RO
-    article: 140
-    why: nine-year non-renewable terms with judge-equivalent independence
+    article: "140"
+    why: "nine-year non-renewable terms with judge-equivalent independence"
   - country: DE
-    article: 114
-    why: independent audit of federal finances; members enjoy judicial independence
-  - country: PL
-    article: 202-207
-    why: Supreme Audit Office with clear mandate
+    article: "114"
+    why: "the Court examines how efficiently public finances are administered; its members enjoy judicial independence"
+  - country: FI
+    article: "90"
+    why: "the independent audit office may obtain the information it needs from the bodies subject to its oversight"
+  - country: SE
+    article: "IG 13:7-8"
+    why: "independent choice of audit subjects, methods and conclusions"
+  - country: HU
+    article: "43 (2011 Fundamental Law)"
+    why: "the audit criteria include lawfulness, expediency and efficiency; the president is elected by two-thirds for twelve years"
+  - country: FR
+    article: "47-2"
+    why: "the Court of Accounts assists Parliament with public policy evaluation and publishes reports"
 hungarian_baseline: yes
 length: short
 cross_refs_out: [86]
@@ -2447,9 +2546,12 @@ cross_refs_in: []
 
 (1) The State Audit Office is the National Assembly's highest authority for
 auditing public finances. It audits the execution of the state budget and the
-management of public funds and national assets. (2) The Office reports to the
-National Assembly. Its reports are public. (3) The president of the State Audit
-Office is elected by a majority of two-thirds of all the members of the National
+management of public funds and national assets. It examines whether publicly
+funded programmes achieve their aims and at what cost. (2) The Office sets its
+audit priorities independently. Bodies subject to audit shall give it the
+information it needs to carry out its duties. It reports to the National
+Assembly and publishes its reports. (3) The president of the State Audit Office
+is elected by a majority of two-thirds of all the members of the National
 Assembly, as provided in Article 86. The president's term is nine years and may
 not be renewed. (4) The president and auditors of the State Audit Office enjoy
 the independence of judges in the performance of their duties.
@@ -2520,6 +2622,23 @@ primary_sources:
   - country: PT
     article: "39"
     why: "independent media-regulation model; extension to other regulatory fields and the draft composition rule are adaptations"
+  - country: DE
+    article: "93(2)–(3) (as amended 2024)"
+    why: "if one electoral body fails to elect a judge in time the other may; judges stay in office until a successor is appointed; the draft adapts both to a single chamber"
+    url: "https://www.gesetze-im-internet.de/gg/art_93.html"
+  - country: GR
+    article: "101A"
+    why: "independent authorities with fixed tenure and personal and functional independence, chosen by a parliamentary supermajority"
+  - country: HU
+    article: "23 (2011 Fundamental Law)"
+    why: "autonomous regulatory organs are established by cardinal Act"
+  - country: MT
+    article: "118, 119"
+    why: "a Broadcasting Authority whose members are independent of direction"
+  - country: MU
+    article: "93(6), (8)"
+    why: "a changed retirement age cannot displace the serving heads of electoral administration, prosecution, police or audit without their consent"
+    url: "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/constitution.pdf"
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
@@ -2546,7 +2665,9 @@ If the National Assembly elects no successor within six months after the term
 expires or an earlier vacancy arises, the candidate ranked first by the
 nominating body is deemed elected. (7) A term may not be extended. Before it
 expires, the holder may be removed only for incapacity or serious misconduct,
-established by a court.
+established by a court. (8) A change in the retirement age may not shorten a
+fixed term already under way in an independent public office. The same rule
+applies to a reorganisation if the functions of the office continue.
 
 ---
 

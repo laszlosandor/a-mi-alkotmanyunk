@@ -119,10 +119,14 @@ reviews in `research/reviews/`.
 
 All 102 bilingual units received a line-by-line reading. The [consistency review](reviews/consistency-2026-11-19.md) and [reference audit](reviews/cross-refs-2026-11-19.md) cover the resulting changes. The revised discussion text includes the selection-by-lot option, population per seat, municipal targeting, treaty procedures and clearer rights language. The [CCP comparison](reviews/peer-alignment-2026-11.md) gives 67.4% weighted agreement on 336 items. The [reader audit](reviews/site-audit-2026-11-19.md) records mobile and desktop checks, article payloads and scope.
 
+## November 20 discussion text
+
+Ten paired articles revise prior hearings, covert surveillance, parliamentary oversight, local self-government, public finance and independent tenure. The [round review](reviews/consistency-2026-11-20.md) records the length comparison, the search for omissions and the municipal choices. The [oversight review](reviews/oversight-2026-11-20.md) distinguishes forecast scrutiny, programme evaluation and executive research. Article numbers and public URLs remain stable.
+
 ## Next actions
 
 1. **Owner and legal review.** Collect further article-specific comments from Hungarian readers. Independent native constitutional-law proofreading is pending.
-2. **Automatic deployment.** The site Worker accepts manual deployments with Wrangler. Its Builds API returned HTTP 403 for the available Wrangler identity. The Worker settings page requires an authenticated dashboard session to complete the Git connection. See `site/README.md`.
+2. **Automatic deployment.** The site Worker is connected to GitHub. Verify its own Workers Builds check against the pushed commit and spot-check the apex and the proposal form. See `site/README.md`.
 3. **Sources, later.** Add Luxembourg's 2023 text and Malta's post-2020 text to
    the corpus when Constitute carries them; order each article's entries by
    closeness (they are still in historical order, oldest first).

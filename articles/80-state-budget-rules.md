@@ -25,11 +25,15 @@ primary_sources:
     article: "118 (2023 text)"
     why: "annual budget and accounts; unity and universality of the budget"
     url: "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701"
-hungarian_baseline_used: full
+  - country: IT
+    article: "Constitutional Law 1/2012, Article 5(1)(f)"
+    why: "independent analysis of public finances for Parliament, implemented by the Parliamentary Budget Office"
+    url: "https://en.camera.it/application/xmanager/projects/camera_eng/file/Costituzione_della_Repubblica_Italiana_INGLESE_intero_30_novembre_2022.pdf"
+hungarian_baseline_used: partial
 durability: special budget process 92% EUw; mechanics ordinary law per the A1 downgrade (topic 13)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 80 — The state budget
@@ -39,3 +43,7 @@ execution.
 
 (2) The National Assembly adopts the state budget and approves the final
 accounts by law. Detailed rules are set out in law.
+
+(3) An independent body assesses the forecasts underlying the draft budget and
+publishes its findings in time for parliamentary debate. The National Assembly
+may vote even if the body disagrees or its report is late.

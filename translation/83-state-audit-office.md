@@ -11,7 +11,7 @@ primary_sources:
     why: "nine-year non-renewable terms with judge-equivalent independence"
   - country: DE
     article: "114"
-    why: "independent audit of federal finances; members enjoy judicial independence"
+    why: "the Court examines how efficiently public finances are administered; its members enjoy judicial independence"
   - country: PL
     article: "202-207"
     why: "Supreme Audit Office with clear mandate"
@@ -26,32 +26,39 @@ primary_sources:
     why: "auditors elected by the Folketing examine the annual public accounts"
   - country: FI
     article: "90"
-    why: "an independent National Audit Office in connection with Parliament"
+    why: "the independent audit office may obtain the information it needs from the bodies subject to its oversight"
   - country: SE
     article: "IG 13:7-8"
-    why: "the National Audit Office audits State activities; Auditors General elected by the Riksdag decide independently"
+    why: "independent choice of audit subjects, methods and conclusions"
   - country: SI
     article: "150, 151"
     why: "the Court of Audit is the highest body for supervising state accounts and is independent; its members are appointed by the Assembly"
   - country: HU
     article: "43 (2011 Fundamental Law)"
-    why: "the President of the State Audit Office is elected by two-thirds for twelve years"
+    why: "the audit criteria include lawfulness, expediency and efficiency; the president is elected by two-thirds for twelve years"
+  - country: FR
+    article: "47-2"
+    why: "the Court of Accounts assists Parliament with public policy evaluation and publishes reports"
 hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
 references_articles: [86]
 referenced_by_articles: []
-status: draft-v6
-translated_from: draft-v6
-translation_status: hu-v5
+status: draft-v7
+translated_from: draft-v7
+translation_status: hu-v6
 ---
 
 ## 83. cikk — Az Állami Számvevőszék
 
 (1) Az Állami Számvevőszék az Országgyűlés legfőbb pénzügyi ellenőrző szerve.
 Ellenőrzi az állami költségvetés végrehajtását, valamint a közpénzekkel és a
-nemzeti vagyonnal való gazdálkodást.
+nemzeti vagyonnal való gazdálkodást. Vizsgálja, hogy a közpénzből finanszírozott
+programok elérik-e céljukat, és milyen költséggel.
 
-(2) A Számvevőszék az Országgyűlésnek számol be. Jelentései nyilvánosak.
+(2) A Számvevőszék önállóan határozza meg ellenőrzési programját. Az
+ellenőrzése alá tartozó szervezetek kötelesek rendelkezésére bocsátani a
+feladatai ellátásához szükséges információkat. A Számvevőszék az
+Országgyűlésnek számol be, és jelentéseit közzéteszi.
 
 (3) Az Állami Számvevőszék elnökét az Országgyűlés az összes képviselő
 kétharmadának szavazatával, a 86. cikk szerint választja meg. Az elnök

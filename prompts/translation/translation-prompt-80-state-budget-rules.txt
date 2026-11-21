@@ -12,12 +12,12 @@ Translate **Article 80 (The state budget)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 80")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/80-state-budget-rules.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-80): translate The state budget`.
 
@@ -112,11 +112,15 @@ primary_sources:
     article: "118 (2023 text)"
     why: "annual budget and accounts; unity and universality of the budget"
     url: "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701"
-hungarian_baseline_used: full
+  - country: IT
+    article: "Constitutional Law 1/2012, Article 5(1)(f)"
+    why: "independent analysis of public finances for Parliament, implemented by the Parliamentary Budget Office"
+    url: "https://en.camera.it/application/xmanager/projects/camera_eng/file/Costituzione_della_Repubblica_Italiana_INGLESE_intero_30_novembre_2022.pdf"
+hungarian_baseline_used: partial
 durability: special budget process 92% EUw; mechanics ordinary law per the A1 downgrade (topic 13)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 80 — The state budget
@@ -126,4 +130,8 @@ execution.
 
 (2) The National Assembly adopts the state budget and approves the final
 accounts by law. Detailed rules are set out in law.
+
+(3) An independent body assesses the forecasts underlying the draft budget and
+publishes its findings in time for parliamentary debate. The National Assembly
+may vote even if the body disagrees or its report is late.
 ````

@@ -23,7 +23,7 @@ primary_sources:
     why: "taxes and fees are levied by law or on the basis of a law"
   - country: ES
     article: "31, 133"
-    why: "everyone contributes according to economic capacity; taxes are established only by law"
+    why: "contributions reflect economic capacity; local authorities may establish and levy taxes under the Constitution and laws"
   - country: IT
     article: "53"
     why: "everyone contributes to public expenditure according to capacity"
@@ -34,9 +34,9 @@ hungarian_baseline_used: full
 durability: tax legality universal; ability-to-pay 25% EUw understated (HU=96 is that framing); funding-identification spreading (IT/HR/RO/LV) (topic 13)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v3
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v4
 ---
 
 ## 79. cikk — A közpénzügyek alapelvei
@@ -46,7 +46,8 @@ translation_status: hu-v3
 köztulajdonnal gazdálkodó minden szervezet köteles a nyilvánosság előtt
 elszámolni gazdálkodásával.
 
-(2) Adó csak törvényben vethető ki. A törvény alapján a közkiadásokhoz
+(2) Adót törvényben lehet megállapítani, helyi adót pedig törvényi keretek
+között önkormányzati rendeletben is. A törvény alapján a közkiadásokhoz
 mindenki teherbíró képessége szerint járul hozzá.
 
 (3) A közkiadást létrehozó vagy növelő törvény megjelöli a fedezetéül

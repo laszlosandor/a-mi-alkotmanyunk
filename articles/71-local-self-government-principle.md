@@ -4,8 +4,8 @@ title: Principle of local self-government
 part: X — Local Self-Government
 primary_sources:
   - country: DE
-    article: "28(2)"
-    why: "municipal self-government as constitutional guarantee"
+    article: "28"
+    why: "municipal self-government through elected representatives or an assembly of local voters"
   - country: ES
     article: "137, 140"
     why: "territorial self-government plus autonomy"
@@ -48,13 +48,13 @@ hungarian_baseline_used: full
 durability: local-tier recognition 100% EUw with zero peer removals ever (topic 08)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 71 — Principle of local self-government
 
 (1) Local communities have the right of local self-government. They administer
-their affairs through elected councils, within the framework of law.
+their affairs through elected councils or directly, within the framework of law.
 
 (2) Public responsibilities are exercised, so far as practicable, by the level
 of government closest to the citizen at which they can be discharged

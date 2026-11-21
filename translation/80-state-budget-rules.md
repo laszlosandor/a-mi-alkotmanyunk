@@ -25,13 +25,17 @@ primary_sources:
     article: "118 (2023 text)"
     why: "annual budget and accounts; unity and universality of the budget"
     url: "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701"
-hungarian_baseline_used: full
+  - country: IT
+    article: "Constitutional Law 1/2012, Article 5(1)(f)"
+    why: "independent analysis of public finances for Parliament, implemented by the Parliamentary Budget Office"
+    url: "https://en.camera.it/application/xmanager/projects/camera_eng/file/Costituzione_della_Repubblica_Italiana_INGLESE_intero_30_novembre_2022.pdf"
+hungarian_baseline_used: partial
 durability: special budget process 92% EUw; mechanics ordinary law per the A1 downgrade (topic 13)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 80. cikk — Az állami költségvetés
@@ -41,3 +45,8 @@ végrehajtásáról szóló zárszámadást.
 
 (2) Az Országgyűlés törvénnyel fogadja el az állami költségvetést, és hagyja
 jóvá a zárszámadást. A részletes szabályokat törvény határozza meg.
+
+(3) A költségvetési tervezet alapjául szolgáló előrejelzéseket független szerv
+értékeli. Megállapításait az országgyűlési vitához kellő időben közzéteszi.
+Az Országgyűlés akkor is szavazhat, ha a szerv kifogást emel vagy késik a
+jelentésével.

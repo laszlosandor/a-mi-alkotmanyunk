@@ -31,11 +31,15 @@ primary_sources:
   - country: HR
     article: "122"
     why: "the term of a Constitutional Court judge is extended, for at most six months, until a successor takes office"
+  - country: MU
+    article: "93(6), (8)"
+    why: "a changed retirement age cannot displace the serving heads of electoral administration, prosecution, police or audit without their consent"
+    url: "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/constitution.pdf"
 hungarian_baseline_used: partial
 durability: MEDCOM 16% EUw below-bar but durable where adopted; kept permissive with an anti-capture composition rule, deliberate (topics 14/16)
 references_articles: []
 referenced_by_articles: [43, 63, 67, 83, 84]
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 86 — Independent authorities and offices
@@ -75,3 +79,7 @@ first by the nominating body is deemed elected.
 
 (7) A term may not be extended. Before it expires, the holder may be removed
 only for incapacity or serious misconduct, established by a court.
+
+(8) A change in the retirement age may not shorten a fixed term already under
+way in an independent public office. The same rule applies to a reorganisation
+if the functions of the office continue.

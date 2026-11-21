@@ -144,3 +144,7 @@ December 2011 consolidation. [Earlier Hungarian Constitution](https://njt.jog.go
 ## Follow-up on 19 November
 
 The current register has 818 entries. The additions cover selection by lot, treaty procedure, municipal legislation and population per seat. The Belgian German-speaking Community's citizens' dialogue decree and Hungary's treaty procedure statute have separate primary-source links. The corpus lookup identifies both as legislation outside the constitutional text. The [decision record](../DECISIONS.md) explains the use and limits of these sources.
+
+## November 20 additions
+
+The updated register contains 833 source entries, of which 764 resolve in the cached constitutions. Italy’s separate budget reform law, Finland’s Municipalities Act, the European Charter of Local Self-Government and the Constitution of Mauritius are linked directly in the revised articles. The [round review](consistency-2026-11-20.md) and [oversight review](oversight-2026-11-20.md) explain how the relevant provisions were used.

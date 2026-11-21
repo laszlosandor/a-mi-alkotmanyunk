@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 79: Principles of public finance** of the proposed Hungarian constitution.
 
-This article belongs to Part XII — Public Finances. Current file status: **draft-v3**
+This article belongs to Part XII — Public Finances. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -35,8 +35,9 @@ This article belongs to Part XII — Public Finances. Current file status: **dra
 ### Primary source constitutions (per SKELETON.md)
 
 - DE, Article 109: principles of budgetary autonomy plus stability obligations
-- PT, Article 105-107: principles of taxation and budget
 - IT, Article 81: a law creating new expenditure shall identify the resources to cover it
+- ES, Article 31, 133: contributions reflect economic capacity; local authorities may establish and levy taxes under the Constitution and laws
+- IT, Article 53: everyone contributes to public expenditure according to capacity
 
 ### Hungarian baseline use
 
@@ -47,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Public revenues and expenditures rest on principles of legality, equity, transparency, and sustainability. Every body managing public funds or public property shall account publicly for its management. The principles of taxation are set by law, under which every person contributes according to ability. A law that creates or increases a public expenditure shall identify the resources to meet it, as verified under the procedure set out in law.
+> (1) Public revenues and expenditures rest on the principles of legality, equity, transparency, and sustainability. Every body managing public funds or public property shall account publicly for its management. (2) Taxes may be imposed only by law or, for local taxes, by local ordinance within statutory limits. Under the law, every person contributes to public expenditure according to ability. (3) A law that creates or increases a public expenditure shall identify the resources to meet it, as verified under the procedure set out in law.
 
 ### Drafting instructions
 
@@ -63,17 +64,20 @@ primary_sources:
   - country: DE
     article: 109
     why: principles of budgetary autonomy plus stability obligations
-  - country: PT
-    article: 105-107
-    why: principles of taxation and budget
   - country: IT
     article: 81
     why: a law creating new expenditure shall identify the resources to cover it
+  - country: ES
+    article: 31, 133
+    why: contributions reflect economic capacity; local authorities may establish and levy taxes under the Constitution and laws
+  - country: IT
+    article: 53
+    why: everyone contributes to public expenditure according to capacity
 hungarian_baseline_used: full
 durability: tax legality universal; ability-to-pay 25% EUw understated (HU=96 is that framing); funding-identification spreading (IT/HR/RO/LV) (topic 13)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

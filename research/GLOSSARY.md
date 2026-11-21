@@ -27,7 +27,7 @@ are listed under "Hungarian rendering conventions" below.
 | the Public Prosecution Service | The body exercising state prosecution authority. | az ügyészség | 64 |
 | the Prosecutor General | The head of the Public Prosecution Service. | a legfőbb ügyész | 64 |
 | the National Bank of Hungary | The central bank of the State. | a Magyar Nemzeti Bank | 82 |
-| the State Audit Office | The National Assembly’s highest authority for auditing public finances. | az Állami Számvevőszék | 83 |
+| the State Audit Office | The National Assembly’s highest authority for auditing public finances, including the cost and results of publicly funded programmes. | az Állami Számvevőszék | 83 |
 | the Commissioner for Fundamental Rights | The constitutional ombudsman. | az alapvető jogok biztosa | 84 |
 | the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 62, 63, 64 |
 | the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 76 |
@@ -41,7 +41,7 @@ are listed under "Hungarian rendering conventions" below.
 | state of exception | A state of war, state of emergency, or state of natural disaster declared under Article 88. | különleges jogrend | 88, 89, 90, 91 |
 | referendum | A direct vote of the People on a question of public importance, conducted under Article 77. | népszavazás | 77 |
 | legislative initiative | The right to introduce a draft law before the National Assembly. | törvénykezdeményezés | 78 |
-| local self-government | The right of local communities to administer their affairs through elected councils. | helyi önkormányzat | 71, 72 |
+| local self-government | The right of local communities to administer their affairs through elected councils or directly as provided by law. | helyi önkormányzat | 71, 72 |
 | Speaker of the National Assembly | The presiding officer of the National Assembly, elected by it from among its members. | az Országgyűlés elnöke | 40, 42, 49, 88 |
 | nationalities living in Hungary | Communities of Hungarian citizens identifying with a non-Hungarian national or ethnic community recognised under this Constitution and the law. | a Magyarországon élő nemzetiségek | 5, 85 |
 | municipality | The basic unit of local self-government in Hungary; it may comprise one settlement or several. | község vagy város; önkormányzata a községi vagy városi önkormányzat | 72 |

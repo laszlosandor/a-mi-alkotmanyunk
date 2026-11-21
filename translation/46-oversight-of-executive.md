@@ -36,13 +36,22 @@ primary_sources:
   - country: AT
     article: "52"
     why: "the National Council examines the conduct of the Government and questions its members"
+  - country: DE
+    article: "45d"
+    why: "a parliamentary panel oversees federal intelligence activities"
+  - country: RO
+    article: "65(2)(h)"
+    why: "the chambers oversee the activities of the intelligence services"
+  - country: PT
+    article: "164(q)"
+    why: "Parliament sets the legal framework for the intelligence system and state secrecy"
 hungarian_baseline_used: partial
 durability: government accountability cluster EU-concentrated and durable (dismissable 88%, no-confidence 80%, interpellation 80% EUw) (topics 04/05)
 references_articles: []
 referenced_by_articles: []
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v4
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v5
 ---
 
 ## 46. cikk — A végrehajtó hatalom ellenőrzése és felelőssége
@@ -56,3 +65,8 @@ válaszolnak.
 (3) Az Országgyűlés gondoskodik a törvények és a közkiadások hatásának
 értékeléséről. Ebben az Állami Számvevőszék segíti; az értékelések
 nyilvánosak.
+
+(4) Az Országgyűlés állandó bizottsága ellenőrzi az állam nevében végzett
+hírszerzési és elhárítási tevékenység egészét. Az erre jogosult szervek hatáskörét
+törvény határozza meg. A bizottság az ellenőrzéshez szükséges információkhoz
+hozzáfér, ideértve a minősített adatokat is, amelyeket köteles védeni.

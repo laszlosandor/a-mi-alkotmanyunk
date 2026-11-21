@@ -8,7 +8,13 @@ primary_sources:
     why: "classic right of petition"
   - country: EU CFR
     article: "41"
-    why: "the right to good administration; the duty to give reasons; compensation for damage caused by institutions"
+    why: "prior hearing before an adverse individual measure; reasoned decisions and compensation in Union administration"
+  - country: GR
+    article: "20(2)"
+    why: "prior hearing before administrative action adverse to a person’s rights or interests"
+  - country: ES
+    article: "105(c)"
+    why: "administrative procedures safeguard a hearing for interested parties where appropriate"
   - country: HU
     article: "XXIV (2011 Fundamental Law)"
     why: "authorities give reasons; compensation for damage unlawfully caused by authorities"
@@ -20,7 +26,7 @@ primary_sources:
     why: "compensation for damage unlawfully caused by public authority; right of petition"
   - country: FI
     article: "21, 118"
-    why: "good governance guaranteed by Act; liability and compensation for unlawful acts of officials"
+    why: "a hearing and a reasoned decision among the legal safeguards; compensation for unlawful acts of officials"
   - country: SK
     article: "27, 46"
     why: "right of petition; compensation for damage caused by an unlawful official decision"
@@ -31,9 +37,9 @@ hungarian_baseline_used: partial
 durability: PETITION 79% EUw; good administration uncoded (EU CFR 41 register) (topics 02/14)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 23. cikk — A petíciós jog és a megfelelő ügyintézéshez való jog
@@ -42,8 +48,9 @@ translation_status: hu-v4
 szervekhez, és észszerű időn belül indokolt választ kapni.
 
 (2) Mindenkinek joga van ahhoz, hogy ügyeit a közhatalmi szervek részrehajlás
-nélkül, tisztességesen és észszerű időn belül intézzék. A hatóságok döntéseiket
-megindokolják.
+nélkül, tisztességesen és észszerű időn belül intézzék. Mielőtt a hatóság az
+érintettre nézve hátrányos egyedi döntést hoz, lehetőséget ad neki arra, hogy
+nyilatkozzon. A hatóságok megindokolják döntéseiket.
 
 (3) A közhatalom gyakorlása során jogellenesen okozott kárt az állam a
 törvényben meghatározottak szerint megtéríti.

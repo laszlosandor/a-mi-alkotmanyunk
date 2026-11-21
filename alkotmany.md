@@ -192,6 +192,11 @@ kötelezettségét nem tudja teljesíteni.
 (2) Átkutatásnak vagy megfigyelésnek kizárólag törvény alapján van helye; ha
 az Alkotmány vagy törvény megköveteli, csak bírói engedéllyel rendelhető el.
 
+(3) Közhatalmi szerv magánlakást titokban csak előzetes, indokolt és
+határozott időre szóló bírói engedéllyel figyelhet meg. Ugyanez vonatkozik a
+magánközlések tartalmának titkos megismerésére. Bárki kérheti a bíróságtól annak
+vizsgálatát, hogy vele szemben folytattak-e ilyen jogellenes megfigyelést.
+
 
 ### 12. cikk — A személyes adatok védelme
 
@@ -383,8 +388,9 @@ szabadon választott képviselőik útján részt venni, ideértve a népszavaz�
 szervekhez, és észszerű időn belül indokolt választ kapni.
 
 (2) Mindenkinek joga van ahhoz, hogy ügyeit a közhatalmi szervek részrehajlás
-nélkül, tisztességesen és észszerű időn belül intézzék. A hatóságok döntéseiket
-megindokolják.
+nélkül, tisztességesen és észszerű időn belül intézzék. Mielőtt a hatóság az
+érintettre nézve hátrányos egyedi döntést hoz, lehetőséget ad neki arra, hogy
+nyilatkozzon. A hatóságok megindokolják döntéseiket.
 
 (3) A közhatalom gyakorlása során jogellenesen okozott kárt az állam a
 törvényben meghatározottak szerint megtéríti.
@@ -828,6 +834,11 @@ válaszolnak.
 (3) Az Országgyűlés gondoskodik a törvények és a közkiadások hatásának
 értékeléséről. Ebben az Állami Számvevőszék segíti; az értékelések
 nyilvánosak.
+
+(4) Az Országgyűlés állandó bizottsága ellenőrzi az állam nevében végzett
+hírszerzési és elhárítási tevékenység egészét. Az erre jogosult szervek hatáskörét
+törvény határozza meg. A bizottság az ellenőrzéshez szükséges információkhoz
+hozzáfér, ideértve a minősített adatokat is, amelyeket köteles védeni.
 
 
 ### 47. cikk — A feloszlatás és a megbízatás megszűnése
@@ -1291,7 +1302,7 @@ csatolhat. Ezt a határozattal együtt közzéteszik.
 ### 71. cikk — A helyi önkormányzás elve
 
 (1) A helyi közösségeket megilleti a helyi önkormányzás joga. Ügyeiket
-választott testületeik útján, a törvény keretei között intézik.
+a törvény keretei között választott testületeik útján vagy közvetlenül intézik.
 
 (2) A közfeladatokat lehetőség szerint az állampolgárokhoz legközelebbi
 olyan kormányzati szinten kell ellátni, ahol ez hatékonyan megoldható.
@@ -1306,12 +1317,20 @@ népszavazással is dönthetnek, a törvényben meghatározottak szerint.
 helyi önkormányzás alapegysége a községi vagy városi önkormányzat, amely egy
 vagy több településre terjedhet ki.
 
-(2) Minden helyi közösségnek általános és egyenlő választójog alapján,
-közvetlen és titkos szavazással választott képviselő-testülete van. A
-képviselő-testületet öt évre választják.
+(2) A helyi közösségnek választott képviselő-testülete van, helyette azonban
+kis lélekszámú településen a helyi választópolgárok gyűlése is működhet.
+A gyűlésen minden helyi választópolgár részt vehet. A képviselő-testületet
+általános és egyenlő választójog alapján, közvetlen és titkos szavazással,
+öt évre választják. Ha törvény megengedi, a helyi választópolgárok
+népszavazáson dönthetnek arról, hogy a testület megbízatásának lejártával a
+gyűlés lépjen a helyébe.
 
-(3) Minden helyi közösségnek törvényben meghatározott módon választott
-polgármestere vagy közgyűlési elnöke van.
+(3) Minden helyi közösségnek polgármestere vagy közgyűlési elnöke van.
+Megválasztásuk módját törvény határozza meg. Ha törvény megengedi, a települési
+önkormányzat választás helyett sorsolással jelölheti ki a polgármesterét, és
+egyes ügyekben sorsolással kijelölt helyi lakosokra bízhatja a döntést.
+A sorsolással kijelöltek a képviselő-testületnek vagy a helyi választópolgárok
+gyűlésének felelnek.
 
 (4) A főváros, Budapest önkormányzata a megye feladatait is ellátja. A főváros
 kerületi tagozódását törvény határozza meg.
@@ -1333,7 +1352,8 @@ csak a törvény céljával összefüggő tárgyilagos okból lehet különbség
 
 ### 74. cikk — A helyi önkormányzatok pénzügyei és felügyelete
 
-(1) A helyi önkormányzatok saját bevételeikkel önállóan gazdálkodnak. A központi
+(1) A helyi önkormányzatok saját bevételeikkel önállóan gazdálkodnak. Törvényi
+keretek között helyi adókat vezethetnek be és meghatározhatják azok mértékét. A központi
 költségvetésből feladataik ellátásához elegendő támogatást kapnak. A támogatás
 összegét törvényben meghatározott szempontok alapján kell megállapítani.
 
@@ -1342,7 +1362,15 @@ szükséges forrásokat is biztosítja.
 
 (3) A helyi önkormányzatok állami felügyelete a törvényesség ellenőrzésére
 korlátozódik. E felügyelet nem akadályozhatja kezdeményezésüket és cselekvési
-szabadságukat.
+szabadságukat. A helyi önkormányzatok az önkormányzáshoz való joguk
+védelmében bírósághoz fordulhatnak.
+
+(4) A helyi önkormányzatok működési kiadásaikat több év átlagában folyó
+bevételeikből fedezik. Tartós működési hiány vagy fizetésképtelenség esetén az
+önkormányzat nyilvános pénzügyi rendezési tervet fogad el és hajt végre, amely
+biztosítja a kötelező közszolgáltatások folyamatosságát. Az állam csak ilyen
+terv keretében vállalhat át önkormányzati adósságot vagy nyújthat rendkívüli
+támogatást annak törlesztésére.
 
 
 ## XI. rész — Választások és közvetlen demokrácia
@@ -1417,7 +1445,8 @@ Országgyűléshez.
 köztulajdonnal gazdálkodó minden szervezet köteles a nyilvánosság előtt
 elszámolni gazdálkodásával.
 
-(2) Adó csak törvényben vethető ki. A törvény alapján a közkiadásokhoz
+(2) Adót törvényben lehet megállapítani, helyi adót pedig törvényi keretek
+között önkormányzati rendeletben is. A törvény alapján a közkiadásokhoz
 mindenki teherbíró képessége szerint járul hozzá.
 
 (3) A közkiadást létrehozó vagy növelő törvény megjelöli a fedezetéül
@@ -1432,6 +1461,11 @@ végrehajtásáról szóló zárszámadást.
 
 (2) Az Országgyűlés törvénnyel fogadja el az állami költségvetést, és hagyja
 jóvá a zárszámadást. A részletes szabályokat törvény határozza meg.
+
+(3) A költségvetési tervezet alapjául szolgáló előrejelzéseket független szerv
+értékeli. Megállapításait az országgyűlési vitához kellő időben közzéteszi.
+Az Országgyűlés akkor is szavazhat, ha a szerv kifogást emel vagy késik a
+jelentésével.
 
 
 ### 81. cikk — Az államadósság
@@ -1465,9 +1499,13 @@ pénzügyi függetlenségének megőrzésével osztható fel.
 
 (1) Az Állami Számvevőszék az Országgyűlés legfőbb pénzügyi ellenőrző szerve.
 Ellenőrzi az állami költségvetés végrehajtását, valamint a közpénzekkel és a
-nemzeti vagyonnal való gazdálkodást.
+nemzeti vagyonnal való gazdálkodást. Vizsgálja, hogy a közpénzből finanszírozott
+programok elérik-e céljukat, és milyen költséggel.
 
-(2) A Számvevőszék az Országgyűlésnek számol be. Jelentései nyilvánosak.
+(2) A Számvevőszék önállóan határozza meg ellenőrzési programját. Az
+ellenőrzése alá tartozó szervezetek kötelesek rendelkezésére bocsátani a
+feladatai ellátásához szükséges információkat. A Számvevőszék az
+Országgyűlésnek számol be, és jelentéseit közzéteszi.
 
 (3) Az Állami Számvevőszék elnökét az Országgyűlés az összes képviselő
 kétharmadának szavazatával, a 86. cikk szerint választja meg. Az elnök
@@ -1544,6 +1582,10 @@ rangsorában első helyen álló jelöltet megválasztottnak kell tekinteni.
 (7) A megbízatás nem hosszabbítható meg. Lejárta előtt a tisztség betöltője
 csak akkor mozdítható el, ha bíróság megállapította alkalmatlanná válását vagy
 súlyos kötelességszegését.
+
+(8) Független köztisztség betöltőjének már megkezdett, határozott időre szóló
+megbízatását a nyugdíjkorhatár megváltoztatása nem rövidítheti meg. Ugyanez
+vonatkozik az átszervezésre, ha a tisztséghez tartozó feladatok fennmaradnak.
 
 
 ## XIV. rész — Honvédelem és különleges jogrend

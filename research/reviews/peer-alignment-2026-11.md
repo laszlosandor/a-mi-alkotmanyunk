@@ -214,3 +214,7 @@ provisions for which no peer text was found.
 - **Many items are answered by few peers.** The headline uses every item. The
   difference lists use only items that at least 13 peers answer.
 - **Weights rank countries.** The project’s geographic, institutional and cultural weights are documented in `research/country-weights.md`.
+
+## November 20 check
+
+The ten revised articles retain the same scored answers. Rerunning the comparison gives 67.4% on 336 items. The source note for the evidence question now identifies the judicial order in Article 11(3). The [round review](consistency-2026-11-20.md) also compares text lengths and checks safeguards that these questions do not distinguish.

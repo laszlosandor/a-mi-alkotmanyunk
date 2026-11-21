@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 11: Privacy of person, home, and communications** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -34,19 +34,20 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
 
 ### Primary source constitutions (per SKELETON.md)
 
-- DE, Article 10, 13: secrecy of correspondence; inviolability of the home
+- DE, Article 10, 13: secrecy of correspondence; judicial orders for technical surveillance of a home, with exceptions defined in Article 13
 - FI, Article 10: integrated treatment of privacy, communications, and the home
+- SI, Article 35, 36, 37: privacy and inviolability of dwellings; communications privacy may be limited for a specified time on a court order
+- IT, Article 15: restrictions on confidential communications require a reasoned act of the judicial authority
 
 ### Hungarian baseline use
 
-Hungarian constitutional tradition has a workable provision
-on this topic. Adapt and modernize rather than starting from
-scratch. The baseline file documents what to keep and what
-to discard.
+Hungarian tradition partially informs this article. Take
+what is workable from the baseline; supplement with the
+primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> (1) Every person has the right to respect for private and family life, home, communications, and good reputation. (2) A search or a measure of surveillance may be authorized only by law and, where this Constitution or law so requires, by judicial order.
+> (1) Every person has the right to respect for private and family life, home, communications, and good reputation. (2) A search or a measure of surveillance may be authorized only by law and, where this Constitution or law so requires, by judicial order. (3) A public authority may covertly monitor a home or secretly access the contents of private communications only under a prior, reasoned court order for a specified period. Anyone may ask a court to examine whether they were unlawfully subjected to such surveillance.
 
 ### Drafting instructions
 
@@ -61,15 +62,21 @@ part: II — Fundamental Rights and Freedoms
 primary_sources:
   - country: DE
     article: 10, 13
-    why: secrecy of correspondence; inviolability of the home
+    why: secrecy of correspondence; judicial orders for technical surveillance of a home, with exceptions defined in Article 13
   - country: FI
     article: 10
     why: integrated treatment of privacy, communications, and the home
-hungarian_baseline_used: full
+  - country: SI
+    article: 35, 36, 37
+    why: privacy and inviolability of dwellings; communications privacy may be limited for a specified time on a court order
+  - country: IT
+    article: 15
+    why: restrictions on confidential communications require a reasoned act of the judicial authority
+hungarian_baseline_used: partial
 durability: PRIVACY 84% EUw anchor-grade (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

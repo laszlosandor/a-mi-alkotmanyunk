@@ -31,13 +31,17 @@ primary_sources:
   - country: HR
     article: "122"
     why: "the term of a Constitutional Court judge is extended, for at most six months, until a successor takes office"
+  - country: MU
+    article: "93(6), (8)"
+    why: "a changed retirement age cannot displace the serving heads of electoral administration, prosecution, police or audit without their consent"
+    url: "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/constitution.pdf"
 hungarian_baseline_used: partial
 durability: MEDCOM 16% EUw below-bar but durable where adopted; kept permissive with an anti-capture composition rule, deliberate (topics 14/16)
 references_articles: []
 referenced_by_articles: [43, 63, 67, 83, 84]
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 86. cikk — A független hatóságok és tisztségek
@@ -78,3 +82,7 @@ rangsorában első helyen álló jelöltet megválasztottnak kell tekinteni.
 (7) A megbízatás nem hosszabbítható meg. Lejárta előtt a tisztség betöltője
 csak akkor mozdítható el, ha bíróság megállapította alkalmatlanná válását vagy
 súlyos kötelességszegését.
+
+(8) Független köztisztség betöltőjének már megkezdett, határozott időre szóló
+megbízatását a nyugdíjkorhatár megváltoztatása nem rövidítheti meg. Ugyanez
+vonatkozik az átszervezésre, ha a tisztséghez tartozó feladatok fennmaradnak.

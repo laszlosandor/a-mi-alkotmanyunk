@@ -816,6 +816,22 @@
             "source_sha256": "d358b53158af0fbc58bcfdc26119f5962a4bef393ce4d12b3d4faa84d470580a",
             "body_sha256": "d420b5d2f55d7d878e243b705cb01903289c02bff6975d044e7f5e4b9be1849d"
           }
+        },
+        {
+          "recorded_at": "2026-11-21T01:54:15+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared English and Hungarian powers, duties, exceptions, scope and paragraph structure in the November 20 revision. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/11-privacy-and-correspondence.md",
+            "source_sha256": "e5eadfc49e12713cbff475b5ecd1c64b1fdb21927c71d49999ad13a3266cc738",
+            "body_sha256": "65e55058cd22a3776cf60c9a02ec737430d7837c64b378f2c7382a382c2c7fa0"
+          },
+          "hu": {
+            "path": "translation/11-privacy-and-correspondence.md",
+            "source_sha256": "3f5f6c3f093f107e28bae47b0e94f22cc5747984c09e9fb7dbc6f79ec7f6fbb9",
+            "body_sha256": "b73e44a321dee217a8824fa75d56967c31288444a3fcca47612117d5743de4b5"
+          }
         }
       ]
     },
@@ -1743,6 +1759,22 @@
             "path": "translation/23-petition-and-good-administration.md",
             "source_sha256": "6192a1c8170f0152b3769bf20f023d9ac37257d625643807afd5ab72173a8b9b",
             "body_sha256": "2c3038969d1d057befe0d352725b3b3cf375fda9ff65afd19a66b3c7c9823832"
+          }
+        },
+        {
+          "recorded_at": "2026-11-21T01:54:15+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared English and Hungarian powers, duties, exceptions, scope and paragraph structure in the November 20 revision. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/23-petition-and-good-administration.md",
+            "source_sha256": "f3d1917f5e494997f166f7b093b7e7e039512478f5483fce7e0c0166edca32c4",
+            "body_sha256": "cf98c166994470a980c57e0c7f582366f9282338ee19766b15bb98b53e82ba66"
+          },
+          "hu": {
+            "path": "translation/23-petition-and-good-administration.md",
+            "source_sha256": "e0a6cacf8aa5dc7ee4c71d23794c95f419db7f0c231d893eb081cb0381a2b71b",
+            "body_sha256": "4e267b3cdcde06d1b12ca4a3618104e1bbf1a751df1671a2baec7497754db957"
           }
         }
       ]
@@ -3499,6 +3531,22 @@
             "path": "translation/46-oversight-of-executive.md",
             "source_sha256": "3ce23546f03707d437452fc7d87458c9dcee8af485dd9cbda4c1a6aa7d834121",
             "body_sha256": "eb9426b7917a2bf3a8abdbff0c938e8355ac08ca80c596a32e19e9534c760005"
+          }
+        },
+        {
+          "recorded_at": "2026-11-21T01:54:15+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared English and Hungarian powers, duties, exceptions, scope and paragraph structure in the November 20 revision. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/46-oversight-of-executive.md",
+            "source_sha256": "b1641a7cdc510ad8a7ad04f22c349d5ec05f302a9cf7371103a493eab1a14264",
+            "body_sha256": "45abef207e86dcec1c38658c589cbcfe3936cc32dc436a2e100e90a30f43986b"
+          },
+          "hu": {
+            "path": "translation/46-oversight-of-executive.md",
+            "source_sha256": "837cdffab7a42881db22d2d58bf5e57e9cd1a25c370500bacef88afd8f1f4125",
+            "body_sha256": "8a2dd6dd5c943eadcb7c54e6d5e125ea0941f70f242c7af85c48684535cc72d0"
           }
         }
       ]
@@ -5584,6 +5632,22 @@
             "source_sha256": "c89156f23c06e005dd79ac538dd440e7dd3d6fb0432f5d8484ea04cf1081fe7c",
             "body_sha256": "5fe79e389b6997bbef3d33a45626cb5a3e4c4421ee30304e9bdac3c22737fe67"
           }
+        },
+        {
+          "recorded_at": "2026-11-21T01:54:15+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared English and Hungarian powers, duties, exceptions, scope and paragraph structure in the November 20 revision. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/71-local-self-government-principle.md",
+            "source_sha256": "b36083c94b40bfd8b0731d03106b1ed6ef9b0e0a2430f2bd71ea5122fd0ff921",
+            "body_sha256": "5fb3029872de3368b23688065dae2ed90912aa385501c7d299a65af38a98966a"
+          },
+          "hu": {
+            "path": "translation/71-local-self-government-principle.md",
+            "source_sha256": "d5a63f76de6f2ad3f6ab7daa4fa7b6e5574e8a975162a0aa098a92bedc0b980e",
+            "body_sha256": "0e22e281e9cf94669163eb9ea4e040c493b0f92d5eaca0e3fa6b8ab7773a19e6"
+          }
         }
       ]
     },
@@ -5651,6 +5715,22 @@
             "path": "translation/72-local-authorities-and-organs.md",
             "source_sha256": "2e0f421c016b85a33faef5d8d667f27a3c2b912ebc543badf9b1da33f8496ce8",
             "body_sha256": "bd1d44805476a2d9e62797c4a9860b91436d1a9647a55dc6fa3e215f043018ed"
+          }
+        },
+        {
+          "recorded_at": "2026-11-21T01:55:40+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared both versions of the elected council, open assembly, mayor and delegated decisions by lot. The baseline covers only part of this revised article. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/72-local-authorities-and-organs.md",
+            "source_sha256": "e1ceaf3450e5d6bda1d665465758a84597ac8e88e31f5852b2a9efc82713dbb4",
+            "body_sha256": "e80e992d6a1a68001ea4440569c433680eb30d555d2df62fe11f6fe02c66b458"
+          },
+          "hu": {
+            "path": "translation/72-local-authorities-and-organs.md",
+            "source_sha256": "7fe79bfde37f717010195d35209eacfee7635b4f26fb2c893a906e7f65cebcec",
+            "body_sha256": "dce715bf7bc390e4a7340ccf0178d93599838d311ee0ac43655bfcee1dccbdfd"
           }
         }
       ]
@@ -5803,6 +5883,22 @@
             "path": "translation/74-local-finances-and-supervision.md",
             "source_sha256": "01fc38430aa615c4d7002899c8e8045cb9db40cb28c368d693438b1f4e8e059e",
             "body_sha256": "a943ace5af1fbba749366681685ec60ea0da5e2b2c5549d4cf705c4316047b84"
+          }
+        },
+        {
+          "recorded_at": "2026-11-21T01:54:15+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared English and Hungarian powers, duties, exceptions, scope and paragraph structure in the November 20 revision. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/74-local-finances-and-supervision.md",
+            "source_sha256": "6ff2fd3281915e52d8f7396dff6eba12c3655e5e667641d68a9e0fbb4835d4eb",
+            "body_sha256": "472a844bf0232eb907ed446496730b39a63f89a1a1672255c1e3a42d00461c07"
+          },
+          "hu": {
+            "path": "translation/74-local-finances-and-supervision.md",
+            "source_sha256": "b1403c71da2a4a14d024354b1f9c01df6cff60401c9c4538d4869c771d85f43b",
+            "body_sha256": "b727e1905736aa895161a99ff6126e9355d5868ba1e20446ef30f9c43bf5a0dc"
           }
         }
       ]
@@ -6128,6 +6224,22 @@
             "source_sha256": "b3d47787fede11519e25be7efb8c79f3a80e8d582048931850916be861e7509e",
             "body_sha256": "c71a55a3250ed29f2d89d998e358bae7504f82688431e040735358ab7563676e"
           }
+        },
+        {
+          "recorded_at": "2026-11-21T01:54:15+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared English and Hungarian powers, duties, exceptions, scope and paragraph structure in the November 20 revision. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/79-public-finance-principles.md",
+            "source_sha256": "bd246497865f80023ec50eea36f9ea2689d86c2edff8150dd8a8b2615571e6d8",
+            "body_sha256": "1edb2a9dd3752725f9e2836a849a342d6037574357959fff34537fc4b55d2e9b"
+          },
+          "hu": {
+            "path": "translation/79-public-finance-principles.md",
+            "source_sha256": "f8611da40ee5198fcf76c65c543ac2390bf2dba2e349f1bcc11913572eef5d7f",
+            "body_sha256": "d04b6e60ab025aff3f39e5e6e8c5dbb36cb75487d42a791d904f7b4b3654ff25"
+          }
         }
       ]
     },
@@ -6195,6 +6307,22 @@
             "path": "translation/80-state-budget-rules.md",
             "source_sha256": "16b754b177db6f6732bd9b4a90902b6ad46059b2f8fdd5297931171aa325745d",
             "body_sha256": "bdc88e7a56b92e4eda1db81882fb680318e51a14cc8fe7dd41a01719acb44b5b"
+          }
+        },
+        {
+          "recorded_at": "2026-11-21T01:54:15+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared English and Hungarian powers, duties, exceptions, scope and paragraph structure in the November 20 revision. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/80-state-budget-rules.md",
+            "source_sha256": "91729b6353c4a6a5c26e704db18738f1bf0a387cb20559daab3343e75bb29075",
+            "body_sha256": "2b7f99d0333f9433c948e448d004c9bea510a2f3657c4965e55d4e51205ec31e"
+          },
+          "hu": {
+            "path": "translation/80-state-budget-rules.md",
+            "source_sha256": "e41e128222e8cfcb536d8faa3729c9ae7fdb887a99b7cea83bbad5831dd585fb",
+            "body_sha256": "36988db60013cb4be55dc5b352f7a7be0f9de133a156ceda5e9a9008f1c1739f"
           }
         }
       ]
@@ -6480,6 +6608,22 @@
             "source_sha256": "b5e7f7492b00a064e28a5d32f895ee10ea2d88a17ace758648a8ea9623c5c563",
             "body_sha256": "d29733631d839e1187ad97218f00a14f6c3ea2072f3dac360a095ead774c2706"
           }
+        },
+        {
+          "recorded_at": "2026-11-21T01:54:15+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared English and Hungarian powers, duties, exceptions, scope and paragraph structure in the November 20 revision. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/83-state-audit-office.md",
+            "source_sha256": "97c8e0ffe8540b8a1ff6a03eda7063cdd7d33672844af69190b39e9896d92d5b",
+            "body_sha256": "fb4d72f384f91cc84a9bfe6570c7a8955a45ba3aa365b5278a854d168eec9a47"
+          },
+          "hu": {
+            "path": "translation/83-state-audit-office.md",
+            "source_sha256": "f513546b8a50b7c239cc6133d1fbdb55c1af2a470fa4b10101eb59f0ab68a196",
+            "body_sha256": "6826697b1a944d9e8eca16ba333549b9a6a82bb6c24e6c903bf96dfc7959ee38"
+          }
         }
       ]
     },
@@ -6731,6 +6875,22 @@
             "path": "translation/86-independent-regulatory-authorities.md",
             "source_sha256": "489ac61b95ca57f7462abfd10a1065c2af6841a57e30b85876c2d97444721d2f",
             "body_sha256": "32ccaeb6c3abd33e59dea6e8b99905e961a203d7791c8be9d9b08eefa9695278"
+          }
+        },
+        {
+          "recorded_at": "2026-11-21T01:54:15+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex bilingual drafting review",
+          "note": "Compared English and Hungarian powers, duties, exceptions, scope and paragraph structure in the November 20 revision. Native legal proofreading remains pending.",
+          "en": {
+            "path": "articles/86-independent-regulatory-authorities.md",
+            "source_sha256": "18a7a414652fba8574cddaeab76cb1edd2190a1bad19802df71d7bbeaba467de",
+            "body_sha256": "3303afc808d5660bd0d5786d5a6d62704f5701b03895024a3eca9b6b598ab654"
+          },
+          "hu": {
+            "path": "translation/86-independent-regulatory-authorities.md",
+            "source_sha256": "96275fc46383fa5f6591841839a275a6ecf3f137050f3d77bf23d7875314b4bb",
+            "body_sha256": "07315514e0c7169143239b0b6697f7d633d336e4ec72051fcf959cc713064e25"
           }
         }
       ]

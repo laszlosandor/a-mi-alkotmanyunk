@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 23: Right of petition and right to good administration** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -37,7 +37,10 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
 ### Primary source constitutions (per SKELETON.md)
 
 - DE, Article 17: classic right of petition
-- EU CFR, Article 41: modern right to good administration
+- EU CFR, Article 41: prior hearing before an adverse individual measure; reasoned decisions and compensation in Union administration
+- GR, Article 20(2): prior hearing before administrative action adverse to a person’s rights or interests
+- ES, Article 105(c): administrative procedures safeguard a hearing for interested parties where appropriate
+- FI, Article 21, 118: a hearing and a reasoned decision among the legal safeguards; compensation for unlawful acts of officials
 
 ### Hungarian baseline use
 
@@ -47,7 +50,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> (1) Every person has the right to address petitions or complaints to public authorities and to receive a reasoned reply within a reasonable time. (2) Every person has the right to have their affairs handled by public authorities impartially, fairly, and within a reasonable time. Authorities give reasons for their decisions. (3) The State compensates damage unlawfully caused in the exercise of public authority, as set out in law.
+> (1) Every person has the right to address petitions or complaints to public authorities and to receive a reasoned reply within a reasonable time. (2) Every person has the right to have their affairs handled by public authorities impartially, fairly, and within a reasonable time. Before making an individual administrative decision adverse to a person, the authority gives that person an opportunity to be heard. Authorities give reasons for their decisions. (3) The State compensates damage unlawfully caused in the exercise of public authority, as set out in law.
 
 ### Drafting instructions
 
@@ -65,12 +68,21 @@ primary_sources:
     why: classic right of petition
   - country: EU CFR
     article: 41
-    why: modern right to good administration
+    why: prior hearing before an adverse individual measure; reasoned decisions and compensation in Union administration
+  - country: GR
+    article: 20(2)
+    why: prior hearing before administrative action adverse to a person’s rights or interests
+  - country: ES
+    article: 105(c)
+    why: administrative procedures safeguard a hearing for interested parties where appropriate
+  - country: FI
+    article: 21, 118
+    why: a hearing and a reasoned decision among the legal safeguards; compensation for unlawful acts of officials
 hungarian_baseline_used: partial
 durability: PETITION 79% EUw; good administration uncoded (EU CFR 41 register) (topics 02/14)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

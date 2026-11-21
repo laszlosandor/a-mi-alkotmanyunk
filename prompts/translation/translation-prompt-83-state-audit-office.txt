@@ -12,12 +12,12 @@ Translate **Article 83 (The State Audit Office)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 83")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v6)
+5. The English original, embedded below (status: draft-v7)
 
 ### Output
 
 `translation/83-state-audit-office.md` — frontmatter copied from the original plus
-`translated_from: draft-v6` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v7` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-83): translate The State Audit Office`.
 
@@ -98,7 +98,7 @@ primary_sources:
     why: "nine-year non-renewable terms with judge-equivalent independence"
   - country: DE
     article: "114"
-    why: "independent audit of federal finances; members enjoy judicial independence"
+    why: "the Court examines how efficiently public finances are administered; its members enjoy judicial independence"
   - country: PL
     article: "202-207"
     why: "Supreme Audit Office with clear mandate"
@@ -113,30 +113,36 @@ primary_sources:
     why: "auditors elected by the Folketing examine the annual public accounts"
   - country: FI
     article: "90"
-    why: "an independent National Audit Office in connection with Parliament"
+    why: "the independent audit office may obtain the information it needs from the bodies subject to its oversight"
   - country: SE
     article: "IG 13:7-8"
-    why: "the National Audit Office audits State activities; Auditors General elected by the Riksdag decide independently"
+    why: "independent choice of audit subjects, methods and conclusions"
   - country: SI
     article: "150, 151"
     why: "the Court of Audit is the highest body for supervising state accounts and is independent; its members are appointed by the Assembly"
   - country: HU
     article: "43 (2011 Fundamental Law)"
-    why: "the President of the State Audit Office is elected by two-thirds for twelve years"
+    why: "the audit criteria include lawfulness, expediency and efficiency; the president is elected by two-thirds for twelve years"
+  - country: FR
+    article: "47-2"
+    why: "the Court of Accounts assists Parliament with public policy evaluation and publishes reports"
 hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
 references_articles: [86]
 referenced_by_articles: []
-status: draft-v6
+status: draft-v7
 ---
 
 ## Article 83 — The State Audit Office
 
 (1) The State Audit Office is the National Assembly's highest authority for
 auditing public finances. It audits the execution of the state budget and the
-management of public funds and national assets.
+management of public funds and national assets. It examines whether publicly
+funded programmes achieve their aims and at what cost.
 
-(2) The Office reports to the National Assembly. Its reports are public.
+(2) The Office sets its audit priorities independently. Bodies subject to audit
+shall give it the information it needs to carry out its duties. It reports to
+the National Assembly and publishes its reports.
 
 (3) The president of the State Audit Office is elected by a majority of
 two-thirds of all the members of the National Assembly, as provided in
