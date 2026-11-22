@@ -42,6 +42,8 @@ Hungary’s 26 EU peers occupy the first 26 places. The ranking guided which cou
 
 The [published ranking](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) gives scores for the top 50 countries and lists the data sources.
 
+You can explore a question yourself. The [reader prompts for Claude Code and Codex](https://github.com/laszlosandor/a-mi-alkotmanyunk/tree/main/prompts/olvasok) (in Hungarian) walk you through comparing two provisions, trying a change against a case and preparing a suggestion for your own review.
+
 ## Why two languages?
 
 We compared foreign constitutions in English translation and wrote the first working text in English. The Hungarian and English texts have equal standing in the discussion. We check them article by article. Readers can comment on either version in Hungarian. We carry accepted changes into both. The “See also” section on each article page points to related Hungarian and foreign provisions.

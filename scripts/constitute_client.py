@@ -15,8 +15,8 @@ Implements the four-step protocol from research/RESEARCH-UPDATE-PLAN.md §3.1-3.
    retrieval of /service/html and /service/textsearch under data/constitute_cache/.
 """
 import argparse
+import hashlib
 import json
-import re
 import sys
 import urllib.parse
 import urllib.request
@@ -77,8 +77,12 @@ def fetch_constitutions(lang: str = "en", use_cache: bool = True) -> list:
     return data
 
 
-# Constitute `country_id` where it differs from the peer's short name.
-COUNTRY_IDS = {"Netherlands": "Netherlands_the", "Czech Republic": "Czech_Republic_the"}
+# The weights table abbreviates "Czech Republic" as "Czech Rep.".
+COUNTRY_IDS = {
+    "Netherlands": "Netherlands_the",
+    "Czech Republic": "Czech_Republic_the",
+    "Czech Rep.": "Czech_Republic_the",
+}
 
 
 def resolve_peer_cons_ids(peers=None, lang: str = "en") -> dict:
@@ -137,14 +141,14 @@ def fetch_topics(lang: str = "en", use_cache: bool = True) -> dict:
         out = {}
         for elem in root.iter():
             about = elem.attrib.get("{http://www.w3.org/1999/02/22-rdf-syntax-ns#}about", "")
-            if "/ontology/topics#" in about or "/topics/" in about:
+            if "/ontology/" in about or "/topics/" in about:
                 key = about.split("#")[-1].split("/")[-1]
-                label = ""
-                for child in elem:
-                    if child.tag.endswith("prefLabel") or child.tag.endswith("label"):
-                        label = (child.text or "").strip()
-                        break
-                if key:
+                labels = {
+                    child.get("{http://www.w3.org/XML/1998/namespace}lang"): (child.text or "").strip()
+                    for child in elem if child.tag.endswith(("prefLabel", "label"))
+                }
+                label = labels.get(lang) or labels.get(None)
+                if key and label:
                     out[key] = {"key": key, "label": label, "path": label}
         if out:
             return out
@@ -163,12 +167,11 @@ def sections_topic_search(topic_key: str, cons_ids: list, lang: str = "en", use_
         close = [k for k, v in topics.items() if topic_key.lower() in k.lower() or topic_key.lower() in v["label"].lower()]
         raise ValueError(f"Unknown Constitute topic key '{topic_key}'. Did you mean one of: {close[:10]}?")
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    cache_key = re.sub(r"[^A-Za-z0-9_.-]+", "_", f"sec_{topic_key}_{lang}_{len(cons_ids)}")
-    cache_file = CACHE_DIR / f"{cache_key}.json"
-    if use_cache and cache_file.exists():
-        return json.loads(cache_file.read_text(encoding="utf-8"))
     params = [("key", topic_key), ("lang", lang)] + [("cons_id", cid) for cid in cons_ids]
     query = urllib.parse.urlencode(params)
+    cache_file = CACHE_DIR / f"sec_{hashlib.sha256(query.encode()).hexdigest()}.json"
+    if use_cache and cache_file.exists():
+        return json.loads(cache_file.read_text(encoding="utf-8"))
     url = f"{SERVICE_BASE}/sectionstopicsearch?{query}"
     data = json.loads(http_get(url).decode("utf-8"))
     cache_file.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")

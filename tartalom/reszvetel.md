@@ -28,6 +28,10 @@ Nem kell kész jogszabályszöveget írnod. Ugyanennyit ér egy konkrét helyzet
 
 Egy javaslat egy témáról szóljon. Így tudunk érdemben válaszolni rá.
 
+## Megnéznéd, mit írnak erről máshol?
+
+Ki döntheti el például, nyithat-e még egy üzlet a városban? A [Claude Code-ban és a Codexben használható mintakérésekkel](https://github.com/laszlosandor/a-mi-alkotmanyunk/tree/main/prompts/olvasok) megkeresheted más országok szabályait, vagy kipróbálhatod a saját ötletedet a tervezeten. A példát átírhatod a téged érdeklő kérdésre. Az eredményt először te olvasod el. Ha hozzászólnál, te választod ki, mit küldesz be.
+
 ## Ha otthonosan mozogsz a GitHubon
 
 Minden cikk egy-egy egyszerű szövegfájl. A magyar változat a `translation/`, az angol az `articles/` mappában van. A GitHub webes felületén a ceruza ikonra kattintva átírhatod a szöveget, és a rendszer módosítási javaslatot (pull requestet) készít belőle. Elég az egyik nyelven szerkesztened; a másik nyelvre mi vezetjük át.

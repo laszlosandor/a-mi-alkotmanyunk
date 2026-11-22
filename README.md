@@ -39,6 +39,10 @@ vár. A szöveget közvetlenül is szerkesztheted: a magyar változat a
 `translation/`, az angol az `articles/` mappában van, cikkenként egy fájlban.
 Elég az egyik nyelven dolgoznod.
 
+A [Claude Code-ban és a Codexben használható mintakérésekkel](prompts/olvasok/README.md)
+összevetheted más országok alkotmányait, vagy kipróbálhatod a saját példádat a tervezeten.
+Te döntöd el, melyik észrevételt küldöd be.
+
 A tervezet felelős szerkesztője **Sándor László**. Egy javaslat beküldése még
 nem módosítja a szöveget; minden érdemi döntéshez nyilvános indoklás tartozik.
 
