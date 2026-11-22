@@ -1,4 +1,4 @@
-# Alignment with the peers, measured in both directions (19 November 2026)
+# Alignment with the peers, measured in both directions
 
 This review replaces `corpus-alignment-2026.md` (October). That file scored 47
 features that were all coded as present in the draft, so it could show only
@@ -11,6 +11,10 @@ much as the reverse.
 - Draft coding, with the article behind every answer: `draft-ccp-coding-2026-11.csv`
 - One row per compared item: `peer-alignment-2026-11.csv`
 - Recompute: `python3 scripts/peer_alignment.py --lists --csv research/reviews/peer-alignment-2026-11.csv`
+
+## Current comparison, 22 November 2026
+
+Article 18(1) now expressly includes disposal of property, changing TRANSFER to yes. The draft also explicitly protects intellectual property generally. The comparison now includes the four substantive options of CCP item 582 (patents, copyrights, trademarks and a general IP reference), previously outside the chosen questionnaire. Only the general reference is coded present in the draft. The downloadable current table has **340 items** and **67.2%** weighted draft agreement with the 26 peers. The median peer has 66.9% and the 2011 Hungarian text 68.0%. On the original 336 items, the revised draft also rounds to 67.2%. Earlier dated results use the earlier wording and questionnaire. The score measures shared codings. [Ranked peer reading](ranked-peer-reading-2026-11-21.md)
 
 ## November 19 results
 

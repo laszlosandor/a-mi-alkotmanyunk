@@ -30,11 +30,21 @@ primary_sources:
   - country: SI
     article: "39"
     why: "freedom of expression; right to obtain information of a public nature"
+  - country: PL
+    article: "61(1)"
+    why: "access follows the public function or management of public assets, including outside government"
+  - country: HU
+    article: "VI(3), 39(2) (2011 Fundamental Law)"
+    why: "access to public-interest data and accountability for public funds and national assets"
+  - country: HU
+    article: "Article 1(2) declaration (Act CXXXI of 2009)"
+    why: "Hungary includes private persons exercising public functions or operating with public funds within the access convention"
+    url: "https://njt.jog.gov.hu/jogszabaly/2009-131-00-00"
 hungarian_baseline_used: partial
 durability: EXPRESS 88% EUw; no-censorship improves the HU baseline; pluralism wording ahead of the coded field, deliberate; INFOACC fastest-spreading (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 14 — Freedom of expression and freedom of the media
@@ -52,6 +62,8 @@ threaten pluralism. The law may provide for public-service media. Such media
 serve the public interest and are independent in their operations and editorial
 decisions.
 
-(5) Every person has the right of access to data of public interest held by public
-authorities or relating to the use of public funds and public property, subject
-to limits set out in law.
+(5) Every person has the right of access to data of public interest held by or on
+behalf of public authorities. This right also covers data of public interest held in
+performing a public task, and those concerning the use of public funds or public
+property, whoever holds them. Limits are set by law. A court may order disclosure if
+access is unlawfully refused or delayed.

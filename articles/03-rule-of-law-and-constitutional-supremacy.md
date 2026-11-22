@@ -9,9 +9,6 @@ primary_sources:
   - country: PL
     article: "8"
     why: "the Constitution is the supreme law of the Republic"
-  - country: SK
-    article: "2"
-    why: "state bodies may act only on the basis of the Constitution, within its limits"
   - country: FI
     article: "2"
     why: "the exercise of public powers is based on an Act; the law is strictly observed in all public activity"
@@ -21,11 +18,17 @@ primary_sources:
   - country: LT
     article: "7"
     why: "any law or other act contrary to the Constitution is invalid"
+  - country: SK
+    article: "2(2)–(3)"
+    why: "public bodies require legal authority and individuals may do what the law does not prohibit"
+  - country: PL
+    article: "31(2)"
+    why: "no one may be compelled to do what the law does not require"
 hungarian_baseline_used: partial
 durability: Mainstream + durable (constitutional-supremacy/court cluster 76% EUw, zero peer removals); separation clause uncoded (topic 04)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 3 — Rule of law and constitutional supremacy
@@ -43,3 +46,6 @@ powers it confers on them.
 force.
 
 (5) Conformity with this Constitution is guaranteed by the Constitutional Court.
+
+(6) Every person is free to act unless a legal rule prohibits it. A public
+authority may require a permit only where authorised by law.

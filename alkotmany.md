@@ -85,6 +85,9 @@ ruházott hatáskörök keretei között járnak el.
 
 (5) Az Alkotmánnyal való összhangot az Alkotmánybíróság biztosítja.
 
+(6) Mindenki szabadon megteheti, amit jogszabály nem tilt. Közhatalmi szerv csak
+törvényi felhatalmazás alapján köthet valamely tevékenységet engedélyhez.
+
 
 ### 4. cikk — A nemzeti jelképek, a főváros és a nemzeti ünnepek
 
@@ -251,9 +254,12 @@ sokszínűséget veszélyeztető mértékben összpontosuljon. Közszolgálati m
 fenntartásáról törvény rendelkezhet. A közszolgálati média a közérdeket
 szolgálja, működésében és szerkesztői döntéseiben független.
 
-(5) Mindenkinek joga van a közhatalmi szervek kezelésében lévő, valamint a
-közpénzek és a köztulajdon felhasználására vonatkozó közérdekű adatok
-megismeréséhez, a törvényben meghatározott korlátok között.
+(5) Mindenkinek joga van megismerni a közhatalmi szervek által vagy a nevükben kezelt
+közérdekű adatokat. Ez a jog a közfeladat ellátása során kezelt, valamint a közpénzek
+vagy a köztulajdon felhasználására vonatkozó közérdekű adatokra is kiterjed,
+függetlenül attól, hogy ki kezeli őket. A korlátokat törvény állapítja meg. Ha az
+adat kiadását jogellenesen megtagadják vagy késleltetik, a bíróság elrendelheti a
+kiadását.
 
 
 ### 15. cikk — A gyülekezés szabadsága
@@ -301,7 +307,8 @@ korlátozhatók.
 
 ### 18. cikk — A tulajdonhoz való jog
 
-(1) A tulajdonhoz való jog biztosított.
+(1) Mindenkinek joga van a tulajdonhoz, tulajdona használatához és ahhoz, hogy arról
+rendelkezzen. A szellemi tulajdont törvény védi.
 
 (2) A tulajdon kötelezettségekkel jár; használata a közjót is szolgálja.
 
@@ -315,8 +322,10 @@ kártalanítással jár.
 
 ### 19. cikk — A foglalkozás és a vállalkozás szabadsága
 
-(1) Mindenkinek joga van foglalkozását szabadon megválasztani és gazdasági
-tevékenységet folytatni, a törvényben meghatározott feltételek szerint.
+(1) Mindenki szabadon választhat foglalkozást, indíthat vállalkozást és folytathat
+gazdasági tevékenységet. Törvény csak közérdekből korlátozhatja valamely gazdasági
+tevékenység vagy foglalkozás megkezdését. A már piacon lévők védelme a versenytől
+önmagában nem indokolhat ilyen korlátozást.
 
 (2) A kényszermunka tilos.
 

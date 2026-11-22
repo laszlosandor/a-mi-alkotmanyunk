@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 18: Right to property** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v5**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v6**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -38,17 +38,19 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
 
 - DE, Article 14: classic formulation; property serves the public good; expropriation rules
 - ES, Article 33: clear expropriation procedure with compensation
+- PT, Article 62(1): private property and its transfer during life or on death
+- SI, Article 60: protection of copyright and rights arising from creative and inventive work
+- SE, Article IG 2:16: rights in works of authors, artists and photographers under law
 
 ### Hungarian baseline use
 
-Hungarian constitutional tradition has a workable provision
-on this topic. Adapt and modernize rather than starting from
-scratch. The baseline file documents what to keep and what
-to discard.
+Hungarian tradition partially informs this article. Take
+what is workable from the baseline; supplement with the
+primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> (1) The right to property is guaranteed. (2) Property entails obligations; its use shall also serve the public good. (3) Expropriation is permitted only in the public interest, on the basis of law, and against immediate and fair compensation. A restriction on the use of property that is equivalent in effect to expropriation is compensated in the same way. (4) The right of inheritance is guaranteed.
+> (1) Every person has the right to own property and to use and dispose of it. Intellectual property is protected by law. (2) Property entails obligations; its use shall also serve the public good. (3) Expropriation is permitted only in the public interest, on the basis of law, and against immediate and fair compensation. A restriction on the use of property that is equivalent in effect to expropriation is compensated in the same way. (4) The right of inheritance is guaranteed.
 
 ### Drafting instructions
 
@@ -67,11 +69,20 @@ primary_sources:
   - country: ES
     article: 33
     why: clear expropriation procedure with compensation
-hungarian_baseline_used: full
+  - country: PT
+    article: 62(1)
+    why: private property and its transfer during life or on death
+  - country: SI
+    article: 60
+    why: protection of copyright and rights arising from creative and inventive work
+  - country: SE
+    article: IG 2:16
+    why: rights in works of authors, artists and photographers under law
+hungarian_baseline_used: partial
 durability: EXPROP Mainstream with ~0 post-1990 repeals; 'fair' is the EU modal compensation standard (topics 02/03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v5
+status: draft-v6
 ---
 ```
 

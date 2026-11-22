@@ -30,13 +30,23 @@ primary_sources:
   - country: SI
     article: "39"
     why: "freedom of expression; right to obtain information of a public nature"
+  - country: PL
+    article: "61(1)"
+    why: "access follows the public function or management of public assets, including outside government"
+  - country: HU
+    article: "VI(3), 39(2) (2011 Fundamental Law)"
+    why: "access to public-interest data and accountability for public funds and national assets"
+  - country: HU
+    article: "Article 1(2) declaration (Act CXXXI of 2009)"
+    why: "Hungary includes private persons exercising public functions or operating with public funds within the access convention"
+    url: "https://njt.jog.gov.hu/jogszabaly/2009-131-00-00"
 hungarian_baseline_used: partial
 durability: EXPRESS 88% EUw; no-censorship improves the HU baseline; pluralism wording ahead of the coded field, deliberate; INFOACC fastest-spreading (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 14. cikk — A véleménynyilvánítás és a média szabadsága
@@ -54,6 +64,9 @@ sokszínűséget veszélyeztető mértékben összpontosuljon. Közszolgálati m
 fenntartásáról törvény rendelkezhet. A közszolgálati média a közérdeket
 szolgálja, működésében és szerkesztői döntéseiben független.
 
-(5) Mindenkinek joga van a közhatalmi szervek kezelésében lévő, valamint a
-közpénzek és a köztulajdon felhasználására vonatkozó közérdekű adatok
-megismeréséhez, a törvényben meghatározott korlátok között.
+(5) Mindenkinek joga van megismerni a közhatalmi szervek által vagy a nevükben kezelt
+közérdekű adatokat. Ez a jog a közfeladat ellátása során kezelt, valamint a közpénzek
+vagy a köztulajdon felhasználására vonatkozó közérdekű adatokra is kiterjed,
+függetlenül attól, hogy ki kezeli őket. A korlátokat törvény állapítja meg. Ha az
+adat kiadását jogellenesen megtagadják vagy késleltetik, a bíróság elrendelheti a
+kiadását.

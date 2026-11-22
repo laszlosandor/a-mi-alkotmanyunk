@@ -15,7 +15,7 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-11-20)
+## Project status (as of 2026-11-22)
 
 - **Milestone:** a media discussion release; no deadline. László Sándor has
   final editorial authority. English is the initial baseline; Hungarian-only
@@ -67,6 +67,7 @@ scaffolding first; do not improvise.
 - **November 20 discussion text:** Articles 11, 23, 46, 71, 72, 74, 79, 80, 83 and
   86 revise administrative and independent oversight, local powers and finances.
   See the November 20 DECISIONS entry and the dated consistency and oversight reviews.
+- **November 21 notes (completed 22 November):** Articles 3, 14, 18 and 19 cover private initiative, public information, property and market access. See `research/reviews/ranked-peer-reading-2026-11-21.md` and the linked topic reviews. The revised CCP comparison gives 67.2% on 340 items. Public reader prompts live at `prompts/olvasok/README.md`.
 - **Hungarian:** complete, with hu-vN statuses. Offices and "állam" are
   lower-case (owner decision 2026-11-10; STYLE-HU §4). Exact paired source/body
   versions are tracked in `research/bilingual-revisions.json`; draft labels are

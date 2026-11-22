@@ -35,19 +35,24 @@ primary_sources:
     article: "35 (2023 text)"
     why: "freedom of commerce and industry"
     url: "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701"
+  - country: SE
+    article: "IG 2:17"
+    why: "restrictions on entry to a trade or profession require a public interest and cannot solely favour a private economic interest"
 hungarian_baseline_used: partial
 durability: Mainstream; forced-labour bar ~0 post-1990 repeals (topics 02/03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 19. cikk — A foglalkozás és a vállalkozás szabadsága
 
-(1) Mindenkinek joga van foglalkozását szabadon megválasztani és gazdasági
-tevékenységet folytatni, a törvényben meghatározott feltételek szerint.
+(1) Mindenki szabadon választhat foglalkozást, indíthat vállalkozást és folytathat
+gazdasági tevékenységet. Törvény csak közérdekből korlátozhatja valamely gazdasági
+tevékenység vagy foglalkozás megkezdését. A már piacon lévők védelme a versenytől
+önmagában nem indokolhat ilyen korlátozást.
 
 (2) A kényszermunka tilos.
 

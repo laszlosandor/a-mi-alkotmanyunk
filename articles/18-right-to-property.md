@@ -33,16 +33,29 @@ primary_sources:
   - country: MT
     article: "37"
     why: "no compulsory taking of property without adequate compensation and access to a court"
-hungarian_baseline_used: full
+  - country: PT
+    article: "62(1)"
+    why: "private property and its transfer during life or on death"
+  - country: SI
+    article: "60"
+    why: "protection of copyright and rights arising from creative and inventive work"
+  - country: SE
+    article: "IG 2:16"
+    why: "rights in works of authors, artists and photographers under law"
+  - country: EU CFR
+    article: "17(1)–(2)"
+    why: "ownership, use and disposal of possessions, and protection of intellectual property"
+hungarian_baseline_used: partial
 durability: EXPROP Mainstream with ~0 post-1990 repeals; 'fair' is the EU modal compensation standard (topics 02/03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v5
+status: draft-v6
 ---
 
 ## Article 18 — Right to property
 
-(1) The right to property is guaranteed.
+(1) Every person has the right to own property and to use and dispose of it.
+Intellectual property is protected by law.
 
 (2) Property entails obligations; its use shall also serve the public good.
 

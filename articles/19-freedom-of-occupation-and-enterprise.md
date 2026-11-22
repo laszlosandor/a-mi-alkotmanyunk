@@ -35,17 +35,22 @@ primary_sources:
     article: "35 (2023 text)"
     why: "freedom of commerce and industry"
     url: "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701"
+  - country: SE
+    article: "IG 2:17"
+    why: "restrictions on entry to a trade or profession require a public interest and cannot solely favour a private economic interest"
 hungarian_baseline_used: partial
 durability: Mainstream; forced-labour bar ~0 post-1990 repeals (topics 02/03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 19 — Freedom of occupation and enterprise
 
-(1) Every person has the right to choose an occupation freely and to pursue
-economic activity, subject to conditions set out in law.
+(1) Every person is free to choose an occupation, start a business and pursue
+economic activity. The law may restrict entry into an economic activity or profession
+only in the public interest. Protecting existing providers from competition is
+insufficient by itself to justify a restriction.
 
 (2) Forced labour is prohibited.
 

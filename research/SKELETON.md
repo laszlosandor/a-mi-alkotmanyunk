@@ -9,10 +9,12 @@ summary. The metadata block must appear in a fenced code block tagged `yaml`.
 
 The [20 November plan for the next drafting round](reviews/constitutional-depth-2026-11-20.md)
 extends the drafting agenda within the existing numbering. The first round
-covers citizenship by birth, redress and naturalisation (33 and 50), expression
+proposed citizenship by birth, redress and naturalisation (33 and 50), expression
 and access to information (14), entry into a trade or profession (19),
 proportionate criminal penalties (21) and timely parliamentary scrutiny of EU
-proposals (94). The article summaries below describe the public discussion text.
+proposals (94). The November 21 notes led to revisions on private initiative (3),
+access to public information (14), property (18) and trade entry (19). The
+word budget is illustrative. The article summaries describe the discussion text.
 
 When the skeleton changes, regenerate the article prompts:
 
@@ -140,6 +142,12 @@ primary_sources:
   - country: PL
     article: 8
     why: the Constitution is the supreme law of the Republic
+  - country: SK
+    article: "2(2)–(3)"
+    why: "public bodies require legal authority and individuals may do what the law does not prohibit"
+  - country: PL
+    article: "31(2)"
+    why: "no one may be compelled to do what the law does not require"
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
@@ -149,7 +157,7 @@ cross_refs_in: []
 This Constitution is the supreme law of Hungary. State power is exercised by
 separate legislative, executive, and judicial branches, which check and balance
 one another. All legislative, executive, and judicial authorities are bound by
-it. Laws and other legal acts inconsistent with this Constitution have no force.
+it. Laws and other legal acts inconsistent with this Constitution have no force. Every person is free to act unless a legal rule prohibits it. A public authority may require a permit only where authorised by law.
 
 ```yaml
 id: 4
@@ -436,6 +444,12 @@ primary_sources:
   - country: LT
     article: 44
     why: prohibition of public and private media monopolies
+  - country: PL
+    article: "61(1)"
+    why: "access follows the public function or management of public assets, including outside government"
+  - country: HU
+    article: "VI(3), 39(2) (2011 Fundamental Law)"
+    why: "access to public-interest data and accountability for public funds and national assets"
 hungarian_baseline: partial
 length: medium
 cross_refs_out: []
@@ -448,10 +462,7 @@ guaranteed. There shall be no prior censorship. The protection of journalistic
 sources is guaranteed by law. The law prevents concentrations of media
 ownership or control that threaten pluralism. It may provide for public-service
 media, which serve the public interest and have operational and editorial
-independence. Every person has the
-right of access to data of public interest held by public authorities or
-relating to the use of public funds and public property, subject to limits set
-by law.
+independence. Every person has the right of access to data of public interest held by or on behalf of public authorities. This right also covers data of public interest held in performing a public task, and those concerning the use of public funds or public property, whoever holds them. Limits are set by law. A court may order disclosure if access is unlawfully refused or delayed.
 
 ```yaml
 id: 15
@@ -544,13 +555,22 @@ primary_sources:
   - country: ES
     article: 33
     why: clear expropriation procedure with compensation
-hungarian_baseline: yes
+  - country: PT
+    article: "62(1)"
+    why: "private property and its transfer during life or on death"
+  - country: SI
+    article: "60"
+    why: "protection of copyright and rights arising from creative and inventive work"
+  - country: SE
+    article: "IG 2:16"
+    why: "rights in works of authors, artists and photographers under law"
+hungarian_baseline: partial
 length: medium
 cross_refs_out: []
 cross_refs_in: []
 ```
 
-(1) The right to property is guaranteed. (2) Property entails obligations; its
+(1) Every person has the right to own property and to use and dispose of it. Intellectual property is protected by law. (2) Property entails obligations; its
 use shall also serve the public good. (3) Expropriation is permitted only in the
 public interest, on the basis of law, and against immediate and fair
 compensation. A restriction on the use of property that is equivalent in effect
@@ -570,14 +590,16 @@ primary_sources:
   - country: IT
     article: 41
     why: free economic initiative subject to social purpose
+  - country: SE
+    article: "IG 2:17"
+    why: "restrictions on entry to a trade or profession require a public interest and cannot solely favour a private economic interest"
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
 cross_refs_in: []
 ```
 
-(1) Every person has the right to choose an occupation freely and to pursue
-economic activity, subject to conditions set out in law. (2) Forced labour is
+(1) Every person is free to choose an occupation, start a business and pursue economic activity. The law may restrict entry into an economic activity or profession only in the public interest. Protecting existing providers from competition is insufficient by itself to justify a restriction. (2) Forced labour is
 prohibited. (3) The State protects fair economic competition and the rights of
 consumers. It acts against the abuse of economic power.
 

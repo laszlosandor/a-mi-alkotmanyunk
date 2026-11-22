@@ -85,6 +85,9 @@ force.
 
 (5) Conformity with this Constitution is guaranteed by the Constitutional Court.
 
+(6) Every person is free to act unless a legal rule prohibits it. A public
+authority may require a permit only where authorised by law.
+
 
 ### Article 4 — National symbols, capital, and national holidays
 
@@ -244,9 +247,11 @@ threaten pluralism. The law may provide for public-service media. Such media
 serve the public interest and are independent in their operations and editorial
 decisions.
 
-(5) Every person has the right of access to data of public interest held by public
-authorities or relating to the use of public funds and public property, subject
-to limits set out in law.
+(5) Every person has the right of access to data of public interest held by or on
+behalf of public authorities. This right also covers data of public interest held in
+performing a public task, and those concerning the use of public funds or public
+property, whoever holds them. Limits are set by law. A court may order disclosure if
+access is unlawfully refused or delayed.
 
 
 ### Article 15 — Freedom of assembly
@@ -294,7 +299,8 @@ Article 24.
 
 ### Article 18 — Right to property
 
-(1) The right to property is guaranteed.
+(1) Every person has the right to own property and to use and dispose of it.
+Intellectual property is protected by law.
 
 (2) Property entails obligations; its use shall also serve the public good.
 
@@ -308,8 +314,10 @@ same way.
 
 ### Article 19 — Freedom of occupation and enterprise
 
-(1) Every person has the right to choose an occupation freely and to pursue
-economic activity, subject to conditions set out in law.
+(1) Every person is free to choose an occupation, start a business and pursue
+economic activity. The law may restrict entry into an economic activity or profession
+only in the public interest. Protecting existing providers from competition is
+insufficient by itself to justify a restriction.
 
 (2) Forced labour is prohibited.
 

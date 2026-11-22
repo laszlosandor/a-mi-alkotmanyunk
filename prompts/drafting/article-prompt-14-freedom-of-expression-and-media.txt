@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 14: Freedom of expression and freedom of the media** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -39,6 +39,8 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
 - GR, Article 14(9): limits on concentration of control across media
 - PT, Article 38(4), 38(6): limits on concentration and independence of public media where provided
 - LT, Article 44: prohibition of public and private media monopolies
+- PL, Article 61(1): access follows the public function or management of public assets, including outside government
+- HU, Article VI(3), 39(2) (2011 Fundamental Law): access to public-interest data and accountability for public funds and national assets
 
 ### Hungarian baseline use
 
@@ -48,7 +50,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Every person has the right to freely express opinions in speech, writing, image, or any other form. The freedom and pluralism of the press are guaranteed. There shall be no prior censorship. The protection of journalistic sources is guaranteed by law. The law prevents concentrations of media ownership or control that threaten pluralism. It may provide for public-service media, which serve the public interest and have operational and editorial independence. Every person has the right of access to data of public interest held by public authorities or relating to the use of public funds and public property, subject to limits set by law.
+> Every person has the right to freely express opinions in speech, writing, image, or any other form. The freedom and pluralism of the press are guaranteed. There shall be no prior censorship. The protection of journalistic sources is guaranteed by law. The law prevents concentrations of media ownership or control that threaten pluralism. It may provide for public-service media, which serve the public interest and have operational and editorial independence. Every person has the right of access to data of public interest held by or on behalf of public authorities. This right also covers data of public interest held in performing a public task, and those concerning the use of public funds or public property, whoever holds them. Limits are set by law. A court may order disclosure if access is unlawfully refused or delayed.
 
 ### Drafting instructions
 
@@ -76,11 +78,17 @@ primary_sources:
   - country: LT
     article: 44
     why: prohibition of public and private media monopolies
+  - country: PL
+    article: 61(1)
+    why: access follows the public function or management of public assets, including outside government
+  - country: HU
+    article: VI(3), 39(2) (2011 Fundamental Law)
+    why: access to public-interest data and accountability for public funds and national assets
 hungarian_baseline_used: partial
 durability: EXPRESS 88% EUw; no-censorship improves the HU baseline; pluralism wording ahead of the coded field, deliberate; INFOACC fastest-spreading (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

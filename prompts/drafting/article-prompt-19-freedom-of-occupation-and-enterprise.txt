@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 19: Freedom of occupation and enterprise** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -38,6 +38,7 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
 
 - DE, Article 12: freedom of occupation; prohibition of forced labour
 - IT, Article 41: free economic initiative subject to social purpose
+- SE, Article IG 2:17: restrictions on entry to a trade or profession require a public interest and cannot solely favour a private economic interest
 
 ### Hungarian baseline use
 
@@ -47,7 +48,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> (1) Every person has the right to choose an occupation freely and to pursue economic activity, subject to conditions set out in law. (2) Forced labour is prohibited. (3) The State protects fair economic competition and the rights of consumers. It acts against the abuse of economic power.
+> (1) Every person is free to choose an occupation, start a business and pursue economic activity. The law may restrict entry into an economic activity or profession only in the public interest. Protecting existing providers from competition is insufficient by itself to justify a restriction. (2) Forced labour is prohibited. (3) The State protects fair economic competition and the rights of consumers. It acts against the abuse of economic power.
 
 ### Drafting instructions
 
@@ -66,11 +67,14 @@ primary_sources:
   - country: IT
     article: 41
     why: free economic initiative subject to social purpose
+  - country: SE
+    article: IG 2:17
+    why: restrictions on entry to a trade or profession require a public interest and cannot solely favour a private economic interest
 hungarian_baseline_used: partial
 durability: Mainstream; forced-labour bar ~0 post-1990 repeals (topics 02/03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

@@ -62,6 +62,14 @@ Semmilyen módosítás nem csorbíthatja az emberi méltóság, a jogállamiság
 
 Elég pontos-e ez a határ? Mennyit kössünk meg előre, és mennyit hagyjunk a jövő demokratikus többségeire?
 
+## Mit jelent az egyenlő esély, ha mást hozunk otthonról?
+
+Két diák ugyanarra az egyetemi szakra jelentkezik. Az egyik különórára járhatott, a másik iskola után dolgozott. A felvételin ugyanazt a feladatot kapják. Elég-e ez ahhoz, hogy mindketten a képességeik szerint juthassanak be? Mi változna, ha a második diák felkészítőt vagy ösztöndíjat kapna?
+
+A tervezet védi a szülő jogát ahhoz, hogy nevelje a gyermekét, és az öröklés jogát is (29. és 18. cikk). A szülő taníthatja a gyerekét, és ráhagyhatja a műhelyét. Ha viszont valaki egy közhivatal betöltéséről dönt, ott a jelentkezők alkalmassága számít (22. és 59. cikk). A rokonság önmagában nem képesítés. A közpénzből fenntartott felsőoktatásban a tervezet a képességek szerinti bejutás egyenlő esélyét védi (25. cikk).
+
+A finn alkotmány azt is kimondja, hogy az anyagiak ne zárjanak el valakit a képességeinek megfelelő tanulástól. Olaszországban az alkotmány az ösztöndíjat és a családok támogatását is nevesíti. Írnál-e a 25. cikkbe olyan kötelezettséget, amelyre a tehetséges, de szegény diák hivatkozhat? Melyik döntést hagynád az iskolára vagy a törvényhozásra? [Finn alkotmány, 16. §](https://www.finlex.fi/api/media/statute-foreign-language-translation/688686/mainPdf/main.pdf) · [Olasz alkotmány, 34. cikk](https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-ii/articolo-34)
+
 ## Mit vehetnénk még át más alkotmányokból?
 
 Érdemes a külföldi alkotmányokban körülnézni. Melyik szabálynak látnád hasznát itthon is?

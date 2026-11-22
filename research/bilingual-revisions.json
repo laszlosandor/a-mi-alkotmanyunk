@@ -256,6 +256,22 @@
             "source_sha256": "ad91f57ba76fabce86f09f97e00c3b6d6563d0b355d2d5f6c63e0aeff28b01e0",
             "body_sha256": "ce396be3d424e217da1df3385bab3fb30255bc94010f91d432679a84f6160686"
           }
+        },
+        {
+          "recorded_at": "2026-11-22T15:37:46+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Compared both texts after the November 21 revisions, including the authority to require permits, the scope and remedy for public-interest records, disposal and IP protection, and restrictions on market entry.",
+          "en": {
+            "path": "articles/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "b016294de0ce7323e44f116ac8d830be280d3a937d1e7bfb0a6f9fdb76802520",
+            "body_sha256": "2ea77594a9c03875fc467b585faf196dc6f052ac11e7d2acabb3b609758175ad"
+          },
+          "hu": {
+            "path": "translation/03-rule-of-law-and-constitutional-supremacy.md",
+            "source_sha256": "49ad3506812b36ffe7001a504399ebc5dbe31ff6fcf1ce847ba736894f25ae7e",
+            "body_sha256": "a5900bc423188365d427e1233c050f924fa4018ad90c8f9e6630983932f0bb24"
+          }
         }
       ]
     },
@@ -1084,6 +1100,22 @@
             "source_sha256": "509a0b2ddf72ba9555b97845ee4598540dc233fda6ae5a7421eb1856d582d25a",
             "body_sha256": "7c47137da8cfa321639ed6e69abc69defe0b4fcc03ecfaa2e02ab250816b460b"
           }
+        },
+        {
+          "recorded_at": "2026-11-22T15:37:46+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Compared both texts after the November 21 revisions, including the authority to require permits, the scope and remedy for public-interest records, disposal and IP protection, and restrictions on market entry.",
+          "en": {
+            "path": "articles/14-freedom-of-expression-and-media.md",
+            "source_sha256": "7bee106f4b21b088bee37e306d9806b326d90f309a31aab40ef46c7c82d7d083",
+            "body_sha256": "7d9c4893af4ed3875e590f4ec4cfb501e28423d308770d3f77689fe2f1bc9e8f"
+          },
+          "hu": {
+            "path": "translation/14-freedom-of-expression-and-media.md",
+            "source_sha256": "949785d36a66f19140a00a08a407c2c4e82146ee1deb6291e94d0544b1fb9237",
+            "body_sha256": "b756b5b8c057737d6038581327d3fce867b2a8c36600dc2e4ab8e3637460ead2"
+          }
         }
       ]
     },
@@ -1372,6 +1404,22 @@
             "source_sha256": "e58ce423126dc96bd0887db36a6e20653cf5dbee9ece253934ba917807c286c4",
             "body_sha256": "6a9f372acc76147727d691609879f69fcbdf91515f24f9f634550304049d0fb8"
           }
+        },
+        {
+          "recorded_at": "2026-11-22T15:37:46+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Compared both texts after the November 21 revisions, including the authority to require permits, the scope and remedy for public-interest records, disposal and IP protection, and restrictions on market entry.",
+          "en": {
+            "path": "articles/18-right-to-property.md",
+            "source_sha256": "2012e8463fa3cf3e944cc13868a61ec422abbba6b19b1809de523caef12baccd",
+            "body_sha256": "358f0c24e52c3ea627e6ab9e8ed24e9c716cf645cfe168b949eaa89758fbbabe"
+          },
+          "hu": {
+            "path": "translation/18-right-to-property.md",
+            "source_sha256": "50e3b07b2ad69cd5f351faa5524e616e0f155163f6085e72e4f396e9f7d94723",
+            "body_sha256": "8c784709ca1dd9c9c96fe34dbed61c80861fdc5f0cb09ebbe07e2105aac922b9"
+          }
         }
       ]
     },
@@ -1455,6 +1503,22 @@
             "path": "translation/19-freedom-of-occupation-and-enterprise.md",
             "source_sha256": "952c6148afe49759bffd2457cd9ec0984592127a2411b769e14f8d57756b9ab1",
             "body_sha256": "7bc96b40f10a147aa0834633db98081f815571bccacc49de1f963bc62a8d78d3"
+          }
+        },
+        {
+          "recorded_at": "2026-11-22T15:37:46+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex",
+          "note": "Compared both texts after the November 21 revisions, including the authority to require permits, the scope and remedy for public-interest records, disposal and IP protection, and restrictions on market entry.",
+          "en": {
+            "path": "articles/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "b12c5c7c0c0f552f34a437a45a63db3c646ab845bbff4f46de7c6d38c1c88d50",
+            "body_sha256": "d95f8d6615b1273b3b86df11a4e002c9fa2f1aeaac8b8f969c56b8567f54a2b1"
+          },
+          "hu": {
+            "path": "translation/19-freedom-of-occupation-and-enterprise.md",
+            "source_sha256": "b899cc4726b8a28832274b9aa6bb55d5b2a020dac3bf11289e9dce7b7bd26b60",
+            "body_sha256": "b3a0b2a0dc1c2a428d4d7d2b655eebaa80f550c1fc15f38ab7d4421e76f71747"
           }
         }
       ]

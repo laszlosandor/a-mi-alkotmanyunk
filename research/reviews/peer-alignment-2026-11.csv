@@ -129,7 +129,7 @@ jointrde,yn,jointrde,24,0.827,1,0.707,1,1,"16(1),27(3)",
 strike,yn,strike,16,0.945,1,1.0,1,1,27(3),
 leisure,yn,leisure,24,0.446,0,0.251,1,1,27(2),
 standliv,yn,standliv,24,0.333,0,0.255,0,,28(1),assistance for a life in dignity; no general standard-of-living right
-transfer,yn,transfer,22,0.142,0,0.133,0,0,,
+transfer,yn,transfer,22,0.142,0,0.133,1,0,18(1),owners may dispose of property
 testate,yn,testate,24,0.091,0,0.108,0,0,,
 inherit,yn,inherit,23,0.473,0,0.445,1,1,18(4),
 busines,yn,busines,23,0.565,1,0.494,1,1,19(1),
@@ -335,3 +335,7 @@ agnom_4,multi,agnom,18,0.059,0,0.16,0,0,64(3),
 agnom_6,multi,agnom,18,0.103,0,0.0,1,0,64(3),
 agap_1,multi,agap,18,0.34,0,0.339,0,0,64(3),
 agap_4,multi,agap,18,0.104,0,0.0,1,1,64(3),
+intprop_1,multi,intprop,26,0.15,0,0.103,0,0,18(1),"general protection of intellectual property; no named patent, copyright or trademark rule"
+intprop_2,multi,intprop,26,0.307,0,0.302,0,1,18(1),"general protection of intellectual property; no named patent, copyright or trademark rule"
+intprop_3,multi,intprop,26,0.044,0,0.103,0,0,18(1),"general protection of intellectual property; no named patent, copyright or trademark rule"
+intprop_4,multi,intprop,26,0.145,0,0.096,1,0,18(1),"general protection of intellectual property; no named patent, copyright or trademark rule"

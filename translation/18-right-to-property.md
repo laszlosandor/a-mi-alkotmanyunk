@@ -33,18 +33,31 @@ primary_sources:
   - country: MT
     article: "37"
     why: "no compulsory taking of property without adequate compensation and access to a court"
-hungarian_baseline_used: full
+  - country: PT
+    article: "62(1)"
+    why: "private property and its transfer during life or on death"
+  - country: SI
+    article: "60"
+    why: "protection of copyright and rights arising from creative and inventive work"
+  - country: SE
+    article: "IG 2:16"
+    why: "rights in works of authors, artists and photographers under law"
+  - country: EU CFR
+    article: "17(1)–(2)"
+    why: "ownership, use and disposal of possessions, and protection of intellectual property"
+hungarian_baseline_used: partial
 durability: EXPROP Mainstream with ~0 post-1990 repeals; 'fair' is the EU modal compensation standard (topics 02/03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v4
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v5
 ---
 
 ## 18. cikk — A tulajdonhoz való jog
 
-(1) A tulajdonhoz való jog biztosított.
+(1) Mindenkinek joga van a tulajdonhoz, tulajdona használatához és ahhoz, hogy arról
+rendelkezzen. A szellemi tulajdont törvény védi.
 
 (2) A tulajdon kötelezettségekkel jár; használata a közjót is szolgálja.
 

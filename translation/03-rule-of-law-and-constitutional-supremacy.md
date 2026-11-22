@@ -9,9 +9,6 @@ primary_sources:
   - country: PL
     article: "8"
     why: "the Constitution is the supreme law of the Republic"
-  - country: SK
-    article: "2"
-    why: "state bodies may act only on the basis of the Constitution, within its limits"
   - country: FI
     article: "2"
     why: "the exercise of public powers is based on an Act; the law is strictly observed in all public activity"
@@ -21,13 +18,19 @@ primary_sources:
   - country: LT
     article: "7"
     why: "any law or other act contrary to the Constitution is invalid"
+  - country: SK
+    article: "2(2)–(3)"
+    why: "public bodies require legal authority and individuals may do what the law does not prohibit"
+  - country: PL
+    article: "31(2)"
+    why: "no one may be compelled to do what the law does not require"
 hungarian_baseline_used: partial
 durability: Mainstream + durable (constitutional-supremacy/court cluster 76% EUw, zero peer removals); separation clause uncoded (topic 04)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v3
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v4
 ---
 
 ## 3. cikk — A jogállamiság és az Alkotmány elsőbbsége
@@ -44,3 +47,6 @@ ruházott hatáskörök keretei között járnak el.
 (4) Az Alkotmánnyal ellentétes törvény vagy más jogi aktus hatálytalan.
 
 (5) Az Alkotmánnyal való összhangot az Alkotmánybíróság biztosítja.
+
+(6) Mindenki szabadon megteheti, amit jogszabály nem tilt. Közhatalmi szerv csak
+törvényi felhatalmazás alapján köthet valamely tevékenységet engedélyhez.
