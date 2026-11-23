@@ -39,10 +39,36 @@ Hungary’s 26 EU peers occupy the first 26 places. The ranking guided which cou
 24. Italy
 25. Bulgaria
 26. Belgium
+27. Switzerland
+28. Iceland
+29. Norway
+30. New Zealand
+31. Canada
+32. Australia
+33. United Kingdom
+34. South Korea
+35. Costa Rica
+36. Taiwan
+37. Japan
+38. Serbia
+39. Chile
+40. Mauritius
+41. Israel
+42. Argentina
+43. Uruguay
+44. United States
+45. Montenegro
+46. Ukraine
+47. Brazil
+48. North Macedonia
+49. South Africa
+50. India
 
 The [published ranking](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) gives scores for the top 50 countries and lists the data sources.
 
-You can explore a question yourself. The [reader prompts for Claude Code and Codex](https://github.com/laszlosandor/a-mi-alkotmanyunk/tree/main/prompts/olvasok) (in Hungarian) walk you through comparing two provisions, trying a change against a case and preparing a suggestion for your own review.
+The weighted comparison includes all 50 countries. Across 368 items in the 2023 data the draft agrees with them on 67.7%, and with the 26 EU peers on 69.6% on those same items. The UK record covers selected written constitutional instruments. It captures little of how conventions and case law work in practice. Singapore appears separately because the published ranking supplies no weight for it. [Full comparison and country results](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/reviews/weighted-alignment-2026-11-22.md)
+
+You can use the [reader prompts for Claude Code and Codex (in Hungarian)](/mintakeresek/) to compare a clause or try a change against a concrete case.
 
 ## Why two languages?
 

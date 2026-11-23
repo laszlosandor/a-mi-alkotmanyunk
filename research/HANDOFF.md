@@ -123,6 +123,10 @@ All 102 bilingual units received a line-by-line reading. The [consistency review
 
 Ten paired articles revise prior hearings, covert surveillance, parliamentary oversight, local self-government, public finance and independent tenure. The [round review](reviews/consistency-2026-11-20.md) records the length comparison, the search for omissions and the municipal choices. The [oversight review](reviews/oversight-2026-11-20.md) distinguishes forecast scrutiny, programme evaluation and executive research. Article numbers and public URLs remain stable.
 
+## November 22 follow-up
+
+The [full weighted alignment](reviews/weighted-alignment-2026-11-22.md) covers all 50 countries whose weights were published. The [broader source review](reviews/beyond-eu-2026-11-22.md) gives candidate changes to consider alongside the editor’s next full-text notes. The [institutional inventory](reviews/institutional-grounding-2026-11-22.md) examines who needs constitutional recognition, independence or ordinary-law authority. The Hungarian site hosts [reader prompts](../tartalom/mintakeresek.md).
+
 ## Next actions
 
 The [ranked peer review](reviews/ranked-peer-reading-2026-11-21.md) records the 21 November notes. The [bilingual consistency review](reviews/consistency-2026-11-22.md) records the scenario checks. Four paired articles now cover private initiative (3), public-task records and court enforcement (14), property and IP (18), and entry to a trade (19). Readers can use the [portable Hungarian prompts](../prompts/olvasok/README.md). The [20 November plan](reviews/constitutional-depth-2026-11-20.md) remains a guide to issues such as citizenship redress, protection for readers and timely parliamentary scrutiny of EU proposals. Its illustrative word allowances do not set a target length.

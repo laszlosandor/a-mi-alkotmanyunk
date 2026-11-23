@@ -38,8 +38,36 @@ Az első 26 helyen Magyarország uniós társai állnak. A sorrend abban segíte
 24. Olaszország
 25. Bulgária
 26. Belgium
+27. Svájc
+28. Izland
+29. Norvégia
+30. Új-Zéland
+31. Kanada
+32. Ausztrália
+33. Egyesült Királyság
+34. Dél-Korea
+35. Costa Rica
+36. Tajvan
+37. Japán
+38. Szerbia
+39. Chile
+40. Mauritius
+41. Izrael
+42. Argentína
+43. Uruguay
+44. Egyesült Államok
+45. Montenegró
+46. Ukrajna
+47. Brazília
+48. Észak-Macedónia
+49. Dél-afrikai Köztársaság
+50. India
 
 A közzétett [rangsorban](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) az első ötven ország pontszámait és az adatforrásokat is megtalálod.
+
+Mind az ötven országot összevetettük a tervezettel. A 2023-as adatokból képzett 368 tételben a súlyozott egyezés 67,7%. Ugyanezeken a tételeken a 26 uniós országgal 69,6% az egyezés. Az Egyesült Királyságot is össze lehet hasonlítani a kiválasztott írott alkotmányos szövegei alapján. Az ottani bírói gyakorlatról és politikai szokásokról ez a mérés keveset mond. Szingapúrhoz nem maradt fenn közzétett súly, ezért külön szerepel az [összehasonlításban](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/reviews/weighted-alignment-2026-11-22.md).
+
+Megnéznéd, mit jelent egyetlen szabály a gyakorlatban? [Mintakérések Claude Code-hoz és Codexhez](/mintakeresek/)
 
 ## Miért két nyelven?
 

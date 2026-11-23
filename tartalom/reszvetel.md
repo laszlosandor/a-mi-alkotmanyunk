@@ -6,6 +6,10 @@ leiras: Nyilvános vitára szánt tervezet. Olvasd el, és mondd meg, min válto
 
 Ez a szöveg attól lesz jobb, ha elolvasod, és megmondod, hol téved vagy hol pontatlan. Nem kell hozzá jogi végzettség, és programozni sem kell tudnod. Kezdd egyetlen cikkel vagy bekezdéssel: mi a gond vele, mit változtatnál, és miért?
 
+## Kipróbálnád az ötletedet beküldés előtt?
+
+A [Mintakérések Claude Code-hoz és Codexhez](/mintakeresek/) oldalon találsz két bemásolható magyar szöveget. Az egyikkel külföldi példát kereshetsz. A másikkal megnézheted, hogyan működne a mondatod egy konkrét esetben. Te döntöd el, melyik változatot küldöd be.
+
 ## Hogyan küldhetsz javaslatot?
 
 **A honlapon, fiók nélkül.** A [javaslat](/javaslat/) oldalon magyarul leírhatod, melyik cikkről van szó, mit javasolsz és miért. Elérhetőséget csak akkor adj meg, ha választ szeretnél. Külön megmondhatod, hogy idézhetjük-e a javaslatodat a nyilvános vitában.
@@ -27,10 +31,6 @@ Nem kell kész jogszabályszöveget írnod. Ugyanennyit ér egy konkrét helyzet
 3. Indokold meg egy-két mondatban.
 
 Egy javaslat egy témáról szóljon. Így tudunk érdemben válaszolni rá.
-
-## Megnéznéd, mit írnak erről máshol?
-
-Ki döntheti el például, nyithat-e még egy üzlet a városban? A [Claude Code-ban és a Codexben használható mintakérésekkel](https://github.com/laszlosandor/a-mi-alkotmanyunk/tree/main/prompts/olvasok) megkeresheted más országok szabályait, vagy kipróbálhatod a saját ötletedet a tervezeten. A példát átírhatod a téged érdeklő kérdésre. Az eredményt először te olvasod el. Ha hozzászólnál, te választod ki, mit küldesz be.
 
 ## Ha otthonosan mozogsz a GitHubon
 

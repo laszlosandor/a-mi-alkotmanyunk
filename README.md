@@ -21,6 +21,7 @@ kiskaput a hatalommal való visszaélésre.
   indul ki.
 - **Bevált mintákra.** A [kutatási terv](research/PLAN.md) a demokratikus
   országok alkotmányait rangsorolta, az uniós tagállamokat előnyben részesítve.
+  Az [összehasonlítás](research/reviews/weighted-alignment-2026-11-22.md) mind az ötven közzétett súlyt figyelembe veszi.
   A tervezet nem újat akar kitalálni, hanem megmondja, honnan vette a
   megoldásait. A módszerről és a korlátairól a honlap
   [módszertani oldala](https://amialkotmanyunk.hu/modszertan/) szól.

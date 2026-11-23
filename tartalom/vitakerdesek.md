@@ -70,10 +70,17 @@ A tervezet védi a szülő jogát ahhoz, hogy nevelje a gyermekét, és az örö
 
 A finn alkotmány azt is kimondja, hogy az anyagiak ne zárjanak el valakit a képességeinek megfelelő tanulástól. Olaszországban az alkotmány az ösztöndíjat és a családok támogatását is nevesíti. Írnál-e a 25. cikkbe olyan kötelezettséget, amelyre a tehetséges, de szegény diák hivatkozhat? Melyik döntést hagynád az iskolára vagy a törvényhozásra? [Finn alkotmány, 16. §](https://www.finlex.fi/api/media/statute-foreign-language-translation/688686/mainPdf/main.pdf) · [Olasz alkotmány, 34. cikk](https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-ii/articolo-34)
 
+## Mit védjünk, ha átszerveznek egy kutatóintézetet?
+
+A 25. cikk szerint a tudományos kutatásokat csak a tudomány művelői értékelhetik. Tegyük fel, hogy egy kutatócsoport eredménye kényelmetlen annak a minisztériumnak, amely a munkát finanszírozta. Ki dönthet a közlésről akkor, ha közben az intézet új fenntartóhoz került?
+
+A hatályos magyar Alaptörvény név szerint is védi a Magyar Tudományos Akadémia és a Magyar Művészeti Akadémia tudományos és művészeti szabadságát. A horvát alkotmány az egyetemek önállóságát mondja ki. Melyik döntést bíznád magukra a kutatókra? Mi indokolná, hogy az Akadémiát név szerint is megvédjük? [A magyar Alaptörvény X. cikke](https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00) · [A horvát alkotmány 68. cikke](https://www.sabor.hr/en/information-access/important-legislation/constitution-republic-croatia-consolidated-text) · [Az intézmények áttekintése](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/reviews/institutional-grounding-2026-11-22.md)
+
 ## Mit vehetnénk még át más alkotmányokból?
 
-Érdemes a külföldi alkotmányokban körülnézni. Melyik szabálynak látnád hasznát itthon is?
+Ha szeretnél külföldi példát keresni vagy átírni egy mondatot, válassz egy kérdést az alábbiakból. [Mintakérések Claude Code-hoz és Codexhez](/mintakeresek/)
 
+- **Mi történik a szavazás előtti utolsó módosítással?** Svájcban a fontos törvények előkészítésekor az érintettek is elmondhatják a véleményüket. Dél-Afrikában a törvényhozásnak lehetőséget kell adnia a nyilvános részvételre. Ha egy képviselő közvetlenül a szavazás előtt teszi hozzá a törvényhez a legfontosabb rendelkezést, legyen-e újra idő hozzászólni? [Svájc és Dél-Afrika példája](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/reviews/beyond-eu-2026-11-22.md)
 - **Kísérleti törvények.** A [francia alkotmány](https://www.constituteproject.org/constitution/France_2024) megengedi, hogy egy törvény egyes szabályai korlátozott időre és célra, kísérletként lépjenek hatályba. Segítené-e ez, hogy az állam kipróbálja, mi működik?
 - **Mire való az állam?** A [svéd alkotmány](https://www.constituteproject.org/constitution/Sweden_2012) kimondja, hogy a közhatalom alapvető célja az egyén személyes, gazdasági és kulturális jóléte. Kell-e ilyen mondat a magyar szövegbe?
 - **Az államhatár.** A [finn alkotmány](https://www.constituteproject.org/constitution/Finland_2018) szerint a határt csak az országgyűlés hozzájárulásával lehet megváltoztatni. A tervezet csak annyit mond, hogy az ország egységes és oszthatatlan (1. cikk).

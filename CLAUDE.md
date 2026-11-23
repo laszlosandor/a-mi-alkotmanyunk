@@ -15,7 +15,7 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-11-20)
+## Project status (as of 2026-11-22)
 
 - **Milestone:** a media discussion release; no deadline. László Sándor has
   final editorial authority. English is the initial baseline; Hungarian-only
@@ -67,6 +67,8 @@ scaffolding first; do not improvise.
 - **November 20 discussion text:** Articles 11, 23, 46, 71, 72, 74, 79, 80, 83 and
   86 revise administrative and independent oversight, local powers and finances.
   See the November 20 DECISIONS entry and the dated consistency and oversight reviews.
+- **November 21 notes (completed 22 November):** Articles 3, 14, 18 and 19 cover private initiative, public information, property and market access. See `research/reviews/ranked-peer-reading-2026-11-21.md` and the linked topic reviews. The revised CCP comparison gives 67.2% on 340 items. Public reader prompts live at `prompts/olvasok/README.md`.
+- **November 22 research and participation:** See `research/reviews/weighted-alignment-2026-11-22.md`, `beyond-eu-2026-11-22.md` and `institutional-grounding-2026-11-22.md` in the same directory. All 50 published weights enter the main benchmark. The Hungarian site offers reader prompts at `/mintakeresek/`.
 - **Hungarian:** complete, with hu-vN statuses. Offices and "állam" are
   lower-case (owner decision 2026-11-10; STYLE-HU §4). Exact paired source/body
   versions are tracked in `research/bilingual-revisions.json`; draft labels are
@@ -255,9 +257,11 @@ preprints that anchor that calibration.
 
 `research/country-weights.md` is the lookup sheet for which constitutions
 get the most weight in any borrowing decision. Top-26 are all EU
-members (the EU multiplier ensures this). Non-EU sources (Switzerland,
-Norway, Iceland, etc.) carry a × 0.65 multiplier and are consulted where
-EU sources are silent or weak on a specific topic.
+members (the EU multiplier ensures this). The main benchmark and the search for ideas cover all 50 published weights.
+Report the EU-26 comparison separately. Look for strong non-EU wording even
+where EU precedents exist. The published weights already include membership
+multipliers. Unranked comparators such as Singapore can be read and scored
+individually. See the 22 November full-ranking review and its limits.
 
 Hungarian baseline is the historical anchor, filtered for
 abuse-resistance per `research/topics/hungarian-baseline.md`.
