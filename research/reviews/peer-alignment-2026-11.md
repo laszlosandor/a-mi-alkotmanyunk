@@ -10,7 +10,7 @@ much as the reverse.
 
 - Draft coding, with the article behind every answer: `draft-ccp-coding-2026-11.csv`
 - One row per compared item: `peer-alignment-2026-11.csv`
-- Recompute: `python3 scripts/peer_alignment.py --lists --csv research/reviews/peer-alignment-2026-11.csv`
+- Recompute the EU benchmark with `python3 scripts/peer_alignment.py --pool eu --lists --csv research/reviews/peer-alignment-2026-11.csv`. The [full ranked comparison](weighted-alignment-2026-11-22.md) includes the other 24 published country weights.
 
 ## Current comparison, 22 November 2026
 

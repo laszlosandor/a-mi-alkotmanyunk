@@ -11,6 +11,20 @@ import constitute_client as client
 
 
 class ConstituteClientTests(unittest.TestCase):
+    def test_ranked_aliases_only_return_an_in_force_edition(self):
+        entries = [
+            {"country_id": "United_Kingdom_of_Great_Britain_and_Northern_Ireland__the",
+             "id": "UK", "in_force": True, "is_draft": "false"},
+            {"country_id": "Ireland", "id": "Old", "in_force": False},
+            {"country_id": "Ireland", "id": "Draft", "in_force": "true", "is_draft": True},
+            {"country_id": "Iceland", "id": "Iceland", "in_force": True},
+        ]
+        with patch.object(client, "fetch_constitutions", return_value=entries):
+            result = client.resolve_peer_cons_ids(["UK", "Ireland", "Iceland"])
+        self.assertEqual(result["UK"]["cons_id"], "UK")
+        self.assertIsNone(result["Ireland"])
+        self.assertEqual(result["Iceland"]["cons_id"], "Iceland")
+
     def test_offline_topic_and_request_specific_section_cache(self):
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp)

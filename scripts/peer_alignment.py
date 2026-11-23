@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Two-way alignment of the draft with the weighted EU peers on the CCP questionnaire.
+"""Two-way alignment of the draft with the ranked peers on the CCP questionnaire.
 
 The draft is coded by hand on the same questions the Comparative Constitutions
 Project asked of every constitution (`research/reviews/draft-ccp-coding-2026-11.csv`,
 one row per variable with the article that carries the answer). This script
-compares that coding with the 2023 CCP rows of the 26 EU peers, cell by cell,
+compares that coding with the 2023 CCP rows of the ranked countries, cell by cell,
 so that "a peer has it and the draft does not" counts exactly as much as the
 reverse. Two benchmarks come from the same data: how far each peer agrees with
 the other peers, and how far the 2011 Fundamental Law does.
@@ -14,8 +14,11 @@ not measure wording, strength or practice, and the peer rows carry CCP's own
 coding choices (many are carried forward from earlier years).
 
 Usage
-  peer_alignment.py                 print the summary
+  peer_alignment.py                 compare all 50 published weights
+  peer_alignment.py --pool eu       reproduce the EU-26 benchmark and its item universe
+  peer_alignment.py --items eu      compare the full pool on the EU benchmark items
   peer_alignment.py --csv PATH      also write one row per compared item
+  peer_alignment.py --countries-csv PATH  write the country comparisons and denominators
   peer_alignment.py --lists         print both difference lists in full
 """
 import argparse
@@ -25,26 +28,14 @@ import re
 import statistics
 from pathlib import Path
 
+from ranked_peers import load_weights
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data/characteristics/ccpcnc_v5.csv"
 CODING = ROOT / "research/reviews/draft-ccp-coding-2026-11.csv"
-WEIGHTS = ROOT / "research/country-weights.md"
 YEAR = "2023"
-# country-weights.md label -> (code, CCP country name)
-PEERS = {
-    "Ireland": ("IE", "Ireland"), "Malta": ("MT", "Malta"), "Austria": ("AT", "Austria"),
-    "Germany": ("DE", "Germany"), "Luxembourg": ("LU", "Luxembourg"), "Finland": ("FI", "Finland"),
-    "Slovenia": ("SI", "Slovenia"), "Slovakia": ("SK", "Slovak Republic"), "Sweden": ("SE", "Sweden"),
-    "Denmark": ("DK", "Denmark"), "Greece": ("GR", "Greece"), "Spain": ("ES", "Spain"),
-    "Portugal": ("PT", "Portugal"), "Poland": ("PL", "Poland"), "Netherlands": ("NL", "Netherlands"),
-    "Lithuania": ("LT", "Lithuania"), "Estonia": ("EE", "Estonia"), "Czech Rep.": ("CZ", "Czech Republic"),
-    "Latvia": ("LV", "Latvia"), "Cyprus": ("CY", "Cyprus"), "Croatia": ("HR", "Croatia"),
-    "Romania": ("RO", "Romania"), "France": ("FR", "France"), "Italy": ("IT", "Italy"),
-    "Bulgaria": ("BG", "Bulgaria"), "Belgium": ("BE", "Belgium"),
-}
 NOT_ASKED = {"", "97", "99"}          # unable to determine, not applicable
 SPECIAL = {"90", "96", "97", "98", "99"}
-MIN_ANSWERS = 13                      # a difference is listed only if half the peers answer the question
 # CCP questionnaire order, cut into the blocks a reader would recognise
 BLOCKS = [
     ("General and amendment", "tranprov", "amndapct"),
@@ -59,18 +50,6 @@ BLOCKS = [
 ]
 
 
-def load_weights():
-    peers = []
-    for line in WEIGHTS.read_text(encoding="utf-8").splitlines():
-        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
-        if len(cells) == 10 and cells[0].isdigit() and cells[1] in PEERS:
-            code, name = PEERS[cells[1]]
-            peers.append({"code": code, "name": name, "rank": int(cells[0]), "weight": float(cells[2])})
-    if len(peers) != len(PEERS):
-        raise SystemExit("country-weights.md does not list all 26 EU peers")
-    return peers
-
-
 def load_rows(names):
     csv.field_size_limit(10 ** 9)
     if not DATA.exists():
@@ -79,10 +58,14 @@ def load_rows(names):
     with DATA.open(encoding="utf-8", errors="replace", newline="") as handle:
         reader = csv.reader(handle)
         header = [column.lower() for column in next(reader)]
-        country, year = header.index("country"), header.index("year")
+        country, year, in_force = (header.index(key) for key in ("country", "year", "c_inforce"))
         for raw in reader:
-            if raw[year].split(".")[0] == YEAR and raw[country] in names:
+            if raw[year].split(".")[0] == YEAR and raw[in_force].split(".")[0] == "1" and raw[country] in names:
+                if raw[country] in rows:
+                    raise ValueError(f"Multiple in-force CCP observations for {raw[country]} in {YEAR}")
                 rows[raw[country]] = {key: value.split(".")[0] for key, value in zip(header, raw)}
+    for name in names - rows.keys():
+        rows[name] = {}  # retain an explicitly unscorable country in the coverage ledger
     return header, rows
 
 
@@ -91,9 +74,10 @@ def load_coding():
         return list(csv.DictReader(handle))
 
 
-def build_items(coding, header, rows):
+def build_items(coding, header, rows, item_countries=None):
     """Return (items, draft, table): item ids, the draft's answers, each country's answers."""
     items, draft, table = [], {}, {name: {} for name in rows}
+    selection = rows.keys() if item_countries is None else item_countries
     for entry in coding:
         var, kind, value = entry["variable"], entry["kind"], entry["value"].strip()
         if kind == "yn":
@@ -124,7 +108,7 @@ def build_items(coding, header, rows):
                 code = column.rsplit("_", 1)[1]
                 answers = {name: None if name in skipped else {"0": 0, "1": 1}.get(row.get(column))
                            for name, row in rows.items()}
-                if code not in mine and 1 not in answers.values():
+                if code not in mine and not any(answers[name] == 1 for name in selection):
                     continue                      # nobody has it: carries no information
                 items.append((column, kind, var, entry))
                 draft[column] = 1 if code in mine else 0
@@ -170,18 +154,53 @@ def majority(table, peers, item, kind):
     return share, (1 if share >= 0.5 else 0), len(answers)
 
 
+def write_country_csv(path, peers, rows, table, draft, hungary, ids, peer_typicality):
+    probes = peers + [{"name": "Singapore", "code": "SG", "rank": "", "weight": "", "status": "unranked"}]
+    countries = []
+    for p in probes:
+        name = p["name"]
+        row = table[name]
+        shared = [i for i in ids if row.get(i) is not None and hungary.get(i) is not None]
+        share, answered = agreement(draft, row, ids)
+        matches = sum(draft[i] == row.get(i) for i in ids if row.get(i) is not None)
+        countries.append({
+            "rank": p["rank"], "code": p["code"], "country": name, "group": p["status"],
+            "consultation_weight": p["weight"], "cowcode": rows[name].get("cowcode", ""),
+            "coding_available": rows[name].get("coding_available", ""), "coding_imputed": rows[name].get("coding_imputed", ""),
+            "items": len(ids), "draft_matches": matches, "draft_observed": answered, "draft_missing": len(ids) - answered,
+            "draft_agreement": round(share, 6) if answered else "",
+            "common_with_hu_observed": len(shared), "common_draft_matches": sum(draft[i] == row[i] for i in shared),
+            "common_hu_matches": sum(hungary[i] == row[i] for i in shared),
+            "peer_with_others": round(peer_typicality[p["code"]], 6) if p["code"] in peer_typicality and answered else "",
+        })
+    with open(path, "w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=countries[0])
+        writer.writeheader()
+        writer.writerows(countries)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--csv", help="write one row per compared item to this path")
+    parser.add_argument("--countries-csv", help="write country agreement, coverage and weight to this path")
+    parser.add_argument("--pool", choices=("ranked", "eu"), default="ranked", help="pool of weighted peers (default: ranked)")
+    parser.add_argument("--items", choices=("pool", "eu"), default="pool",
+                        help="admit checkbox options seen in this pool or in the historic EU benchmark")
     parser.add_argument("--lists", action="store_true", help="print both difference lists in full")
     args = parser.parse_args()
 
-    peers = load_weights()
-    header, rows = load_rows({p["name"] for p in peers} | {"Hungary"})
+    ranked = load_weights()
+    eu = [p for p in ranked if p["status"] == "EU"]
+    peers = eu if args.pool == "eu" else ranked
+    group = "26 EU peers" if args.pool == "eu" else "50 ranked peers"
+    min_answers = math.ceil(len(peers) / 2)
+    # The unranked Singapore comparison gets no influence on item admission or weights.
+    header, rows = load_rows({p["name"] for p in peers} | {"Hungary", "Singapore"})
     position = {column: index for index, column in enumerate(header)}
-    items, draft, table = build_items(load_coding(), header, rows)
+    item_peers = eu if args.items == "eu" else peers
+    item_countries = {p["name"] for p in item_peers} | {"Hungary"}
+    items, draft, table = build_items(load_coding(), header, rows, item_countries)
     ids = [item for item, _, _, _ in items]
-    weights = [p["weight"] for p in peers]
     top = [p for p in peers if p["rank"] <= 10]
     hungary = table["Hungary"]
 
@@ -191,15 +210,15 @@ def main():
                              [p["weight"] for p in chosen])
 
     peer_typicality = {p["code"]: with_peers(table[p["name"]], peers, skip=p["name"]) for p in peers}
-    ordered = sorted(peer_typicality.values())
+    ordered = sorted(x for x in peer_typicality.values() if math.isfinite(x))
     draft_all, hu_all = with_peers(draft, peers), with_peers(hungary, peers)
     print("Items compared: {} (from {} coded variables); peers: {}; CCP year {}".format(
         len(ids), len({v for _, _, v, _ in items}), len(peers), YEAR))
-    print("\nWeighted mean agreement with the 26 EU peers")
+    print(f"\nWeighted mean agreement with the {group}")
     print("  draft                     {:.1%}   (top-10 peers: {:.1%})".format(draft_all, with_peers(draft, top)))
     print("  2011 Fundamental Law      {:.1%}   (top-10 peers: {:.1%})".format(hu_all, with_peers(hungary, top)))
-    print("  a peer with the other 25  median {:.1%}, range {:.1%} to {:.1%}".format(
-        statistics.median(ordered), ordered[0], ordered[-1]))
+    print("  a peer with the other {}  median {:.1%}, range {:.1%} to {:.1%}".format(
+        len(peers) - 1, statistics.median(ordered), ordered[0], ordered[-1]))
     print("  peers that are less typical of the group than the draft: {} of {}".format(
         sum(1 for v in ordered if v < draft_all), len(ordered)))
 
@@ -216,7 +235,7 @@ def main():
         own = {item: majority(table, others, item, kind)[1] for item, kind, _, _ in items}
         return agreement(candidate, own, ids)[0]
 
-    peer_majority = sorted(with_majority(table[p["name"]], skip=p["name"]) for p in peers)
+    peer_majority = sorted(x for p in peers if math.isfinite(x := with_majority(table[p["name"]], skip=p["name"])))
     print("\nShare of items on which the weighted majority answer is also the answer of")
     print("  draft                     {:.1%}".format(with_majority(draft)))
     print("  2011 Fundamental Law      {:.1%}".format(with_majority(hungary)))
@@ -252,6 +271,18 @@ def main():
             p["rank"], p["code"], p["weight"], share, agreement(hungary, table[p["name"]], ids)[0],
             peer_typicality[p["code"]], n))
 
+    print("\nAdditional comparisons on the same item list")
+    subsets = [("EU peers", eu), ("directly coded peers", [p for p in peers if rows[p["name"]].get("coding_imputed") == "0" and rows[p["name"]].get("coding_available") == "1"])]
+    if args.pool == "ranked":
+        subsets.append(("ranked peers outside EU", [p for p in peers if p["status"] != "EU"]))
+    for label, subset in subsets:
+        print("  {} ({}): draft {:.1%}, 2011 text {:.1%}".format(
+            label, len(subset), with_peers(draft, subset), with_peers(hungary, subset)))
+    sg_agree, sg_count = agreement(draft, table["Singapore"], ids)
+    print("  Singapore (unweighted): draft {:.1%}, {} observed items".format(sg_agree, sg_count))
+    if args.countries_csv:
+        write_country_csv(args.countries_csv, peers, rows, table, draft, hungary, ids, peer_typicality)
+
     missing, extra, records = [], [], []
     for item, kind, var, entry in items:
         share, mode, n = majority(table, peers, item, kind)
@@ -262,19 +293,19 @@ def main():
         if kind == "single":
             differs = mine != mode
             record = (item, kind, "{:.0%} answer {}".format(share, mode), "draft {}".format(mine))
-            if differs and share >= 0.5 and n >= MIN_ANSWERS and mode != "98":
+            if differs and share >= 0.5 and n >= min_answers and mode != "98":
                 missing.append((share, item, n, top_share, top_n, hungary.get(item), entry, "peers {} / draft {}".format(mode, mine)))
         else:
-            if mine == 0 and n >= MIN_ANSWERS and (share >= 0.5 or (top_share or 0) >= 0.6):
+            if mine == 0 and n >= min_answers and (share >= 0.5 or (top_share or 0) >= 0.6):
                 missing.append((share, item, n, top_share, top_n, hungary.get(item), entry, ""))
-            if mine == 1 and n >= MIN_ANSWERS and share <= 0.25:
+            if mine == 1 and n >= min_answers and share <= 0.25:
                 extra.append((share, item, n, top_share, top_n, hungary.get(item), entry, ""))
         records.append({"item": item, "kind": kind, "variable": var, "peers_answering": n,
                         "weighted_share": round(share, 3), "majority_answer": mode,
                         "top10_share": "" if top_share is None else round(top_share, 3),
                         "draft": mine, "fundamental_law_2011": "" if hungary.get(item) is None else hungary.get(item),
                         "article": entry["article"], "note": entry["note"]})
-    print("\nDifferences listed only where at least {} peers answer the question".format(MIN_ANSWERS))
+    print("\nDifferences listed only where at least {} peers answer the question".format(min_answers))
     print("Most peers, or most of the top ten, have it and the draft does not: {} items".format(len(missing)))
     print("The draft has it and at most a quarter of the peers do: {} items".format(len(extra)))
     if args.lists:

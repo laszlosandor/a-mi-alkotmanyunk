@@ -6,21 +6,21 @@ Constitute's per-section topic tags (`data-topics`). `sync` caches those
 responses under gitignored `data/constitute_cache/` (CC BY-NC 3.0 — do not
 redistribute); every other command then runs offline.
 
-The pool is read from `research/country-weights.md`: the 26 EU peers plus the
-three top-ranked non-EU peers, with Hungary's current text as a baseline row.
+The pool is read from `research/country-weights.md`: all 50 published weights, plus
+Hungary as a baseline and Singapore as an unweighted comparison.
 Peers are resolved by exact Constitute `country_id`, never by substring
 (substring matching resolved "Ireland" to the United Kingdom).
 
 Commands
   sync                      fetch or refresh the cached full texts
   peers                     show the resolved pool
-  matrix [--min N]          topic x peer presence, weighted EU-26 prevalence
+  matrix [--min N]          topic tags across the ranked texts; also reports EU-26
   topic KEY [KEY ...]       print the sections tagged with a topic
   search REGEX              regex search over the cached texts
   resolve [--csv PATH]      look up every source cited in article frontmatter
   read RANGE                print each draft article beside the text of every
                             provision it cites (the source-reading tool)
-  gaps [--min N]            yes/no CCP features common among the EU peers
+  gaps [--min N]            yes/no CCP features common among ranked peers
                             (the reverse check: what peers have, to compare
                             by hand with what the draft has)
 """
@@ -34,57 +34,26 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from constitute_client import CACHE_DIR, ROOT, XML_DIR, fetch_constitutions, fetch_html  # noqa: E402
+from constitute_client import CACHE_DIR, ROOT, XML_DIR, fetch_html, resolve_peer_cons_ids  # noqa: E402
+from peer_alignment import load_rows
+from ranked_peers import load_weights
 
-WEIGHTS_PATH = ROOT / "research/country-weights.md"
 ONTOLOGY = "http://www.constituteproject.org/ontology/"
 RDF = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}"
 RDFS = "{http://www.w3.org/2000/01/rdf-schema#}"
 XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 
-# country-weights.md label -> (ISO-ish short code, Constitute country_id)
-POOL = {
-    "Ireland": ("IE", "Ireland"), "Malta": ("MT", "Malta"), "Austria": ("AT", "Austria"),
-    "Germany": ("DE", "Germany"), "Luxembourg": ("LU", "Luxembourg"), "Finland": ("FI", "Finland"),
-    "Slovenia": ("SI", "Slovenia"), "Slovakia": ("SK", "Slovakia"), "Sweden": ("SE", "Sweden"),
-    "Denmark": ("DK", "Denmark"), "Greece": ("GR", "Greece"), "Spain": ("ES", "Spain"),
-    "Portugal": ("PT", "Portugal"), "Poland": ("PL", "Poland"), "Netherlands": ("NL", "Netherlands_the"),
-    "Lithuania": ("LT", "Lithuania"), "Estonia": ("EE", "Estonia"), "Czech Rep.": ("CZ", "Czech_Republic_the"),
-    "Latvia": ("LV", "Latvia"), "Cyprus": ("CY", "Cyprus"), "Croatia": ("HR", "Croatia"),
-    "Romania": ("RO", "Romania"), "France": ("FR", "France"), "Italy": ("IT", "Italy"),
-    "Bulgaria": ("BG", "Bulgaria"), "Belgium": ("BE", "Belgium"),
-    "Switzerland": ("CH", "Switzerland"), "Iceland": ("IS", "Iceland"), "Norway": ("NO", "Norway"),
-}
-BASELINE = ("HU", "Hungary")
-
-
 def load_pool():
-    """Return pool rows in consultation order, each with its live Constitute id."""
-    index = [c for c in fetch_constitutions() if c.get("in_force") and not c.get("is_draft")]
-    by_country = {}
-    for entry in index:
-        by_country.setdefault(entry["country_id"], []).append(entry)
-
-    def resolve(country_id):
-        entries = by_country.get(country_id)
-        if not entries:
-            raise SystemExit("No in-force Constitute text for country_id {!r}".format(country_id))
-        return max(entries, key=lambda e: int(e.get("year_revised") or e.get("year_enacted") or 0))
-
-    rows = []
-    for line in WEIGHTS_PATH.read_text(encoding="utf-8").splitlines():
-        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
-        if len(cells) != 10 or not cells[0].isdigit() or cells[1] not in POOL:
-            continue
-        code, country_id = POOL[cells[1]]
-        entry = resolve(country_id)
-        rows.append({"code": code, "label": cells[1], "rank": int(cells[0]), "weight": float(cells[2]),
-                     "status": cells[9], "cons_id": entry["id"], "revised": entry.get("year_revised")})
-    if len(rows) != len(POOL):
-        raise SystemExit("country-weights.md does not list every pool member")
-    entry = resolve(BASELINE[1])
-    rows.append({"code": BASELINE[0], "label": "Hungary (in force)", "rank": 0, "weight": 0.0,
-                 "status": "baseline", "cons_id": entry["id"], "revised": entry.get("year_revised")})
+    """Resolve every ranked peer and the two unweighted texts by exact Constitute id."""
+    rows = load_weights()
+    for code, name, status in (("HU", "Hungary", "baseline"), ("SG", "Singapore", "unranked")):
+        rows.append({"code": code, "name": name, "label": name, "rank": None, "weight": 0.0, "status": status})
+    editions = resolve_peer_cons_ids([row["label"] for row in rows])
+    for row in rows:
+        edition = editions[row["label"]]
+        if edition is None:
+            raise SystemExit(f"No in-force Constitute text for {row['label']}")
+        row.update(cons_id=edition["cons_id"], revised=edition["year_revised"] or edition["year_enacted"])
     return rows
 
 
@@ -191,6 +160,8 @@ def topic_labels():
 def select(pool, spec):
     if spec == "eu":
         return [p for p in pool if p["status"] == "EU"]
+    if spec == "ranked":
+        return [p for p in pool if p["rank"]]
     if spec == "all":
         return pool
     wanted = {code.strip().upper() for code in spec.split(",")}
@@ -205,35 +176,48 @@ def clip(text, limit):
 
 
 def cmd_sync(pool, args):
-    for peer in pool:
+    for peer in select(pool, args.pool):
         fetch_html(peer["cons_id"], use_cache=not args.refresh)
         print("{:3} {:28} {} sections".format(peer["code"], peer["cons_id"], len(load_sections(peer["cons_id"]))))
 
 
 def cmd_peers(pool, args):
     for peer in pool:
-        print("{rank:>2} {code:3} {weight:.3f} {status:8} {cons_id}".format(**peer))
+        rank = str(peer["rank"] or "–")
+        weight = "{:.3f}".format(peer["weight"]) if peer["rank"] else "    –"
+        print(f"{rank:>2} {peer['code']:3} {weight} {peer['status']:8} {peer['cons_id']}")
 
 
 def cmd_matrix(pool, args):
     labels = topic_labels()
-    eu = [p for p in pool if p["status"] == "EU"]
-    total_weight = sum(p["weight"] for p in eu)
+    ranked = select(pool, "ranked")
+    eu = select(pool, "eu")
+    ranked_weight = sum(p["weight"] for p in ranked)
+    eu_weight = sum(p["weight"] for p in eu)
     present = {}
-    for peer in pool:
-        for node in load_sections(peer["cons_id"]):
+    # The CSV carries both populations; a printed EU-only scan needs only EU texts.
+    editions = eu if args.pool == "eu" and not args.csv else pool
+    for peer in editions:
+        nodes = load_sections(peer["cons_id"])
+        if not nodes:
+            raise SystemExit(f"No readable sections in {peer['cons_id']}")
+        for node in nodes:
             for key in node["topics"]:
                 present.setdefault(key, set()).add(peer["code"])
     rows = []
     for key, codes in present.items():
-        eu_codes = [p for p in eu if p["code"] in codes]
+        matches = [p for p in ranked if p["code"] in codes]
+        eu_matches = [p for p in matches if p["status"] == "EU"]
         rows.append({
             "key": key, "label": labels.get(key, {}).get("label", ""), "group": labels.get(key, {}).get("group", ""),
-            "eu_n": len(eu_codes), "eu_weighted_pct": round(100 * sum(p["weight"] for p in eu_codes) / total_weight, 1),
-            "hu_in_force": "HU" in codes, "non_eu": "".join(c for c in ("CH", "IS", "NO") if c in codes),
-            "eu_peers": " ".join(p["code"] for p in eu_codes),
+            "ranked_n": len(matches), "ranked_weighted_pct": round(100 * sum(p["weight"] for p in matches) / ranked_weight, 1),
+            "eu_n": len(eu_matches), "eu_weighted_pct": round(100 * sum(p["weight"] for p in eu_matches) / eu_weight, 1),
+            "hu_in_force": "HU" in codes, "singapore": "SG" in codes,
+            "non_eu": " ".join(p["code"] for p in matches if p["status"] != "EU"),
+            "eu_peers": " ".join(p["code"] for p in eu_matches),
         })
-    rows.sort(key=lambda row: (-row["eu_weighted_pct"], row["key"]))
+    count, pct = f"{args.pool}_n", f"{args.pool}_weighted_pct"
+    rows.sort(key=lambda row: (-row[pct], row["key"]))
     if args.csv:
         with open(args.csv, "w", newline="", encoding="utf-8") as handle:
             writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
@@ -241,10 +225,10 @@ def cmd_matrix(pool, args):
             writer.writerows(rows)
         print("Wrote {} topics to {}".format(len(rows), args.csv))
         return
+    denominator = len(select(pool, args.pool))
     for row in rows:
-        if row["eu_n"] >= args.min:
-            print("{eu_n:>2}/26 {eu_weighted_pct:>5}% {hu} {key:12} {label} [{group}]".format(
-                hu="HU" if row["hu_in_force"] else "--", **row))
+        if row[count] >= args.min:
+            print(f"{row[count]:>2}/{denominator} {row[pct]:>5}% {row['key']:12} {row['label']} [{row['group']}]")
 
 
 def cmd_topic(pool, args):
@@ -393,6 +377,8 @@ def resolve_source(pool_by_code, cache, country, provision):
     if not items:
         return "no article number", []
     if country not in cache:
+        if not (CACHE_DIR / f"html_{peer['cons_id']}_en.json").exists():
+            return "text not cached", []
         cache[country] = load_sections(peer["cons_id"])
     nodes, found = cache[country], []
     for item in items:
@@ -467,52 +453,41 @@ def cmd_read(pool, args):
 
 
 def cmd_gaps(pool, args):
-    """Reverse prevalence scan over CCP v5 (2023 rows): yes/no variables coded 'yes' in many EU peers."""
-    csv.field_size_limit(10 ** 9)
-    data = ROOT / "data/characteristics/ccpcnc_v5.csv"
+    """Reverse prevalence scan over CCP v5 (2023 rows): yes/no variables coded 'yes' among ranked peers."""
     codebook = ROOT / "research/raw/codebook_v5.txt"
-    if not data.exists() or not codebook.exists():
-        raise SystemExit("Needs data/characteristics/ccpcnc_v5.csv and research/raw/codebook_v5.txt (not redistributable).")
+    if not codebook.exists():
+        raise SystemExit("Needs research/raw/codebook_v5.txt, extracted from the CCP v5 codebook.")
     text = codebook.read_text(encoding="utf-8", errors="replace")
     questions = {}
     for match in re.finditer(r"v\d+\.\s*\[([A-Z0-9_]+)\]\s*[–-]\s*(.*?)(?=\n\d+\.\s)", text, re.S):
         if re.match(r"\n1\.\s*Yes", text[match.end():match.end() + 60]):
             questions[match.group(1).lower()] = " ".join(match.group(2).split())
-    names = {"IE": "Ireland", "MT": "Malta", "AT": "Austria", "DE": "Germany", "LU": "Luxembourg", "FI": "Finland",
-             "SI": "Slovenia", "SK": "Slovak Republic", "SE": "Sweden", "DK": "Denmark", "GR": "Greece", "ES": "Spain",
-             "PT": "Portugal", "PL": "Poland", "NL": "Netherlands", "LT": "Lithuania", "EE": "Estonia",
-             "CZ": "Czech Republic", "LV": "Latvia", "CY": "Cyprus", "HR": "Croatia", "RO": "Romania", "FR": "France",
-             "IT": "Italy", "BG": "Bulgaria", "BE": "Belgium", "HU": "Hungary"}
-    by_name = {name: code for code, name in names.items()}
-    rows = {}
-    with data.open(encoding="utf-8", errors="replace", newline="") as handle:
-        reader = csv.reader(handle)
-        header = [c.lower() for c in next(reader)]
-        country, year = header.index("country"), header.index("year")
-        for raw in reader:
-            if raw[year].split(".")[0] == "2023" and raw[country] in by_name:
-                rows[by_name[raw[country]]] = dict(zip(header, raw))
-    eu = [p for p in pool if p["status"] == "EU" and p["code"] in rows]
-    total = sum(p["weight"] for p in eu)
+    peers = select(pool, args.pool)
+    _, rows = load_rows({p["name"] for p in peers} | {"Hungary"})
+    missing = [name for name, row in rows.items() if not row]
+    if missing:
+        raise SystemExit("Missing 2023 CCP records: " + ", ".join(sorted(missing)))
+    total = sum(p["weight"] for p in peers)
     out = []
     for var, question in questions.items():
-        yes = [p for p in eu if rows[p["code"]].get(var, "").split(".")[0] == "1"]
+        yes = [p for p in peers if rows[p["name"]].get(var, "") == "1"]
         if len(yes) >= args.min:
             out.append((len(yes), 100 * sum(p["weight"] for p in yes) / total, var,
-                        rows.get("HU", {}).get(var, "").split(".")[0], question))
+                        rows["Hungary"].get(var, ""), question))
     for n, weighted, var, hungary, question in sorted(out, reverse=True):
-        print("{:>2}/{} {:5.1f}%  {:10} HU2023={:2}  {}".format(n, len(eu), weighted, var, hungary or "-", question[:100]))
+        print("{:>2}/{} {:5.1f}%  {:10} HU2023={:2}  {}".format(n, len(peers), weighted, var, hungary or "-", question[:100]))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="cmd", required=True)
     p_sync = sub.add_parser("sync")
+    p_sync.add_argument("--pool", default="all", help="ranked | eu | all | comma-separated codes")
     p_sync.add_argument("--refresh", action="store_true", help="re-download even if cached")
     sub.add_parser("peers")
     p_matrix = sub.add_parser("matrix")
-    p_matrix.add_argument("--min", type=int, default=0, help="minimum number of EU-26 peers")
-    p_matrix.add_argument("--csv", help="write the full matrix to this path instead of printing")
+    p_matrix.add_argument("--min", type=int, default=0, help="minimum number of peers with the topic tag")
+    p_matrix.add_argument("--csv", help="write counts for both ranked and EU groups; requires the full cache")
     p_topic = sub.add_parser("topic")
     p_topic.add_argument("keys", nargs="+")
     p_search = sub.add_parser("search")
@@ -525,13 +500,15 @@ def main():
     p_read.add_argument("--body", type=int, default=0, help="clip the draft body; 0 = whole body")
     p_read.add_argument("--no-body", action="store_true", help="omit the draft body")
     p_gaps = sub.add_parser("gaps")
-    p_gaps.add_argument("--min", type=int, default=9, help="minimum number of EU peers coded yes")
+    p_gaps.add_argument("--min", type=int, default=9, help="minimum number of peers coded yes")
+    for sub_parser in (p_matrix, p_gaps):
+        sub_parser.add_argument("--pool", choices=("ranked", "eu"), default="ranked", help="scored countries for printed counts")
     for sub_parser in (p_topic, p_search):
-        sub_parser.add_argument("--pool", default="all", help="eu | all | comma-separated codes (default: all)")
+        sub_parser.add_argument("--pool", default="all", help="ranked | eu | all | comma-separated codes (default: all)")
         sub_parser.add_argument("--max", type=int, default=3, help="sections shown per constitution")
         sub_parser.add_argument("--chars", type=int, default=600, help="characters per section; 0 = no limit")
     args = parser.parse_args()
-    pool = load_pool()
+    pool = load_weights() if args.cmd == "gaps" else load_pool()
     {"sync": cmd_sync, "peers": cmd_peers, "matrix": cmd_matrix, "topic": cmd_topic, "search": cmd_search,
      "resolve": cmd_resolve, "read": cmd_read, "gaps": cmd_gaps}[args.cmd](pool, args)
     return 0

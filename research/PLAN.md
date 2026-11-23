@@ -185,10 +185,7 @@ The 26 EU peers other than Hungary occupy the top 26 positions in the recorded t
 - **Ireland** takes first place: near-top democracy, very high GDP, Catholic heritage, moderate cultural distance.
 - **Estonia** and **Czech Republic** are held back by religious distance (highly secular / non-Christian majority).
 
-**Practical guidance for drafting:**
-- **Ranks 1–26 (all EU)**: Always consult. Use the scores to order consultation, then justify each borrowed mechanism on its own merits.
-- **Ranks 27–44 (strong non-EU democracies)**: Consult when an EU source is absent, weak, or when the topic is a known strength of that country (Switzerland on direct democracy, Norway on ombudsman, Japan on civilian control of the military, South Africa on rights catalogue structure, Taiwan on digital-age rights).
-- **Below rank 44**: Background only. Useful chiefly for convergence checks — a clause that appears in *both* top-ranked and very low-ranked constitutions is a strong cross-cultural signal.
+**Current practice, clarified 22 November 2026.** Benchmark against all 50 published scores and retain the EU-26 as a separately reproducible comparison. Search across the full list for common mechanisms and especially clear wording. A good non-EU example can improve a clause even when an EU example exists. Use unranked examples where relevant and identify them separately. For the source and the limits of the 174-country history, see [the ranking](country-weights.md). For the results, see [the full weighted comparison](reviews/weighted-alignment-2026-11-22.md).
 
 ---
 

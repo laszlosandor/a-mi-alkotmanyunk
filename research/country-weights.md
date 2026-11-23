@@ -113,27 +113,20 @@ Cultural distance (PSW 2024) is built from World Values Survey questions and cap
 
 ## Practical guidance for drafting
 
-- **Ranks 1–26 (all EU)** — Always consult. Use the scores to order consultation, then assess and justify the actual mechanism.
-- **Ranks 27–44 (strong non-EU democracies)** — Consult when an EU source is absent, weak, or when the topic is a known strength of that country:
-  - Switzerland: direct democracy, popular initiative
-  - Norway, Iceland: ombudsman, sovereign-wealth governance
-  - New Zealand, Canada, Australia: rights catalogue, statutory bill of rights
-  - Japan: civilian control of the military, pacifism clause
-  - Taiwan: digital-age rights, transitional justice
-  - South Korea: constitutional court design, post-authoritarian transition
-  - Costa Rica: abolition of the military, environmental stewardship
-- **Below rank 44** — Background only. Useful chiefly for *convergence* checks: a clause that appears in both top-ranked and very low-ranked constitutions is a cross-cultural signal worth taking seriously even if any single low-ranked source would not merit direct borrowing.
+Use all 50 published scores in the main alignment comparison. The 26 EU members other than Hungary remain a separately reported comparison because of the shared legal framework. The EU multiplier is already in each score. Applying a second EU filter would exclude 24 ranked countries.
+
+For drafting, look across the ranking for a solution to the specific problem. Record where several legal systems agree, where their mechanisms differ and what a particularly apt clause would do in Hungary. A lower-ranked country can supply the best wording even when EU peers also address the subject. Compare Hungary’s baseline and check EU compatibility before borrowing. An unranked jurisdiction such as Singapore can supply an example or a separate comparison. Give it a weight only if a score is documented.
 
 ---
 
 ## Caveats
 
-1. **The historical scoring exercise reports 174 entries**; only the top 50 are tabulated here. The maintained machine-readable extract contains just the 26 EU peers. No complete 174-entry scoring output is supplied here, so do not describe these tables as a reproducible all-country weighting exercise.
+1. **The historical scoring exercise reports 174 entries**; only the top 50 are tabulated here. The historical CSV extract contains just the 26 EU peers. The current tools read all 50 weights directly from the published table. No complete 174-entry scoring output is supplied here, so do not describe these tables as a reproducible all-country weighting exercise.
 2. **Year enacted ≠ document quality.** The old documents in the top 26 (Netherlands 1814, Belgium 1831, Luxembourg 1868) have been continuously amended. Do not discount them on longevity grounds. See `PLAN.md` §3 on the distinction between document recency and provision durability.
 3. **Country score ≠ article score.** Even a top-ranked country may have a weak clause on a particular topic, and even a low-ranked country may have a strong clause. The country score governs the *order of consultation*, not the final borrowing decision.
 4. **Missing distance values** (marked with median imputation in the earlier draft — here: Costa Rica, Mauritius, Taiwan, India, Brazil, South Africa on cultural distance) should be treated as low-confidence on the distance factor specifically.
 5. **Some source values are approximate** for non-EU countries where I used rounded public estimates rather than the authoritative latest IMF or WVS figures. Sensitivity of the full ranking to those approximations has not been demonstrated; do not cite exact scores as precise. Test alternative weights or plausible source values only if a borderline selection depends on the ranking.
-6. **The scheme is deliberately not EU-exclusive.** The × 0.65 multiplier on non-EU democracies keeps Switzerland, Norway, New Zealand, and others in the pool for topics where EU sources are thin. See `PLAN.md` §2 for the rationale.
+6. **The scheme is deliberately not EU-exclusive.** The × 0.65 multiplier on non-EU democracies keeps Switzerland, Norway, New Zealand, and others in the main comparison and in the search for legal mechanisms. See `PLAN.md` §2 for the rationale.
 
 ---
 

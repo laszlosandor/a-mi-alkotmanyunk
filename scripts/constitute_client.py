@@ -23,6 +23,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from ranked_peers import load_weights
+
 ROOT = Path(__file__).resolve().parent.parent
 XML_DIR = ROOT / "data/constitute"
 CACHE_DIR = ROOT / "data/constitute_cache"
@@ -33,15 +35,6 @@ XML_URLS = {
     "topics": "https://constituteproject.org/topics.xml",
     "chronology": "https://constituteproject.org/chronology.xml",
 }
-
-EU_PEERS = [
-    "Ireland", "Malta", "Austria", "Germany", "Luxembourg", "Finland",
-    "Slovenia", "Slovakia", "Sweden", "Denmark", "Greece", "Spain",
-    "Portugal", "Poland", "Netherlands", "Lithuania", "Estonia",
-    "Czech Republic", "Latvia", "Cyprus", "Croatia", "Romania",
-    "France", "Italy", "Bulgaria", "Belgium",
-]
-
 
 def http_get(url: str, timeout: int = 60) -> bytes:
     req = urllib.request.Request(
@@ -77,11 +70,15 @@ def fetch_constitutions(lang: str = "en", use_cache: bool = True) -> list:
     return data
 
 
-# The weights table abbreviates "Czech Republic" as "Czech Rep.".
+# The Constitute index uses these country identifiers for the ranking labels.
 COUNTRY_IDS = {
     "Netherlands": "Netherlands_the",
     "Czech Republic": "Czech_Republic_the",
     "Czech Rep.": "Czech_Republic_the",
+    "UK": "United_Kingdom_of_Great_Britain_and_Northern_Ireland__the",
+    "USA": "United_States_of_America",
+    "South Korea": "Republic_of_Korea__the",
+    "N. Macedonia": "The_former_Yugoslav_Republic_of_Macedonia",
 }
 
 
@@ -91,15 +88,16 @@ def resolve_peer_cons_ids(peers=None, lang: str = "en") -> dict:
     Matches the exact Constitute `country_id`. Substring matching on the long
     country name resolved "Ireland" to the United Kingdom ("…and Northern Ireland").
     """
-    target_peers = peers or EU_PEERS
+    target_peers = [p["label"] for p in load_weights()] if peers is None else peers
     constitutions = fetch_constitutions(lang=lang)
     resolved = {}
     for peer in target_peers:
         country_id = COUNTRY_IDS.get(peer, peer.replace(" ", "_"))
-        matches = [c for c in constitutions if c.get("country_id") == country_id and not c.get("is_draft")]
-        if matches:
-            in_force = [m for m in matches if m.get("in_force") in (True, "true", 1, "1")]
-            chosen = max(in_force or matches, key=lambda m: int(m.get("year_revised") or m.get("year_enacted") or 0))
+        matches = [c for c in constitutions if c.get("country_id") == country_id
+                   and c.get("is_draft") not in (True, "true", 1, "1")]
+        in_force = [m for m in matches if m.get("in_force") in (True, "true", 1, "1")]
+        if in_force:
+            chosen = max(in_force, key=lambda m: int(m.get("year_revised") or m.get("year_enacted") or 0))
             resolved[peer] = {
                 "cons_id": chosen.get("id"),
                 "country": chosen.get("country"),
@@ -197,7 +195,8 @@ def main() -> int:
     p_sync = sub.add_parser("sync-xml", help="Download Constitute linked-data XML dumps")
     p_sync.add_argument("--only", nargs="*", choices=list(XML_URLS.keys()))
 
-    sub.add_parser("resolve-peers", help="Resolve live cons_id for the 26 EU peers")
+    p_resolve = sub.add_parser("resolve-peers", help="Resolve current edition ids for the published ranking")
+    p_resolve.add_argument("--pool", choices=("ranked", "eu"), default="ranked")
 
     p_top = sub.add_parser("topics", help="Search or list Constitute topic keys")
     p_top.add_argument("--query", default="", help="Substring filter on key or label")
@@ -205,6 +204,7 @@ def main() -> int:
     p_sec = sub.add_parser("sectionstopicsearch", help="Batch-fetch tagged sections across constitutions")
     p_sec.add_argument("--key", required=True, help="Validated Constitute topic key")
     p_sec.add_argument("--cons-id", nargs="*", default=[], help="Explicit cons_id list")
+    p_sec.add_argument("--ranked-peers", action="store_true", help="Include all countries in the published ranking")
     p_sec.add_argument("--eu-peers", action="store_true", help="Include all 26 resolved EU peers")
 
     args = parser.parse_args()
@@ -212,7 +212,7 @@ def main() -> int:
         res = sync_xml(args.only)
         print(json.dumps(res, indent=2))
     elif args.cmd == "resolve-peers":
-        res = resolve_peer_cons_ids()
+        res = resolve_peer_cons_ids([p["label"] for p in load_weights() if args.pool == "ranked" or p["status"] == "EU"])
         print(json.dumps(res, indent=2, ensure_ascii=False))
     elif args.cmd == "topics":
         topics = fetch_topics()
@@ -221,8 +221,8 @@ def main() -> int:
         print(json.dumps(matches, indent=2, ensure_ascii=False))
     elif args.cmd == "sectionstopicsearch":
         cids = list(args.cons_id)
-        if args.eu_peers:
-            peers = resolve_peer_cons_ids()
+        if args.eu_peers or args.ranked_peers:
+            peers = resolve_peer_cons_ids([p["label"] for p in load_weights() if args.ranked_peers or p["status"] == "EU"])
             cids.extend(v["cons_id"] for v in peers.values() if v and v.get("cons_id"))
         data = sections_topic_search(args.key, cids)
         print(json.dumps(data, indent=2, ensure_ascii=False))
