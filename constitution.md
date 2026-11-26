@@ -176,11 +176,16 @@ procedures established by law.
 
 (3) Anyone deprived of liberty has the right to be informed promptly of the
 reasons, to a prompt judicial review of its lawfulness, and to legal assistance.
+If the deprivation of liberty is unlawful, the court shall order immediate release.
 
 (4) No person may be deprived of liberty merely because of inability to fulfil
 a contractual obligation.
 
 (5) Every person unlawfully deprived of liberty has the right to compensation.
+
+(6) Anyone held pending trial has the right to be tried within a reasonable
+time or released pending trial. A court may make release subject to conditions
+necessary to secure that person's attendance.
 
 
 ### Article 11 — Privacy of person, home, and communications
@@ -457,6 +462,13 @@ science may evaluate scientific research.
 to all who are able, and that science and culture flourish and be accessible to
 all.
 
+(7) Every university decides academic matters independently, whatever its form
+of governance. The same guarantee applies to research institutions entrusted
+with a public task. Teachers and researchers decide the content of their work
+and may publish their findings. When an institution fills a teaching or
+research post, teachers or researchers in the field select the appointee. Each
+institution accounts publicly for its use of public funds and assets.
+
 
 ### Article 26 — Right to health protection
 
@@ -718,8 +730,11 @@ the members of the National Assembly.
 
 (d) citizens, under the conditions set out in Article 78.
 
-(2) Laws are adopted by the National Assembly. A cardinal Act is adopted as
-provided in Article 43.
+(2) Before voting on a bill or a substantive amendment, the National Assembly
+shall publish its text and allow a reasonable opportunity for public comment.
+It may shorten the period for comment only for urgent reasons it publishes
+before the vote. The National Assembly adopts laws. A cardinal Act is adopted
+as provided in Article 43.
 
 (3) Within five days of adoption, the Speaker of the National Assembly signs the
 law and transmits it to the President of the Republic.

@@ -39,19 +39,23 @@ hand.*
 | France (FR) | 4, 32, 43, 46, 74, 83, 89, 90, 97 | 9 |
 | Netherlands (NL) | 13, 18, 20, 26, 28, 56, 87, 93, 95 | 9 |
 | Czech Republic (CZ) | Preamble, 51, 68, 70, 82, 88, 93, 97 | 8 |
-| Switzerland (CH) | 12, 18, 24, 28, 46, 77 | 6 |
+| Switzerland (CH) | 12, 18, 24, 28, 42, 46, 77 | 7 |
+| European Convention on Human Rights (ECHR) | 10, 17, 20, 21, 24 | 5 |
+| Croatia (HR) | 25, 44, 65, 67, 86 | 5 |
 | Belgium (BE) | 2, 30, 57, 58 | 4 |
-| European Convention on Human Rights (ECHR) | 17, 20, 21, 24 | 4 |
-| Croatia (HR) | 44, 65, 67, 86 | 4 |
 | CY (CY) | 9, 20, 21 | 3 |
 | Romania (RO) | 46, 83, 97 | 3 |
 | European Charter of Local Self-Government (ECLSG) | 72, 74 | 2 |
 | International Covenant on Civil and Political Rights (ICCPR) | 9, 24 | 2 |
+| Canada (CA) | 10 | 1 |
 | EU General Data Protection Regulation (EU GDPR) | 85 | 1 |
 | Treaty on the Functioning of the European Union (EU TFEU) | 82 | 1 |
+| Iceland (IS) | 10 | 1 |
 | Japan (JP) | 73 | 1 |
 | Mauritius (MU) | 86 | 1 |
 | Norway (NO) | 25 | 1 |
+| Singapore (SG) | 10 | 1 |
+| South Africa (ZA) | 42 | 1 |
 
 ## Weighting methodology (summary)
 

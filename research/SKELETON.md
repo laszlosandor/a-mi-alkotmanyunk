@@ -327,6 +327,21 @@ primary_sources:
   - country: FI
     article: 7
     why: clear procedural protections
+  - country: ECHR
+    article: "5(3), 5(4)"
+    why: "trial within a reasonable time or release pending trial, and release from unlawful detention"
+    url: "https://www.echr.coe.int/documents/d/echr/convention_eng"
+  - country: CA
+    article: "10(c)"
+    why: "release where the court finds the detention unlawful"
+    url: "https://laws-lois.justice.gc.ca/eng/Const/page-12.html"
+  - country: IS
+    article: "67"
+    why: "reasoned judicial decision on remand and a limit based on continuing necessity"
+  - country: SG
+    article: "9(2)"
+    why: "the High Court inquires into a complaint and orders release unless satisfied that custody is lawful"
+    url: "https://sso.agc.gov.sg/Act/CONS1963?ProvIds=pr9-"
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
@@ -337,9 +352,9 @@ cross_refs_in: []
 may be deprived of liberty except on grounds and according to procedures
 established by law. (3) Anyone deprived of liberty has the right to be informed
 promptly of the reasons, to a prompt judicial review of its lawfulness, and to
-legal assistance. (4) No person may be deprived of liberty merely because of
+legal assistance. A court orders immediate release where the deprivation of liberty is unlawful. (4) No person may be deprived of liberty merely because of
 inability to fulfil a contractual obligation. (5) Every person unlawfully
-deprived of liberty has the right to compensation.
+deprived of liberty has the right to compensation. (6) Anyone held pending trial has a right to trial within a reasonable time or release pending trial. A court may attach conditions necessary to secure attendance.
 
 ```yaml
 id: 11
@@ -791,6 +806,13 @@ primary_sources:
   - country: PT
     article: 73-77
     why: comprehensive but not prescriptive
+  - country: FI
+    article: "16, 123"
+    why: freedom of science and higher education, and university self-government
+  - country: HR
+    article: "68"
+    why: "university autonomy and independent decisions on organisation and operation according to law"
+    url: "https://www.sabor.hr/en/information-access/important-legislation/constitution-republic-croatia-consolidated-text"
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
@@ -806,7 +828,7 @@ standards that law prescribes. (5) The freedom of science, of the arts, and of
 teaching is guaranteed. The State may not decide questions of scientific truth;
 only those engaged in science may evaluate scientific research. (6) It is an
 objective of the State that secondary and higher education be open to all who
-are able, and that science and culture flourish and be accessible to all.
+are able, and that science and culture flourish and be accessible to all. (7) Universities and research institutions entrusted with a public task decide academic matters independently under any form of governance. Teachers and researchers decide the content of their work and may publish their findings. Teachers or researchers in the field select the appointee when the institution fills an academic post. Each institution accounts publicly for its use of public funds and assets.
 
 ```yaml
 id: 26
@@ -1253,6 +1275,12 @@ primary_sources:
   - country: ES
     article: 87-91
     why: clear initiative, procedure, and promulgation
+  - country: CH
+    article: "147"
+    why: "participants are invited to comment while important legislation is being prepared"
+  - country: ZA
+    article: "59(1)(a)"
+    why: "the National Assembly facilitates public involvement in its legislative process"
 hungarian_baseline: yes
 length: long
 cross_refs_out: [43, 78]
@@ -1261,7 +1289,7 @@ cross_refs_in: [50, 96]
 
 (1) A law may be initiated by: (a) the Government; (b) any member of the
 National Assembly; (c) a committee of the National Assembly; or (d) citizens,
-under the conditions set out in Article 78. (2) Laws are adopted by the National
+under the conditions set out in Article 78. (2) The Assembly publishes the text of bills and substantive amendments and allows a reasonable opportunity for public comment before the vote. It may shorten the comment period only for urgent reasons it publishes before the vote. Laws are adopted by the National
 Assembly. A cardinal Act is adopted as provided in Article 43. (3) Within five
 days of adoption, the Speaker of the National Assembly signs the law and
 transmits it to the President of the Republic. (4) The President signs and

@@ -24,13 +24,19 @@ primary_sources:
   - country: LT
     article: "71, 72"
     why: "the President signs or returns a law within ten days; if neither, the Speaker signs and promulgates it"
+  - country: CH
+    article: "147"
+    why: "participants are invited to comment while important legislation is being prepared"
+  - country: ZA
+    article: "59(1)(a)"
+    why: "the National Assembly facilitates public involvement in its legislative process"
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: [43, 78]
 referenced_by_articles: [50, 96]
-status: draft-v7
-translated_from: draft-v7
-translation_status: hu-v5
+status: draft-v8
+translated_from: draft-v8
+translation_status: hu-v6
 ---
 
 ## 42. cikk — A törvényalkotás
@@ -45,8 +51,12 @@ translation_status: hu-v5
 
 (d) az állampolgárok, a 78. cikkben meghatározott feltételek szerint.
 
-(2) A törvényeket az Országgyűlés fogadja el. A sarkalatos törvény
-elfogadásáról a 43. cikk rendelkezik.
+(2) A törvényjavaslat és az érdemi módosító javaslat szövegét az Országgyűlés
+a szavazás előtt közzéteszi, és észszerű időt biztosít arra, hogy arról bárki
+véleményt nyilváníthasson. Ezt az időt csak sürgős esetben rövidítheti le.
+A sürgősség indokait a szavazás előtt közzéteszi. A törvényeket az
+Országgyűlés fogadja el. A sarkalatos törvény elfogadásáról a 43. cikk
+rendelkezik.
 
 (3) Az Országgyűlés elnöke az elfogadástól számított öt napon belül aláírja a
 törvényt, és megküldi a köztársasági elnöknek.

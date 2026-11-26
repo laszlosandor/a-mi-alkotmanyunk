@@ -13,8 +13,8 @@ primary_sources:
     article: "109"
     why: "equal opportunities to higher education on the basis of qualifications"
   - country: FI
-    article: "16"
-    why: "equal opportunity according to ability; freedom of science, the arts and higher education"
+    article: "16, 123"
+    why: "equal access, freedom of science and higher education, and university self-government"
   - country: PL
     article: "48(1)"
     why: "parents' right to rear their children according to their convictions"
@@ -40,13 +40,17 @@ primary_sources:
   - country: LV
     article: "112"
     why: "everyone has the right to education; primary and secondary education are free; primary education is compulsory"
+  - country: HR
+    article: "68"
+    why: "university autonomy and independent decisions on organisation and operation according to law"
+    url: "https://www.sabor.hr/en/information-access/important-legislation/constitution-republic-croatia-consolidated-text"
 hungarian_baseline_used: full
 durability: EDUCATE 96% EUw anchor-grade, near-immovable (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v4
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v5
 ---
 
 ## 25. cikk — Az oktatáshoz való jog
@@ -70,3 +74,11 @@ kizárólag a tudomány művelői jogosultak.
 (6) Államcél, hogy a közép- és a felsőfokú oktatás nyitva álljon mindenki
 előtt, aki arra képes, és hogy a tudomány és a kultúra gyarapodjék, és
 mindenkinek hozzáférhető legyen.
+
+(7) Az egyetemek és a közfeladatot ellátó kutatóintézetek irányítási
+formájuktól függetlenül önállóan döntenek oktatási és tudományos kérdésekben.
+Az oktatók és a kutatók maguk döntenek munkájuk tartalmáról, és eredményeiket
+közzétehetik. Ha az intézmény oktatói vagy kutatói állást tölt be, az adott
+szakterület oktatói vagy kutatói választják ki, hogy kit alkalmazzanak.
+Az intézmények nyilvánosan elszámolnak az általuk felhasznált közpénzekkel
+és közvagyonnal.

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 25: Right to education** of the proposed Hungarian constitution.
 
-This article belongs to Part III — Social, Economic, and Cultural Rights and Objectives of the State. Current file status: **draft-v2**
+This article belongs to Part III — Social, Economic, and Cultural Rights and Objectives of the State. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -36,6 +36,8 @@ This article belongs to Part III — Social, Economic, and Cultural Rights and O
 
 - DE, Article 7: parental rights, school system, religious instruction
 - PT, Article 73-77: comprehensive but not prescriptive
+- FI, Article 16, 123: freedom of science and higher education, and university self-government
+- HR, Article 68: university autonomy and independent decisions on organisation and operation according to law
 
 ### Hungarian baseline use
 
@@ -46,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) Every person has the right to education. (2) Primary education is free and compulsory. (3) In higher education maintained by the State, every person has an equal opportunity of admission according to ability. (4) Parents have the right to choose the education of their children. Schools may be founded freely under conditions set out in law. All schools are subject to State supervision of the standards that law prescribes. (5) The freedom of science, of the arts, and of teaching is guaranteed. The State may not decide questions of scientific truth; only those engaged in science may evaluate scientific research. (6) It is an objective of the State that secondary and higher education be open to all who are able, and that science and culture flourish and be accessible to all.
+> (1) Every person has the right to education. (2) Primary education is free and compulsory. (3) In higher education maintained by the State, every person has an equal opportunity of admission according to ability. (4) Parents have the right to choose the education of their children. Schools may be founded freely under conditions set out in law. All schools are subject to State supervision of the standards that law prescribes. (5) The freedom of science, of the arts, and of teaching is guaranteed. The State may not decide questions of scientific truth; only those engaged in science may evaluate scientific research. (6) It is an objective of the State that secondary and higher education be open to all who are able, and that science and culture flourish and be accessible to all. (7) Universities and research institutions entrusted with a public task decide academic matters independently under any form of governance. Teachers and researchers decide the content of their work and may publish their findings. Teachers or researchers in the field select the appointee when the institution fills an academic post. Each institution accounts publicly for its use of public funds and assets.
 
 ### Drafting instructions
 
@@ -65,11 +67,17 @@ primary_sources:
   - country: PT
     article: 73-77
     why: comprehensive but not prescriptive
+  - country: FI
+    article: 16, 123
+    why: freedom of science and higher education, and university self-government
+  - country: HR
+    article: 68
+    why: university autonomy and independent decisions on organisation and operation according to law
 hungarian_baseline_used: full
 durability: EDUCATE 96% EUw anchor-grade, near-immovable (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

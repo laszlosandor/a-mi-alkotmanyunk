@@ -13,14 +13,14 @@ ARTICLES = ROOT / "articles"
 OUT = ROOT / "SOURCES.md"
 
 NAMES = {
-    "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CH": "Switzerland",
+    "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CA": "Canada", "CH": "Switzerland",
     "CZ": "Czech Republic", "DE": "Germany", "DK": "Denmark", "EE": "Estonia",
     "ES": "Spain", "FI": "Finland", "FR": "France", "GR": "Greece",
     "HR": "Croatia", "HU": "Hungary (1949/1989 and 2011 baselines)",
     "IE": "Ireland", "IS": "Iceland", "IT": "Italy", "JP": "Japan",
     "KR": "South Korea", "LT": "Lithuania", "LU": "Luxembourg",
     "LV": "Latvia", "MT": "Malta", "MU": "Mauritius", "NL": "Netherlands", "NO": "Norway",
-    "PL": "Poland", "PT": "Portugal", "RO": "Romania", "SE": "Sweden",
+    "PL": "Poland", "PT": "Portugal", "RO": "Romania", "SE": "Sweden", "SG": "Singapore",
     "SI": "Slovenia", "SK": "Slovakia", "ZA": "South Africa",
     "ECLSG": "European Charter of Local Self-Government",
     "ECHR": "European Convention on Human Rights",

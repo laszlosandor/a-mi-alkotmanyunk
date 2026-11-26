@@ -180,11 +180,17 @@ meghatározott okokból és törvényben meghatározott eljárás alapján.
 (3) Akit megfosztanak szabadságától, azt haladéktalanul tájékoztatni kell ennek
 okairól. Joga van jogi segítséghez és ahhoz, hogy szabadságelvonásának
 jogszerűségét bíróság haladéktalanul felülvizsgálja.
+Ha a szabadságelvonás jogellenes, a bíróság azonnali szabadon bocsátást rendel el.
 
 (4) Senki sem fosztható meg szabadságától pusztán azért, mert szerződéses
 kötelezettségét nem tudja teljesíteni.
 
 (5) Akit jogellenesen fosztottak meg szabadságától, kártérítésre jogosult.
+
+(6) Akit büntetőügyének elbírálásáig fogva tartanak, annak joga van ahhoz,
+hogy ügyét észszerű időn belül tárgyalják, vagy az eljárás idejére szabadon
+bocsássák. A bíróság a szabadon bocsátást csak olyan feltételhez kötheti,
+amely nélkül az érintett megjelenése nem biztosítható.
 
 
 ### 11. cikk — A magánélet, az otthon és a kapcsolattartás
@@ -468,6 +474,14 @@ kizárólag a tudomány művelői jogosultak.
 előtt, aki arra képes, és hogy a tudomány és a kultúra gyarapodjék, és
 mindenkinek hozzáférhető legyen.
 
+(7) Az egyetemek és a közfeladatot ellátó kutatóintézetek irányítási
+formájuktól függetlenül önállóan döntenek oktatási és tudományos kérdésekben.
+Az oktatók és a kutatók maguk döntenek munkájuk tartalmáról, és eredményeiket
+közzétehetik. Ha az intézmény oktatói vagy kutatói állást tölt be, az adott
+szakterület oktatói vagy kutatói választják ki, hogy kit alkalmazzanak.
+Az intézmények nyilvánosan elszámolnak az általuk felhasznált közpénzekkel
+és közvagyonnal.
+
 
 ### 26. cikk — Az egészség védelméhez való jog
 
@@ -739,8 +753,12 @@ törvényben meghatározottak szerint.
 
 (d) az állampolgárok, a 78. cikkben meghatározott feltételek szerint.
 
-(2) A törvényeket az Országgyűlés fogadja el. A sarkalatos törvény
-elfogadásáról a 43. cikk rendelkezik.
+(2) A törvényjavaslat és az érdemi módosító javaslat szövegét az Országgyűlés
+a szavazás előtt közzéteszi, és észszerű időt biztosít arra, hogy arról bárki
+véleményt nyilváníthasson. Ezt az időt csak sürgős esetben rövidítheti le.
+A sürgősség indokait a szavazás előtt közzéteszi. A törvényeket az
+Országgyűlés fogadja el. A sarkalatos törvény elfogadásáról a 43. cikk
+rendelkezik.
 
 (3) Az Országgyűlés elnöke az elfogadástól számított öt napon belül aláírja a
 törvényt, és megküldi a köztársasági elnöknek.

@@ -13,8 +13,8 @@ primary_sources:
     article: "109"
     why: "equal opportunities to higher education on the basis of qualifications"
   - country: FI
-    article: "16"
-    why: "equal opportunity according to ability; freedom of science, the arts and higher education"
+    article: "16, 123"
+    why: "equal access, freedom of science and higher education, and university self-government"
   - country: PL
     article: "48(1)"
     why: "parents' right to rear their children according to their convictions"
@@ -40,11 +40,15 @@ primary_sources:
   - country: LV
     article: "112"
     why: "everyone has the right to education; primary and secondary education are free; primary education is compulsory"
+  - country: HR
+    article: "68"
+    why: "university autonomy and independent decisions on organisation and operation according to law"
+    url: "https://www.sabor.hr/en/information-access/important-legislation/constitution-republic-croatia-consolidated-text"
 hungarian_baseline_used: full
 durability: EDUCATE 96% EUw anchor-grade, near-immovable (topic 03)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 25 — Right to education
@@ -67,3 +71,10 @@ science may evaluate scientific research.
 (6) It is an objective of the State that secondary and higher education be open
 to all who are able, and that science and culture flourish and be accessible to
 all.
+
+(7) Every university decides academic matters independently, whatever its form
+of governance. The same guarantee applies to research institutions entrusted
+with a public task. Teachers and researchers decide the content of their work
+and may publish their findings. When an institution fills a teaching or
+research post, teachers or researchers in the field select the appointee. Each
+institution accounts publicly for its use of public funds and assets.

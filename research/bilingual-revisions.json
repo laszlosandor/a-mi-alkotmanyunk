@@ -764,6 +764,22 @@
             "source_sha256": "da65ede12c4903a5de178106c5e5f3f3d05e30f0c4cf5484f3d5cae565292193",
             "body_sha256": "51b40414b045ddeff333ccd4ee6c998fb1f1996336471cad6eb9e557d5bd51c1"
           }
+        },
+        {
+          "recorded_at": "2026-11-25T08:01:33+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex (English–Hungarian semantic review)",
+          "note": "Compared the immediate release order and separate criminal remand remedy, academic autonomy and peer selection under any governing form with public accounting, and a meaningful opportunity to comment on substantive amendments with published urgency reasons. Checked both texts and scenarios. Native constitutional-law proofreading remains pending.",
+          "en": {
+            "path": "articles/10-personal-liberty.md",
+            "source_sha256": "5c0bd81878eadd605875d5fc0850bc037f2cd456eabd9354890c24c61f5d7086",
+            "body_sha256": "4c25d3ca5986cb084915ecc4a873148fe39aea5625568d44affdb1305214dc85"
+          },
+          "hu": {
+            "path": "translation/10-personal-liberty.md",
+            "source_sha256": "40acb937cf619e07b6625b7fb895924bd69eae94317fdf9aafa99697a7d3352f",
+            "body_sha256": "7ea2dcc694b61e6ee270e54a6ec8296cf03c706b480f08d9fac1b0a8b1d83ae0"
+          }
         }
       ]
     },
@@ -2023,6 +2039,22 @@
             "path": "translation/25-right-to-education.md",
             "source_sha256": "88aae591495243f9e6cb780ef6632049a4454ed6ac3df1aa3a4c9749190ae4d4",
             "body_sha256": "d31301e31ff3ecbe5db107a869e903f09999bba0cb6d77772916635965ff02a4"
+          }
+        },
+        {
+          "recorded_at": "2026-11-25T08:01:33+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex (English–Hungarian semantic review)",
+          "note": "Compared the immediate release order and separate criminal remand remedy, academic autonomy and peer selection under any governing form with public accounting, and a meaningful opportunity to comment on substantive amendments with published urgency reasons. Checked both texts and scenarios. Native constitutional-law proofreading remains pending.",
+          "en": {
+            "path": "articles/25-right-to-education.md",
+            "source_sha256": "5bee0a63cb17dad6d3e42bd5894893205e86c7c07d86db73327f57690973cd7a",
+            "body_sha256": "5cae407e6d5cff85c6adb2dfbc6106c17de15639152834303ffac2dec40f7624"
+          },
+          "hu": {
+            "path": "translation/25-right-to-education.md",
+            "source_sha256": "d3fdb682a595ee1ba3a884128c9d95d455bb26841637d44767f1b4f036cc8fa4",
+            "body_sha256": "6f5a23fb2b09f611c0132f41d2ce2f53031f008108013292d828ec8c922eaabf"
           }
         }
       ]
@@ -3291,6 +3323,22 @@
             "path": "translation/42-legislative-process.md",
             "source_sha256": "1b571f7124f3420763b691cd7aa367b51cc861ef798aeadef22dabcc4c8e87e8",
             "body_sha256": "bdc9cbdcf2a890b3e511e4fc21d57fe5e437e4fc3f1015403e9754b2547b70d7"
+          }
+        },
+        {
+          "recorded_at": "2026-11-25T08:01:33+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Codex (English–Hungarian semantic review)",
+          "note": "Compared the immediate release order and separate criminal remand remedy, academic autonomy and peer selection under any governing form with public accounting, and a meaningful opportunity to comment on substantive amendments with published urgency reasons. Checked both texts and scenarios. Native constitutional-law proofreading remains pending.",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "848cab3ae1ee085c528ef6f73bb199858de63ab84feade490a3b572d10789c7e",
+            "body_sha256": "0569dfc2d40c4f9d7640804aeadccd435fb697bcc5c2442b9041c0599a90dc8a"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "d6fb993394cc329e6caff7453b3463bac1518b4850d340cf930be6bded78eb11",
+            "body_sha256": "6e8518929ec18c72049e7bea50164659d10b01bbe4c3005518b001fddc468d76"
           }
         }
       ]

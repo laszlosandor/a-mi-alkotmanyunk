@@ -24,11 +24,17 @@ primary_sources:
   - country: LT
     article: "71, 72"
     why: "the President signs or returns a law within ten days; if neither, the Speaker signs and promulgates it"
+  - country: CH
+    article: "147"
+    why: "participants are invited to comment while important legislation is being prepared"
+  - country: ZA
+    article: "59(1)(a)"
+    why: "the National Assembly facilitates public involvement in its legislative process"
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
 references_articles: [43, 78]
 referenced_by_articles: [50, 96]
-status: draft-v7
+status: draft-v8
 ---
 
 ## Article 42 — Legislative process
@@ -43,8 +49,11 @@ status: draft-v7
 
 (d) citizens, under the conditions set out in Article 78.
 
-(2) Laws are adopted by the National Assembly. A cardinal Act is adopted as
-provided in Article 43.
+(2) Before voting on a bill or a substantive amendment, the National Assembly
+shall publish its text and allow a reasonable opportunity for public comment.
+It may shorten the period for comment only for urgent reasons it publishes
+before the vote. The National Assembly adopts laws. A cardinal Act is adopted
+as provided in Article 43.
 
 (3) Within five days of adoption, the Speaker of the National Assembly signs the
 law and transmits it to the President of the Republic.

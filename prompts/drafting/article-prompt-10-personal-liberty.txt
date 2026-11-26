@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 10: Personal liberty and security** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -36,6 +36,10 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
 
 - DE, Article 2(2), 104: deprivation only on legal basis and with judicial control
 - FI, Article 7: clear procedural protections
+- ECHR, Article 5(3), 5(4): trial within a reasonable time or release pending trial, and release from unlawful detention
+- CA, Article 10(c): release where the court finds the detention unlawful
+- IS, Article 67: reasoned judicial decision on remand and a limit based on continuing necessity
+- SG, Article 9(2): the High Court inquires into a complaint and orders release unless satisfied that custody is lawful
 
 ### Hungarian baseline use
 
@@ -46,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) Every person has the right to personal liberty and security. (2) No person may be deprived of liberty except on grounds and according to procedures established by law. (3) Anyone deprived of liberty has the right to be informed promptly of the reasons, to a prompt judicial review of its lawfulness, and to legal assistance. (4) No person may be deprived of liberty merely because of inability to fulfil a contractual obligation. (5) Every person unlawfully deprived of liberty has the right to compensation.
+> (1) Every person has the right to personal liberty and security. (2) No person may be deprived of liberty except on grounds and according to procedures established by law. (3) Anyone deprived of liberty has the right to be informed promptly of the reasons, to a prompt judicial review of its lawfulness, and to legal assistance. A court orders immediate release where the deprivation of liberty is unlawful. (4) No person may be deprived of liberty merely because of inability to fulfil a contractual obligation. (5) Every person unlawfully deprived of liberty has the right to compensation. (6) Anyone held pending trial has a right to trial within a reasonable time or release pending trial. A court may attach conditions necessary to secure attendance.
 
 ### Drafting instructions
 
@@ -65,11 +69,23 @@ primary_sources:
   - country: FI
     article: 7
     why: clear procedural protections
+  - country: ECHR
+    article: 5(3), 5(4)
+    why: trial within a reasonable time or release pending trial, and release from unlawful detention
+  - country: CA
+    article: 10(c)
+    why: release where the court finds the detention unlawful
+  - country: IS
+    article: 67
+    why: reasoned judicial decision on remand and a limit based on continuing necessity
+  - country: SG
+    article: 9(2)
+    why: the High Court inquires into a complaint and orders release unless satisfied that custody is lawful
 hungarian_baseline_used: full
 durability: HABCORP 92% EUw anchor-grade; zero EU within-system repeals (topic 02)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 
