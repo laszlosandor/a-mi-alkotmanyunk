@@ -12,60 +12,9 @@ A rangsor a demokrácia minőségét (28%), a Magyarországhoz fűződő társad
 
 Az első 26 helyen Magyarország uniós társai állnak. A sorrend abban segített, mely országok példáit nézzük meg először. A népszavazásnál a svájci szabályokat is megvizsgáltuk. A 73. cikk japán példát követ abban, hogy egyetlen településre szabott törvényhez az érintett közösség beleegyezése kell.
 
-1. Írország
-2. Málta
-3. Ausztria
-4. Németország
-5. Luxemburg
-6. Finnország
-7. Szlovénia
-8. Szlovákia
-9. Svédország
-10. Dánia
-11. Görögország
-12. Spanyolország
-13. Portugália
-14. Lengyelország
-15. Hollandia
-16. Litvánia
-17. Észtország
-18. Csehország
-19. Lettország
-20. Ciprus
-21. Horvátország
-22. Románia
-23. Franciaország
-24. Olaszország
-25. Bulgária
-26. Belgium
-27. Svájc
-28. Izland
-29. Norvégia
-30. Új-Zéland
-31. Kanada
-32. Ausztrália
-33. Egyesült Királyság
-34. Dél-Korea
-35. Costa Rica
-36. Tajvan
-37. Japán
-38. Szerbia
-39. Chile
-40. Mauritius
-41. Izrael
-42. Argentína
-43. Uruguay
-44. Egyesült Államok
-45. Montenegró
-46. Ukrajna
-47. Brazília
-48. Észak-Macedónia
-49. Dél-afrikai Köztársaság
-50. India
+Az [országonkénti táblázat](#orszagonkent) mutatja, milyen gyakran egyezik a tervezet az egyes országok válaszaival. A [rangsorban](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) megtalálod az átlagoláshoz használt súlyokat és az adatforrásokat is.
 
-A közzétett [rangsorban](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/country-weights.md) az első ötven ország pontszámait és az adatforrásokat is megtalálod.
-
-Mind az ötven országot összevetettük a tervezettel. A 2023-as adatokból képzett 368 tételben a súlyozott egyezés 67,7%. Ugyanezeken a tételeken a 26 uniós országgal 69,6% az egyezés. Az Egyesült Királyságot is össze lehet hasonlítani a kiválasztott írott alkotmányos szövegei alapján. Az ottani bírói gyakorlatról és politikai szokásokról ez a mérés keveset mond. Szingapúrhoz nem maradt fenn közzétett súly, ezért külön szerepel az [összehasonlításban](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/reviews/weighted-alignment-2026-11-22.md).
+Az Egyesült Királyság sorában csak az adatbázisban szereplő írott alkotmányos rendelkezéseket tudjuk összevetni. A bírói gyakorlat és a politikai szokások jó része kívül esik ezen a körön. Szingapúr példáit is olvastuk. Közzétett súlya nincs, így külön szerepel.
 
 Megnéznéd, mit jelent egyetlen szabály a gyakorlatban? [Mintakérések Claude Code-hoz és Codexhez](/mintakeresek/)
 

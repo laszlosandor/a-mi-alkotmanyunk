@@ -1,6 +1,6 @@
 # HANDOFF
 
-Current state and next actions, updated **2026-11-22**. Historical records live
+Current state and next actions, updated **2026-11-25**. Historical records live
 in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS.md).
 
 ## Release state
@@ -127,6 +127,10 @@ Ten paired articles revise prior hearings, covert surveillance, parliamentary ov
 
 The [full weighted alignment](reviews/weighted-alignment-2026-11-22.md) covers all 50 countries whose weights were published. The [broader source review](reviews/beyond-eu-2026-11-22.md) gives candidate changes to consider alongside the editor’s next full-text notes. The [institutional inventory](reviews/institutional-grounding-2026-11-22.md) examines who needs constitutional recognition, independence or ordinary-law authority. The Hungarian site hosts [reader prompts](../tartalom/mintakeresek.md).
 
+## November 24 amendments and comparison
+
+Articles 10, 25 and 42 implement the three approved amendments. The [scenario review](reviews/consistency-2026-11-24.md) records the legal choices. The [public comparison](reviews/public-alignment-2026-11-24.md) documents the country table, article-level questions, histogram and checked edition of the Fundamental Law. The November 22 tables remain dated research snapshots.
+
 ## Next actions
 
 The [ranked peer review](reviews/ranked-peer-reading-2026-11-21.md) records the 21 November notes. The [bilingual consistency review](reviews/consistency-2026-11-22.md) records the scenario checks. Four paired articles now cover private initiative (3), public-task records and court enforcement (14), property and IP (18), and entry to a trade (19). Readers can use the [portable Hungarian prompts](../prompts/olvasok/README.md). The [20 November plan](reviews/constitutional-depth-2026-11-20.md) remains a guide to issues such as citizenship redress, protection for readers and timely parliamentary scrutiny of EU proposals. Its illustrative word allowances do not set a target length.
@@ -140,8 +144,7 @@ The [ranked peer review](reviews/ranked-peer-reading-2026-11-21.md) records the 
    Pages project after the Worker has run quietly.
 5. Native constitutional-law review and Hungarian legal-prose proofreading
    remain scheduled by the owner; retain `hu-vN` statuses until completed.
-6. When a text change alters an answer on the CCP questionnaire, update
-   `draft-ccp-coding-2026-11.csv` and re-run `scripts/peer_alignment.py`.
+6. After a text change, follow the [comparison update procedure](../site/README.md#updating-the-peer-comparisons). The published measurements and their review state are checked on every build.
 
 ## Later milestone / standing constraints
 

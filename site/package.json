@@ -4,9 +4,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "alignment:status": "python3 ../scripts/alignment_release.py status",
+    "predev": "npm run alignment:status",
     "dev": "astro dev",
+    "prebuild": "npm run alignment:status",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
+    "precheck": "npm run alignment:status",
     "check": "astro check",
     "deploy": "wrangler deploy",
     "worker:dev": "wrangler dev"

@@ -33,6 +33,8 @@ jobs:
         run: python scripts/check-cross-refs.py
       - name: Companion pages cite only provisions that exist
         run: python scripts/check-companion-refs.py
+      - name: Check public comparison, coding review and any recorded deferral
+        run: python scripts/alignment_release.py status --guard
 
   site-build:
     if: github.event_name != 'pull_request_target'

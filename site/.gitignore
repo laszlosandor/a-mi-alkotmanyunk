@@ -2,6 +2,8 @@
 dist/
 # generated types + cache
 .astro/
+# Derived against this checkout for both local previews and release builds.
+public/data/alignment-status.json
 # deps
 node_modules/
 # env

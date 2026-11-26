@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import PeerTable from '../../components/PeerTable.astro';
 import Base from '../../layouts/Base.astro';
 
 /** English Markdown files in ../tartalom/en. */
@@ -15,8 +16,9 @@ const ALT: Record<string, string> = { 'en/methodology': '/modszertan/' };
   <main id="szoveg" tabindex="-1" class="reader">
     <div class="reader-inner">
       <header class="page-head"><h1>{entry.data.title}</h1></header>
-      <div class:list={['prose', { 'peer-ranking': entry.id === 'en/methodology' }]} lang="en" data-pagefind-body data-pagefind-meta={`title:${entry.data.rovid}`}>
+      <div class="prose" lang="en" data-pagefind-body data-pagefind-meta={`title:${entry.data.rovid}`}>
         <Content />
+        {entry.id === 'en/methodology' && <PeerTable lang="en" />}
       </div>
     </div>
   </main>

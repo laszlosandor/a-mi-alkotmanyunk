@@ -29,6 +29,8 @@ const CONSTITUTE = (slug: string) =>
   `https://www.constituteproject.org/constitution/${slug}?lang=en`;
 
 export const SOURCE_URLS: Record<string, string> = {
+  IS: 'https://www.government.is/library/01-Ministries/Prime-Ministrers-Office/constitution_of_iceland.pdf',
+  ZA: 'https://www.justice.gov.za/constitution/SAConstitution-web-eng.pdf',
   AT: CONSTITUTE('Austria_2013'),
   BE: CONSTITUTE('Belgium_2025'),
   BG: CONSTITUTE('Bulgaria_2015'),
@@ -69,6 +71,8 @@ export const SOURCE_URLS: Record<string, string> = {
 
 /** Reader-facing names for the source codes used in article frontmatter. */
 export const SOURCE_NAMES: Record<string, { hu: string; en: string }> = {
+  CA: { hu: 'Kanada', en: 'Canada' }, IS: { hu: 'Izland', en: 'Iceland' },
+  SG: { hu: 'Szingapúr', en: 'Singapore' }, ZA: { hu: 'Dél-afrikai Köztársaság', en: 'South Africa' },
   AT: { hu: 'Ausztria', en: 'Austria' }, BE: { hu: 'Belgium', en: 'Belgium' },
   BG: { hu: 'Bulgária', en: 'Bulgaria' }, CY: { hu: 'Ciprus', en: 'Cyprus' },
   DK: { hu: 'Dánia', en: 'Denmark' }, LU: { hu: 'Luxemburg', en: 'Luxembourg' },

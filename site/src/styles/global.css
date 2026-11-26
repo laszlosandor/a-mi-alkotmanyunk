@@ -438,10 +438,6 @@ a.cikk-ref:hover, a.cikk-ref:focus-visible { color: var(--accent); text-decorati
   margin: var(--space-5) 0 var(--space-3); text-wrap: balance; }
 .prose p, .prose li { margin: 0 0 var(--space-3); }
 .prose ul, .prose ol { padding-inline-start: 1.4em; margin: 0 0 var(--space-4); }
-@media (min-width: 38rem) {
-  .peer-ranking ol { columns: 2; column-gap: var(--space-6); }
-  .peer-ranking ol li { break-inside: avoid; }
-}
 .prose li { margin-bottom: var(--space-2); }
 .prose hr { border: 0; border-top: 1px solid var(--rule); margin: var(--space-6) auto; }
 .prose code { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;

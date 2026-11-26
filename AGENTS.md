@@ -69,6 +69,7 @@ scaffolding first; do not improvise.
   See the November 20 DECISIONS entry and the dated consistency and oversight reviews.
 - **November 21 notes (completed 22 November):** Articles 3, 14, 18 and 19 cover private initiative, public information, property and market access. See `research/reviews/ranked-peer-reading-2026-11-21.md` and the linked topic reviews. The revised CCP comparison gives 67.2% on 340 items. Public reader prompts live at `prompts/olvasok/README.md`.
 - **November 22 research and participation:** See `research/reviews/weighted-alignment-2026-11-22.md`, `beyond-eu-2026-11-22.md` and `institutional-grounding-2026-11-22.md` in the same directory. All 50 published weights enter the main benchmark. The Hungarian site offers reader prompts at `/mintakeresek/`.
+- **November 24 discussion text:** Articles 10, 25 and 42 cover remedies for detention, academic autonomy and public comment before a vote. The current public alignment comparison, the January 2026 baseline and the per-article question selection are documented in `research/reviews/public-alignment-2026-11-24.md`. Follow `site/README.md` when the public text or coding changes.
 - **Hungarian:** complete, with hu-vN statuses. Offices and "állam" are
   lower-case (owner decision 2026-11-10; STYLE-HU §4). Exact paired source/body
   versions are tracked in `research/bilingual-revisions.json`; draft labels are

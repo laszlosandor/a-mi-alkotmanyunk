@@ -1,0 +1,39 @@
+---
+import data from '../../public/data/alignment.json';
+import freshness from '../../public/data/alignment-status.json';
+
+interface Props { article: string; lang: 'hu' | 'en' }
+const { article, lang } = Astro.props;
+const hu = lang === 'hu';
+const preamble = article === 'Preamble';
+const Heading = preamble ? 'h3' : 'h2';
+const articles = data.articles as Record<string, { questions: {
+  id: string; labelHu: string; labelEn: string; answerHu: string; answerEn: string; matching: number; observed: number; agreement: number;
+}[] }>;
+const questions = articles[article]?.questions ?? [];
+const pending = freshness.inputsChanged || (freshness.changedArticles as string[]).includes(article);
+const percentage = new Intl.NumberFormat(lang, { style: 'percent', maximumFractionDigits: 1 });
+---
+{(questions.length > 0 || pending) && <div class="app-block">
+  <Heading>{preamble
+    ? (hu ? 'A preambulum összevethető kérdései' : 'Comparable questions about the Preamble')
+    : (hu ? 'Mit mutat az országok összevetése?' : 'What do the peer texts say?')}</Heading>
+  {pending ? <p class="app-note">{hu ? 'Az összehasonlító adatokat felülvizsgáljuk.' : 'This comparison is under review.'}</p> : <>
+    <p class="app-note">{hu
+      ? 'Minden kérdés alatt a tervezet válasza és az azzal egyező országok súlyozott aránya áll. Zárójelben látható, hány ország válasza egyezett az összevethető országok közül.'
+      : 'Each question shows the draft’s answer and the weighted share of peers that agree. The counts in parentheses give matching countries out of all countries with a comparable answer.'}</p>
+    <dl>{questions.map(question => <div>
+      <dt>{hu ? question.labelHu : question.labelEn}</dt>
+      <dd>{hu ? question.answerHu : question.answerEn} · {percentage.format(question.agreement)} ({question.matching}/{question.observed})</dd>
+    </div>)}</dl>
+  </>}
+  {!preamble && <a href={hu ? '/modszertan/#orszagonkent' : '/en/methodology/#by-country'}>{hu ? 'Hogyan számoltunk?' : 'How we compared the texts'}</a>}
+</div>}
+
+
+<style>
+  dl { margin: 0 0 var(--space-3); }
+  dl > div { margin-block-end: var(--space-2); }
+  dt { font-weight: 550; }
+  dd { margin: 0; font-variant-numeric: tabular-nums; }
+</style>

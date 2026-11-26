@@ -1,0 +1,83 @@
+---
+import ArticleAlignment from './ArticleAlignment.astro';
+import data from '../../public/data/alignment.json';
+import freshness from '../../public/data/alignment-status.json';
+
+interface Props { lang: 'hu' | 'en' }
+const { lang } = Astro.props;
+const hu = lang === 'hu';
+const ranked = data.countries.filter(country => country.rank !== null);
+const singapore = data.countries.find(country => country.code === 'SG');
+const names = new Intl.DisplayNames([lang], { type: 'region' });
+const percentage = new Intl.NumberFormat(lang, { style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const january = data.summary.januaryPair;
+const section = hu ? 'orszagonkent' : 'by-country';
+---
+<section id={section} class="peer-table">
+  <h2>{hu ? 'Mennyire egyezik a tervezet az egyes országokkal?' : 'How often does the draft agree with each peer?'}</h2>
+  {!freshness.current && <p class="pending">{hu
+    ? `A táblázat az utoljára ellenőrzött változathoz tartozik (${data.releaseDate}). Az új összevetés még készül.`
+    : `These figures describe the last reviewed edition (${data.releaseDate}). An updated comparison is pending.`}</p>}
+  <p>{hu
+    ? `A tervezet súlyozott átlagos egyezése ${ranked.length} országgal ${percentage.format(data.summary.agreement)}. Az összevetés ${data.summary.items} tételt vizsgál.`
+    : `The draft’s weighted average agreement with ${ranked.length} countries is ${percentage.format(data.summary.agreement)} across ${data.summary.items} items.`}</p>
+  <p>{hu
+    ? 'Egy egyezéshez a két szövegnek ugyanazt a választ kell adnia. Ha mindkettő hallgat egy kérdésről, az is lehet egyezés. Egy többválaszos kérdés több tételt adhat. Minden országnál csak az értékelhető tételeket számoljuk. Az így kapott országos arányokat a rangsor súlyaival átlagoljuk.'
+    : 'A match means both texts give the same coded answer. A shared omission can count as a match. A question with several options can contribute several items. Each country’s denominator includes only comparable items. The headline averages those country rates using the published weights.'}</p>
+  <p>{hu
+    ? `Az adatok a CCP ${data.ccpYear}-as országadataiból származnak. A kutatók ${data.summary.imputed} országnál korábbi válaszokat vittek tovább. Az egyezésből önmagában nem derül ki, hogyan működik egy szabály a gyakorlatban.`
+    : `The peers come from the ${data.ccpYear} CCP records. For ${data.summary.imputed} countries the researchers carried forward earlier coding. Agreement alone tells us little about how a rule works in practice.`}</p>
+  <details>
+    <summary>{hu ? 'Mit mutat az összevetés a 2026 eleji Alaptörvénnyel?' : 'How does the Fundamental Law in force in early 2026 compare?'}</summary>
+    <p>{hu
+      ? `A 2026. január 1-jén hatályos Alaptörvényt ugyanezzel az ötven országgal vetettük össze. Azonos kérdéseken és azonos külföldi válaszokon a tervezet egyezése ${percentage.format(january.draftAgreement)}, az Alaptörvényé ${percentage.format(january.januaryAgreement)}. Ez ${january.items} tételre és ${january.observed.toLocaleString(lang)} országonkénti válaszra terjed ki.`
+      : `We also compared the Fundamental Law in force on 1 January 2026 with the same fifty peers. On identical items and peer responses, agreement is ${percentage.format(january.draftAgreement)} for the draft and ${percentage.format(january.januaryAgreement)} for the Fundamental Law. This comparison covers ${january.items} items and ${january.observed.toLocaleString(lang)} country responses.`}
+      <a href={data.summary.januarySource}>{hu ? 'A dátum szerinti magyar szöveg' : 'Official text on that date (Hungarian)'}</a>
+    </p>
+  </details>
+  <details>
+    <summary>{hu ? 'Miért egyes kérdéseknél jelenik meg százalék a cikkek mellett?' : 'Why do article pages give percentages for individual questions?'}</summary>
+    <p>{hu
+      ? `A kérdőív csak a cikkek egyes rendelkezéseiről kérdez. A cikkekről és a preambulumról ${data.summary.articleQuestionsShown} olyan kérdésre közlünk választ, amely a szöveg egyetlen részéhez köthető. Mindegyiknél legalább 25 ország válasza ismert, és ezek együtt a teljes súly legalább felét képviselik. Egy cikk más rendelkezéseiről a kérdőív akár hallgathat is.`
+      : `The questionnaire covers selected provisions of an article. We report ${data.summary.articleQuestionsShown} questions that can each be attributed to one article or to the Preamble. Each has an answer from at least 25 peers representing at least half the total weight. Other provisions in the same article can lie entirely outside the questionnaire.`}</p>
+    <ArticleAlignment article="Preamble" lang={lang} />
+  </details>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="peer-caption">
+    <table>
+      <caption id="peer-caption">{hu ? 'A tervezet és az 50 ország a közzétett rangsor sorrendjében' : 'Draft agreement with the 50 peers, in published rank order'}</caption>
+      <thead><tr>
+        <th scope="col">{hu ? 'Hely' : 'Rank'}</th>
+        <th scope="col">{hu ? 'Ország' : 'Country'}</th>
+        <th scope="col" class="number">{hu ? 'Egyezés' : 'Agreement'}</th>
+        <th scope="col" class="number">{hu ? 'Egyező / mért tétel' : 'Matches / scored'}</th>
+      </tr></thead>
+      <tbody>
+        {ranked.map(country => <tr>
+          <td>{country.rank}</td>
+          <th scope="row">{names.of(country.code)}</th>
+          <td class="number">{percentage.format(country.agreement)}</td>
+          <td class="number">{country.matches} / {country.observed}</td>
+        </tr>)}
+      </tbody>
+    </table>
+  </div>
+  {singapore && <p>{hu
+    ? `Szingapúrral, a rangsoron kívül, az egyezés ${percentage.format(singapore.agreement)} (${singapore.matches}/${singapore.observed}).`
+    : `Outside the ranking, agreement with Singapore is ${percentage.format(singapore.agreement)} (${singapore.matches}/${singapore.observed}).`}</p>}
+  <p><a href="/data/alignment.json">{hu ? 'Az összehasonlítás adatai (JSON)' : 'Download the comparison data (JSON)'}</a></p>
+</section>
+
+<style>
+  .table-wrap { overflow-x: auto; }
+  .peer-table table { margin-block-start: 0; }
+  details { margin-block-end: var(--space-3); }
+  summary { cursor: pointer; }
+  details p { margin-top: var(--space-2); }
+  caption { text-align: start; font-weight: 600; margin-block: var(--space-3); }
+  .peer-table th { text-transform: none; letter-spacing: normal; color: var(--ink); }
+  .peer-table th[scope="row"] { font-size: inherit; font-family: inherit; }
+  .peer-table td:first-child { color: var(--ink-muted); font-weight: normal; }
+  .peer-table .number { text-align: end; }
+  .peer-table td.number { white-space: nowrap; }
+  .pending { color: var(--alert); }
+</style>

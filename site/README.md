@@ -27,6 +27,26 @@ the sitemap contains 215 URLs. Counts are observations, not constants to encode 
 Search indexes the 101 article pages and preamble in each language, plus
 Hungarian and English explanation pages. Full readers are excluded to avoid duplication.
 
+## Updating the peer comparisons
+
+The two methodology pages and the article notes read the same published
+[aggregate data](public/data/alignment.json). Before each build the site checks
+the paired article bodies, coding, weights and scoring rules against the review
+record. GitHub checks the same inputs on PRs and on pushes to main.
+
+After editing an article, review the coding sheet for both newly introduced
+and existing features. If every answer and article reference still holds, run
+`python3 scripts/alignment_release.py review-text --article 10 --date YYYY-MM-DD --note "…"`
+from the repository root, substituting the articles you inspected. If a response
+changes, edit the sheet, run `python3 scripts/alignment_release.py generate --date YYYY-MM-DD`
+with the private CCP Characteristics v5 file installed, and record the article review.
+Commit the review record and any changed aggregate output. A contributor can
+explicitly defer a comparison with `defer --date YYYY-MM-DD --note "…"`. The
+site then dates the country snapshot and hides the affected article figures.
+Use `status --strict` to confirm every figure is current. A clean checkout can
+build the site and check freshness with the committed aggregates alone.
+[Calculation, question coverage and publication figure](../research/reviews/public-alignment-2026-11-24.md)
+
 ## Structure
 
 - `src/content.config.ts`: loaders for both article layers and for the
