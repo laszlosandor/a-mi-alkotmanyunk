@@ -1,0 +1,228 @@
+variable,kind,answer,provision,reason
+tranprov,yn,yes,Closing provisions 1–32,Transitional provisions accompany commencement.
+preamble,yn,yes,National Avowal,Formal preamble.
+indcon,yn,yes,National Avowal; J(1),Records loss and restoration of national self-determination.
+region,yn,yes,E,European integration and EU membership.
+prevcond,yn,yes,National Avowal; U,Describes occupation and communist rule.
+democ,yn,yes,B(1),Democratic state under the rule of law.
+oath,yn,other,"11(6), 16(9)",The officers swear an oath before Parliament. The Constitution does not prescribe an undertaking to uphold it in that oath.
+socialsm,yn,yes,U(1),Names the Hungarian Socialist Workers’ Party in condemning the former regime. This counts a mention only.
+market,yn,other,M,Freedom of enterprise and fair competition. The document does not call the economy capitalist or a free market.
+forinves,yn,no,"M, XIII",No distinct foreign-capital provision.
+fortrad,yn,no,"E, M",EU membership without a foreign-trade clause.
+dignity,yn,yes,II,Human dignity is inviolable.
+god,yn,yes,National Avowal; closing formula,Express invocation.
+solid,yn,yes,XIX(4),Express social solidarity in the pension system.
+overthrw,yn,no,C(2),Only lawful resistance to an attempt to acquire or monopolise power by force.
+terr,yn,no,F(2),"Subdivisions, without external boundaries."
+capital,yn,yes,F(1),Budapest.
+anthem,yn,yes,I(3),Himnusz.
+flag,yn,yes,I(2),National colours.
+motto,yn,no,I,No national motto prescribed.
+amend,yn,yes,S,Amendment procedure.
+unamend,yn,no,S,No material eternity clause.
+amndamaj,yn,yes,S(2),Two thirds of all MPs.
+execindp,yn,no,15(1),Responsible to Parliament.
+hosid,yn,yes,9(1),President explicitly designated head of state.
+hogid,yn,no,"16, 18(1)",The title is prime minister. The text sets powers without using the term head of government.
+hosdiss,yn,yes,12–13,Removal procedure.
+hosimm,yn,yes,"12(1), 13(1)–(6)",Personal inviolability and criminal proceedings deferred until after the presidency. Impeachment remains possible.
+hosstaff,yn,no,"9, 48–56",No presidential advisory council. The former National Defence Council has been superseded.
+hosdec,yn,no,"T(2), 9, 53–56",Special-order decree power belongs to the Government. The President may substitute for an impeded Parliament in specified decisions.
+hospard,yn,yes,"9(3)(n), 9(8)",Individual pardon survives with an exclusion for specified intentional offences against children.
+hogdiss,yn,yes,20–21,Constructive no confidence.
+hogdec,yn,yes,"T(2), 18(3), 22(2)",Prime ministerial decrees expressly recognised.
+depexec,yn,yes,"16(2), 22(3)",Deputy prime minister.
+cabinet,yn,yes,15–16,Government of prime minister and ministers.
+atgen,yn,yes,29(1)–(2),Public prosecution and other duties defined by law.
+em,yn,yes,48–56,Three special legal orders.
+emrights,yn,yes,52(2),Suspension subject to non-derogable rights.
+legisl,yn,yes,1,National Assembly.
+lhlegis,yn,yes,"1(2)(b), 6",Parliament passes laws.
+lhelsys,yn,deferred,2(1),Method and the details of legislative elections left to a cardinal Act. Franchise and ballot principles are specified.
+lhquota,yn,no,"2(2), XXIX",Nationality participation by law has no prescribed quota.
+remleg,yn,yes,4(3)–(4),Loss of parliamentary mandate.
+invexe,yn,yes,"7(2)–(3), 18(4)","Questions, interpellations and the Assembly’s investigating committees."
+legsupr,yn,yes,T(4),Cardinal Acts require two thirds of members present.
+override,yn,yes,"6(5), 6(9)",Parliament may pass a returned bill again.
+pubmin,yn,no,5(1),Open sittings without a constitutional requirement to publish minutes.
+quorum,yn,yes,5(5),More than half of MPs present.
+commit,yn,yes,"5(2), 7(3)",Parliamentary committees.
+judind,yn,yes,26(1),Judges independent.
+judprec,yn,yes,25(3),Curia decisions unifying the law bind courts.
+judfin,yn,no,"25(1), 24(2)(d)",Highest ordinary body identified. No express finality guarantee.
+hocop,yn,no,25(3),Uniformity decisions are distinct from rules for opinions accompanying judgments.
+illadmin,yn,yes,"XXIV, XXVIII(7), 25(2)","Administrative fairness, compensation and remedies."
+conrem,yn,no,24(8)–(9),No constitutional procedure for removing individual constitutional judges.
+concop,yn,no,24,No clause on separate opinions.
+amparo,yn,no,24(2)(c)–(d),Constitutional complaint without express amparo.
+jrem,yn,yes,26(1),Removal only on grounds and in proceedings laid down by cardinal Act.
+judsal,yn,no,25(8),Cardinal Act determines pay. No express shield against a reduction.
+judretir,yn,yes,26(2),Age limit with exceptions for heads of Curia and Judicial Office and for service to age 70 under cardinal law.
+fedrev,yn,yes,"25(2), 32(4)–(5)",Courts can review municipal ordinances. Retains the codebook’s inclusion of local legislation in a unitary system.
+access,yn,no,F,No accession mechanism.
+part,yn,yes,VIII(3)–(4),Political parties.
+partrght,yn,yes,VIII(3),Freedom to form parties.
+initiat,yn,yes,8(1),Citizens can initiate national referendums.
+referen,yn,yes,8,National referendum.
+voteres,yn,yes,XXIII,"Age, status and judicial exclusions apply."
+voteun,yn,yes,"2(1), 35(1)","Express universal, equal suffrage."
+compvote,yn,no,XXIII,Voting is a right.
+freeelec,yn,yes,"2(1), 35(1)",Secret ballot.
+camppubf,yn,no,"VIII(4), IX(3)",Free campaign advertising under equal conditions is not an appropriation of public funds for campaigns.
+electfin,yn,yes,IX(3),Bars payment for political advertising in media services during a campaign. This limits a category of expenditure.
+census,yn,no,"2, XXIII",No census provided.
+ombuds,yn,yes,30,Commissioner for Fundamental Rights.
+bank,yn,yes,41,Hungarian National Bank.
+medcom,yn,yes,IX(6),"Expressly refers to the body supervising media services, press products and communications."
+jc,yn,yes,25(5)–(6),National Judicial Council oversees central judicial administration. Judges elect members apart from the Curia president.
+civil,yn,yes,XXIII(8),"Public office open to citizens according to aptitude, qualifications and professional knowledge."
+exinst,yn,yes,"R(4), 23, 43–44","Autonomous regulators, identity-protection body, auditor and Budget Council."
+intlaw,yn,yes,Q,Conformity with international obligations.
+custlaw,yn,yes,Q(3),Generally recognised rules of international law.
+intorgs,yn,yes,"E, Q",European Union.
+treat,yn,yes,"E, Q, 1(2)(d)",Treaties.
+treatrvw,yn,unresolved,"6(2), 24(2)(a),(f)",Express review of laws against treaties. Prior review of a promulgating bill is distinct from an express power to review the treaty itself.
+provwork,yn,other,XII(2),The state strives to create conditions for employment. No duty to supply a job.
+provhlth,yn,yes,XX(1)–(2),Organising healthcare is an express means for the State to give effect to the right.
+cultrght,yn,yes,National Avowal; P; XXIX,State duty to protect cultural heritage and minority culture.
+buildsoc,yn,yes,"O, XII(1)",Contribute according to capacity to community and public tasks.
+taxes,yn,yes,"XXX(1), 40",Duty to contribute to public burdens according to ability and participation in the economy.
+milserv,yn,yes,XXXI(3),Conscription of adult male resident citizens in wartime.
+work,yn,yes,XII(1),Work contributes to the community according to ability.
+jury,yn,other,27(2),Lay judges serve in cases specified by law. Criminal trials are not singled out.
+vicright,yn,other,"U(5),(9)",Historical victims addressed. No general procedural status for victims in criminal proceedings.
+evidence,yn,no,XXVIII,No rule on collecting evidence.
+prerel,yn,no,IV(3),Court rules on detention. No express bail guarantee.
+habcorp,yn,yes,IV(3),Detainee must be released or brought before a judge promptly.
+wolaw,yn,yes,XXVIII(4)–(5),Conviction and punishment require a criminal offence under applicable national or international law.
+rghtapp,yn,other,XXVIII(7),Right to a legal remedy against a judicial decision affecting rights. The criminal defendant’s right to appeal a conviction is not specifically named.
+dueproc,yn,no,"XXIV, XXVIII",Fair procedure protected without a separately expressed equivalent to the due process of law clause.
+expost,yn,yes,XXVIII(4)–(5),"Prior criminalisation required, including applicable international principles."
+falseimp,yn,yes,IV(4),Redress for an unlawful deprivation of liberty.
+fairtri,yn,yes,XXVIII(1),Fair hearing before an independent impartial court.
+speedtri,yn,yes,XXVIII(1),Within a reasonable time.
+pubtri,yn,yes,XXVIII(1),Public hearing.
+presinoc,yn,yes,XXVIII(2),Presumed innocent.
+trilang,yn,no,XXVIII,No express interpreter guarantee.
+juvenile,yn,no,"XVI, XXVIII",General protection of children without separate juvenile trial rules.
+doubjep,yn,yes,XXVIII(6),Prior final acquittal or conviction.
+miranda,yn,no,XXVIII,No express right to silence or privilege against self-incrimination.
+couns,yn,yes,XXVIII(3),Right of defence at every stage. CCP instructions expressly accept a right to defence.
+counscos,yn,unspecified,XXVIII(3),No guarantee of publicly funded counsel in the text.
+debtors,yn,no,"IV, XXVIII",No express ban on imprisonment for debt.
+natcit,yn,other,"G(1),(4), 9(4)(i)",Acquisition other than by birth left to law. Codebook treats a general acquisition reference as other.
+citren,yn,unresolved,"G, 9(4)(i)",Termination mentioned without an express right to renounce.
+citdep,yn,other,"G(3), XIV(2)–(3)",Citizens cannot be expelled while citizens. Foreigners may be expelled by lawful decision. Suspension can change which rule applies.
+resenex,yn,other,"XIV(1)–(2), XXVII",Foreign settlement requires permission and citizens may return. Border crossing is distinct from a residence permit.
+rulelaw,yn,yes,B(1),Rule of law.
+equal,yn,yes,XV,Equality before the law and protected grounds.
+binding,yn,yes,"I(1), R(2)",Everyone must respect fundamental rights. The Fundamental Law binds everyone.
+infoacc,yn,yes,VI(3),Right to obtain and disseminate data of public interest.
+libel,yn,yes,VI(1),Protection of reputation.
+freerel,yn,yes,VII,Freedom of religion.
+seprel,yn,yes,VII(3)–(4),Separate operation with provision for cooperation.
+exprop,yn,yes,XIII(2),Exceptionally permitted with compensation.
+socecon,yn,no,XII–XXII,Individual guarantees without the collective label.
+remuner,yn,no,XVII,No express right to fair or equal remuneration.
+jointrde,yn,yes,"VIII(5), 45(8)","General freedom, subject to express armed-forces exception."
+strike,yn,yes,XVII(2),"Collective action, including cessation of work as provided by law."
+leisure,yn,yes,XVII(4),Daily and weekly rest and paid annual leave.
+standliv,yn,other,National Avowal; XIX,"Aspirations and specified benefits, without a general claim to an adequate living standard."
+transfer,yn,no,XIII,Ownership and inheritance. No explicit right to dispose of property.
+testate,yn,no,XIII,Inheritance without express testamentary freedom.
+inherit,yn,yes,XIII(1),Right of inheritance.
+busines,yn,yes,"M(1), XII(1)",Freedom of enterprise.
+conright,yn,yes,M(2),Protects consumers.
+socsec,yn,yes,XIX,"Promotes social security, with statutory entitlements in specified cases."
+proprght,yn,yes,XIII(1),Right to own property.
+freecomp,yn,yes,M(2),Fair economic competition.
+scifree,yn,other,XXVI,State promotes application of scientific results. No individual right to enjoy benefits of progress.
+occupate,yn,yes,XII(1),Freedom to choose work and occupation.
+safework,yn,yes,XVII(3),"Healthy, safe and dignified working conditions."
+childwrk,yn,yes,XVIII(1),Employment of children prohibited with exceptions laid down by Act.
+shelter,yn,other,XXII,State strives to secure dignified housing and access to public services.
+marriage,yn,other,L(1),State protection of the institution of marriage as a man–woman union. CCP directs state-protection formulations to other.
+samesexm,yn,no,L(1),Defines marriage as between a man and a woman.
+fndfam,yn,other,L,State protection and encouragement of family life without express right to found a family.
+matequal,yn,other,"XV(3), L(1)",General equality for women and men without a specific equality guarantee within marriage.
+childpro,yn,yes,XVI(1),Every child has a right to protection and care. The 15th amendment gives that right priority save for the right to life.
+civmar,yn,no,L,No express regulation of civil marriage.
+healthr,yn,yes,XX,Protects physical and mental health and provides for organising healthcare.
+healthf,yn,no,XX,Does not require free healthcare.
+life,yn,yes,II,"Right to life, including protection of fetal life from conception."
+privacy,yn,yes,VI,"Privacy, home and private communications."
+freemove,yn,yes,XXVII(1),"Free movement and choice of residence, qualified by the local community’s right to identity."
+opinion,yn,yes,"VII(1), IX(1)",Freedom of conscience and opinion.
+express,yn,yes,IX,Freedom of expression.
+petition,yn,yes,XXV,Written petition or complaint.
+censor,yn,no,IX,Press protection without express prohibition of censorship.
+press,yn,yes,IX(2),Press freedom and pluralism.
+assem,yn,yes,"VIII(1), XVI(1)",Peaceful assembly remains protected. Children’s protection has express priority over rights other than life.
+assoc,yn,yes,VIII,Freedom of association.
+inalrght,yn,yes,I(1),Inviolable and inalienable fundamental rights.
+devlpers,yn,no,"II, VI, XVI",Dignity and identity protections without a general right to free development of personality.
+nomil,yn,yes,XXXI(3),Unarmed service on grounds of conscience.
+asylum,yn,yes,XIV(4)–(5),Conditional right to asylum.
+env,yn,yes,"P, XXI",Environment and preservation.
+resrce,yn,other,"P(1)–(2), 38",Common heritage and restrictions on acquisition. General state ownership is not prescribed.
+artists,yn,yes,X,Artistic freedom.
+science,yn,yes,"X, XXVI",Scientific freedom and application.
+telecom,yn,yes,IX(6),The communications market and its supervisory authority are expressly mentioned.
+radio,yn,no,IX,Media services named generically.
+tv,yn,no,IX,Media services named generically.
+military,yn,yes,"XXXI, 45, 47",Armed forces and defence.
+terror,yn,no,"46, 48–51",No named terrorism provision in the operative special-order text at cutoff.
+econplan,yn,no,"N, 36–44",Budget and debt rules without a national economic plan.
+ethincl,yn,yes,National Avowal; XXIX; 2(2),Nationalities described as constituent parts of the state.
+opgroup,yn,yes,XV(4)–(5),Specific positive measures to promote equal opportunity and social inclusion and to protect designated groups.
+langprot,yn,yes,"H, XXIX(1)","Hungarian, sign language and minority languages."
+educate,yn,yes,XI,Education.
+edcomp,yn,yes,XI(2),Compulsory primary education.
+edfree,yn,yes,XI(2),Free primary and secondary education.
+acfree,yn,yes,X,Scientific freedom and higher-education autonomy in teaching and research.
+achighed,yn,yes,XI(2),"Higher education accessible according to ability, the codebook’s qualified yes."
+hoselect,single,3,10–11,Assembly elects the President.
+hosterm,single,5,10(1),Five years.
+hosterml,single,2,10(3),May be re-elected once.
+housenum,single,2,1–8,"One chamber, code 2."
+lhterm,single,4,2(3),Ordinary four-year parliamentary cycle.
+legdiss,single,1,3(2)–(5),External dissolution by President. Assembly may also dissolve itself. Single-answer field retains the external actor.
+legapp,single,1,6,President signs and promulgates or refers the bill back or for review.
+overwho,single,1,"6(5), 6(9)",Single chamber reconsiders.
+chalstag,single,3,"6, 24(2)",Pre- and post-promulgation review.
+conterm,single,12,24(8),"12 years, including in January."
+conlim,single,98,24(8)–(9),Silent on re-election. The separate cardinal Act is outside this text-only rating.
+cappun,single,96,"II, XIV(3)",Life guaranteed and removal to risk of a death sentence forbidden. No express domestic death penalty clause. Other captures this distinction.
+torture,single,1,"III(1), 52(2)",Unqualified prohibition remains non-derogable.
+cruelty,single,1,"III(1), 52(2)",Unqualified prohibition remains non-derogable.
+slave,single,2,"III(1), XXXI(4)–(5)",General prohibition of servitude and a distinct civil labour obligation in wartime. The questionnaire groups these.
+amndapct,single,3,S(2),Two thirds of all members.
+cc,single,2,"23, 43",No constitutional anti-corruption commission.
+hr,single,2,30,"Single commissioner and deputies, no human-rights commission."
+challeg,multi,1 3 4 8 9,"6(2),(4); 24(2)","President, Cabinet, Assembly or its minority, complainants and judges. Chief prosecutor and ombudsman do not have distinct scored options."
+conpow,multi,2,"13(5)–(6), 24(2), 52(4), 56(2)–(3)",Court may remove the President. Parliament reviews emergency declarations. The court president helps establish inability to meet. Testing laws against treaties is distinct from reviewing treaties.
+interp,multi,2,"24(1)–(3), 28","Constitutional Court is supreme protector, with ordinary courts applying the Constitution in interpreting legal rules."
+amndprop,multi,1 3 4,S(1),"President, Government, parliamentary committees and MPs."
+amndappr,multi,4,S(2)–(3),Assembly approval. Presidential signature follows a procedural check.
+connom,multi,none,24(8)–(9),No nominating actor specified in the Constitution. Parliamentary election appears in the approval field.
+conap,multi,4,24(8),Assembly elects with two thirds of all MPs.
+judcrts,multi,2,"24, 25(1)–(4)",Constitutional Court. Ordinary courts have administrative jurisdiction. Earlier explicit provision for specialised courts has gone.
+referenp,multi,1 6,8(1),"President, Government or electors may initiate. Assembly orders the referendum. No checkbox for electors."
+equalgr,multi,1 3 4 5 6 9 10 12 13 16,XV(2),"Gender, national origin, race, language, religion, disability, colour, social origin, property and birth. Political or other opinion differs from party membership. Other status left open."
+emappr,multi,1 2 5,"49(2), 50(2), 51(1)–(4), 56",Government can declare danger initially without another authority. Parliament approves war or emergency and extensions of danger. President can substitute when Parliament is impeded.
+emcond,multi,1 2 3 4 6,49–51,"War, violent disorder, disasters, grave danger, threats to constitutional order. Includes cross-border conflict and humanitarian catastrophe."
+hospdiss,multi,2,"12(4), 13(2)",One fifth of MPs may initiate removal.
+hosadiss,multi,2 8,"12(3)–(4), 13(5)–(6)",Assembly determines inability of more than 90 days. Constitutional Court rules on culpable removal.
+hosdcond,multi,2 4 5,"12(3)(c), 12(4), 13","Crime or culpable official illegality, constitutional violation, or prolonged incapacity through a separate parliamentary procedure."
+cabappt,multi,2,16(7),Prime minister proposes ministers.
+cabappr,multi,1,16(7),President makes the appointment.
+cabdiss,multi,3,20–22,"Parliamentary no confidence ends the cabinet. Article 22(2) presupposes prime ministerial proposals for individual release, but the constitutional text does not expressly designate the releasing actor."
+specleg,multi,1 2,"T(4), 36–37, 44",Cardinal laws and budget legislation.
+treatap,multi,3 4,"E(4), 1(2)(d), 9(3)(a), 22(1)",Assembly authorises binding force in its remit and the caretaker restriction presupposes ordinary governmental power. Presidential signature on legislative authorisation is separate.
+intrght,multi,none,"Q, E",No enumerated human-rights instrument named.
+jrempro,multi,none,26(1),"Grounds and procedure reserved to cardinal Act, no actor named."
+jremap,multi,none,26(1),"Grounds and procedure reserved to cardinal Act, no actor named."
+agnom,multi,1,29(4),President nominates the Prosecutor General.
+agap,multi,4,29(4),Assembly elects by two thirds.
+intprop,multi,2,12(2),Copyright is explicitly named in the President’s outside-earnings exception. The CCP question asks for a mention.

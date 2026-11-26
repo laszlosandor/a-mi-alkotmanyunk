@@ -1,0 +1,137 @@
+variable	code	labelHu	labelEn	answerHu	answerEn
+preamble	*	Preambulum vagy bevezetés	Preamble or introduction
+prevcond	*	Utalás az államalapítást vagy az alkotmányt megelőző viszonyokra	Reference to circumstances before the state or constitution
+democ	*	A demokrácia megnevezése	Explicit reference to democracy
+dignity	*	Az emberi méltóság említése	Reference to human dignity
+solid	*	A szolidaritás vagy testvériség említése	Reference to solidarity or fraternity
+capital	*	A főváros megnevezése	Designation of the capital
+anthem	*	A himnusz szabályozása	Provision on the national anthem
+flag	*	A nemzeti zászló szabályozása	Provision on the national flag
+amend	*	Alkotmánymódosítási eljárás	Procedure to amend the constitution
+unamend	*	Módosíthatatlan rendelkezés	Unamendable provision
+amndamaj	*	Az egyszerű többségnél több szavazat kell az alkotmány módosításához	More than a simple legislative majority for constitutional amendment
+hosid	*	Az államfő kifejezett megnevezése	Explicit designation of a head of state
+hosdiss	*	Az államfő elmozdításának szabályozása	Provision for removing the head of state
+hospard	*	Az államfő kegyelmezési joga	Head of state's power to pardon
+hogdiss	*	A kormányfő elmozdításának szabályozása	Provision for removing the head of government
+cabinet	*	A kormány vagy a miniszterek említése	Reference to the cabinet or ministers
+atgen	*	Az állam képviseletét ellátó ügyész vagy főügyész	Public prosecutor or attorney general representing the state
+em	*	A rendkívüli állapot kihirdetése	Provision for declaring an emergency
+emrights	*	Jogkorlátozás vagy jogfelfüggesztés rendkívüli állapotban	Restriction or suspension of rights during an emergency
+legisl	*	Országos törvényhozó testület	National legislature
+lhlegis	*	A törvényhozás első vagy egyetlen házának jogalkotási hatásköre	Lawmaking power of the first or sole chamber
+lhelsys	*	Az első vagy egyetlen ház választási rendszere	Electoral system for the first or sole chamber
+lhquota	*	Képviseleti kvóta az első vagy egyetlen házban	Group representation quota in the first or sole chamber
+remleg	*	Az egyes képviselők megbízatásának megszüntetése	Procedure for removing individual legislators
+legsupr	*	Minősített többség valamely törvény elfogadásához	Supermajority to pass at least one kind of legislation
+override	*	A törvényhozási vétó felülbírálása	Power to override a legislative veto
+quorum	*	A törvényhozás határozatképességének feltétele	Quorum for the legislature
+commit	*	Parlamenti bizottságok említése	Reference to legislative committees
+judind	*	A bíróságok függetlenségének kifejezett kimondása	Express declaration of judicial independence
+conrem	*	Külön eljárás az alkotmánybírák elmozdítására	Special procedure for removing constitutional judges
+concop	*	Az alkotmánybírák véleményének említése	Reference to constitutional court opinions
+jrem	*	A bírák elmozdításának szabályozása	Provisions for removing judges
+judretir	*	A bírákra vonatkozó kötelező nyugdíjkorhatár	Mandatory retirement age for judges
+part	*	A politikai pártok említése	Reference to political parties
+partrght	*	A pártalapítás joga	Right to form political parties
+initiat	*	Választópolgári kezdeményezés	Citizen power to initiate legislation or a popular vote
+referen	*	Népszavazás kezdeményezése	Provision for proposing a referendum
+voteres	*	A választójog valamely korlátja	Restrictions on the right to vote
+voteun	*	Általános választójog a felnőttek számára	Universal adult suffrage
+freeelec	*	A szavazás titkossága	Secret ballot
+electfin	*	A kampánypénzek korlátozása	Limits on campaign money
+ombuds	*	Alapjogi biztos vagy ombudsman	Ombudsman
+bank	*	Központi bank	Central bank
+medcom	*	A médiapiacot felügyelő külön szerv	Dedicated media regulator
+jc	*	Bírói tanács	Judicial council
+civil	*	Érdemeken alapuló közszolgálati kiválasztás	Merit-based recruitment to the civil service
+custlaw	*	A nemzetközi szokásjog említése	Reference to customary international law
+treatrvw	*	Nemzetközi szerződés alkotmányossági vizsgálata	Constitutional review of treaties
+provwork	*	Foglalkoztatás biztosítása mint állami feladat	Providing employment as a task of the state
+provhlth	*	Egészségügyi ellátás biztosítása mint állami feladat	Providing healthcare as a task of the state
+taxes	*	Adófizetési kötelezettség	Duty to pay taxes
+milserv	*	Honvédelmi szolgálati kötelezettség	Duty of military service
+jury	*	Esküdtek vagy más polgárok részvétele az ítélkezésben	Juries or other citizen participation in deciding trials
+evidence	*	A bizonyítékgyűjtés szabályozása	Regulation of evidence gathering
+prerel	*	Szabadlábra helyezés lehetősége a tárgyalás előtt	Pretrial release
+habcorp	*	Bírói védelem az indokolatlan fogva tartással szemben	Judicial protection against unjustified detention
+wolaw	*	Csak törvény alapján lehet büntetést kiszabni	No punishment without law
+rghtapp	*	A terhelt joga a bírósági döntés elleni jogorvoslathoz	Defendant's right to appeal a judicial decision
+expost	*	A visszamenőleges büntetés tilalma	Ban on retroactive punishment
+falseimp	*	Jóvátétel jogtalan fogva tartásért vagy bírói tévedésért	Redress for wrongful detention or judicial error
+fairtri	*	A tisztességes tárgyaláshoz való jog	Right to a fair trial
+speedtri	*	Az észszerű időn belüli tárgyaláshoz való jog	Right to a timely trial
+pubtri	*	A tárgyalás főszabály szerint nyilvános	Public hearings as a general rule
+presinoc	*	Az ártatlanság vélelme	Presumption of innocence
+trilang	*	A terhelt számára érthető nyelv vagy tolmács	Language understood by the accused or an interpreter
+doubjep	*	Az ismételt büntetőeljárás tilalma	Protection against being tried twice for the same offence
+miranda	*	A hallgatás joga vagy az önvádra kötelezés tilalma	Right to silence or protection against self-incrimination
+counscos	*	Állami költségen biztosított jogi képviselet	Counsel at public expense
+debtors	*	Az adósság miatti fogva tartás tilalma	Prohibition on detention for debt
+natcit	*	A honosítás szabályozása	Provision for naturalisation
+citdep	*	Az állam kiutasíthatja polgárait vagy az országban élőket	State power to deport citizens or residents
+equal	*	Egyenlőség vagy megkülönböztetés tilalma	Equality or prohibition of discrimination
+infoacc	*	Hozzáférés az állami szervek irataihoz	Right of access to government documents
+libel	*	A jó hírnév védelme	Protection of reputation
+freerel	*	Vallásszabadság	Freedom of religion
+seprel	*	Az egyház és az állam elválasztásának kimondása	Express separation of church and state
+exprop	*	Magántulajdon kisajátításának lehetősége	Power to expropriate private property
+remuner	*	A méltányos vagy egyenlő munkabérhez való jog	Right to fair or equal pay
+strike	*	Sztrájkjog, akár korlátozásokkal is	Right to strike, including qualified guarantees
+leisure	*	A pihenéshez és szabadidőhöz való jog	Right to rest and leisure
+standliv	*	A megfelelő életszínvonalhoz való jog	Right to an adequate standard of living
+transfer	*	A tulajdon átruházásának joga	Right to transfer property
+inherit	*	Öröklési jog	Inheritance rights
+busines	*	A vállalkozás joga	Right to establish or conduct a business
+conright	*	A fogyasztói jogok vagy a fogyasztóvédelem említése	Reference to consumer rights or protection
+socsec	*	A szociális biztonság említése	Reference to social security
+proprght	*	A tulajdonhoz való jog	Right to own property
+freecomp	*	A szabad vagy versenyen alapuló piac védelme	Protection of a free or competitive market
+occupate	*	A foglalkozás szabad megválasztása	Freedom to choose an occupation
+safework	*	A biztonságos vagy egészséges munkafeltételekhez való jog	Right to safe or healthy working conditions
+childwrk	*	A gyermekmunka korlátozása	Limits on child labour
+shelter	*	A lakhatáshoz vagy menedékhez való jog	Right to housing or shelter
+marriage	*	A házasságkötéshez való jog	Right to marry
+samesexm	*	Azonos nemű párok házasságkötési joga	Right of same-sex couples to marry
+childpro	*	A gyermekek jogainak garantálása	Guarantees of children's rights
+healthr	*	Az egészségügyi ellátáshoz való jog	Right to healthcare
+healthf	*	Ingyenes állami egészségügyi ellátás	Free healthcare provided by government
+life	*	Az élethez való jog	Right to life
+privacy	*	A magánélethez való jog	Right to privacy
+freemove	*	A mozgás szabadsága	Freedom of movement
+opinion	*	A vélemény, a gondolat vagy a lelkiismeret szabadsága	Freedom of opinion, thought or conscience
+express	*	A véleménynyilvánítás szabadsága	Freedom of expression
+petition	*	A petíció joga	Right to petition
+censor	*	A cenzúra tilalma, akár kivételekkel is	Prohibition of censorship, including bans with exceptions
+press	*	Sajtószabadság	Freedom of the press
+assem	*	Gyülekezési szabadság	Freedom of assembly
+assoc	*	Egyesülési szabadság	Freedom of association
+nomil	*	Mentesülés a katonai szolgálat alól	Exemption from military service
+env	*	A környezet védelme	Protection of the environment
+artists	*	A művészet vagy a művészek említése	Reference to the arts or artists
+science	*	A tudomány említése	Reference to science
+telecom	*	A hírközlés említése	Reference to telecommunications
+radio	*	A rádió külön említése	Specific reference to radio
+tv	*	A televízió külön említése	Specific reference to television
+military	*	A fegyveres erők említése	Reference to the armed forces
+langprot	*	A különböző nyelvek védelme	Protection of different languages
+educate	*	Az oktatás szabályozása	Provision on education
+edcomp	*	A tankötelezettség előírása	Compulsory education
+edfree	*	Ingyenes oktatás legalább egy képzési szintig	Free education up to at least one level
+acfree	*	A tudományos élet szabadsága	Academic freedom
+achighed	*	Egyenlő hozzáférés a felsőoktatáshoz, akár feltételekkel is	Equal access to higher education, including qualified guarantees
+hoselect	3	Ki választja meg az államfőt?	Who elects the head of state?	Választott testület vagy más szűk kör	Electoral body or other select group
+hosterm	5	Az államfő megbízatásának időtartama	Length of the head of state's term	Öt év	Five years
+hosterml	2	Az államfő megengedett megbízatásainak száma	Term limit for the head of state	Legfeljebb két megbízatás	Two terms in total
+housenum	2	A parlament házainak száma	Number of legislative chambers	Egy	One
+lhterm	4	Az első vagy egyetlen ház képviselőinek megbízatása	Term of members of the first or sole chamber	Négy év	Four years
+legdiss	1	Ki oszlathatja fel a parlamentet?	Who may dissolve the legislature?	Az államfő	The head of state
+legapp	1	Ki dönthet egy elfogadott törvény jóváhagyásáról vagy visszaküldéséről?	Who may approve or return a bill passed by the legislature?	Az államfő	The head of state
+overwho	1	Ki bírálhatja felül a törvényhozási vétót?	Who may override a legislative veto?	Az első vagy egyetlen ház	The first or sole chamber
+conterm	9	Az alkotmánybírák megbízatásának időtartama	Length of a constitutional judge's term	Kilenc év	Nine years
+conlim	1	Újraválaszthatók-e az alkotmánybírák?	May constitutional judges be reappointed?	Egyetlen megbízatás	One term only
+cappun	1	A halálbüntetés szabályozása	Treatment of the death penalty	Minden esetben tilos	Prohibited in all cases
+torture	1	A kínzás szabályozása	Treatment of torture	Minden esetben tilos	Prohibited in all cases
+cruelty	1	A kegyetlen, embertelen vagy megalázó bánásmód szabályozása	Treatment of cruel, inhuman or degrading treatment	Minden esetben tilos	Prohibited in all cases
+slave	1	A rabszolgaság, a szolgaság vagy a kényszermunka szabályozása	Treatment of slavery, servitude or forced labour	Minden esetben tilos	Prohibited in all cases
+amndapct	3	Alkotmánymódosításhoz szükséges többség	Majority needed to amend the constitution	Kétharmados többség	Two-thirds majority

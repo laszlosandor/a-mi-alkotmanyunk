@@ -36,6 +36,24 @@ CODING = ROOT / "research/reviews/draft-ccp-coding-2026-11.csv"
 YEAR = "2023"
 NOT_ASKED = {"", "97", "99"}          # unable to determine, not applicable
 SPECIAL = {"90", "96", "97", "98", "99"}
+# The draft's binary answers express whether a feature is present. Several CCP
+# questions distinguish types of presence. The v5 codebook supplies these keys.
+YES_NO = {"1": 1, "2": 0}
+BINARY_OPTIONS = {
+    **dict.fromkeys(("forinves", "lhelsys", "judretir", "resenex"), {"1": 1, "2": 1, "3": 1, "4": 0}),
+    "atgen": {"1": 1, "2": 1, "3": 1, "4": 1, "5": 1, "6": 0},
+    **dict.fromkeys(("strike", "marriage", "censor", "achighed"), {"1": 1, "2": 1, "3": 0}),
+    "hosimm": {"1": 1, "2": 1, "3": 0, "98": 0},  # Does the text grant immunity?
+    # These ten questions use 98 for an unspecified provision and have no
+    # separate "no" category. Elsewhere 98 is rarely interchangeable with no.
+    **dict.fromkeys(("hosstaff", "legsupr", "override", "pubmin", "quorum", "judprec",
+                     "judfin", "partrght", "presinoc", "binding"), {"1": 1, "98": 0}),
+}
+
+
+def binary_answer(variable, code, harmonized=True):
+    mapping = BINARY_OPTIONS.get(variable, YES_NO) if harmonized else YES_NO
+    return mapping.get(code)
 # CCP questionnaire order, cut into the blocks a reader would recognise
 BLOCKS = [
     ("General and amendment", "tranprov", "amndapct"),
@@ -74,7 +92,7 @@ def load_coding():
         return list(csv.DictReader(handle))
 
 
-def build_items(coding, header, rows, item_countries=None):
+def build_items(coding, header, rows, item_countries=None, harmonized=True):
     """Return (items, draft, table): item ids, the draft's answers, each country's answers."""
     items, draft, table = [], {}, {name: {} for name in rows}
     selection = rows.keys() if item_countries is None else item_countries
@@ -88,7 +106,7 @@ def build_items(coding, header, rows, item_countries=None):
             items.append((var, kind, var, entry))
             draft[var] = 1 if value == "1" else 0
             for name, row in rows.items():
-                table[name][var] = {"1": 1, "2": 0}.get(row.get(var, ""))
+                table[name][var] = binary_answer(var, row.get(var, ""), harmonized)
         elif kind == "single":
             if var not in header:
                 continue
@@ -187,6 +205,7 @@ def main():
     parser.add_argument("--items", choices=("pool", "eu"), default="pool",
                         help="admit checkbox options seen in this pool or in the historic EU benchmark")
     parser.add_argument("--lists", action="store_true", help="print both difference lists in full")
+    parser.add_argument("--legacy-v1", action="store_true", help="use the binary coding conventions of the dated November 22 review")
     args = parser.parse_args()
 
     ranked = load_weights()
@@ -199,7 +218,7 @@ def main():
     position = {column: index for index, column in enumerate(header)}
     item_peers = eu if args.items == "eu" else peers
     item_countries = {p["name"] for p in item_peers} | {"Hungary"}
-    items, draft, table = build_items(load_coding(), header, rows, item_countries)
+    items, draft, table = build_items(load_coding(), header, rows, item_countries, harmonized=not args.legacy_v1)
     ids = [item for item, _, _, _ in items]
     top = [p for p in peers if p["rank"] <= 10]
     hungary = table["Hungary"]

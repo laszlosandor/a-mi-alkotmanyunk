@@ -1,0 +1,2956 @@
+{
+  "schemaVersion": 1,
+  "releaseDate": "2026-11-24",
+  "ccpYear": 2023,
+  "source": {
+    "project": "Comparative Constitutions Project",
+    "dataset": "Characteristics of National Constitutions v5",
+    "url": "https://comparativeconstitutionsproject.org/download-data/",
+    "sha256": "11a3e203676edae97dbaa54d6d8008fb80fac95cd3149c59d587953013958ccf"
+  },
+  "summary": {
+    "peers": 50,
+    "items": 357,
+    "questions": 216,
+    "agreement": 0.67381669,
+    "euAgreementSameItems": 0.69256999,
+    "fundamentalLawAgreement": 0.67996239,
+    "januaryAgreement": 0.66686944,
+    "januaryEdition": "2026-01-01",
+    "januarySource": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00.23",
+    "commonComparison": {
+      "items": 340,
+      "observed": 15269,
+      "draftAgreement": 0.67796784,
+      "adoptionAgreement": 0.67872588,
+      "januaryAgreement": 0.67112711
+    },
+    "januaryPair": {
+      "items": 348,
+      "observed": 15626,
+      "draftAgreement": 0.67355807,
+      "januaryAgreement": 0.66686944
+    },
+    "imputed": 30,
+    "articleQuestionsShown": 127,
+    "unitsWithQuestions": 63
+  },
+  "countries": [
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "rank": 1,
+      "weight": 0.751,
+      "matches": 169,
+      "observed": 306,
+      "missing": 51,
+      "agreement": 0.55228758,
+      "peerAgreement": 0.65488874,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 293,
+        "draftMatches": 163,
+        "adoptionMatches": 172,
+        "januaryMatches": 167
+      },
+      "januaryPair": {
+        "observed": 301,
+        "draftMatches": 165,
+        "januaryMatches": 169
+      }
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "rank": 2,
+      "weight": 0.726,
+      "matches": 235,
+      "observed": 344,
+      "missing": 13,
+      "agreement": 0.68313953,
+      "peerAgreement": 0.68110946,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 329,
+        "draftMatches": 228,
+        "adoptionMatches": 224,
+        "januaryMatches": 223
+      },
+      "januaryPair": {
+        "observed": 336,
+        "draftMatches": 230,
+        "januaryMatches": 225
+      }
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "rank": 3,
+      "weight": 0.721,
+      "matches": 192,
+      "observed": 322,
+      "missing": 35,
+      "agreement": 0.59627329,
+      "peerAgreement": 0.65945983,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 308,
+        "draftMatches": 184,
+        "adoptionMatches": 198,
+        "januaryMatches": 193
+      },
+      "januaryPair": {
+        "observed": 316,
+        "draftMatches": 187,
+        "januaryMatches": 196
+      }
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "rank": 4,
+      "weight": 0.711,
+      "matches": 224,
+      "observed": 325,
+      "missing": 32,
+      "agreement": 0.68923077,
+      "peerAgreement": 0.67899019,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 313,
+        "draftMatches": 219,
+        "adoptionMatches": 234,
+        "januaryMatches": 228
+      },
+      "januaryPair": {
+        "observed": 321,
+        "draftMatches": 223,
+        "januaryMatches": 232
+      }
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "rank": 5,
+      "weight": 0.701,
+      "matches": 194,
+      "observed": 312,
+      "missing": 45,
+      "agreement": 0.62179487,
+      "peerAgreement": 0.70118891,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 298,
+        "draftMatches": 189,
+        "adoptionMatches": 187,
+        "januaryMatches": 180
+      },
+      "januaryPair": {
+        "observed": 306,
+        "draftMatches": 190,
+        "januaryMatches": 181
+      }
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "rank": 6,
+      "weight": 0.697,
+      "matches": 231,
+      "observed": 326,
+      "missing": 31,
+      "agreement": 0.70858896,
+      "peerAgreement": 0.71915449,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 313,
+        "draftMatches": 223,
+        "adoptionMatches": 228,
+        "januaryMatches": 222
+      },
+      "januaryPair": {
+        "observed": 320,
+        "draftMatches": 226,
+        "januaryMatches": 225
+      }
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "rank": 7,
+      "weight": 0.678,
+      "matches": 284,
+      "observed": 350,
+      "missing": 7,
+      "agreement": 0.81142857,
+      "peerAgreement": 0.6979275,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 336,
+        "draftMatches": 276,
+        "adoptionMatches": 261,
+        "januaryMatches": 262
+      },
+      "januaryPair": {
+        "observed": 343,
+        "draftMatches": 279,
+        "januaryMatches": 265
+      }
+    },
+    {
+      "code": "SK",
+      "name": "Slovak Republic",
+      "rank": 8,
+      "weight": 0.671,
+      "matches": 283,
+      "observed": 353,
+      "missing": 4,
+      "agreement": 0.80169972,
+      "peerAgreement": 0.70237472,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 339,
+        "draftMatches": 275,
+        "adoptionMatches": 264,
+        "januaryMatches": 259
+      },
+      "januaryPair": {
+        "observed": 346,
+        "draftMatches": 279,
+        "januaryMatches": 263
+      }
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "rank": 9,
+      "weight": 0.668,
+      "matches": 207,
+      "observed": 305,
+      "missing": 52,
+      "agreement": 0.67868852,
+      "peerAgreement": 0.69665082,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 292,
+        "draftMatches": 200,
+        "adoptionMatches": 198,
+        "januaryMatches": 199
+      },
+      "januaryPair": {
+        "observed": 300,
+        "draftMatches": 203,
+        "januaryMatches": 202
+      }
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "rank": 10,
+      "weight": 0.661,
+      "matches": 174,
+      "observed": 297,
+      "missing": 60,
+      "agreement": 0.58585859,
+      "peerAgreement": 0.68453869,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 284,
+        "draftMatches": 167,
+        "adoptionMatches": 161,
+        "januaryMatches": 157
+      },
+      "januaryPair": {
+        "observed": 292,
+        "draftMatches": 169,
+        "januaryMatches": 159
+      }
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "rank": 11,
+      "weight": 0.651,
+      "matches": 238,
+      "observed": 338,
+      "missing": 19,
+      "agreement": 0.70414201,
+      "peerAgreement": 0.67213717,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 326,
+        "draftMatches": 230,
+        "adoptionMatches": 231,
+        "januaryMatches": 234
+      },
+      "januaryPair": {
+        "observed": 333,
+        "draftMatches": 235,
+        "januaryMatches": 239
+      }
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "rank": 12,
+      "weight": 0.643,
+      "matches": 211,
+      "observed": 317,
+      "missing": 40,
+      "agreement": 0.66561514,
+      "peerAgreement": 0.6638481,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 303,
+        "draftMatches": 199,
+        "adoptionMatches": 204,
+        "januaryMatches": 205
+      },
+      "januaryPair": {
+        "observed": 310,
+        "draftMatches": 206,
+        "januaryMatches": 212
+      }
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "rank": 13,
+      "weight": 0.642,
+      "matches": 257,
+      "observed": 335,
+      "missing": 22,
+      "agreement": 0.76716418,
+      "peerAgreement": 0.64535991,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 320,
+        "draftMatches": 247,
+        "adoptionMatches": 239,
+        "januaryMatches": 240
+      },
+      "januaryPair": {
+        "observed": 327,
+        "draftMatches": 252,
+        "januaryMatches": 245
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "rank": 14,
+      "weight": 0.635,
+      "matches": 274,
+      "observed": 350,
+      "missing": 7,
+      "agreement": 0.78285714,
+      "peerAgreement": 0.69458308,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 334,
+        "draftMatches": 260,
+        "adoptionMatches": 262,
+        "januaryMatches": 255
+      },
+      "januaryPair": {
+        "observed": 342,
+        "draftMatches": 267,
+        "januaryMatches": 262
+      }
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "rank": 15,
+      "weight": 0.629,
+      "matches": 194,
+      "observed": 322,
+      "missing": 35,
+      "agreement": 0.60248447,
+      "peerAgreement": 0.6951308,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 308,
+        "draftMatches": 186,
+        "adoptionMatches": 189,
+        "januaryMatches": 182
+      },
+      "januaryPair": {
+        "observed": 315,
+        "draftMatches": 189,
+        "januaryMatches": 185
+      }
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "rank": 16,
+      "weight": 0.627,
+      "matches": 274,
+      "observed": 348,
+      "missing": 9,
+      "agreement": 0.78735632,
+      "peerAgreement": 0.69802346,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 334,
+        "draftMatches": 266,
+        "adoptionMatches": 259,
+        "januaryMatches": 258
+      },
+      "januaryPair": {
+        "observed": 340,
+        "draftMatches": 270,
+        "januaryMatches": 262
+      }
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "rank": 17,
+      "weight": 0.618,
+      "matches": 236,
+      "observed": 323,
+      "missing": 34,
+      "agreement": 0.73065015,
+      "peerAgreement": 0.68844793,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 308,
+        "draftMatches": 229,
+        "adoptionMatches": 228,
+        "januaryMatches": 224
+      },
+      "januaryPair": {
+        "observed": 315,
+        "draftMatches": 233,
+        "januaryMatches": 228
+      }
+    },
+    {
+      "code": "CZ",
+      "name": "Czech Republic",
+      "rank": 18,
+      "weight": 0.616,
+      "matches": 243,
+      "observed": 333,
+      "missing": 24,
+      "agreement": 0.72972973,
+      "peerAgreement": 0.69336258,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 322,
+        "draftMatches": 236,
+        "adoptionMatches": 231,
+        "januaryMatches": 232
+      },
+      "januaryPair": {
+        "observed": 328,
+        "draftMatches": 238,
+        "januaryMatches": 234
+      }
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "rank": 19,
+      "weight": 0.597,
+      "matches": 234,
+      "observed": 340,
+      "missing": 17,
+      "agreement": 0.68823529,
+      "peerAgreement": 0.71340967,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 327,
+        "draftMatches": 227,
+        "adoptionMatches": 225,
+        "januaryMatches": 230
+      },
+      "januaryPair": {
+        "observed": 334,
+        "draftMatches": 230,
+        "januaryMatches": 233
+      }
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "rank": 20,
+      "weight": 0.591,
+      "matches": 231,
+      "observed": 342,
+      "missing": 15,
+      "agreement": 0.6754386,
+      "peerAgreement": 0.68003278,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 327,
+        "draftMatches": 225,
+        "adoptionMatches": 224,
+        "januaryMatches": 228
+      },
+      "januaryPair": {
+        "observed": 334,
+        "draftMatches": 228,
+        "januaryMatches": 231
+      }
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "rank": 21,
+      "weight": 0.569,
+      "matches": 278,
+      "observed": 349,
+      "missing": 8,
+      "agreement": 0.7965616,
+      "peerAgreement": 0.68965732,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 334,
+        "draftMatches": 269,
+        "adoptionMatches": 267,
+        "januaryMatches": 262
+      },
+      "januaryPair": {
+        "observed": 342,
+        "draftMatches": 274,
+        "januaryMatches": 267
+      }
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "rank": 22,
+      "weight": 0.559,
+      "matches": 250,
+      "observed": 341,
+      "missing": 16,
+      "agreement": 0.73313783,
+      "peerAgreement": 0.66933033,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 325,
+        "draftMatches": 238,
+        "adoptionMatches": 237,
+        "januaryMatches": 234
+      },
+      "januaryPair": {
+        "observed": 333,
+        "draftMatches": 245,
+        "januaryMatches": 241
+      }
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "rank": 23,
+      "weight": 0.555,
+      "matches": 188,
+      "observed": 331,
+      "missing": 26,
+      "agreement": 0.56797583,
+      "peerAgreement": 0.64537119,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 319,
+        "draftMatches": 183,
+        "adoptionMatches": 189,
+        "januaryMatches": 184
+      },
+      "januaryPair": {
+        "observed": 324,
+        "draftMatches": 184,
+        "januaryMatches": 185
+      }
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "rank": 24,
+      "weight": 0.547,
+      "matches": 225,
+      "observed": 313,
+      "missing": 44,
+      "agreement": 0.71884984,
+      "peerAgreement": 0.67241589,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 299,
+        "draftMatches": 214,
+        "adoptionMatches": 213,
+        "januaryMatches": 208
+      },
+      "januaryPair": {
+        "observed": 306,
+        "draftMatches": 220,
+        "januaryMatches": 214
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "rank": 25,
+      "weight": 0.537,
+      "matches": 268,
+      "observed": 348,
+      "missing": 9,
+      "agreement": 0.77011494,
+      "peerAgreement": 0.67687277,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 334,
+        "draftMatches": 257,
+        "adoptionMatches": 251,
+        "januaryMatches": 250
+      },
+      "januaryPair": {
+        "observed": 341,
+        "draftMatches": 263,
+        "januaryMatches": 256
+      }
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "rank": 26,
+      "weight": 0.536,
+      "matches": 175,
+      "observed": 294,
+      "missing": 63,
+      "agreement": 0.5952381,
+      "peerAgreement": 0.65976542,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 280,
+        "draftMatches": 167,
+        "adoptionMatches": 170,
+        "januaryMatches": 168
+      },
+      "januaryPair": {
+        "observed": 288,
+        "draftMatches": 169,
+        "januaryMatches": 170
+      }
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "rank": 27,
+      "weight": 0.49,
+      "matches": 174,
+      "observed": 260,
+      "missing": 97,
+      "agreement": 0.66923077,
+      "peerAgreement": 0.65846892,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 245,
+        "draftMatches": 162,
+        "adoptionMatches": 159,
+        "januaryMatches": 156
+      },
+      "januaryPair": {
+        "observed": 252,
+        "draftMatches": 168,
+        "januaryMatches": 162
+      }
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "rank": 28,
+      "weight": 0.486,
+      "matches": 184,
+      "observed": 301,
+      "missing": 56,
+      "agreement": 0.61129568,
+      "peerAgreement": 0.69078531,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 286,
+        "draftMatches": 177,
+        "adoptionMatches": 174,
+        "januaryMatches": 173
+      },
+      "januaryPair": {
+        "observed": 294,
+        "draftMatches": 179,
+        "januaryMatches": 175
+      }
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "rank": 29,
+      "weight": 0.468,
+      "matches": 190,
+      "observed": 285,
+      "missing": 72,
+      "agreement": 0.66666667,
+      "peerAgreement": 0.70340529,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 271,
+        "draftMatches": 183,
+        "adoptionMatches": 181,
+        "januaryMatches": 178
+      },
+      "januaryPair": {
+        "observed": 279,
+        "draftMatches": 186,
+        "januaryMatches": 181
+      }
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "rank": 30,
+      "weight": 0.369,
+      "matches": 101,
+      "observed": 247,
+      "missing": 110,
+      "agreement": 0.40890688,
+      "peerAgreement": 0.60179417,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 235,
+        "draftMatches": 98,
+        "adoptionMatches": 106,
+        "januaryMatches": 102
+      },
+      "januaryPair": {
+        "observed": 242,
+        "draftMatches": 98,
+        "januaryMatches": 102
+      }
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "rank": 31,
+      "weight": 0.366,
+      "matches": 134,
+      "observed": 259,
+      "missing": 98,
+      "agreement": 0.51737452,
+      "peerAgreement": 0.63030804,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 246,
+        "draftMatches": 130,
+        "adoptionMatches": 137,
+        "januaryMatches": 131
+      },
+      "januaryPair": {
+        "observed": 253,
+        "draftMatches": 131,
+        "januaryMatches": 132
+      }
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "rank": 32,
+      "weight": 0.363,
+      "matches": 126,
+      "observed": 277,
+      "missing": 80,
+      "agreement": 0.45487365,
+      "peerAgreement": 0.6257111,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 262,
+        "draftMatches": 120,
+        "adoptionMatches": 127,
+        "januaryMatches": 123
+      },
+      "januaryPair": {
+        "observed": 269,
+        "draftMatches": 120,
+        "januaryMatches": 123
+      }
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "rank": 33,
+      "weight": 0.357,
+      "matches": 118,
+      "observed": 246,
+      "missing": 111,
+      "agreement": 0.4796748,
+      "peerAgreement": 0.61272654,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 233,
+        "draftMatches": 111,
+        "adoptionMatches": 115,
+        "januaryMatches": 113
+      },
+      "januaryPair": {
+        "observed": 240,
+        "draftMatches": 112,
+        "januaryMatches": 114
+      }
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "rank": 34,
+      "weight": 0.344,
+      "matches": 241,
+      "observed": 341,
+      "missing": 16,
+      "agreement": 0.70674487,
+      "peerAgreement": 0.69488041,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 329,
+        "draftMatches": 233,
+        "adoptionMatches": 248,
+        "januaryMatches": 244
+      },
+      "januaryPair": {
+        "observed": 335,
+        "draftMatches": 238,
+        "januaryMatches": 249
+      }
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "rank": 35,
+      "weight": 0.33,
+      "matches": 212,
+      "observed": 316,
+      "missing": 41,
+      "agreement": 0.67088608,
+      "peerAgreement": 0.68065286,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 301,
+        "draftMatches": 204,
+        "adoptionMatches": 205,
+        "januaryMatches": 203
+      },
+      "januaryPair": {
+        "observed": 309,
+        "draftMatches": 208,
+        "januaryMatches": 207
+      }
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "rank": 36,
+      "weight": 0.324,
+      "matches": 205,
+      "observed": 313,
+      "missing": 44,
+      "agreement": 0.65495208,
+      "peerAgreement": 0.69120807,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 301,
+        "draftMatches": 198,
+        "adoptionMatches": 206,
+        "januaryMatches": 200
+      },
+      "januaryPair": {
+        "observed": 307,
+        "draftMatches": 202,
+        "januaryMatches": 204
+      }
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "rank": 37,
+      "weight": 0.322,
+      "matches": 175,
+      "observed": 279,
+      "missing": 78,
+      "agreement": 0.62724014,
+      "peerAgreement": 0.66924637,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 265,
+        "draftMatches": 166,
+        "adoptionMatches": 161,
+        "januaryMatches": 160
+      },
+      "januaryPair": {
+        "observed": 273,
+        "draftMatches": 171,
+        "januaryMatches": 165
+      }
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "rank": 38,
+      "weight": 0.305,
+      "matches": 282,
+      "observed": 345,
+      "missing": 12,
+      "agreement": 0.8173913,
+      "peerAgreement": 0.68594529,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 330,
+        "draftMatches": 271,
+        "adoptionMatches": 253,
+        "januaryMatches": 256
+      },
+      "januaryPair": {
+        "observed": 337,
+        "draftMatches": 275,
+        "januaryMatches": 260
+      }
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "rank": 39,
+      "weight": 0.302,
+      "matches": 220,
+      "observed": 343,
+      "missing": 14,
+      "agreement": 0.64139942,
+      "peerAgreement": 0.66833434,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 330,
+        "draftMatches": 211,
+        "adoptionMatches": 217,
+        "januaryMatches": 216
+      },
+      "januaryPair": {
+        "observed": 337,
+        "draftMatches": 216,
+        "januaryMatches": 221
+      }
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius",
+      "rank": 40,
+      "weight": 0.3,
+      "matches": 200,
+      "observed": 318,
+      "missing": 39,
+      "agreement": 0.62893082,
+      "peerAgreement": 0.66542487,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 304,
+        "draftMatches": 193,
+        "adoptionMatches": 190,
+        "januaryMatches": 193
+      },
+      "januaryPair": {
+        "observed": 311,
+        "draftMatches": 194,
+        "januaryMatches": 194
+      }
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "rank": 41,
+      "weight": 0.3,
+      "matches": 186,
+      "observed": 322,
+      "missing": 35,
+      "agreement": 0.57763975,
+      "peerAgreement": 0.67626061,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 308,
+        "draftMatches": 184,
+        "adoptionMatches": 186,
+        "januaryMatches": 189
+      },
+      "januaryPair": {
+        "observed": 315,
+        "draftMatches": 184,
+        "januaryMatches": 189
+      }
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "rank": 42,
+      "weight": 0.299,
+      "matches": 204,
+      "observed": 323,
+      "missing": 34,
+      "agreement": 0.63157895,
+      "peerAgreement": 0.67216373,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 310,
+        "draftMatches": 194,
+        "adoptionMatches": 202,
+        "januaryMatches": 196
+      },
+      "januaryPair": {
+        "observed": 317,
+        "draftMatches": 198,
+        "januaryMatches": 200
+      }
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "rank": 43,
+      "weight": 0.291,
+      "matches": 207,
+      "observed": 325,
+      "missing": 32,
+      "agreement": 0.63692308,
+      "peerAgreement": 0.65281396,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 309,
+        "draftMatches": 195,
+        "adoptionMatches": 197,
+        "januaryMatches": 190
+      },
+      "januaryPair": {
+        "observed": 317,
+        "draftMatches": 200,
+        "januaryMatches": 195
+      }
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "rank": 44,
+      "weight": 0.282,
+      "matches": 144,
+      "observed": 277,
+      "missing": 80,
+      "agreement": 0.5198556,
+      "peerAgreement": 0.63175191,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 264,
+        "draftMatches": 138,
+        "adoptionMatches": 140,
+        "januaryMatches": 136
+      },
+      "januaryPair": {
+        "observed": 271,
+        "draftMatches": 139,
+        "januaryMatches": 137
+      }
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "rank": 45,
+      "weight": 0.255,
+      "matches": 283,
+      "observed": 348,
+      "missing": 9,
+      "agreement": 0.81321839,
+      "peerAgreement": 0.69124926,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 335,
+        "draftMatches": 275,
+        "adoptionMatches": 259,
+        "januaryMatches": 268
+      },
+      "januaryPair": {
+        "observed": 342,
+        "draftMatches": 280,
+        "januaryMatches": 273
+      }
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "rank": 46,
+      "weight": 0.251,
+      "matches": 283,
+      "observed": 350,
+      "missing": 7,
+      "agreement": 0.80857143,
+      "peerAgreement": 0.71001558,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 334,
+        "draftMatches": 272,
+        "adoptionMatches": 268,
+        "januaryMatches": 269
+      },
+      "januaryPair": {
+        "observed": 342,
+        "draftMatches": 278,
+        "januaryMatches": 275
+      }
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "rank": 47,
+      "weight": 0.235,
+      "matches": 230,
+      "observed": 323,
+      "missing": 34,
+      "agreement": 0.7120743,
+      "peerAgreement": 0.63418139,
+      "imputed": false,
+      "commonComparison": {
+        "observed": 309,
+        "draftMatches": 217,
+        "adoptionMatches": 217,
+        "januaryMatches": 215
+      },
+      "januaryPair": {
+        "observed": 316,
+        "draftMatches": 224,
+        "januaryMatches": 222
+      }
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "rank": 48,
+      "weight": 0.229,
+      "matches": 282,
+      "observed": 350,
+      "missing": 7,
+      "agreement": 0.80571429,
+      "peerAgreement": 0.70011854,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 338,
+        "draftMatches": 275,
+        "adoptionMatches": 254,
+        "januaryMatches": 256
+      },
+      "januaryPair": {
+        "observed": 344,
+        "draftMatches": 279,
+        "januaryMatches": 260
+      }
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "rank": 49,
+      "weight": 0.189,
+      "matches": 257,
+      "observed": 341,
+      "missing": 16,
+      "agreement": 0.75366569,
+      "peerAgreement": 0.68501645,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 327,
+        "draftMatches": 247,
+        "adoptionMatches": 250,
+        "januaryMatches": 250
+      },
+      "januaryPair": {
+        "observed": 333,
+        "draftMatches": 250,
+        "januaryMatches": 253
+      }
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "rank": 50,
+      "weight": 0.139,
+      "matches": 187,
+      "observed": 304,
+      "missing": 53,
+      "agreement": 0.61513158,
+      "peerAgreement": 0.66085796,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 292,
+        "draftMatches": 178,
+        "adoptionMatches": 199,
+        "januaryMatches": 199
+      },
+      "januaryPair": {
+        "observed": 298,
+        "draftMatches": 183,
+        "januaryMatches": 204
+      }
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "rank": null,
+      "weight": null,
+      "matches": 186,
+      "observed": 326,
+      "missing": 31,
+      "agreement": 0.57055215,
+      "peerAgreement": null,
+      "imputed": true,
+      "commonComparison": {
+        "observed": 314,
+        "draftMatches": 181,
+        "adoptionMatches": 189,
+        "januaryMatches": 190
+      },
+      "januaryPair": {
+        "observed": 321,
+        "draftMatches": 182,
+        "januaryMatches": 191
+      }
+    }
+  ],
+  "articles": {
+    "Preamble": {
+      "questions": [
+        {
+          "id": "preamble",
+          "labelHu": "Preambulum vagy bevezetés",
+          "labelEn": "Preamble or introduction",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.61741184,
+          "matching": 33,
+          "observed": 50
+        },
+        {
+          "id": "prevcond",
+          "labelHu": "Utalás az államalapítást vagy az alkotmányt megelőző viszonyokra",
+          "labelEn": "Reference to circumstances before the state or constitution",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.11922327,
+          "matching": 6,
+          "observed": 49
+        }
+      ],
+      "omitted": 2
+    },
+    "1": {
+      "questions": [
+        {
+          "id": "democ",
+          "labelHu": "A demokrácia megnevezése",
+          "labelEn": "Explicit reference to democracy",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.82969378,
+          "matching": 41,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "2": {
+      "questions": [
+        {
+          "id": "jury",
+          "labelHu": "Esküdtek vagy más polgárok részvétele az ítélkezésben",
+          "labelEn": "Juries or other citizen participation in deciding trials",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.33342407,
+          "matching": 15,
+          "observed": 46
+        }
+      ],
+      "omitted": 0
+    },
+    "3": {
+      "questions": [],
+      "omitted": 1
+    },
+    "4": {
+      "questions": [
+        {
+          "id": "capital",
+          "labelHu": "A főváros megnevezése",
+          "labelEn": "Designation of the capital",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.55075788,
+          "matching": 25,
+          "observed": 46
+        },
+        {
+          "id": "anthem",
+          "labelHu": "A himnusz szabályozása",
+          "labelEn": "Provision on the national anthem",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.36800232,
+          "matching": 19,
+          "observed": 50
+        },
+        {
+          "id": "flag",
+          "labelHu": "A nemzeti zászló szabályozása",
+          "labelEn": "Provision on the national flag",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.61762088,
+          "matching": 29,
+          "observed": 49
+        }
+      ],
+      "omitted": 0
+    },
+    "5": {
+      "questions": [
+        {
+          "id": "langprot",
+          "labelHu": "A különböző nyelvek védelme",
+          "labelEn": "Protection of different languages",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.510531,
+          "matching": 25,
+          "observed": 49
+        }
+      ],
+      "omitted": 2
+    },
+    "6": {
+      "questions": [],
+      "omitted": 0
+    },
+    "7": {
+      "questions": [
+        {
+          "id": "dignity",
+          "labelHu": "Az emberi méltóság említése",
+          "labelEn": "Reference to human dignity",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.648241,
+          "matching": 32,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "8": {
+      "questions": [
+        {
+          "id": "equal",
+          "labelHu": "Egyenlőség vagy megkülönböztetés tilalma",
+          "labelEn": "Equality or prohibition of discrimination",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.9574856,
+          "matching": 47,
+          "observed": 50
+        }
+      ],
+      "omitted": 2
+    },
+    "9": {
+      "questions": [
+        {
+          "id": "life",
+          "labelHu": "Az élethez való jog",
+          "labelEn": "Right to life",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.7001616,
+          "matching": 36,
+          "observed": 50
+        },
+        {
+          "id": "cappun",
+          "labelHu": "A halálbüntetés szabályozása",
+          "labelEn": "Treatment of the death penalty",
+          "answerHu": "Minden esetben tilos",
+          "answerEn": "Prohibited in all cases",
+          "agreement": 0.53084987,
+          "matching": 23,
+          "observed": 50
+        },
+        {
+          "id": "torture",
+          "labelHu": "A kínzás szabályozása",
+          "labelEn": "Treatment of torture",
+          "answerHu": "Minden esetben tilos",
+          "answerEn": "Prohibited in all cases",
+          "agreement": 0.61343389,
+          "matching": 31,
+          "observed": 50
+        },
+        {
+          "id": "cruelty",
+          "labelHu": "A kegyetlen, embertelen vagy megalázó bánásmód szabályozása",
+          "labelEn": "Treatment of cruel, inhuman or degrading treatment",
+          "answerHu": "Minden esetben tilos",
+          "answerEn": "Prohibited in all cases",
+          "agreement": 0.66589318,
+          "matching": 34,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "10": {
+      "questions": [
+        {
+          "id": "prerel",
+          "labelHu": "Szabadlábra helyezés lehetősége a tárgyalás előtt",
+          "labelEn": "Pretrial release",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.37097328,
+          "matching": 21,
+          "observed": 48
+        },
+        {
+          "id": "habcorp",
+          "labelHu": "Bírói védelem az indokolatlan fogva tartással szemben",
+          "labelEn": "Judicial protection against unjustified detention",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.90262296,
+          "matching": 45,
+          "observed": 50
+        },
+        {
+          "id": "falseimp",
+          "labelHu": "Jóvátétel jogtalan fogva tartásért vagy bírói tévedésért",
+          "labelEn": "Redress for wrongful detention or judicial error",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.49604356,
+          "matching": 25,
+          "observed": 49
+        },
+        {
+          "id": "debtors",
+          "labelHu": "Az adósság miatti fogva tartás tilalma",
+          "labelEn": "Prohibition on detention for debt",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.08888244,
+          "matching": 5,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "11": {
+      "questions": [
+        {
+          "id": "evidence",
+          "labelHu": "A bizonyítékgyűjtés szabályozása",
+          "labelEn": "Regulation of evidence gathering",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.58209989,
+          "matching": 29,
+          "observed": 48
+        },
+        {
+          "id": "libel",
+          "labelHu": "A jó hírnév védelme",
+          "labelEn": "Protection of reputation",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.33698383,
+          "matching": 14,
+          "observed": 43
+        },
+        {
+          "id": "privacy",
+          "labelHu": "A magánélethez való jog",
+          "labelEn": "Right to privacy",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.79753864,
+          "matching": 39,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "12": {
+      "questions": [],
+      "omitted": 0
+    },
+    "13": {
+      "questions": [
+        {
+          "id": "freerel",
+          "labelHu": "Vallásszabadság",
+          "labelEn": "Freedom of religion",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.92992844,
+          "matching": 45,
+          "observed": 48
+        },
+        {
+          "id": "seprel",
+          "labelHu": "Az egyház és az állam elválasztásának kimondása",
+          "labelEn": "Express separation of church and state",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.38847883,
+          "matching": 21,
+          "observed": 49
+        },
+        {
+          "id": "opinion",
+          "labelHu": "A vélemény, a gondolat vagy a lelkiismeret szabadsága",
+          "labelEn": "Freedom of opinion, thought or conscience",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.76389177,
+          "matching": 38,
+          "observed": 50
+        },
+        {
+          "id": "nomil",
+          "labelHu": "Mentesülés a katonai szolgálat alól",
+          "labelEn": "Exemption from military service",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.46440819,
+          "matching": 17,
+          "observed": 42
+        }
+      ],
+      "omitted": 0
+    },
+    "14": {
+      "questions": [
+        {
+          "id": "infoacc",
+          "labelHu": "Hozzáférés az állami szervek irataihoz",
+          "labelEn": "Right of access to government documents",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.44482616,
+          "matching": 21,
+          "observed": 46
+        },
+        {
+          "id": "express",
+          "labelHu": "A véleménynyilvánítás szabadsága",
+          "labelEn": "Freedom of expression",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.8635064,
+          "matching": 43,
+          "observed": 50
+        },
+        {
+          "id": "censor",
+          "labelHu": "A cenzúra tilalma, akár kivételekkel is",
+          "labelEn": "Prohibition of censorship, including bans with exceptions",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.61651478,
+          "matching": 30,
+          "observed": 49
+        },
+        {
+          "id": "press",
+          "labelHu": "Sajtószabadság",
+          "labelEn": "Freedom of the press",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.64514985,
+          "matching": 30,
+          "observed": 46
+        },
+        {
+          "id": "radio",
+          "labelHu": "A rádió külön említése",
+          "labelEn": "Specific reference to radio",
+          "answerHu": "Nem",
+          "answerEn": "No",
+          "agreement": 0.5741504,
+          "matching": 30,
+          "observed": 49
+        },
+        {
+          "id": "tv",
+          "labelHu": "A televízió külön említése",
+          "labelEn": "Specific reference to television",
+          "answerHu": "Nem",
+          "answerEn": "No",
+          "agreement": 0.60448349,
+          "matching": 31,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "15": {
+      "questions": [
+        {
+          "id": "assem",
+          "labelHu": "Gyülekezési szabadság",
+          "labelEn": "Freedom of assembly",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.87718062,
+          "matching": 43,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "16": {
+      "questions": [
+        {
+          "id": "part",
+          "labelHu": "A politikai pártok említése",
+          "labelEn": "Reference to political parties",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.8352961,
+          "matching": 41,
+          "observed": 49
+        },
+        {
+          "id": "partrght",
+          "labelHu": "A pártalapítás joga",
+          "labelEn": "Right to form political parties",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.61366388,
+          "matching": 24,
+          "observed": 39
+        },
+        {
+          "id": "electfin",
+          "labelHu": "A kampánypénzek korlátozása",
+          "labelEn": "Limits on campaign money",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.1090816,
+          "matching": 5,
+          "observed": 48
+        },
+        {
+          "id": "assoc",
+          "labelHu": "Egyesülési szabadság",
+          "labelEn": "Freedom of association",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.85182116,
+          "matching": 42,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "17": {
+      "questions": [
+        {
+          "id": "freemove",
+          "labelHu": "A mozgás szabadsága",
+          "labelEn": "Freedom of movement",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.76613886,
+          "matching": 39,
+          "observed": 49
+        }
+      ],
+      "omitted": 0
+    },
+    "18": {
+      "questions": [
+        {
+          "id": "exprop",
+          "labelHu": "Magántulajdon kisajátításának lehetősége",
+          "labelEn": "Power to expropriate private property",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 1.0,
+          "matching": 44,
+          "observed": 44
+        },
+        {
+          "id": "transfer",
+          "labelHu": "A tulajdon átruházásának joga",
+          "labelEn": "Right to transfer property",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.12454952,
+          "matching": 5,
+          "observed": 44
+        },
+        {
+          "id": "inherit",
+          "labelHu": "Öröklési jog",
+          "labelEn": "Inheritance rights",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.37584403,
+          "matching": 16,
+          "observed": 47
+        },
+        {
+          "id": "proprght",
+          "labelHu": "A tulajdonhoz való jog",
+          "labelEn": "Right to own property",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.87922472,
+          "matching": 41,
+          "observed": 47
+        }
+      ],
+      "omitted": 1
+    },
+    "19": {
+      "questions": [
+        {
+          "id": "busines",
+          "labelHu": "A vállalkozás joga",
+          "labelEn": "Right to establish or conduct a business",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.52391113,
+          "matching": 23,
+          "observed": 45
+        },
+        {
+          "id": "conright",
+          "labelHu": "A fogyasztói jogok vagy a fogyasztóvédelem említése",
+          "labelEn": "Reference to consumer rights or protection",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.23958894,
+          "matching": 14,
+          "observed": 50
+        },
+        {
+          "id": "freecomp",
+          "labelHu": "A szabad vagy versenyen alapuló piac védelme",
+          "labelEn": "Protection of a free or competitive market",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.3399115,
+          "matching": 16,
+          "observed": 46
+        },
+        {
+          "id": "occupate",
+          "labelHu": "A foglalkozás szabad megválasztása",
+          "labelEn": "Freedom to choose an occupation",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.70332224,
+          "matching": 33,
+          "observed": 46
+        },
+        {
+          "id": "slave",
+          "labelHu": "A rabszolgaság, a szolgaság vagy a kényszermunka szabályozása",
+          "labelEn": "Treatment of slavery, servitude or forced labour",
+          "answerHu": "Minden esetben tilos",
+          "answerEn": "Prohibited in all cases",
+          "agreement": 0.29084656,
+          "matching": 16,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "20": {
+      "questions": [
+        {
+          "id": "fairtri",
+          "labelHu": "A tisztességes tárgyaláshoz való jog",
+          "labelEn": "Right to a fair trial",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.44823108,
+          "matching": 21,
+          "observed": 46
+        },
+        {
+          "id": "speedtri",
+          "labelHu": "Az észszerű időn belüli tárgyaláshoz való jog",
+          "labelEn": "Right to a timely trial",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.53619695,
+          "matching": 26,
+          "observed": 48
+        },
+        {
+          "id": "pubtri",
+          "labelHu": "A tárgyalás főszabály szerint nyilvános",
+          "labelEn": "Public hearings as a general rule",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.73962446,
+          "matching": 34,
+          "observed": 48
+        },
+        {
+          "id": "trilang",
+          "labelHu": "A terhelt számára érthető nyelv vagy tolmács",
+          "labelEn": "Language understood by the accused or an interpreter",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.31050934,
+          "matching": 13,
+          "observed": 46
+        },
+        {
+          "id": "miranda",
+          "labelHu": "A hallgatás joga vagy az önvádra kötelezés tilalma",
+          "labelEn": "Right to silence or protection against self-incrimination",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.41950856,
+          "matching": 25,
+          "observed": 50
+        }
+      ],
+      "omitted": 4
+    },
+    "21": {
+      "questions": [
+        {
+          "id": "wolaw",
+          "labelHu": "Csak törvény alapján lehet büntetést kiszabni",
+          "labelEn": "No punishment without law",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.74607384,
+          "matching": 37,
+          "observed": 50
+        },
+        {
+          "id": "expost",
+          "labelHu": "A visszamenőleges büntetés tilalma",
+          "labelEn": "Ban on retroactive punishment",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.71441594,
+          "matching": 36,
+          "observed": 50
+        },
+        {
+          "id": "presinoc",
+          "labelHu": "Az ártatlanság vélelme",
+          "labelEn": "Presumption of innocence",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.54589152,
+          "matching": 27,
+          "observed": 50
+        },
+        {
+          "id": "doubjep",
+          "labelHu": "Az ismételt büntetőeljárás tilalma",
+          "labelEn": "Protection against being tried twice for the same offence",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.40446691,
+          "matching": 22,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "22": {
+      "questions": [
+        {
+          "id": "voteres",
+          "labelHu": "A választójog valamely korlátja",
+          "labelEn": "Restrictions on the right to vote",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.95897733,
+          "matching": 47,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "23": {
+      "questions": [
+        {
+          "id": "petition",
+          "labelHu": "A petíció joga",
+          "labelEn": "Right to petition",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.76453949,
+          "matching": 37,
+          "observed": 48
+        }
+      ],
+      "omitted": 1
+    },
+    "24": {
+      "questions": [],
+      "omitted": 1
+    },
+    "25": {
+      "questions": [
+        {
+          "id": "artists",
+          "labelHu": "A művészet vagy a művészek említése",
+          "labelEn": "Reference to the arts or artists",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.68552604,
+          "matching": 33,
+          "observed": 48
+        },
+        {
+          "id": "science",
+          "labelHu": "A tudomány említése",
+          "labelEn": "Reference to science",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.67612812,
+          "matching": 34,
+          "observed": 50
+        },
+        {
+          "id": "educate",
+          "labelHu": "Az oktatás szabályozása",
+          "labelEn": "Provision on education",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.89280239,
+          "matching": 43,
+          "observed": 50
+        },
+        {
+          "id": "edcomp",
+          "labelHu": "A tankötelezettség előírása",
+          "labelEn": "Compulsory education",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.76510721,
+          "matching": 33,
+          "observed": 43
+        },
+        {
+          "id": "edfree",
+          "labelHu": "Ingyenes oktatás legalább egy képzési szintig",
+          "labelEn": "Free education up to at least one level",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.7684923,
+          "matching": 35,
+          "observed": 47
+        },
+        {
+          "id": "acfree",
+          "labelHu": "A tudományos élet szabadsága",
+          "labelEn": "Academic freedom",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.63048369,
+          "matching": 30,
+          "observed": 47
+        },
+        {
+          "id": "achighed",
+          "labelHu": "Egyenlő hozzáférés a felsőoktatáshoz, akár feltételekkel is",
+          "labelEn": "Equal access to higher education, including qualified guarantees",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.3826102,
+          "matching": 18,
+          "observed": 47
+        }
+      ],
+      "omitted": 2
+    },
+    "26": {
+      "questions": [
+        {
+          "id": "provhlth",
+          "labelHu": "Egészségügyi ellátás biztosítása mint állami feladat",
+          "labelEn": "Providing healthcare as a task of the state",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.42033669,
+          "matching": 18,
+          "observed": 42
+        },
+        {
+          "id": "healthr",
+          "labelHu": "Az egészségügyi ellátáshoz való jog",
+          "labelEn": "Right to healthcare",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.46243716,
+          "matching": 21,
+          "observed": 44
+        }
+      ],
+      "omitted": 1
+    },
+    "27": {
+      "questions": [
+        {
+          "id": "remuner",
+          "labelHu": "A méltányos vagy egyenlő munkabérhez való jog",
+          "labelEn": "Right to fair or equal pay",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.47071555,
+          "matching": 22,
+          "observed": 46
+        },
+        {
+          "id": "strike",
+          "labelHu": "Sztrájkjog, akár korlátozásokkal is",
+          "labelEn": "Right to strike, including qualified guarantees",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.57114852,
+          "matching": 28,
+          "observed": 49
+        },
+        {
+          "id": "leisure",
+          "labelHu": "A pihenéshez és szabadidőhöz való jog",
+          "labelEn": "Right to rest and leisure",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.38610398,
+          "matching": 18,
+          "observed": 47
+        },
+        {
+          "id": "safework",
+          "labelHu": "A biztonságos vagy egészséges munkafeltételekhez való jog",
+          "labelEn": "Right to safe or healthy working conditions",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.35991669,
+          "matching": 17,
+          "observed": 45
+        }
+      ],
+      "omitted": 2
+    },
+    "28": {
+      "questions": [
+        {
+          "id": "solid",
+          "labelHu": "A szolidaritás vagy testvériség említése",
+          "labelEn": "Reference to solidarity or fraternity",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.26297869,
+          "matching": 14,
+          "observed": 49
+        },
+        {
+          "id": "socsec",
+          "labelHu": "A szociális biztonság említése",
+          "labelEn": "Reference to social security",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.50590112,
+          "matching": 24,
+          "observed": 45
+        }
+      ],
+      "omitted": 2
+    },
+    "29": {
+      "questions": [
+        {
+          "id": "samesexm",
+          "labelHu": "Azonos nemű párok házasságkötési joga",
+          "labelEn": "Right of same-sex couples to marry",
+          "answerHu": "Nem",
+          "answerEn": "No",
+          "agreement": 0.96848246,
+          "matching": 48,
+          "observed": 49
+        }
+      ],
+      "omitted": 2
+    },
+    "30": {
+      "questions": [
+        {
+          "id": "childwrk",
+          "labelHu": "A gyermekmunka korlátozása",
+          "labelEn": "Limits on child labour",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.3347055,
+          "matching": 19,
+          "observed": 48
+        },
+        {
+          "id": "childpro",
+          "labelHu": "A gyermekek jogainak garantálása",
+          "labelEn": "Guarantees of children's rights",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.51659793,
+          "matching": 22,
+          "observed": 41
+        }
+      ],
+      "omitted": 0
+    },
+    "31": {
+      "questions": [],
+      "omitted": 0
+    },
+    "32": {
+      "questions": [
+        {
+          "id": "env",
+          "labelHu": "A környezet védelme",
+          "labelEn": "Protection of the environment",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.78668214,
+          "matching": 38,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "33": {
+      "questions": [
+        {
+          "id": "natcit",
+          "labelHu": "A honosítás szabályozása",
+          "labelEn": "Provision for naturalisation",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.42601438,
+          "matching": 21,
+          "observed": 45
+        }
+      ],
+      "omitted": 1
+    },
+    "34": {
+      "questions": [],
+      "omitted": 2
+    },
+    "35": {
+      "questions": [],
+      "omitted": 1
+    },
+    "36": {
+      "questions": [
+        {
+          "id": "taxes",
+          "labelHu": "Adófizetési kötelezettség",
+          "labelEn": "Duty to pay taxes",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.27954516,
+          "matching": 15,
+          "observed": 47
+        },
+        {
+          "id": "milserv",
+          "labelHu": "Honvédelmi szolgálati kötelezettség",
+          "labelEn": "Duty of military service",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.61085098,
+          "matching": 27,
+          "observed": 48
+        }
+      ],
+      "omitted": 0
+    },
+    "37": {
+      "questions": [
+        {
+          "id": "legisl",
+          "labelHu": "Országos törvényhozó testület",
+          "labelEn": "National legislature",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 1.0,
+          "matching": 50,
+          "observed": 50
+        },
+        {
+          "id": "housenum",
+          "labelHu": "A parlament házainak száma",
+          "labelEn": "Number of legislative chambers",
+          "answerHu": "Egy",
+          "answerEn": "One",
+          "agreement": 0.51075291,
+          "matching": 25,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "38": {
+      "questions": [
+        {
+          "id": "lhelsys",
+          "labelHu": "Az első vagy egyetlen ház választási rendszere",
+          "labelEn": "Electoral system for the first or sole chamber",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.73955367,
+          "matching": 28,
+          "observed": 39
+        },
+        {
+          "id": "lhquota",
+          "labelHu": "Képviseleti kvóta az első vagy egyetlen házban",
+          "labelEn": "Group representation quota in the first or sole chamber",
+          "answerHu": "Nem",
+          "answerEn": "No",
+          "agreement": 0.84208151,
+          "matching": 38,
+          "observed": 45
+        },
+        {
+          "id": "lhterm",
+          "labelHu": "Az első vagy egyetlen ház képviselőinek megbízatása",
+          "labelEn": "Term of members of the first or sole chamber",
+          "answerHu": "Négy év",
+          "answerEn": "Four years",
+          "agreement": 0.67032694,
+          "matching": 32,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "39": {
+      "questions": [
+        {
+          "id": "remleg",
+          "labelHu": "Az egyes képviselők megbízatásának megszüntetése",
+          "labelEn": "Procedure for removing individual legislators",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.55183161,
+          "matching": 30,
+          "observed": 49
+        }
+      ],
+      "omitted": 0
+    },
+    "40": {
+      "questions": [
+        {
+          "id": "quorum",
+          "labelHu": "A törvényhozás határozatképességének feltétele",
+          "labelEn": "Quorum for the legislature",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.72021337,
+          "matching": 33,
+          "observed": 45
+        }
+      ],
+      "omitted": 0
+    },
+    "41": {
+      "questions": [
+        {
+          "id": "commit",
+          "labelHu": "Parlamenti bizottságok említése",
+          "labelEn": "Reference to legislative committees",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.83014959,
+          "matching": 42,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "42": {
+      "questions": [
+        {
+          "id": "lhlegis",
+          "labelHu": "A törvényhozás első vagy egyetlen házának jogalkotási hatásköre",
+          "labelEn": "Lawmaking power of the first or sole chamber",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 1.0,
+          "matching": 50,
+          "observed": 50
+        },
+        {
+          "id": "override",
+          "labelHu": "A törvényhozási vétó felülbírálása",
+          "labelEn": "Power to override a legislative veto",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.67409751,
+          "matching": 31,
+          "observed": 43
+        },
+        {
+          "id": "legapp",
+          "labelHu": "Ki dönthet egy elfogadott törvény jóváhagyásáról vagy visszaküldéséről?",
+          "labelEn": "Who may approve or return a bill passed by the legislature?",
+          "answerHu": "Az államfő",
+          "answerEn": "The head of state",
+          "agreement": 0.77081175,
+          "matching": 39,
+          "observed": 50
+        },
+        {
+          "id": "overwho",
+          "labelHu": "Ki bírálhatja felül a törvényhozási vétót?",
+          "labelEn": "Who may override a legislative veto?",
+          "answerHu": "Az első vagy egyetlen ház",
+          "answerEn": "The first or sole chamber",
+          "agreement": 0.69518526,
+          "matching": 20,
+          "observed": 31
+        }
+      ],
+      "omitted": 1
+    },
+    "43": {
+      "questions": [
+        {
+          "id": "legsupr",
+          "labelHu": "Minősített többség valamely törvény elfogadásához",
+          "labelEn": "Supermajority to pass at least one kind of legislation",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.30876277,
+          "matching": 14,
+          "observed": 48
+        }
+      ],
+      "omitted": 1
+    },
+    "44": {
+      "questions": [],
+      "omitted": 1
+    },
+    "45": {
+      "questions": [],
+      "omitted": 2
+    },
+    "46": {
+      "questions": [],
+      "omitted": 1
+    },
+    "47": {
+      "questions": [
+        {
+          "id": "legdiss",
+          "labelHu": "Ki oszlathatja fel a parlamentet?",
+          "labelEn": "Who may dissolve the legislature?",
+          "answerHu": "Az államfő",
+          "answerEn": "The head of state",
+          "agreement": 0.73571458,
+          "matching": 34,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "48": {
+      "questions": [
+        {
+          "id": "hosid",
+          "labelHu": "Az államfő kifejezett megnevezése",
+          "labelEn": "Explicit designation of a head of state",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.2986966,
+          "matching": 12,
+          "observed": 37
+        },
+        {
+          "id": "hoselect",
+          "labelHu": "Ki választja meg az államfőt?",
+          "labelEn": "Who elects the head of state?",
+          "answerHu": "Választott testület vagy más szűk kör",
+          "answerEn": "Electoral body or other select group",
+          "agreement": 0.25550077,
+          "matching": 13,
+          "observed": 50
+        },
+        {
+          "id": "hosterm",
+          "labelHu": "Az államfő megbízatásának időtartama",
+          "labelEn": "Length of the head of state's term",
+          "answerHu": "Öt év",
+          "answerEn": "Five years",
+          "agreement": 0.48435752,
+          "matching": 24,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "49": {
+      "questions": [
+        {
+          "id": "hosterml",
+          "labelHu": "Az államfő megengedett megbízatásainak száma",
+          "labelEn": "Term limit for the head of state",
+          "answerHu": "Legfeljebb két megbízatás",
+          "answerEn": "Two terms in total",
+          "agreement": 0.21534828,
+          "matching": 12,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "50": {
+      "questions": [
+        {
+          "id": "hospard",
+          "labelHu": "Az államfő kegyelmezési joga",
+          "labelEn": "Head of state's power to pardon",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.87959543,
+          "matching": 42,
+          "observed": 49
+        }
+      ],
+      "omitted": 0
+    },
+    "51": {
+      "questions": [],
+      "omitted": 0
+    },
+    "52": {
+      "questions": [
+        {
+          "id": "hosdiss",
+          "labelHu": "Az államfő elmozdításának szabályozása",
+          "labelEn": "Provision for removing the head of state",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.81529681,
+          "matching": 39,
+          "observed": 48
+        }
+      ],
+      "omitted": 4
+    },
+    "53": {
+      "questions": [
+        {
+          "id": "cabinet",
+          "labelHu": "A kormány vagy a miniszterek említése",
+          "labelEn": "Reference to the cabinet or ministers",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.98451973,
+          "matching": 48,
+          "observed": 49
+        }
+      ],
+      "omitted": 0
+    },
+    "54": {
+      "questions": [],
+      "omitted": 0
+    },
+    "55": {
+      "questions": [],
+      "omitted": 4
+    },
+    "56": {
+      "questions": [],
+      "omitted": 0
+    },
+    "57": {
+      "questions": [
+        {
+          "id": "hogdiss",
+          "labelHu": "A kormányfő elmozdításának szabályozása",
+          "labelEn": "Provision for removing the head of government",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.94853626,
+          "matching": 35,
+          "observed": 37
+        }
+      ],
+      "omitted": 1
+    },
+    "58": {
+      "questions": [],
+      "omitted": 0
+    },
+    "59": {
+      "questions": [
+        {
+          "id": "civil",
+          "labelHu": "Érdemeken alapuló közszolgálati kiválasztás",
+          "labelEn": "Merit-based recruitment to the civil service",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.23508313,
+          "matching": 11,
+          "observed": 43
+        }
+      ],
+      "omitted": 0
+    },
+    "60": {
+      "questions": [
+        {
+          "id": "judind",
+          "labelHu": "A bíróságok függetlenségének kifejezett kimondása",
+          "labelEn": "Express declaration of judicial independence",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.76588356,
+          "matching": 36,
+          "observed": 48
+        }
+      ],
+      "omitted": 0
+    },
+    "61": {
+      "questions": [],
+      "omitted": 1
+    },
+    "62": {
+      "questions": [
+        {
+          "id": "jrem",
+          "labelHu": "A bírák elmozdításának szabályozása",
+          "labelEn": "Provisions for removing judges",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.86611894,
+          "matching": 43,
+          "observed": 49
+        },
+        {
+          "id": "judretir",
+          "labelHu": "A bírákra vonatkozó kötelező nyugdíjkorhatár",
+          "labelEn": "Mandatory retirement age for judges",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.534662,
+          "matching": 20,
+          "observed": 38
+        }
+      ],
+      "omitted": 2
+    },
+    "63": {
+      "questions": [
+        {
+          "id": "jc",
+          "labelHu": "Bírói tanács",
+          "labelEn": "Judicial council",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.53772842,
+          "matching": 27,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "64": {
+      "questions": [
+        {
+          "id": "atgen",
+          "labelHu": "Az állam képviseletét ellátó ügyész vagy főügyész",
+          "labelEn": "Public prosecutor or attorney general representing the state",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.65100818,
+          "matching": 31,
+          "observed": 47
+        }
+      ],
+      "omitted": 2
+    },
+    "65": {
+      "questions": [],
+      "omitted": 0
+    },
+    "66": {
+      "questions": [],
+      "omitted": 2
+    },
+    "67": {
+      "questions": [
+        {
+          "id": "conterm",
+          "labelHu": "Az alkotmánybírák megbízatásának időtartama",
+          "labelEn": "Length of a constitutional judge's term",
+          "answerHu": "Kilenc év",
+          "answerEn": "Nine years",
+          "agreement": 0.44919377,
+          "matching": 13,
+          "observed": 27
+        },
+        {
+          "id": "conlim",
+          "labelHu": "Újraválaszthatók-e az alkotmánybírák?",
+          "labelEn": "May constitutional judges be reappointed?",
+          "answerHu": "Egyetlen megbízatás",
+          "answerEn": "One term only",
+          "agreement": 0.42535446,
+          "matching": 12,
+          "observed": 27
+        }
+      ],
+      "omitted": 2
+    },
+    "68": {
+      "questions": [],
+      "omitted": 3
+    },
+    "69": {
+      "questions": [],
+      "omitted": 2
+    },
+    "70": {
+      "questions": [
+        {
+          "id": "concop",
+          "labelHu": "Az alkotmánybírák véleményének említése",
+          "labelEn": "Reference to constitutional court opinions",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.15941087,
+          "matching": 4,
+          "observed": 26
+        }
+      ],
+      "omitted": 0
+    },
+    "71": {
+      "questions": [],
+      "omitted": 0
+    },
+    "72": {
+      "questions": [],
+      "omitted": 0
+    },
+    "73": {
+      "questions": [],
+      "omitted": 0
+    },
+    "74": {
+      "questions": [],
+      "omitted": 1
+    },
+    "75": {
+      "questions": [
+        {
+          "id": "voteun",
+          "labelHu": "Általános választójog a felnőttek számára",
+          "labelEn": "Universal adult suffrage",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.71251731,
+          "matching": 35,
+          "observed": 49
+        },
+        {
+          "id": "freeelec",
+          "labelHu": "A szavazás titkossága",
+          "labelEn": "Secret ballot",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.83599221,
+          "matching": 42,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "76": {
+      "questions": [],
+      "omitted": 1
+    },
+    "77": {
+      "questions": [
+        {
+          "id": "referen",
+          "labelHu": "Népszavazás kezdeményezése",
+          "labelEn": "Provision for proposing a referendum",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.75891003,
+          "matching": 35,
+          "observed": 49
+        }
+      ],
+      "omitted": 1
+    },
+    "78": {
+      "questions": [
+        {
+          "id": "initiat",
+          "labelHu": "Választópolgári kezdeményezés",
+          "labelEn": "Citizen power to initiate legislation or a popular vote",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.42816117,
+          "matching": 20,
+          "observed": 48
+        }
+      ],
+      "omitted": 0
+    },
+    "79": {
+      "questions": [],
+      "omitted": 0
+    },
+    "80": {
+      "questions": [],
+      "omitted": 0
+    },
+    "81": {
+      "questions": [],
+      "omitted": 0
+    },
+    "82": {
+      "questions": [
+        {
+          "id": "bank",
+          "labelHu": "Központi bank",
+          "labelEn": "Central bank",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.499979,
+          "matching": 25,
+          "observed": 49
+        }
+      ],
+      "omitted": 0
+    },
+    "83": {
+      "questions": [],
+      "omitted": 1
+    },
+    "84": {
+      "questions": [
+        {
+          "id": "ombuds",
+          "labelHu": "Alapjogi biztos vagy ombudsman",
+          "labelEn": "Ombudsman",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.47643494,
+          "matching": 22,
+          "observed": 49
+        }
+      ],
+      "omitted": 0
+    },
+    "85": {
+      "questions": [],
+      "omitted": 2
+    },
+    "86": {
+      "questions": [
+        {
+          "id": "conrem",
+          "labelHu": "Külön eljárás az alkotmánybírák elmozdítására",
+          "labelEn": "Special procedure for removing constitutional judges",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.41913171,
+          "matching": 11,
+          "observed": 25
+        },
+        {
+          "id": "medcom",
+          "labelHu": "A médiapiacot felügyelő külön szerv",
+          "labelEn": "Dedicated media regulator",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.16686521,
+          "matching": 9,
+          "observed": 48
+        },
+        {
+          "id": "telecom",
+          "labelHu": "A hírközlés említése",
+          "labelEn": "Reference to telecommunications",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.43633199,
+          "matching": 21,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "87": {
+      "questions": [
+        {
+          "id": "military",
+          "labelHu": "A fegyveres erők említése",
+          "labelEn": "Reference to the armed forces",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.95122861,
+          "matching": 47,
+          "observed": 50
+        }
+      ],
+      "omitted": 0
+    },
+    "88": {
+      "questions": [
+        {
+          "id": "em",
+          "labelHu": "A rendkívüli állapot kihirdetése",
+          "labelEn": "Provision for declaring an emergency",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.81702109,
+          "matching": 38,
+          "observed": 47
+        }
+      ],
+      "omitted": 2
+    },
+    "89": {
+      "questions": [
+        {
+          "id": "emrights",
+          "labelHu": "Jogkorlátozás vagy jogfelfüggesztés rendkívüli állapotban",
+          "labelEn": "Restriction or suspension of rights during an emergency",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.83544786,
+          "matching": 32,
+          "observed": 38
+        }
+      ],
+      "omitted": 0
+    },
+    "90": {
+      "questions": [],
+      "omitted": 1
+    },
+    "91": {
+      "questions": [],
+      "omitted": 0
+    },
+    "92": {
+      "questions": [
+        {
+          "id": "custlaw",
+          "labelHu": "A nemzetközi szokásjog említése",
+          "labelEn": "Reference to customary international law",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.54112626,
+          "matching": 27,
+          "observed": 50
+        }
+      ],
+      "omitted": 1
+    },
+    "93": {
+      "questions": [],
+      "omitted": 2
+    },
+    "94": {
+      "questions": [],
+      "omitted": 2
+    },
+    "95": {
+      "questions": [],
+      "omitted": 1
+    },
+    "96": {
+      "questions": [
+        {
+          "id": "amend",
+          "labelHu": "Alkotmánymódosítási eljárás",
+          "labelEn": "Procedure to amend the constitution",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.96991671,
+          "matching": 48,
+          "observed": 50
+        },
+        {
+          "id": "amndamaj",
+          "labelHu": "Az egyszerű többségnél több szavazat kell az alkotmány módosításához",
+          "labelEn": "More than a simple legislative majority for constitutional amendment",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.90139235,
+          "matching": 36,
+          "observed": 39
+        },
+        {
+          "id": "amndapct",
+          "labelHu": "Alkotmánymódosításhoz szükséges többség",
+          "labelEn": "Majority needed to amend the constitution",
+          "answerHu": "Kétharmados többség",
+          "answerEn": "Two-thirds majority",
+          "agreement": 0.63170029,
+          "matching": 22,
+          "observed": 36
+        }
+      ],
+      "omitted": 2
+    },
+    "97": {
+      "questions": [
+        {
+          "id": "unamend",
+          "labelHu": "Módosíthatatlan rendelkezés",
+          "labelEn": "Unamendable provision",
+          "answerHu": "Igen",
+          "answerEn": "Yes",
+          "agreement": 0.3293032,
+          "matching": 15,
+          "observed": 48
+        }
+      ],
+      "omitted": 0
+    },
+    "98": {
+      "questions": [],
+      "omitted": 1
+    },
+    "99": {
+      "questions": [],
+      "omitted": 1
+    },
+    "100": {
+      "questions": [],
+      "omitted": 1
+    },
+    "101": {
+      "questions": [],
+      "omitted": 1
+    }
+  }
+}
