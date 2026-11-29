@@ -1,0 +1,15 @@
+{
+  "bins": [
+    { "min": 0,  "color": "#dce9ce" },
+    { "min": 50, "color": "#b8d4ac" },
+    { "min": 60, "color": "#91b995" },
+    { "min": 65, "color": "#689c7d" },
+    { "min": 70, "color": "#407864" },
+    { "min": 75, "color": "#205744" }
+  ],
+  "markerCodes": ["AD", "LI", "LU", "MC", "MT", "SM", "VA"],
+  "origin": "#fff8e6",
+  "missing": "#a8a69c",
+  "context": "#e4e1d7",
+  "water": "#f4f5f0"
+}

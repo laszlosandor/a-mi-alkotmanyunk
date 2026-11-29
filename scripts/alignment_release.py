@@ -34,6 +34,25 @@ LEDGER = ROOT / "research/alignment-review.json"
 LABELS = ROOT / "research/reviews/alignment-question-labels.tsv"
 SOURCE_SHA256 = "11a3e203676edae97dbaa54d6d8008fb80fac95cd3149c59d587953013958ccf"
 
+# UN M49 European states, including the Holy See, plus the six boundary cases
+# and the separately coded Kosovo record listed in the November 27 methods note.
+# Names are CCP lookup keys; clients localize the region codes for display.
+EUROPE = {
+    "AD": "Andorra", "AL": "Albania", "AM": "Armenia", "AT": "Austria",
+    "AZ": "Azerbaijan", "BA": "Bosnia and Herzegovina", "BE": "Belgium",
+    "BG": "Bulgaria", "BY": "Belarus", "CH": "Switzerland", "CY": "Cyprus",
+    "CZ": "Czech Republic", "DE": "Germany", "DK": "Denmark", "EE": "Estonia",
+    "ES": "Spain", "FI": "Finland", "FR": "France", "GB": "United Kingdom",
+    "GE": "Georgia", "GR": "Greece", "HR": "Croatia", "HU": "Hungary",
+    "IE": "Ireland", "IS": "Iceland", "IT": "Italy", "KZ": "Kazakhstan",
+    "LI": "Liechtenstein", "LT": "Lithuania", "LU": "Luxembourg", "LV": "Latvia",
+    "MC": "Monaco", "MD": "Moldova", "ME": "Montenegro", "MK": "North Macedonia",
+    "MT": "Malta", "NL": "Netherlands", "NO": "Norway", "PL": "Poland",
+    "PT": "Portugal", "RO": "Romania", "RS": "Serbia", "RU": "Russia",
+    "SE": "Sweden", "SI": "Slovenia", "SK": "Slovak Republic", "SM": "San Marino",
+    "TR": "Turkey", "UA": "Ukraine", "VA": "Holy See", "XK": "Kosovo",
+}
+
 
 def digest(value):
     return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True,
@@ -154,12 +173,40 @@ def fraction(value):
     return round(value, 8) if math.isfinite(value) else None
 
 
+def european_results(draft, table, rows):
+    countries = []
+    for code, name in EUROPE.items():
+        row = rows[name]
+        result = {
+            "code": code, "status": "no-record", "matches": None, "observed": None,
+            "missing": None, "agreement": None, "codedYear": None, "eventYear": None, "imputed": None,
+        }
+        if code == "HU":
+            result["status"] = "origin"
+        elif row:
+            imputed = row["coding_imputed"] == "1"
+            direct = row["coding_available"] == "1"
+            event_year = int(row["evntyear"])
+            coded_year = int(row["imputed_evntyear"]) if imputed else (event_year if direct else None)
+            rate, observed = agreement(draft, table[name], draft)
+            if observed and coded_year is None:
+                raise ValueError(f"{name} has comparable answers but no CCP source event for its coding")
+            result.update(status="scored" if observed else "no-comparable",
+                          matches=sum(table[name].get(i) == draft[i] for i in draft) if observed else None,
+                          observed=observed, missing=len(draft) - observed, agreement=fraction(rate),
+                          eventYear=event_year, codedYear=coded_year, imputed=imputed)
+        countries.append(result)
+    return {"ccpYear": int(YEAR), "items": len(draft), "countries": countries}
+
+
 def calculate(edition):
     if not DATA.exists() or file_digest(DATA) != SOURCE_SHA256:
         raise ValueError(f"Install the pinned CCP Characteristics v5 CSV at {DATA}; expected SHA-256 {SOURCE_SHA256}")
     peers = load_weights()
     selected = {p["name"] for p in peers} | {"Hungary"}
-    header, rows = load_rows(selected | {"Singapore"})
+    # European records add rows to score. Only the ranked peers, the Hungarian
+    # baseline and the draft can admit questionnaire options into the release.
+    header, rows = load_rows(selected | {"Singapore"} | set(EUROPE.values()))
     coding = load_coding()
     items, draft, table = build_items(coding, header, rows, selected)
     ids = list(draft)
@@ -222,7 +269,7 @@ def calculate(edition):
             "articleQuestionsShown": sum(len(detail["questions"]) for detail in articles.values()),
             "unitsWithQuestions": sum(bool(detail["questions"]) for detail in articles.values()),
         },
-        "countries": countries, "articles": articles,
+        "countries": countries, "articles": articles, "europe": european_results(draft, table, rows),
     }
 
 
@@ -298,6 +345,9 @@ def main():
         write_json(LEDGER, ledger)
         status, token = freshness(ledger, inputs, texts)
     write_json(STATUS, status)
+    if args.command in {"generate", "status"}:
+        from europe_map import export_maps
+        export_maps(RELEASE, STATUS)
     if status["current"]:
         print("Public alignment is current for the tracked coding, weights, rules and draft text.")
     else:

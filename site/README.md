@@ -47,6 +47,8 @@ Use `status --strict` to confirm every figure is current. A clean checkout can
 build the site and check freshness with the committed aggregates alone.
 [Calculation, question coverage and publication figure](../research/reviews/public-alignment-2026-11-24.md)
 
+The European map uses the same scored items for the 48 European and boundary-region comparators with available answers. Its separate rows leave the 50-country benchmark intact. The public [map methods](../research/reviews/europe-map-2026-11-27.md) explain coverage and coding vintages. Recalculating the alignment writes both languages’ standalone and plot SVGs under `site/public/maps/`. With the site dependencies installed, it also regenerates both PNGs. Running `npm run alignment:status`, also part of site development and builds, refreshes the graphics from the public aggregate and exports a high-resolution PNG of each editorial SVG. A checkout needs no private CCP file, map server or geographic tools to build them. The methodology pages and Qubit draft refer to these stable paths.
+
 ## Structure
 
 - `src/content.config.ts`: loaders for both article layers and for the

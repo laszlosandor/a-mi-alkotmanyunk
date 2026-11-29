@@ -6,6 +6,8 @@ leiras: Milyen mintákból, milyen adatokból és milyen ellenőrzésekkel kész
 
 A tervezet az 1989–90-ben kialakított magyar köztársaság intézményeiből indul ki. Az egyes szabályoknál összevetettük a hazai tapasztalatokat más demokráciák megoldásaival.
 
+Az [európai térkép](#europa-terkep) megmutatja, hogy az egyes országok alkotmánya a vizsgált tételek hány százalékában egyezik a tervezettel.
+
 ## Mely országok példáit néztük meg először?
 
 A rangsor a demokrácia minőségét (28%), a Magyarországhoz fűződő társadalmi kapcsolatok sűrűségét (20%), a kulturális közelséget (18%), a gazdasági fejlettséget (15%), a vallási összetétel hasonlóságát (12%) és az alkotmány elfogadásának időpontját (7%) veszi figyelembe. Az utolsó szempont szerint az újabb alkotmány kap valamivel nagyobb súlyt. Az uniós tagságot külön figyelembe vettük, mert a tervezetnek illeszkednie kell az uniós joghoz.

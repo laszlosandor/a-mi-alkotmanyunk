@@ -1,0 +1,221 @@
+---
+import data from '../../public/data/alignment.json';
+import freshness from '../../public/data/alignment-status.json';
+import geography from '../data/europe-geography.json';
+import palette from '../data/europe-style.json';
+
+interface Props { lang: 'hu' | 'en' }
+const { lang } = Astro.props;
+const hu = lang === 'hu';
+const anchor = hu ? 'europa-terkep' : 'europe-map';
+const title = hu ? 'A tervezet és Európa alkotmányai' : 'The draft and the constitutions of Europe';
+const plot = `/maps/europe-plot-${lang}.svg`;
+const figure = `/maps/europe-${lang}`;
+const [, , width, height] = geography.viewBox;
+const comparison = data.europe;
+const names = new Intl.DisplayNames([lang], { type: 'region' });
+const collator = new Intl.Collator(lang);
+const percent = new Intl.NumberFormat(lang, { style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const blank = '—';
+const countries = comparison.countries.map(country => {
+  const name = names.of(country.code) ?? country.code;
+  const score = country.agreement === null ? blank : percent.format(country.agreement);
+  const count = country.matches === null ? blank : `${country.matches} / ${country.observed}`;
+  let note = '';
+  if (country.status === 'origin') note = hu ? 'A magyar tervezet az összehasonlítás alapja.' : 'The Hungarian draft is the starting point for comparison.';
+  else if (country.status === 'no-record') note = hu ? 'Nincs országadat a CCP adatbázisában.' : 'No country record in the CCP dataset.';
+  else if (country.status === 'no-comparable') note = hu ? 'Nincs összehasonlítható válasz.' : 'No comparable answers.';
+  else if (country.imputed) note = hu
+    ? 'A CCP egy korábbi szövegváltozat kódolását vitte tovább.'
+    : 'The CCP carried forward coding from an earlier edition.';
+  return { ...country, name, score, count, note };
+}).sort((a, b) => collator.compare(a.name, b.name));
+// Tiny countries sit on top so that their enlarged hit targets work on either side of a border.
+const hitOrder = [...countries].sort((a, b) => Number(palette.markerCodes.includes(a.code)) - Number(palette.markerCodes.includes(b.code)));
+const initial = countries.find(country => country.code === 'AT')!;
+const bins = palette.bins.map((bin, i, all) => {
+  const next = all[i + 1];
+  const label = i === 0 ? `<${next.min}%` : next ? `${bin.min}–<${next.min}%` : `≥${bin.min}%`;
+  return { ...bin, label };
+});
+const coded = hu ? 'Kódolt szöveg éve' : 'Coded edition';
+const items = hu ? 'Egyező / vizsgált tétel' : 'Matched / compared';
+---
+<section class="europe-map" id={anchor} aria-labelledby={`${anchor}-title`} data-europe-map>
+  <h2 id={`${anchor}-title`}>{title}</h2>
+  <p>{hu
+    ? `A szín azt mutatja, hogy az összehasonlítható tételek hány százalékában egyezik a tervezet az adott ország alkotmányával. A CCP legutóbbi összehasonlítható adatsora ${comparison.ccpYear}-ig terjed.`
+    : `The colour shows the share of comparable items on which the draft agrees with each country's constitution. The latest comparable CCP data run through ${comparison.ccpYear}.`}</p>
+  {!freshness.current && <p class="pending">{hu
+    ? `Az ábra az utoljára ellenőrzött változatot mutatja (${data.releaseDate}). Az új összehasonlítás még készül.`
+    : `The map shows the last reviewed edition (${data.releaseDate}). An updated comparison is pending.`}</p>}
+  <figure>
+    <div class="plot" style={`--map-water:${palette.water}`}>
+      <img src={plot} alt={hu
+        ? 'Európa térképe az országonkénti egyezéssel. A pontos értékek a térkép alatti táblázatban olvashatók.'
+        : 'Map of Europe showing agreement by country. The table below gives the exact values.'}
+        width={width} height={height} loading="lazy" decoding="async" />
+      <template>
+        <svg aria-hidden="true" focusable="false" viewBox={geography.viewBox.join(' ')}>
+          {hitOrder.map(country =>
+            <use href={`${plot}#hit-${country.code}`} data-code={country.code} />)}
+        </svg>
+      </template>
+    </div>
+    <figcaption>
+      <div class="key" aria-label={hu ? 'Jelmagyarázat' : 'Legend'}>
+        {bins.map(bin => <span><i style={`--swatch:${bin.color}`}></i>{bin.label}</span>)}
+      </div>
+      <div class="key special-key">
+        <span><i class="hatched" style={`--swatch:${palette.origin}`}></i>{hu ? 'Magyar tervezet' : 'Hungarian draft'}</span>
+        <span><i class="dotted" style={`--swatch:${palette.missing}`}></i>{hu ? 'Nincs összevethető adat' : 'No comparable data'}</span>
+        <span><i style={`--swatch:${palette.context}`}></i>{hu ? 'Az összevetésen kívül' : 'Outside the comparison'}</span>
+      </div>
+      <p class="credit">{hu ? 'A tervezet változata' : 'Draft edition'} <time datetime={data.releaseDate}>{data.releaseDate}</time>
+        · <a href={data.source.url}>CCP v5</a> · <a href="https://www.naturalearthdata.com/">Natural Earth</a></p>
+    </figcaption>
+  </figure>
+  <div class="explore" data-explore hidden>
+    <label for={`${anchor}-country`}>{hu ? 'Ország kiválasztása' : 'Select a country'}</label>
+    <select id={`${anchor}-country`}>
+      {countries.map(country => <option value={country.code} selected={country.code === initial.code}>{country.name}</option>)}
+    </select>
+    <div class="readout" aria-live="polite" aria-atomic="true">
+      <div class="result"><strong data-field="name">{initial.name}</strong><b data-field="score">{initial.score}</b></div>
+      <div class="measures"><span>{items} <b data-field="count">{initial.count}</b></span><span>{coded} <b data-field="year">{initial.codedYear}</b></span></div>
+      <p data-field="note">{initial.note}</p>
+    </div>
+  </div>
+  <details>
+    <summary>{hu ? 'Az összes ország és a pontos értékek' : 'All countries and exact values'} ({countries.length})</summary>
+    <div class="table-wrap" tabindex="0" role="region" aria-labelledby={`${anchor}-caption`}>
+      <table>
+        <caption id={`${anchor}-caption`}>{hu ? 'Az egyezés és a vizsgált szövegváltozat országonként' : 'Agreement and coded constitution by country'}</caption>
+        <thead><tr><th scope="col">{hu ? 'Ország' : 'Country'}</th><th scope="col">{hu ? 'Egyezés' : 'Agreement'}</th><th scope="col">{items}</th><th scope="col">{coded}</th><th scope="col">{hu ? 'Megjegyzés' : 'Note'}</th></tr></thead>
+        <tbody>{countries.map(country => <tr data-country={country.code}>
+          <th scope="row" data-cell="name">{country.name}</th>
+          <td data-cell="score">{country.score}</td><td data-cell="count">{country.count}</td>
+          <td data-cell="year">{country.codedYear ?? blank}</td><td data-cell="note">{country.note}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+  </details>
+  <footer>
+    <span>{hu ? 'A térkép letöltése' : 'Download the map'}</span>
+    <a href={`${figure}.svg`} download>SVG</a><a href={`${figure}.png`} download>PNG</a>
+  </footer>
+</section>
+
+<script>
+  function enhanceMap(root: HTMLElement) {
+    const image = root.querySelector('img');
+    const template = root.querySelector('template');
+    const selector = root.querySelector('select');
+    const controls = root.querySelector<HTMLElement>('[data-explore]');
+    if (!image || !template || !selector || !controls) return;
+
+    const rows = new Map(Array.from(root.querySelectorAll<HTMLElement>('[data-country]'),
+      row => [row.dataset.country, row] as const));
+    const fields = root.querySelectorAll<HTMLElement>('[data-field]');
+    let pinned = selector.value;
+    let shown = '';
+    let active: SVGUseElement | null = null;
+
+    function show(code: string) {
+      const row = rows.get(code);
+      if (!row || !selector) return;
+      if (shown !== code) {
+        for (const field of fields) {
+          field.textContent = row.querySelector(`[data-cell="${field.dataset.field}"]`)?.textContent ?? '';
+        }
+        selector.value = code;
+        shown = code;
+      }
+      active?.classList.remove('selected-country');
+      active = root.querySelector<SVGUseElement>(`use[data-code="${code}"]`);
+      active?.classList.add('selected-country');
+    }
+
+    controls.hidden = false;
+    selector.addEventListener('change', () => {
+      pinned = selector.value;
+      show(pinned);
+    });
+    function installOverlay() {
+      if (!template || !image || !image.naturalWidth) return;
+      const overlay = template.content.querySelector('svg')?.cloneNode(true) as SVGSVGElement | undefined;
+      if (!overlay) return;
+      template.after(overlay);
+      show(pinned);
+      function countryAt(event: Event) {
+        return event.target instanceof Element ? event.target.closest('use')?.dataset.code : undefined;
+      }
+      overlay.addEventListener('pointerover', event => {
+        const code = countryAt(event);
+        if (code && event.pointerType !== 'touch') show(code);
+      });
+      overlay.addEventListener('pointerleave', () => show(pinned));
+      overlay.addEventListener('click', event => {
+        const code = countryAt(event);
+        if (code) {
+          pinned = code;
+          show(code);
+        }
+      });
+    }
+    if (image.complete) installOverlay();
+    else image.addEventListener('load', installOverlay, { once: true });
+  }
+  document.querySelectorAll<HTMLElement>('[data-europe-map]').forEach(enhanceMap);
+</script>
+
+<style>
+  .europe-map { margin-block: var(--space-6); scroll-margin-block-start: 6rem; }
+  .europe-map figure { margin: var(--space-3) 0 0; }
+  .plot { position: relative; overflow: hidden; background: var(--map-water); border: 1px solid var(--rule); }
+  .plot img { display: block; inline-size: 100%; block-size: auto; }
+  .plot :global(svg) { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; }
+  .plot :global(use) { fill: transparent; stroke: none; pointer-events: all; cursor: pointer; }
+  .plot :global(use.selected-country) { stroke: #172b20; stroke-width: 2; stroke-linejoin: round; }
+  figcaption, .explore, details, footer { font-family: var(--font-sans); }
+  figcaption { margin: 0; padding-block: .8rem; border-block-end: 1px solid var(--rule); }
+  .key { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; font-size: .825rem; font-variant-numeric: tabular-nums; }
+  .key span { display: inline-flex; gap: .35rem; align-items: center; white-space: nowrap; }
+  .key i { display: inline-block; inline-size: 1.2rem; block-size: .65rem; background: var(--swatch); box-shadow: inset 0 0 0 1px #27372c45; }
+  .key .dotted { background: radial-gradient(circle, #615f56 .6px, transparent .8px) 0 0 / 3px 3px, var(--swatch); }
+  .key .hatched { background: repeating-linear-gradient(135deg, var(--swatch) 0 3px, #8b7655 3px 4px); }
+  .special-key { margin-block-start: .5rem; color: var(--ink-muted); }
+  .europe-map .credit { margin: .7rem 0 0; font-size: .78rem; color: var(--ink-muted); }
+  .explore { display: grid; grid-template-columns: minmax(8rem, .8fr) minmax(0, 1.2fr); column-gap: 1.5rem; align-items: start; padding-block: 1rem; border-block-end: 1px solid var(--rule); }
+  .explore[hidden] { display: none; }
+  .explore label { grid-column: 1; font-size: .875rem; color: var(--ink-muted); }
+  .explore select { grid-column: 1; inline-size: 100%; max-inline-size: 19rem; min-block-size: 2.75rem; padding: .35rem .5rem; border: 1px solid var(--rule); border-radius: var(--radius); color: var(--ink); background: var(--paper); font: inherit; }
+  .readout { grid-column: 2; grid-row: 1 / span 2; min-block-size: 6.5rem; }
+  .result { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; }
+  .result strong { font-family: var(--font-serif); font-size: 1.15rem; }
+  .result b { font-size: 1.35rem; font-variant-numeric: tabular-nums; color: var(--accent); }
+  .measures { display: flex; flex-wrap: wrap; gap: .15rem 1.2rem; margin-block-start: .25rem; color: var(--ink-muted); font-size: .84rem; }
+  .measures b { color: var(--ink); font-variant-numeric: tabular-nums; }
+  .readout p { margin: .25rem 0 0; color: var(--ink-muted); font-size: .84rem; }
+  details { margin: 0; padding-block: .8rem; border-block-end: 1px solid var(--rule); }
+  summary { cursor: pointer; font-weight: 600; }
+  .table-wrap { overflow-x: auto; }
+  table { margin: 0; font-variant-numeric: tabular-nums; }
+  caption { text-align: start; margin-block: .75rem; font-weight: 600; }
+  .europe-map th { font-family: inherit; text-transform: none; letter-spacing: normal; }
+  td[data-cell="count"], td[data-cell="score"] { white-space: nowrap; }
+  td[data-cell="note"] { min-inline-size: 8rem; }
+  footer { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem .85rem; margin-block-start: .75rem; color: var(--ink-muted); font-size: .875rem; }
+  .pending { color: var(--alert); }
+  @media (max-width: 34rem) {
+    .explore { display: block; }
+    .explore label, .explore select { display: block; }
+    .readout { margin-block-start: .8rem; min-block-size: 5rem; }
+    .key { gap: .3rem .65rem; }
+  }
+  @media print {
+    .plot, .key i { print-color-adjust: exact; }
+    figure { break-inside: avoid; }
+    .explore, details, footer { display: none; }
+  }
+</style>

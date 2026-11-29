@@ -7,6 +7,8 @@ lang: en
 
 The draft starts with the institutions of the Hungarian republic established in 1989–90. For each provision we compared Hungary’s experience with approaches taken by other democracies.
 
+The [map of Europe](#europe-map) shows how often each country's constitutional provisions agree with the draft.
+
 ## Which countries do we consult first?
 
 The ranking weighs democratic quality (28%), social ties with Hungary (20%), cultural proximity (18%), economic development (15%), similarity in religious composition (12%) and the date a constitution was adopted (7%). The last factor gives more recent constitutions slightly more weight. We also give EU members priority because the draft must work within EU law.

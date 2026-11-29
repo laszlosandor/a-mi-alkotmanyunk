@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "alignment:status": "python3 ../scripts/alignment_release.py status",
+    "alignment:status": "python3 ../scripts/alignment_release.py status && node scripts/export-map-png.mjs",
     "predev": "npm run alignment:status",
     "dev": "astro dev",
     "prebuild": "npm run alignment:status",
@@ -22,6 +22,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "pagefind": "^1.6.0",
+    "sharp": "0.35.5",
     "typescript": "^5.9.3",
     "wrangler": "^4.160.1"
   },

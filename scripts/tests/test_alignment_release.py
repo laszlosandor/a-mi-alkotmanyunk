@@ -57,6 +57,50 @@ class ArticleQuestionTests(unittest.TestCase):
         self.assertEqual((q["matching"], q["observed"], q["agreement"], q["answerEn"]), (1, 2, 0.75, "No"))
 
 
+class EuropeanMapTests(unittest.TestCase):
+    def test_map_coverage_and_unweighted_counts_agree_with_public_ranked_rows(self):
+        data = release.read_json(release.RELEASE)
+        europe = data["europe"]
+        self.assertEqual(europe["items"], data["summary"]["items"])
+        self.assertEqual(europe["ccpYear"], data["ccpYear"])
+        ranked = {r["code"]: r for r in data["countries"] if r["rank"] is not None}
+        rows = {r["code"]: r for r in europe["countries"]}
+        self.assertEqual(len(rows), len(europe["countries"]))
+        self.assertEqual(set(rows), set(release.EUROPE))
+        for code, row in rows.items():
+            with self.subTest(code=code):
+                if row["status"] == "scored":
+                    self.assertGreater(row["observed"], 0)
+                    self.assertEqual(row["observed"] + row["missing"], europe["items"])
+                    self.assertAlmostEqual(row["matches"] / row["observed"], row["agreement"])
+                    self.assertIsInstance(row["codedYear"], int)
+                    expected = ranked.get(code)
+                    if expected is not None:
+                        for key in ("matches", "observed", "missing", "agreement", "imputed"):
+                            self.assertEqual(row[key], expected[key])
+                else:
+                    self.assertIsNone(row["agreement"])
+
+    def test_origin_missing_row_uncoded_event_and_imputed_source_are_distinct(self):
+        names = {"HU": "Hungary", "VA": "Holy See", "SM": "San Marino", "AD": "Andorra", "GB": "United Kingdom"}
+        raw = {"Hungary": {}, "Holy See": {},
+               "San Marino": {"coding_available": "0", "coding_imputed": "0", "evntyear": "1958"},
+               "Andorra": {"coding_available": "1", "coding_imputed": "0", "evntyear": "1993"},
+               "United Kingdom": {"coding_available": "0", "coding_imputed": "1", "imputed_evntyear": "1972",
+                                  "evntyear": "2013"}}
+        table = {"San Marino": {}, "Andorra": {"a": 0}, "United Kingdom": {"a": 1, "b": None}}
+        with patch.dict(release.EUROPE, names, clear=True):
+            result = release.european_results({"a": 1, "b": 0}, table, raw)
+        rows = {r["code"]: r for r in result["countries"]}
+        self.assertEqual(rows["HU"]["status"], "origin")
+        self.assertEqual(rows["VA"]["status"], "no-record")
+        self.assertEqual((rows["SM"]["status"], rows["SM"]["observed"], rows["SM"]["codedYear"]),
+                         ("no-comparable", 0, None))
+        self.assertEqual((rows["AD"]["agreement"], rows["AD"]["codedYear"]), (0, 1993))
+        self.assertEqual((rows["GB"]["agreement"], rows["GB"]["observed"], rows["GB"]["codedYear"],
+                          rows["GB"]["eventYear"], rows["GB"]["imputed"]), (1, 1, 1972, 2013, True))
+
+
 class FreshnessTests(unittest.TestCase):
     def test_guard_requires_a_scoped_review_or_explicit_deferral_and_checks_artifact(self):
         inputs = {"weights": "known"}
@@ -70,12 +114,14 @@ class FreshnessTests(unittest.TestCase):
             release.write_json(path / "ledger", ledger)
             with patch.multiple(release, RELEASE=path / "release", LEDGER=path / "ledger", STATUS=path / "status"), \
                     patch.object(release, "input_hashes", return_value=inputs), \
-                    patch.object(release, "text_hashes", return_value=texts):
+                    patch.object(release, "text_hashes", return_value=texts), \
+                    patch("europe_map.export_maps") as export_maps:
                 def cli(*args):
                     with patch.object(sys, "argv", ["alignment_release.py", *args]):
                         return release.main()
 
                 self.assertEqual(cli("status", "--guard"), 0)
+                export_maps.assert_called_once_with(path / "release", path / "status")
                 texts["42"] = "amended"
                 with self.assertRaisesRegex(ValueError, "Review unchanged"):
                     cli("status", "--guard")

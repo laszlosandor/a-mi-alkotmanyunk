@@ -13,3 +13,6 @@ node_modules/
 .DS_Store
 # local worker state
 .wrangler/
+
+# Regenerated from the released scores and the checked-in Natural Earth geometry.
+public/maps/

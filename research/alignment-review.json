@@ -112,10 +112,10 @@
     "weights": "1c8cdfc75d7655a424a67fc9953be18aaa76e4afa92aa907474a15cfa64aa896",
     "labels": "e0e67852c9142220b3359864771b4cc143c7bc9a43acdd6633b42ff8952ed3f7",
     "scoring": "1886a80f720444a6fbec1433975125669529c6ff6481daf3131e781ca0b6a0c3",
-    "releaseRules": "84fac8cd76fdf248702ddea9f6b9f2435da1332cd9e42bb0c62f350a37758faa",
+    "releaseRules": "081155f79e8249ddd5dd76ffa2c12dde0c2ba8ca8e7a5167f96f54dbe9c6c3ea",
     "source": "11a3e203676edae97dbaa54d6d8008fb80fac95cd3149c59d587953013958ccf"
   },
-  "releaseDigest": "12cc8d286fc81b78fee75d873c9718d8aedf3771425e3955fee6e0fef6f30cd5",
+  "releaseDigest": "167a38c85397346b7125433fd18016f0a3423b75a2bcb793a24c3e4c4034e459",
   "baseline": {
     "date": "2026-11-24",
     "note": "Import of the project's existing draft coding and corresponding EN/HU texts. The November 24 review records the changes to Articles 10, 25 and 42."
