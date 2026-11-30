@@ -70,6 +70,16 @@ A tervezet védi a szülő jogát ahhoz, hogy nevelje a gyermekét, és az örö
 
 A finn alkotmány azt is kimondja, hogy az anyagiak ne zárjanak el valakit a képességeinek megfelelő tanulástól. Olaszországban az alkotmány az ösztöndíjat és a családok támogatását is nevesíti. Írnál-e a 25. cikkbe olyan kötelezettséget, amelyre a tehetséges, de szegény diák hivatkozhat? Melyik döntést hagynád az iskolára vagy a törvényhozásra? [Finn alkotmány, 16. §](https://www.finlex.fi/api/media/statute-foreign-language-translation/688686/mainPdf/main.pdf) · [Olasz alkotmány, 34. cikk](https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-ii/articolo-34)
 
+És ha az egyik diák csak azért hall az ösztöndíjról, mert a nővére már egyetemre jár? Egy iskolai beszélgetésen a másik is megismerhetne valakit, akitől meg meri kérdezni, hogyan pályázzon. Portugáliában az alkotmány szerint az állam a családokkal, iskolákkal és egyesületekkel együtt támogatja az ifjúsági szervezeteket. Svájcban a szövetség az iskolán kívüli ifjúsági munkát is támogathatja. Legyen-e nálunk is ilyen államcél? Mit bíznál a diákokra és az egyesületeikre? [Portugál alkotmány, 70. cikk (3)](https://www.parlamento.pt/legislacao/documents/constitution7threv2010en.pdf#page=34) · [Svájci alkotmány, 67. cikk (2)](https://www.fedlex.admin.ch/eli/cc/1999/404/en#art_67)
+
+## Honnan tudjuk, hogy segített-e egy állami képzés?
+
+Egy álláskeresőknek szóló tanfolyam után a résztvevők többet keresnek. Mennyit kerestek volna a képzés nélkül? Amerikai kutatók korábbi munkaviszonyok és keresetek alapján becsülték meg ezt az összeget. A képzés átlagos hatásáról így kapott becsléseket 37 kísérlet eredményével vetették össze. A kísérletekben sorsolás döntött arról, ki kap helyet. Így ellenőrizni tudták, mekkorát tévedhet a becslés. Ezt az eljárást nevezik a kutatók „digitális ikrek” módszerének. [A képzések vizsgálata](https://opportunityinsights.org/paper/digital-twins/)
+
+A 46. cikk szerint az Országgyűlés gondoskodik a törvények és a közkiadások hatásának nyilvános értékeléséről. A 83. cikk szerint az Állami Számvevőszék azt is vizsgálja, elérte-e célját egy program, és milyen áron. A 12. cikk törvényi garanciák mellett megengedi a személyes adatok felhasználását hivatalos statisztikához és tudományos kutatáshoz. Az adatkezelést független hatóság felügyeli. A közzétett eredményből senki sem lehet azonosítható.
+
+Milyen feltételekkel kapcsolhassa össze egy kutató a képzési és a kereseti adatokat? Mi védje a résztvevőt, ha a hivatal később a kutatók becslése alapján döntene arról, hogy ő személy szerint kaphat-e támogatást? Magyarországon már van törvényi példa arra, hogyan lehet adatokat egy meghatározott vizsgálathoz összekapcsolni, majd a kapcsoláshoz használt kódot törölni. [A magyar adatkapcsolási szabályok](https://njt.jog.gov.hu/jogszabaly/2007-101-00-00) · [Kutatások és alkotmányos példák](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/main/research/reviews/evaluation-and-social-capital-2026-11-30.md)
+
 ## Mit védjünk, ha átszerveznek egy kutatóintézetet?
 
 A 25. cikk szerint a tudományos kutatásokat csak a tudomány művelői értékelhetik. Tegyük fel, hogy egy kutatócsoport eredménye kényelmetlen annak a minisztériumnak, amely a munkát finanszírozta. Ki dönthet a közlésről akkor, ha közben az intézet új fenntartóhoz került?

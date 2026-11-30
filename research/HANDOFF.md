@@ -1,6 +1,6 @@
 # HANDOFF
 
-Current state and next actions, updated **2026-11-25**. Historical records live
+Current state and next actions, updated **2026-11-30**. Historical records live
 in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS.md).
 
 ## Release state
@@ -130,6 +130,10 @@ The [full weighted alignment](reviews/weighted-alignment-2026-11-22.md) covers a
 ## November 24 amendments and comparison
 
 Articles 10, 25 and 42 implement the three approved amendments. The [scenario review](reviews/consistency-2026-11-24.md) records the legal choices. The [public comparison](reviews/public-alignment-2026-11-24.md) documents the country table, article-level questions, histogram and checked edition of the Fundamental Law. The November 22 tables remain dated research snapshots.
+
+## November 30 discussion questions
+
+The public questions now ask how to evaluate a training programme using linked data and how young people hear about opportunities outside their families. Articles 12, 46 and 83 already cover safeguarded research and public evaluation. Portugal and Switzerland offer different precedents for supporting voluntary youth activities. [Evidence and peer provisions](reviews/evaluation-and-social-capital-2026-11-30.md)
 
 ## Next actions
 
