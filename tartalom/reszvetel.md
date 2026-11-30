@@ -32,6 +32,8 @@ Nem kell kész jogszabályszöveget írnod. Ugyanennyit ér egy konkrét helyzet
 
 Egy javaslat egy témáról szóljon. Így tudunk érdemben válaszolni rá.
 
+Ha ismersz olyan külföldi alkotmányt, amely hasonlóan rendezi az ügyet, add meg az országot és a cikk számát vagy linkjét. Miben egyezne a két szabály, és hol számítana a különbség? Külföldi példa nélkül is várjuk az ötletedet. Új szabálynál különösen érdekes, miért írnád az alkotmányba, és mit hagynál a későbbi törvényhozókra.
+
 ## Ha otthonosan mozogsz a GitHubon
 
 Minden cikk egy-egy egyszerű szövegfájl. A magyar változat a `translation/`, az angol az `articles/` mappában van. A GitHub webes felületén a ceruza ikonra kattintva átírhatod a szöveget, és a rendszer módosítási javaslatot (pull requestet) készít belőle. Elég az egyik nyelven szerkesztened; a másik nyelvre mi vezetjük át.

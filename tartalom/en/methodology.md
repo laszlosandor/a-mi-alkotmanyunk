@@ -31,7 +31,7 @@ The [Constitute Project](https://www.constituteproject.org/) lets readers look u
 
 Frequency and effectiveness call for different evidence. For the first question we can count countries. For the second we need to examine how the institution works. When attributing an economic or social effect to a rule, we look for studies that can distinguish the effect of the rule from that of other factors.
 
-For each change, we ask whether two highly ranked peers use the provision, or whether one does and Hungary has a precedent of its own. We ask whether the problem it addresses has arisen in Hungary or a comparable country and what evidence supports any claim about its effects.
+For each substantive change, we ask whether two highly ranked countries use a similar rule, or whether one does and Hungary has a constitutional precedent of its own. We read the cited passage. Who would get to make the decision under each rule, and on what terms? If we find no close parallel, we say so and ask why a future parliament should be bound by today’s choice. We also ask whether the problem has arisen in Hungary or a comparable country and what evidence supports the expected effect.
 
 ## How do we check the draft?
 

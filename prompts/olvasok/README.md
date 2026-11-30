@@ -11,13 +11,15 @@ cd a-mi-alkotmanyunk
 
 ## 1. Keress egy ötletet más országokban
 
-> Olvasd el a projekt AGENTS.md fájlját és a prompts/olvasok/README.md forrásútmutatóját. A kérdésem: **Mikor korlátozhatja az állam, hogy új versenytárs lépjen egy piacra?** Keresd meg, mit mond erről a tervezet magyar és angol szövege. Nézd meg a témához tartozó kutatási dossziékat és döntéseket is. Hozz két eltérő vagy egymást kiegészítő külföldi példát, és mutasd meg, hol találom az eredeti rendelkezést. Keress a cikk mellett már felsorolt forrásokon túl is, ha a kérdés indokolja. Mondd el magyarul, mi történne ugyanabban a konkrét helyzetben az egyes szabályok szerint. Mi hiányzik a megítélésükhöz? A választ itt mutasd meg, a tervezetet hagyd a helyén.
+> Olvasd el a projekt AGENTS.md fájlját és a prompts/olvasok/README.md forrásútmutatóját. A kérdésem: **Mikor korlátozhatja az állam, hogy új versenytárs lépjen egy piacra?** Keresd meg, mit mond erről a tervezet magyar és angol szövege. Nézd meg a témához tartozó kutatási dossziékat és döntéseket is. Hozz két eltérő vagy egymást kiegészítő külföldi alkotmányos szabályt. Keress a cikk mellett már felsorolt forrásokon túl, az Unión kívüli országokban is. Mutasd meg az eredeti rendelkezéseket, és mondd el magyarul, mi történne ugyanabban a helyzetben az egyes szabályok szerint. Mi hiányzik a megítélésükhöz? A választ itt mutasd meg, a tervezetet hagyd a helyén.
 
 A kiemelt kérdést cseréld ki a sajátodra. Kiindulhatsz egy olvasmányélményből, egy hétköznapi esetből vagy a [vitakérdésekből](https://amialkotmanyunk.hu/vitakerdesek/).
 
 ## 2. Próbálj ki egy változtatást
 
-> Kövesd az AGENTS.md és a prompts/olvasok/README.md forrásútmutatóját. Ezt szeretném kipróbálni: **a meglévő vállalkozások kérésére a település korlátozná az új üzletek számát**. Olvasd el az érintett magyar és angol cikket. Mutasd meg a mondatot, amelyen az eset eldőlhet. Nézd meg a szomszédos szabályokat, a korábbi szerkesztői döntéseket és az ellenőrizhető külföldi példákat. Elég-e a mostani szöveg, és ha nem, mi a legkisebb javítás? Próbáld ki az eredeti és a javasolt mondatot egy olyan eseten is, ahol a korlátozásnak jó oka van. Készíts rövid, magyarul beküldhető észrevételt: cikk és bekezdés, példa, javasolt megoldás, indok és forrás. Ha nyitott kérdés marad, írd bele. Add át nekem a szöveget és a cikk linkjét. Én olvasom el és én döntök a beküldésről.
+> Kövesd az AGENTS.md és a prompts/olvasok/README.md forrásútmutatóját. Ezt szeretném kipróbálni: **a meglévő vállalkozások kérésére a település korlátozná az új üzletek számát**. Olvasd el az érintett magyar és angol cikket, a kapcsolódó szabályokat és a korábbi szerkesztői döntéseket. Mutasd meg a mondatot, amelyen az eset eldőlhet. Elég-e a mostani szöveg? Ha változtatnál rajta, mi a legkisebb javítás? Próbáld ki a javasolt szabályt azon az eseten is, amikor a korlátozásnak jó oka van.
+>
+> Keress egy külföldi alkotmányos rendelkezést, amely hasonló jogot ad vagy hasonló korlátot szab. Add meg az országot, a cikket és a forrás linkjét. Mi a közös a két szabályban? Hol vezethetnek más eredményre? Ha nem találsz közeli példát, írd le, hol kerested. Mi szól amellett, hogy erről Magyarországon az alkotmány rendelkezzen? Mit bízhatnánk a törvényhozásra? Foglald rövid magyar javaslatba az esetet, a szöveget és az indokot. Add meg a tervezet érintett cikkének linkjét is. Én döntök a beküldésről.
 
 ## Forrásútmutató az eszköznek
 

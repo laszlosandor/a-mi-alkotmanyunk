@@ -1,6 +1,6 @@
 name: "Szövegjavaslat egy cikkhez"
-description: "Konkrét módosítást javasolsz az alkotmánytervezet egy cikkén. Nem kell hozzá programozói tudás."
-title: "Javaslat: . cikk — "
+description: "Módosítanál egy cikket, vagy új szabályt javasolsz a tervezetbe? Itt leírhatod."
+title: "Javaslat: "
 labels: ["javaslat"]
 body:
   - type: markdown
@@ -13,7 +13,7 @@ body:
     id: cikk
     attributes:
       label: "Melyik cikkről van szó?"
-      description: "A cikk száma, vagy »Preambulum«. Ha több cikket érint, sorold fel."
+      description: "Add meg az érintett cikkek számát vagy a »Preambulum« szót. Új cikknél elég a téma."
       placeholder: "pl. 43"
     validations:
       required: true
@@ -35,6 +35,15 @@ body:
     id: miert
     attributes:
       label: "Miért jobb így?"
-      description: "Egy-két mondat indoklás. Ha tudsz példát más ország alkotmányából vagy a magyar tapasztalatból, az sokat segít — de nem feltétel."
+      description: "Milyen gondot oldana meg a változtatás? Magyar tapasztalatot is megoszthatsz."
     validations:
       required: true
+  - type: textarea
+    id: pelda
+    attributes:
+      label: "Ismersz hasonló szabályt más ország alkotmányából? (nem kötelező)"
+      description: |
+        Add meg az országot és a cikk számát vagy a szöveg linkjét. Mit old meg hasonlóan a két szabály? Van köztük lényeges különbség?
+        Ha nem találtál példát, azt is megírhatod, miért az alkotmányban van helye a javaslatodnak.
+    validations:
+      required: false

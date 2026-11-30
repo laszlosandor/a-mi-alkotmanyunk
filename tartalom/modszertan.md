@@ -30,7 +30,7 @@ A [Constitute Project](https://www.constituteproject.org/) gyűjteményében elo
 
 A gyakoriság és a beválás két külön kérdés. Az elsőhöz országokat számolhatunk össze. A másodikhoz az adott intézmény működését kell vizsgálni. Ha egy szabálynak gazdasági vagy társadalmi hatást tulajdonítunk, olyan kutatásokat keresünk, amelyek a hatását más tényezőktől is el tudják különíteni.
 
-Minden módosításnál megkérdezzük, van-e rá példa két, a rangsor elején álló országban, vagy egy ilyen országban és a magyar alkotmányos hagyományban. Megnézzük azt is, előfordult-e már a kivédeni kívánt helyzet Magyarországon vagy egy hasonló országban, és mire alapozható a javaslattól várt hatás.
+Minden érdemi módosításnál megkérdezzük, van-e rá példa két, a rangsor elején álló országban, vagy egy ilyen országban és a magyar alkotmányos hagyományban. Elolvassuk a hivatkozott bekezdést. Ki dönthet az adott kérdésben a két szöveg szerint, és milyen feltételekkel? Ha nem találunk közeli példát, ezt jelezzük. Ilyenkor különösen fontos megindokolni, miért kötnénk meg a későbbi törvényhozók kezét. Megnézzük azt is, előfordult-e már a kivédeni kívánt helyzet itthon vagy egy hasonló országban. A várt hatást külön vizsgáljuk.
 
 ## Hogyan ellenőrizzük a tervezetet?
 

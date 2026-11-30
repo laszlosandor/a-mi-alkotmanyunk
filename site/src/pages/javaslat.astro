@@ -22,13 +22,16 @@ import { FEEDBACK_ENABLED, TURNSTILE_SITE_KEY } from '../lib/feedback';
             <div class="field">
               <label for="article">Melyik részhez szólsz hozzá? <span>(nem kötelező)</span></label>
               <input id="article" name="article" type="text" maxlength="400" aria-describedby="article-help article-error" />
-              <p id="article-help" class="hint">Például: 7. cikk, második bekezdés. Általános észrevételt is küldhetsz.</p>
+              <p id="article-help" class="hint">Megadhatsz egy bekezdést vagy egy új cikk témáját. Általános észrevételt is küldhetsz.</p>
               <p id="article-error" class="field-error" hidden></p>
             </div>
             <div class="field">
               <label for="suggestion">Mit változtatnál, és miért? <span>(kötelező)</span></label>
-              <textarea id="suggestion" name="suggestion" rows="7" maxlength="10000" required aria-describedby="suggestion-help suggestion-error"></textarea>
-              <p id="suggestion-help" class="hint">Egy beküldésben egy témát írj le. Legfeljebb 10 000 karakter.</p>
+              <textarea id="suggestion" name="suggestion" rows="7" maxlength="10000" required aria-describedby="suggestion-help suggestion-peer suggestion-error"></textarea>
+              <p id="suggestion-help" class="hint">Egy beküldésben egy témát írj le, legfeljebb 10 000 karakterben.</p>
+              <p id="suggestion-peer" class="hint">Ha ismersz hasonló szabályt más ország alkotmányából, itt megadhatod az országot és a cikk számát vagy linkjét.
+                Mit old meg hasonlóan a két szabály? Van köztük lényeges különbség?
+                Ha nem találtál példát, azt is megírhatod, miért az alkotmányban van helye a javaslatodnak.</p>
               <p id="suggestion-error" class="field-error" hidden></p>
             </div>
             <div class="field">
