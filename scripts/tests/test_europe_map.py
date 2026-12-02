@@ -1,11 +1,13 @@
 import json
+import shutil
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from europe_map import ASSETS, ROOT, figures
+from europe_map import ASSETS, ROOT, export_maps, figures
 
 NS = {"svg": "http://www.w3.org/2000/svg"}
 
@@ -33,3 +35,15 @@ class MapTests(unittest.TestCase):
                 self.assertEqual(colour("VA"), "url(#missing)")
                 self.assertEqual(colour("SM"), "url(#missing)")
                 self.assertIn("korábbi" if lang == "hu" else "previously reviewed", tree.find("svg:desc", NS).text)
+
+    def test_export_maps_writes_world_readable_svgs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            public = Path(tmp) / "public"
+            data_dir = public / "data"
+            data_dir.mkdir(parents=True)
+            shutil.copy2(ROOT / "site/public/data/alignment.json", data_dir / "alignment.json")
+            shutil.copy2(ROOT / "site/public/data/alignment-status.json", data_dir / "alignment-status.json")
+            export_maps(data_dir / "alignment.json", data_dir / "alignment-status.json")
+            maps = public / "maps"
+            self.assertEqual((maps / "europe-hu.svg").stat().st_mode & 0o777, 0o644)
+            self.assertEqual((maps / "europe-plot-en.svg").stat().st_mode & 0o777, 0o644)

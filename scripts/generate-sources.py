@@ -4,7 +4,9 @@
 Idempotent. Run after any change to article frontmatter.
 """
 
+import argparse
 import re
+import sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -63,9 +65,9 @@ article in the `durability` frontmatter field).
 """
 
 
-def main():
+def render_sources(articles_dir: Path = ARTICLES):
     cited = defaultdict(list)
-    for f in sorted(ARTICLES.glob("*.md")):
+    for f in sorted(articles_dir.glob("*.md")):
         text = f.read_text(encoding="utf-8")
         fm = text.split("---", 2)[1]
         art = re.search(r"^article:\s*(.+)$", fm, re.M).group(1).strip()
@@ -79,9 +81,27 @@ def main():
         shown = ", ".join(units[:12]) + (", …" if len(units) > 12 else "")
         rows.append(f"| {name} ({code}) | {shown} | {len(arts)} |")
 
-    OUT.write_text(HEADER + "\n".join(rows) + "\n" + FOOTER, encoding="utf-8")
-    print(f"Wrote SOURCES.md: {len(cited)} sources across "
-          f"{sum(len(v) for v in cited.values())} citations")
+    content = HEADER + "\n".join(rows) + "\n" + FOOTER
+    return content, len(cited), sum(len(v) for v in cited.values())
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Regenerate or check SOURCES.md from article frontmatter.")
+    parser.add_argument("--check", action="store_true", help="Exit non-zero if SOURCES.md differs from generated output.")
+    parser.add_argument("--root", type=Path, default=ROOT, help=argparse.SUPPRESS)
+    args = parser.parse_args()
+
+    out = args.root / "SOURCES.md"
+    content, source_count, citation_count = render_sources(args.root / "articles")
+    if args.check:
+        if not out.is_file() or out.read_text(encoding="utf-8") != content:
+            print("SOURCES.md differs from generated article frontmatter; run python3 scripts/generate-sources.py")
+            sys.exit(1)
+        print("clean: SOURCES.md matches article frontmatter")
+        return
+
+    out.write_text(content, encoding="utf-8")
+    print(f"Wrote SOURCES.md: {source_count} sources across {citation_count} citations")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,6 @@
 """Draw the responsive Europe map and the self-contained editorial SVG from one release."""
 import json
+import os
 import shutil
 import subprocess
 import tempfile
@@ -158,6 +159,7 @@ def export_maps(release_path, status_path):
             if not path.exists() or path.read_text(encoding="utf-8") != content:
                 with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=folder, delete=False) as handle:
                     handle.write(content)
+                    os.chmod(handle.name, 0o644)
                 Path(handle.name).replace(path)
                 if name == f"europe-{lang}":
                     # Keep an obsolete raster out of an SVG-only research checkout.

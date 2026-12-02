@@ -178,6 +178,16 @@ class ReleaseMutationTests(unittest.TestCase):
         self.assertIn("body changed", result.stderr)
         self.assertEqual(ledger_path.read_bytes(), before)
 
+    def test_generate_sources_check_detects_drift_without_writing(self):
+        sources_path = self.root / "SOURCES.md"
+        shutil.copy2(ROOT / "SOURCES.md", sources_path)
+        clean = subprocess.run([sys.executable, str(ROOT / "scripts/generate-sources.py"), "--check", "--root", str(self.root)], text=True, capture_output=True)
+        self.assertEqual(clean.returncode, 0, clean.stdout + clean.stderr)
+        sources_path.write_text("# Drifted\n", encoding="utf-8")
+        drifted = subprocess.run([sys.executable, str(ROOT / "scripts/generate-sources.py"), "--check", "--root", str(self.root)], text=True, capture_output=True)
+        self.assertNotEqual(drifted.returncode, 0)
+        self.assertEqual(sources_path.read_text(encoding="utf-8"), "# Drifted\n")
+
 
 if __name__ == "__main__":
     unittest.main()
