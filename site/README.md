@@ -63,6 +63,9 @@ The European map uses the same scored items for the 48 European and boundary-reg
 - `src/components/Toc.astro`, `ArticleView.astro`, `Apparatus.astro`: contents,
   an article in the full text or on its own page, and the article page's
   "Lásd még", related articles and suggestion buttons.
+- `src/components/EuropeMap.astro`, `PeerTable.astro`, `ArticleAlignment.astro`:
+  European alignment map, 50-country table and per-article question shares
+  rendered from `public/data/alignment.json`.
 - `src/pages/[page].astro`, `src/pages/en/[page].astro`: one page per Markdown
   file in `../tartalom/`.
 - `src/lib/remark-article-refs.mjs`: links article references at build time.
@@ -109,13 +112,15 @@ GitHub remains primary. The native `/javaslat/` page, including error and
 confirmation states, is Hungarian. There is no Tally form or visitor account.
 The receiving address stays only in the private backend configuration.
 
-The fallback is **disabled and not delivery-tested**. Copy `.env.example` only
-to an ignored local file. `PUBLIC_FEEDBACK_ENABLED=true` requires a public
-Turnstile site key and successful completion of the
-[feedback release runbook](../workers/feedback/README.md). It also requires a
-Pages `FEEDBACK` service binding to the private Worker. Do not enable production
-mail for untrusted pull-request previews. No recipient or server secret belongs
-in a `PUBLIC_` variable. Without the flag, no broken fallback link appears.
+In a clean local checkout or untrusted pull-request preview, `.env.example`
+leaves `PUBLIC_FEEDBACK_ENABLED` unset so no broken fallback link appears and
+production mail is never wired to untrusted previews. In production on
+`amialkotmanyunk.hu`, `PUBLIC_FEEDBACK_ENABLED=true`, the public Turnstile site
+key, and the `FEEDBACK` service binding on `ami-alkotmanyunk-site` (plus the
+Pages fallback) are live; see the
+[feedback release runbook](../workers/feedback/README.md). Copy `.env.example`
+only to an ignored local file; no recipient or server secret belongs in a
+`PUBLIC_` variable.
 
 ## Hosting: a Worker with static assets
 

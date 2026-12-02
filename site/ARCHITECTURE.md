@@ -19,9 +19,15 @@ from endorsements and proofs of effectiveness.
 
 ## Stack and content pipeline
 
-- Astro 7 static output, built on Node 24 LTS; Cloudflare Pages serves the
-  generated files. No runtime framework, server rendering, account system,
-  or database is needed for reading and search.
+- Astro 7 static output, built on Node 24 LTS; the Cloudflare Worker
+  `ami-alkotmanyunk-site` serves `dist/` as static assets (with the Pages
+  project `a-mi-alkotmanyunk` retained behind the route as fallback) and runs
+  `worker/index.js` only for `/api/*`. No runtime framework, server rendering,
+  account system, or database is needed for reading and search.
+- Comparative alignment components (`EuropeMap.astro`, `PeerTable.astro`,
+  `ArticleAlignment.astro`) render the 50-country benchmark, 48-country
+  European map and per-article question shares directly from the committed
+  `public/data/alignment.json` release.
 - Token CSS and self-hosted Literata/Inter fonts. No Tailwind or React.
 - Content-layer `glob()` loaders read `../articles`, `../translation`
   and `../tartalom` directly. A missing or orphaned
@@ -93,9 +99,10 @@ Article targets accept programmatic focus. The full text uses
 
 Each article page offers the site's own Hungarian form (`/javaslat/`, when
 `PUBLIC_FEEDBACK_ENABLED` is set) and the prefilled GitHub issue form. The
-form is served by a same-origin function that forwards to the private feedback
-Worker through a service binding; the recipient, sender and verification
-secret live only in private server configuration. See
+form posts to `/api/javaslat`, where `worker/index.js` (and the Pages fallback
+`functions/api/javaslat.js`) forwards to the private feedback Worker through
+its `FEEDBACK` service binding; the recipient, sender and verification secret
+live only in private server configuration. See
 [the feedback runbook](../workers/feedback/README.md). No tracking code is used.
 
 ## Quality gates and remaining verification

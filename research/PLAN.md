@@ -185,7 +185,7 @@ The 26 EU peers other than Hungary occupy the top 26 positions in the recorded t
 - **Ireland** takes first place: near-top democracy, very high GDP, Catholic heritage, moderate cultural distance.
 - **Estonia** and **Czech Republic** are held back by religious distance (highly secular / non-Christian majority).
 
-**Current practice, clarified 22 November 2026.** Benchmark against all 50 published scores and retain the EU-26 as a separately reproducible comparison. Search across the full list for common mechanisms and especially clear wording. A good non-EU example can improve a clause even when an EU example exists. Use unranked examples where relevant and identify them separately. For the source and the limits of the 174-country history, see [the ranking](country-weights.md). For the results, see [the full weighted comparison](reviews/weighted-alignment-2026-11-22.md).
+**Current practice, clarified 22 November 2026.** Benchmark against all 50 published scores and retain the EU-26 as a separately reproducible comparison. Search across the full list for common mechanisms and especially clear wording. A good non-EU example can improve a clause even when an EU example exists. Use unranked examples where relevant and identify them separately. For the source and the limits of the 174-country history, see [the ranking](country-weights.md). For the results, see [the full weighted comparison](reviews/public-alignment-2026-11-24.md).
 
 ---
 

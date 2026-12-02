@@ -15,7 +15,7 @@ The project is **past the open-ended research phase** and now follows a
 structured drafting protocol with shared scaffolding files. Read the
 scaffolding first; do not improvise.
 
-## Project status (as of 2026-11-22)
+## Project status (as of 2026-12-01)
 
 - **Milestone:** a media discussion release; no deadline. László Sándor has
   final editorial authority. English is the initial baseline; Hungarian-only
@@ -70,6 +70,8 @@ scaffolding first; do not improvise.
 - **November 21 notes (completed 22 November):** Articles 3, 14, 18 and 19 cover private initiative, public information, property and market access. See `research/reviews/ranked-peer-reading-2026-11-21.md` and the linked topic reviews. The revised CCP comparison gives 67.2% on 340 items. Public reader prompts live at `prompts/olvasok/README.md`.
 - **November 22 research and participation:** See `research/reviews/weighted-alignment-2026-11-22.md`, `beyond-eu-2026-11-22.md` and `institutional-grounding-2026-11-22.md` in the same directory. All 50 published weights enter the main benchmark. The Hungarian site offers reader prompts at `/mintakeresek/`.
 - **November 24 discussion text:** Articles 10, 25 and 42 cover remedies for detention, academic autonomy and public comment before a vote. The current public alignment comparison, the January 2026 baseline and the per-article question selection are documented in `research/reviews/public-alignment-2026-11-24.md`. Follow `site/README.md` when the public text or coding changes.
+- **November 27 European map:** `research/reviews/europe-map-2026-11-27.md` and `scripts/europe_map.py` compare 48 scored countries across UN M49 Europe and boundary comparators using the same 357 items, generating web and publication SVGs/PNGs under `site/public/maps/`.
+- **November 30 discussion questions:** `research/reviews/evaluation-and-social-capital-2026-11-30.md` grounds public debate on safeguarded programme evaluation (Articles 12, 46, 83) and youth access to opportunity outside the family (Article 25).
 - **Hungarian:** complete, with hu-vN statuses. Offices and "állam" are
   lower-case (owner decision 2026-11-10; STYLE-HU §4). Exact paired source/body
   versions are tracked in `research/bilingual-revisions.json`; draft labels are
@@ -88,12 +90,13 @@ scaffolding first; do not improvise.
   `site/src/lib/slugs-hu.json`; never rewrite them. `www` redirects to the apex.
 - **Suggestions:** GitHub is primary. The native, entirely Hungarian `/javaslat/`
   fallback and private Worker `ami-alkotmanyunk-feedback` (with restricted
-  `send_email.destination_address`, Turnstile widget, Worker secrets and Pages
-  service binding on `a-mi-alkotmanyunk`) are provisioned via
-  `workers/feedback/scripts/provision.mjs` and flip `FEEDBACK_ENABLED` /
-  `PUBLIC_FEEDBACK_ENABLED` once the destination email verification link is
-  confirmed. Its private recipient must never enter tracked files, browser code
-  or PUBLIC variables. See `workers/feedback/README.md`.
+  `send_email.destination_address`, Turnstile widget, Worker secrets, and
+  `FEEDBACK` service binding on `ami-alkotmanyunk-site`, with Pages
+  `a-mi-alkotmanyunk` retained as fallback) are provisioned via
+  `workers/feedback/scripts/provision.mjs` and live in production while
+  default local/PR config stays disabled. Its private recipient must never
+  enter tracked files, browser code or PUBLIC variables. See
+  `workers/feedback/README.md`.
 - **Private media:** ignored `private/` contains three Qubit lengths and social
   variants. The “+1” is an available working contribution to the nine-step
   process, not a claim that the original proposal omitted public draft revision.
@@ -108,7 +111,8 @@ SOURCES.md                         Attribution for all consulted constitutions
 constitution.md                    Master document assembling all articles (English)
 alkotmany.md                       Hungarian master document (assemble-constitution.py --hu)
 tartalom/                          Auxiliary pages as Markdown, Hungarian file names (kozerthetoen,
-                                   reszvetel, vitakerdesek, szerkesztes, modszertan; en/ for English)
+                                   reszvetel, vitakerdesek, szerkesztes, modszertan, mintakeresek;
+                                   en/ for English)
 
 articles/                          Drafted articles (English), one file per article
 translation/                       Hungarian translations mirroring articles/ (hu-v2/hu-v3)
@@ -146,17 +150,27 @@ prompts/
                                    resume-after-interruption)
 
 scripts/
-  generate-article-prompts.py      Regenerates prompts/drafting/ from SKELETON.md
-  generate-translation-prompts.py  Regenerates prompts/translation/ from articles/
-  generate-sources.py              Regenerates SOURCES.md from article frontmatter
-  assemble-constitution.py         Regenerates constitution.md from articles/
-  check-cross-refs.py              Mechanical consistency checker (run after any edit)
+  alignment_release.py             Publishes and guards site/public/data/alignment.json
+  assemble-constitution.py         Regenerates constitution.md / alkotmany.md from articles/
+  bilingual_revisions.py           Tracks and verifies exact paired EN/HU body hashes
   check-companion-refs.py          Checks that tartalom/ cites only provisions that exist
-  peer_corpus.py                   Offline peer corpus: sync, search, topic, resolve, gaps
+  check-cross-refs.py              Mechanical consistency checker (run after any edit)
   constitute_client.py             Constitute API and XML dumps (peers resolved by exact id)
+  europe_map.py                    Generates responsive and editorial European alignment maps
+  generate-article-prompts.py      Regenerates prompts/drafting/ from SKELETON.md
+  generate-sources.py              Regenerates or checks (--check) SOURCES.md from frontmatter
+  generate-translation-prompts.py  Regenerates prompts/translation/ from articles/
+  historical_baseline.py           Codes the 2026-01-01 Fundamental Law baseline on CCP items
+  hu_review.py                     Hungarian line-by-line reading and status helper
+  peer_alignment.py                Computes weighted CCP alignment in both directions
+  peer_corpus.py                   Offline peer corpus: sync, search, topic, resolve, gaps
+  plot-peer-alignment.py           Exports editorial histogram SVG/PNG from alignment.json
+  ranked_peers.py                  Crosswalk for the 50 published country weights
   verify-pass2-claims.py           Re-derives the load-bearing pass-2 statistics
   renumber-42a.py                  One-off 2026-06-11 consolidation (kept as the mapping record)
   strip-history.sh                 Pre-public git history strip (executed 2026-06-11)
+
+workers/feedback/                  Private Cloudflare Worker for /api/javaslat delivery
 
 site/                              Public website — Astro 7 / Node 24
   ARCHITECTURE.md                  Engineering design (stack, reader, participation)

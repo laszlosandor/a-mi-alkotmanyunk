@@ -21,7 +21,7 @@ kiskaput a hatalommal való visszaélésre.
   indul ki.
 - **Bevált mintákra.** A [kutatási terv](research/PLAN.md) a demokratikus
   országok alkotmányait rangsorolta, az uniós tagállamokat előnyben részesítve.
-  Az [összehasonlítás](research/reviews/weighted-alignment-2026-11-22.md) mind az ötven közzétett súlyt figyelembe veszi.
+  Az [összehasonlítás](research/reviews/public-alignment-2026-11-24.md) mind az ötven közzétett súlyt figyelembe veszi.
   A tervezet nem újat akar kitalálni, hanem megmondja, honnan vette a
   megoldásait. A módszerről és a korlátairól a honlap
   [módszertani oldala](https://amialkotmanyunk.hu/modszertan/) szól.
@@ -53,7 +53,7 @@ nem módosítja a szöveget; minden érdemi döntéshez nyilvános indoklás tar
 |---|---|
 | `translation/` és `articles/` | A magyar és az angol szöveg cikkenként. Itt érdemes javítani. |
 | [`alkotmany.md`](alkotmany.md) és [`constitution.md`](constitution.md) | A teljes magyar és angol szöveg egyben, a cikkekből összeállítva. |
-| `tartalom/` | A honlap kísérő oldalai: közérthető kiadás, részvétel, vitakérdések, szerkesztés, módszertan. |
+| `tartalom/` | A honlap kísérő oldalai: közérthető kiadás, részvétel, vitakérdések, szerkesztés, módszertan, mintakérések. |
 | `research/` | Kutatási terv, témadossziék, fogalomtár, stíluskalauz, döntésnapló, ellenőrzések. |
 | [`SOURCES.md`](SOURCES.md) | A cikkeknél hivatkozott külföldi alkotmányok jegyzéke. |
 | [`site/`](site/README.md) | A honlap forráskódja. |

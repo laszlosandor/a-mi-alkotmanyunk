@@ -1,8 +1,11 @@
 # Private suggestion delivery
 
-Status: implementation and local tests; **not deployed or delivery-verified**.
-The public discussion site stays on the existing Cloudflare Pages project.
-This small Worker receives only its Pages service binding, validates a
+Status: provisioned and live in production on `amialkotmanyunk.hu` behind the
+`ami-alkotmanyunk-site` Worker's `FEEDBACK` service binding (with the Pages
+project `a-mi-alkotmanyunk` retained as fallback). Default tracked config
+(`wrangler.jsonc` `FEEDBACK_ENABLED: "false"`) stays closed for local checkouts
+and untrusted previews.
+This small Worker receives only its `FEEDBACK` service binding, validates a
 Hungarian form submission, then sends one message to the editor. No database,
 visitor account, public recipient address, automatic public issue or automatic
 reply is introduced. Tally was rejected because all visitor-facing form text
@@ -13,7 +16,8 @@ must be Hungarian, including third-party states.
 - `site/src/pages/javaslat.astro`: native Hungarian form and data notice.
 - `site/src/scripts/feedback.ts`: custom Hungarian validation (no browser-locale
   error bubbles), verification, preserved text on failure, explicit acceptance.
-- `site/functions/api/javaslat.js`: same-origin Pages Function; calls its
+- `site/worker/index.js` (and Pages fallback `site/functions/api/javaslat.js`):
+  same-origin `/api/javaslat` proxy; normalizes trailing slashes and calls its
   `FEEDBACK` service binding. It fails in Hungarian when that binding is absent.
 - `src/index.js`: bounded JSON, exact origin/hostname, rate limit, honeypot,
   server validation, Siteverify, fixed private destination and escaped email.
@@ -63,7 +67,7 @@ must remain local; never enable a remote email binding during routine tests.
 The public Turnstile test key is for local UI tests only, never production.
 A default site build leaves the form closed and hides the fallback link.
 
-## Concrete release setup (not yet performed)
+## Production release checklist (provisioning record)
 
 Target: the existing account/project for `amialkotmanyunk.hu`, Pages project
 `a-mi-alkotmanyunk`, private Worker `ami-alkotmanyunk-feedback`.
@@ -135,8 +139,9 @@ Before enabling the form, the owner adopts this concrete operating procedure:
   withdrawal does not retroactively undo earlier processing. The public notice
   must reflect actual practice, not merely this proposed procedure.
 
-This runbook is an implementation handoff, not a claim of independent privacy
-or legal review. The form remains disabled while those release checks are open.
+This runbook is an operational record, not a claim of independent privacy
+or legal review. Default local builds keep the form disabled unless the
+production flags and verified service binding are supplied.
 
 ## Official references checked 16 September 2026
 
