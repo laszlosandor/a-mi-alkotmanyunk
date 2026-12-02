@@ -34,8 +34,9 @@ nyelvi próbát.
    Az érdemi döntés indoklása mindig a nyilvános vitaszálban olvasható; a
    jelentős tartalmi döntések a döntésnaplóba is bekerülnek.
 5. **Összehangoljuk a két nyelvet és a kísérőszövegeket.** Az elfogadott
-   módosítást átvezetjük a másik nyelvi változatba, a kereszthivatkozásokba
-   és a [közérthető kiadásba](/kozerthetoen/). A változás csak ezután
+   módosítást átvezetjük a másik nyelvi változatba, a kereszthivatkozásokba,
+   a [közérthető kiadásba](/kozerthetoen/) és a
+   [módszertani összehasonlításba](/modszertan/). A változás csak ezután
    válik a karbantartott kiadás részévé.
 
 Az indoklásban az érdemi ellenvéleményt is rögzítjük, hogy a későbbi olvasók
@@ -49,7 +50,7 @@ Az első tervezet munkanyelve angol volt, mert a nemzetközi összehasonlító
 források és adatbázisok ezen a nyelven hozzáférhetők. A magyarul érkező
 tartalmi javaslatokat pontosan ugyanúgy bíráljuk el: elfogadásuk
 után az angol szöveget igazítjuk hozzájuk. Ha a két szöveg között eltérés
-derül ki, a szerkesztő mindig a tartalmilag helyes szabály mellett dönt —
+derül ki, a szerkesztő mindig a tartalmilag helyes szabály mellett dönt –
 nem tartunk meg egy hibát csak azért, mert az angol változat született meg
 előbb.
 
