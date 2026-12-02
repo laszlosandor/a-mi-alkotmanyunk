@@ -21,5 +21,9 @@
   "routes": [{ "pattern": "amialkotmanyunk.hu/*", "zone_name": "amialkotmanyunk.hu" }],
   "workers_dev": false,
   "preview_urls": true,
-  "observability": { "enabled": true }
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true },
+    "traces": { "enabled": true, "head_sampling_rate": 0.1 }
+  }
 }

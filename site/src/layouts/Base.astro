@@ -185,7 +185,7 @@ const t = lang === 'hu'
         wide.addEventListener('change', sync);
         // Article pages: bring the current article into view inside the sidebar.
         if (wide.matches) drawer.querySelector('.spine [aria-current="page"]')?.scrollIntoView({ block: 'center' });
-        drawer.addEventListener('keydown', (e) => {
+        document.addEventListener('keydown', (e) => {
           if (e.key === 'Escape' && !wide.matches && drawer.classList.contains('open')) {
             drawer.classList.remove('open');
             sync();

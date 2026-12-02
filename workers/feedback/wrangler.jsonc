@@ -22,6 +22,6 @@
     "simple": { "limit": 5, "period": 60 }
   }]
   // Configure FEEDBACK_TO, FEEDBACK_FROM and TURNSTILE_SECRET as server secrets.
-  // No public route: the existing Pages project's FEEDBACK service binding calls this Worker.
+  // No public route: ami-alkotmanyunk-site (and the Pages fallback) calls this Worker via its FEEDBACK service binding.
   // Before release, restrict the EMAIL binding to the private destination in provider configuration.
 }

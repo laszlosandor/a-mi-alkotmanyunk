@@ -25,8 +25,11 @@ const readerPath = lang === 'hu' ? '/alkotmany/' : '/en/constitution/';
     : 'Search could not load. Use your browser’s Find command in the complete text.'}</p>
 </div>
 <link rel="stylesheet" href="/pagefind/pagefind-component-ui.css" />
+<link rel="modulepreload" href="/pagefind/pagefind-component-ui.js" />
 <script is:inline type="module">
-  import('/pagefind/pagefind-component-ui.js').catch(() => {
-    document.getElementById('search-error').hidden = false;
+  import('/pagefind/pagefind-component-ui.js').catch((err) => {
+    if (err?.name === 'AbortError') return;
+    const el = document.getElementById('search-error');
+    if (el) el.hidden = false;
   });
 </script>

@@ -8,10 +8,13 @@ const UNAVAILABLE = 'A küldés most nem érhető el. Őrizd meg a szöveget, é
 
 export default {
   async fetch(request, env) {
-    const { pathname } = new URL(request.url);
-    if (pathname === '/api/javaslat' || pathname === '/api/javaslat/') {
+    const url = new URL(request.url);
+    if (url.pathname === '/api/javaslat' || url.pathname === '/api/javaslat/') {
       if (request.method === 'POST' && env.FEEDBACK) {
-        try { return await env.FEEDBACK.fetch(request); } catch { /* answer in Hungarian below */ }
+        const forwarded = url.pathname === '/api/javaslat'
+          ? request
+          : new Request(new URL('/api/javaslat', url), request);
+        try { return await env.FEEDBACK.fetch(forwarded); } catch { /* answer in Hungarian below */ }
       }
       return Response.json({ ok: false, message: UNAVAILABLE }, {
         status: request.method === 'POST' ? 503 : 405,

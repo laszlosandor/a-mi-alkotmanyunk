@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { handleFeedback, validate, emailText } from '../src/index.js';
 import { onRequest } from '../../../site/functions/api/javaslat.js';
+import siteWorker from '../../../site/worker/index.js';
 import { buildRestrictedWranglerConfig } from '../scripts/provision.mjs';
 
 const input = () => ({ article: '13. cikk', suggestion: 'Pontosítsuk a rendelkezés hatályát.', replacement: '', name: '', email: '', publication: 'private', privacyConsent: true, website: '', turnstileToken: 'valid-test-token' });
@@ -108,6 +109,34 @@ test('Pages proxy uses its private service binding and returns Hungarian failure
   const response = await onRequest({ request: r, env: { FEEDBACK: { fetch: async value => { forwarded = value; return Response.json({ ok: true, reference: 'test' }); } } } });
   assert.equal(forwarded, r); assert.equal(response.status, 200);
   const missing = await onRequest({ request: request(), env: {} }); assert.equal(missing.status, 503); assert.match(await missing.text(), /küldés/);
+});
+
+test('Site Worker normalizes /api/javaslat/, handles errors in Hungarian, and delegates static assets', async () => {
+  const c = context();
+  const feedbackBinding = { fetch: async req => handleFeedback(req, c.env, c.verify) };
+  const direct = await siteWorker.fetch(request(), { FEEDBACK: feedbackBinding });
+  assert.equal(direct.status, 200);
+  const trailing = await siteWorker.fetch(request(input(), { url: 'https://amialkotmanyunk.hu/api/javaslat/' }), { FEEDBACK: feedbackBinding });
+  assert.equal(trailing.status, 200);
+  assert.equal(c.sent.length, 2);
+
+  const methodNotAllowed = await siteWorker.fetch(new Request('https://amialkotmanyunk.hu/api/javaslat', { method: 'GET' }), { FEEDBACK: feedbackBinding });
+  assert.equal(methodNotAllowed.status, 405);
+  assert.equal(methodNotAllowed.headers.get('Cache-Control'), 'no-store');
+
+  const missingBinding = await siteWorker.fetch(request(), {});
+  assert.equal(missingBinding.status, 503);
+  assert.match(await missingBinding.text(), /küldés/);
+
+  const throwingBinding = await siteWorker.fetch(request(), { FEEDBACK: { fetch: async () => { throw new Error('down'); } } });
+  assert.equal(throwingBinding.status, 503);
+
+  let assetUrl = '';
+  const assetResponse = await siteWorker.fetch(new Request('https://amialkotmanyunk.hu/alkotmany/'), {
+    ASSETS: { fetch: async req => { assetUrl = req.url; return new Response('ok'); } },
+  });
+  assert.equal(assetResponse.status, 200);
+  assert.equal(assetUrl, 'https://amialkotmanyunk.hu/alkotmany/');
 });
 
 test('restricted deployment config locks send_email destination_address and rejects invalid recipients', () => {
