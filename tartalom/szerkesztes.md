@@ -47,12 +47,13 @@ korábban lezárt kérdéshez is vissza lehet térni. A javaslatokat a rendelkez
 ## Két nyelv, egyetlen elfogadott jelentés
 
 Az első tervezet munkanyelve angol volt, mert a nemzetközi összehasonlító
-források és adatbázisok ezen a nyelven hozzáférhetők. A magyarul érkező
-tartalmi javaslatokat pontosan ugyanúgy bíráljuk el: elfogadásuk
-után az angol szöveget igazítjuk hozzájuk. Ha a két szöveg között eltérés
-derül ki, a szerkesztő mindig a tartalmilag helyes szabály mellett dönt –
-nem tartunk meg egy hibát csak azért, mert az angol változat született meg
-előbb.
+források és adatbázisok ezen a nyelven hozzáférhetők, a magyar szöveget azonban
+önállóan, az anyanyelvi olvasó füléhez csiszoljuk, és az angol változatot is
+ehhez egyeztetjük. A magyarul érkező tartalmi javaslatokat pontosan ugyanúgy
+bíráljuk el: elfogadásuk után mindkét szövegben átvezetjük a változást. Ha a
+két változat között eltérés derül ki, a szerkesztő mindig a tartalmilag helyes
+szabály mellett dönt – nem tartunk meg egy hibát csak azért, mert az angol
+szöveg született meg előbb.
 
 A két nyelvi változat mondatszerkezete a magyar és az angol jogi nyelv
 természete szerint eltérhet, de a jogosultaknak, a kötelezetteknek, a

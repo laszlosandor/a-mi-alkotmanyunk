@@ -4,7 +4,7 @@ rovid: Mintakérések
 leiras: Két bemásolható magyar kérés külföldi alkotmányok összehasonlításához és a saját szövegjavaslatod kipróbálásához.
 ---
 
-Válassz egy kérést, és másold be a Claude Code-ba vagy a Codexbe. A példát cseréld ki arra az ügyre, amelyik téged érdekel. Ha már letöltötted a tervezetet, nyisd meg a mappáját. Egy új beszélgetésben az alábbi kérésekben megadott címmel is elindulhatsz.
+Válassz egy kérést, és másold be a Claude Code-ba vagy a Codexbe, a példát pedig cseréld ki arra az ügyre, amelyik téged érdekel. Ha már letöltötted a tervezetet, nyisd meg a mappáját; új beszélgetésben az alábbi kérésekben megadott GitHub-címmel is elindulhatsz.
 
 ## Keress egy külföldi példát
 

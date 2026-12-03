@@ -1,9 +1,10 @@
 # A mi alkotmányunk
 
-**Nyilvános, közösen javítható alkotmánytervezet.** A szöveget a
-[amialkotmanyunk.hu](https://amialkotmanyunk.hu/) honlapon érdemes olvasni.
-Ott találod a [teljes szöveget](https://amialkotmanyunk.hu/alkotmany/), a
-[közérthető kiadást](https://amialkotmanyunk.hu/kozerthetoen/) és azt is, hogyan
+**Nyilvános, közösen javítható alkotmánytervezet.** A szöveget az
+[amialkotmanyunk.hu](https://amialkotmanyunk.hu/) honlapon érdemes olvasni:
+ott találod a [teljes szöveget](https://amialkotmanyunk.hu/alkotmany/), a
+[közérthető kiadást](https://amialkotmanyunk.hu/kozerthetoen/), a
+[vitakérdéseket](https://amialkotmanyunk.hu/vitakerdesek/) és azt is, hogyan
 [szólhatsz hozzá](https://amialkotmanyunk.hu/reszvetel/).
 
 Ez a projekt egy teljes magyar alkotmánytervezetet ad közre: egy preambulumot és
