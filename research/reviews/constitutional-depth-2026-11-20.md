@@ -1,6 +1,6 @@
 # Where a longer constitutional text would earn its words
 
-20 November 2026 · Planning review of the 9,834-word English discussion draft at `681e5df`. The recommendations below are choices for the next drafting round.
+20 November 2026 · Planning review of the 9,834-word English discussion draft at `0bd1cc5`. The recommendations below are choices for the next drafting round.
 
 ## What accounts for the length difference?
 

@@ -101,6 +101,10 @@ scaffolding first; do not improvise.
   variants. The “+1” is an available working contribution to the nine-step
   process, not a claim that the original proposal omitted public draft revision.
 - **Git history:** stripped 2026-06-11; historical pre-strip hashes changed.
+  Recreated as a public repository on 2026-12-03 with GitHub noreply author
+  emails, so every hash changed again (cited hashes remapped). The old history
+  and its pre-strip PR refs live in the private `a-mi-alkotmanyunk-archive`;
+  never make it public. Commit here with the noreply address.
   Do not redistribute restricted data/PDFs, private drafts or local agent config.
 
 ## Repository structure

@@ -667,7 +667,7 @@ standing rule is that DNS and security changes need the owner.
 | Build advisories | 8 in `npm audit` | `npm audit fix`, move to Astro 7.4.x, rebuild in CI. |
 
 Production deploys from GitHub on push to `main`; the live build is commit
-`429b543` of 26 October.
+`d2910bf` of 26 October.
 
 **Pages or Workers.** Cloudflare now recommends Workers with static assets for
 new sites and says to leave working Pages projects alone during unrelated

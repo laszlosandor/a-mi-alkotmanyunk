@@ -1256,7 +1256,7 @@ and created the Pages project; Cloudflare Web Analytics beacon active,
 zone-level bot-challenge JS injected, robots.txt fronted by Cloudflare's
 managed Content Signals block). Two commits this session:
 
-1. **Agent readiness (`b783cb1`)** — Cloudflare's four asks triaged: two
+1. **Agent readiness (`d09a4ae`)** — Cloudflare's four asks triaged: two
    were repo work, shipped: `/sitemap.xml` generated at build time from
    the built routes (`site/src/lib/sitemap.mjs` — drift impossible),
    referenced from a new `public/robots.txt`; RFC 8288 `Link` headers on
@@ -1268,7 +1268,7 @@ managed Content Signals block). Two commits this session:
    documented in site/README §Deploying: Markdown for Agents (AI Crawl
    Control toggle, Pro/Business plan) and DNS-AID (HTTPS/SVCB record +
    DNSSEC).
-2. **Owner feedback round (`8486549`)** — live QA in Chrome + Safari
+2. **Owner feedback round (`6d8f3a5`)** — live QA in Chrome + Safari
    (desktop and 390 px mobile) showed the shipped JS working everywhere
    ("Mind angolul" toggles, TOC drawer opens, all 102 units in DOM);
    the reported dead spots were landing design gaps, fixed at the
@@ -1285,7 +1285,7 @@ managed Content Signals block). Two commits this session:
    LCP 768 ms, full reader 800 ms, CLS 0.00, third-party cost 12 ms —
    no optimization needed.
 
-**Later same day (owner remote round, `4bf1899`):** three design notes
+**Later same day (owner remote round, `d27ad60`):** three design notes
 acted on. (1) "Keresés" sized differently from its sibling buttons —
 reproduced in Chrome and root-caused as TWO stacked `<a>`-vs-`<button>`
 inheritance asymmetries: `font-size-adjust: from-font` inherits into

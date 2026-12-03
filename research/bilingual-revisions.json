@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "Exact paired source revisions; hashes are mechanical evidence, not proof of semantic equivalence or native review.",
-  "baseline_commit": "5f3e77dd4a5153dcdc32720d9dc2acf7b690243b",
+  "baseline_commit": "bbe708916d81a50869a0e53df92e0571be877ca6",
   "units": {
     "Preamble": {
       "revisions": [

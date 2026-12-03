@@ -1,6 +1,6 @@
 # Source-provenance register — 14–15 September 2026
 
-Baseline: `5f3e77dd4a5153dcdc32720d9dc2acf7b690243b`. The [CSV inventory](source-provenance-register-2026-09-14.csv) preserves all **234 source entries** from the 102 English units, with their original rationale and a pointer into the completed research. It is an inventory and focused semantic repair, **not certification of every source entry**. Historical topic files remain unchanged.
+Baseline: `bbe708916d81a50869a0e53df92e0571be877ca6`. The [CSV inventory](source-provenance-register-2026-09-14.csv) preserves all **234 source entries** from the 102 English units, with their original rationale and a pointer into the completed research. It is an inventory and focused semantic repair, **not certification of every source entry**. Historical topic files remain unchanged.
 
 There are **22 source identifiers**: **19 national identifiers including Hungary**, plus ECHR, EU CFR and EU GDPR. This is a count of cited identifiers, not of constitutions read in full, and it mixes constitutional, treaty and statutory material. Germany accounts for 79 entries and Ireland for 4; citation frequency is not proportional to the editorial country ranking.
 

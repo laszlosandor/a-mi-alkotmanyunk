@@ -1,7 +1,7 @@
 # Discussion release verification — 17 September 2026
 
 The September changes are prepared locally on `codex/media-launch-refresh`
-from `5f3e77d`. This record describes what was checked, not independent legal
+from `bbe7089`. This record describes what was checked, not independent legal
 approval, native proofreading, a published release or successful mail delivery.
 
 ## Constitutional and research review
@@ -107,7 +107,7 @@ pandas table with country/year/CCP identifiers and source data. These local
 runtime/cache artifacts do not belong in the public source snapshot. They are
 removed from the index while preserved on disk, with matching ignore rules.
 The research dossiers, analysis scripts and aggregate findings are retained.
-This is the separate local cleanup commit `2e44321`.
+This is the separate local cleanup commit `89b5066`.
 
 This is a forward-only cleanup, not a history rewrite; the earlier cache remains
 in existing history. Any separate history-removal decision needs explicit owner

@@ -1,6 +1,6 @@
 # HANDOFF
 
-Current state and next actions, updated **2026-12-02**. Historical records live
+Current state and next actions, updated **2026-12-03**. Historical records live
 in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS.md).
 
 ## Release state
@@ -8,7 +8,9 @@ in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS
 The public discussion draft is live on `https://amialkotmanyunk.hu/` and pushed
 to `main`. László Sándor has editorial authority. English is the initial
 baseline; Hungarian-only contributions are welcome and accepted changes are
-reconciled both ways. GitHub is primary. The fallback recipient exists only in
+reconciled both ways. GitHub is primary; the repository
+`laszlosandor/a-mi-alkotmanyunk` has been public since 3 December 2026 (recreated
+fresh, see DECISIONS). The private `a-mi-alkotmanyunk-archive` must stay private. The fallback recipient exists only in
 ignored private configuration; never publish it in code, documentation or build
 output.
 
@@ -147,7 +149,7 @@ The public questions now ask how to evaluate a training programme using linked d
 The [ranked peer review](reviews/ranked-peer-reading-2026-11-21.md) records the 21 November notes. The [bilingual consistency review](reviews/consistency-2026-11-22.md) records the scenario checks. Four paired articles now cover private initiative (3), public-task records and court enforcement (14), property and IP (18), and entry to a trade (19). Readers can use the [portable Hungarian prompts](../prompts/olvasok/README.md). The [20 November plan](reviews/constitutional-depth-2026-11-20.md) remains a guide to issues such as citizenship redress, protection for readers and timely parliamentary scrutiny of EU proposals. Its illustrative word allowances do not set a target length.
 
 1. **Owner and legal review.** Collect further article-specific comments from Hungarian readers. Independent native constitutional-law proofreading is pending.
-2. **Automatic deployment.** The site Worker is connected to GitHub. Verify its own Workers Builds check against the pushed commit and spot-check the apex and the proposal form. See `site/README.md`.
+2. **Automatic deployment.** Workers Builds still follows the renamed private archive. Reconnect the `ami-alkotmanyunk-site` Worker to the new public repository in the Cloudflare dashboard (granting the Cloudflare GitHub app access to it if needed). Then verify its own Workers Builds check against the pushed commit and spot-check the apex and the proposal form. See `site/README.md`.
 3. **Sources, later.** Add Luxembourg's 2023 text and Malta's post-2020 text to
    the corpus when Constitute carries them; order each article's entries by
    closeness (they are still in historical order, oldest first).

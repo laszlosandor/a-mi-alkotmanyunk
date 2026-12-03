@@ -176,7 +176,7 @@ protects silence and interpretation, and Article 30(4) limits child employment.
 The owner left border changes and extradition of citizens outside this revision.
 For the peer provisions and Hungarian cases behind these decisions, see the
 [18 November decision log](../DECISIONS.md#2026-11-18--owner-rulings-on-the-november-comparison-media-and-ministers)
-and the [17 November comparison before the revisions](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/40b8020/research/reviews/peer-alignment-2026-11.md).
+and the [17 November comparison before the revisions](https://github.com/laszlosandor/a-mi-alkotmanyunk/blob/728df44/research/reviews/peer-alignment-2026-11.md).
 
 ## What the draft has and few peers do
 
