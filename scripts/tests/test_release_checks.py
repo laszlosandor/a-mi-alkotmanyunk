@@ -126,7 +126,7 @@ class ReleaseMutationTests(unittest.TestCase):
     def test_wrong_hungarian_prose_reference_fails(self):
         path = self.article("translation", "24")
         path.write_text(path.read_text(encoding="utf-8").replace("7. cikk", "99. cikk"), encoding="utf-8")
-        self.assert_fails_with("Hungarian prose refs ['13', '21', '88', '89', '9', '99'] != frontmatter ['13', '21', '7', '88', '89', '9']")
+        self.assert_fails_with("Hungarian prose refs ['13', '21', '9', '99'] != frontmatter ['13', '21', '7', '9']")
 
     def test_hungarian_reference_metadata_must_mirror_english(self):
         path = self.article("translation")
@@ -187,6 +187,34 @@ class ReleaseMutationTests(unittest.TestCase):
         drifted = subprocess.run([sys.executable, str(ROOT / "scripts/generate-sources.py"), "--check", "--root", str(self.root)], text=True, capture_output=True)
         self.assertNotEqual(drifted.returncode, 0)
         self.assertEqual(sources_path.read_text(encoding="utf-8"), "# Drifted\n")
+
+    def test_companion_refs_ignores_external_foreign_links_and_flags_bad_domestic_refs(self):
+        tartalom = self.root / "tartalom"
+        tartalom.mkdir()
+        (tartalom / "sample.md").write_text(
+            "Lásd a 24. cikk (6) bekezdését és [az olasz alkotmány 139. cikkét]"
+            "(https://www.constituteproject.org/constitution/Italy_2020?lang=en) "
+            "vagy [a portugál alkotmány 32. cikk (8) bekezdését]"
+            "(https://www.constituteproject.org/constitution/Portugal_2005?lang=en).\n",
+            encoding="utf-8",
+        )
+        ok = subprocess.run(
+            [sys.executable, str(ROOT / "scripts/check-companion-refs.py"), "--root", str(self.root)],
+            text=True, capture_output=True,
+        )
+        self.assertEqual(ok.returncode, 0, ok.stdout + ok.stderr)
+
+        (tartalom / "sample.md").write_text(
+            "Hibás hivatkozás: 102. cikk és 24. cikk (99) bekezdés.\n",
+            encoding="utf-8",
+        )
+        bad = subprocess.run(
+            [sys.executable, str(ROOT / "scripts/check-companion-refs.py"), "--root", str(self.root)],
+            text=True, capture_output=True,
+        )
+        self.assertNotEqual(bad.returncode, 0)
+        self.assertIn("no Article 102", bad.stdout)
+        self.assertIn("Article 24 has no paragraph (99)", bad.stdout)
 
 
 if __name__ == "__main__":
