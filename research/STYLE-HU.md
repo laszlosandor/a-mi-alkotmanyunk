@@ -1,9 +1,18 @@
-# Hungarian translation style guide (STYLE-HU)
+# Hungarian style guide (STYLE-HU)
 
-Governs every file in `translation/`. Companion to `research/STYLE.md` (which
-governs the English originals) and to PLAN §6, whose rules this file makes
-operational. Read this file, `research/GLOSSARY.md`, and the article's
-DECISIONS entries before translating a word.
+Governs every file in `translation/` and all Hungarian companion texts.
+Companion to `research/STYLE.md` (which governs the English texts) and to PLAN
+§6, whose rules this file makes operational. Read this file,
+`research/GLOSSARY.md`, and the article's DECISIONS entries before drafting or
+revising Hungarian prose.
+
+**Hungarian-first workflow (2026-12-02).** Hungarian constitutional prose must
+sound natural and authoritative to the ear of a well-educated native speaker —
+never like a literal rendering of English syntax. When revising or drafting,
+write the cleanest, most idiomatic Hungarian first, and then reconcile the
+English file in `articles/` so that legal meaning, paragraph/item numbering
+(`(1)`/`(a)`), and outbound references match cleanly without forcing Hungarian
+word order into English moulds.
 
 ## 1. Reference texts and their order of authority
 
@@ -37,9 +46,19 @@ statutes. A thoughtful sixteen-year-old must be able to read every sentence.
 | may not / no … may (prohibition) | "nem …hat/-het" or "tilos"; prefer the verbal form ("nem fosztható meg") |
 | may be limited only… | "kizárólag … korlátozható" |
 
-Never use "kell, hogy" constructions; never "szükséges". One idea per
-sentence; the 30-word cap applies to the Hungarian too (Hungarian compounds
-count as one word; do not chain clauses to stay under it).
+Never use "kell, hogy" constructions, nor empty bureaucratic padding ("kerül
+sor", "történő", "rendelkezik függetlenséggel", "szükséges intézkedések
+megtétele"). Natural Hungarian necessity terms such as "szükséges" are welcome
+where standard in proportionality or procedural guarantees (for example,
+"a cél eléréséhez szükséges és azzal arányos mértékben", "a megjelenés
+biztosításához szükséges feltételekhez kötheti").
+
+Prioritise natural, educated Hungarian sentence rhythm over mechanical word or
+clause caps (updated 2026-12-02: the earlier hard 30-word ceiling is relaxed).
+Avoid choppy, staccato fragments produced only to beat a word counter; combine
+closely related conditions with idiomatic Hungarian connectors (`ha`, `amely`,
+`továbbá`, `illetve`, or a balanced semicolon clause) whenever one lucid
+sentence reads better than two or three truncated ones.
 
 ## 4. Names, capitalization, numbers
 
@@ -62,7 +81,10 @@ count as one word; do not chain clauses to stay under it).
 - Spelled-out numbers follow the English original's practice (egyszázkilencvenkilenc
   → "százkilencvenkilenc képviselő"); dates as "március 15." etc.
 - Article/paragraph citations: "a 24. cikk (3) bekezdése"; cross-references
-  render as "a 46. cikk szerint" / "a 24. cikkben foglaltak szerint".
+  render as "a 46. cikk szerint" / "a 24. cikkben foglaltak szerint". Use
+  cross-references sparingly — only where normatively operative (closed lists,
+  incorporated triggers or non-derogable catalogues). Do not foreshadow
+  exceptions stated in another article: an exemption applies on its own terms.
 
 ## 5. File format (mirrors `articles/`)
 
@@ -110,8 +132,11 @@ nem ütközik a normatív pontossággal (az igeközpontúság ott is jót tesz).
 **Mondat:**
 
 - Minden mondatban van ige: a töredék („Tizenöt bíró, kilenc évre.”) nem
-  rövid mondat, hanem hiányos. Egy mondat egy gondolat. 15–20 szó fölött bontsd; legfeljebb két
-  tagmondat, a harmadikhoz erős indok kell.
+  rövid mondat, hanem hiányos. A mondathosszt a természetes magyar dallam és
+  érthetőség szabja meg, nem merev szó- vagy tagmondatkorlát: kerüld a
+  szaggatott, távirati stílust éppúgy, mint a túlzottan szerteágazó,
+  követhetetlen körmondatokat. Ha két szorosan összetartozó gondolat együtt
+  gördülékenyebb, kapcsold őket egyetlen, tisztán tagolt mondatba.
 - Cselekvő szerkezet. A „kerül"-körülírás tilos: „kifizetésre kerül" →
   „kifizetik"; a cselekvő megnevezése nem udvariatlanság, hanem
   felelősség.

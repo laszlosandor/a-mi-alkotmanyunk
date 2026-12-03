@@ -2,7 +2,10 @@
 
 This file governs the English-language drafting of the proposed Hungarian
 constitution. Every drafting session reads this file before writing a word.
-The Hungarian translation (later phase) will have its own style guide.
+`research/STYLE-HU.md` governs the Hungarian texts; edits may originate in
+natural, educated Hungarian first and then be reconciled in English so that
+both versions keep identical substance, paragraph/item numbering, and outbound
+references without forcing either language into awkward calques.
 
 ## Register
 
@@ -35,12 +38,18 @@ public letter, not the formulation a parliamentary drafter would use in a bill.
 
 ## Sentence structure
 
-- One idea per sentence wherever possible.
-- Maximum 30 words per sentence in normative articles; the Preamble may breathe.
+- One clear core idea per sentence wherever possible, prioritising natural
+  constitutional rhythm over a rigid word count (prefer concise sentences,
+  normally under ~30–35 words, without chopping related clauses into staccato
+  fragments; the Preamble may breathe).
 - Subordinate clauses preferred to participial constructions.
 - Avoid the "without prejudice to" / "notwithstanding" cascade that
-  characterizes EU legal drafting. Where possible, restructure as separate
-  sentences or numbered paragraphs.
+  characterizes EU legal drafting, and avoid foreshadowing exceptions stated in
+  another article: exemptions remain effective on their own terms without the
+  main rule pointing forward to them. Use numbered cross-references only where
+  normatively operative (closed catalogues, incorporated substantive lists, or
+  procedural triggers). Where possible, restructure complex conditions as
+  separate sentences or numbered paragraphs.
 
 ## Defined terms
 
