@@ -61,25 +61,24 @@ primary_sources:
     why: "fundamental rights are irrevocable; listed rights may not be restricted even in war or emergency"
 hungarian_baseline_used: partial
 durability: "uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)"
-references_articles: [7, 9, 13, 21, 88, 89]
-referenced_by_articles: [9, 13, 17, 89]
-status: draft-v5
+references_articles: [7, 9, 13, 21]
+referenced_by_articles: [89]
+status: draft-v6
 ---
 
 ## Article 24 — General provisions on rights and their limitation
 
-(1) A fundamental right may be limited only by law. A limit may serve only the
-rights of others, national security, public safety and order, public health, the
-environment, or another value protected by this Constitution. A limitation is
-permitted only where it is necessary to achieve that aim and proportionate to
-it. A law limiting a fundamental right shall apply generally and not to a single
-case.
+(1) A fundamental right may be limited only by a law of general application, not
+directed to a single case, in order to protect the rights of others, national
+security, public safety and order, public health, the environment, or another
+value protected by this Constitution, and only to the extent necessary and
+proportionate to that aim.
 
 (2) The essential content of a fundamental right may not be restricted.
 
-(3) Even during a state of exception under Articles 88 and 89, the following
-rights and principles may not be suspended, and their ordinary constitutional
-safeguards may not be relaxed:
+(3) Even during a state of exception, the following rights and principles may
+not be suspended, and their ordinary constitutional safeguards may not be
+relaxed:
 
 (a) human dignity (Article 7);
 

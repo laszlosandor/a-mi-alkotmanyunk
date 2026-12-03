@@ -26,11 +26,11 @@ primary_sources:
     why: "the Chancellor's motion for a vote of confidence"
 hungarian_baseline_used: full
 durability: no-confidence ground 80% EUw; the constructive variant uncoded — DE Art 67 track record governs (topics 04/06)
-references_articles: [54]
-referenced_by_articles: [54]
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+references_articles: []
+referenced_by_articles: []
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 57. cikk — A konstruktív bizalmatlansági indítvány
@@ -51,4 +51,4 @@ Az Országgyűlés elnöke a szavazást hét napon belül, legalább negyvennyol
 többségének szavazata szükséges.
 
 (4) A bizalom megtagadásával a Kormány ügyvezetőként folytatja működését, és
-megkezdődik az 54. cikk szerinti kormányalakítás.
+megkezdődik az új kormányalakítás.

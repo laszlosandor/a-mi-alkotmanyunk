@@ -28,14 +28,13 @@ hungarian_baseline_used: full
 durability: cabinet 100% EUw; collective responsibility 89% EUw (topic 06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 56 — Ministers and ministries
 
-(1) The Ministers head the ministries.
+(1) Within the general guidelines of the Government's policy, each Minister
+independently directs their ministry or assigned portfolio and answers for it to
+the National Assembly.
 
-(2) Each Minister is responsible for the affairs of their portfolio and is
-accountable to the National Assembly.
-
-(3) The structure of the ministries is set out in law.
+(2) The list of ministries is set out in law.

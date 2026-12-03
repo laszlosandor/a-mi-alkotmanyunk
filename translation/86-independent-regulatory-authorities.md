@@ -37,18 +37,18 @@ primary_sources:
     url: "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/constitution.pdf"
 hungarian_baseline_used: partial
 durability: MEDCOM 16% EUw below-bar but durable where adopted; kept permissive with an anti-capture composition rule, deliberate (topics 14/16)
-references_articles: []
-referenced_by_articles: [43, 63, 67, 83, 84]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v5
+references_articles: [63, 67, 83, 84]
+referenced_by_articles: [43]
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v6
 ---
 
 ## 86. cikk — A független hatóságok és tisztségek
 
 (1) Sarkalatos törvény független szabályozó hatóságokat hozhat létre olyan
-ágazatokban, amelyek szakértelmet és a rövid távú politikai nyomástól való
-védettséget kívánnak. Ilyen ágazat különösen a média, a verseny, az
+ágazatokban, ahol a feladat ellátása különleges szakértelmet és a napi politikai
+befolyástól való függetlenséget kíván; ilyen különösen a média, a verseny, az
 elektronikus hírközlés és a pénzügyi felügyelet.
 
 (2) Függetlenségüket törvény biztosítja.
@@ -57,16 +57,16 @@ elektronikus hírközlés és a pénzügyi felügyelet.
 és lépcsőzetes megújításuk útján biztosítja, hogy döntéseiket egyetlen
 politikai erő se határozhassa meg.
 
-(4) Az (5)–(7) bekezdés szabályait kell alkalmazni, amikor az Országgyűlés
+(4) Az (5)–(7) bekezdés szabályai irányadók, amikor az Országgyűlés
 megválasztja:
 
-(a) az alkotmánybírákat;
+(a) az alkotmánybírákat (67. cikk);
 
-(b) az Országos Bírói Tanács általa választott tagjait;
+(b) az Országos Bírói Tanács általa választott tagjait (63. cikk);
 
-(c) az Állami Számvevőszék elnökét; és
+(c) az Állami Számvevőszék elnökét (83. cikk); és
 
-(d) az alapvető jogok biztosát.
+(d) az alapvető jogok biztosát (84. cikk).
 
 (5) Az Országgyűlés csak olyan jelöltet választhat meg, akit a törvényben
 kijelölt jelölőtestület javasolt. A jelölőtestületben többségben vannak azok,

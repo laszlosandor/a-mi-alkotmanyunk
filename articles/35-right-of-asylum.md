@@ -26,9 +26,9 @@ primary_sources:
     why: "right to asylum under the Geneva Convention; no removal to a serious risk of death, torture or inhuman treatment"
 hungarian_baseline_used: partial
 durability: ASYLUM 53% EUw, distinctively EU; individual examination ECHR-aligned (topics 02/16)
-references_articles: [9]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 35 — Right of asylum
@@ -37,5 +37,6 @@ status: draft-v3
 agreements binding on Hungary. Every application for asylum is examined
 individually.
 
-(2) No person may be returned to a country where they would face a real risk of
-persecution, or of treatment contrary to Article 9.
+(2) No person may be returned or expelled to a country where they would face a
+real risk of persecution, the death penalty, torture, or other inhuman or
+degrading treatment or punishment.

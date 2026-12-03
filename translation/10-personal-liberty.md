@@ -48,7 +48,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v4
 translated_from: draft-v4
-translation_status: hu-v6
+translation_status: hu-v7
 ---
 
 ## 10. cikk — A személyi szabadság és biztonság
@@ -56,19 +56,19 @@ translation_status: hu-v6
 (1) Mindenkinek joga van a személyi szabadsághoz és biztonsághoz.
 
 (2) Senki sem fosztható meg szabadságától másként, mint törvényben
-meghatározott okokból és törvényben meghatározott eljárás alapján.
+meghatározott okokból és eljárás alapján.
 
-(3) Akit megfosztanak szabadságától, azt haladéktalanul tájékoztatni kell ennek
-okairól. Joga van jogi segítséghez és ahhoz, hogy szabadságelvonásának
-jogszerűségét bíróság haladéktalanul felülvizsgálja.
-Ha a szabadságelvonás jogellenes, a bíróság azonnali szabadon bocsátást rendel el.
+(3) Akit szabadságától megfosztottak, azt haladéktalanul tájékoztatni kell ennek
+okáról; jogosult jogi segítségnyújtásra, valamint arra, hogy fogva tartásának
+jogszerűségét a bíróság rövid időn belül felülvizsgálja. Ha a szabadságelvonás
+jogellenes, a bíróság haladéktalanul elrendeli a szabadlábra helyezést.
 
 (4) Senki sem fosztható meg szabadságától pusztán azért, mert szerződéses
 kötelezettségét nem tudja teljesíteni.
 
 (5) Akit jogellenesen fosztottak meg szabadságától, kártérítésre jogosult.
 
-(6) Akit büntetőügyének elbírálásáig fogva tartanak, annak joga van ahhoz,
-hogy ügyét észszerű időn belül tárgyalják, vagy az eljárás idejére szabadon
-bocsássák. A bíróság a szabadon bocsátást csak olyan feltételhez kötheti,
-amely nélkül az érintett megjelenése nem biztosítható.
+(6) Akit büntetőügyének elbírálásáig fogva tartanak, az jogosult arra, hogy
+ügyét észszerű időn belül tárgyalják, vagy az eljárás tartamára szabadlábra
+helyezzék. A bíróság a szabadlábra helyezést a megjelenés biztosításához
+szükséges feltételekhez kötheti.

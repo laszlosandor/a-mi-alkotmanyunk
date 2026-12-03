@@ -114,7 +114,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: principles Mainstream and durable (universal 76%, secret 87%, direct 100% EUw, zero modern peer removals) (topic 09)
 references_articles: []
-referenced_by_articles: [38]
+referenced_by_articles: []
 status: draft-v2
 ---
 

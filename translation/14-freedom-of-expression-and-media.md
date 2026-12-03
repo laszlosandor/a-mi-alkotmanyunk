@@ -46,7 +46,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v4
 translated_from: draft-v4
-translation_status: hu-v5
+translation_status: hu-v6
 ---
 
 ## 14. cikk — A véleménynyilvánítás és a média szabadsága
@@ -59,10 +59,10 @@ cenzúra tilos.
 
 (3) Az újságírói források védelmét törvény biztosítja.
 
-(4) A törvény megakadályozza, hogy a médiatulajdon vagy a média irányítása a
+(4) Törvény akadályozza meg, hogy a médiatulajdon vagy a média irányítása a
 sokszínűséget veszélyeztető mértékben összpontosuljon. Közszolgálati média
-fenntartásáról törvény rendelkezhet. A közszolgálati média a közérdeket
-szolgálja, működésében és szerkesztői döntéseiben független.
+fenntartásáról törvény rendelkezhet; a közszolgálati média a közérdeket
+szolgálja, működésében és szerkesztői döntéseiben pedig független.
 
 (5) Mindenkinek joga van megismerni a közhatalmi szervek által vagy a nevükben kezelt
 közérdekű adatokat. Ez a jog a közfeladat ellátása során kezelt, valamint a közpénzek

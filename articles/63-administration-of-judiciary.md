@@ -30,9 +30,9 @@ primary_sources:
     why: "a Commission for the Administration of Justice"
 hungarian_baseline_used: partial
 durability: judicial council the topic's fastest riser (+91); reverses HU's 2011 abolition, rejoins the 63% EUw norm (topic 07)
-references_articles: [86]
-referenced_by_articles: []
-status: draft-v4
+references_articles: []
+referenced_by_articles: [86]
+status: draft-v5
 ---
 
 ## Article 63 — Administration of the judiciary
@@ -42,8 +42,8 @@ the Judiciary.
 
 (2) The Council consists of judges elected by their peers and of further members
 elected by the National Assembly. The National Assembly elects them by a
-majority of two-thirds of all its members, as provided in Article 86. The judges
-elected by their peers form the majority of the Council.
+majority of two-thirds of all its members. The judges elected by their peers
+form the majority of the Council.
 
 (3) The Council appoints judges and decides on their assignment, promotion, and
 discipline.

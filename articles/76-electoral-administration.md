@@ -27,9 +27,9 @@ primary_sources:
     why: "appeals against elections are decided by an Election Review Board chaired by a judge"
 hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
-references_articles: [38]
+references_articles: []
 referenced_by_articles: [43]
-status: draft-v5
+status: draft-v6
 ---
 
 ## Article 76 — Electoral administration and constituency delimitation
@@ -45,7 +45,7 @@ constituencies. The Boundary Commission publishes each constituency’s populati
 per seat and explains deviations from the overall population per seat for that
 tier.
 
-(4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act.
+(4) Changes to the electoral system for the National Assembly, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act.
 
 (5) The same one-year rule applies to changes in laws regulating local elections.
 

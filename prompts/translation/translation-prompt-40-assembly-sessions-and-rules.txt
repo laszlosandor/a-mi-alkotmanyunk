@@ -114,7 +114,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
 references_articles: []
-referenced_by_articles: [38, 49]
+referenced_by_articles: []
 status: draft-v6
 ---
 

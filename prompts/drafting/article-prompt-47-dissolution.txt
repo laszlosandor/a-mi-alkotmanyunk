@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 47: Dissolution and end of term** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v4**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/the-executive-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/91-*.md` (Article 91)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -47,7 +47,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> (1) The term of the National Assembly ends when the National Assembly elected at the next general election holds its first sitting. (2) The President of the Republic may dissolve the National Assembly only in the cases set out in this Constitution. (3) The National Assembly may not be dissolved during a state of exception. A dissolution that falls due during a state of exception takes place within five days after it ends. (4) Within five days of dissolution, the National Election Commission sets and publishes the date of the general election. Polling takes place between forty-five and sixty days after dissolution, subject to Article 91.
+> (1) The term of the National Assembly ends when the National Assembly elected at the next general election holds its first sitting. (2) The President of the Republic may dissolve the National Assembly only in the cases set out in this Constitution. (3) The National Assembly may not be dissolved during a state of exception. A dissolution that falls due during a state of exception takes place within five days after it ends. (4) Within five days of dissolution, the National Election Commission sets and publishes the date of the general election. Polling takes place between forty-five and sixty days after dissolution.
 
 ### Drafting instructions
 
@@ -68,9 +68,9 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline_used: partial
 durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
-references_articles: [91]
-referenced_by_articles: [44, 50, 54]
-status: draft-v4
+references_articles: []
+referenced_by_articles: []
+status: draft-v5
 ---
 ```
 

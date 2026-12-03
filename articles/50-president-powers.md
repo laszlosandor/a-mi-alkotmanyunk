@@ -26,24 +26,24 @@ primary_sources:
     why: "the enumerated powers of the President of the Republic"
 hungarian_baseline_used: full
 durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
-references_articles: [42, 45, 47, 51]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 50 — Powers and duties of the President
 
 (1) The President of the Republic:
 
-(a) promulgates laws, and may return or refer them, as provided in Article 42;
+(a) promulgates laws, and may return them to the National Assembly or refer them
+to the Constitutional Court;
 
-(b) represents Hungary in international relations and concludes treaties, as
-provided in Article 45;
+(b) represents Hungary in international relations and concludes international
+treaties;
 
 (c) accredits and receives diplomatic representatives;
 
-(d) dissolves the National Assembly in the cases set out in this Constitution,
-as provided in Article 47;
+(d) dissolves the National Assembly in the cases set out in this Constitution;
 
 (e) convenes the National Assembly in extraordinary session;
 
@@ -53,5 +53,3 @@ law;
 (g) awards state honours; and
 
 (h) exercises the further powers conferred by this Constitution.
-
-(2) The acts of the President require countersignature as provided in Article 51.

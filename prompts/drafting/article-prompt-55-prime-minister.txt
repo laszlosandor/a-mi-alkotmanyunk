@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 55: The Prime Minister** of the proposed Hungarian constitution.
 
-This article belongs to Part VII — The Government. Current file status: **draft-v3**
+This article belongs to Part VII — The Government. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The Prime Minister directs the work of the Government and bears political responsibility for its policy. The Prime Minister appoints and dismisses Ministers and may propose changes in the structure of ministries. Ministers take office on appointment or a later date specified in the appointment. They may take their oath before the President of the Republic.
+> The Prime Minister directs the work of the Government, determines the general guidelines of its policy, and answers for it to the National Assembly. The Prime Minister appoints and dismisses the Ministers. A Minister takes office upon appointment, or on a later date specified in the appointment, and may take an oath before the President of the Republic.
 
 ### Drafting instructions
 
@@ -80,7 +80,7 @@ hungarian_baseline_used: partial
 durability: Richtlinienkompetenz uncoded; first-pass-recommended formulation (topic 06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

@@ -32,11 +32,11 @@ primary_sources:
     why: "if the budget is not adopted by its first day, financing continues temporarily under the previous budget"
 hungarian_baseline_used: full
 durability: special budget process 92% EUw (topics 05/13)
-references_articles: [47]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v5
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v6
 ---
 
 ## 44. cikk — Az állami költségvetés elfogadása
@@ -49,5 +49,5 @@ költségvetést, az új költségvetés elfogadásáig a kiadásokat az előző
 költségvetés alapján, havonta időarányosan teljesítik.
 
 (3) Ha az Országgyűlés a költségvetési év kezdetétől számított három hónapon
-belül nem fogadja el az állami költségvetést, a köztársasági elnök a 47. cikk
-keretei között feloszlatja az Országgyűlést.
+belül nem fogadja el az állami költségvetést, a köztársasági elnök feloszlatja
+az Országgyűlést.

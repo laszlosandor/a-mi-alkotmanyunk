@@ -29,11 +29,11 @@ primary_sources:
     why: "the Congress may not be dissolved while a state of alarm, emergency or siege is in force"
 hungarian_baseline_used: partial
 durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
-references_articles: [91]
-referenced_by_articles: [44, 50, 54]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v4
+references_articles: []
+referenced_by_articles: []
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v5
 ---
 
 ## 47. cikk — A feloszlatás és a megbízatás megszűnése
@@ -50,5 +50,4 @@ megszűnését követő öt napon belül rendeli el.
 
 (4) A Nemzeti Választási Bizottság a feloszlatást követő öt napon belül
 kitűzi és közzéteszi az általános választás időpontját. A szavazást a
-feloszlatást követő negyvenötödik és hatvanadik nap között kell megtartani,
-a 91. cikk figyelembevételével.
+feloszlatást követő negyvenötödik és hatvanadik nap között kell megtartani.

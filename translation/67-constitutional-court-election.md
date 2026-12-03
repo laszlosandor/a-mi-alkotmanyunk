@@ -30,22 +30,22 @@ primary_sources:
     why: "judges elected by two-thirds of all the members; a term is extended by up to six months until a successor takes office"
 hungarian_baseline_used: partial
 durability: 9-year term is the EU norm (43% EUw; the 12-year shell was a 2011 HU innovation at 5%); the 2/3, staggering, and gate are uncoded load-bearing safeguards (topic 07)
-references_articles: [86]
-referenced_by_articles: [101]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v5
+references_articles: []
+referenced_by_articles: [86, 101]
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v6
 ---
 
 ## 67. cikk — Az alkotmánybírák megválasztása és megbízatási ideje
 
-(1) Az alkotmánybírákat az Országgyűlés választja, az összes képviselő
-kétharmadának szavazatával, a 86. cikk szerint.
+(1) Az alkotmánybírákat az Országgyűlés választja meg, az összes képviselő
+kétharmadának szavazatával.
 
-(2) Az egyes alkotmánybírói helyekre jelölőtestület állít jelölteket. A testület
-tagjainak többségét a bírák maguk közül választják. Az Országgyűlés csak a
-testület által az adott helyre jelölt személyt választhatja meg. A jelölési
-eljárást törvény határozza meg.
+(2) Az egyes alkotmánybírói helyekre olyan jelölőtestület állít jelölteket,
+amelynek többségét a bírák maguk közül választják; az Országgyűlés csak az adott
+helyre jelölt személyek közül választhat. A jelölési eljárást törvény határozza
+meg.
 
 (3) Az alkotmánybíró nem választható újra. Az alkotmánybírói helyhez tartozó
 rendes megbízatási idő kilenc év. Az időközben megválasztott alkotmánybíró a

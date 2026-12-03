@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 89: Powers during a state of exception** of the proposed Hungarian constitution.
 
-This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v4**
+This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -31,7 +31,6 @@ This article belongs to Part XIV — National Defence and Emergency Powers. Curr
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
     - `articles/24-*.md` (Article 24)
-    - `articles/88-*.md` (Article 88)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -46,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> During a state of exception declared under Article 88, the Government may take only measures authorized by the cardinal Act, necessary to address its cause and proportionate to its gravity. The Article 24(3) protected rights may not be suspended or their ordinary safeguards relaxed. The National Assembly continues to sit and cannot be dissolved. The Constitutional Court retains review under Article 90.
+> During a state of exception, the Government may take only measures authorized by the cardinal Act governing states of exception, necessary to address the emergency and proportionate to the danger. The Article 24(3) protected rights may not be suspended or their ordinary safeguards relaxed. The National Assembly continues to sit and convenes without delay if not in session.
 
 ### Drafting instructions
 
@@ -67,9 +66,9 @@ primary_sources:
     why: parliament continues in session; no dissolution
 hungarian_baseline_used: partial
 durability: EMRIGHTS 69% EUw; removes HU's EMOTHER_3 (0% EU) and EMOTHER_4 (contracting) residues (topic 10)
-references_articles: [24, 88]
-referenced_by_articles: [24, 43]
-status: draft-v4
+references_articles: [24]
+referenced_by_articles: [43]
+status: draft-v5
 ---
 ```
 

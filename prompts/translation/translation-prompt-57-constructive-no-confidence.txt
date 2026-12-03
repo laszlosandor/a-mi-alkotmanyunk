@@ -12,12 +12,12 @@ Translate **Article 57 (Constructive vote of no confidence)** into Hungarian, pr
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 57")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v3)
+5. The English original, embedded below (status: draft-v4)
 
 ### Output
 
 `translation/57-constructive-no-confidence.md` — frontmatter copied from the original plus
-`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v4` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-57): translate Constructive vote of no confidence`.
 
@@ -113,9 +113,9 @@ primary_sources:
     why: "the Chancellor's motion for a vote of confidence"
 hungarian_baseline_used: full
 durability: no-confidence ground 80% EUw; the constructive variant uncoded — DE Art 67 track record governs (topics 04/06)
-references_articles: [54]
-referenced_by_articles: [54]
-status: draft-v3
+references_articles: []
+referenced_by_articles: []
+status: draft-v4
 ---
 
 ## Article 57 — Constructive vote of no confidence
@@ -134,5 +134,5 @@ The Speaker holds it within seven days, with at least forty-eight hours' notice.
 Confidence requires a majority of all the members.
 
 (4) Upon refusal of confidence, the Government continues as a caretaker and
-government formation begins under Article 54.
+government formation begins.
 ````

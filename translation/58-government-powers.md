@@ -29,11 +29,11 @@ primary_sources:
     why: "regulations must conform to the Constitution and to laws"
 hungarian_baseline_used: full
 durability: coded government regulation Defensible minority (38% EUw, HU's own coding) (topic 06)
-references_articles: [87, 88]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 58. cikk — A Kormány hatáskörei és feladatai
@@ -41,8 +41,8 @@ translation_status: hu-v3
 (1) A Kormány irányítja a bel- és külpolitikát, valamint a közigazgatást, és
 gondoskodik a törvények végrehajtásáról.
 
-(2) A Kormány irányítja a fegyveres erőket, a 87. és a 88. cikk keretei
-között.
+(2) A Kormány az Alkotmány és a törvények keretei között irányítja a fegyveres
+erőket.
 
 (3) A Kormány a törvények végrehajtására rendeletet alkot. Ha a rendelet
 személyekre kötelezettséget állapít meg vagy jogukat korlátozza, törvényi

@@ -29,9 +29,9 @@ primary_sources:
     why: "the Constitutional Court pronounces on suits against the President for contravention of the Constitution"
 hungarian_baseline_used: partial
 durability: CC-tried removal matches the durable EU-republic model cell-for-cell (zero peer removals, net +10) (topic 06)
-references_articles: [49]
-referenced_by_articles: [49]
-status: draft-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
 ---
 
 ## Article 52 — Removal and incapacity of the President
@@ -53,7 +53,7 @@ Speaker, or one-fifth of all the members of the National Assembly.
 
 (5) The Court decides within five days, hearing the President where possible
 and obtaining independent medical evidence where health is in question.
-It may order interim replacement under Article 49 pending its decision.
+It may order interim replacement pending its decision.
 Disagreement with the President's political or constitutional judgment does not
 establish incapacity.
 

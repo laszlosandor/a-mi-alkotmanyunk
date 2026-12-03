@@ -39,7 +39,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: INTORGS 96% EUw (sole EU non-adopter Malta); the article's substance is CCP-invisible — no EU variable exists (topic 12)
 references_articles: []
-referenced_by_articles: [43, 45, 93]
+referenced_by_articles: [43, 93]
 status: draft-v1
 ---
 

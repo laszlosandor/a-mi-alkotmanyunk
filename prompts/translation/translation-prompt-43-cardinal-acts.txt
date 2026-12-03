@@ -114,7 +114,7 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: SPECLEG_1 29% EUw durable (net +26, zero removals); the closed list itself uncodeable — rests on the Hungarian abuse record (topics 04/05)
 references_articles: [38, 41, 69, 76, 81, 85, 86, 88, 89, 90, 91, 94]
-referenced_by_articles: [38, 42, 96]
+referenced_by_articles: [96]
 status: draft-v1
 ---
 

@@ -32,9 +32,9 @@ primary_sources:
     why: "if the budget is not adopted by its first day, financing continues temporarily under the previous budget"
 hungarian_baseline_used: full
 durability: special budget process 92% EUw (topics 05/13)
-references_articles: [47]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 44 — Adoption of the state budget
@@ -47,5 +47,4 @@ expenditure continues on the basis of the previous budget. That expenditure is
 scaled to each month, until a new budget is adopted.
 
 (3) If the state budget is not adopted within three months of the start of the
-financial year, the President of the Republic dissolves the National Assembly,
-subject to Article 47.
+financial year, the President of the Republic dissolves the National Assembly.

@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 57: Constructive vote of no confidence** of the proposed Hungarian constitution.
 
-This article belongs to Part VII — The Government. Current file status: **draft-v3**
+This article belongs to Part VII — The Government. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part VII — The Government. Current file status: **draf
     - `research/topics/the-legislature-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/54-*.md` (Article 54)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -49,7 +49,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) The National Assembly may express no confidence in the Prime Minister only by electing a successor, by a majority of all its members. On that election, the previous Prime Minister's mandate ends and the successor takes office. (2) A motion of no confidence names a candidate for successor, and requires the support of at least one-fifth of all the members of the National Assembly. The Speaker holds the vote no earlier than forty-eight hours and no later than seven days after filing. (3) The Prime Minister may ask the National Assembly for a vote of confidence. The Speaker holds it within seven days, with at least forty- eight hours' notice. Confidence requires a majority of all the members. (4) Upon refusal of confidence, the Government continues as a caretaker and government formation begins under Article 54.
+> (1) The National Assembly may express no confidence in the Prime Minister only by electing a successor, by a majority of all its members. On that election, the previous Prime Minister's mandate ends and the successor takes office. (2) A motion of no confidence names a candidate for successor, and requires the support of at least one-fifth of all the members of the National Assembly. The Speaker holds the vote no earlier than forty-eight hours and no later than seven days after filing. (3) The Prime Minister may ask the National Assembly for a vote of confidence. The Speaker holds it within seven days, with at least forty- eight hours' notice. Confidence requires a majority of all the members. (4) Upon refusal of confidence, the Government continues as a caretaker and government formation begins.
 
 ### Drafting instructions
 
@@ -73,9 +73,9 @@ primary_sources:
     why: widely-spreading-and-durable adoption of the constructive mechanism
 hungarian_baseline_used: full
 durability: no-confidence ground 80% EUw; the constructive variant uncoded — DE Art 67 track record governs (topics 04/06)
-references_articles: [54]
-referenced_by_articles: [54]
-status: draft-v3
+references_articles: []
+referenced_by_articles: []
+status: draft-v4
 ---
 ```
 

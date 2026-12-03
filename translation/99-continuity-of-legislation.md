@@ -21,7 +21,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: continuity-of-law near-universal in function; uncoded (topic 15)
 references_articles: []
-referenced_by_articles: [69]
+referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
 translation_status: hu-v4

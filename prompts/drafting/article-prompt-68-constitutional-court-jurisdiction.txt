@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 68: Jurisdiction of the Constitutional Court** of the proposed Hungarian constitution.
 
-This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v3**
+This article belongs to Part IX — The Constitutional Court. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part IX — The Constitutional Court. Current file statu
     - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/69-*.md` (Article 69)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -75,9 +75,9 @@ primary_sources:
     why: ratification waits for judgment and for removal of any constitutional conflict
 hungarian_baseline_used: full
 durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
-references_articles: [69]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

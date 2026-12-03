@@ -23,9 +23,9 @@ primary_sources:
     why: "the Seimas decides whether to hold a regular election or to extend terms in time of war"
 hungarian_baseline_used: partial
 durability: "Election postponement and recovery periods are uncoded design choices; the Polish recovery model is narrowed by necessity, territorial scope, review and a latest voting date (topic 10)."
-references_articles: [88]
-referenced_by_articles: [38, 43, 47]
-status: draft-v5
+references_articles: []
+referenced_by_articles: [43]
+status: draft-v6
 ---
 
 ## Article 91 — Termination of states of exception
@@ -34,8 +34,8 @@ status: draft-v5
 the decision of the National Assembly, or when the conditions justifying it
 cease.
 
-(2) A state of exception may be prolonged only by a new declaration of the
-National Assembly under Article 88(2).
+(2) A state of exception may be prolonged only by a new decision of the National
+Assembly adopted by a majority of two-thirds of all its members.
 
 (3) A state of exception does not by itself postpone an election or a
 referendum. The National Assembly may postpone a vote that cannot be free and

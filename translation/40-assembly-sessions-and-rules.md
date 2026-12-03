@@ -27,10 +27,10 @@ primary_sources:
 hungarian_baseline_used: full
 durability: PUBMEET 84% EUw adopted at triage; sessions/quorum Mainstream (topic 05)
 references_articles: []
-referenced_by_articles: [38, 49]
+referenced_by_articles: []
 status: draft-v6
 translated_from: draft-v6
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 40. cikk — Az ülésezés, a határozatképesség és a házszabály
@@ -54,13 +54,12 @@ kivéve, ha az Alkotmány vagy sarkalatos törvény nagyobb többséget
 kíván meg.
 
 (6) A köztársasági elnök az általános választást követő harminc napon belülre
-összehívja az alakuló ülést. Ha korábbi ülés összehívására nem kerül sor,
-az Országgyűlés a szavazást követő harmincadik napon külön összehívás nélkül
-összeül. Elnökének megválasztásáig a jelenlévő legidősebb képviselő vezeti
-az ülést.
+összehívja az alakuló ülést. Ha korábbi időpontra nem hívják össze, az
+Országgyűlés a szavazást követő harmincadik napon külön összehívás nélkül is
+összeül. Elnökének megválasztásáig a jelen lévő legidősebb képviselő vezeti az
+ülést.
 
-(7) Az Országgyűlés tagjai közül megválasztja elnökét és alelnökeit.
-A házszabály előre meghatározza, milyen sorrendben helyettesítik az
-alelnökök a feladatát ellátni nem tudó elnököt. E helyettesítési rend
-akkor is alkalmazandó, ha az elnök alkotmányos határidőre nem teljesíti
-valamely kötelezettségét.
+(7) Az Országgyűlés tagjai közül megválasztja elnökét és alelnökeit. A
+házszabály előre meghatározza, milyen sorrendben helyettesítik az alelnökök a
+feladatát ellátni nem tudó elnököt. E helyettesítési rend akkor is irányadó, ha
+az elnök alkotmányos határidőre nem teljesíti valamely kötelezettségét.

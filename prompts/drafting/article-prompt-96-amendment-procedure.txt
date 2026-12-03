@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 96: Initiative and procedure for amendment** of the proposed Hungarian constitution.
 
-This article belongs to Part XVI — Amendment of the Constitution. Current file status: **draft-v4**
+This article belongs to Part XVI — Amendment of the Constitution. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -33,7 +33,6 @@ This article belongs to Part XVI — Amendment of the Constitution. Current file
     - `articles/38-*.md` (Article 38)
     - `articles/42-*.md` (Article 42)
     - `articles/43-*.md` (Article 43)
-    - `articles/88-*.md` (Article 88)
     - `articles/97-*.md` (Article 97)
 
 ### Primary source constitutions (per SKELETON.md)
@@ -50,7 +49,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> (1) An amendment to this Constitution may be initiated by the President of the Republic, by the Government, or by one-fifth of the members of the National Assembly. (2) An amendment requires adoption by a majority of two-thirds of all the members of the National Assembly, in two readings separated by at least sixty days. (3) An amendment is also submitted to a national referendum where it affects the provisions enumerated in Article 97, other than to extend their protection. The same applies to an amendment of this Article or of Article 38, and to an amendment that extends the matters reserved to a cardinal Act under Article 43. (4) An amendment requiring a referendum is adopted only if it is approved by a majority of the valid votes and by at least one-third of all registered voters. (5) No amendment may be initiated or adopted during a state of exception declared under Article 88. (6) An adopted amendment is transmitted and promulgated under Article 42. Where a referendum is required, the transmission period starts upon publication of the final referendum result establishing approval under paragraph (4). Otherwise it starts upon adoption in the second reading. (7) The President may not return an amendment to the National Assembly, but may refer it to the Constitutional Court. The deadlines and the Speaker's duty under Article 42 apply. Review concerns compliance with the constitutional procedure for amendment and with Article 97. (8) An amendment found to breach those requirements may not be promulgated. Any corrected proposal shall repeat the procedure in this Article, including the referendum where required.
+> (1) An amendment to this Constitution may be initiated by the President of the Republic, by the Government, or by one-fifth of the members of the National Assembly. (2) An amendment requires adoption by a majority of two-thirds of all the members of the National Assembly, in two readings separated by at least sixty days. (3) An amendment is also submitted to a national referendum where it affects the provisions enumerated in Article 97, other than to extend their protection. The same applies to an amendment of this Article or of Article 38, and to an amendment that extends the matters reserved to a cardinal Act under Article 43. (4) An amendment requiring a referendum is adopted only if it is approved by a majority of the valid votes and by at least one-third of all registered voters. (5) No amendment may be initiated or adopted during a state of exception. (6) An adopted amendment is transmitted and promulgated under Article 42. Where a referendum is required, the transmission period starts upon publication of the final referendum result establishing approval under paragraph (4). Otherwise it starts upon adoption in the second reading. (7) The President may not return an amendment to the National Assembly, but may refer it to the Constitutional Court. The deadlines for transmission and promulgation and the Speaker's duty to promulgate also apply. Review concerns compliance with the constitutional procedure for amendment and with Article 97. (8) An amendment found to breach those requirements may not be promulgated. Any corrected proposal shall repeat the procedure in this Article, including the referendum where required.
 
 ### Drafting instructions
 
@@ -74,9 +73,9 @@ primary_sources:
     why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 hungarian_baseline_used: partial
 durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
-references_articles: [38, 42, 43, 88, 97]
+references_articles: [38, 42, 43, 97]
 referenced_by_articles: [69]
-status: draft-v4
+status: draft-v5
 ---
 ```
 

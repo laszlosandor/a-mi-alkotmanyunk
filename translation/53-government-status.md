@@ -40,9 +40,9 @@ hungarian_baseline_used: full
 durability: dual-executive parliamentary structure 92% EUw (topics 04/06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 53. cikk — A Kormány jogállása és összetétele
@@ -52,6 +52,3 @@ végrehajtó feladatot, amelyet az Alkotmány vagy törvény nem utal más szerv
 hatáskörébe.
 
 (2) A Kormány a miniszterelnökből és a miniszterekből áll.
-
-(3) A Kormányt a miniszterelnök vezeti; a minisztériumokat a miniszterek
-vezetik.

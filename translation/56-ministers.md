@@ -28,16 +28,15 @@ hungarian_baseline_used: full
 durability: cabinet 100% EUw; collective responsibility 89% EUw (topic 06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
-translated_from: draft-v1
-translation_status: hu-v2
+status: draft-v2
+translated_from: draft-v2
+translation_status: hu-v3
 ---
 
 ## 56. cikk — A miniszterek és a minisztériumok
 
-(1) A minisztériumokat a miniszterek vezetik.
+(1) A Kormány politikájának általános keretei között a miniszterek önállóan
+vezetik minisztériumukat vagy látják el a rájuk bízott feladatkört, és felelnek
+érte az Országgyűlésnek.
 
-(2) Minden miniszter felelős a feladatkörébe tartozó ügyekért, és
-felelősséggel tartozik az Országgyűlésnek.
-
-(3) A minisztériumok rendjét törvény határozza meg.
+(2) A minisztériumok felsorolását törvény állapítja meg.

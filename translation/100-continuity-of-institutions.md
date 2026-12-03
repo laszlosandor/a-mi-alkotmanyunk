@@ -18,19 +18,24 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 100. cikk — Az intézmények és a tisztségviselők folytonossága
 
-(1) A korábbi jog alapján megválasztott vagy kinevezett tisztségviselők hivatalukban maradnak megbízatási idejük lejártáig. A megbízatás korábbi megszűnésének alkotmányos szabályai továbbra is alkalmazandók, ideértve a feloszlatást, a bizalom elvesztését, a lemondást, a jogszerű elmozdítást, az akadályoztatást és a halált. Az utód megválasztása vagy kinevezése önmagában nem szünteti meg a védett, határozott idejű megbízatást.
+(1) A korábbi jog alapján megválasztott vagy kinevezett tisztségviselők
+hivatalukban maradnak megbízatási idejük lejártáig. A megbízatás korábbi
+megszűnésének alkotmányos szabályai továbbra is irányadók, ideértve a
+feloszlatást, a bizalom elvesztését, a lemondást, a jogszerű elmozdítást, az
+akadályoztatást és a halált. Az utód megválasztása vagy kinevezése önmagában nem
+szünteti meg a védett, határozott idejű megbízatást.
 
 (2) Az intézményi átszervezés önmagában nem szünteti meg a védett megbízatást.
 Az átmeneti szabályok megőrzik az érintett feladatok ellátásának függetlenségét
 és folytonosságát.
 
 (3) A megbízatási idő lejárta után az Alkotmánynak a folytonosságra és az
-utódlásra vonatkozó szabályai alkalmazandók.
+utódlásra vonatkozó szabályai irányadók.
 
 (4) Az Alkotmány hatálybalépése után minden választásra és kinevezésre az
 Alkotmány szerinti eljárásokat kell alkalmazni.

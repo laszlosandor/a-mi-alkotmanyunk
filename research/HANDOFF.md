@@ -1,6 +1,6 @@
 # HANDOFF
 
-Current state and next actions, updated **2026-11-30**. Historical records live
+Current state and next actions, updated **2026-12-02**. Historical records live
 in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS.md).
 
 ## Release state
@@ -134,6 +134,13 @@ Articles 10, 25 and 42 implement the three approved amendments. The [scenario re
 ## November 30 discussion questions
 
 The public questions now ask how to evaluate a training programme using linked data and how young people hear about opportunities outside their families. Articles 12, 46 and 83 already cover safeguarded research and public evaluation. Portugal and Switzerland offer different precedents for supporting voluntary youth activities. [Evidence and peer provisions](reviews/evaluation-and-social-capital-2026-11-30.md)
+
+## December 2 native Hungarian polish, cross-reference pruning, and mobile header refresh
+
+- Relaxed rigid word/clause caps and the blanket ban on *szükséges* in `STYLE-HU.md` and `STYLE.md`, endorsing Hungarian-first prose polishing reconciled back to English.
+- Broadened Articles 46(3) and 83(1) (`kiértékelés`) to cover laws, public policies, and public programmes—including both raising public revenue and using public funds.
+- Deduplicated Articles 53/55/56 (ministers/ministries), 6/33, 7/21/24, 47/89, and 50/51, and pruned foreshadowing cross-references across 27 articles (leaving 9 units with numbered outbound references, mostly closed lists in 24, 43, 86, and 101).
+- Refreshed the mobile iOS topbar/button alignment (`Base.astro`, `global.css`), unified `tartalom/vitakerdesek.md` around concise peer-text alternatives (downsizing the digital-twins and social-mobility notes), and linked peer mentions across `tartalom/`, `README.md`, and the private Qubit suite. All 11 mechanical consistency layers, `bilingual-revisions.json`, and `alignment.json` are synchronized.
 
 ## Next actions
 

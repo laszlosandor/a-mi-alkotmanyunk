@@ -28,7 +28,7 @@ hungarian_baseline_used: full
 durability: descent + naturalization Mainstream; stripping-clause discard EU-law-compelled; non-expulsion 23% EUw durable (topics 02/16)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 33 — Acquisition and loss of citizenship
@@ -36,7 +36,7 @@ status: draft-v2
 (1) Hungarian citizenship is acquired primarily by descent. Naturalization is
 available under conditions set out in law.
 
-(2) No Hungarian citizen may be deprived of citizenship arbitrarily. A citizen by
-birth may not be deprived of citizenship without their consent.
+(2) A Hungarian citizen by birth may not be deprived of citizenship without their
+consent.
 
 (3) No Hungarian citizen may be expelled from the territory of Hungary.

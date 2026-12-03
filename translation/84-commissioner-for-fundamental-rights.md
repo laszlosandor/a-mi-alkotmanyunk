@@ -35,11 +35,11 @@ primary_sources:
     why: "the Commissioner is elected by two-thirds of the members for six years"
 hungarian_baseline_used: full
 durability: OMBUDS 55% EUw (a floor), net +38, zero genuine peer repeals (topic 14)
-references_articles: [86]
-referenced_by_articles: []
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v5
+references_articles: []
+referenced_by_articles: [86]
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v6
 ---
 
 ## 84. cikk — Az alapvető jogok biztosa
@@ -48,9 +48,8 @@ translation_status: hu-v5
 kivizsgálja a közhatalmi szervekkel szembeni panaszokat. A biztoshoz bárki
 fordulhat.
 
-(2) A biztost az Országgyűlés az összes képviselő kétharmadának szavazatával,
-a 86. cikk szerint választja meg. Megbízatása hat évre szól, és nem újítható
-meg.
+(2) A biztost az Országgyűlés az összes képviselő kétharmadának szavazatával
+választja meg. Megbízatása hat évre szól, és nem újítható meg.
 
 (3) A biztos megbízatása gyakorlásában független, és évente beszámol az
 Országgyűlésnek.

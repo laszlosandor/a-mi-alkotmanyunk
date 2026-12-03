@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 91: Termination of states of exception** of the proposed Hungarian constitution.
 
-This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v5**
+This article belongs to Part XIV — National Defence and Emergency Powers. Current file status: **draft-v6**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part XIV — National Defence and Emergency Powers. Curr
     - `research/topics/emergency-powers-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/88-*.md` (Article 88)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -46,7 +46,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> (1) A state of exception terminates upon the expiry of its declared term, upon the decision of the National Assembly, or when the conditions justifying it cease. (2) A state of exception may be prolonged only by a new declaration of the National Assembly under Article 88(2). (3) A state of exception does not by itself postpone an election or a referendum. The National Assembly may postpone a vote that cannot be free and fair, by a majority of two-thirds of all its members. (4) A postponement is limited to the affected territory and ends as soon as its grounds cease. The Constitutional Court reviews it within five days of its publication. (5) The postponed vote is held within one hundred and twenty days after the postponement ends. Terms of office are extended only until the successors take office. (6) Measures taken during a state of exception cease to have effect on its termination, unless specifically continued by law. Such a law remains subject to the ordinary constitutional limits.
+> (1) A state of exception terminates upon the expiry of its declared term, upon the decision of the National Assembly, or when the conditions justifying it cease. (2) A state of exception may be prolonged only by a new decision of the National Assembly adopted by a majority of two-thirds of all its members. (3) A state of exception does not by itself postpone an election or a referendum. The National Assembly may postpone a vote that cannot be free and fair, by a majority of two-thirds of all its members. (4) A postponement is limited to the affected territory and ends as soon as its grounds cease. The Constitutional Court reviews it within five days of its publication. (5) The postponed vote is held within one hundred and twenty days after the postponement ends. Terms of office are extended only until the successors take office. (6) Measures taken during a state of exception cease to have effect on its termination, unless specifically continued by law. Such a law remains subject to the ordinary constitutional limits.
 
 ### Drafting instructions
 
@@ -70,9 +70,9 @@ primary_sources:
     why: Post-emergency electoral recovery and local territorial exception; conditional postponement and the latest voting date are adaptations
 hungarian_baseline_used: partial
 durability: "Election postponement and recovery periods are uncoded design choices; the Polish recovery model is narrowed by necessity, territorial scope, review and a latest voting date (topic 10)."
-references_articles: [88]
-referenced_by_articles: [38, 43, 47]
-status: draft-v5
+references_articles: []
+referenced_by_articles: [43]
+status: draft-v6
 ---
 ```
 

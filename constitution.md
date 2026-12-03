@@ -136,9 +136,6 @@ tongue. These nationalities may establish local and national self-governments.
 
 (2) All fundamental rights set out in this Constitution flow from human dignity.
 
-(3) Human dignity may not be restricted. It may not be suspended or limited,
-even during a state of exception.
-
 
 ### Article 8 — Equality before the law and non-discrimination
 
@@ -162,9 +159,8 @@ punishment.
 
 (3) The death penalty is prohibited.
 
-(4) The protection against arbitrary deprivation of life and the prohibitions
-in paragraphs (2) and (3) apply in all circumstances. Physical and mental
-integrity may be limited only as provided in Article 24.
+(4) The prohibition on arbitrary deprivation of life and the prohibitions in
+paragraphs (2) and (3) apply without limitation in all circumstances.
 
 
 ### Article 10 — Personal liberty and security
@@ -232,9 +228,9 @@ rights, and operate freely under law.
 (4) Every person has the right to conscientious objection. Law sets the conditions
 for exercising this right.
 
-(5) The freedom to manifest a religion or belief may be limited only as provided in
-Article 24. The freedom of thought, conscience, and religion itself may not be
-suspended or limited, even during a state of exception.
+(5) Except for statutory limits on manifesting a religion or belief, freedom of
+thought, conscience, and religion may not be suspended or limited, even during a
+state of exception.
 
 
 ### Article 14 — Freedom of expression and freedom of the media
@@ -296,10 +292,7 @@ choose their place of residence.
 (2) Every person has the right to leave Hungary.
 
 (3) Every Hungarian citizen has the right to enter and return to Hungary.
-No citizen may be deprived of this right.
-
-(4) The rights in paragraphs (1) and (2) may be limited only as provided in
-Article 24.
+No citizen may be deprived of this right under any circumstances.
 
 
 ### Article 18 — Right to property
@@ -369,9 +362,6 @@ according to law.
 (4) No person may be tried or punished again for an offence of which they have
 already been finally acquitted or convicted according to law.
 
-(5) The principle of legality in criminal matters may not be suspended or limited,
-even during a state of exception.
-
 
 ### Article 22 — Political rights of citizens
 
@@ -403,18 +393,17 @@ authority, as set out in law.
 
 ### Article 24 — General provisions on rights and their limitation
 
-(1) A fundamental right may be limited only by law. A limit may serve only the
-rights of others, national security, public safety and order, public health, the
-environment, or another value protected by this Constitution. A limitation is
-permitted only where it is necessary to achieve that aim and proportionate to
-it. A law limiting a fundamental right shall apply generally and not to a single
-case.
+(1) A fundamental right may be limited only by a law of general application, not
+directed to a single case, in order to protect the rights of others, national
+security, public safety and order, public health, the environment, or another
+value protected by this Constitution, and only to the extent necessary and
+proportionate to that aim.
 
 (2) The essential content of a fundamental right may not be restricted.
 
-(3) Even during a state of exception under Articles 88 and 89, the following
-rights and principles may not be suspended, and their ordinary constitutional
-safeguards may not be relaxed:
+(3) Even during a state of exception, the following rights and principles may
+not be suspended, and their ordinary constitutional safeguards may not be
+relaxed:
 
 (a) human dignity (Article 7);
 
@@ -576,8 +565,8 @@ biodiversity, and the cultural heritage for present and future generations.
 (1) Hungarian citizenship is acquired primarily by descent. Naturalization is
 available under conditions set out in law.
 
-(2) No Hungarian citizen may be deprived of citizenship arbitrarily. A citizen by
-birth may not be deprived of citizenship without their consent.
+(2) A Hungarian citizen by birth may not be deprived of citizenship without their
+consent.
 
 (3) No Hungarian citizen may be expelled from the territory of Hungary.
 
@@ -599,8 +588,9 @@ Hungarian law.
 agreements binding on Hungary. Every application for asylum is examined
 individually.
 
-(2) No person may be returned to a country where they would face a real risk of
-persecution, or of treatment contrary to Article 9.
+(2) No person may be returned or expelled to a country where they would face a
+real risk of persecution, the death penalty, torture, or other inhuman or
+degrading treatment or punishment.
 
 
 ### Article 36 — Fundamental duties
@@ -630,19 +620,18 @@ to their conscience, and are not bound by any instruction.
 ### Article 38 — Election and term of the National Assembly
 
 (1) The members of the National Assembly are elected for a term of four years, by
-universal, equal, direct, and secret suffrage, in accordance with Article 75.
+universal, equal, direct, free, and secret suffrage.
 
 (2) The electoral system is proportional, or mixed with a proportional element.
-The detailed rules of election are set out in a cardinal Act (Article 43).
+The detailed rules of election are set out in a cardinal Act.
 
 (3) The participation of the nationalities living in Hungary in the work of the
 National Assembly is guaranteed, as set out in the cardinal Act.
 
-(4) The four-year period runs from the first sitting under Article 40. The
-regular general election takes place in the sixty days before its fourth
+(4) The four-year period runs from the first sitting of the National Assembly.
+The regular general election takes place in the sixty days before its fourth
 anniversary. The National Election Commission sets and publishes the polling
-date at least ninety days in advance. A postponement is permitted only under
-Article 91.
+date at least ninety days in advance.
 
 
 ### Article 39 — Status of members of the National Assembly
@@ -728,13 +717,12 @@ the members of the National Assembly.
 
 (c) a committee of the National Assembly; or
 
-(d) citizens, under the conditions set out in Article 78.
+(d) one hundred thousand registered voters.
 
-(2) Before voting on a bill or a substantive amendment, the National Assembly
-shall publish its text and allow a reasonable opportunity for public comment.
-It may shorten the period for comment only for urgent reasons it publishes
-before the vote. The National Assembly adopts laws. A cardinal Act is adopted
-as provided in Article 43.
+(2) The National Assembly adopts laws. Before voting on a bill or a substantive
+amendment, it publishes the text and allows a reasonable opportunity for public
+comment; it may shorten the period for comment only for urgent reasons it
+publishes before the vote.
 
 (3) Within five days of adoption, the Speaker of the National Assembly signs the
 law and transmits it to the President of the Republic.
@@ -804,8 +792,7 @@ expenditure continues on the basis of the previous budget. That expenditure is
 scaled to each month, until a new budget is adopted.
 
 (3) If the state budget is not adopted within three months of the start of the
-financial year, the President of the Republic dissolves the National Assembly,
-subject to Article 47.
+financial year, the President of the Republic dissolves the National Assembly.
 
 
 ### Article 45 — Ratification of international treaties
@@ -817,8 +804,7 @@ of other treaties.
 
 (2) The National Assembly’s prior approval is required before Hungary consents to
 be bound by a treaty affecting fundamental rights, committing public funds or
-concerning a matter reserved to legislation. A treaty transferring competences to
-the European Union is subject to Article 94.
+concerning a matter reserved to legislation.
 
 
 ### Article 46 — Oversight and accountability of the executive
@@ -829,9 +815,10 @@ the European Union is subject to Article 94.
 the Government and to its members, who shall reply within the time the rules of
 procedure set.
 
-(3) The National Assembly shall ensure that the effects of laws and of public
-spending are evaluated. The State Audit Office assists it, and the evaluations
-are public.
+(3) The National Assembly ensures that the effects of laws, public policies, and
+public programmes are evaluated, covering both how public revenue is raised and
+how public funds are used. The State Audit Office assists in this work, and the
+evaluations are public.
 
 (4) A standing committee of the National Assembly oversees all intelligence
 activities conducted on behalf of the State. The law defines the powers of the
@@ -853,7 +840,7 @@ days after it ends.
 
 (4) Within five days of dissolution, the National Election Commission sets and
 publishes the date of the general election. Polling takes place between
-forty-five and sixty days after dissolution, subject to Article 91.
+forty-five and sixty days after dissolution.
 
 
 ## Part VI — The President of the Republic
@@ -874,7 +861,7 @@ President is elected.
 (4) Before assuming office, the President takes the oath of office before the
 National Assembly. The text of the oath is set out in law.
 
-(5) The Speaker begins the election between sixty and thirty days before the
+(5) The Speaker sets the first ballot between sixty and thirty days before the
 President's term expires, or within fifteen days of an earlier vacancy.
 
 (6) A President elected before the preceding term expires assumes office when
@@ -886,36 +873,36 @@ office within seven days of election.
 
 (1) The President of the Republic may be re-elected once.
 
-(2) The five-year term begins on taking office under Article 48 and ends on its
-expiry. Delay in electing or swearing in a successor does not extend that term.
+(2) The five-year term begins on taking office and ends on its expiry. Delay in
+electing or swearing in a successor does not extend that term.
 
 (3) If the office falls vacant, the Speaker of the National Assembly exercises
 the President's functions until the successor takes office. The same applies
 after normal expiry if the successor has not yet taken office.
 
-(4) During incapacity or suspension determined under Article 52, the Speaker
-exercises the President's functions until that determination ends or a successor
-takes office.
+(4) During incapacity determined or suspension ordered by the Constitutional
+Court, the Speaker exercises the President's functions until that determination
+ends or a successor takes office.
 
 (5) While acting as President, the Speaker does not exercise parliamentary
-functions. The Deputy Speaker designated under Article 40 performs the Speaker's
-duties. If the Speaker is also unable to act as President, that Deputy Speaker
-acts as President and the next Deputy Speaker performs the Speaker's duties.
+functions. The predesignated Deputy Speaker performs the Speaker's duties. If
+the Speaker is also unable to act as President, that Deputy Speaker acts as
+President and the next Deputy Speaker performs the Speaker's duties.
 
 
 ### Article 50 — Powers and duties of the President
 
 (1) The President of the Republic:
 
-(a) promulgates laws, and may return or refer them, as provided in Article 42;
+(a) promulgates laws, and may return them to the National Assembly or refer them
+to the Constitutional Court;
 
-(b) represents Hungary in international relations and concludes treaties, as
-provided in Article 45;
+(b) represents Hungary in international relations and concludes international
+treaties;
 
 (c) accredits and receives diplomatic representatives;
 
-(d) dissolves the National Assembly in the cases set out in this Constitution,
-as provided in Article 47;
+(d) dissolves the National Assembly in the cases set out in this Constitution;
 
 (e) convenes the National Assembly in extraordinary session;
 
@@ -925,8 +912,6 @@ law;
 (g) awards state honours; and
 
 (h) exercises the further powers conferred by this Constitution.
-
-(2) The acts of the President require countersignature as provided in Article 51.
 
 
 ### Article 51 — Countersignature and accountability
@@ -972,7 +957,7 @@ Speaker, or one-fifth of all the members of the National Assembly.
 
 (5) The Court decides within five days, hearing the President where possible
 and obtaining independent medical evidence where health is in question.
-It may order interim replacement under Article 49 pending its decision.
+It may order interim replacement pending its decision.
 Disagreement with the President's political or constitutional judgment does not
 establish incapacity.
 
@@ -994,15 +979,13 @@ body.
 
 (2) The Government consists of the Prime Minister and the Ministers.
 
-(3) The Prime Minister heads the Government; the Ministers head the ministries.
-
 
 ### Article 54 — Formation of the Government
 
 (1) Government formation begins at the first sitting after a general election,
-upon another vacancy in the office of Prime Minister, or as required by
-Article 57. The President of the Republic proposes a candidate to the National
-Assembly within seven days.
+upon another vacancy in the office of Prime Minister, or when the National
+Assembly refuses confidence in the Prime Minister. The President of the Republic
+proposes a candidate to the National Assembly within seven days.
 
 (2) The Speaker holds a vote within seven days of nomination. A candidate is
 elected by a majority of all the members and takes office upon election.
@@ -1011,8 +994,7 @@ elected by a majority of all the members and takes office upon election.
 days. From then on, one-fifth of all the members may also nominate a candidate.
 
 (4) If no Prime Minister is elected within sixty days from the start of
-formation, the President dissolves the National Assembly within five days,
-subject to Article 47.
+formation, the President dissolves the National Assembly within five days.
 
 (5) The outgoing Government conducts only the ordinary affairs of administration
 until the new Prime Minister takes office. A law designates in advance the
@@ -1021,29 +1003,22 @@ Minister who acts when the Prime Minister cannot.
 
 ### Article 55 — The Prime Minister
 
-(1) The Prime Minister directs the work of the Government and bears political
-responsibility for its policy.
+(1) The Prime Minister directs the work of the Government, determines the
+general guidelines of its policy, and answers for it to the National Assembly.
 
-(2) The Prime Minister determines the general guidelines of the Government's
-policy. Within those guidelines, each Minister conducts the affairs of their
-ministry on their own responsibility.
+(2) The Prime Minister appoints and dismisses the Ministers.
 
-(3) The Prime Minister appoints and dismisses the Ministers, and may propose
-changes in the structure of the ministries.
-
-(4) Ministers take office on appointment or on a later date specified in the
-appointment. They may take the oath of office before the President of the
-Republic.
+(3) A Minister takes office upon appointment, or on a later date specified in
+the appointment, and may take an oath before the President of the Republic.
 
 
 ### Article 56 — Ministers and ministries
 
-(1) The Ministers head the ministries.
+(1) Within the general guidelines of the Government's policy, each Minister
+independently directs their ministry or assigned portfolio and answers for it to
+the National Assembly.
 
-(2) Each Minister is responsible for the affairs of their portfolio and is
-accountable to the National Assembly.
-
-(3) The structure of the ministries is set out in law.
+(2) The list of ministries is set out in law.
 
 
 ### Article 57 — Constructive vote of no confidence
@@ -1062,7 +1037,7 @@ The Speaker holds it within seven days, with at least forty-eight hours' notice.
 Confidence requires a majority of all the members.
 
 (4) Upon refusal of confidence, the Government continues as a caretaker and
-government formation begins under Article 54.
+government formation begins.
 
 
 ### Article 58 — Powers and duties of the Government
@@ -1070,7 +1045,8 @@ government formation begins under Article 54.
 (1) The Government directs domestic and foreign policy and the civil
 administration, and ensures that the laws are carried out.
 
-(2) The Government directs the armed forces, subject to Articles 87 and 88.
+(2) Within the limits of this Constitution and the laws, the Government directs
+the armed forces.
 
 (3) The Government issues regulations to carry out the laws. A regulation that
 imposes duties on persons or limits their rights requires an authorization by
@@ -1140,8 +1116,8 @@ the Judiciary.
 
 (2) The Council consists of judges elected by their peers and of further members
 elected by the National Assembly. The National Assembly elects them by a
-majority of two-thirds of all its members, as provided in Article 86. The judges
-elected by their peers form the majority of the Council.
+majority of two-thirds of all its members. The judges elected by their peers
+form the majority of the Council.
 
 (3) The Council appoints judges and decides on their assignment, promotion, and
 discipline.
@@ -1158,13 +1134,13 @@ by law.
 
 (2) The Prosecutor General heads the Public Prosecution Service.
 
-(3) The Prosecutor General is appointed on the nomination of the National Council
-of the Judiciary, subject to confirmation by the National Assembly.
+(3) The National Council of the Judiciary nominates the Prosecutor General, and
+the National Assembly confirms the appointment.
 
 (4) The term of the Prosecutor General is nine years and may not be renewed.
 
 (5) The Prosecutor General may be removed before the end of the term only on the
-grounds, and by the procedure, that Article 62(3) provides for judges.
+grounds and by the procedure applicable to judges.
 
 (6) The Public Prosecution Service exercises its functions subject only to the
 law.
@@ -1196,8 +1172,7 @@ procedure within the framework of law.
 ### Article 67 — Election and term of justices
 
 (1) The justices of the Constitutional Court are elected by the National
-Assembly by a majority of two-thirds of all its members, as provided in
-Article 86.
+Assembly by a majority of two-thirds of all its members.
 
 (2) The National Assembly elects each justice from among the candidates put
 forward, for that office, by a nominating body in which judges elected by their
@@ -1224,8 +1199,8 @@ dates.
 (b) the conformity of other legal acts of public authority with this
 Constitution and with the laws;
 
-(c) individual constitutional complaints, brought under Article 69 by persons
-whose fundamental rights have been violated;
+(c) individual constitutional complaints by persons whose fundamental rights
+have been violated;
 
 (d) disputes between organs of the State concerning their constitutional powers;
 
@@ -1252,7 +1227,7 @@ found by the Court persists.
 
 (3) One-fifth of all members of the National Assembly, the President of the Republic, the Government, or the Commissioner for Fundamental Rights may request review of a law. They may also challenge a constitutional amendment for failure to comply with Articles 96 and 97.
 
-(4) A court that considers a law unconstitutional shall seek a ruling from the Constitutional Court before deciding a case that depends on that law's validity. This duty does not limit a court's powers under Article 99 or European Union law.
+(4) A court that considers a law unconstitutional shall seek a ruling from the Constitutional Court before deciding a case that depends on that law's validity. This duty does not limit a court's powers regarding legislation adopted before this Constitution entered into force, or under European Union law.
 
 (5) The Constitutional Court may grant interim protection necessary to prevent serious and irreparable harm while proceedings are pending. Other courts retain their powers to grant interim protection.
 
@@ -1367,7 +1342,7 @@ constituencies. The Boundary Commission publishes each constituency’s populati
 per seat and explains deviations from the overall population per seat for that
 tier.
 
-(4) Changes to the electoral system under Article 38, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act.
+(4) Changes to the electoral system for the National Assembly, including constituency boundaries, apply only to elections held at least one year after their promulgation. If an earlier election is called, the previous rules apply to that election. Changes are adopted by cardinal Act.
 
 (5) The same one-year rule applies to changes in laws regulating local elections.
 
@@ -1457,18 +1432,18 @@ of the National Assembly.
 
 ### Article 83 — The State Audit Office
 
-(1) The State Audit Office is the National Assembly's highest authority for
-auditing public finances. It audits the execution of the state budget and the
-management of public funds and national assets. It examines whether publicly
-funded programmes achieve their aims and at what cost.
+(1) The State Audit Office is the National Assembly's supreme body for financial
+and economic audit. It audits the execution of the state budget and the
+management of public funds and national assets, and evaluates the effectiveness
+and costs of public programmes and fiscal measures.
 
 (2) The Office sets its audit priorities independently. Bodies subject to audit
 shall give it the information it needs to carry out its duties. It reports to
 the National Assembly and publishes its reports.
 
 (3) The president of the State Audit Office is elected by a majority of
-two-thirds of all the members of the National Assembly, as provided in
-Article 86. The president's term is nine years and may not be renewed.
+two-thirds of all the members of the National Assembly. The president's term is
+nine years and may not be renewed.
 
 (4) The president and auditors of the State Audit Office enjoy the independence
 of judges in the performance of their duties.
@@ -1484,8 +1459,7 @@ persons and investigates complaints against public authorities. Any person may
 apply to the Commissioner.
 
 (2) The Commissioner is elected by a majority of two-thirds of all the members
-of the National Assembly, as provided in Article 86. The term is six years and
-may not be renewed.
+of the National Assembly. The term is six years and may not be renewed.
 
 (3) The Commissioner is independent in the exercise of the mandate and reports
 annually to the National Assembly.
@@ -1519,13 +1493,14 @@ single political force can determine their decisions.
 (4) The rules in paragraphs (5) to (7) apply to the election by the National
 Assembly of:
 
-(a) the justices of the Constitutional Court;
+(a) the justices of the Constitutional Court (Article 67);
 
-(b) the members of the National Council of the Judiciary whom it elects;
+(b) the members of the National Council of the Judiciary whom it elects
+(Article 63);
 
-(c) the president of the State Audit Office; and
+(c) the president of the State Audit Office (Article 83); and
 
-(d) the Commissioner for Fundamental Rights.
+(d) the Commissioner for Fundamental Rights (Article 84).
 
 (5) The National Assembly may elect only a candidate proposed by a nominating
 body designated by law. Persons whom neither the National Assembly nor the
@@ -1583,15 +1558,16 @@ same grounds without that confirmation.
 ### Article 89 — Powers during a state of exception
 
 (1) During a state of exception, the Government may, on the basis of the
-cardinal Act provided for in Article 88, take the measures necessary to address
-the emergency. Each measure shall be proportionate to the danger it addresses.
+cardinal Act governing states of exception, take the measures necessary to
+address the emergency. Each measure shall be proportionate to the danger it
+addresses.
 
 (2) A measure may limit fundamental rights only as permitted by Article 24. The
 rights protected by Article 24(3) may not be suspended, and their ordinary
 constitutional safeguards may not be relaxed.
 
-(3) The National Assembly continues to sit during a state of exception. It may
-not be dissolved.
+(3) The National Assembly continues to sit during a state of exception; if it is
+not in session, it convenes without delay.
 
 
 ### Article 90 — Limitations and oversight during a state of exception
@@ -1621,8 +1597,8 @@ suspend the declaration or its effects pending judgment.
 the decision of the National Assembly, or when the conditions justifying it
 cease.
 
-(2) A state of exception may be prolonged only by a new declaration of the
-National Assembly under Article 88(2).
+(2) A state of exception may be prolonged only by a new decision of the National
+Assembly adopted by a majority of two-thirds of all its members.
 
 (3) A state of exception does not by itself postpone an election or a
 referendum. The National Assembly may postpone a vote that cannot be free and
@@ -1703,8 +1679,7 @@ Article 43.
 (4) An amendment requiring a referendum is adopted only if it is approved by a
 majority of the valid votes and by at least one-third of all registered voters.
 
-(5) No amendment may be initiated or adopted during a state of exception
-declared under Article 88.
+(5) No amendment may be initiated or adopted during a state of exception.
 
 (6) An adopted amendment is transmitted and promulgated under Article 42.
 Where a referendum is required, the transmission period starts upon publication
@@ -1712,9 +1687,9 @@ of the final referendum result establishing approval under paragraph (4).
 Otherwise it starts upon adoption in the second reading.
 
 (7) The President may not return an amendment to the National Assembly, but
-may refer it to the Constitutional Court. The deadlines and the Speaker's duty
-under Article 42 apply. Review concerns compliance with the constitutional
-procedure for amendment and with Article 97.
+may refer it to the Constitutional Court. The deadlines for transmission and
+promulgation and the Speaker's duty to promulgate also apply. Review concerns
+compliance with the constitutional procedure for amendment and with Article 97.
 
 (8) An amendment found to breach those requirements may not be promulgated.
 Any corrected proposal shall repeat the procedure in this Article, including

@@ -42,11 +42,11 @@ primary_sources:
     why: "amendment by two-thirds of the members; the Constitutional Court may review the procedure of an amendment"
 hungarian_baseline_used: partial
 durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
-references_articles: [38, 42, 43, 88, 97]
+references_articles: [38, 42, 43, 97]
 referenced_by_articles: [69]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v4
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v5
 ---
 
 ## 96. cikk — Az alkotmánymódosítás kezdeményezése és eljárása
@@ -68,21 +68,21 @@ tárgyköröket bővíti.
 azt az érvényes szavazatok többsége és egyben az összes választópolgár
 legalább egyharmada jóváhagyja.
 
-(5) A 88. cikk alapján kihirdetett különleges jogrend idején
-alkotmánymódosítás nem kezdeményezhető és nem fogadható el.
+(5) Különleges jogrend idején alkotmánymódosítás nem kezdeményezhető és nem
+fogadható el.
 
-(6) Az elfogadott módosítás megküldésére és kihirdetésére a 42. cikk
-vonatkozik. Ha népszavazás szükséges, a megküldési határidő a (4) bekezdés
-szerinti jóváhagyást megállapító végleges népszavazási eredmény
-közzétételével kezdődik. Egyébként a második olvasatban történő
-elfogadástól számítandó.
+(6) Az elfogadott módosítás megküldésére és kihirdetésére a 42. cikk irányadó.
+Ha népszavazás szükséges, a megküldési határidő a (4) bekezdés szerinti
+jóváhagyást megállapító végleges népszavazási eredmény közzétételével kezdődik,
+egyébként a második olvasatban történő elfogadással.
 
 (7) A köztársasági elnök a módosítást nem küldheti vissza az Országgyűlésnek,
-de megküldheti az Alkotmánybíróságnak. A 42. cikk szerinti határidők és az
-Országgyűlés elnökének kötelezettsége alkalmazandók. A vizsgálat az
-alkotmánymódosítás alkotmányos eljárásának és a 97. cikknek való megfelelésre
-terjed ki.
+de megküldheti az Alkotmánybíróságnak. Ebben az esetben is irányadók a
+megküldésre és a kihirdetésre megállapított határidők, valamint az Országgyűlés
+elnökének kihirdetési kötelezettsége. A vizsgálat az alkotmánymódosítás
+alkotmányos eljárásának és a 97. cikknek való megfelelésre terjed ki.
 
-(8) Az e követelményeket sértőnek talált módosítás nem hirdethető ki.
-Bármely javított javaslat esetén meg kell ismételni az e cikk szerinti
-eljárást, beleértve a népszavazást is, ha az szükséges.
+(8) Ha az Alkotmánybíróság megállapítja e követelmények megsértését, a
+módosítás nem hirdethető ki. A kijavított javaslat elfogadásához az e cikk
+szerinti eljárást – szükség esetén a népszavazással együtt – meg kell
+ismételni.

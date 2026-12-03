@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 45: Ratification of international treaties** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v4**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/eu-integration-and-international-law-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/94-*.md` (Article 94)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -50,7 +50,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The Government directs treaty negotiations. The President of the Republic represents Hungary in international relations and, on the Government’s proposal, concludes treaties requiring parliamentary approval. Law governs the conclusion of other treaties. The National Assembly’s prior approval is required before Hungary consents to be bound by a treaty affecting fundamental rights, committing public funds or concerning a matter reserved to legislation. A treaty transferring competences to the European Union is subject to Article 94.
+> The Government directs treaty negotiations. The President of the Republic represents Hungary in international relations and, on the Government’s proposal, concludes treaties requiring parliamentary approval. Law governs the conclusion of other treaties. The National Assembly’s prior approval is required before Hungary consents to be bound by a treaty affecting fundamental rights, committing public funds or concerning a matter reserved to legislation.
 
 ### Drafting instructions
 
@@ -77,9 +77,9 @@ primary_sources:
     why: the Government directs negotiations; the President normally gives consent to parliamentary treaties and the foreign minister to others
 hungarian_baseline_used: full
 durability: HEADFORN 83% / TREATINI_1 64% / TREATAP_4 70% EUw; one peer repeal (NL 2002) noted, below the bar (topics 05/12)
-references_articles: [94]
-referenced_by_articles: [50]
-status: draft-v4
+references_articles: []
+referenced_by_articles: []
+status: draft-v5
 ---
 ```
 

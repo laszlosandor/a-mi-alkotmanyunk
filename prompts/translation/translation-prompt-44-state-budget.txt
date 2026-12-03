@@ -12,12 +12,12 @@ Translate **Article 44 (Adoption of the state budget)** into Hungarian, producin
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 44")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v3)
+5. The English original, embedded below (status: draft-v4)
 
 ### Output
 
 `translation/44-state-budget.md` — frontmatter copied from the original plus
-`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v4` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-44): translate Adoption of the state budget`.
 
@@ -119,9 +119,9 @@ primary_sources:
     why: "if the budget is not adopted by its first day, financing continues temporarily under the previous budget"
 hungarian_baseline_used: full
 durability: special budget process 92% EUw (topics 05/13)
-references_articles: [47]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 44 — Adoption of the state budget
@@ -134,6 +134,5 @@ expenditure continues on the basis of the previous budget. That expenditure is
 scaled to each month, until a new budget is adopted.
 
 (3) If the state budget is not adopted within three months of the start of the
-financial year, the President of the Republic dissolves the National Assembly,
-subject to Article 47.
+financial year, the President of the Republic dissolves the National Assembly.
 ````

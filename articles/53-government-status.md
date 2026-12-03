@@ -40,7 +40,7 @@ hungarian_baseline_used: full
 durability: dual-executive parliamentary structure 92% EUw (topics 04/06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 53 — Status and composition of the Government
@@ -50,5 +50,3 @@ executive function that this Constitution or a law does not assign to another
 body.
 
 (2) The Government consists of the Prime Minister and the Ministers.
-
-(3) The Prime Minister heads the Government; the Ministers head the ministries.

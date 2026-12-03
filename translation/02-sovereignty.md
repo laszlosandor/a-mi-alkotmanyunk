@@ -44,14 +44,15 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v4
 translated_from: draft-v4
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 2. cikk — A szuverenitás és a közhatalom forrása
 
 (1) A szuverenitás a nemzeté. A nemzet a magyar állampolgárok összessége.
 
-(2) A nemzet a szuverenitását közvetlenül népszavazás útján, valamint közvetve, választott képviselői útján gyakorolja.
+(2) A nemzet a szuverenitását választott képviselői útján, valamint közvetlenül,
+népszavazással gyakorolja.
 
 (3) A szuverén hatalom gyakorlását egyetlen szerv vagy személy sem sajátíthatja ki.
 

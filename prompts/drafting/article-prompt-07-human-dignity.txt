@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 7: Human dignity** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v2**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -69,7 +69,7 @@ hungarian_baseline_used: full
 durability: uncoded — dignity has no CCP variable; first-pass support maximal (topic 02)
 references_articles: []
 referenced_by_articles: [24]
-status: draft-v2
+status: draft-v3
 ---
 ```
 

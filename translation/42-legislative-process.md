@@ -32,11 +32,11 @@ primary_sources:
     why: "the National Assembly facilitates public involvement in its legislative process"
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
-references_articles: [43, 78]
-referenced_by_articles: [50, 96]
-status: draft-v8
-translated_from: draft-v8
-translation_status: hu-v6
+references_articles: []
+referenced_by_articles: [96]
+status: draft-v9
+translated_from: draft-v9
+translation_status: hu-v7
 ---
 
 ## 42. cikk — A törvényalkotás
@@ -49,14 +49,12 @@ translation_status: hu-v6
 
 (c) az Országgyűlés bizottsága; vagy
 
-(d) az állampolgárok, a 78. cikkben meghatározott feltételek szerint.
+(d) százezer választópolgár.
 
-(2) A törvényjavaslat és az érdemi módosító javaslat szövegét az Országgyűlés
-a szavazás előtt közzéteszi, és észszerű időt biztosít arra, hogy arról bárki
-véleményt nyilváníthasson. Ezt az időt csak sürgős esetben rövidítheti le.
-A sürgősség indokait a szavazás előtt közzéteszi. A törvényeket az
-Országgyűlés fogadja el. A sarkalatos törvény elfogadásáról a 43. cikk
-rendelkezik.
+(2) Az Országgyűlés törvényt alkot. A törvényjavaslat és az érdemi módosító
+javaslat szövegét a szavazás előtt közzéteszi, és észszerű időt hagy a
+nyilvános véleményezésre; ezt az időtartamot csak a szavazás előtt közzétett,
+sürgős okból rövidítheti le.
 
 (3) Az Országgyűlés elnöke az elfogadástól számított öt napon belül aláírja a
 törvényt, és megküldi a köztársasági elnöknek.

@@ -26,9 +26,9 @@ primary_sources:
     why: "the Chancellor's motion for a vote of confidence"
 hungarian_baseline_used: full
 durability: no-confidence ground 80% EUw; the constructive variant uncoded — DE Art 67 track record governs (topics 04/06)
-references_articles: [54]
-referenced_by_articles: [54]
-status: draft-v3
+references_articles: []
+referenced_by_articles: []
+status: draft-v4
 ---
 
 ## Article 57 — Constructive vote of no confidence
@@ -47,4 +47,4 @@ The Speaker holds it within seven days, with at least forty-eight hours' notice.
 Confidence requires a majority of all the members.
 
 (4) Upon refusal of confidence, the Government continues as a caretaker and
-government formation begins under Article 54.
+government formation begins.

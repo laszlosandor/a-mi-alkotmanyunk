@@ -70,7 +70,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: MILITARY 100% EUw; the commander-in-chief office question left open deliberately (topics 10/16)
 references_articles: []
-referenced_by_articles: [58]
+referenced_by_articles: []
 status: draft-v2
 ---
 ```

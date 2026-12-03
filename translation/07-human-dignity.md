@@ -26,9 +26,9 @@ hungarian_baseline_used: full
 durability: uncoded — dignity has no CCP variable; first-pass support maximal (topic 02)
 references_articles: []
 referenced_by_articles: [24]
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 7. cikk — Az emberi méltóság
@@ -37,6 +37,3 @@ translation_status: hu-v3
 
 (2) Az Alkotmányban foglalt valamennyi alapvető jog az emberi méltóságból
 ered.
-
-(3) Az emberi méltóság nem korlátozható. Még különleges jogrend idején sem
-függeszthető fel és nem korlátozható.

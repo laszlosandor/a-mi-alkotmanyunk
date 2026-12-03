@@ -26,9 +26,9 @@ primary_sources:
     why: "citizens may form congregations for worship according to their convictions"
 hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: [24]
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 13 — Freedom of thought, conscience, and religion
@@ -46,6 +46,6 @@ rights, and operate freely under law.
 (4) Every person has the right to conscientious objection. Law sets the conditions
 for exercising this right.
 
-(5) The freedom to manifest a religion or belief may be limited only as provided in
-Article 24. The freedom of thought, conscience, and religion itself may not be
-suspended or limited, even during a state of exception.
+(5) Except for statutory limits on manifesting a religion or belief, freedom of
+thought, conscience, and religion may not be suspended or limited, even during a
+state of exception.

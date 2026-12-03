@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 58: Powers and duties of the Government** of the proposed Hungarian constitution.
 
-This article belongs to Part VII — The Government. Current file status: **draft-v2**
+This article belongs to Part VII — The Government. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,8 +30,7 @@ This article belongs to Part VII — The Government. Current file status: **draf
     - `research/topics/the-executive-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/87-*.md` (Article 87)
-    - `articles/88-*.md` (Article 88)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -47,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> (1) The Government directs domestic and foreign policy and the civil administration, and ensures that the laws are carried out. (2) The Government directs the armed forces, subject to Articles 87 and 88. (3) The Government issues regulations to carry out the laws. A regulation that imposes duties on persons or limits their rights requires an authorization by law, which states its content, purpose, and scope. (4) A regulation may not conflict with a law. Outside a state of exception, it may neither suspend a law nor exempt any person from it.
+> (1) The Government directs domestic and foreign policy and the civil administration, and ensures that the laws are carried out. (2) Within the limits of this Constitution and the laws, the Government directs the armed forces. (3) The Government issues regulations to carry out the laws. A regulation that imposes duties on persons or limits their rights requires an authorization by law, which states its content, purpose, and scope. (4) A regulation may not conflict with a law. Outside a state of exception, it may neither suspend a law nor exempt any person from it.
 
 ### Drafting instructions
 
@@ -68,9 +67,9 @@ primary_sources:
     why: direction of domestic and foreign policy and administration
 hungarian_baseline_used: full
 durability: coded government regulation Defensible minority (38% EUw, HU's own coding) (topic 06)
-references_articles: [87, 88]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

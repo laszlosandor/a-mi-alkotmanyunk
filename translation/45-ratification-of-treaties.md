@@ -34,11 +34,11 @@ primary_sources:
     url: "https://njt.jog.gov.hu/jogszabaly/2005-50-00-00"
 hungarian_baseline_used: full
 durability: HEADFORN 83% / TREATINI_1 64% / TREATAP_4 70% EUw; one peer repeal (NL 2002) noted, below the bar (topics 05/12)
-references_articles: [94]
-referenced_by_articles: [50]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v4
+references_articles: []
+referenced_by_articles: []
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v5
 ---
 
 ## 45. cikk — A nemzetközi szerződések megerősítése
@@ -50,5 +50,4 @@ Más nemzetközi szerződések megkötéséről törvény rendelkezik.
 
 (2) Alapvető jogot érintő, az államot kiadásra kötelező vagy törvényhozási
 tárgykört szabályozó szerződés kötelező hatályának elismeréséhez az Országgyűlés
-előzetes jóváhagyása kell. Az Európai Unióra hatáskört átruházó szerződésre a
-94. cikket kell alkalmazni.
+előzetes jóváhagyása kell.

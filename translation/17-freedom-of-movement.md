@@ -26,11 +26,11 @@ primary_sources:
     why: "protection of freedom of movement"
 hungarian_baseline_used: full
 durability: Mainstream movement and residence framework (topic 02); exit and entry safeguards follow ECHR Protocol 4
-references_articles: [24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 17. cikk — A mozgás és a tartózkodási hely szabadsága
@@ -41,7 +41,5 @@ mozgáshoz és tartózkodási helye szabad megválasztásához.
 (2) Mindenkinek joga van Magyarországot elhagyni.
 
 (3) Minden magyar állampolgárnak joga van Magyarországra belépni és oda
-visszatérni. E jogától egyetlen állampolgár sem fosztható meg.
-
-(4) Az (1) és a (2) bekezdésben foglalt jogok kizárólag a 24. cikk szerint
-korlátozhatók.
+visszatérni. E jogától magyar állampolgár semmilyen körülmények között nem
+fosztható meg.

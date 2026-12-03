@@ -35,7 +35,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v3
+translation_status: hu-v4
 ---
 
 ## 80. cikk — Az állami költségvetés
@@ -47,6 +47,6 @@ végrehajtásáról szóló zárszámadást.
 jóvá a zárszámadást. A részletes szabályokat törvény határozza meg.
 
 (3) A költségvetési tervezet alapjául szolgáló előrejelzéseket független szerv
-értékeli. Megállapításait az országgyűlési vitához kellő időben közzéteszi.
+értékeli, és megállapításait az országgyűlési vitához kellő időben közzéteszi.
 Az Országgyűlés akkor is szavazhat, ha a szerv kifogást emel vagy késik a
 jelentésével.

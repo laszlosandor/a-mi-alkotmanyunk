@@ -49,7 +49,7 @@ hungarian_baseline_used: partial
 durability: government accountability cluster EU-concentrated and durable (dismissable 88%, no-confidence 80%, interpellation 80% EUw) (topics 04/05)
 references_articles: []
 referenced_by_articles: []
-status: draft-v5
+status: draft-v6
 ---
 
 ## Article 46 — Oversight and accountability of the executive
@@ -60,9 +60,10 @@ status: draft-v5
 the Government and to its members, who shall reply within the time the rules of
 procedure set.
 
-(3) The National Assembly shall ensure that the effects of laws and of public
-spending are evaluated. The State Audit Office assists it, and the evaluations
-are public.
+(3) The National Assembly ensures that the effects of laws, public policies, and
+public programmes are evaluated, covering both how public revenue is raised and
+how public funds are used. The State Audit Office assists in this work, and the
+evaluations are public.
 
 (4) A standing committee of the National Assembly oversees all intelligence
 activities conducted on behalf of the State. The law defines the powers of the

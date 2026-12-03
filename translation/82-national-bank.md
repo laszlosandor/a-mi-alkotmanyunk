@@ -40,7 +40,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v4
 translated_from: draft-v4
-translation_status: hu-v5
+translation_status: hu-v6
 ---
 
 ## 82. cikk — A Magyar Nemzeti Bank
@@ -50,10 +50,10 @@ translation_status: hu-v5
 (2) A Bank feladatai ellátásában független. Feladatkörét törvény határozza meg, Magyarországnak az európai uniós jogból eredő kötelezettségeivel összhangban.
 
 (3) A Bank nem nyújthat hitelt közhatalmi szerveknek, közjogi intézményeknek vagy
-közvállalkozásoknak. Az adósságukat megtestesítő pénzügyi eszközöket közvetlenül
-tőlük nem vásárolhatja meg. E tilalmak alól csak az európai uniós jog engedhet
-kivételt. Az európai uniós jog által tiltott egyéb monetáris finanszírozás is
-tilos. Realizált nyereség csak törvény és az európai uniós jog szerint, a Bank
-pénzügyi függetlenségének megőrzésével osztható fel.
+közvállalkozásoknak, és adósságukat megtestesítő pénzügyi eszközöket sem
+vásárolhat meg közvetlenül tőlük; e tilalmak alól csak az európai uniós jog
+engedhet kivételt. Tilos az európai uniós jog által tiltott minden más monetáris
+finanszírozás is. Realizált nyereség csak törvény és az európai uniós jog
+szerint, a Bank pénzügyi függetlenségének megőrzésével osztható fel.
 
 (4) A Bank elnökét a köztársasági elnök hat évre nevezi ki. A Bank elnöke csak az európai uniós jogban megengedett okból menthető fel.

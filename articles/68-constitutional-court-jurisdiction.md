@@ -27,9 +27,9 @@ primary_sources:
     why: "review of laws, complaints and political parties; ratification waits for judgment and for any constitutional conflict to be removed"
 hungarian_baseline_used: full
 durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
-references_articles: [69]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 68 — Jurisdiction of the Constitutional Court
@@ -41,8 +41,8 @@ status: draft-v3
 (b) the conformity of other legal acts of public authority with this
 Constitution and with the laws;
 
-(c) individual constitutional complaints, brought under Article 69 by persons
-whose fundamental rights have been violated;
+(c) individual constitutional complaints by persons whose fundamental rights
+have been violated;
 
 (d) disputes between organs of the State concerning their constitutional powers;
 

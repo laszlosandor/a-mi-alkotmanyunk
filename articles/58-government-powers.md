@@ -29,9 +29,9 @@ primary_sources:
     why: "regulations must conform to the Constitution and to laws"
 hungarian_baseline_used: full
 durability: coded government regulation Defensible minority (38% EUw, HU's own coding) (topic 06)
-references_articles: [87, 88]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 58 — Powers and duties of the Government
@@ -39,7 +39,8 @@ status: draft-v2
 (1) The Government directs domestic and foreign policy and the civil
 administration, and ensures that the laws are carried out.
 
-(2) The Government directs the armed forces, subject to Articles 87 and 88.
+(2) Within the limits of this Constitution and the laws, the Government directs
+the armed forces.
 
 (3) The Government issues regulations to carry out the laws. A regulation that
 imposes duties on persons or limits their rights requires an authorization by

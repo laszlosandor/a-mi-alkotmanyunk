@@ -26,9 +26,9 @@ primary_sources:
     why: "protection of freedom of movement"
 hungarian_baseline_used: full
 durability: Mainstream movement and residence framework (topic 02); exit and entry safeguards follow ECHR Protocol 4
-references_articles: [24]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 17 — Freedom of movement and residence
@@ -39,7 +39,4 @@ choose their place of residence.
 (2) Every person has the right to leave Hungary.
 
 (3) Every Hungarian citizen has the right to enter and return to Hungary.
-No citizen may be deprived of this right.
-
-(4) The rights in paragraphs (1) and (2) may be limited only as provided in
-Article 24.
+No citizen may be deprived of this right under any circumstances.

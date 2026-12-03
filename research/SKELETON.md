@@ -308,11 +308,11 @@ primary_sources:
     why: prohibition of arbitrary deprivation of life and torture
 hungarian_baseline: yes
 length: short
-cross_refs_out: [24]
-cross_refs_in: [24, 35]
+cross_refs_out: []
+cross_refs_in: [24]
 ```
 
-Everyone has the right to life and physical and mental integrity. Arbitrary deprivation of life is prohibited. Torture, inhuman or degrading treatment or punishment, and the death penalty are prohibited in all circumstances. Integrity may be limited only under Article 24; emergencies do not relax its ordinary safeguards.
+Everyone has the right to life and physical and mental integrity. Arbitrary deprivation of life is prohibited. Torture, inhuman or degrading treatment or punishment, and the death penalty are prohibited without limitation in all circumstances.
 
 ```yaml
 id: 10
@@ -431,11 +431,11 @@ primary_sources:
     why: parallel treatment of religious and non-religious convictions
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [24]
+cross_refs_out: []
 cross_refs_in: [24]
 ```
 
-Every person enjoys freedom of thought, conscience, religion and belief, including adopting or changing a conviction, and manifesting it alone or with others. The State is neutral; religious communities have equal rights and are separate from it. Conscientious objection is recognized under conditions set by law, without the English guarantee being confined to military service. Manifestation may be limited only under Article 24; inner freedom may neither be suspended nor limited, even in an emergency.
+Every person enjoys freedom of thought, conscience, religion and belief, including adopting or changing a conviction, and manifesting it alone or with others. The State is neutral; religious communities have equal rights and are separate from it. Conscientious objection is recognized under conditions set by law, without the English guarantee being confined to military service. Except for statutory limits on manifesting a religion or belief, inner freedom may neither be suspended nor limited, even in an emergency.
 
 ```yaml
 id: 14
@@ -551,11 +551,11 @@ primary_sources:
     why: everyone may leave; citizens may not be deprived of entry
 hungarian_baseline: yes
 length: short
-cross_refs_out: [24]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
-Everyone lawfully present in Hungary may move and choose residence freely; everyone may leave Hungary. Hungarian citizens may enter and return and may not be deprived of that right. Only domestic movement/residence and exit are subject to Article 24 limits.
+Everyone lawfully present in Hungary may move and choose residence freely; everyone may leave Hungary. Hungarian citizens may enter and return and may not be deprived of that right under any circumstances.
 
 ```yaml
 id: 18
@@ -678,8 +678,6 @@ force after the act provides a lighter penalty, that law applies. (3) Every
 person charged with an offence is presumed innocent until proven guilty
 according to law. (4) No person may be tried or punished again for an offence of
 which they have already been finally acquitted or convicted according to law.
-(5) The principle of legality in criminal matters may not be suspended or
-limited, even during a state of exception.
 
 ```yaml
 id: 22
@@ -764,8 +762,8 @@ primary_sources:
     why: ordinary manifestation limits coexist with non-derogation in emergencies
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [7, 9, 13, 21, 88, 89]
-cross_refs_in: [9, 13, 17, 89]
+cross_refs_out: [7, 9, 13, 21]
+cross_refs_in: [89]
 ```
 
 (1) A fundamental right may be limited only by law. A limit may serve only the
@@ -774,7 +772,7 @@ environment, or another value protected by this Constitution. A limitation is
 permitted only where it is necessary to achieve that aim and proportionate to
 it. A law limiting a fundamental right shall apply generally and not to a single
 case. (2) The essential content of a fundamental right may not be restricted.
-(3) Even during a state of exception under Articles 88 and 89, the following
+(3) Even during a state of exception, the following
 rights and principles may not be suspended, and their ordinary constitutional
 safeguards may not be relaxed: (a) human dignity (Article 7); (b) the right to
 life and to physical and mental integrity, and the prohibitions in Article 9;
@@ -1040,10 +1038,9 @@ cross_refs_in: []
 ```
 
 Hungarian citizenship is acquired primarily by descent. Naturalization is
-available under conditions set by law. No Hungarian citizen may be deprived
-of citizenship arbitrarily, nor may a citizen by birth be deprived of
-citizenship without consent. No Hungarian citizen may be expelled from the
-territory of Hungary.
+available under conditions set by law. A Hungarian citizen by birth may not be
+deprived of citizenship without consent. No Hungarian citizen may be expelled
+from the territory of Hungary.
 
 ```yaml
 id: 34
@@ -1084,14 +1081,15 @@ primary_sources:
     why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline: partial
 length: short
-cross_refs_out: [9]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
 Hungary grants asylum on the conditions set by law and by international
 agreements binding on Hungary. Every application for asylum is examined
-individually. No person may be returned to a country where they would face a
-real risk of persecution or of treatment contrary to Article 9.
+individually. No person may be returned or expelled to a country where they
+would face a real risk of persecution, the death penalty, torture, or other
+inhuman or degrading treatment or punishment.
 
 ```yaml
 id: 36
@@ -1159,16 +1157,15 @@ primary_sources:
     why: constitutional electoral requirements with statutory detail; the Hungarian cardinal-Act reservation is an adaptation
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [40, 43, 75, 91]
-cross_refs_in: [43, 76, 96, 101]
+cross_refs_out: []
+cross_refs_in: [43, 96, 101]
 ```
 
 The Assembly's four-year electoral period runs from its first sitting.
 The regular poll occurs in the sixty days before the fourth anniversary;
 the National Election Commission publishes the date at least ninety days ahead.
-Only Article 91 permits postponement. Universal equal direct secret voting,
-the proportional-or-mixed model, nationality participation and the cardinal-Act
-framework remain unchanged.
+Universal, equal, direct, free, and secret voting, the proportional-or-mixed
+model, nationality participation, and the cardinal-Act framework remain unchanged.
 
 ```yaml
 id: 39
@@ -1226,7 +1223,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [38, 49]
+cross_refs_in: []
 ```
 
 Public sittings, majority quorum, votes-cast default and the all-member
@@ -1283,14 +1280,16 @@ primary_sources:
     why: "the National Assembly facilitates public involvement in its legislative process"
 hungarian_baseline: yes
 length: long
-cross_refs_out: [43, 78]
-cross_refs_in: [50, 96]
+cross_refs_out: []
+cross_refs_in: [96]
 ```
 
 (1) A law may be initiated by: (a) the Government; (b) any member of the
-National Assembly; (c) a committee of the National Assembly; or (d) citizens,
-under the conditions set out in Article 78. (2) The Assembly publishes the text of bills and substantive amendments and allows a reasonable opportunity for public comment before the vote. It may shorten the comment period only for urgent reasons it publishes before the vote. Laws are adopted by the National
-Assembly. A cardinal Act is adopted as provided in Article 43. (3) Within five
+National Assembly; (c) a committee of the National Assembly; or (d) one hundred
+thousand registered voters. (2) The National Assembly adopts laws. Before voting
+on a bill or a substantive amendment, it publishes the text and allows a
+reasonable opportunity for public comment; it may shorten the period for comment
+only for urgent reasons it publishes before the vote. (3) Within five
 days of adoption, the Speaker of the National Assembly signs the law and
 transmits it to the President of the Republic. (4) The President signs and
 promulgates the law within fifteen days of transmission. Within that period the
@@ -1326,7 +1325,7 @@ primary_sources:
 hungarian_baseline: partial
 length: medium
 cross_refs_out: [38, 41, 69, 76, 81, 85, 86, 88, 89, 90, 91, 94]
-cross_refs_in: [38, 42, 96]
+cross_refs_in: [96]
 ```
 
 A cardinal Act is a law adopted by a two-thirds majority of all members of
@@ -1357,7 +1356,7 @@ primary_sources:
     why: clear procedure plus deadlines
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [47]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -1366,8 +1365,7 @@ the Government. (2) If the state budget is not adopted before the start of the
 financial year, expenditure continues on the basis of the previous budget. That
 expenditure is scaled to each month, until a new budget is adopted. (3) If the
 state budget is not adopted within three months of the start of the financial
-year, the President of the Republic dissolves the National Assembly, subject to
-Article 47.
+year, the President of the Republic dissolves the National Assembly.
 
 ```yaml
 id: 45
@@ -1392,8 +1390,8 @@ primary_sources:
     url: "https://njt.jog.gov.hu/jogszabaly/2005-50-00-00"
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [94]
-cross_refs_in: [50]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 The Government directs treaty negotiations. The President of the Republic
@@ -1401,8 +1399,7 @@ represents Hungary in international relations and, on the Government’s proposa
 concludes treaties requiring parliamentary approval. Law governs the conclusion
 of other treaties. The National Assembly’s prior approval is required before
 Hungary consents to be bound by a treaty affecting fundamental rights,
-committing public funds or concerning a matter reserved to legislation. A treaty
-transferring competences to the European Union is subject to Article 94.
+committing public funds or concerning a matter reserved to legislation.
 
 ```yaml
 id: 46
@@ -1444,9 +1441,10 @@ cross_refs_in: []
 (1) The Government is collectively responsible to the National Assembly. (2)
 Members of the National Assembly may address questions and interpellations to
 the Government and to its members, who shall reply within the time the rules of
-procedure set. (3) The National Assembly shall ensure that the effects of laws
-and of public spending are evaluated. The State Audit Office assists it, and the
-evaluations are public. (4) A standing committee of the National Assembly
+procedure set. (3) The National Assembly ensures that the effects of laws,
+public policies, and public programmes are evaluated, covering both how public
+revenue is raised and how public funds are used. The State Audit Office assists
+in this work, and the evaluations are public. (4) A standing committee of the National Assembly
 oversees all intelligence activities conducted on behalf of the State. The law
 defines the powers of the bodies conducting them. The committee has access to
 the information it needs for oversight, including classified information, which
@@ -1467,8 +1465,8 @@ primary_sources:
     why: dissolution power balanced with cooling-off
 hungarian_baseline: partial
 length: short
-cross_refs_out: [91]
-cross_refs_in: [44, 50, 54]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 (1) The term of the National Assembly ends when the National Assembly elected at
@@ -1479,7 +1477,7 @@ exception. A dissolution that falls due during a state of exception takes place
 within five days after it ends. (4) Within five days of dissolution, the
 National Election Commission sets and publishes the date of the general
 election. Polling takes place between forty-five and sixty days after
-dissolution, subject to Article 91.
+dissolution.
 
 ---
 
@@ -1508,7 +1506,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [49, 101]
+cross_refs_in: [101]
 ```
 
 (1) The President of the Republic is the head of state. The President represents
@@ -1519,7 +1517,7 @@ Assembly in the first two ballots. From the third ballot, a majority of all the
 members suffices. Unsuccessful ballots are repeated within seven days until a
 President is elected. (4) Before assuming office, the President takes the oath
 of office before the National Assembly. The text of the oath is set out in law.
-(5) The Speaker begins the election between sixty and thirty days before the
+(5) The Speaker sets the first ballot between sixty and thirty days before the
 President's term expires, or within fifteen days of an earlier vacancy. (6) A
 President elected before the preceding term expires assumes office when that
 term ends. After a vacancy or a delayed election, the President assumes office
@@ -1540,15 +1538,15 @@ primary_sources:
     why: continuity through acting president
 hungarian_baseline: yes
 length: short
-cross_refs_out: [40, 48, 52]
-cross_refs_in: [52]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
-The President may be re-elected once. The term begins on taking office under
-Article 48 and ends after five years, without holdover. The Speaker acts until
-a successor takes office on vacancy/expiry, or during Court-determined incapacity
-or suspension under Article 52. The acting President relinquishes parliamentary
-duties to a designated Deputy Speaker; further deputies provide separate
+The President may be re-elected once. The term begins on taking office and ends
+after five years, without holdover. The Speaker acts until a successor takes
+office on vacancy/expiry, or during incapacity determined or suspension ordered
+by the Constitutional Court. The acting President relinquishes parliamentary
+duties to the predesignated Deputy Speaker; further deputies provide separate
 presidential and parliamentary replacement if the Speaker cannot act.
 
 ```yaml
@@ -1566,19 +1564,18 @@ primary_sources:
     why: representative function plus specific powers
 hungarian_baseline: yes
 length: long
-cross_refs_out: [42, 45, 47, 51]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
-(1) The President of the Republic: (a) promulgates laws, and may return or refer
-them, as provided in Article 42; (b) represents Hungary in international
-relations and concludes treaties, as provided in Article 45; (c) accredits and
-receives diplomatic representatives; (d) dissolves the National Assembly in the
-cases set out in this Constitution, as provided in Article 47; (e) convenes the
-National Assembly in extraordinary session; (f) exercises the power of pardon in
-individual cases, under conditions set out in law; (g) awards state honours; and
-(h) exercises the further powers conferred by this Constitution. (2) The acts of the President require
-countersignature as provided in Article 51.
+(1) The President of the Republic: (a) promulgates laws, and may return them to
+the National Assembly or refer them to the Constitutional Court; (b) represents
+Hungary in international relations and concludes international treaties; (c)
+accredits and receives diplomatic representatives; (d) dissolves the National
+Assembly in the cases set out in this Constitution; (e) convenes the National
+Assembly in extraordinary session; (f) exercises the power of pardon in
+individual cases, under conditions set out in law; (g) awards state honours;
+and (h) exercises the further powers conferred by this Constitution.
 
 ```yaml
 id: 51
@@ -1599,7 +1596,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [50]
+cross_refs_in: []
 ```
 
 Presidential acts require the Prime Minister's or responsible Minister's
@@ -1624,8 +1621,8 @@ primary_sources:
     why: criminal liability only for treason or against the Constitution
 hungarian_baseline: partial
 length: short
-cross_refs_out: [49]
-cross_refs_in: [49]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 Removal requires the Constitutional Court's decision, initiated by two-thirds
@@ -1634,7 +1631,7 @@ suspend office pending proceedings and removes the President if it establishes
 the violation or offence. The Court determines incapacity and recovery
 on request of the President, Government, Speaker or one-fifth of all MPs within
 five days, hearing the President where possible and using independent medical
-evidence when relevant. Interim replacement follows Article 49. Political
+evidence when relevant. Interim replacement may be ordered pending the decision. Political
 disagreement is not incapacity. Continuing incapacity is reviewed every thirty
 days and on the President's request; permanence creates a vacancy.
 
@@ -1663,8 +1660,7 @@ cross_refs_in: []
 
 (1) The Government is the general organ of executive power. It exercises every
 executive function that this Constitution or a law does not assign to another
-body. (2) The Government consists of the Prime Minister and the Ministers. (3)
-The Prime Minister heads the Government; the Ministers head the ministries.
+body. (2) The Government consists of the Prime Minister and the Ministers.
 
 ```yaml
 id: 54
@@ -1684,20 +1680,20 @@ primary_sources:
     why: three-attempts-then-dissolution timing close to the synthesised 60-day window
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [47, 57]
-cross_refs_in: [57]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 (1) Government formation begins at the first sitting after a general election,
-upon another vacancy in the office of Prime Minister, or as required by Article
-57. The President of the Republic proposes a candidate to the National Assembly
-within seven days. (2) The Speaker holds a vote within seven days of nomination.
-A candidate is elected by a majority of all the members and takes office upon
-election. (3) After an unsuccessful vote, the President proposes a candidate
-within seven days. From then on, one-fifth of all the members may also nominate
-a candidate. (4) If no Prime Minister is elected within sixty days from the
-start of formation, the President dissolves the National Assembly within five
-days, subject to Article 47. (5) The outgoing Government conducts only the
+upon another vacancy in the office of Prime Minister, or when the National
+Assembly refuses confidence in the Prime Minister. The President of the Republic
+proposes a candidate to the National Assembly within seven days. (2) The Speaker
+holds a vote within seven days of nomination. A candidate is elected by a
+majority of all the members and takes office upon election. (3) After an
+unsuccessful vote, the President proposes a candidate within seven days. From
+then on, one-fifth of all the members may also nominate a candidate. (4) If no
+Prime Minister is elected within sixty days from the start of formation, the
+President dissolves the National Assembly within five days. (5) The outgoing Government conducts only the
 ordinary affairs of administration until the new Prime Minister takes office. A
 law designates in advance the Minister who acts when the Prime Minister cannot.
 
@@ -1729,11 +1725,11 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-The Prime Minister directs the work of the Government and bears political
-responsibility for its policy. The Prime Minister appoints and dismisses
-Ministers and may propose changes in the structure of ministries. Ministers
-take office on appointment or a later date specified in the appointment.
-They may take their oath before the President of the Republic.
+The Prime Minister directs the work of the Government, determines the general
+guidelines of its policy, and answers for it to the National Assembly. The
+Prime Minister appoints and dismisses the Ministers. A Minister takes office
+upon appointment, or on a later date specified in the appointment, and may take
+an oath before the President of the Republic.
 
 ```yaml
 id: 56
@@ -1754,9 +1750,9 @@ cross_refs_out: []
 cross_refs_in: []
 ```
 
-Ministers head ministries. Each Minister is responsible for the affairs of
-their portfolio and accountable to the National Assembly. The structure of
-ministries is set out in law.
+Within the general guidelines of the Government's policy, each Minister
+independently directs their ministry or assigned portfolio and answers for it to
+the National Assembly. The list of ministries is set out in law.
 
 ```yaml
 id: 57
@@ -1776,8 +1772,8 @@ primary_sources:
     why: widely-spreading-and-durable adoption of the constructive mechanism
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [54]
-cross_refs_in: [54]
+cross_refs_out: []
+cross_refs_in: []
 ```
 
 (1) The National Assembly may express no confidence in the Prime Minister only
@@ -1790,7 +1786,7 @@ days after filing. (3) The Prime Minister may ask the National Assembly for a
 vote of confidence. The Speaker holds it within seven days, with at least forty-
 eight hours' notice. Confidence requires a majority of all the members. (4) Upon
 refusal of confidence, the Government continues as a caretaker and government
-formation begins under Article 54.
+formation begins.
 
 ```yaml
 id: 58
@@ -1807,14 +1803,14 @@ primary_sources:
     why: direction of domestic and foreign policy and administration
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [87, 88]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
 (1) The Government directs domestic and foreign policy and the civil
-administration, and ensures that the laws are carried out. (2) The Government
-directs the armed forces, subject to Articles 87 and 88. (3) The Government
-issues regulations to carry out the laws. A regulation that imposes duties on
+administration, and ensures that the laws are carried out. (2) Within the limits
+of this Constitution and the laws, the Government directs the armed forces. (3)
+The Government issues regulations to carry out the laws. A regulation that imposes duties on
 persons or limits their rights requires an authorization by law, which states
 its content, purpose, and scope. (4) A regulation may not conflict with a law.
 Outside a state of exception, it may neither suspend a law nor exempt any person
@@ -1914,7 +1910,7 @@ primary_sources:
 hungarian_baseline: yes
 length: medium
 cross_refs_out: []
-cross_refs_in: [64]
+cross_refs_in: []
 ```
 
 Judges are appointed for life, until the retirement age set by law. Judges
@@ -1937,14 +1933,14 @@ primary_sources:
     why: comparable autonomous body
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [86]
-cross_refs_in: []
+cross_refs_out: []
+cross_refs_in: [86]
 ```
 
 (1) The administration of the judiciary is conducted by the National Council of
 the Judiciary. (2) The Council consists of judges elected by their peers and of
 further members elected by the National Assembly. The National Assembly elects
-them by a majority of two-thirds of all its members, as provided in Article 86.
+them by a majority of two-thirds of all its members.
 The judges elected by their peers form the majority of the Council. (3) The
 Council appoints judges and decides on their assignment, promotion, and
 discipline. (4) The administration of the courts may not be concentrated in a
@@ -1965,17 +1961,16 @@ primary_sources:
     why: detailed autonomous prosecution
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [62]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
 The Public Prosecution Service exercises the State's authority to prosecute
 criminal offences and to represent the public interest in proceedings set
-out by law. The Prosecutor General is appointed for a non-renewable term of
-nine years on the nomination of the National Council of the Judiciary,
-subject to confirmation by the National Assembly. The Prosecutor General may
-be removed before the end of the term only on the grounds and by the
-procedure applicable to judges (Article 62); the Service exercises its
+out by law. The National Council of the Judiciary nominates the Prosecutor General, and the
+National Assembly confirms the appointment, for a non-renewable term of nine
+years. The Prosecutor General may be removed before the end of the term only on
+the grounds and by the procedure applicable to judges; the Service exercises its
 functions subject only to the law.
 
 ```yaml
@@ -2050,13 +2045,12 @@ primary_sources:
     why: qualified majority requirement
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [86]
-cross_refs_in: [101]
+cross_refs_out: []
+cross_refs_in: [86, 101]
 ```
 
 (1) The justices of the Constitutional Court are elected by the National
-Assembly by a majority of two-thirds of all its members, as provided in Article
-86. (2) The National Assembly elects each justice from among the candidates put
+Assembly by a majority of two-thirds of all its members. (2) The National Assembly elects each justice from among the candidates put
 forward, for that office, by a nominating body in which judges elected by their
 peers form the majority. It may not elect a person who has not been so
 nominated. The nomination process is set out in law. (3) A justice may not be
@@ -2088,7 +2082,7 @@ primary_sources:
     why: ratification waits for judgment and for removal of any constitutional conflict
 hungarian_baseline: yes
 length: long
-cross_refs_out: [69]
+cross_refs_out: []
 cross_refs_in: []
 ```
 
@@ -2116,11 +2110,13 @@ primary_sources:
     why: standing rules and referral by ordinary judges
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [96, 97, 99]
-cross_refs_in: [43, 68]
+cross_refs_out: [96, 97]
+cross_refs_in: [43]
 ```
 
-A cardinal Act regulates Constitutional Court procedure without denying or narrowing the constitutional access floor. Individual complaints cover final judicial/administrative decisions and laws causing direct rights violations without an individual decision, after available and effective ordinary remedies. Abstract standing belongs to one-fifth of all Assembly members, the President, Government and Commissioner; it includes amendment review under Articles 96 and 97. Courts refer laws they consider unconstitutional before deciding validity-dependent cases, preserving Article 99 and EU-law powers. The Court can grant necessary interim protection against serious and irreparable harm; other courts retain theirs.
+A cardinal Act regulates Constitutional Court procedure without denying or narrowing the constitutional access floor. Individual complaints cover final judicial/administrative decisions and laws causing direct rights violations without an individual decision, after available and effective ordinary remedies. Abstract standing belongs to one-fifth of all Assembly members, the President, Government and Commissioner; it includes amendment review under Articles 96 and 97. Courts refer laws they consider unconstitutional before deciding
+validity-dependent cases, preserving powers regarding prior legislation and
+European Union law. The Court can grant necessary interim protection against serious and irreparable harm; other courts retain theirs.
 
 ```yaml
 id: 70
@@ -2329,7 +2325,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [38]
+cross_refs_in: []
 ```
 
 Elections in Hungary are universal, equal, direct, free, and secret. The
@@ -2357,7 +2353,7 @@ primary_sources:
     why: population per seat based on the latest census must be equal as far as practicable
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [38]
+cross_refs_out: []
 cross_refs_in: [43]
 ```
 
@@ -2370,9 +2366,9 @@ allocated using the latest census. Within each tier of elections to the same
 body, the population per seat shall be as nearly equal as practicable across
 constituencies. The Boundary Commission publishes each constituency’s population
 per seat and explains deviations from the overall population per seat for that
-tier. (4) Changes to the electoral system under Article
-38, including constituency boundaries, apply only to elections held at least one
-year after their promulgation. If an earlier election is called, the previous
+tier. (4) Changes to the electoral system for the National Assembly, including
+constituency boundaries, apply only to elections held at least one year after
+their promulgation. If an earlier election is called, the previous
 rules apply to that election. Changes are adopted by cardinal Act. (5) The same
 one-year rule applies to changes in laws regulating local elections. (6) Only
 the Constitutional Court may authorize an earlier application strictly necessary
@@ -2432,7 +2428,7 @@ primary_sources:
 hungarian_baseline: partial
 length: short
 cross_refs_out: []
-cross_refs_in: [42]
+cross_refs_in: []
 ```
 
 One hundred thousand registered voters may submit a legislative initiative
@@ -2597,21 +2593,21 @@ primary_sources:
     why: "the Court of Accounts assists Parliament with public policy evaluation and publishes reports"
 hungarian_baseline: yes
 length: short
-cross_refs_out: [86]
-cross_refs_in: []
+cross_refs_out: []
+cross_refs_in: [86]
 ```
 
-(1) The State Audit Office is the National Assembly's highest authority for
-auditing public finances. It audits the execution of the state budget and the
-management of public funds and national assets. It examines whether publicly
-funded programmes achieve their aims and at what cost. (2) The Office sets its
+(1) The State Audit Office is the National Assembly's supreme body for financial
+and economic audit. It audits the execution of the state budget and the
+management of public funds and national assets, and evaluates the effectiveness
+and costs of public programmes and fiscal measures. (2) The Office sets its
 audit priorities independently. Bodies subject to audit shall give it the
 information it needs to carry out its duties. It reports to the National
 Assembly and publishes its reports. (3) The president of the State Audit Office
 is elected by a majority of two-thirds of all the members of the National
-Assembly, as provided in Article 86. The president's term is nine years and may
-not be renewed. (4) The president and auditors of the State Audit Office enjoy
-the independence of judges in the performance of their duties.
+Assembly. The president's term is nine years and may not be renewed. (4) The
+president and auditors of the State Audit Office enjoy the independence of
+judges in the performance of their duties.
 
 ---
 
@@ -2632,14 +2628,14 @@ primary_sources:
     why: ombudsman as guarantor of fundamental rights
 hungarian_baseline: yes
 length: medium
-cross_refs_out: [86]
-cross_refs_in: []
+cross_refs_out: []
+cross_refs_in: [86]
 ```
 
 (1) The Commissioner for Fundamental Rights protects the fundamental rights of
 persons and investigates complaints against public authorities. Any person may
 apply to the Commissioner. (2) The Commissioner is elected by a majority of two-
-thirds of all the members of the National Assembly, as provided in Article 86.
+thirds of all the members of the National Assembly.
 The term is six years and may not be renewed. (3) The Commissioner is
 independent in the exercise of the mandate and reports annually to the National
 Assembly. (4) The Commissioner may apply directly to the Constitutional Court. The law
@@ -2698,8 +2694,8 @@ primary_sources:
     url: "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/constitution.pdf"
 hungarian_baseline: partial
 length: short
-cross_refs_out: []
-cross_refs_in: [43, 63, 67, 83, 84]
+cross_refs_out: [63, 67, 83, 84]
+cross_refs_in: [43]
 ```
 
 (1) Independent regulatory authorities may be established by cardinal Act for
@@ -2708,11 +2704,11 @@ pressures. These sectors include the media, competition, electronic
 communications, and financial supervision. (2) Their independence is guaranteed
 by law. (3) The cardinal Act shall guarantee, through the composition of these
 authorities, the terms of their members, and their staggered renewal, that no
-single political force can determine their decisions. (4) The rules in
-paragraphs (5) to (7) apply to the election by the National Assembly of: (a) the
-justices of the Constitutional Court; (b) the members of the National Council of
-the Judiciary whom it elects; (c) the president of the State Audit Office; and
-(d) the Commissioner for Fundamental Rights. (5) The National Assembly may elect
+single political force can determine their decisions. (4) The rules in paragraphs (5) to (7) apply to the election by the National
+Assembly of: (a) the justices of the Constitutional Court (Article 67); (b) the
+members of the National Council of the Judiciary whom it elects (Article 63);
+(c) the president of the State Audit Office (Article 83); and (d) the
+Commissioner for Fundamental Rights (Article 84). (5) The National Assembly may elect
 only a candidate proposed by a nominating body designated by law. Persons whom
 neither the National Assembly nor the Government has elected or appointed form
 the majority of that body. It ranks its candidates, and proposes them before the
@@ -2746,7 +2742,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [58]
+cross_refs_in: []
 ```
 
 The armed forces serve the defence of Hungary, the protection of its
@@ -2772,7 +2768,7 @@ primary_sources:
 hungarian_baseline: partial
 length: long
 cross_refs_out: []
-cross_refs_in: [24, 43, 58, 89, 91, 96, 101]
+cross_refs_in: [43, 101]
 ```
 
 The National Assembly declares a state of war, emergency, or natural disaster
@@ -2800,11 +2796,15 @@ primary_sources:
     why: parliament continues in session; no dissolution
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [24, 88]
-cross_refs_in: [24, 43]
+cross_refs_out: [24]
+cross_refs_in: [43]
 ```
 
-During a state of exception declared under Article 88, the Government may take only measures authorized by the cardinal Act, necessary to address its cause and proportionate to its gravity. The Article 24(3) protected rights may not be suspended or their ordinary safeguards relaxed. The National Assembly continues to sit and cannot be dissolved. The Constitutional Court retains review under Article 90.
+During a state of exception, the Government may take only measures authorized
+by the cardinal Act governing states of exception, necessary to address the
+emergency and proportionate to the danger. The Article 24(3) protected rights
+may not be suspended or their ordinary safeguards relaxed. The National Assembly
+continues to sit and convenes without delay if not in session.
 
 ```yaml
 id: 90
@@ -2851,14 +2851,14 @@ primary_sources:
     why: "Post-emergency electoral recovery and local territorial exception; conditional postponement and the latest voting date are adaptations"
 hungarian_baseline: partial
 length: short
-cross_refs_out: [88]
-cross_refs_in: [38, 43, 47]
+cross_refs_out: []
+cross_refs_in: [43]
 ```
 
 (1) A state of exception terminates upon the expiry of its declared term, upon
 the decision of the National Assembly, or when the conditions justifying it
-cease. (2) A state of exception may be prolonged only by a new declaration of
-the National Assembly under Article 88(2). (3) A state of exception does not by
+cease. (2) A state of exception may be prolonged only by a new decision of the
+National Assembly adopted by a majority of two-thirds of all its members. (3) A state of exception does not by
 itself postpone an election or a referendum. The National Assembly may postpone
 a vote that cannot be free and fair, by a majority of two-thirds of all its
 members. (4) A postponement is limited to the affected territory and ends as
@@ -2935,7 +2935,7 @@ primary_sources:
 hungarian_baseline: yes
 length: long
 cross_refs_out: []
-cross_refs_in: [43, 45, 93]
+cross_refs_in: [43, 93]
 ```
 
 Hungary participates in the European Union for the purpose of the common
@@ -2990,7 +2990,7 @@ primary_sources:
     why: mandatory referendum model — endorsed by PLAN §7 and amendment-procedures topic file
 hungarian_baseline: partial
 length: medium
-cross_refs_out: [38, 42, 43, 88, 97]
+cross_refs_out: [38, 42, 43, 97]
 cross_refs_in: [69]
 ```
 
@@ -3005,14 +3005,15 @@ and to an amendment that extends the matters reserved to a cardinal Act under
 Article 43. (4) An amendment requiring a referendum is adopted only if it is
 approved by a majority of the valid votes and by at least one-third of all
 registered voters. (5) No amendment may be initiated or adopted during a state
-of exception declared under Article 88. (6) An adopted amendment is transmitted
+of exception. (6) An adopted amendment is transmitted
 and promulgated under Article 42. Where a referendum is required, the
 transmission period starts upon publication of the final referendum result
 establishing approval under paragraph (4). Otherwise it starts upon adoption in
 the second reading. (7) The President may not return an amendment to the
 National Assembly, but may refer it to the Constitutional Court. The deadlines
-and the Speaker's duty under Article 42 apply. Review concerns compliance with
-the constitutional procedure for amendment and with Article 97. (8) An amendment
+for transmission and promulgation and the Speaker's duty to promulgate also
+apply. Review concerns compliance with the constitutional procedure for
+amendment and with Article 97. (8) An amendment
 found to breach those requirements may not be promulgated. Any corrected
 proposal shall repeat the procedure in this Article, including the referendum
 where required.
@@ -3085,7 +3086,7 @@ primary_sources:
 hungarian_baseline: yes
 length: short
 cross_refs_out: []
-cross_refs_in: [69]
+cross_refs_in: []
 ```
 
 (1) Laws and other legal acts in force on the date this Constitution enters into

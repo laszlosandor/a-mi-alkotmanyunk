@@ -37,7 +37,7 @@ hungarian_baseline_used: full
 durability: Mainstream; improves HU WOLAW/MIRANDA gaps; ECHR-aligned non-derogable floor (topic 02)
 references_articles: []
 referenced_by_articles: [24]
-status: draft-v3
+status: draft-v4
 ---
 
 ## Article 21 — Principle of legality in criminal matters
@@ -54,6 +54,3 @@ according to law.
 
 (4) No person may be tried or punished again for an offence of which they have
 already been finally acquitted or convicted according to law.
-
-(5) The principle of legality in criminal matters may not be suspended or limited,
-even during a state of exception.

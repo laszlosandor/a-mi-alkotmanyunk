@@ -30,11 +30,11 @@ primary_sources:
     why: "a Commission for the Administration of Justice"
 hungarian_baseline_used: partial
 durability: judicial council the topic's fastest riser (+91); reverses HU's 2011 abolition, rejoins the 63% EUw norm (topic 07)
-references_articles: [86]
-referenced_by_articles: []
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v4
+references_articles: []
+referenced_by_articles: [86]
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v5
 ---
 
 ## 63. cikk — A bíróságok igazgatása
@@ -42,9 +42,8 @@ translation_status: hu-v4
 (1) A bíróságok igazgatását az Országos Bírói Tanács végzi.
 
 (2) A Tanács a bírák által maguk közül választott bírákból és az Országgyűlés
-által választott további tagokból áll. E tagokat az Országgyűlés az összes
-képviselő kétharmadának szavazatával, a 86. cikk szerint választja meg. A
-bírótársaik által választott bírák alkotják a Tanács többségét.
+által, az összes képviselő kétharmadának szavazatával választott további
+tagokból áll. A bírótársaik által választott bírák alkotják a Tanács többségét.
 
 (3) A Tanács nevezi ki a bírákat, és dönt beosztásukról, előmenetelükről és
 fegyelmi ügyeikről.

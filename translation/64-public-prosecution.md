@@ -29,11 +29,11 @@ primary_sources:
     why: "State Prosecutors file and present criminal charges"
 hungarian_baseline_used: partial
 durability: NA-elected prosecutor was an 11% EUw minority — relocated to the council route; 9-yr non-renewable insulation (topic 07)
-references_articles: [62]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 64. cikk — Az ügyészség
@@ -44,13 +44,12 @@ képviseli.
 
 (2) Az ügyészséget a legfőbb ügyész vezeti.
 
-(3) A legfőbb ügyészt az Országos Bírói Tanács jelölése alapján nevezik ki, az
-Országgyűlés megerősítésével.
+(3) A legfőbb ügyészt az Országos Bírói Tanács jelöli, és az Országgyűlés
+erősíti meg tisztségében.
 
 (4) A legfőbb ügyész megbízatása kilenc évre szól, és nem újítható meg.
 
-(5) A legfőbb ügyész megbízatásának lejárta előtt csak azon okokból és azon
-eljárás szerint mozdítható el, amelyeket a 62. cikk (3) bekezdése a bírákra
-megállapít.
+(5) A legfőbb ügyész megbízatásának lejárta előtt csak a bírákra irányadó
+okokból és eljárásban mozdítható el hivatalából.
 
 (6) Az ügyészség feladatai ellátásában csak a törvénynek van alárendelve.

@@ -12,12 +12,12 @@ Translate **Article 45 (Ratification of international treaties)** into Hungarian
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 45")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v4)
+5. The English original, embedded below (status: draft-v5)
 
 ### Output
 
 `translation/45-ratification-of-treaties.md` — frontmatter copied from the original plus
-`translated_from: draft-v4` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v5` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-45): translate Ratification of international treaties`.
 
@@ -121,9 +121,9 @@ primary_sources:
     url: "https://njt.jog.gov.hu/jogszabaly/2005-50-00-00"
 hungarian_baseline_used: full
 durability: HEADFORN 83% / TREATINI_1 64% / TREATAP_4 70% EUw; one peer repeal (NL 2002) noted, below the bar (topics 05/12)
-references_articles: [94]
-referenced_by_articles: [50]
-status: draft-v4
+references_articles: []
+referenced_by_articles: []
+status: draft-v5
 ---
 
 ## Article 45 — Ratification of international treaties
@@ -135,6 +135,5 @@ of other treaties.
 
 (2) The National Assembly’s prior approval is required before Hungary consents to
 be bound by a treaty affecting fundamental rights, committing public funds or
-concerning a matter reserved to legislation. A treaty transferring competences to
-the European Union is subject to Article 94.
+concerning a matter reserved to legislation.
 ````

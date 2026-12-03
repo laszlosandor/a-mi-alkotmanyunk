@@ -31,7 +31,7 @@ primary_sources:
 hungarian_baseline_used: partial
 durability: INITIAT 46% EUw, spreading +21; one peer removal (UA 2004), below the flip-flop bar (topic 09)
 references_articles: []
-referenced_by_articles: [42]
+referenced_by_articles: []
 status: draft-v1
 ---
 

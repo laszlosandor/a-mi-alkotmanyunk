@@ -27,11 +27,11 @@ primary_sources:
     why: "constitutional complaint; listed applicants including deputies and the Commissioner; courts may refer questions of law"
 hungarian_baseline_used: full
 durability: individual complaint is a coding gap (best proxy 27% EUw; AMPARO misses the Verfassungsbeschwerde); standing floor uncoded (topic 07)
-references_articles: [96, 97, 99]
-referenced_by_articles: [43, 68]
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+references_articles: [96, 97]
+referenced_by_articles: [43]
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 69. cikk — Az Alkotmánybíróság eljárása és az Alkotmánybírósághoz fordulás
@@ -44,8 +44,9 @@ translation_status: hu-v4
 
 (4) Ha az ügy eldöntése olyan törvény érvényességétől függ, amelyet a bíróság
 alkotmányellenesnek tart, a bíróság döntése előtt az Alkotmánybírósághoz fordul.
-E kötelezettség nem korlátozza a bíróságnak a 99. cikkből vagy az európai uniós
-jogból eredő hatáskörét.
+E kötelezettség nem korlátozza a bíróságnak az Alkotmány hatálybalépése előtt
+alkotott jogszabályokkal kapcsolatos vagy az európai uniós jogból eredő
+hatáskörét.
 
 (5) Az Alkotmánybíróság a folyamatban lévő eljárás alatt a súlyos és helyrehozhatatlan sérelem megelőzéséhez szükséges ideiglenes jogvédelmet nyújthat. Más bíróságok ideiglenes jogvédelmi hatásköre fennmarad.
 

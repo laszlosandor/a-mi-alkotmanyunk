@@ -37,9 +37,9 @@ primary_sources:
     url: "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/constitution.pdf"
 hungarian_baseline_used: partial
 durability: MEDCOM 16% EUw below-bar but durable where adopted; kept permissive with an anti-capture composition rule, deliberate (topics 14/16)
-references_articles: []
-referenced_by_articles: [43, 63, 67, 83, 84]
-status: draft-v4
+references_articles: [63, 67, 83, 84]
+referenced_by_articles: [43]
+status: draft-v5
 ---
 
 ## Article 86 — Independent authorities and offices
@@ -58,13 +58,14 @@ single political force can determine their decisions.
 (4) The rules in paragraphs (5) to (7) apply to the election by the National
 Assembly of:
 
-(a) the justices of the Constitutional Court;
+(a) the justices of the Constitutional Court (Article 67);
 
-(b) the members of the National Council of the Judiciary whom it elects;
+(b) the members of the National Council of the Judiciary whom it elects
+(Article 63);
 
-(c) the president of the State Audit Office; and
+(c) the president of the State Audit Office (Article 83); and
 
-(d) the Commissioner for Fundamental Rights.
+(d) the Commissioner for Fundamental Rights (Article 84).
 
 (5) The National Assembly may elect only a candidate proposed by a nominating
 body designated by law. Persons whom neither the National Assembly nor the

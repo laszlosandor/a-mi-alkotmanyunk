@@ -36,7 +36,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v4
 translated_from: draft-v4
-translation_status: hu-v4
+translation_status: hu-v5
 ---
 
 ## 79. cikk — A közpénzügyek alapelvei
@@ -51,5 +51,4 @@ között önkormányzati rendeletben is. A törvény alapján a közkiadásokhoz
 mindenki teherbíró képessége szerint járul hozzá.
 
 (3) A közkiadást létrehozó vagy növelő törvény megjelöli a fedezetéül
-szolgáló forrásokat; ennek ellenőrzése a törvényben meghatározott eljárás
-szerint történik.
+szolgáló forrásokat; ezt a törvényben meghatározott eljárásban ellenőrzik.

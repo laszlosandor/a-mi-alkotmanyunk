@@ -68,7 +68,7 @@ primary_sources:
 hungarian_baseline_used: full
 durability: retirement-age-by-law the EU plurality (58% EUw); the phase-in rule uncoded — anti-C-286/12 device (topic 07)
 references_articles: []
-referenced_by_articles: [64]
+referenced_by_articles: []
 status: draft-v2
 ---
 ```

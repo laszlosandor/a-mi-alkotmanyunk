@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 35: Right of asylum** of the proposed Hungarian constitution.
 
-This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v3**
+This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,7 +32,7 @@ This article belongs to Part IV — Duties and Citizenship. Current file status:
     - `research/topics/fundamental-rights-and-freedoms-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/09-*.md` (Article 9)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -47,7 +47,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Hungary grants asylum on the conditions set by law and by international agreements binding on Hungary. Every application for asylum is examined individually. No person may be returned to a country where they would face a real risk of persecution or of treatment contrary to Article 9.
+> Hungary grants asylum on the conditions set by law and by international agreements binding on Hungary. Every application for asylum is examined individually. No person may be returned or expelled to a country where they would face a real risk of persecution, the death penalty, torture, or other inhuman or degrading treatment or punishment.
 
 ### Drafting instructions
 
@@ -68,9 +68,9 @@ primary_sources:
     why: asylum tied to lack of freedoms in country of origin
 hungarian_baseline_used: partial
 durability: ASYLUM 53% EUw, distinctively EU; individual examination ECHR-aligned (topics 02/16)
-references_articles: [9]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

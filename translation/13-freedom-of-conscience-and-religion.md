@@ -26,11 +26,11 @@ primary_sources:
     why: "citizens may form congregations for worship according to their convictions"
 hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: [24]
-status: draft-v4
-translated_from: draft-v4
-translation_status: hu-v4
+status: draft-v5
+translated_from: draft-v5
+translation_status: hu-v5
 ---
 
 ## 13. cikk — A gondolat, a lelkiismeret és a vallás szabadsága
@@ -48,9 +48,8 @@ közösségek az államtól elválasztva, egyenlő jogokkal és a törvény kere
 szabadon működnek.
 
 (4) Bárki megtagadhatja lelkiismereti okból valamely jogszabályi kötelezettség
-teljesítését. E jog gyakorlásának feltételeit törvény határozza meg.
+teljesítését, a törvényben meghatározott feltételek szerint.
 
-(5) A vallás vagy a meggyőződés kinyilvánításának szabadsága kizárólag a
-24. cikk szerint korlátozható. A gondolat, a lelkiismeret és a vallás
-szabadsága még különleges jogrend idején sem függeszthető fel és nem
-korlátozható.
+(5) A gondolat, a lelkiismeret és a vallás szabadsága – a vallás vagy más
+meggyőződés kinyilvánításának törvényi korlátain kívül – semmilyen körülmények
+között, különleges jogrend idején sem függeszthető fel és nem korlátozható.

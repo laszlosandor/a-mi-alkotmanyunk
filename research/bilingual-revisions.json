@@ -36,6 +36,22 @@
             "source_sha256": "1067f9d69463fc3f1cac59382238e0857c5435b8d1c4291a9f456d7184cd2893",
             "body_sha256": "631c35dcbc1985576f2356ab68ea38ed483369f40ff6c78fee937243a62a1db0"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/00-preamble.md",
+            "source_sha256": "ec2a030d38bac84a63f7df2de957ffec15d8ae52096b1afd938cb555a91b06ac",
+            "body_sha256": "2baeab17addbb7da3d6f4596a8d2be0c1b36b33f8674b61ec54adec80e4c34e4"
+          },
+          "hu": {
+            "path": "translation/00-preamble.md",
+            "source_sha256": "ce3de85cd1e6089d097ba3a624a0738e1c3f2853a75e19157874fcc92f5af834",
+            "body_sha256": "4a9eec251ce216d35c6f74a3f50974339395d83cd5a115d89ef5de3eb204b65c"
+          }
         }
       ]
     },
@@ -187,6 +203,22 @@
             "path": "translation/02-sovereignty.md",
             "source_sha256": "19b7012dc4df67fd4785ad7644a9464821c6276210529e42a231783baad83329",
             "body_sha256": "8fadb178edc04d79fb974c5ced4d4481121e764dcb7da74cb0befe9d4782fa9d"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/02-sovereignty.md",
+            "source_sha256": "8340233433d820b94f7b55ff15752b327f1f9e00a7994a36ca3303eae6a128e2",
+            "body_sha256": "1510679ec12468cfb4c2c41729bf0838cb991e302c89f307f8974c1a7ff503a6"
+          },
+          "hu": {
+            "path": "translation/02-sovereignty.md",
+            "source_sha256": "439c06583ad46752270d70cd349a88e8fc621d9cfff712e5ebbb6604922375d8",
+            "body_sha256": "c7f1f202e429745d2a4602839f68f5d617f2f21f9f7734aaee1d3fa173c7e232"
           }
         }
       ]
@@ -544,6 +576,22 @@
             "source_sha256": "e9118780936ee574a4bad8bb5483997e053b42c05153b60bdcf723c3426adbc4",
             "body_sha256": "e669fbd0c55db71cbe98822a4dffbde4cac3b9e1acad94ea4c7191afffc2fb20"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/07-human-dignity.md",
+            "source_sha256": "bba2cd8ec1a45d981ed11fc05ef0a01da75543d96b39249c073071b453c869be",
+            "body_sha256": "4896d32a7ef1adf506905d56ed03e59d5e0c106f0b3a15e9f1b91c03af15a1e7"
+          },
+          "hu": {
+            "path": "translation/07-human-dignity.md",
+            "source_sha256": "1cd9db4ba432a8e277eb2739bf542e06c1d162e9db5a4ab2a7f19c2191ce7a1c",
+            "body_sha256": "daba2875e3edc1bdde0b0aa017f334203f96a16230963a9b841de763b51cfaa6"
+          }
         }
       ]
     },
@@ -680,6 +728,22 @@
             "source_sha256": "d7beb0b4a2d96fb9216d04d1890e085cb402ea6831dfe2414a8e0ea63a5d734e",
             "body_sha256": "6f272b152e85d6d5f3ac691847ca6de20f8c095eddfda315867cd2bfaa23252e"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/09-right-to-life.md",
+            "source_sha256": "e05179f997e85515f9cb0b313a2672e187e952d2a150c57ef92e5f8874f22df9",
+            "body_sha256": "758c89720454eef1a24e052e2669c5048e3a8d12aab61e11ddd63826646ea089"
+          },
+          "hu": {
+            "path": "translation/09-right-to-life.md",
+            "source_sha256": "127e25d88f41086dbfcba8531dccc74e28c15cc43a2da508a89ed0f4daa8da0f",
+            "body_sha256": "78ff02ade4a8270fe5b4966db846e888b8db8d98106312a94502ea44c3601afa"
+          }
         }
       ]
     },
@@ -779,6 +843,22 @@
             "path": "translation/10-personal-liberty.md",
             "source_sha256": "40acb937cf619e07b6625b7fb895924bd69eae94317fdf9aafa99697a7d3352f",
             "body_sha256": "7ea2dcc694b61e6ee270e54a6ec8296cf03c706b480f08d9fac1b0a8b1d83ae0"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/10-personal-liberty.md",
+            "source_sha256": "5c0bd81878eadd605875d5fc0850bc037f2cd456eabd9354890c24c61f5d7086",
+            "body_sha256": "4c25d3ca5986cb084915ecc4a873148fe39aea5625568d44affdb1305214dc85"
+          },
+          "hu": {
+            "path": "translation/10-personal-liberty.md",
+            "source_sha256": "6aaf96f05e4f1f96acf81ffa063c384e39782da7c6fe3fae2ef2d372a8a97807",
+            "body_sha256": "6d55bd60747f94ea924cf61624df4be69cd7b447721959c22a75674ab3434e5d"
           }
         }
       ]
@@ -1032,6 +1112,22 @@
             "source_sha256": "585e8e3ece651f516a3fad74e68880635e664bcaa04088e47a4211639ec1d7b0",
             "body_sha256": "8b2861368316db3a8c0c1d1116e7b295bb62ab427012454a61978c8f602d56dc"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "eb3ae7f35c3bc83fccefb431662ff3cea55378405de3a5f875977e848a6bb870",
+            "body_sha256": "a9b525f4f32abc7df8d23faef9d9fec97acbd16686a66f5ae767db0f31c35625"
+          },
+          "hu": {
+            "path": "translation/13-freedom-of-conscience-and-religion.md",
+            "source_sha256": "bb85412bcda436186fb815198dbb0f9ea4fac71e41939e98b0099b5b32d98f94",
+            "body_sha256": "49fad73bc7295d8b6583f172725a139d23b525134f50f46b70135adeac960476"
+          }
         }
       ]
     },
@@ -1131,6 +1227,22 @@
             "path": "translation/14-freedom-of-expression-and-media.md",
             "source_sha256": "949785d36a66f19140a00a08a407c2c4e82146ee1deb6291e94d0544b1fb9237",
             "body_sha256": "b756b5b8c057737d6038581327d3fce867b2a8c36600dc2e4ab8e3637460ead2"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/14-freedom-of-expression-and-media.md",
+            "source_sha256": "7bee106f4b21b088bee37e306d9806b326d90f309a31aab40ef46c7c82d7d083",
+            "body_sha256": "7d9c4893af4ed3875e590f4ec4cfb501e28423d308770d3f77689fe2f1bc9e8f"
+          },
+          "hu": {
+            "path": "translation/14-freedom-of-expression-and-media.md",
+            "source_sha256": "2286efe84f95ab4c574a63ca7d166675d6ebf0b9813c05e7e8903be713957fb4",
+            "body_sha256": "09a506069b37683167ab053a78f95f26d1252a95762126825752627e54f828a0"
           }
         }
       ]
@@ -1336,6 +1448,22 @@
             "source_sha256": "9a5800681473064dc35ffc3f58c790eae6a460b2343f20621182ab8512c15216",
             "body_sha256": "e72346c0191fddeca73b6bc655ab5b01302856f0bceea4ed1545cfacd573b069"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/17-freedom-of-movement.md",
+            "source_sha256": "0a52e669a01d6b08ab312226c4458e44d9b41c3d9a4d318ee705256e0cd3afc1",
+            "body_sha256": "23c375a01e17e39784f696cc79a397f21300d686a03570a3df35fca3c7009e5a"
+          },
+          "hu": {
+            "path": "translation/17-freedom-of-movement.md",
+            "source_sha256": "9daca9001bcd4f984715384391e3afe87e2f4a831595cf1216b2d11ff3e0aea2",
+            "body_sha256": "d35059e0bee98b586c16df7ac8b6956c67631a6945666984231ec7fe0313a936"
+          }
         }
       ]
     },
@@ -1435,6 +1563,22 @@
             "path": "translation/18-right-to-property.md",
             "source_sha256": "50e3b07b2ad69cd5f351faa5524e616e0f155163f6085e72e4f396e9f7d94723",
             "body_sha256": "8c784709ca1dd9c9c96fe34dbed61c80861fdc5f0cb09ebbe07e2105aac922b9"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/18-right-to-property.md",
+            "source_sha256": "2012e8463fa3cf3e944cc13868a61ec422abbba6b19b1809de523caef12baccd",
+            "body_sha256": "358f0c24e52c3ea627e6ab9e8ed24e9c716cf645cfe168b949eaa89758fbbabe"
+          },
+          "hu": {
+            "path": "translation/18-right-to-property.md",
+            "source_sha256": "35044d41d84fb9f07bf5236c91e5b9fb927b3d08fc9e526a6bc1583f5a8dc8be",
+            "body_sha256": "46dc527dc5519c681c33cbe63db83ae5d41d96fa8e27fec02d5eccd9cff9a5c6"
           }
         }
       ]
@@ -1652,6 +1796,22 @@
             "source_sha256": "5d8c7b13eee5553b0ca2103e4f7033733089775a2204c93eaaee6d5089ed2d4e",
             "body_sha256": "024469965719a6be7fc27dd66459d49317d9642858b68ebf428e397bb5b3a7da"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/20-fair-trial.md",
+            "source_sha256": "6ddae70f4a9292523656656ea91d465636e59864a45ea8d70ac8269ed612b124",
+            "body_sha256": "d88f46b37479f31a8fb78982ddae30f9c51a43898847e5a97841b5cc466163a7"
+          },
+          "hu": {
+            "path": "translation/20-fair-trial.md",
+            "source_sha256": "d86c8d04affe84f42972b072e44e05a8a9161dc63062014b4864029a705a4812",
+            "body_sha256": "7d0c821e668364619ca70158b3724d2397454e67cfa758843530a2776928aed3"
+          }
         }
       ]
     },
@@ -1719,6 +1879,22 @@
             "path": "translation/21-legality-in-criminal-matters.md",
             "source_sha256": "740f7123eb835790d4363a347438c1f4b9988615ee10e46478b9051018268826",
             "body_sha256": "b17273ade4242b495668b89a78e2bbb886ee59444a839b01c1b8973360acc4d6"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/21-legality-in-criminal-matters.md",
+            "source_sha256": "380e04f82d5b2650a55a9777aa52e0ddb720f65df961eeb7339e56550cf3228b",
+            "body_sha256": "99082c82903edbe840672b571401c6b56ba059216b9d4f8a16ac9e147498d013"
+          },
+          "hu": {
+            "path": "translation/21-legality-in-criminal-matters.md",
+            "source_sha256": "47a490e1a4457adb198de0de8774dd229ff2276f155132a4cf1a474fd76af029",
+            "body_sha256": "2e9f8148eb2554ef4a23fdcf06fd2b646db8575d609b89c3eeb7e5b4bb22c5b0"
           }
         }
       ]
@@ -1956,6 +2132,22 @@
             "source_sha256": "cc617621c61be7455d5eaee1adda9370adcf4f7af3cd6a25214bbe01a58309d4",
             "body_sha256": "dbe8e6070e7c94d10771c67be7fe567965189900e37a378f2c9943b1d9a02449"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/24-general-limitations.md",
+            "source_sha256": "eaf53bdd8b92de3174cd881c70e693a87311031167b9934e1b4a00603ff00135",
+            "body_sha256": "df4c8a77e862eea92dac0370811d07e7284d241cd853b97f490b0315aee105ac"
+          },
+          "hu": {
+            "path": "translation/24-general-limitations.md",
+            "source_sha256": "5c547e277709f96db050db2a67f33b811e3e34f28f17e8c8a9f70d28dadaa32d",
+            "body_sha256": "e3b5f2222263219cb239bc9fc379c811ecfb058f7dd67c33300583e4874082d0"
+          }
         }
       ]
     },
@@ -2055,6 +2247,22 @@
             "path": "translation/25-right-to-education.md",
             "source_sha256": "d3fdb682a595ee1ba3a884128c9d95d455bb26841637d44767f1b4f036cc8fa4",
             "body_sha256": "6f5a23fb2b09f611c0132f41d2ce2f53031f008108013292d828ec8c922eaabf"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/25-right-to-education.md",
+            "source_sha256": "5bee0a63cb17dad6d3e42bd5894893205e86c7c07d86db73327f57690973cd7a",
+            "body_sha256": "5cae407e6d5cff85c6adb2dfbc6106c17de15639152834303ffac2dec40f7624"
+          },
+          "hu": {
+            "path": "translation/25-right-to-education.md",
+            "source_sha256": "f3fd7f65e9a070b562d2f33af65c22b574cf6e6cdf9874b460569819eae09fb0",
+            "body_sha256": "7620f54302b61e2ad70b74a4a5ff2587398630ad42dac9c5b29b1fc008029aac"
           }
         }
       ]
@@ -2664,6 +2872,22 @@
             "source_sha256": "da859efb9fc6ac17568051094e2ef78981b4082c9b2417e5fb9dd2c85ac5c37d",
             "body_sha256": "7572fbd19a7081f98cacfb41a278d6eed2b6f44eb8e9d8adb3b3594e59e1ec3e"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/33-acquisition-and-loss-of-citizenship.md",
+            "source_sha256": "7e95852b8ea0f02900f2111d704742a54b2a69af4a0967495b00eed885699ec9",
+            "body_sha256": "b36a28dfa6c6dba745b1f3ccc14ee6072f09d6a76704f1a51c6831e58ddbffab"
+          },
+          "hu": {
+            "path": "translation/33-acquisition-and-loss-of-citizenship.md",
+            "source_sha256": "8bf26115d1349e93ac7e1049d3525a0390834357b29b5d9b67bc0a8eb2779712",
+            "body_sha256": "fd1c927f24722c1c6f4ef2bf833382fe4421165acb7eda7c6d577b736a27bd91"
+          }
         }
       ]
     },
@@ -2783,6 +3007,22 @@
             "path": "translation/35-right-of-asylum.md",
             "source_sha256": "e75c64726130f6809b0817c786f82119433dd46a18cde8ccc709038d4b62b306",
             "body_sha256": "b6f68f28bd1f34e0a7d65f1972d4d421843b597a90d6a44ac00fc59047c7cfc1"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/35-right-of-asylum.md",
+            "source_sha256": "c4c6fe70002312142b7ce6740c844e7d0e57aa70c7be4f87c8bd61a4814db8cf",
+            "body_sha256": "a28b8e12e16f3450b3f8d701d2ae0ad29dba3a164a0b9bb4fd6cb32ec7206214"
+          },
+          "hu": {
+            "path": "translation/35-right-of-asylum.md",
+            "source_sha256": "53eb768b78e52d1b6c74801be3e31b9caf772686758f01071c1f179ddbdc0c1d",
+            "body_sha256": "35a2399009accb75160a15b6c1831cc7abf8f767bdc8c1cfa879be84b78bf934"
           }
         }
       ]
@@ -2972,6 +3212,22 @@
             "source_sha256": "91df506d9717e08f5ca4a1f56d4eb79fa3b96af42687a987b415c55cd4dfb524",
             "body_sha256": "b77966eba3475b1d757291fd4304aef62eedd8e97fbc4887626c1b1f5dcc1aed"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/38-assembly-election-and-term.md",
+            "source_sha256": "48f43d9af1b0b62c4b77fac782199c3f4d78aaa998d80501817e386648d985d9",
+            "body_sha256": "055fefc0d3962dc0ab6a6b2b3b3ec71234c92e0377c175ba74e93103d5dac74e"
+          },
+          "hu": {
+            "path": "translation/38-assembly-election-and-term.md",
+            "source_sha256": "e42c2d2d0295c414867e7b94bb3f7046260dbc46d8ec5e371ecd4c3262c2c699",
+            "body_sha256": "5081e7503afa2f4f1a3cfa741245d889918daac0b705d362a21bc43e4105bd4b"
+          }
         }
       ]
     },
@@ -3139,6 +3395,22 @@
             "path": "translation/40-assembly-sessions-and-rules.md",
             "source_sha256": "6fa210d42d6a0bd886ea7688965f54ee335dd77c65a4b0660ee86a6a579723e9",
             "body_sha256": "28deb4fe7d96a001fe835bf29c858df0661804904ca949a9ca53463d17f431ea"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/40-assembly-sessions-and-rules.md",
+            "source_sha256": "0de7e7fa9b2b79523bbcb8274dbd7e7c7d6621d6528b0cfea28cc2ac04e723f8",
+            "body_sha256": "0bf9e213cfe1df336bf8eaf638f5c3c5ff07854265c9adba48906e85e1b13f4d"
+          },
+          "hu": {
+            "path": "translation/40-assembly-sessions-and-rules.md",
+            "source_sha256": "9128cfc5a598edc02cd084f1fa892ca9a38e9cc6b475392787f94e1e1accd5fb",
+            "body_sha256": "c09984a6ac682f1300696ff66997358b432feef69a201554de6093348a6d7a25"
           }
         }
       ]
@@ -3340,6 +3612,22 @@
             "source_sha256": "d6fb993394cc329e6caff7453b3463bac1518b4850d340cf930be6bded78eb11",
             "body_sha256": "6e8518929ec18c72049e7bea50164659d10b01bbe4c3005518b001fddc468d76"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/42-legislative-process.md",
+            "source_sha256": "3aa15945bd6258157dfd867b61f21a7952979ea821ec7929eea3b882d6d1b418",
+            "body_sha256": "4b46ed9d18a682121de9314a34606680ffc8cdc63044310f09f675a9c8ad589f"
+          },
+          "hu": {
+            "path": "translation/42-legislative-process.md",
+            "source_sha256": "7a8a0353ccc0ff2a21342bd277ba9d338620fb90d191450fb0630477512af46d",
+            "body_sha256": "2ab3066ebbfb468584b3fc99ed3dfb146f812935dd486c443a57936cfdbe4d37"
+          }
         }
       ]
     },
@@ -3390,6 +3678,22 @@
           "hu": {
             "path": "translation/43-cardinal-acts.md",
             "source_sha256": "cb298632dd7f27c30107ecfe88dd2fabc8ba67321f7be36f2d956bb33d629d62",
+            "body_sha256": "0d8e6a6bc22bb19d885b848a8dcd68a1bad093b737c1691c0761afc871fe7eae"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (2026-12-02 cross-ref sync)",
+          "note": "Inbound referenced_by_articles updated mechanically after pruning narrative outbound pointers",
+          "en": {
+            "path": "articles/43-cardinal-acts.md",
+            "source_sha256": "b46a70ec8bfd6fa22397f2cdfb1295f15e280831a3b03b520f620f76a3f377cd",
+            "body_sha256": "4912d280cad73cc0c5d13eea4d2f971de875675d674f7df4e0109bfd0eeebd21"
+          },
+          "hu": {
+            "path": "translation/43-cardinal-acts.md",
+            "source_sha256": "a71f4ec6af4a9c697d732a234da945ae74341aa90ac79264a5cd5ff551f666fa",
             "body_sha256": "0d8e6a6bc22bb19d885b848a8dcd68a1bad093b737c1691c0761afc871fe7eae"
           }
         }
@@ -3492,6 +3796,22 @@
             "source_sha256": "d2f86e46773a14730dce444f85b134f75f72ad98e178f5786b4e4d38ec2f2216",
             "body_sha256": "8c731e563f17416dd5751755d62c932b9fd03adbfebad829a6e7a98923525744"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/44-state-budget.md",
+            "source_sha256": "3736250b64d97872b24cbd198c50491a6b5a2cf3c80006c5a33538d6e1e70154",
+            "body_sha256": "52eecc6ee0cfb2b62177b9d24601eb9d33c784bb457145bd44dc42dc2fb524f7"
+          },
+          "hu": {
+            "path": "translation/44-state-budget.md",
+            "source_sha256": "47976f3a91f701a2418242dc45adbfd79701f0e6ef1941d4006179152021dd08",
+            "body_sha256": "88639f81a896ea8889ddc2c69c10bb99ed5b05d1d844f60a7090dbb907b7358e"
+          }
         }
       ]
     },
@@ -3575,6 +3895,22 @@
             "path": "translation/45-ratification-of-treaties.md",
             "source_sha256": "ace5cb9663ddf76ccf918563a2cbe291d82cd0cc34bc63839db9fcb31090e045",
             "body_sha256": "8128c78dd6f4c8b16b3ae92cac5ad75de48ded7b5232e74baf2e81e305e4c0c2"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/45-ratification-of-treaties.md",
+            "source_sha256": "bfabfa7afbcd162ce92feb5ed81deec3c9a3ca07476383a8b8a5c982af8e8519",
+            "body_sha256": "bbd203bd5fe5baa6df2d758604707043adc8401ba14d3177ddbb6ba20567d5da"
+          },
+          "hu": {
+            "path": "translation/45-ratification-of-treaties.md",
+            "source_sha256": "f503fa4183b6fad185148976e77813f6a4e996311c439617ca401bd9e7fd76a9",
+            "body_sha256": "07a56bd15283b1cd39c80a7480e74eff463e9ba0d8076b59ed6d3670786c91c2"
           }
         }
       ]
@@ -3660,6 +3996,22 @@
             "source_sha256": "837cdffab7a42881db22d2d58bf5e57e9cd1a25c370500bacef88afd8f1f4125",
             "body_sha256": "8a2dd6dd5c943eadcb7c54e6d5e125ea0941f70f242c7af85c48684535cc72d0"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/46-oversight-of-executive.md",
+            "source_sha256": "58ac4d4b4dbdf4694baa23dd6e18ab0f20ad54871afbd5b891f302497cc0bedb",
+            "body_sha256": "f1fb9329575e185afe252d27065d95526a59af5882afbed49db4afd6174452b1"
+          },
+          "hu": {
+            "path": "translation/46-oversight-of-executive.md",
+            "source_sha256": "5fd8ceb80bf2935b51ebfae53674fe47c394e361abaef8940057a5e2876a9157",
+            "body_sha256": "48e4df648856d35814d34ff0a93e5c0a6f85a7dad5820492426e23d374c34f66"
+          }
         }
       ]
     },
@@ -3743,6 +4095,22 @@
             "path": "translation/47-dissolution.md",
             "source_sha256": "4b3eafb3c4ff69f597f0fa8e4c03a54dac91f43041ce45bceb41aaf3f6456406",
             "body_sha256": "224c023ab4d657c087d69eee6a163dff0ab58d5d5bcdd7026693f6a8c44bce79"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/47-dissolution.md",
+            "source_sha256": "1a8aaeee0c275adc42a24070ad3b39bd0d2a64b52973a3ad070b5024856cacfb",
+            "body_sha256": "bbe1155ea833221fa67d5f94a6102c1bdaa557df28ec6818d35894118dbfbdfb"
+          },
+          "hu": {
+            "path": "translation/47-dissolution.md",
+            "source_sha256": "272d8b73d94401d3db5d7f0f20d170bb663cff363d4a31c3014746323a0d80d3",
+            "body_sha256": "f40f3bd5e15ac50ce464efa177f5d2cb117b20accc080a8bf69d80a3a5c693e2"
           }
         }
       ]
@@ -3844,6 +4212,22 @@
             "source_sha256": "5d1bb80611895afdc90ccc240de3b720bbf6b39c5dea6dc87530d48006424c1a",
             "body_sha256": "8a809f37739e1df41f82e9d672ea1394345388545266a82f62030cdcd7b7022b"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/48-president-status-and-election.md",
+            "source_sha256": "f0f51a209d8581af7e8d719ae25e04905fcb85416fe351429b4c61ff0c80326f",
+            "body_sha256": "3dbe3da47e60089c93c0288562cd9b01eca5d6e67d6325fc76461f765c421fca"
+          },
+          "hu": {
+            "path": "translation/48-president-status-and-election.md",
+            "source_sha256": "72379092a8eaba2e13797c5d4fce4482e58bd88bf81e7c33149f9a9d543679bf",
+            "body_sha256": "22522bc49da8026914591edbb3309315d494db2920c1bcec07d0cb145ff3afd7"
+          }
         }
       ]
     },
@@ -3927,6 +4311,22 @@
             "path": "translation/49-president-term-and-replacement.md",
             "source_sha256": "0ed8f46c096149f91154117274130427a9283eccc5ee236045247fb2cb3aa96b",
             "body_sha256": "20ced48e6ea73eb3940598754c0caa4e8daf5e8bca9ba4840d6875f1047d5a71"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/49-president-term-and-replacement.md",
+            "source_sha256": "ea965cd2708158002bb9bfa208bd341c13ccec7dbd4bd4f6c036343dd0ea56f1",
+            "body_sha256": "902edd5390f8f668a77cdb02ef5e71222b5772ece253f9189451cc2b7fe4150e"
+          },
+          "hu": {
+            "path": "translation/49-president-term-and-replacement.md",
+            "source_sha256": "08f8de62535242eb2e7163a9dd6c4e2a50706ed711b21ae6a9395b86b4c0f638",
+            "body_sha256": "fe9549e34b0a1e5764ede737e5591c6a04d5d0ef5bf161ba6a4994f005918081"
           }
         }
       ]
@@ -4028,6 +4428,22 @@
             "source_sha256": "fb527b3f765300d6dba4f737beae672d97a00c412ac61b0983a0383113ac45ea",
             "body_sha256": "c780eb5d137351a4b6c56f30b0019447b162f3e5b25785882fb2956b2006d397"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/50-president-powers.md",
+            "source_sha256": "e5d5dfb308ce852d23cba8d3497af6683dde9be22afefe5ad41d75599e48ba76",
+            "body_sha256": "f9550ad7b8f0d8b51a1a0c18208313803ef5debf98b63b2d749fd800afd2f13b"
+          },
+          "hu": {
+            "path": "translation/50-president-powers.md",
+            "source_sha256": "f324de8172d45ce68321d4a2211f2e077dfc640c842a8bf90f7008b78c275bb6",
+            "body_sha256": "ef2b0cf30b7c834f0267c711eaa3ef8669c0417556a1af82171ef8a53876ee66"
+          }
         }
       ]
     },
@@ -4110,6 +4526,22 @@
           "hu": {
             "path": "translation/51-countersignature-and-accountability.md",
             "source_sha256": "705380d476a377820c133464881b4abd1e4a2c9a4c60629aae2b486c0f11e9c9",
+            "body_sha256": "d899ece9462aa945f4742c8c080d8e81c71e49079cf8786ec77de9311003e962"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (2026-12-02 cross-ref sync)",
+          "note": "Inbound referenced_by_articles updated mechanically after pruning narrative outbound pointers",
+          "en": {
+            "path": "articles/51-countersignature-and-accountability.md",
+            "source_sha256": "a3cfab8ec1c00d9a672b70a6f0d70213de12831d3c55b95086e31987e418d76c",
+            "body_sha256": "4745a6f83afe707d455de7cbcbbdf5675d684cba3e97b136f285b9df219ae9ed"
+          },
+          "hu": {
+            "path": "translation/51-countersignature-and-accountability.md",
+            "source_sha256": "1be03b9d561cc016039fcba87a96fa12d6fc6aad14df398756d013349e068f0e",
             "body_sha256": "d899ece9462aa945f4742c8c080d8e81c71e49079cf8786ec77de9311003e962"
           }
         }
@@ -4212,6 +4644,22 @@
             "source_sha256": "639ac9208204548f5679c12c7611c998329c1f3911121ef20a628921d39d5b97",
             "body_sha256": "a88f34807c85937264900de654fd3c398415c7849d57e15e45db105137e8de99"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/52-removal-and-incapacity.md",
+            "source_sha256": "95ce36da2a1921741e3b1989074749ce5eb7adde1713062f8792e4eaa12b26b2",
+            "body_sha256": "f61c91a1b1095d2a64908e46f1e2feb09c5b9ad7d3d5ae9e6887c959d94572a1"
+          },
+          "hu": {
+            "path": "translation/52-removal-and-incapacity.md",
+            "source_sha256": "09b7d897d6ba657c9a5a94041a090cf9fb10fa28cb70c8c7df0c1a453a71061b",
+            "body_sha256": "2ea5e6ee2205ba8e1c6b21ba813703452261d4130e405d9c36254f9364ae5f4b"
+          }
         }
       ]
     },
@@ -4279,6 +4727,22 @@
             "path": "translation/53-government-status.md",
             "source_sha256": "cbde011457507db9f537c41da090caab4d95caccb164276cf46d3bfe31984883",
             "body_sha256": "1c1fcf2cfb23cc5df89e84451f0b677c22518201432526bd4c1996a62b495e6a"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/53-government-status.md",
+            "source_sha256": "1885ab4ffa7c1f34b99228da8ede1221cc5b0cc5dcc8abf298cebdf6f4442b2b",
+            "body_sha256": "3c8c72f9fa656b8bf98cdd6c579c643020725db4d9b348616ddadab045cf1f1e"
+          },
+          "hu": {
+            "path": "translation/53-government-status.md",
+            "source_sha256": "5dc8b28500c4cad922938e9ee219c04edc73e056bdd6208246ae7aaa6cc1d705",
+            "body_sha256": "94055013cb534176d93c12065d63efd41b864595f1d8ddaa355b49e253eb6f4a"
           }
         }
       ]
@@ -4380,6 +4844,22 @@
             "source_sha256": "d7f1108b4a567173ecfc8079aca2df823371c80c573c089015ebdfc2b066edae",
             "body_sha256": "cd1ae7b75765d41a20f014a0014fac3d67a6d11a225c87738cf19b56a47fbd83"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/54-government-formation.md",
+            "source_sha256": "6c5e856d91550ce782ec6c7de4d67fa070317d34182d607d2f3a09244fdd6f32",
+            "body_sha256": "ab6b5d93dbfb09de477166d2002e8cb981a4b3511be8640e5da7dbb5385a00ca"
+          },
+          "hu": {
+            "path": "translation/54-government-formation.md",
+            "source_sha256": "9bb2ad4c73087eb5a3509a468b9ca776b468e94efd75d4760391e6d2ce7de902",
+            "body_sha256": "435572f8f770f0725b101c527c8a109faf2417c51e8f19f3f4f975d8ca2f5dca"
+          }
         }
       ]
     },
@@ -4464,6 +4944,22 @@
             "source_sha256": "5f2ee4a2d5f4ca9b8a92c80fd8a0dd3a9036f211cc0999c48b12263cfe543c5d",
             "body_sha256": "77f48d39af8ab16655c6e61f2858dbe8eb4c6f92007a8f6d579c5992062af3f2"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/55-prime-minister.md",
+            "source_sha256": "caa5d2dc500eb1f37a4fe9182b19972aaee8979f7565ccabfa62dc6a00755030",
+            "body_sha256": "d080ea2f7cd108e62b5b4db54f5f8f3dac149fd161d1de633dbb02035d1eb3cb"
+          },
+          "hu": {
+            "path": "translation/55-prime-minister.md",
+            "source_sha256": "a3c1148c931243aa5294c36b97b34e9549f89ed5df62639e0ba83707c68fa686",
+            "body_sha256": "f96781adcd248c5cfb3fabe613afdf06f9a9078a175b71175d7469d7deb4058b"
+          }
         }
       ]
     },
@@ -4515,6 +5011,22 @@
             "path": "translation/56-ministers.md",
             "source_sha256": "1f8d8cf2494c25c6134edcc91057611dfde63f61a60e27f7a91252b2d983fa49",
             "body_sha256": "d1368d43f64eafac45cd8127ac5ef1b8503fe116ad2db8844f84f79fbbfa6d35"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/56-ministers.md",
+            "source_sha256": "94281687d24c7a09bdff411c74880bce134f3846eebbdea3985def5a6e6bfe5f",
+            "body_sha256": "dd2caf1f328792e472650cbc0ca6226eea5a1ada82876c3253aaa01326fe7686"
+          },
+          "hu": {
+            "path": "translation/56-ministers.md",
+            "source_sha256": "d282a99a19da15791b979703e702b05eb4c0d62ff55a68d7366a7fef80a69a95",
+            "body_sha256": "d28618630775c37b012690d07c4b20312237de5ce28790b35dd093a7ee725071"
           }
         }
       ]
@@ -4616,6 +5128,22 @@
             "source_sha256": "fcbc0f9d8c90c5080f69d0b990dda88ace97d495d4774dee9b70b50f0daad16b",
             "body_sha256": "ea9a531a05b97bf5683487562ab8338bc403d304a8d70c06e0e80762f79b0090"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/57-constructive-no-confidence.md",
+            "source_sha256": "918c0478b651496b04fee528a2d6a7ba84d8f4db1691417f5334ea0f5055b916",
+            "body_sha256": "84b0e2de8079a1f1e3a4a0c88cfba9c4e613d914f0a444e401553f107b72f6c9"
+          },
+          "hu": {
+            "path": "translation/57-constructive-no-confidence.md",
+            "source_sha256": "10f2cb09eb3ab88c0f213911d580b2a99ffa0343c379c7fb1d5352d2330b35bb",
+            "body_sha256": "aa6a294ffe8a396cc344399ac341b4d00359cca4339c6d35a325d58f8aa13678"
+          }
         }
       ]
     },
@@ -4683,6 +5211,22 @@
             "path": "translation/58-government-powers.md",
             "source_sha256": "c2738d66e1577fb2cf80a7b7efe373a1c17a51a36acac35a43f319f39fd24cd4",
             "body_sha256": "6a47558b5d1ece5eef1e55d4be9d97a09716107979b3ec8b86030b7d77c9712b"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/58-government-powers.md",
+            "source_sha256": "43563fee21b82d00e2a1d52446482d18d953bf0b2a0f25307825450f700ec2f7",
+            "body_sha256": "5a70d520844ed9eef30abdcaab4f6e4db938e1dc5c1e90edd85ebc70b6f51563"
+          },
+          "hu": {
+            "path": "translation/58-government-powers.md",
+            "source_sha256": "7b9753768bc8b83ec2eaab3942ecbbe6c744b019c67d2e1659338f47dbcb7720",
+            "body_sha256": "69a155c167ff67077e29ead1e523f19b3925dac68c06455681133aa90cd79338"
           }
         }
       ]
@@ -4924,6 +5468,22 @@
             "source_sha256": "91c674207bd8079221ac1657e6154c198f58cc6166c2cb75445a62522ae1531e",
             "body_sha256": "5b1f4f7417abcb4e78d07c72d636f2aae80d4019b902aa77e150b5565298a5a3"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (2026-12-02 cross-ref sync)",
+          "note": "Inbound referenced_by_articles updated mechanically after pruning narrative outbound pointers",
+          "en": {
+            "path": "articles/62-status-of-judges.md",
+            "source_sha256": "5ad173a26554dad8a22374e7d1aaa3d847034b6d18f44a3b8618623e59f497d5",
+            "body_sha256": "13500bf2f3c263941b9fcaddc202395515b496c7ca808ea53ae991dc0460fb73"
+          },
+          "hu": {
+            "path": "translation/62-status-of-judges.md",
+            "source_sha256": "f0d2bc155351a61a541618ed3fe66869e462fa598a0fa85b62d57f02b4d448b5",
+            "body_sha256": "5b1f4f7417abcb4e78d07c72d636f2aae80d4019b902aa77e150b5565298a5a3"
+          }
         }
       ]
     },
@@ -5024,6 +5584,22 @@
             "source_sha256": "badb8e972b4f7f4fcd0bf2bf97a8214158a96d78774fdadec7790ad479daefcc",
             "body_sha256": "f5f109be01bf0cc1dfcf9d5f05196887555ef995d58fafd6ce05d55fb7b2822e"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/63-administration-of-judiciary.md",
+            "source_sha256": "0f39204796ae7306858580da73c093927e6721340703b038de65d73951d865eb",
+            "body_sha256": "f62988dab7153762fb7c97bbd29d0d4f7addba873fe4a1bb4731d2252b2b015c"
+          },
+          "hu": {
+            "path": "translation/63-administration-of-judiciary.md",
+            "source_sha256": "c10849b37f6502b87af5feeab7ded6a260d3f08e8b1fdc758f0140e88706338a",
+            "body_sha256": "8a9312422357d33207a2b898ccddcad4e36ff99d3f8a2850f9cd048cbef817bd"
+          }
         }
       ]
     },
@@ -5091,6 +5667,22 @@
             "path": "translation/64-public-prosecution.md",
             "source_sha256": "e5ca824d804f4add4bf02831ca35082a615c94f86c3e5bf3e642004f0a5e682e",
             "body_sha256": "538934742dfc81be7ca1456abbaec798922829930661199dc22a68ca0c9bb881"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/64-public-prosecution.md",
+            "source_sha256": "49cd42c08da4e899e0a55900d981594c6d3d192c24e3d3385392aeb903e20f85",
+            "body_sha256": "330a0992d45ddc18c0f314e23ad5a77a8d067b5c425680372e27313649edaf53"
+          },
+          "hu": {
+            "path": "translation/64-public-prosecution.md",
+            "source_sha256": "eadffb04021097618c7817833d0c8a4e9a2859d0f0432ea1554bdb1be2a79470",
+            "body_sha256": "b50500ae65769bd7284cf16b143e0430731339295c2dea826bef176dfb8e992e"
           }
         }
       ]
@@ -5376,6 +5968,22 @@
             "source_sha256": "1600cd224da4cf299e37fd46e0a2a83ab3fb76ee64c94954640fe283dd167ad8",
             "body_sha256": "2c171e77311f07e5ff88c016f7c14065241d2868501707367067d4bb8836b001"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/67-constitutional-court-election.md",
+            "source_sha256": "9394e8d81eeba0ab6d9b6f59bd6f13c2b74169eff1cec733629aa3978376b237",
+            "body_sha256": "c3a870ec063ca529f5257508d3476bdb3fa196de9f17de0df69f5b0c2efb954c"
+          },
+          "hu": {
+            "path": "translation/67-constitutional-court-election.md",
+            "source_sha256": "3f25549774e6d99659cb029d9ce0422544491c7e2913b083ba241c6db4117d83",
+            "body_sha256": "29d60685460c2496e7fb8be013c3b1350ec805e7c41dbe32c95e65a84e304d13"
+          }
         }
       ]
     },
@@ -5492,6 +6100,22 @@
             "source_sha256": "79ec8d3a1ff2481dc4485d6802737cc2a9fd1440620cf079e1215548e34a6ed0",
             "body_sha256": "af417ae47d2941544b7a497a19892c7daca8f720ab1d5659c2450b742ce5b159"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "42ace6bbc09b84223df6ed4e0f740200b75c3b2b298a9c1c448a5a86441fd9bb",
+            "body_sha256": "f325280dbd1c36a53760c14dbe6645e5462c6b1ce478e113aa02f32368af5080"
+          },
+          "hu": {
+            "path": "translation/68-constitutional-court-jurisdiction.md",
+            "source_sha256": "d019b6a72d22d88deb13b9937ab5c16d51cd872a8e493358e314667133d32700",
+            "body_sha256": "d85aa2b55412670a2c4ea29e4425400b191c37bb8854c689c33b4c72dcf5dff1"
+          }
         }
       ]
     },
@@ -5575,6 +6199,22 @@
             "path": "translation/69-constitutional-court-procedure.md",
             "source_sha256": "dc3106d3c44d9b2793cfc657942a110854dd7fd8778bcf8c0e75d48ea570d373",
             "body_sha256": "ee340c95c0f31e9120d6e4b9ac70fad7dc24460006e92be91872054ab63cb1cc"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/69-constitutional-court-procedure.md",
+            "source_sha256": "28437274c0b404ff488c49d881b479f3f91a533bfe2ac8a2668d1e26c52f8447",
+            "body_sha256": "ce0bf7b0c76e1ab0938fbf10e6ea5d7ae8247965dce74abce015bb4d0d3a3c56"
+          },
+          "hu": {
+            "path": "translation/69-constitutional-court-procedure.md",
+            "source_sha256": "de6b3230af7271784fdfa0ff02cc44fce01a971f4456bbbf8881d98b3806bfaf",
+            "body_sha256": "9020aeffa40aa949e8f62507227bc52d16916e6e54e131411868148267afb86e"
           }
         }
       ]
@@ -6064,6 +6704,22 @@
             "source_sha256": "d7239265063c872b5be4991c97a227b400a1ccbcaf6a852e6271fc73806c7d00",
             "body_sha256": "5c930e67ac081ec0eba9283d34d900f86482ecd9117e3254d7a3d7f113edb81c"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (2026-12-02 cross-ref sync)",
+          "note": "Inbound referenced_by_articles updated mechanically after pruning narrative outbound pointers",
+          "en": {
+            "path": "articles/75-electoral-principles.md",
+            "source_sha256": "8e43b442bedfa6077a6c507023cbf39d4c00935653d991c3d6bd8f8e942a4752",
+            "body_sha256": "2c63e14ebca5754acd5f9fc5dfddc32fbe2f3459314d9be5926bf11ee9440d7c"
+          },
+          "hu": {
+            "path": "translation/75-electoral-principles.md",
+            "source_sha256": "b618d9984d90c3d9d5d09cf9532ba1b267a1cd7633bbf85039a0dcefb633fa24",
+            "body_sha256": "5c930e67ac081ec0eba9283d34d900f86482ecd9117e3254d7a3d7f113edb81c"
+          }
         }
       ]
     },
@@ -6163,6 +6819,22 @@
             "path": "translation/76-electoral-administration.md",
             "source_sha256": "3fd86ee9ea52f9f21a87f0f08e6c02bd1570fee7a9763ee6d81c94028d649c28",
             "body_sha256": "250951b248beaaeed511db35d6bfc88d8485f9b69e5e1fd835d0ae1c295b8a18"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/76-electoral-administration.md",
+            "source_sha256": "b42f876055f48cb89097f89a4cc236fa0b8d6e7c21c0c478f14147495447d908",
+            "body_sha256": "78557f786056f6f482132b92ab71f1fb62a92e5cf32b006685ee0918291056d3"
+          },
+          "hu": {
+            "path": "translation/76-electoral-administration.md",
+            "source_sha256": "dbe2aac8ceb54a5a15dbe8e1cbdfe81b288db0d9663e6dc0631149ddafe80f9c",
+            "body_sha256": "990ad6bcc3175e2c533e19db8359506b520d9f175673b5531790e98b78fa4717"
           }
         }
       ]
@@ -6268,6 +6940,22 @@
             "source_sha256": "d89a410b30ed8209b56e1d00dae6978022e47bd371cea6b2fe4e512ba17cb627",
             "body_sha256": "22925457ecd89679ff93ab9eb187465608ea7e20af3cfa58a8b5bf7d1ed14ce9"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (2026-12-02 cross-ref sync)",
+          "note": "Inbound referenced_by_articles updated mechanically after pruning narrative outbound pointers",
+          "en": {
+            "path": "articles/78-citizens-initiative.md",
+            "source_sha256": "2741a7bbc4ad6f2630222fb403f70732ce085486ffdc041fe74a9f8f2e4c029f",
+            "body_sha256": "36003cfd14f6b4d561a0ff736f917370ef1804257770b1931aa39bbf83326851"
+          },
+          "hu": {
+            "path": "translation/78-citizens-initiative.md",
+            "source_sha256": "38b0f107f1ce110b25649fff03d5d1c0fc394fd18f07533b79524de821e813ef",
+            "body_sha256": "22925457ecd89679ff93ab9eb187465608ea7e20af3cfa58a8b5bf7d1ed14ce9"
+          }
         }
       ]
     },
@@ -6352,6 +7040,22 @@
             "source_sha256": "f8611da40ee5198fcf76c65c543ac2390bf2dba2e349f1bcc11913572eef5d7f",
             "body_sha256": "d04b6e60ab025aff3f39e5e6e8c5dbb36cb75487d42a791d904f7b4b3654ff25"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/79-public-finance-principles.md",
+            "source_sha256": "bd246497865f80023ec50eea36f9ea2689d86c2edff8150dd8a8b2615571e6d8",
+            "body_sha256": "1edb2a9dd3752725f9e2836a849a342d6037574357959fff34537fc4b55d2e9b"
+          },
+          "hu": {
+            "path": "translation/79-public-finance-principles.md",
+            "source_sha256": "7b4a9cdc44c2ea0cc17335045d73acf437a9dab796b81fad3705d7e6ef4374cb",
+            "body_sha256": "141a0260dafca5aa45beda7298be5d5558eed2d3b6ff9e7041918f3ffcbb088b"
+          }
         }
       ]
     },
@@ -6435,6 +7139,22 @@
             "path": "translation/80-state-budget-rules.md",
             "source_sha256": "e41e128222e8cfcb536d8faa3729c9ae7fdb887a99b7cea83bbad5831dd585fb",
             "body_sha256": "36988db60013cb4be55dc5b352f7a7be0f9de133a156ceda5e9a9008f1c1739f"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/80-state-budget-rules.md",
+            "source_sha256": "91729b6353c4a6a5c26e704db18738f1bf0a387cb20559daab3343e75bb29075",
+            "body_sha256": "2b7f99d0333f9433c948e448d004c9bea510a2f3657c4965e55d4e51205ec31e"
+          },
+          "hu": {
+            "path": "translation/80-state-budget-rules.md",
+            "source_sha256": "365f9b9356afa127e01753f41e394b9832386283bb4cf9db74b43c09a863de6c",
+            "body_sha256": "37c4e6811a3f7889103b82f9e70d1c208133f9be6263392ec2ce3ea377007e44"
           }
         }
       ]
@@ -6604,6 +7324,22 @@
             "source_sha256": "3f7da5572269b582f5e8db553d46d1b81746fe2702c29246f87453704ada1eaa",
             "body_sha256": "17e76f852d82a98feb02d05220a293b25fd24ab93014afd7503e36b3329d91cf"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/82-national-bank.md",
+            "source_sha256": "49d34eda85c124f0243e0b2476b0c99eb83a4dd590e4a34cc3f7f2fa99c81177",
+            "body_sha256": "e06dd5271a27107b94cf2242c14fa84fdf9c3bc141139db5a94b321dc5750ef6"
+          },
+          "hu": {
+            "path": "translation/82-national-bank.md",
+            "source_sha256": "fb333e0ce3031f51a5af92d17911423e06909e26ebb262b816f5fed39aca7737",
+            "body_sha256": "7a9578473c0fe8ee2bab698899c102d247652de60aef53a71dd8fa298e20e409"
+          }
         }
       ]
     },
@@ -6736,6 +7472,22 @@
             "source_sha256": "f513546b8a50b7c239cc6133d1fbdb55c1af2a470fa4b10101eb59f0ab68a196",
             "body_sha256": "6826697b1a944d9e8eca16ba333549b9a6a82bb6c24e6c903bf96dfc7959ee38"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/83-state-audit-office.md",
+            "source_sha256": "8bafb43a000cdfa3aaff250d966845cd0d41bd75adf97fec321aaccb9470ebae",
+            "body_sha256": "903b314be4d4697171663c1298202bc8f870cdf7a40e5d339c9fd5017f453768"
+          },
+          "hu": {
+            "path": "translation/83-state-audit-office.md",
+            "source_sha256": "35a13f43552f52edbf2253e50de034b8dc696f2c529378c9a218e48068e512b3",
+            "body_sha256": "a9cdbc3055f15656eb676a6cddc438e94ba0031a93885f896e89cd9fe3b9089e"
+          }
         }
       ]
     },
@@ -6851,6 +7603,22 @@
             "path": "translation/84-commissioner-for-fundamental-rights.md",
             "source_sha256": "7e553282838f94c73f86e6e05c665972b42d59b14cb8e7f3ebecb7abe4356f49",
             "body_sha256": "96959f650d1c62fe2ae4ecd3a65bb2a0c75715fd553e91412343bc686df366f3"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "c971e5b765431441859c0244cb7ebaea447eef8b678cd4a607197cf0eede2090",
+            "body_sha256": "30a27777552ec426322665ab3d9fde8f6081a9a2b7ad03783940a88b56eabefb"
+          },
+          "hu": {
+            "path": "translation/84-commissioner-for-fundamental-rights.md",
+            "source_sha256": "bb81190b1ca298aa3db1856c1e6d0fb1739eac32577a11d2a6b5622e806610d6",
+            "body_sha256": "ce52d929c68f0e8d19a4eeeed28b79083f8b7422402b823af280f074ef66fe7e"
           }
         }
       ]
@@ -7004,6 +7772,22 @@
             "source_sha256": "96275fc46383fa5f6591841839a275a6ecf3f137050f3d77bf23d7875314b4bb",
             "body_sha256": "07315514e0c7169143239b0b6697f7d633d336e4ec72051fcf959cc713064e25"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/86-independent-regulatory-authorities.md",
+            "source_sha256": "0067d5f4c705ff187d6dfd83bc9613c46257f6937b3bea882269e921841dbd2f",
+            "body_sha256": "26ac15344a24fe52f79f79c938d4c0ff37156cfd6cf04f8fc5fa6e42c1508667"
+          },
+          "hu": {
+            "path": "translation/86-independent-regulatory-authorities.md",
+            "source_sha256": "069d0791e895ceb7db934d55923ade4ef124c94a36d97d52d304d4c992660b20",
+            "body_sha256": "14afaab35829034407d102370ab76515604dde2c6fa2ca8c65c5ddb98d716283"
+          }
         }
       ]
     },
@@ -7054,6 +7838,22 @@
           "hu": {
             "path": "translation/87-armed-forces-and-defence.md",
             "source_sha256": "096f59b8db4e78f50f5529aecf124612e468f3d02909a42e1661655f9d9d6e17",
+            "body_sha256": "75e0a826921feac6391da470db6cdd2976033b473c6c7b2ee86466fd01464e83"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (2026-12-02 cross-ref sync)",
+          "note": "Inbound referenced_by_articles updated mechanically after pruning narrative outbound pointers",
+          "en": {
+            "path": "articles/87-armed-forces-and-defence.md",
+            "source_sha256": "2eb0d0c5bff516cb9295fb699ac59cd653062e4f7fe244815e58a87fded2b151",
+            "body_sha256": "3a176b5def2062db21974e1ea1b06c79a233384da1b1097cd6ebd7ac10806576"
+          },
+          "hu": {
+            "path": "translation/87-armed-forces-and-defence.md",
+            "source_sha256": "1f3aa5d908213f742b75e6da3fcd78ed613c224e106e75800eeab0f27189d8d7",
             "body_sha256": "75e0a826921feac6391da470db6cdd2976033b473c6c7b2ee86466fd01464e83"
           }
         }
@@ -7156,6 +7956,22 @@
             "source_sha256": "24868c08391ec21ef56f2f901ba938bfe06fc16968df9381c963ef5ad1173260",
             "body_sha256": "2b98b463c9c69d39a9e38fd49ba9e9f364e86ce7c2779e85df6c29cb1d9b39ea"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (2026-12-02 cross-ref sync)",
+          "note": "Inbound referenced_by_articles updated mechanically after pruning narrative outbound pointers",
+          "en": {
+            "path": "articles/88-declaration-of-states-of-exception.md",
+            "source_sha256": "3d68539349eb7e7112c0eb58236b8ecc34dc73c3a9c9d11c0bf78880a7cdd195",
+            "body_sha256": "984fa948c71c5ac4bccd4e5979ec6fac9cc2e2abb5932fb6fffd025b71a80c59"
+          },
+          "hu": {
+            "path": "translation/88-declaration-of-states-of-exception.md",
+            "source_sha256": "2e3d538c298a2ccf525c262765675acb5a2eba0f6abf145bf7783431c8df0739",
+            "body_sha256": "2b98b463c9c69d39a9e38fd49ba9e9f364e86ce7c2779e85df6c29cb1d9b39ea"
+          }
         }
       ]
     },
@@ -7223,6 +8039,22 @@
             "path": "translation/89-powers-during-state-of-exception.md",
             "source_sha256": "ccf1710bfcde0ecf674ff500716f1c75aa800060f3a3fb9beb9e2a4aed91c446",
             "body_sha256": "83d1d6a9dc803f423be3d87e67d256b4346e5927cb66a405b5841dd9bcae4624"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/89-powers-during-state-of-exception.md",
+            "source_sha256": "35f2cb96492144d5883c0576d5ce9fb963b49303b733c5bb531922c9b83428cd",
+            "body_sha256": "19598a905659293813ea84bba413d7242b679b8e16b3d555482a0ff0d851dbc6"
+          },
+          "hu": {
+            "path": "translation/89-powers-during-state-of-exception.md",
+            "source_sha256": "e0027ec1eed1ee7d0a1d4157300834de8157e0482045b0fe19bfa18c9e5c2662",
+            "body_sha256": "43a1c48d5132937ee3775d36006bec22edff2f0cd4a3a0c2ce7947373e608d81"
           }
         }
       ]
@@ -7407,6 +8239,22 @@
             "path": "translation/91-termination-of-states-of-exception.md",
             "source_sha256": "0a295c67c5b8ff14ae274bc214ce0fcb60c4d27da7a96e2affa5bde481c364d5",
             "body_sha256": "028e470d2a575e0f09f3c5bbe9de7e782f60ab89099dbaf27834fa6fbd964a88"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/91-termination-of-states-of-exception.md",
+            "source_sha256": "bf0b5c048dc750a7f7ab7ab9183f9196088b6f748acc4db8961f6943f5373b3e",
+            "body_sha256": "cb9c0d8d0556451437863aacc213220314b91ae1f247034fea227985c70fd91f"
+          },
+          "hu": {
+            "path": "translation/91-termination-of-states-of-exception.md",
+            "source_sha256": "cd9c518b76b0f3d37141523bad79bf285d9cdd704697c647d7bd6d6f510fa6a7",
+            "body_sha256": "fc7cbf77261256b8dd21d15fbc97c576181a3cd2d4ae4a8a760c35862991299c"
           }
         }
       ]
@@ -7612,6 +8460,22 @@
             "source_sha256": "22a1f505cc2caa708ce239a8c800177643011ae238074aacf4a04fd467ba0c9a",
             "body_sha256": "073b2d274060247b4e82ede5445f7baeff1b0232ecb7b4d8864050e2225d4b22"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (2026-12-02 cross-ref sync)",
+          "note": "Inbound referenced_by_articles updated mechanically after pruning narrative outbound pointers",
+          "en": {
+            "path": "articles/94-european-union-membership.md",
+            "source_sha256": "0a7e20b0040f45919e6ea39f788d69a321cbcdf4abe11768fd7c2d9dfe940985",
+            "body_sha256": "c0e847fff90c41a19980a10308439b24f37d26067e14fdef7b7d6ae3581a47f9"
+          },
+          "hu": {
+            "path": "translation/94-european-union-membership.md",
+            "source_sha256": "5f546d7d141b3001549d08244a9c01844e3c0a29220a246cad6e76a85c8522e4",
+            "body_sha256": "073b2d274060247b4e82ede5445f7baeff1b0232ecb7b4d8864050e2225d4b22"
+          }
         }
       ]
     },
@@ -7716,6 +8580,22 @@
             "source_sha256": "754d06f41647e262a9c2cdf0340c5e133f648f22007da3f594664c0ac32b20a7",
             "body_sha256": "2323441d76d5de2e9c33441b07c99c5f81cfdbea114010c66d4592817889e0cb"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/96-amendment-procedure.md",
+            "source_sha256": "ba319c0a7bdb1ad332e311d71399402232339542ee839390a9827e8aa02f7020",
+            "body_sha256": "1e4ef766da958a3a32402388649f45ed63f843cf0af0c6e3e3aad08a176131de"
+          },
+          "hu": {
+            "path": "translation/96-amendment-procedure.md",
+            "source_sha256": "6a2d8af0b39a330a4323ba20c3c8aaa094ce9ee4430d557eacd6cee739f85369",
+            "body_sha256": "18806f55db4ffd9febd62e40b9b6015d373b78dea52034e436cce822a8be14f9"
+          }
         }
       ]
     },
@@ -7783,6 +8663,22 @@
             "path": "translation/97-material-limits-on-amendment.md",
             "source_sha256": "ff829377079f23dae10120a744348a2915da425cda97f428383a07d7df3e81eb",
             "body_sha256": "821f692595cad69051d9add8588bce72dbaf550d7d4056498a0bd619bc1dd614"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/97-material-limits-on-amendment.md",
+            "source_sha256": "a1370057c51dd7841abef00806aac7a3f44c2ed6fff50280b7ba09f1ad09f5d1",
+            "body_sha256": "7290b6bf86de3ced07c4424b1f63e6a5712acb731187f5944ac790e48c61117d"
+          },
+          "hu": {
+            "path": "translation/97-material-limits-on-amendment.md",
+            "source_sha256": "49866b0c6966477c07978442afe290bdc6abb95b12a88cdbf882a4784ea3c101",
+            "body_sha256": "857597163d0da71ffbae5719343d73ef6cec248e2a0ecb1321624be6c1d9d6e7"
           }
         }
       ]
@@ -7920,6 +8816,22 @@
             "source_sha256": "284788d15376a780bd8e2102b3522a64105cfd9a73eb8ba1efeae80c24c16cb4",
             "body_sha256": "b401eeeb1e1f7f646b4b439d49c75d7ad87af4774da510b39b20da38ee5918f5"
           }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "metadata-review",
+          "reviewer": "Antigravity (2026-12-02 cross-ref sync)",
+          "note": "Inbound referenced_by_articles updated mechanically after pruning narrative outbound pointers",
+          "en": {
+            "path": "articles/99-continuity-of-legislation.md",
+            "source_sha256": "51bbe47b22658891a2fb7e9047ea88c029cd4f35c887345a0fa2c895db54ee5b",
+            "body_sha256": "3583ec9d9aa2f229c0ff4123218656b35a73cdb1060cf1935f930c387b5a035c"
+          },
+          "hu": {
+            "path": "translation/99-continuity-of-legislation.md",
+            "source_sha256": "3231eef5cb6e0c8eabd8704e8115e2fc54300e30e68b121e7ec9b48dd86206bc",
+            "body_sha256": "b401eeeb1e1f7f646b4b439d49c75d7ad87af4774da510b39b20da38ee5918f5"
+          }
         }
       ]
     },
@@ -7971,6 +8883,22 @@
             "path": "translation/100-continuity-of-institutions.md",
             "source_sha256": "99e9e8473b0b63cf727f7ba046de131d876dbfc07e8ee80cea0c85232bf25e38",
             "body_sha256": "bf5e194fb90990e771e88bb54c2964802111110b4772519b6823034c11dc0fea"
+          }
+        },
+        {
+          "recorded_at": "2026-12-02T18:45:37+00:00",
+          "kind": "bilingual-review",
+          "reviewer": "Antigravity (2026-12-02 Hungarian prose & cross-ref pass)",
+          "note": "Polished Hungarian prose, pruned narrative cross-references, deduplicated ministerial/citizenship/emergency clauses, and broadened Art. 46(3)/83(1) evaluation to public policies, programmes, revenue raising, and spending; native legal proofreading still pending",
+          "en": {
+            "path": "articles/100-continuity-of-institutions.md",
+            "source_sha256": "3f15d593d47a605d6edf25ced4fd2e6946b4c781b3539f05872fc05198e73c7a",
+            "body_sha256": "075fa90a729a0ded3f2b545c92c92afd56ebde5ab7b2a16816c7a0f286a2a742"
+          },
+          "hu": {
+            "path": "translation/100-continuity-of-institutions.md",
+            "source_sha256": "47dc1ae870e430dee0a048c18a955296fc650f38d8725fbba0b5298ad787c71f",
+            "body_sha256": "d80b26954a25ea84996942c275c0fd0ca1772cc8058f1f4ec6ec6407309ca58d"
           }
         }
       ]

@@ -91,42 +91,28 @@ mechanically derived from those `cross_refs_out` values.
 > retaining all normatively operative cross-references (including non-derogable
 > and split-regime clauses in Articles 9, 13, 17, 24, 89 and the closed
 > cardinal-Act list in Article 43).
+>
+> **Cross-reference simplification & native prose round, 2026-12-02.** Removed
+> foreshadowing pointers to exceptions stated in other articles (Articles 9, 13,
+> 17, 24[88/89], 35, 38, 42, 44, 45, 47, 49, 50, 52, 54, 57, 58, 63, 64, 67, 68,
+> 69[99], 76, 83, 84, 89[88], 91, 96[88]) and consolidated the four independent-office
+> election links inside the single closed list in Article 86(4). Only 9 of 102
+> units now carry numbered outbound references (36 directed edges, mostly inside
+> the four closed enumerations in Articles 24, 43, 86, and 101).
 
 ## Outbound references (article references → which articles)
 
 | Source | Targets | Nature |
 |--------|---------|--------|
-| 9 | 24 | ordinary bodily-integrity limits; absolute prohibitions retained |
-| 13 | 24 | manifestation limits; inner freedom of thought, conscience, and religion absolute |
-| 17 | 24 | ordinary movement/exit limits; citizen entry guarantee retained |
-| 24 | 7, 9, 13, 21, 88, 89 | non-derogable rights enumeration; emergency framework limits |
-| 35 | 9 | non-refoulement (no return to risk of treatment contrary to Article 9) |
-| 38 | 40, 43, 75, 91 | election timetable, first sitting, cardinal rules and emergency postponement |
-| 42 | 43, 78 | citizens' initiative and cardinal-Act adoption |
+| 24 | 7, 9, 13, 21 | closed non-derogable rights and principles enumeration |
 | 43 | 38, 41, 69, 76, 81, 85, 86, 88, 89, 90, 91, 94 | closed (exhaustive) list of cardinal-Act subjects |
-| 44 | 47 | budget-failure dissolution subject to the emergency bar |
-| 45 | 94 | competence-transfer treaties subject to the EU clause |
-| 47 | 91 | electoral timetable subject to emergency postponement |
-| 49 | 40, 48, 52 | Speaker succession, taking office and Court-determined incapacity |
-| 50 | 42, 45, 47, 51 | presidential powers subject to promulgation, treaty, dissolution and countersignature rules |
-| 52 | 49 | interim presidential replacement during incapacity proceedings |
-| 54 | 47, 57 | dissolution after sixty days subject to the emergency bar; formation after a lost confidence vote |
-| 57 | 54 | refusal of confidence opens government formation |
-| 58 | 87, 88 | Government directs the armed forces, subject to the defence and emergency articles |
-| 63 | 86 | Assembly-elected Council members follow the common rules for independent offices |
-| 64 | 62 | Prosecutor General removable only on the grounds and procedure of Article 62(3) |
-| 67 | 86 | election of justices follows the common rules for independent offices |
-| 68 | 69 | constitutional complaints brought under Article 69 |
-| 69 | 96, 97, 99 | amendment review and ordinary courts retained powers |
-| 76 | 38 | electoral-system cycle floor coupling |
-| 77 | 97 | referendum may not concern the subjects Article 97 protects |
-| 83 | 86 | election of the president of the State Audit Office follows the common rules |
-| 84 | 86 | election of the Commissioner follows the common rules |
-| 89 | 24, 88 | ordinary limitations, non-derogation, and emergency legal basis |
-| 91 | 88 | parliamentary renewal threshold |
-| 93 | 94 | separate European Union effects |
-| 96 | 38, 42, 43, 88, 97 | amendment procedure: referendum triggers (96-core, 38, 43-expansion); promulgation under 42; bar during emergency |
-| 101 | 38, 48, 66, 67, 73, 81, 88 | transitional bridges for elections, courts, local government, debt and emergency laws |
+| 69 | 96, 97 | constitutional amendment review jurisdiction |
+| 77 | 97 | referendum exclusion of eternity-core subjects |
+| 86 | 63, 67, 83, 84 | closed list of independent offices under the common nomination and six-month fallback rules |
+| 89 | 24 | ordinary rights limits and non-derogable list during a state of exception |
+| 93 | 94 | distinct European Union law hierarchy |
+| 96 | 38, 42, 43, 97 | amendment referendum triggers (97-core, 38, 43-expansion) and promulgation rules under 42 |
+| 101 | 38, 48, 66, 67, 73, 81, 88 | transitional bridges for elections, courts, local government, debt, and emergency laws |
 
 ## Inbound references (who references which article)
 
@@ -135,43 +121,33 @@ Derived mechanically from the authoritative outbound references.
 | Article | Referenced by |
 |---------|---------------|
 | 7 | 24 |
-| 9 | 24, 35 |
+| 9 | 24 |
 | 13 | 24 |
 | 21 | 24 |
-| 24 | 9, 13, 17, 89 |
-| 38 | 43, 76, 96, 101 |
-| 40 | 38, 49 |
+| 24 | 89 |
+| 38 | 43, 96, 101 |
 | 41 | 43 |
-| 42 | 50, 96 |
-| 43 | 38, 42, 96 |
-| 45 | 50 |
-| 47 | 44, 50, 54 |
-| 48 | 49, 101 |
-| 49 | 52 |
-| 51 | 50 |
-| 52 | 49 |
-| 54 | 57 |
-| 57 | 54 |
-| 62 | 64 |
+| 42 | 96 |
+| 43 | 96 |
+| 48 | 101 |
+| 63 | 86 |
 | 66 | 101 |
-| 67 | 101 |
-| 69 | 43, 68 |
+| 67 | 86, 101 |
+| 69 | 43 |
 | 73 | 101 |
-| 75 | 38 |
 | 76 | 43 |
-| 78 | 42 |
 | 81 | 43, 101 |
+| 83 | 86 |
+| 84 | 86 |
 | 85 | 43 |
-| 86 | 43, 63, 67, 83, 84 |
-| 87 | 58 |
-| 88 | 24, 43, 58, 89, 91, 96, 101 |
-| 89 | 24, 43 |
+| 86 | 43 |
+| 88 | 43, 101 |
+| 89 | 43 |
 | 90 | 43 |
-| 91 | 38, 43, 47 |
-| 94 | 43, 45, 93 |
+| 91 | 43 |
+| 94 | 43, 93 |
 | 96 | 69 |
 | 97 | 69, 77, 96 |
-| 99 | 69 |
 
 The [18 November review](reviews/cross-refs-2026-11-18.md) checked the eight
 revised articles and their procedural counterparts. The numbered edges are
@@ -183,8 +159,7 @@ The [19 November review](reviews/cross-refs-2026-11-19.md) checked each explicit
 
 - 39/68/69/70: direct appeal from loss of a seat, interim relief and the effect of judgment.
 - 45/50/51/68/93: treaty approval, independent presidential referral, and the stay before consent.
-- 51/54/55/56: appointment, optional oath and responsibility to the Assembly.
-
+- 51/53/54/55/56: Government composition, appointment, optional oath, and parliamentary responsibility.
 - 24/89: ordinary limits, absolute prohibitions and non-derogation.
 - 38/40/44/47/54/57/91: regular elections, first sitting, dissolution
   (budget failure, failed formation), confidence and exceptional postponement.
@@ -194,8 +169,8 @@ The [19 November review](reviews/cross-refs-2026-11-19.md) checked each explicit
 - 48/49/52/88: presidential succession, incapacity and emergency certification.
 - 43: exhaustive cardinal-Act subjects; no new cardinal subject by implication.
 - 93/94: treaty hierarchy and distinct Union-law effects. Article 94 has no
-  outbound reference, but receives references from 43, 45 and 93.
+  outbound reference, but receives references from 43 and 93.
 
 ## Units without explicit outbound article references
 
-Preamble, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 39, 40, 41, 46, 48, 51, 53, 55, 56, 59, 60, 61, 62, 65, 66, 70, 71, 72, 73, 74, 75, 78, 79, 80, 81, 82, 85, 86, 87, 88, 90, 92, 94, 95, 97, 98, 99, 100.
+Preamble, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 70, 71, 72, 73, 74, 75, 76, 78, 79, 80, 81, 82, 83, 84, 85, 87, 88, 90, 91, 92, 94, 95, 97, 98, 99, 100.

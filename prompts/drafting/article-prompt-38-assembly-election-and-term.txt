@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 38: Election and term of the National Assembly** of the proposed Hungarian constitution.
 
-This article belongs to Part V — The National Assembly. Current file status: **draft-v3**
+This article belongs to Part V — The National Assembly. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -32,10 +32,7 @@ This article belongs to Part V — The National Assembly. Current file status: *
     - `research/topics/elections-and-referenda-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/40-*.md` (Article 40)
-    - `articles/43-*.md` (Article 43)
-    - `articles/75-*.md` (Article 75)
-    - `articles/91-*.md` (Article 91)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -51,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> The Assembly's four-year electoral period runs from its first sitting. The regular poll occurs in the sixty days before the fourth anniversary; the National Election Commission publishes the date at least ninety days ahead. Only Article 91 permits postponement. Universal equal direct secret voting, the proportional-or-mixed model, nationality participation and the cardinal-Act framework remain unchanged.
+> The Assembly's four-year electoral period runs from its first sitting. The regular poll occurs in the sixty days before the fourth anniversary; the National Election Commission publishes the date at least ninety days ahead. Universal, equal, direct, free, and secret voting, the proportional-or-mixed model, nationality participation, and the cardinal-Act framework remain unchanged.
 
 ### Drafting instructions
 
@@ -72,9 +69,9 @@ primary_sources:
     why: constitutional electoral requirements with statutory detail; the Hungarian cardinal-Act reservation is an adaptation
 hungarian_baseline_used: full
 durability: 4-year term 69% EUw post-1990 convergence point; PR floor Defensible minority, deliberate (topics 05/09)
-references_articles: [40, 43, 75, 91]
-referenced_by_articles: [43, 76, 96, 101]
-status: draft-v3
+references_articles: []
+referenced_by_articles: [43, 96, 101]
+status: draft-v4
 ---
 ```
 

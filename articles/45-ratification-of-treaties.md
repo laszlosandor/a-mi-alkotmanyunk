@@ -34,9 +34,9 @@ primary_sources:
     url: "https://njt.jog.gov.hu/jogszabaly/2005-50-00-00"
 hungarian_baseline_used: full
 durability: HEADFORN 83% / TREATINI_1 64% / TREATAP_4 70% EUw; one peer repeal (NL 2002) noted, below the bar (topics 05/12)
-references_articles: [94]
-referenced_by_articles: [50]
-status: draft-v4
+references_articles: []
+referenced_by_articles: []
+status: draft-v5
 ---
 
 ## Article 45 — Ratification of international treaties
@@ -48,5 +48,4 @@ of other treaties.
 
 (2) The National Assembly’s prior approval is required before Hungary consents to
 be bound by a treaty affecting fundamental rights, committing public funds or
-concerning a matter reserved to legislation. A treaty transferring competences to
-the European Union is subject to Article 94.
+concerning a matter reserved to legislation.

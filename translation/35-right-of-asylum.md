@@ -26,11 +26,11 @@ primary_sources:
     why: "right to asylum under the Geneva Convention; no removal to a serious risk of death, torture or inhuman treatment"
 hungarian_baseline_used: partial
 durability: ASYLUM 53% EUw, distinctively EU; individual examination ECHR-aligned (topics 02/16)
-references_articles: [9]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v3
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v4
 ---
 
 ## 35. cikk — A menedékjog
@@ -39,5 +39,6 @@ translation_status: hu-v3
 szerződésekben meghatározott feltételek szerint menedékjogot biztosít. Minden
 menedékjog iránti kérelmet egyedileg bírálnak el.
 
-(2) Senki sem küldhető vissza olyan országba, ahol üldöztetés vagy a
-9. cikkbe ütköző bánásmód valós veszélye fenyegeti.
+(2) Senki sem küldhető vissza vagy utasítható ki olyan országba, ahol
+üldöztetés, halálbüntetés, kínzás vagy más embertelen, illetve megalázó
+bánásmód vagy büntetés valós veszélye fenyegeti.

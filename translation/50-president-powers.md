@@ -26,27 +26,26 @@ primary_sources:
     why: "the enumerated powers of the President of the Republic"
 hungarian_baseline_used: full
 durability: pardon 96% EUw; decree power deliberately omitted — the most-stripped HoS power, net-negative post-1990 (topics 04/06)
-references_articles: [42, 45, 47, 51]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 50. cikk — A köztársasági elnök hatáskörei és feladatai
 
 (1) A köztársasági elnök:
 
-(a) kihirdeti a törvényeket, és a 42. cikk szerint visszaküldheti vagy az
-Alkotmánybíróságnak megküldheti azokat;
+(a) kihirdeti a törvényeket, és visszaküldheti őket az Országgyűlésnek vagy
+megküldheti az Alkotmánybíróságnak;
 
-(b) képviseli Magyarországot a nemzetközi kapcsolatokban, és a 45. cikk
-szerint nemzetközi szerződéseket köt;
+(b) képviseli Magyarországot a nemzetközi kapcsolatokban, és nemzetközi
+szerződéseket köt;
 
 (c) megbízza és fogadja a diplomáciai képviselőket;
 
-(d) az Alkotmányban meghatározott esetekben, a 47. cikk szerint feloszlatja
-az Országgyűlést;
+(d) az Alkotmányban meghatározott esetekben feloszlatja az Országgyűlést;
 
 (e) rendkívüli ülésszakra hívja össze az Országgyűlést;
 
@@ -56,6 +55,3 @@ kegyelmezés jogát;
 (g) állami kitüntetéseket adományoz; és
 
 (h) gyakorolja az Alkotmányban ráruházott további hatásköröket.
-
-(2) A köztársasági elnök intézkedései az 51. cikk szerint ellenjegyzéshez
-kötöttek.

@@ -30,16 +30,15 @@ primary_sources:
     why: "judges elected by two-thirds of all the members; a term is extended by up to six months until a successor takes office"
 hungarian_baseline_used: partial
 durability: 9-year term is the EU norm (43% EUw; the 12-year shell was a 2011 HU innovation at 5%); the 2/3, staggering, and gate are uncoded load-bearing safeguards (topic 07)
-references_articles: [86]
-referenced_by_articles: [101]
-status: draft-v4
+references_articles: []
+referenced_by_articles: [86, 101]
+status: draft-v5
 ---
 
 ## Article 67 — Election and term of justices
 
 (1) The justices of the Constitutional Court are elected by the National
-Assembly by a majority of two-thirds of all its members, as provided in
-Article 86.
+Assembly by a majority of two-thirds of all its members.
 
 (2) The National Assembly elects each justice from among the candidates put
 forward, for that office, by a nominating body in which judges elected by their

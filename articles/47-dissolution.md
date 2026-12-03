@@ -29,9 +29,9 @@ primary_sources:
     why: "the Congress may not be dissolved while a state of alarm, emergency or siege is in force"
 hungarian_baseline_used: partial
 durability: HoS dissolution power 85% EUw; conditional limits uncoded (topics 05/06)
-references_articles: [91]
-referenced_by_articles: [44, 50, 54]
-status: draft-v4
+references_articles: []
+referenced_by_articles: []
+status: draft-v5
 ---
 
 ## Article 47 — Dissolution and end of term
@@ -48,4 +48,4 @@ days after it ends.
 
 (4) Within five days of dissolution, the National Election Commission sets and
 publishes the date of the general election. Polling takes place between
-forty-five and sixty days after dissolution, subject to Article 91.
+forty-five and sixty days after dissolution.

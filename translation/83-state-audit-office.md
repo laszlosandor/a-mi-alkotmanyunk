@@ -41,19 +41,19 @@ primary_sources:
     why: "the Court of Accounts assists Parliament with public policy evaluation and publishes reports"
 hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
-references_articles: [86]
-referenced_by_articles: []
-status: draft-v7
-translated_from: draft-v7
-translation_status: hu-v6
+references_articles: []
+referenced_by_articles: [86]
+status: draft-v8
+translated_from: draft-v8
+translation_status: hu-v7
 ---
 
 ## 83. cikk — Az Állami Számvevőszék
 
-(1) Az Állami Számvevőszék az Országgyűlés legfőbb pénzügyi ellenőrző szerve.
-Ellenőrzi az állami költségvetés végrehajtását, valamint a közpénzekkel és a
-nemzeti vagyonnal való gazdálkodást. Vizsgálja, hogy a közpénzből finanszírozott
-programok elérik-e céljukat, és milyen költséggel.
+(1) Az Állami Számvevőszék az Országgyűlés legfőbb pénzügyi és gazdasági
+ellenőrző szerve. Ellenőrzi az állami költségvetés végrehajtását, a
+közpénzekkel és a nemzeti vagyonnal való gazdálkodást, továbbá kiértékeli az
+állami programok és a közpénzügyi intézkedések eredményességét és ráfordításait.
 
 (2) A Számvevőszék önállóan határozza meg ellenőrzési programját. Az
 ellenőrzése alá tartozó szervezetek kötelesek rendelkezésére bocsátani a
@@ -61,8 +61,8 @@ feladatai ellátásához szükséges információkat. A Számvevőszék az
 Országgyűlésnek számol be, és jelentéseit közzéteszi.
 
 (3) Az Állami Számvevőszék elnökét az Országgyűlés az összes képviselő
-kétharmadának szavazatával, a 86. cikk szerint választja meg. Az elnök
-megbízatása kilenc évre szól, és nem újítható meg.
+kétharmadának szavazatával választja meg. Az elnök megbízatása kilenc évre
+szól, és nem újítható meg.
 
 (4) Az Állami Számvevőszék elnökét és számvevőit feladataik ellátásában a
 bírákéval azonos függetlenség illeti meg.

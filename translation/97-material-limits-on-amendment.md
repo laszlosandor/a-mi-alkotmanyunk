@@ -30,7 +30,7 @@ references_articles: []
 referenced_by_articles: [69, 77, 96]
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v2
+translation_status: hu-v3
 ---
 
 ## 97. cikk — Az alkotmánymódosítás tartalmi korlátai
@@ -50,6 +50,5 @@ lényeges tartalmukat érinti.
 
 (e) az Alkotmánybíróság felülvizsgálati hatáskörére.
 
-(3) Egy rendelkezés akkor vonatkozik a (2) bekezdés szerinti tárgyra, ha
-módosítása csökkentené azt a védelmet, amelyet e tárgy az Alkotmány alapján
-élvez.
+(3) Egy rendelkezés akkor tartozik a (2) bekezdés körébe, ha módosítása
+csökkentené azt a védelmet, amelyet e tárgykörök az Alkotmány alapján élveznek.

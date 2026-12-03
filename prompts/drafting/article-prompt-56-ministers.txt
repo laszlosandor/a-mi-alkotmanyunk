@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 56: Ministers and ministries** of the proposed Hungarian constitution.
 
-This article belongs to Part VII — The Government. Current file status: **draft-v1**
+This article belongs to Part VII — The Government. Current file status: **draft-v2**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -46,7 +46,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Ministers head ministries. Each Minister is responsible for the affairs of their portfolio and accountable to the National Assembly. The structure of ministries is set out in law.
+> Within the general guidelines of the Government's policy, each Minister independently directs their ministry or assigned portfolio and answers for it to the National Assembly. The list of ministries is set out in law.
 
 ### Drafting instructions
 
@@ -69,7 +69,7 @@ hungarian_baseline_used: full
 durability: cabinet 100% EUw; collective responsibility 89% EUw (topic 06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 ```
 

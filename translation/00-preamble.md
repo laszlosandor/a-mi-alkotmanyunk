@@ -21,7 +21,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v2
 translated_from: draft-v2
-translation_status: hu-v2
+translation_status: hu-v3
 ---
 
 ## Preambulum
@@ -34,8 +34,8 @@ szabadság, az igazságosság és a jogállamiság alapjaira építjük;
 merítve a magyar államiság több mint ezer évéből, valamint a nemzedékek
 által megteremtett és megőrzött nyelvből és kultúrából;
 
-hűen 1848 és 1956 forradalmainak szelleméhez, amelyek e nemzet számára
-szabadságot és önrendelkezést követeltek;
+hűen 1848 és 1956 forradalmainak szelleméhez, amelyek szabadságot és
+önrendelkezést követeltek nemzetünknek;
 
 megbecsülve a Magyarországon élő nemzetiségeket mint politikai közösségünk
 alkotó részeit, és megerősítve, hogy ez az ország mindenki otthona, aki
@@ -50,7 +50,7 @@ megújítva az 1989-ben és 1990-ben létrehozott demokratikus rendet;
 ápolva a határokon túl élő magyarokkal való kötelékeket, és támogatva
 nyelvük és kultúrájuk megőrzését;
 
-elkötelezve Európa egysége, valamint a béke és a népek közötti
+elkötelezetten Európa egysége, valamint a béke és a népek közötti
 együttműködés mellett, az Európai Unió egyenrangú tagjaként;
 
 a jövő nemzedékek javára gondozva és őrizve Magyarország természeti

@@ -12,12 +12,12 @@ Translate **Article 67 (Election and term of justices)** into Hungarian, produci
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 67")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v4)
+5. The English original, embedded below (status: draft-v5)
 
 ### Output
 
 `translation/67-constitutional-court-election.md` — frontmatter copied from the original plus
-`translated_from: draft-v4` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v5` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-67): translate Election and term of justices`.
 
@@ -117,16 +117,15 @@ primary_sources:
     why: "judges elected by two-thirds of all the members; a term is extended by up to six months until a successor takes office"
 hungarian_baseline_used: partial
 durability: 9-year term is the EU norm (43% EUw; the 12-year shell was a 2011 HU innovation at 5%); the 2/3, staggering, and gate are uncoded load-bearing safeguards (topic 07)
-references_articles: [86]
-referenced_by_articles: [101]
-status: draft-v4
+references_articles: []
+referenced_by_articles: [86, 101]
+status: draft-v5
 ---
 
 ## Article 67 — Election and term of justices
 
 (1) The justices of the Constitutional Court are elected by the National
-Assembly by a majority of two-thirds of all its members, as provided in
-Article 86.
+Assembly by a majority of two-thirds of all its members.
 
 (2) The National Assembly elects each justice from among the candidates put
 forward, for that office, by a nominating body in which judges elected by their

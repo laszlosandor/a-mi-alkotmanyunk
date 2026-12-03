@@ -27,11 +27,11 @@ primary_sources:
     why: "appeals against elections are decided by an Election Review Board chaired by a judge"
 hungarian_baseline_used: partial
 durability: "dedicated constitutional electoral body codes at 20.469% EU weight; 71.537% codes neither listed body, not a verified delegation-to-law majority; independence, boundaries and timing are uncoded design choices (topic 09, September errata)"
-references_articles: [38]
+references_articles: []
 referenced_by_articles: [43]
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v5
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v6
 ---
 
 ## 76. cikk — A választási igazgatás és a választókerületek kialakítása
@@ -47,7 +47,7 @@ lehetőleg ugyanannyi lakos jusson egy mandátumra. A Választókerületi Bizott
 közzéteszi, hogy választókerületenként hány lakos jut egy mandátumra, és
 megindokolja az adott választási szint összesített arányától való eltéréseket.
 
-(4) A 38. cikk szerinti választási rendszer módosításait, ideértve a választókerületek határait, csak a kihirdetésük után legalább egy évvel tartott választáson lehet alkalmazni. Ha ennél korábbi választást írnak ki, arra a korábbi szabályok vonatkoznak. A módosításokat sarkalatos törvényben fogadják el.
+(4) Az országgyűlési választási rendszer módosításai – ideértve a választókerületek határait is – csak a kihirdetésük után legalább egy évvel tartott választáson alkalmazhatók; ennél korábbi választáson a korábbi szabályok irányadók. E módosításokat sarkalatos törvényben kell elfogadni.
 
 (5) Ugyanez az egyéves szabály vonatkozik a helyi választásokat szabályozó törvények módosítására.
 

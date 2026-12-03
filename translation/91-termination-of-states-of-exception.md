@@ -23,11 +23,11 @@ primary_sources:
     why: "the Seimas decides whether to hold a regular election or to extend terms in time of war"
 hungarian_baseline_used: partial
 durability: "Election postponement and recovery periods are uncoded design choices; the Polish recovery model is narrowed by necessity, territorial scope, review and a latest voting date (topic 10)."
-references_articles: [88]
-referenced_by_articles: [38, 43, 47]
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v4
+references_articles: []
+referenced_by_articles: [43]
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v5
 ---
 
 ## 91. cikk — A különleges jogrend megszüntetése
@@ -35,8 +35,8 @@ translation_status: hu-v4
 (1) A különleges jogrend megszűnik a kihirdetett időtartam lejártával, az
 Országgyűlés döntésével, vagy ha az azt indokoló feltételek már nem állnak fenn.
 
-(2) A különleges jogrend kizárólag az Országgyűlésnek a 88. cikk (2)
-bekezdése szerinti új kihirdetésével hosszabbítható meg.
+(2) A különleges jogrendet csak az Országgyűlés hosszabbíthatja meg, az összes
+képviselő kétharmadának szavazatával hozott újabb döntéssel.
 
 (3) A különleges jogrend önmagában nem halaszt el választást vagy
 népszavazást. Az Országgyűlés az összes képviselő kétharmadának szavazatával

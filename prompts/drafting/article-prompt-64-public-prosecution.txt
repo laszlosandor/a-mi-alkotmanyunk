@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 64: The Public Prosecution Service** of the proposed Hungarian constitution.
 
-This article belongs to Part VIII — The Judiciary. Current file status: **draft-v3**
+This article belongs to Part VIII — The Judiciary. Current file status: **draft-v4**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part VIII — The Judiciary. Current file status: **draf
     - `research/topics/the-judiciary-and-constitutional-court-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/62-*.md` (Article 62)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -45,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> The Public Prosecution Service exercises the State's authority to prosecute criminal offences and to represent the public interest in proceedings set out by law. The Prosecutor General is appointed for a non-renewable term of nine years on the nomination of the National Council of the Judiciary, subject to confirmation by the National Assembly. The Prosecutor General may be removed before the end of the term only on the grounds and by the procedure applicable to judges (Article 62); the Service exercises its functions subject only to the law.
+> The Public Prosecution Service exercises the State's authority to prosecute criminal offences and to represent the public interest in proceedings set out by law. The National Council of the Judiciary nominates the Prosecutor General, and the National Assembly confirms the appointment, for a non-renewable term of nine years. The Prosecutor General may be removed before the end of the term only on the grounds and by the procedure applicable to judges; the Service exercises its functions subject only to the law.
 
 ### Drafting instructions
 
@@ -66,9 +66,9 @@ primary_sources:
     why: detailed autonomous prosecution
 hungarian_baseline_used: partial
 durability: NA-elected prosecutor was an 11% EUw minority — relocated to the council route; 9-yr non-renewable insulation (topic 07)
-references_articles: [62]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
+status: draft-v4
 ---
 ```
 

@@ -12,12 +12,12 @@ Translate **Article 56 (Ministers and ministries)** into Hungarian, producing
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 56")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v1)
+5. The English original, embedded below (status: draft-v2)
 
 ### Output
 
 `translation/56-ministers.md` — frontmatter copied from the original plus
-`translated_from: draft-v1` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-56): translate Ministers and ministries`.
 
@@ -115,15 +115,14 @@ hungarian_baseline_used: full
 durability: cabinet 100% EUw; collective responsibility 89% EUw (topic 06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v1
+status: draft-v2
 ---
 
 ## Article 56 — Ministers and ministries
 
-(1) The Ministers head the ministries.
+(1) Within the general guidelines of the Government's policy, each Minister
+independently directs their ministry or assigned portfolio and answers for it to
+the National Assembly.
 
-(2) Each Minister is responsible for the affairs of their portfolio and is
-accountable to the National Assembly.
-
-(3) The structure of the ministries is set out in law.
+(2) The list of ministries is set out in law.
 ````

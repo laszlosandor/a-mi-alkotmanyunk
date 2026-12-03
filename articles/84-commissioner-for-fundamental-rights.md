@@ -35,9 +35,9 @@ primary_sources:
     why: "the Commissioner is elected by two-thirds of the members for six years"
 hungarian_baseline_used: full
 durability: OMBUDS 55% EUw (a floor), net +38, zero genuine peer repeals (topic 14)
-references_articles: [86]
-referenced_by_articles: []
-status: draft-v5
+references_articles: []
+referenced_by_articles: [86]
+status: draft-v6
 ---
 
 ## Article 84 — The Commissioner for Fundamental Rights
@@ -47,8 +47,7 @@ persons and investigates complaints against public authorities. Any person may
 apply to the Commissioner.
 
 (2) The Commissioner is elected by a majority of two-thirds of all the members
-of the National Assembly, as provided in Article 86. The term is six years and
-may not be renewed.
+of the National Assembly. The term is six years and may not be renewed.
 
 (3) The Commissioner is independent in the exercise of the mandate and reports
 annually to the National Assembly.

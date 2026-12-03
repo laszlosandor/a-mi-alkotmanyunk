@@ -29,9 +29,9 @@ primary_sources:
     why: "right to life; no torture or inhuman or degrading punishment or treatment"
 hungarian_baseline_used: full
 durability: Mainstream + durable; death-penalty bar 70% EUw, distinctively EU (topic 02)
-references_articles: [24]
-referenced_by_articles: [24, 35]
-status: draft-v2
+references_articles: []
+referenced_by_articles: [24]
+status: draft-v3
 ---
 
 ## Article 9 — Right to life and physical and mental integrity
@@ -44,6 +44,5 @@ punishment.
 
 (3) The death penalty is prohibited.
 
-(4) The protection against arbitrary deprivation of life and the prohibitions
-in paragraphs (2) and (3) apply in all circumstances. Physical and mental
-integrity may be limited only as provided in Article 24.
+(4) The prohibition on arbitrary deprivation of life and the prohibitions in
+paragraphs (2) and (3) apply without limitation in all circumstances.

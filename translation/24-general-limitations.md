@@ -61,27 +61,24 @@ primary_sources:
     why: "fundamental rights are irrevocable; listed rights may not be restricted even in war or emergency"
 hungarian_baseline_used: partial
 durability: "uncoded — proportionality/essential-content has no CCP variable; first-pass: the single most durable rights-protection mechanism in the corpus (topic 02)"
-references_articles: [7, 9, 13, 21, 88, 89]
-referenced_by_articles: [9, 13, 17, 89]
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v5
+references_articles: [7, 9, 13, 21]
+referenced_by_articles: [89]
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v6
 ---
 
 ## 24. cikk — Az alapvető jogok és korlátozásuk általános szabályai
 
-(1) Alapvető jog kizárólag törvényben korlátozható. A korlátozás kizárólag mások
-jogainak, a nemzetbiztonságnak, a közbiztonságnak és a közrendnek, a
-közegészségnek, a környezetnek vagy az Alkotmány által védett más értéknek a
-védelmét szolgálhatja. A jog csak a cél eléréséhez szükséges és azzal arányos
-mértékben korlátozható. Az alapvető jogot korlátozó törvény általánosan, nem pedig
-egyedi esetre szól.
+(1) Alapvető jogot csak általános hatályú, nem egyedi esetre szóló törvény
+korlátozhat, mások jogainak, a nemzetbiztonságnak, a közbiztonságnak és a
+közrendnek, a közegészségnek, a környezetnek vagy az Alkotmány által védett más
+értéknek a védelmében, a cél eléréséhez szükséges és azzal arányos mértékben.
 
 (2) Alapvető jog lényeges tartalma nem korlátozható.
 
-(3) A 88. és a 89. cikk szerinti különleges jogrend idején sem függeszthetők
-fel az alábbi jogok és elvek, és rendes alkotmányos biztosítékaik sem
-enyhíthetők:
+(3) Különleges jogrend idején sem függeszthetők fel az alábbi jogok és elvek, és
+rendes alkotmányos biztosítékaik sem enyhíthetők:
 
 (a) az emberi méltóság (7. cikk);
 
@@ -100,7 +97,7 @@ szerződés kifejezetten meghatároz.
 (5) Az alapvető jogok és kötelességek a jogi személyekre is vonatkoznak, ha
 természetüknél fogva rájuk is alkalmazhatók.
 
-(6) Ahol az Alkotmány államcélt határoz meg, a közhatalmi szervek azt a
-rendelkezésre álló eszközök keretei között követik. Az államcél irányt ad a
-törvényalkotásnak és a jogszabályok értelmezésének. Egyéni igény belőle csak a
-törvényben meghatározottak szerint fakad.
+(6) Ahol az Alkotmány államcélt tűz ki, a közhatalmi szervek a rendelkezésre
+álló eszközökkel törekednek annak megvalósítására. Az államcél irányt mutat a
+jogalkotásnak és a jogértelmezésnek, de – ha törvény másként nem rendelkezik –
+egyéni jogot nem keletkeztet.

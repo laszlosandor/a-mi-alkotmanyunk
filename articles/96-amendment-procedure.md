@@ -42,9 +42,9 @@ primary_sources:
     why: "amendment by two-thirds of the members; the Constitutional Court may review the procedure of an amendment"
 hungarian_baseline_used: partial
 durability: 2/3 threshold modal (~58% adjusted); the referendum route the fastest-spreading amendment provision (net +33, zero EU repeals); buffers and quorum uncoded (topic 11)
-references_articles: [38, 42, 43, 88, 97]
+references_articles: [38, 42, 43, 97]
 referenced_by_articles: [69]
-status: draft-v4
+status: draft-v5
 ---
 
 ## Article 96 — Initiative and procedure for amendment
@@ -66,8 +66,7 @@ Article 43.
 (4) An amendment requiring a referendum is adopted only if it is approved by a
 majority of the valid votes and by at least one-third of all registered voters.
 
-(5) No amendment may be initiated or adopted during a state of exception
-declared under Article 88.
+(5) No amendment may be initiated or adopted during a state of exception.
 
 (6) An adopted amendment is transmitted and promulgated under Article 42.
 Where a referendum is required, the transmission period starts upon publication
@@ -75,9 +74,9 @@ of the final referendum result establishing approval under paragraph (4).
 Otherwise it starts upon adoption in the second reading.
 
 (7) The President may not return an amendment to the National Assembly, but
-may refer it to the Constitutional Court. The deadlines and the Speaker's duty
-under Article 42 apply. Review concerns compliance with the constitutional
-procedure for amendment and with Article 97.
+may refer it to the Constitutional Court. The deadlines for transmission and
+promulgation and the Speaker's duty to promulgate also apply. Review concerns
+compliance with the constitutional procedure for amendment and with Article 97.
 
 (8) An amendment found to breach those requirements may not be promulgated.
 Any corrected proposal shall repeat the procedure in this Article, including

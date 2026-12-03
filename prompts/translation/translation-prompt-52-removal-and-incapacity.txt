@@ -12,12 +12,12 @@ Translate **Article 52 (Removal and incapacity of the President)** into Hungaria
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 52")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/52-removal-and-incapacity.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-52): translate Removal and incapacity of the President`.
 
@@ -116,9 +116,9 @@ primary_sources:
     why: "the Constitutional Court pronounces on suits against the President for contravention of the Constitution"
 hungarian_baseline_used: partial
 durability: CC-tried removal matches the durable EU-republic model cell-for-cell (zero peer removals, net +10) (topic 06)
-references_articles: [49]
-referenced_by_articles: [49]
-status: draft-v2
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
 ---
 
 ## Article 52 — Removal and incapacity of the President
@@ -140,7 +140,7 @@ Speaker, or one-fifth of all the members of the National Assembly.
 
 (5) The Court decides within five days, hearing the President where possible
 and obtaining independent medical evidence where health is in question.
-It may order interim replacement under Article 49 pending its decision.
+It may order interim replacement pending its decision.
 Disagreement with the President's political or constitutional judgment does not
 establish incapacity.
 

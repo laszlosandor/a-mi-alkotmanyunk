@@ -50,7 +50,7 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v3
 translated_from: draft-v3
-translation_status: hu-v5
+translation_status: hu-v6
 ---
 
 ## 25. cikk — Az oktatáshoz való jog
@@ -72,13 +72,13 @@ igazság kérdésében az állam nem dönthet; a tudományos kutatások értéke
 kizárólag a tudomány művelői jogosultak.
 
 (6) Államcél, hogy a közép- és a felsőfokú oktatás nyitva álljon mindenki
-előtt, aki arra képes, és hogy a tudomány és a kultúra gyarapodjék, és
+előtt, aki arra képes, valamint hogy a tudomány és a kultúra gyarapodjék, és
 mindenkinek hozzáférhető legyen.
 
-(7) Az egyetemek és a közfeladatot ellátó kutatóintézetek irányítási
-formájuktól függetlenül önállóan döntenek oktatási és tudományos kérdésekben.
-Az oktatók és a kutatók maguk döntenek munkájuk tartalmáról, és eredményeiket
-közzétehetik. Ha az intézmény oktatói vagy kutatói állást tölt be, az adott
-szakterület oktatói vagy kutatói választják ki, hogy kit alkalmazzanak.
-Az intézmények nyilvánosan elszámolnak az általuk felhasznált közpénzekkel
-és közvagyonnal.
+(7) Az egyetemek és a közfeladatot ellátó kutatóintézetek – fenntartójuktól és
+működési formájuktól függetlenül – önállóan döntenek oktatási és tudományos
+kérdésekben. Az oktatók és a kutatók maguk határozzák meg munkájuk tartalmát, és
+eredményeiket szabadon közzétehetik. Oktatói vagy kutatói állás betöltésekor a
+kinevezendő személyt az adott szakterület oktatói, illetve kutatói választják ki.
+Az intézmények nyilvánosan elszámolnak a felhasznált közpénzekkel és
+köztulajdonnal.

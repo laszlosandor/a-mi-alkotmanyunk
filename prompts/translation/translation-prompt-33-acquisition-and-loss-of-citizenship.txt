@@ -12,12 +12,12 @@ Translate **Article 33 (Acquisition and loss of citizenship)** into Hungarian, p
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 33")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/33-acquisition-and-loss-of-citizenship.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-33): translate Acquisition and loss of citizenship`.
 
@@ -115,7 +115,7 @@ hungarian_baseline_used: full
 durability: descent + naturalization Mainstream; stripping-clause discard EU-law-compelled; non-expulsion 23% EUw durable (topics 02/16)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 33 — Acquisition and loss of citizenship
@@ -123,8 +123,8 @@ status: draft-v2
 (1) Hungarian citizenship is acquired primarily by descent. Naturalization is
 available under conditions set out in law.
 
-(2) No Hungarian citizen may be deprived of citizenship arbitrarily. A citizen by
-birth may not be deprived of citizenship without their consent.
+(2) A Hungarian citizen by birth may not be deprived of citizenship without their
+consent.
 
 (3) No Hungarian citizen may be expelled from the territory of Hungary.
 ````

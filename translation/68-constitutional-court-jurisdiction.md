@@ -27,11 +27,11 @@ primary_sources:
     why: "review of laws, complaints and political parties; ratification waits for judgment and for any constitutional conflict to be removed"
 hungarian_baseline_used: full
 durability: jurisdiction-floor follows the BG Art 149 prototype; party-constitutionality 34% EUw Defensible (topic 07)
-references_articles: [69]
+references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 68. cikk — Az Alkotmánybíróság hatásköre
@@ -43,8 +43,8 @@ translation_status: hu-v4
 (b) a közhatalom más jogi aktusainak az Alkotmánnyal és a törvényekkel való
 összhangjáról;
 
-(c) az alapvető jogaikban sérelmet szenvedett személyek által a 69. cikk
-szerint benyújtott egyéni alkotmányjogi panaszokról;
+(c) az alapvető jogukban sérelmet szenvedett személyek egyéni alkotmányjogi
+panaszáról;
 
 (d) az állami szervek közötti alkotmányos hatásköri vitákról;
 

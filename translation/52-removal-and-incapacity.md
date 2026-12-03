@@ -29,11 +29,11 @@ primary_sources:
     why: "the Constitutional Court pronounces on suits against the President for contravention of the Constitution"
 hungarian_baseline_used: partial
 durability: CC-tried removal matches the durable EU-republic model cell-for-cell (zero peer removals, net +10) (topic 06)
-references_articles: [49]
-referenced_by_articles: [49]
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v4
+references_articles: []
+referenced_by_articles: []
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v5
 ---
 
 ## 52. cikk — A köztársasági elnök tisztségétől való megfosztása és akadályoztatása
@@ -55,11 +55,11 @@ Alkotmánybíróság állapítja meg. Az eljárást a köztársasági elnök, a
 Kormány, az Országgyűlés elnöke vagy az összes országgyűlési képviselő
 egyötöde kezdeményezheti.
 
-(5) Az Alkotmánybíróság öt napon belül dönt; lehetőség szerint meghallgatja
-a köztársasági elnököt, egészségi kérdésben pedig független orvosi
-bizonyítékot szerez be. Döntéséig ideiglenes helyettesítést rendelhet el
-a 49. cikk szerint. A köztársasági elnök politikai vagy alkotmányos
-álláspontjával való egyet nem értés nem alapoz meg akadályoztatást.
+(5) Az Alkotmánybíróság öt napon belül dönt; lehetőség szerint meghallgatja a
+köztársasági elnököt, egészségi kérdésben pedig független orvosi szakvéleményt
+szerez be. Döntéséig elrendelheti a köztársasági elnök ideiglenes
+helyettesítését. A köztársasági elnök politikai vagy alkotmányos álláspontjával
+való egyet nem értés nem alapoz meg akadályoztatást.
 
 (6) Az Alkotmánybíróság a fennálló akadályoztatást legalább harmincnaponként
 és a köztársasági elnök visszatérésre irányuló kérelmére is felülvizsgálja.

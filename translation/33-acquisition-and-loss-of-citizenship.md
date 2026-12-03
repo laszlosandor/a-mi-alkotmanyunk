@@ -28,9 +28,9 @@ hungarian_baseline_used: full
 durability: descent + naturalization Mainstream; stripping-clause discard EU-law-compelled; non-expulsion 23% EUw durable (topics 02/16)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 33. cikk — Az állampolgárság megszerzése és elvesztése
@@ -38,8 +38,7 @@ translation_status: hu-v3
 (1) A magyar állampolgárság elsősorban leszármazással keletkezik.
 Honosításnak törvényben meghatározott feltételek szerint van helye.
 
-(2) Magyar állampolgár állampolgárságától önkényesen nem fosztható meg. A
-született magyar állampolgár állampolgárságától hozzájárulása nélkül nem
+(2) Született magyar állampolgár állampolgárságától a hozzájárulása nélkül nem
 fosztható meg.
 
 (3) Magyar állampolgár Magyarország területéről nem utasítható ki.

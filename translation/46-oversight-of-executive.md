@@ -49,9 +49,9 @@ hungarian_baseline_used: partial
 durability: government accountability cluster EU-concentrated and durable (dismissable 88%, no-confidence 80%, interpellation 80% EUw) (topics 04/05)
 references_articles: []
 referenced_by_articles: []
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v5
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v6
 ---
 
 ## 46. cikk — A végrehajtó hatalom ellenőrzése és felelőssége
@@ -62,9 +62,10 @@ translation_status: hu-v5
 Kormányhoz és tagjaihoz, akik a házszabályban meghatározott időn belül
 válaszolnak.
 
-(3) Az Országgyűlés gondoskodik a törvények és a közkiadások hatásának
-értékeléséről. Ebben az Állami Számvevőszék segíti; az értékelések
-nyilvánosak.
+(3) Az Országgyűlés gondoskodik a törvények, a közpolitikai intézkedések és az
+állami programok hatásainak kiértékeléséről, ideértve a közbevételek
+előteremtését és a közpénzek felhasználását is. Ebben az Állami Számvevőszék
+működik közre; a kiértékelések nyilvánosak.
 
 (4) Az Országgyűlés állandó bizottsága ellenőrzi az állam nevében végzett
 hírszerzési és elhárítási tevékenység egészét. Az erre jogosult szervek hatáskörét

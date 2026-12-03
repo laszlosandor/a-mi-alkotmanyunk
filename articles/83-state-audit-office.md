@@ -41,25 +41,25 @@ primary_sources:
     why: "the Court of Accounts assists Parliament with public policy evaluation and publishes reports"
 hungarian_baseline_used: full
 durability: SAI existence universal in function (8/26 named in EXINST1 after recount); design uncoded; 9-yr term per RO Art 140 (topics 13/14)
-references_articles: [86]
-referenced_by_articles: []
-status: draft-v7
+references_articles: []
+referenced_by_articles: [86]
+status: draft-v8
 ---
 
 ## Article 83 — The State Audit Office
 
-(1) The State Audit Office is the National Assembly's highest authority for
-auditing public finances. It audits the execution of the state budget and the
-management of public funds and national assets. It examines whether publicly
-funded programmes achieve their aims and at what cost.
+(1) The State Audit Office is the National Assembly's supreme body for financial
+and economic audit. It audits the execution of the state budget and the
+management of public funds and national assets, and evaluates the effectiveness
+and costs of public programmes and fiscal measures.
 
 (2) The Office sets its audit priorities independently. Bodies subject to audit
 shall give it the information it needs to carry out its duties. It reports to
 the National Assembly and publishes its reports.
 
 (3) The president of the State Audit Office is elected by a majority of
-two-thirds of all the members of the National Assembly, as provided in
-Article 86. The president's term is nine years and may not be renewed.
+two-thirds of all the members of the National Assembly. The president's term is
+nine years and may not be renewed.
 
 (4) The president and auditors of the State Audit Office enjoy the independence
 of judges in the performance of their duties.

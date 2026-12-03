@@ -43,15 +43,15 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v4
 translated_from: draft-v4
-translation_status: hu-v5
+translation_status: hu-v6
 ---
 
 ## 20. cikk — A tisztességes eljáráshoz és a hatékony jogorvoslathoz való jog
 
-(1) Mindenkinek joga van bírósághoz fordulni, és ahhoz, hogy ügyét
-tisztességes és nyilvános tárgyaláson, észszerű időn belül bírálják el. Az
-eljáró bíróság törvény által felállított, független és pártatlan. A bíróság
-minden ítéletét megindokolja.
+(1) Mindenkinek joga van bírósághoz fordulni, és ahhoz, hogy ügyét törvény
+által felállított, független és pártatlan bíróság tisztességes és nyilvános
+tárgyaláson, észszerű időn belül bírálja el. A bíróság minden ítéletét
+megindokolja.
 
 (2) Akit bűncselekménnyel gyanúsítanak vagy vádolnak, nem köteles vallomást
 tenni. Ha az eljárás nyelvét nem érti vagy nem beszéli, joga van ingyenes

@@ -29,11 +29,11 @@ primary_sources:
     why: "right to life; no torture or inhuman or degrading punishment or treatment"
 hungarian_baseline_used: full
 durability: Mainstream + durable; death-penalty bar 70% EUw, distinctively EU (topic 02)
-references_articles: [24]
-referenced_by_articles: [24, 35]
-status: draft-v2
-translated_from: draft-v2
-translation_status: hu-v3
+references_articles: []
+referenced_by_articles: [24]
+status: draft-v3
+translated_from: draft-v3
+translation_status: hu-v4
 ---
 
 ## 9. cikk — Az élethez, valamint a testi és szellemi sérthetetlenséghez való jog
@@ -46,6 +46,6 @@ vagy büntetésnek.
 
 (3) A halálbüntetés tilos.
 
-(4) Az élet önkényes elvételével szembeni védelem, valamint a (2) és
-a (3) bekezdésben foglalt tilalmak minden körülmények között érvényesülnek.
-A testi és szellemi sérthetetlenség kizárólag a 24. cikk szerint korlátozható.
+(4) Az élettől való önkényes megfosztás tilalma, valamint a (2) és a (3)
+bekezdésben foglalt tilalmak minden körülmények között, korlátozás nélkül
+érvényesülnek.

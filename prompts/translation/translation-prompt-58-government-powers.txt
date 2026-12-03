@@ -12,12 +12,12 @@ Translate **Article 58 (Powers and duties of the Government)** into Hungarian, p
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 58")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v2)
+5. The English original, embedded below (status: draft-v3)
 
 ### Output
 
 `translation/58-government-powers.md` — frontmatter copied from the original plus
-`translated_from: draft-v2` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v3` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-58): translate Powers and duties of the Government`.
 
@@ -116,9 +116,9 @@ primary_sources:
     why: "regulations must conform to the Constitution and to laws"
 hungarian_baseline_used: full
 durability: coded government regulation Defensible minority (38% EUw, HU's own coding) (topic 06)
-references_articles: [87, 88]
+references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 
 ## Article 58 — Powers and duties of the Government
@@ -126,7 +126,8 @@ status: draft-v2
 (1) The Government directs domestic and foreign policy and the civil
 administration, and ensures that the laws are carried out.
 
-(2) The Government directs the armed forces, subject to Articles 87 and 88.
+(2) Within the limits of this Constitution and the laws, the Government directs
+the armed forces.
 
 (3) The Government issues regulations to carry out the laws. A regulation that
 imposes duties on persons or limits their rights requires an authorization by

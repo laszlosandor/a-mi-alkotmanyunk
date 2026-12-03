@@ -32,9 +32,9 @@ primary_sources:
     why: "the National Assembly facilitates public involvement in its legislative process"
 hungarian_baseline_used: full
 durability: LEGAPP 76% EUw rock-stable; member initiative 100%; no-absolute-veto design (supermajority override unique to PL) (topic 05)
-references_articles: [43, 78]
-referenced_by_articles: [50, 96]
-status: draft-v8
+references_articles: []
+referenced_by_articles: [96]
+status: draft-v9
 ---
 
 ## Article 42 — Legislative process
@@ -47,13 +47,12 @@ status: draft-v8
 
 (c) a committee of the National Assembly; or
 
-(d) citizens, under the conditions set out in Article 78.
+(d) one hundred thousand registered voters.
 
-(2) Before voting on a bill or a substantive amendment, the National Assembly
-shall publish its text and allow a reasonable opportunity for public comment.
-It may shorten the period for comment only for urgent reasons it publishes
-before the vote. The National Assembly adopts laws. A cardinal Act is adopted
-as provided in Article 43.
+(2) The National Assembly adopts laws. Before voting on a bill or a substantive
+amendment, it publishes the text and allows a reasonable opportunity for public
+comment; it may shorten the period for comment only for urgent reasons it
+publishes before the vote.
 
 (3) Within five days of adoption, the Speaker of the National Assembly signs the
 law and transmits it to the President of the Republic.

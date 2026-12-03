@@ -51,19 +51,19 @@ references_articles: []
 referenced_by_articles: []
 status: draft-v6
 translated_from: draft-v6
-translation_status: hu-v5
+translation_status: hu-v6
 ---
 
 ## 18. cikk — A tulajdonhoz való jog
 
-(1) Mindenkinek joga van a tulajdonhoz, tulajdona használatához és ahhoz, hogy arról
-rendelkezzen. A szellemi tulajdont törvény védi.
+(1) Mindenkinek joga van a tulajdonhoz, tulajdona használatához és az arról való
+rendelkezéshez. A szellemi tulajdont törvény védi.
 
 (2) A tulajdon kötelezettségekkel jár; használata a közjót is szolgálja.
 
 (3) Kisajátításnak kizárólag közérdekből, törvény alapján, azonnali és
-méltányos kártalanítás mellett van helye. A tulajdon használatának olyan
-korlátozása, amely hatásában a kisajátítással egyenértékű, ugyanilyen
-kártalanítással jár.
+méltányos kártalanítás mellett van helye. A tulajdon használatának
+kisajátítással azonos hatású korlátozásáért ugyancsak azonnali és méltányos
+kártalanítás jár.
 
 (4) Az öröklés joga biztosított.

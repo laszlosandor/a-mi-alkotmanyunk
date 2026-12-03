@@ -12,12 +12,12 @@ Translate **Article 91 (Termination of states of exception)** into Hungarian, pr
 3. The reference constitutions per STYLE-HU §1 (Alaptörvény 2011; 1989 text)
 4. The article's entries in `research/DECISIONS.md` (search "Article 91")
    — they explain wording choices the translation must not flatten
-5. The English original, embedded below (status: draft-v5)
+5. The English original, embedded below (status: draft-v6)
 
 ### Output
 
 `translation/91-termination-of-states-of-exception.md` — frontmatter copied from the original plus
-`translated_from: draft-v5` and `translation_status: hu-v1`; body mirrors the
+`translated_from: draft-v6` and `translation_status: hu-v1`; body mirrors the
 English structure exactly (same paragraphs, same items). Commit:
 `feat(translation-91): translate Termination of states of exception`.
 
@@ -110,9 +110,9 @@ primary_sources:
     why: "the Seimas decides whether to hold a regular election or to extend terms in time of war"
 hungarian_baseline_used: partial
 durability: "Election postponement and recovery periods are uncoded design choices; the Polish recovery model is narrowed by necessity, territorial scope, review and a latest voting date (topic 10)."
-references_articles: [88]
-referenced_by_articles: [38, 43, 47]
-status: draft-v5
+references_articles: []
+referenced_by_articles: [43]
+status: draft-v6
 ---
 
 ## Article 91 — Termination of states of exception
@@ -121,8 +121,8 @@ status: draft-v5
 the decision of the National Assembly, or when the conditions justifying it
 cease.
 
-(2) A state of exception may be prolonged only by a new declaration of the
-National Assembly under Article 88(2).
+(2) A state of exception may be prolonged only by a new decision of the National
+Assembly adopted by a majority of two-thirds of all its members.
 
 (3) A state of exception does not by itself postpone an election or a
 referendum. The National Assembly may postpone a vote that cannot be free and

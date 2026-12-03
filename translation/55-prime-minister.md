@@ -28,22 +28,17 @@ hungarian_baseline_used: partial
 durability: Richtlinienkompetenz uncoded; first-pass-recommended formulation (topic 06)
 references_articles: []
 referenced_by_articles: []
-status: draft-v3
-translated_from: draft-v3
-translation_status: hu-v4
+status: draft-v4
+translated_from: draft-v4
+translation_status: hu-v5
 ---
 
 ## 55. cikk — A miniszterelnök
 
-(1) A miniszterelnök irányítja a Kormány munkáját, és politikai felelősséget
-visel annak politikájáért.
+(1) A miniszterelnök irányítja a Kormány munkáját, meghatározza politikájának
+általános irányát, és felel azért az Országgyűlésnek.
 
-(2) A miniszterelnök meghatározza a Kormány politikájának általános
-irányvonalát. Ezen irányvonal keretei között minden miniszter önálló
-felelősséggel vezeti minisztériuma ügyeit.
+(2) A miniszterelnök nevezi ki és menti fel a minisztereket.
 
-(3) A miniszterelnök kinevezi és felmenti a minisztereket, és javaslatot
-tehet a minisztériumok rendjének megváltoztatására.
-
-(4) A miniszter a kinevezésével vagy a kinevezésben megjelölt későbbi napon
-lép hivatalba. A miniszter a köztársasági elnök előtt hivatali esküt tehet.
+(3) A miniszter a kinevezésével vagy a kinevezésben megjelölt későbbi
+időpontban lép hivatalba, és esküt tehet a köztársasági elnök előtt.

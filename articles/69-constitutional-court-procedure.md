@@ -27,9 +27,9 @@ primary_sources:
     why: "constitutional complaint; listed applicants including deputies and the Commissioner; courts may refer questions of law"
 hungarian_baseline_used: full
 durability: individual complaint is a coding gap (best proxy 27% EUw; AMPARO misses the Verfassungsbeschwerde); standing floor uncoded (topic 07)
-references_articles: [96, 97, 99]
-referenced_by_articles: [43, 68]
-status: draft-v3
+references_articles: [96, 97]
+referenced_by_articles: [43]
+status: draft-v4
 ---
 
 ## Article 69 — Procedure and access to the Constitutional Court
@@ -40,7 +40,7 @@ status: draft-v3
 
 (3) One-fifth of all members of the National Assembly, the President of the Republic, the Government, or the Commissioner for Fundamental Rights may request review of a law. They may also challenge a constitutional amendment for failure to comply with Articles 96 and 97.
 
-(4) A court that considers a law unconstitutional shall seek a ruling from the Constitutional Court before deciding a case that depends on that law's validity. This duty does not limit a court's powers under Article 99 or European Union law.
+(4) A court that considers a law unconstitutional shall seek a ruling from the Constitutional Court before deciding a case that depends on that law's validity. This duty does not limit a court's powers regarding legislation adopted before this Constitution entered into force, or under European Union law.
 
 (5) The Constitutional Court may grant interim protection necessary to prevent serious and irreparable harm while proceedings are pending. Other courts retain their powers to grant interim protection.
 

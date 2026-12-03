@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 33: Acquisition and loss of citizenship** of the proposed Hungarian constitution.
 
-This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v2**
+This article belongs to Part IV — Duties and Citizenship. Current file status: **draft-v3**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -48,7 +48,7 @@ to discard.
 
 ### Skeleton summary for this article
 
-> Hungarian citizenship is acquired primarily by descent. Naturalization is available under conditions set by law. No Hungarian citizen may be deprived of citizenship arbitrarily, nor may a citizen by birth be deprived of citizenship without consent. No Hungarian citizen may be expelled from the territory of Hungary.
+> Hungarian citizenship is acquired primarily by descent. Naturalization is available under conditions set by law. A Hungarian citizen by birth may not be deprived of citizenship without consent. No Hungarian citizen may be expelled from the territory of Hungary.
 
 ### Drafting instructions
 
@@ -71,7 +71,7 @@ hungarian_baseline_used: full
 durability: descent + naturalization Mainstream; stripping-clause discard EU-law-compelled; non-expulsion 23% EUw durable (topics 02/16)
 references_articles: []
 referenced_by_articles: []
-status: draft-v2
+status: draft-v3
 ---
 ```
 

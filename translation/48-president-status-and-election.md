@@ -34,10 +34,10 @@ primary_sources:
 hungarian_baseline_used: full
 durability: indirect election Defensible minority (35% EUw among EU republics, trend-bucking, deliberate); 5-yr term ~75%; oath 93% EUw (topics 04/06)
 references_articles: []
-referenced_by_articles: [49, 101]
-status: draft-v5
-translated_from: draft-v5
-translation_status: hu-v4
+referenced_by_articles: [101]
+status: draft-v6
+translated_from: draft-v6
+translation_status: hu-v5
 ---
 
 ## 48. cikk — A köztársasági elnök jogállása és megválasztása
@@ -55,9 +55,9 @@ hét napon belül megismétlik, amíg a köztársasági elnököt meg nem válas
 (4) Hivatalba lépése előtt a köztársasági elnök az Országgyűlés előtt esküt
 tesz. Az eskü szövegét törvény állapítja meg.
 
-(5) Az Országgyűlés elnöke a választást a köztársasági elnök megbízatási
-idejének lejártát megelőző hatvanadik és harmincadik nap között, korábbi
-megüresedés esetén pedig tizenöt napon belül megkezdi.
+(5) Az elnökválasztás első fordulóját az Országgyűlés elnöke a megbízatás
+lejárta előtti hatvanadik és harmincadik nap közötti időpontra, korábbi
+megüresedés esetén pedig tizenöt napon belüli időpontra tűzi ki.
 
 (6) Az előző megbízatás lejárta előtt megválasztott köztársasági elnök az
 előző megbízatás megszűnésekor lép hivatalba. Megüresedés vagy késedelmes

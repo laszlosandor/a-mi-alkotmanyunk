@@ -20,14 +20,14 @@ are listed under "Hungarian rendering conventions" below.
 | the National Assembly | The unicameral parliament of Hungary. | az Országgyűlés | passim |
 | the President of the Republic | The head of state of Hungary. | a köztársasági elnök | passim |
 | the Prime Minister | The head of the Government. | a miniszterelnök | passim |
-| Minister | A member of the Government heading a ministry. | miniszter | 53, 55, 56 |
+| Minister | A member of the Government directing a ministry or assigned portfolio. | miniszter | 53, 55, 56 |
 | the Constitutional Court | The supreme body of constitutional interpretation. | az Alkotmánybíróság | passim |
 | justice | A member of the Constitutional Court; distinguished from a judge of the ordinary courts. | alkotmánybíró | 66, 67, 70 |
 | the Curia | The supreme judicial body of the ordinary court system. | a Kúria | 61 |
 | the Public Prosecution Service | The body exercising state prosecution authority. | az ügyészség | 64 |
 | the Prosecutor General | The head of the Public Prosecution Service. | a legfőbb ügyész | 64 |
 | the National Bank of Hungary | The central bank of the State. | a Magyar Nemzeti Bank | 82 |
-| the State Audit Office | The National Assembly’s highest authority for auditing public finances, including the cost and results of publicly funded programmes. | az Állami Számvevőszék | 83 |
+| the State Audit Office | The National Assembly’s supreme body for financial and economic audit, including evaluating the effectiveness and costs of public programmes and fiscal measures. | az Állami Számvevőszék | 83 |
 | the Commissioner for Fundamental Rights | The constitutional ombudsman. | az alapvető jogok biztosa | 84 |
 | the National Council of the Judiciary | The self-governing body of the judiciary. | az Országos Bírói Tanács | 62, 63, 64 |
 | the National Election Commission | The independent body administering elections and referenda. | a Nemzeti Választási Bizottság | 76 |
@@ -47,7 +47,7 @@ are listed under "Hungarian rendering conventions" below.
 | municipality | The basic unit of local self-government in Hungary; it may comprise one settlement or several. | község vagy város; önkormányzata a községi vagy városi önkormányzat | 72 |
 | county | The intermediate tier of local self-government in Hungary, between the municipality and the State. | megye | 72 |
 | Boundary Commission | The independent body responsible for the drawing of constituency boundaries. | Választókerületi Bizottság | 76 |
-| registered voter | A Hungarian citizen entered in the electoral register under law. | választópolgár | 77, 78 |
+| registered voter | A Hungarian citizen entered in the electoral register under law. | választópolgár | 42, 77, 78 |
 | political group | A group of members of the National Assembly formed under its rules of procedure. | képviselőcsoport | 41 |
 | general election | The election of all the members of the National Assembly under Article 38. | általános választás | 38, 40, 47, 54 |
 | national assets | The property of the State and of local governments, as defined by law. | nemzeti vagyon | 83 |

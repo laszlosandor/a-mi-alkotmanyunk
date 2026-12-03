@@ -9,7 +9,7 @@ work, follow `prompts/drafting/RUNNER.md` and read the scaffolding directly.
 
 Draft **Article 13: Freedom of thought, conscience, and religion** of the proposed Hungarian constitution.
 
-This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v4**
+This article belongs to Part II — Fundamental Rights and Freedoms. Current file status: **draft-v5**
 (write your output at this status or bump it by one; never regress it).
 
 ### Required reading (in this exact order, before writing any prose)
@@ -30,7 +30,7 @@ This article belongs to Part II — Fundamental Rights and Freedoms. Current fil
     - `research/topics/fundamental-rights-and-freedoms-pass2.md`
 11. The drafted articles this article references (and, when re-drafting, the
     article's own current file in `articles/`):
-    - `articles/24-*.md` (Article 24)
+    (none — this article references no others)
 
 ### Primary source constitutions (per SKELETON.md)
 
@@ -45,7 +45,7 @@ primary source constitutions listed above.
 
 ### Skeleton summary for this article
 
-> Every person enjoys freedom of thought, conscience, religion and belief, including adopting or changing a conviction, and manifesting it alone or with others. The State is neutral; religious communities have equal rights and are separate from it. Conscientious objection is recognized under conditions set by law, without the English guarantee being confined to military service. Manifestation may be limited only under Article 24; inner freedom may neither be suspended nor limited, even in an emergency.
+> Every person enjoys freedom of thought, conscience, religion and belief, including adopting or changing a conviction, and manifesting it alone or with others. The State is neutral; religious communities have equal rights and are separate from it. Conscientious objection is recognized under conditions set by law, without the English guarantee being confined to military service. Except for statutory limits on manifesting a religion or belief, inner freedom may neither be suspended nor limited, even in an emergency.
 
 ### Drafting instructions
 
@@ -66,9 +66,9 @@ primary_sources:
     why: parallel treatment of religious and non-religious convictions
 hungarian_baseline_used: partial
 durability: FREEREL 92% EUw; neutrality a plurality (OFFREL=3 32%, SEPREL 37%) with zero reversals (topics 01/02)
-references_articles: [24]
+references_articles: []
 referenced_by_articles: [24]
-status: draft-v4
+status: draft-v5
 ---
 ```
 
