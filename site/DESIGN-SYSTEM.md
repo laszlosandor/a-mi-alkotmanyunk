@@ -250,3 +250,10 @@ whispers") holds on every page.
   the accent appears on hover and focus. Where supported, a hint popover shows
   the target's title and opening words.
 - The language of a body is switched with two-letter codes, not flags.
+
+## December 2026 topbar & control refinement
+
+- Shared `.btn` and `.textlang button` controls use `display: inline-flex; align-items: center; justify-content: center; line-height: 1` with `text-box: trim-both cap alphabetic` so `<button>` and `<a>` labels sit identically centered on iOS Safari and desktop browsers.
+- On narrow viewports (`< 44rem`), the masthead wordmark occupies its own top line above a single aligned control bar (`Menü` left, `Keresés` and `English`/`Magyarul` right), with crisp `1.5px` stroke `currentColor` icons paired with visible labels.
+- On coarse pointers (`@media (pointer: coarse)`), buttons keep compact visual proportions (`min-block-size: 2.2rem`) while expanding their touch target to ≥ 44px via an invisible `::after` hit area, avoiding oversized visible boxes.
+- Voice and tone (§7) follows the relaxed `STYLE-HU.md` §8 rhythm guidance: cultivated, natural Hungarian prose rather than a mechanical 20-word cap.

@@ -95,13 +95,26 @@ const t = lang === 'hu'
   <body>
     <a class="skip" href="#szoveg">{t.skip}</a>
     <header class="topbar">
-      <div class="brand">
-        <button class="btn drawer-toggle" id="drawer-toggle" type="button" aria-expanded="false" aria-controls="drawer">{t.menu}</button>
-        <a class="wordmark" href={lang === 'hu' ? '/' : '/en/'}>a <span class="mi">mi</span> alkotmányunk</a>
-      </div>
-      <div class="actions">
-        <a class="btn" href={lang === 'hu' ? '/kereses/' : '/en/search/'}>{t.search}</a>
-        <a class="btn" href={langHref} lang={altLang} hreflang={altLang}>{t.other}</a>
+      <a class="wordmark" href={lang === 'hu' ? '/' : '/en/'}>a <span class="mi">mi</span> alkotmányunk</a>
+      <div class="topbar-bar">
+        <button class="btn drawer-toggle" id="drawer-toggle" type="button" aria-expanded="false" aria-controls="drawer">
+          <svg class="btn-icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <span class="btn-label">{t.menu}</span>
+        </button>
+        <div class="actions">
+          <a class="btn" href={lang === 'hu' ? '/kereses/' : '/en/search/'}>
+            <svg class="btn-icon" viewBox="0 0 16 16" aria-hidden="true">
+              <circle cx="7" cy="7" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5" />
+              <path d="M10.2 10.2L13.5 13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+            <span class="btn-label">{t.search}</span>
+          </a>
+          <a class="btn btn-lang" href={langHref} lang={altLang} hreflang={altLang}>
+            <span class="btn-label">{t.other}</span>
+          </a>
+        </div>
       </div>
     </header>
 
@@ -127,9 +140,9 @@ const t = lang === 'hu'
           {lang === 'hu' ? (
             <Fragment>
               <p>
-                Az első nyilvános tervezetet mesterséges intelligencia kutatta, írta és fordította, emberi
-                irányítással. A tervezet felelős szerkesztője Sándor László. A szöveg minden változása
-                nyilvánosan követhető <a href={REPO_URL}>a GitHubon</a>.
+                Az első nyilvános tervezetet nyelvi modellek segítségével, emberi irányítással kutattuk, írtuk
+                és fordítottuk. A karbantartott változat felelős szerkesztője Sándor László; a szöveg minden
+                változása nyilvánosan követhető <a href={REPO_URL}>a GitHubon</a>.
               </p>
               <p>
                 Szabadon másolható és továbbfejleszthető: a szövegre a

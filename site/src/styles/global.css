@@ -162,14 +162,17 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 /* ---------- topbar ---------- */
 .topbar {
   position: sticky; top: 0; z-index: 20;
-  display: flex; align-items: baseline; gap: var(--space-3) var(--space-4);
-  flex-wrap: wrap; justify-content: space-between;
-  padding: var(--space-3) var(--space-4);
-  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  display: grid; gap: var(--space-2);
+  padding: var(--space-2) var(--space-4) var(--space-3);
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
   backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--rule);
 }
-.wordmark { font-family: var(--font-serif); font-size: var(--step-1); font-weight: 600; letter-spacing: -0.01em; text-decoration: none; color: var(--ink); }
+.wordmark {
+  font-family: var(--font-serif); font-size: var(--step-1); font-weight: 600;
+  letter-spacing: -0.01em; line-height: 1.15; text-decoration: none; color: var(--ink);
+  justify-self: start;
+}
 /* the "mi": a soft vertical wash of the flag — red into a narrow paper
    glint into the brand green (the sole sanctioned tricolor appearance) */
 .wordmark .mi { color: var(--accent); }
@@ -184,23 +187,65 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
     -webkit-text-fill-color: transparent;
   }
 }
-.topbar .actions { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: baseline; }
-.btn {
-  font-family: var(--font-sans); font-size: var(--step--1); color: var(--ink-muted);
-  /* explicit: <a> inherits the body's 1.6, <button> gets the UA's `normal` —
-     without this the same .btn renders taller as a link than as a button */
-  line-height: 1.2;
-  background: transparent; border: 1px solid var(--rule); border-radius: var(--radius);
-  padding: 0.2em 0.7em; cursor: pointer; text-decoration: none; display: inline-block;
-  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+.topbar-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 0.5rem;
 }
-.btn:hover { color: var(--accent); border-color: var(--accent); }
-.btn.primary { color: var(--accent); border-color: var(--accent); font-weight: 600; }
-.btn.primary:hover { background: var(--accent); color: var(--accent-ink); }
+.topbar .actions {
+  display: flex; align-items: center; gap: 0.5rem;
+  margin-inline-start: auto;
+}
+@media (min-width: 44rem) {
+  .topbar {
+    display: flex; align-items: center; gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+  }
+  .topbar-bar { display: contents; }
+  .drawer-toggle { order: -1; }
+  .wordmark { margin-inline-end: auto; }
+  .topbar .actions { margin-inline-start: 0; }
+}
+.btn {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.38em;
+  margin: 0; appearance: none; -webkit-appearance: none;
+  font-family: var(--font-sans); font-size: var(--step--1); font-weight: 500;
+  line-height: 1; letter-spacing: 0.005em; white-space: nowrap;
+  color: var(--ink); background: var(--paper-raised);
+  border: 1px solid var(--rule); border-radius: 6px;
+  padding: 0.44rem 0.72rem; min-block-size: 2.125rem;
+  cursor: pointer; text-decoration: none;
+  transition: border-color var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out),
+              background-color var(--dur-fast) var(--ease-out);
+}
+.btn-icon {
+  inline-size: 0.95em; block-size: 0.95em; flex-shrink: 0;
+  color: var(--ink-muted);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+.btn, .btn-label, .textlang button {
+  text-box: trim-both cap alphabetic;
+}
+.btn:hover {
+  color: var(--accent); border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 55%, var(--paper-raised));
+}
+.btn:hover .btn-icon { color: currentColor; }
+.btn.primary {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 50%, var(--paper-raised));
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.btn.primary:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
 
 /* ---------- layout: spine + reader ---------- */
 /* ---------- shell: one header, one retractable sidebar, one footer ---------- */
-.brand { display: flex; align-items: baseline; gap: var(--space-3); }
 .shell { display: grid; grid-template-columns: minmax(0, 1fr); }
 .shell-main { min-inline-size: 0; }
 .drawer {
@@ -362,8 +407,13 @@ html:not(.js) .drawer-toggle, html:not(.js) .textlang { display: none; }
   font-family: var(--font-sans); font-size: var(--step--1); color: var(--ink-muted);
 }
 .textlang button {
-  font: inherit; color: var(--ink-muted); background: transparent; cursor: pointer;
-  border: 1px solid var(--rule); border-radius: var(--radius); padding: 0.25em 0.7em; min-block-size: 2rem;
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center;
+  margin: 0; appearance: none; -webkit-appearance: none;
+  font: inherit; font-weight: 500; line-height: 1; white-space: nowrap;
+  color: var(--ink); background: var(--paper-raised); cursor: pointer;
+  border: 1px solid var(--rule); border-radius: 6px; padding: 0.44rem 0.72rem; min-block-size: 2.125rem;
+  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
 }
 .textlang button:hover { color: var(--accent); border-color: var(--accent); }
 .textlang button[aria-pressed="true"] { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
@@ -393,7 +443,7 @@ a.cikk-ref:hover, a.cikk-ref:focus-visible { color: var(--accent); text-decorati
 .elonezet strong { display: block; }
 .elonezet p { margin: var(--space-2) 0 0; color: var(--ink-muted); }
 
-.suggest { margin-top: var(--space-4); }
+.suggest { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: var(--space-4); }
 
 /* participation page: a form entry = button + one explaining line */
 .form-item { margin-bottom: var(--space-4); }
@@ -481,9 +531,13 @@ a.cikk-ref:hover, a.cikk-ref:focus-visible { color: var(--accent); text-decorati
   .topbar { backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
 
-/* Shared controls preserve their native semantics and comfortable targets. */
-.btn { min-block-size: 2rem; padding-block: 0.4em; }
-@media (pointer: coarse) { .btn, .textlang button { min-block-size: 3rem; } }
+/* Shared controls preserve native semantics and >=44px touch targets without visual bloat. */
+@media (pointer: coarse) {
+  .btn, .textlang button { min-block-size: 2.2rem; }
+  .btn::after, .textlang button::after {
+    content: ""; position: absolute; inset: -5px -2px;
+  }
+}
 [hidden] { display: none !important; }
 .intro p { max-inline-size: var(--measure); }
 .search-help { margin-block-start: var(--space-4); }
