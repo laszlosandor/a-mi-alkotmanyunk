@@ -42,7 +42,9 @@ class MapTests(unittest.TestCase):
             data_dir = public / "data"
             data_dir.mkdir(parents=True)
             shutil.copy2(ROOT / "site/public/data/alignment.json", data_dir / "alignment.json")
-            shutil.copy2(ROOT / "site/public/data/alignment-status.json", data_dir / "alignment-status.json")
+            # The real status file is generated and gitignored; a clean checkout has none.
+            (data_dir / "alignment-status.json").write_text(json.dumps(
+                {"current": True, "changedArticles": [], "inputsChanged": False, "changedInputs": []}))
             export_maps(data_dir / "alignment.json", data_dir / "alignment-status.json")
             maps = public / "maps"
             self.assertEqual((maps / "europe-hu.svg").stat().st_mode & 0o777, 0o644)
