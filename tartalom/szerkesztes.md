@@ -5,19 +5,21 @@ leiras: Ki felel a szövegért, mi történik egy javaslattal, és hogyan marad 
 ---
 
 **A karbantartott alkotmánytervezetért, a nyilvános fájlokért és ezért a
-honlapért Sándor László felel szerkesztőként.** Később meghatározott részfeladatokra másoknak is adhat
-ellenőrzési vagy szerkesztési jogosultságot, ezt nyilvánosan jelölve.
+honlapért Sándor László felel szerkesztőként.** Később másoknak is adhat
+ellenőrzési vagy szerkesztési jogosultságot, ezt nyilvánosan jelölve. Akár az egész munka lemásolható és külön útra vihető (forkolható), azt később visszaolvasztva vagy külön hagyva.
 
-Ez a dokumentum civil vitaanyag. A nyilvános hozzáférés és a hozzászólások
-lehetősége nem pótol sem választott alkotmányozó testületet, sem reprezentatív
-társadalmi felhatalmazást. Egy javaslat nem attól kerül be a szövegbe, hogy
-sok reakciót kap, hanem attól, hogy az érvei kiállják az alkotmányos és
-nyelvi próbát.
+Ez a dokumentum pártoktól és a Kormány hivatalos alkotmány-előkészítő
+eljárásától egyaránt független civil vitaanyag. A nyilvános hozzáférés és a
+hozzászólások lehetősége nem pótol sem választott alkotmányozó testületet, sem
+reprezentatív társadalmi felhatalmazást, viszont nyílt, kipróbált mondatokból
+álló mércét ad a hivatalos egyeztetés mellé is. Egy javaslat nem attól kerül be
+a szövegbe, hogy sok reakciót kap, hanem attól, hogy az érvei kiállják az
+alkotmányos és nyelvi próbát.
 
 ## Egy javaslat útja
 
 1. **Rögzítjük, mire vonatkozik.** Cikk, bekezdés, idézet vagy közvetlen link
-   alapján beazonosítjuk az érintett szabályt. Egyetlen nyelven (csak magyarul
+   alapján azonosítjuk az érintett szabályt. Egyetlen nyelven (csak magyarul
    vagy csak angolul) tett észrevétel is teljes értékű.
 2. **Tisztázzuk a felvetés jellegét.** Elírásról, fordítási pontosításról,
    koherenciahibáról, tartalmi módosításról vagy új kutatást igénylő kérdésről
@@ -48,7 +50,7 @@ korábban lezárt kérdéshez is vissza lehet térni. A javaslatokat a rendelkez
 
 Az első tervezet munkanyelve angol volt, mert a nemzetközi összehasonlító
 források és adatbázisok ezen a nyelven hozzáférhetők, a magyar szöveget azonban
-önállóan, az anyanyelvi olvasó füléhez csiszoljuk, és az angol változatot is
+önállóan, az anyanyelvi olvasó füléhez igazítjuk, és az angol változatot is
 ehhez egyeztetjük. A magyarul érkező tartalmi javaslatokat pontosan ugyanúgy
 bíráljuk el: elfogadásuk után mindkét szövegben átvezetjük a változást. Ha a
 két változat között eltérés derül ki, a szerkesztő mindig a tartalmilag helyes
@@ -80,7 +82,7 @@ kapcsolattartási e-mail-címet soha nem tesszük közzé.
 
 A Git-változástörténet minden javítást visszakereshetően megőriz. A szöveg szabadon másolható és továbbfejleszthető
 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.hu)): bárki
-készíthet belőle saját változatot. A közös munkát az segíti a legtovább, ha a
+készíthet belőle saját változatot. A közös munkát az segíti a legtöbbet, ha a
 változtatásokat a központi vitában is felvetik, a saját másolatok pedig
 egyértelműen feltüntetik, ki szerkeszti őket. A karbantartott alapkiadás
 mindig ezen a honlapon érhető el.

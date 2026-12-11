@@ -4,7 +4,7 @@ rovid: Részvétel
 leiras: Nyilvános vitára szánt tervezet. Olvasd el, és mondd meg, min változtatnál. Jogi vagy programozói tudás nem kell hozzá.
 ---
 
-Ez a szöveg attól lesz jobb, ha elolvasod, és megmondod, hol téved, hol homályos vagy hol hagy kiskaput. Nem kell hozzá jogi végzettség, és programozni sem kell tudnod: kezdd egyetlen cikkel vagy bekezdéssel, és írd meg, mi a gond vele, mit változtatnál, és miért.
+Ez a szöveg attól lesz jobb, ha elolvasod, és megmondod, hol téved, hol homályos vagy hol hagy kiskaput. Nem kell hozzá jogi végzettség, és programozni sem kell tudnod: kezdd egyetlen cikkel vagy bekezdéssel, és írd meg, mi a gond vele, mit változtatnál, és miért. Most, hogy a kormányzati eljárási javaslattal elindul az új alkotmány előkészítése, az itt kipróbált mondatokkal és külföldi példákkal a hivatalos társadalmi egyeztetésbe is felkészültebben szállhatsz be.
 
 ## Kipróbálnád az ötletedet beküldés előtt?
 
@@ -42,7 +42,7 @@ A fájlok elején álló fejlécet ne módosítsd, kivéve ha forrást javítasz
 
 ## Két nyelv, egy szöveg
 
-Az első munkaszöveg angolul készült, mert a külföldi minták – például [a német](https://www.constituteproject.org/constitution/German_Federal_Republic_2014?lang=en), [a finn](https://www.constituteproject.org/constitution/Finland_2018?lang=en), [a szlovén](https://www.constituteproject.org/constitution/Slovenia_2021?lang=en) és [a lengyel alkotmány](https://www.constituteproject.org/constitution/Poland_2009?lang=en) – angol fordításban vethetők össze közös alapon, és a kutatáshoz használt nyelvi modellek is angolul dolgoznak a legpontosabban. A két szöveg a vitában egyenrangú: a magyar változatot az anyanyelvi olvasó füléhez csiszoljuk, és az elfogadott javaslatot mindkét nyelven átvezetjük.
+Az első munkaszöveg angolul készült, mert a külföldi minták – például [a német](https://www.constituteproject.org/constitution/German_Federal_Republic_2014?lang=en), [a finn](https://www.constituteproject.org/constitution/Finland_2018?lang=en), [a szlovén](https://www.constituteproject.org/constitution/Slovenia_2021?lang=en) és [a lengyel alkotmány](https://www.constituteproject.org/constitution/Poland_2009?lang=en) – angol fordításban vethetők össze közös alapon, és a kutatáshoz használt nyelvi modellek is angolul dolgoznak a legpontosabban. A két szöveg a vitában egyenrangú: a magyar változatot az anyanyelvi olvasó füléhez igazítjuk, és az elfogadott javaslatot mindkét nyelven átvezetjük.
 
 ## Ki dönt a változtatásokról?
 

@@ -1,6 +1,6 @@
 # HANDOFF
 
-Current state and next actions, updated **2026-12-03**. Historical records live
+Current state and next actions, updated **2026-12-08**. Historical records live
 in [HANDOFF-archive.md](HANDOFF-archive.md); reasons in [DECISIONS.md](DECISIONS.md).
 
 ## Release state
@@ -143,6 +143,11 @@ The public questions now ask how to evaluate a training programme using linked d
 - Broadened Articles 46(3) and 83(1) (`kiértékelés`) to cover laws, public policies, and public programmes—including both raising public revenue and using public funds.
 - Deduplicated Articles 53/55/56 (ministers/ministries), 6/33, 7/21/24, 47/89, and 50/51, and pruned foreshadowing cross-references across 27 articles (leaving 9 units with numbered outbound references, mostly closed lists in 24, 43, 86, and 101).
 - Refreshed the mobile iOS topbar/button alignment (`Base.astro`, `global.css`), unified `tartalom/vitakerdesek.md` around concise peer-text alternatives (downsizing the digital-twins and social-mobility notes), and linked peer mentions across `tartalom/`, `README.md`, and the private Qubit suite. All 11 mechanical consistency layers, `bilingual-revisions.json`, and `alignment.json` are synchronized.
+
+## December 8 procedural-bill response across companion pages, site, and Qubit suite
+
+- Responded to the Ministry of Justice's December 2026 procedural bill (*Magyarország új alkotmányának előkészítéséről szóló eljárás egyes kérdéseiről*, `research/procedural_proposal/`) across `README.md`, `tartalom/` (`vitakerdesek.md`, `modszertan.md`, `en/methodology.md`, `reszvetel.md`, `szerkesztes.md`, `kozerthetoen.md`), `site/src/pages/index.astro`, `site/src/pages/en/index.astro`, and the ignored `private/` Qubit and social drafts (`qubit-vazlat.md`, `qubit-kozepes.md`, `qubit-rovid.md`, `kozossegi-bevezeto.md`, `media-release-notes.md`; previous Dec 1 draft archived as `qubit-vazlat-2026-12-01-archiv.md`).
+- Added comparative debate sections to `tartalom/vitakerdesek.md` on MP/PM term limits (absent across all 26 EU peers), transitional continuity of fixed-term mandates (Articles 86 and 100–101), and the procedural bill's executive-drafting structure, and audited the revised suite with EGM Goldfish reviewers (`egm-comprehension`, `egm-style`) plus full CI checks.
 
 ## Next actions
 
