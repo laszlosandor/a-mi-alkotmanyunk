@@ -56,6 +56,4 @@ népszavazással gyakorolja.
 
 (3) A szuverén hatalom gyakorlását egyetlen szerv vagy személy sem sajátíthatja ki.
 
-(4) Ha a kiválasztás módját az Alkotmány nem határozza meg, törvény sorsolást is
-előírhat köztisztségek betöltésére, közfeladatot ellátó testületek tagjainak
-vagy esküdteknek a kiválasztására.
+(4) Amennyiben ez az Alkotmány nem határozza meg a kiválasztás módját, a törvény előírhatja, hogy a közhivatalokba, a közintézményekben betöltendő tisztségekbe vagy az esküdtszéki tagságba sorsolás útján kerüljön sor.
