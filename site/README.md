@@ -131,10 +131,12 @@ to the private feedback Worker through a service binding. The route
 `amialkotmanyunk.hu/*` is declared in `wrangler.jsonc`. Because this folder has
 a Wrangler configuration, use Wrangler here, not `cf`.
 
-**Deploying.** Workers Builds is connected to this repository. On a push to
-`main`, look for the GitHub check **Workers Builds: ami-alkotmanyunk-site** on
-that commit. The Pages fallback reports its own check. For a manual recovery,
-deploy from a clean checkout outside any synced folder:
+**Deploying.** Workers Builds has been connected to this repository since
+23 December 2026. On a push to `main`, look for the GitHub check **Workers
+Builds: ami-alkotmanyunk-site** on that commit. Only `main` is built: preview
+builds are off, because they would receive the same build variables and show
+the live proposal form. For a manual recovery, deploy from a clean checkout
+outside any synced folder:
 
 ```sh
 cd site && npm ci
@@ -159,13 +161,21 @@ Locally they live in the ignored file `site/.env.production`.
    to authorize your GitHub user. [Cloudflare's GitHub authorization change](https://developers.cloudflare.com/changelog/post/2026-11-10-user-scoped-github-repositories/)
 2. In the Worker's build settings, choose production branch `main` and root
    directory `site`. Enter `npm run build` for the build command and
-   `npx wrangler deploy` for the deploy command. Select or create the
-   Workers Builds token when prompted.
+   `npx wrangler deploy` for the deploy command. Untick **Enable Preview
+   builds**. Under **Advanced settings**, the root directory is called
+   **Path**, and the existing token is `ami-alkotmanyunk-site production
+   builds`. Disconnecting erases all of these settings, and the new form does
+   not restore them.
 3. Under **Build variables and secrets**, enter `NODE_VERSION=24`,
    `PUBLIC_FEEDBACK_ENABLED=true` and the `PUBLIC_TURNSTILE_SITE_KEY`
    from the ignored `site/.env.production`. Astro uses the latter two while
    generating the site. Confirm the Worker builds the intended commit on a
    push to `main`.
+
+Cloudflare follows a repository by its numeric ID, but shows its name. After a
+rename and a re-creation, the page can show the right name while following the
+wrong repository. The public repository is `1482809937`; the private archive is
+`1210922093`. A push to `main` without a Workers Builds check is the symptom.
 
 The Worker's **Settings → Builds** page owns the build commands. The GitHub
 installation page only chooses which repositories the app can access. If the
@@ -176,8 +186,9 @@ A repository connection also needs a Cloudflare build token selected for
 deployments. [Cloudflare’s connection instructions](https://developers.cloudflare.com/workers/ci-cd/builds/#connect-an-existing-worker)
 and [Builds API permissions](https://developers.cloudflare.com/workers/ci-cd/builds/api-reference/#create-an-api-token).
 
-**Fallback.** The Pages project `a-mi-alkotmanyunk` still builds on every push
-and is still attached to the domain behind the route. Deleting the route
+**Fallback.** The Pages project `a-mi-alkotmanyunk` is still attached to the
+domain behind the route. It follows the private archive, so it no longer
+receives changes: falling back to it would show an older site. Deleting the route
 (`npx wrangler triggers deploy` after removing `routes`, or in the dashboard)
 returns the domain to Pages at once. When the Worker has run without trouble,
 replace the route with a custom domain on the Worker, remove the domain from
