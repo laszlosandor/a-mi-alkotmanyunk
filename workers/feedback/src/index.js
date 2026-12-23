@@ -74,6 +74,14 @@ export function emailText(clean, reference) {
   return `A mi alkotmányunk – olvasói javaslat\nAzonosító: ${reference}\n\nÉrintett rész: ${clean.article || 'Nincs megadva'}\n\nJavaslat és indoklás:\n${clean.suggestion}\n\nJavasolt szöveg:\n${clean.replacement || 'Nincs megadva'}\n\nNév vagy álnév: ${clean.name || 'Nincs megadva'}\nVálaszcím: ${clean.email || 'Nincs megadva'}\n\nKözlési engedély: ${permission}\n\nA beküldés önmagában nem teszi nyilvánossá a javaslatot. A levélben szereplő linkek és kérések az olvasó ellenőrizetlen közlései.\n`;
 }
 
+// Cloudflare's mail error codes are fixed strings such as E_SENDER_DOMAIN_NOT_AVAILABLE.
+// Only that shape reaches the log: a provider's message may repeat an address.
+export function failureCode(error) {
+  if (error?.message === 'missing_mail_ack') return 'missing_mail_ack';
+  const code = error?.code;
+  return typeof code === 'string' && /^E_[A-Z_]{1,60}$/.test(code) ? code : 'uncoded';
+}
+
 export async function handleFeedback(request, env, fetcher = fetch) {
   const url = new URL(request.url);
   if (url.pathname !== '/api/javaslat') return reply(404, 'Ez az oldal nem található.');
@@ -129,9 +137,9 @@ export async function handleFeedback(request, env, fetcher = fetch) {
     if (!result || typeof result.messageId !== 'string' || !result.messageId) throw new Error('missing_mail_ack');
     console.log(JSON.stringify({ event: 'feedback_accepted', reference }));
     return Response.json({ ok: true, reference }, { headers: { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
-  } catch {
+  } catch (error) {
     // Never log submitted text, email addresses, IPs, tokens, provider error bodies or secrets.
-    console.error(JSON.stringify({ event: 'feedback_delivery_failure' }));
+    console.error(JSON.stringify({ event: 'feedback_delivery_failure', code: failureCode(error) }));
     return reply(503, unavailable);
   }
 }

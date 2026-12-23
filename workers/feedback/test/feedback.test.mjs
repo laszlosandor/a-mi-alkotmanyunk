@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { handleFeedback, validate, emailText } from '../src/index.js';
+import { handleFeedback, validate, emailText, failureCode } from '../src/index.js';
 import { onRequest } from '../../../site/functions/api/javaslat.js';
 import siteWorker from '../../../site/worker/index.js';
 import { buildRestrictedWranglerConfig } from '../scripts/provision.mjs';
@@ -61,6 +61,30 @@ test('provider outage or rejection never reports success or leaks its error', as
   const c = context(); c.env.EMAIL.send = async () => { throw new Error('private provider detail editor@example.invalid'); };
   const r = await handleFeedback(request(), c.env, c.verify); const text = await r.text();
   assert.equal(r.status, 503); assert.ok(!text.includes('private provider')); assert.ok(!text.includes('example.invalid')); assert.match(text, /Őrizd meg/);
+});
+
+test('a failed send logs the provider code and nothing about the reader or the provider message', async t => {
+  const lines = []; for (const m of ['log', 'info', 'warn', 'error', 'debug']) t.mock.method(console, m, (...a) => { lines.push(a.join(' ')); });
+  const c = context(); const data = { ...input(), name: 'Teszt Olvasó', email: 'reader@example.invalid' };
+  c.env.EMAIL.send = async () => { throw Object.assign(new Error('sender private@example.invalid refused'), { code: 'E_SENDER_DOMAIN_NOT_AVAILABLE' }); };
+  const r = await handleFeedback(request(data), c.env, c.verify);
+  assert.equal(r.status, 503); assert.ok(!(await r.text()).includes('E_SENDER'));
+  assert.deepEqual(lines, ['{"event":"feedback_delivery_failure","code":"E_SENDER_DOMAIN_NOT_AVAILABLE"}']);
+});
+
+test('a successful send logs only its random reference', async t => {
+  const lines = []; for (const m of ['log', 'info', 'warn', 'error', 'debug']) t.mock.method(console, m, (...a) => { lines.push(a.join(' ')); });
+  const c = context(); const r = await handleFeedback(request({ ...input(), name: 'Teszt Olvasó', email: 'reader@example.invalid' }), c.env, c.verify);
+  const { reference } = await r.json();
+  assert.deepEqual(lines, [JSON.stringify({ event: 'feedback_accepted', reference })]);
+});
+
+test('anything that is not a fixed provider code is logged as uncoded', () => {
+  for (const code of [undefined, null, 550, 'reader@example.invalid', 'E_X reader@example.invalid', 'E_SENDER\nreader', 'e_lower', 'E_' + 'A'.repeat(61), { toString: () => 'E_FAKE' }]) {
+    assert.equal(failureCode({ code, message: 'reader@example.invalid' }), 'uncoded');
+  }
+  for (const thrown of [undefined, null, 'E_STRING', new Error('E_IN_MESSAGE')]) assert.equal(failureCode(thrown), 'uncoded');
+  assert.equal(failureCode(new Error('missing_mail_ack')), 'missing_mail_ack');
 });
 
 test('success waits for the email service acknowledgement', async () => {
@@ -144,5 +168,6 @@ test('restricted deployment config locks send_email destination_address and reje
   assert.equal(cfg.send_email[0].destination_address, 'editor@example.invalid');
   assert.equal(cfg.vars.FEEDBACK_ENABLED, 'true');
   assert.equal(cfg.workers_dev, false);
+  assert.deepEqual(cfg.observability.logs, { enabled: true, head_sampling_rate: 1, invocation_logs: false });
   assert.throws(() => buildRestrictedWranglerConfig(''));
 });

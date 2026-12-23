@@ -32,6 +32,10 @@ Siteverify consumes it. Rate limits are best-effort per Cloudflare location,
 not a globally exact quota. Neither IP addresses nor submission content is
 written by this application to its logs; Cloudflare still processes traffic.
 
+A failed send logs `feedback_delivery_failure` with Cloudflare's fixed error code
+(`E_…`), `missing_mail_ack` or `uncoded`, never the provider's message. Logs are
+not sampled, so every failure is recorded.
+
 Mail acceptance is awaited. The confirmation reports that the email service
 accepted the message, not inbox delivery, an editorial decision or publication.
 An interrupted response can be ambiguous even if a message was sent; the page

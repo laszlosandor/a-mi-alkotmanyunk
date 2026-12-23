@@ -41,7 +41,7 @@ export function buildRestrictedWranglerConfig(recipient, enabled = false) {
     observability: {
       enabled: true,
       head_sampling_rate: 0.1,
-      logs: { enabled: true, invocation_logs: false },
+      logs: { enabled: true, head_sampling_rate: 1, invocation_logs: false },
       traces: { enabled: true, head_sampling_rate: 0.1 },
     },
     vars: {
