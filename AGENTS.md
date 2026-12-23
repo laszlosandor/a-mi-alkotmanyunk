@@ -14,10 +14,12 @@ artefacts are English. László Sándor has final editorial authority.
 The open-ended research phase is over. Work follows the drafting protocol
 below and the scaffolding files; do not improvise.
 
-## Current state (2026-12-11)
+## Current state (2026-12-23)
 
-- **Milestone:** media discussion release, no deadline. Live at
-  https://amialkotmanyunk.hu/ since 16 November 2026. Native constitutional-law
+- **Milestone:** media discussion release, published on
+  [Qubit](https://qubit.hu/2026/12/21/megirattam-az-uj-magyar-alkotmanyt-a-geppel-most-te-jossz)
+  on 21 December 2026. Site live at https://amialkotmanyunk.hu/ since
+  16 November 2026. Native constitutional-law
   proofreading of the Hungarian is pending: never claim `hu-final` or legal
   certification. Reviews so far are bounded scenario/adversarial checks.
 - **Official process:** in December 2026 the Ministry of Justice published a
